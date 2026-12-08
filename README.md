@@ -53,11 +53,12 @@ araclar/sozluk.py   sözlük: doğrulama, kapsam, sayfa üretimi
 araclar/puanla.py   puanlama ve ağaç üzerinde seçim
 araclar/ceviri_veri.py  Hedef 5: Tatoeba'dan ölçüm seti seçer (ceviri/olcu/)
 araclar/ceviri_olc.py   Hedef 5: chrF ölçümü; --kopya ile çevirisiz taban çizgisi
+araclar/terim.py    Hedef 5: terim sözlüğü (cikti/sozluk.json) ve cümleden terim listesi; --olc ile ölçüm (ceviri/TERIM.md)
 araclar/yazim.py    yazıları çalışma yazımına aktarır (Kiril, Latin, Uygur)
 araclar/capraz_dogrula.py  tanıkları Apertium, Tatoeba, UD ve ASJP ile çapraz doğrular (inceleme listesi: sozluk/CAPRAZ.md)
 araclar/surum_kaydet.py  kaynak dosyalarının tarih ve parmak izi kaydı (kaynaklar/surumler.yaml)
 araclar/orgu.py     örgüyü veriden ölçer, ag.yaml'daki boşlukları doldurur (gözden geçirmelerde)
-araclar/yayinla.py  bütün okunur çıktılar: kavram ve kök sayfaları, dizinler, cikti/site.json
+araclar/yayinla.py  bütün okunur çıktılar: kavram ve kök sayfaları, dizinler, cikti/site.json, cikti/sozluk.json
 araclar/site.py     statik site (GitHub Pages; .github/workflows/site.yml)
 uygulama/PLAN.md    bitig.codeloves.me: site planı ve ileride Euglena uygulamaları
 .claude/skills/kelime-arastir/   bir kelimeyi araştırma yöntemi ve şablon
