@@ -14,6 +14,7 @@ Kullanım:
     AGIRLIKLAR.md              dil ağırlıkları
     kaynaklar/KAYNAKLAR.md     kaynak sözlüğü
     cikti/site.json            sayfa listesi ve arama dizini
+    cikti/sozluk.json          terim sözlüğü: kavram → kök → dil → biçimler (Hedef 5, araclar/terim.py)
 """
 from __future__ import annotations
 
@@ -28,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kaynaklar as kaynak_araci  # noqa: E402
 import puanla as P  # noqa: E402
 import sozluk as S  # noqa: E402
+import terim as T  # noqa: E402
 
 KOK = P.KOK_DIZIN
 
@@ -209,6 +211,7 @@ def site_json(ciktilar: dict[Path, str], kavramlar, agac, hedefler, b, maddeler)
              ("sozluk/SIRA.md", "Çalışma sırası", "dizin"), ("GOZDEN-GECIRME.md", "Gözden geçirme", "proje"),
              ("ORGU.md", "Örgü denetimi", "proje"), ("uygulama/CEVIRI.md", "Çeviri planı", "proje"),
              ("ceviri/README.md", "Çeviri ölçümü", "proje"), ("ceviri/KOPYA.md", "Çevirisiz örtüşme", "proje"),
+             ("ceviri/TERIM.md", "Terim listesi ölçümü", "proje"),
              ("sozluk/CAPRAZ.md", "Çapraz doğrulama: inceleme", "dizin")]
     sayfalar = []
     for yol, baslik, tur in sabit:
@@ -297,6 +300,7 @@ def uret() -> dict[Path, str]:
     c[KOK / "kaynaklar" / "KAYNAKLAR.md"] = kaynak_araci.md(veri, kodlar) + "\n"
 
     c[KOK / "cikti" / "site.json"] = site_json(c, kavramlar, agac, hedefler, b, maddeler)
+    c[KOK / "cikti" / "sozluk.json"] = T.sozluk_json(kavramlar, maddeler, agac, hedefler, P.hedef_secimleri)
     return c
 
 

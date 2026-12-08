@@ -1,6 +1,8 @@
 # Hedef 5: Çeviri — plan
 
-> Durum (2026-11-13): plan onaylandı. Aşama 1 (ölçüm seti) başladı.
+> Durum (2026-12-08): Aşama 1 bitti. Aşama 2'de 33 ek girildi (bildirme ve sıfat-fiil
+> kaldı). Aşama 3 bitti: `cikti/sozluk.json` ve başvuru çıkarıcısı `araclar/terim.py`;
+> ölçüm [ceviri/TERIM.md](../ceviri/TERIM.md).
 
 ## Amaç
 

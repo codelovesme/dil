@@ -28,3 +28,29 @@ metin aynı sayılır.
 - **Kopya taban çizgisi:** [KOPYA.md](KOPYA.md). Kaynak cümle hiç çevrilmeden
   hedefin referansıyla karşılaştırılır. Bir çeviri motoru bu değerin belirgin
   üstünde olmalıdır.
+
+## Terim sözlüğü (Aşama 3)
+
+`cikti/sozluk.json` (`araclar/yayinla.py` üretir): kavram → kök → dil → biçimler;
+ekler ayrı bölümde. Her biçimde tanığın denetim durumu (`durum`), varsa dilin kendi
+yazısı (`yazi`) ve eklerde Apertium deseni (`desen`) vardır. `ortak`, üç hedefin
+seçtiği kök ve biçimdir.
+
+`araclar/terim.py` çeviri işçisinin yapacağı terim çıkarmanın başvuru uygulamasıdır.
+Yalnız JSON'u okur:
+
+```bash
+python3 araclar/terim.py --kaynak kaz --hedef tur "Жаңа компьютер сатып алдым."
+```
+
+Her kelime için en uzun sözlük biçimi (çekim tabanı) aranır. Kalan kısım o dilin
+eklerine ayrılabilmelidir. Ek biçimleri ünlü uyumu ve ek başı ünsüz değişimiyle
+**yaklaşık** genişletilir. Bu genişletme tanık değildir, yalnız eşleştirme içindir
+(ILKELER §16). Ölçüm: [TERIM.md](TERIM.md).
+
+Bilinen sınırlar:
+
+- Sözlük temel söz varlığıyla sınırlı; kapsam düşük.
+- Eş sesliler ayrılmaz (Kazakça *men* hem "ben" hem "ile"); ikisi de listelenir.
+- Kapalı sınıf kelimeler (edat, bağlaç) sözlükte yok; *için* yanlışlıkla *iç-* fiiline
+  eşlenebilir.
