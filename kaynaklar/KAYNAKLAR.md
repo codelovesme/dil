@@ -2,11 +2,11 @@
 
 > Bu dosya `python3 araclar/kaynaklar.py > kaynaklar/KAYNAKLAR.md` komutuyla [`kaynaklar.yaml`](kaynaklar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-Toplam **176 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
+Toplam **177 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
 
 - **Güven:** yüksek = hakemli ya da uzman eseri; orta = derlenmiş ya da topluluk ürünü; düşük = küçük liste ya da kaba tahmin.
 - **Ortam:** ✓ bu oturumun ağ izni olan adres; ✗ izin listesine eklenmesi gerekir (bkz. [Erişim](#bu-ortamdan-erisim)).
-- **Durum:** 92 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
+- **Durum:** 93 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
 - **Hızlı arama:** `python3 araclar/kaynaklar.py --ara <dil kodu ya da ihtiyaç>` (ör. `--ara chv`, `--ara odunc`).
 
 ## İhtiyaca göre
@@ -45,6 +45,7 @@ Toplam **176 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Türkmence etimoloji ve açıklamalı sözlükler (Atanyýazow; Türkmen diliniň düşündirişli sözlügi)](#turkmen-etimoloji) — basılı, güven: orta
 - [Wiktionary — About Proto-Turkic (yazım ve kuruluş kuralları)](#wiktionary-hakkinda) — açık, güven: orta, ortam: ✓
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](#wiktionary-ana-turkce) — açık, güven: orta, ortam: ✓
+- [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](#wiktionary-madde) — açık, güven: orta, ortam: ✓
 - [kaikki.org — Wiktionary'nin makinece okunabilir hâli (wiktextract)](#kaikki) — açık, güven: orta, ortam: ✓
 - [Vámbéry — Etymologisches Wörterbuch der turko-tatarischen Sprachen (1878)](#vambery-1878) — açık, güven: düşük, ortam: ✓
 
@@ -338,6 +339,7 @@ Toplam **176 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Сравнительно-историческая грамматика тюркских языков (Tenishev, 1984–2006)](#tenishev) — basılı, güven: yüksek
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](#apertium) — açık, güven: orta, ortam: ✓
 - [Daşdemir, M. 2008 — Anadolu ağızlarında çekimli yapılarda ortaya çıkan /+(E)n/ eki](#dasdemir-2008) — açık, güven: orta, ortam: ✓
+- [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](#wiktionary-madde) — açık, güven: orta, ortam: ✓
 - [Wiktionary — dil maddelerindeki çekim (declension) tabloları](#wiktionary-cekim) — açık, güven: orta, ortam: ✓
 - [til.im — Kumukça kitaplar ve sözlükler](#kumuk-kaynaklari) — açık, güven: orta, ortam: ✗
 
@@ -393,10 +395,10 @@ Yalnızca o dili **özellikle** kapsayan kaynaklar. Bütün diller için geçerl
 |---|---|
 | Çuvaşça (`chv`) | [cuvasca-asmarin](#cuvasca-asmarin), [northeuralex](#northeuralex), [ronatas-bati-eski-turkce](#ronatas-bati-eski-turkce), [cuvasca-etimoloji](#cuvasca-etimoloji), [unal-2026](#unal-2026), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatoeba](#tatoeba), [cuvasca-ceviri](#cuvasca-ceviri) |
 | Halaçça (`klj`) | [halacca](#halacca), [iran-dil-atlasi](#iran-dil-atlasi), [wold-halac](#wold-halac), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon), [tatoeba](#tatoeba), [freelang](#freelang) |
-| Türkiye Türkçesi (`tur`) | [osmanlica-batili-sozlukler](#osmanlica-batili-sozlukler), [scil-2026](#scil-2026), [gemalmaz-erzurum](#gemalmaz-erzurum), [meninski-transkripsiyon](#meninski-transkripsiyon), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [tdk-portal](#tdk-portal), [tietze](#tietze), [tnc](#tnc), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [dasdemir-2008](#dasdemir-2008), [en-sik-1000](#en-sik-1000), [ersoz-ahiska](#ersoz-ahiska), [karamanlica](#karamanlica), [komsu-dillerde-turkce](#komsu-dillerde-turkce), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [nisanyan](#nisanyan), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [lehceler-com](#lehceler-com) |
-| Gagavuzca (`gag`) | [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [tatoeba](#tatoeba), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [gagavuzca](#gagavuzca) |
+| Türkiye Türkçesi (`tur`) | [osmanlica-batili-sozlukler](#osmanlica-batili-sozlukler), [scil-2026](#scil-2026), [gemalmaz-erzurum](#gemalmaz-erzurum), [meninski-transkripsiyon](#meninski-transkripsiyon), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [tdk-portal](#tdk-portal), [tietze](#tietze), [tnc](#tnc), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [dasdemir-2008](#dasdemir-2008), [en-sik-1000](#en-sik-1000), [ersoz-ahiska](#ersoz-ahiska), [karamanlica](#karamanlica), [komsu-dillerde-turkce](#komsu-dillerde-turkce), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [nisanyan](#nisanyan), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [lehceler-com](#lehceler-com) |
+| Gagavuzca (`gag`) | [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [tatoeba](#tatoeba), [wiktionary-madde](#wiktionary-madde), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [gagavuzca](#gagavuzca) |
 | Balkan Gagavuz Türkçesi (`bgx`) | *özel kaynak bulunamadı* |
-| Azerbaycan Türkçesi (`aze`) | [azerbaycan-kaynaklari](#azerbaycan-kaynaklari), [azerbaycan-diyalekt](#azerbaycan-diyalekt), [scil-2026](#scil-2026), [iran-dil-atlasi](#iran-dil-atlasi), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [apertium](#apertium), [elegant-lexicon](#elegant-lexicon), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [lehceler-com](#lehceler-com) |
+| Azerbaycan Türkçesi (`aze`) | [azerbaycan-kaynaklari](#azerbaycan-kaynaklari), [azerbaycan-diyalekt](#azerbaycan-diyalekt), [scil-2026](#scil-2026), [iran-dil-atlasi](#iran-dil-atlasi), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [apertium](#apertium), [elegant-lexicon](#elegant-lexicon), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [lehceler-com](#lehceler-com) |
 | Irak Türkmencesi (Kerkük) (`kerkuk`) | *özel kaynak bulunamadı* |
 | Kaşkayca (`qxq`) | [iran-dil-atlasi](#iran-dil-atlasi), [kaskayca](#kaskayca), [wowa](#wowa), [elegant-lexicon](#elegant-lexicon) |
 | Türkmence (`tuk`) | [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [apertium](#apertium), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turkmen-etimoloji](#turkmen-etimoloji), [turkmen-sozluk](#turkmen-sozluk), [turk-akademisi-terim](#turk-akademisi-terim), [freelang](#freelang), [lehceler-com](#lehceler-com) |
@@ -410,7 +412,7 @@ Yalnızca o dili **özellikle** kapsayan kaynaklar. Bütün diller için geçerl
 | Urumca (`uum`) | [kore-ask-real](#kore-ask-real) |
 | Kumukça (`kum`) | [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba), [kumuk-kaynaklari](#kumuk-kaynaklari), [freelang](#freelang) |
 | Karaçay-Malkarca (`krc`) | [abaev-osetce](#abaev-osetce), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba) |
-| Kazakça (`kaz`) | [scil-2026](#scil-2026), [qazcorpus](#qazcorpus), [northeuralex](#northeuralex), [kazak-15-cilt](#kazak-15-cilt), [universal-dependencies](#universal-dependencies), [apertium](#apertium), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-cekim](#wiktionary-cekim), [sozdik](#sozdik), [lehceler-com](#lehceler-com) |
+| Kazakça (`kaz`) | [scil-2026](#scil-2026), [qazcorpus](#qazcorpus), [northeuralex](#northeuralex), [kazak-15-cilt](#kazak-15-cilt), [universal-dependencies](#universal-dependencies), [apertium](#apertium), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [wiktionary-cekim](#wiktionary-cekim), [sozdik](#sozdik), [lehceler-com](#lehceler-com) |
 | Karakalpakça (`kaa`) | [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [tatoeba](#tatoeba) |
 | Nogayca (`nog`) | [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba), [freelang](#freelang) |
 | Sibirya Tatarcası (`sty`) | [sibirya-tatar-agiz](#sibirya-tatar-agiz), [nsc-filoloji](#nsc-filoloji), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen) |
@@ -2270,6 +2272,22 @@ Tıp, ekonomi, askerlik, diplomasi, çevre gibi alanlarda ortak terim sözlükle
 - **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
 - **Erişim:** kısmen · **Biçim:** web · **Güven:** orta · **Durum:** aramada görüldü · **Ortam:** izinsiz (turkicacademy.org)
 - **Kimlik:** `turk-akademisi-terim`
+
+<a id="wiktionary-madde"></a>
+#### Wiktionary — Türk dillerindeki ek ve sözcük maddeleri
+
+<https://en.wiktionary.org>
+
+Dil maddelerindeki ek sayfaları (ör. Azerbaycanca -dir, Kazakça -дыр): ekin biçimleri ve kökeni. Aracı kaynaktır; sayfa bir kaynak gösteriyorsa (ESTJa…) o kaynak atıfa yazılır.
+
+**Nasıl kullanılır:** Ham metin: en.wiktionary.org/w/index.php?title=<ek>&action=raw. Okunan sayfalar kaynaklar/wiktionary/ek/ klasöründe saklanır.
+
+- **Diller:** Azerbaycan Türkçesi, Gagavuzca, Kazakça, Türkiye Türkçesi
+- **İşe yaradığı yer:** Dilbilgisi (Aşama 3), Ana Türkçe kuruluşu ve etimoloji
+- **Erişim:** açık · **Biçim:** html · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-18: -dir, -дыр, -an sayfaları okundu ve saklandı.
+- **Kullanılan sürüm:** 2026-12-18 (kaynaklar/wiktionary/ek/, parmak izleri surumler.yaml) (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `wiktionary-madde`
 
 <a id="wiktionary-sozluk"></a>
 #### Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)

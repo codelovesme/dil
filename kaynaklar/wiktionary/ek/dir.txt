@@ -1,0 +1,128 @@
+{{also|Appendix:Variations of "dir"}}
+==Azerbaijani==
+{{az-variant|-дир|}}
+
+===Etymology 1===
+From {{inh|az|trk-oat|<t:durur>}}, from {{der|az|trk-pro|*turur}}, ultimately form {{der|az|trk-pro|*tur-|t=to stand}}<ref>t:to stand><ref:{{R:trk:ESTJa|vol=III|pages=296-301}}</ref>
+
+====Pronunciation====
+{{az-pr|di(r)|qq=always unstressed}}
+
+====Suffix====
+{{az-suffix-forms|ı=dır|i=dir|u=dur|ü=dür}}
+{{head|az|suffix}}
+
+# {{non-gloss|[[third person|Third-person]] [[singular]] [[present]] [[simple]] [[copula]] (used [[suppletion|suppletively]] in place of {{m|az|*imək}})}}:
+## [he/she/it] [[is]]
+
+=====Related terms=====
+{{col|az|durmaq}}
+
+===Etymology 2===
+{{ety|az|:inh|trk-pro:*-tur|text=+|tree=1}} Cognate with {{cog|kk|-дір}}.
+
+====Pronunciation====
+{{az-pr}}
+
+====Suffix====
+{{az-suffix-forms|ı=dır|i=dir|u=dur|ü=dür}}
+{{head|az|suffix}}
+
+# {{non-gloss|Causative suffix.}}<ref>Шиарлиев, М.Ш.; Севортян, Э. В. (1971) ''Грамматика азербайджанского языка: (Фонетика, морфология и синтаксис) (p. 109).  Баку: "Элм".''</ref>
+#: {{sufex|az|gəzmək|gloss1=to walk|gəz'''dir'''mək|gloss2=to take out for a walk}}
+#: {{sufex|az|bilmək|gloss1=to know|bil'''dir'''mək|gloss2=to inform}}
+
+=====Derived terms=====
+{{suffixsee|az}}
+
+===References===
+{{reflist}}
+
+==Gagauz==
+
+===Pronunciation===
+* {{IPA|gag|/diɾ/}}
+
+===Etymology 1===
+{{inh+|gag|trk-oat|tr=durmaq|طورمق}}, {{m|trk-oat|tr=-dur, -dür|ـدر}}, from {{inh|gag|trk-pro|*tur-}}. Compare {{cog|tr|durmak}}, {{m|tr|-dir}}; {{cog|az|durmaq}}, {{m|az|-dir}}; and {{m|gag|durmaa}}.
+
+====Suffix====
+{{head|gag|suffix}}
+
+# {{lb|gag|copulative}} {{non-gloss|[[third person|Third-person]] [[singular]] [[present]] [[simple]] [[copula]]}}, [[is]]
+
+=====Usage notes=====
+* Usually dropped during colloquial speech; mostly used to [[emphasize]].
+
+===Etymology 2===
+Ultimately from {{inh|gag|trk-pro|*-tur}}
+
+====Suffix====
+{{head|gag|suffix}}
+
+# {{n-g|forms causative verbs}}
+
+===Further reading===
+* {{R:gag:Baskakov:1973|-дир |page=635}}
+
+==Turkish==
+
+===Pronunciation===
+* {{tr-IPA}}
+
+===Etymology 1===
+{{ety|tr|id=auxiliary suffix|:inh|ota:ـدر<tr:-dir>}}
+From {{inh|tr|ota|ـدر|tr=-dir}}, from {{inh|tr|trk-pro|*tur-||to stand}}. Cognate with {{cog|tr|durmak||to stand, to stop}}.
+
+====Suffix====
+{{tr-suffix-forms|t=d|ı=ır|i=ir|u=ur|ü=ür}}
+{{head|tr|suffix}}
+
+# {{senseid|tr|is}} {{lb|tr|auxiliary|[[defective]]|+ [[noun]]}} [[is]]
+#: {{uxi|tr|Bu benim evim'''dir'''.|t=This '''is''' my house.}}
+# {{senseid|tr|assumption}} {{lb|tr|auxiliary|[[defective]]|+ verb}} {{n-g|expresses an assumption}}
+#: {{uxi|tr|Ben de geliyorum'''dur''' herhalde.|t=I am '''probably''' coming too.}}
+#: {{uxi|tr|Kesin yalan söylüyorum'''dur'''.|t='''Sure''', I'm lying.}}
+#: {{uxi|tr|Unutmuşum'''dur'''.|t=I '''must have''' forgotten.}}
+# {{senseid|tr|for}} [[for]] {{gl|over a certain amount of time}}
+#: {{uxi|tr|iki hafta'''dır'''|'''for''' two weeks}}
+
+=====Usage notes=====
+* {{senseno|tr|is|etym=0|cap=1}} is typically omitted, and is only used to emphasize that something is a fact or that the speaker knows something to be true.
+
+:: {{ux|tr|Bu restoran çok güzel.|This restaurant '''is''' very nice. ''(said spontaneously to remark on the food, atmosphere etc.)''}}
+:: {{ux|tr|Bu restoran çok güzel'''dir'''.|This restaurant '''is''' very nice (and I know this because it has reputation of being a good restaurant or because I've been here before).}}
+
+: It may also be used in more formal registers. See articles on {{w|Anasayfa|Turkish Wikipedia|lang=tr}} for examples of this usage.
+
+* {{senseno|tr|for|etym=0|cap=1}} is only used is only used when in English one would use the [[present perfect continuous]] tense (or the [[present perfect]] verbs in English that typically don't [[inflect]] for the continuous) for and not for actions that have happened at some further point in the past.
+
+:: {{ux|tr|Bir süre'''dir''' bunun üzerinde çalışıyorum.|I've been working on this '''for''' a while.}}
+:: {{ux|tr|Son birkaç gün'''dür''' bu adamı her gün burada görüyorum.|I've noticed this guy here every day '''for''' the past few days.}}
+
+: For other tenses, {{m|tr|boyunca}} is used instead:
+
+:: {{ux|tr|Bir süre '''boyunca''' üzerinde çalıştım.|I worked on it '''for''' a while.}}
+
+===Etymology 2===
+{{ety|tr|id=causative suffix|:inh|ota:ـدر<tr:-dir><id:causative suffix>|text=++|tree=1}}
+
+====Suffix====
+{{tr-suffix-forms|t=d|ı=ır|i=ir|u=ur|ü=ür}}
+{{tr-suffix|verb}}
+
+# {{senseid|tr|causative}} {{ng|causative suffix}}
+#: {{sufex|tr|gezmek|gloss1=to walk|gezdirmek|gloss2=to take (one) out for a walk}}
+#: {{sufex|tr|bilmek|gloss1=to know|bildirmek|gloss2=to inform}}
+#: {{sufex|tr|ölmek|gloss1=to die|öldürmek|gloss2=to kill|lit2=to make die}}
+# {{n-g|meaningless generic derivation suffix, sometimes causes no change in meaning}}
+#: {{sufex|tr|koşmak<t:to run>|koşturmak<t:to run around, to rush>}}
+#: {{sufex|tr|itmek<t:to push>|ittirmek<t:to push>}}
+#: {{sufex|tr|sikmek<t:to fuck>|siktirmek<t:to fuck off>}}
+
+=====Derived terms=====
+{{suffixsee|tr}}
+
+====See also====
+* {{l|tr|-ir}}
+* {{l|tr|-t}}

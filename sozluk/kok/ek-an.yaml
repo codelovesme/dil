@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ek-an
+anlam: '"Oğuz sıfat-fiil eki -(y)An"'
+koken: türkçe
+kavramlar:
+- sifat-fiil
+etimoloji: Wiktionary'ye göre Eski Anadolu Türkçesi -an, Ana Türkçe *-gan'dan (Oğuz'da g düşmüş);
+  bu bağlantı burada ayrıca denetlenmediği için ek-gan'dan ayrı kök olarak tutuldu.
+kaynak: apertium; universal-dependencies; tatoeba; wiktionary-madde
+
+taniklar:
+  - {atif: 'apertium-tur.tur.lexc: <gpr_rsub> -{y}{A}n; UD_Turkish-BOUN, IMST: an, en, yan (VerbForm=Part, yaklaşık 3000); Tatoeba metinleri (otomatik eşleşme; elle seçilen örnekler: yaşayan, okuyan); Wiktionary -an (Turkish)', bicim: an, dil: tur, kaynak: apertium; universal-dependencies; tatoeba; wiktionary-madde, not: 'Apertium: -{y}{A}n. Ünsüzden sonraki biçim (alan). Wiktionary: Osmanlıca -ân, Eski Anadolu -an, Ana Türkçe *-gan.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, tatoeba, wiktionary-madde], anlam: [apertium, universal-dependencies, wiktionary-madde]}}
+  - {atif: 'apertium-aze.aze.lexc: <prc1> -{y}{A}n; UD_Azerbaijani-TueCL: an, yan, än (VerbForm=Part, 6 örnek); Tatoeba metinleri (otomatik eşleşme; elle seçilen örnekler: yaşayan, oxuyan); Wiktionary -an (Azerbaijani)', bicim: an, dil: aze, kaynak: apertium; universal-dependencies; tatoeba; wiktionary-madde, not: 'Apertium: -{y}{A}n. Ünsüzden sonraki biçim. Wiktionary: Eski Anadolu Türkçesinden, Ana Türkçe *-gan.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, tatoeba, wiktionary-madde], anlam: [apertium, universal-dependencies, wiktionary-madde]}}
+  - {atif: 'apertium-gag.gag.lexc: <gpr_rsub> -{y}{A}n', bicim: an, dil: gag, kaynak: apertium, not: 'Apertium: -{y}{A}n. Tek kaynak (apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -130,6 +130,69 @@ apertium:
       bayt: 2914
       sha256: a138b8f813417e433aac6cb354452a27a1435b4499beb9f86529e6c4de95dfa5
   tarih: '2026-11-14'
+- adres: raw.githubusercontent.com/apertium/apertium-<dil>/master/apertium-<dil>.<dil>.lexc
+  dosyalar:
+    alt.lexc:
+      bayt: 19395
+      sha256: bbb2392016e53670ce2b60c58895acdd593e9c34bcde2f00ffd41f97f656a99e
+    aze.lexc:
+      bayt: 423695
+      sha256: 320dd76adc2ebf6214ddc79cfa0f60e9971a7ecc3107d291428cadec1bcc3d5e
+    bak.lexc:
+      bayt: 6366912
+      sha256: d07f73e930d20b5dcc2c415e49d705dd0ed3c73fababf4ad75340c88aef11e90
+    chv.lexc:
+      bayt: 3958419
+      sha256: 1390ba529c2e90366afb396cb82fa5d4db6d2d3333343bea85a59d99758b2dcd
+    crh.lexc:
+      bayt: 539513
+      sha256: 9abd1559b26062fba62a34b31b486d833d5a928c51f118dda97d311af93acffa
+    gag.lexc:
+      bayt: 212879
+      sha256: e81f93ce30c90934bca47b7dad538e5f027b7165abbbdebe43aed398be620da3
+    kaa.lexc:
+      bayt: 935851
+      sha256: 76c6e647b902d136a2b6de9d2a682153687d064fb2edac9c05a32f824a957c52
+    kaz.lexc:
+      bayt: 1899828
+      sha256: ea8a0eabdbd3ba98774efec755cc39f7f9dcb72da5464d93b900700a45548771
+    kir.lexc:
+      bayt: 850771
+      sha256: a6762054a17158d649e69437f86ab1bc6009b5bc54ef62ea92fac2d6bb5cf5ad
+    kjh.lexc:
+      bayt: 36928
+      sha256: 48548fa4ddb4ed565bcd4f5ec7fc8d23f407e625bb33e228c9584344e966924f
+    krc.lexc:
+      bayt: 489829
+      sha256: a11199f8bd0d5a8e9736d493fb82859527dd6c427165f2e8c84f4955c937bfa5
+    kum.lexc:
+      bayt: 309537
+      sha256: 9b42dba6e024551bd52cba04b48981d3fe186047dafe2892cddc382dd1870808
+    nog.lexc:
+      bayt: 73378
+      sha256: 1af6945cf18d7929d6a8a8a3078cde53030a8eba525fa4b187d5b9d31b07b026
+    sah.lexc:
+      bayt: 1841535
+      sha256: a04d8afb37268c7cb63828abbeafaafe89e55d7fec85df22980d32e060b26773
+    tat.lexc:
+      bayt: 2938153
+      sha256: 43438bc2710beae9472e1d5e09a2403793d0d059c48ff9a9e5c9100387716e73
+    tuk.lexc:
+      bayt: 116329
+      sha256: 18cb3347ae85fd88d4922e2d04952f57e21a0cb096544d226d0cca2393f55787
+    tur.lexc:
+      bayt: 810790
+      sha256: 3d9bf625ec64f54f88eee64f02724bbab2f2b7142800e18561db55f81324640a
+    tyv.lexc:
+      bayt: 644616
+      sha256: 966d319e295cc6cbd2b8b362eca76475f2a083a9ac8ad0f42465b2b4a3a7ad30
+    uig.lexc:
+      bayt: 1076345
+      sha256: 3c15122acf1782f1d69433a7ced956c59a6f08d2de47cf482d09dc1b5ebc444b
+    uzb.lexc:
+      bayt: 2826758
+      sha256: 18281d405c44437f5d1b2c67e71d8b31f3d44fc316c223454714c27d81631ee4
+  tarih: '2026-12-18'
 asjp:
 - adres: raw.githubusercontent.com/lexibank/asjp/master/cldf/
   dosyalar:
@@ -1109,6 +1172,69 @@ tatoeba:
       bayt: 16715
       sha256: b5081772b744122f0cde7c13ff1a6d8fefb87175f38f55a1fa553a8b049e12b7
   tarih: '2026-11-13'
+- adres: downloads.tatoeba.org/exports/per_language/<dil>/
+  dosyalar:
+    alt_sentences.tsv.bz2:
+      bayt: 16438
+      sha256: 766cbf2e1fed89a4b36ce419bc2e6eb66226407d277328539142167c986e867a
+    aze_sentences.tsv.bz2:
+      bayt: 148770
+      sha256: a21cedd96c1aef460d3692ed3bf254040a662732b13c57b22bdfd988c62a9f79
+    bak_sentences.tsv.bz2:
+      bayt: 8493
+      sha256: 564972d3c86b9154544314b301ea9168d4a662a8be46aa15567f30121718cafb
+    chv_sentences.tsv.bz2:
+      bayt: 21553
+      sha256: ed565b55f9c0e88b7e1459c82eb229b9badba17d03aa4c5e8571c5048b281339
+    crh_sentences.tsv.bz2:
+      bayt: 11951
+      sha256: 65241ec426c0a58951ed24832596132173541d222508ce1a317905c0b7905465
+    gag_sentences.tsv.bz2:
+      bayt: 1114
+      sha256: 3905de9fdf429a68a248e8725101d28edb000ee13f23a43a205c03e7c908aac0
+    kaa_sentences.tsv.bz2:
+      bayt: 1636
+      sha256: 157fb3f5b88081140a93a3ea98f5cc4c7edf8da06ae49299525e25ff55e6c1c7
+    kaz_sentences.tsv.bz2:
+      bayt: 84451
+      sha256: 2e68c4a1b15f69f7ed5e528d5468e054b141b4bd1fb85988cf1df694f2c212c5
+    kir_sentences.tsv.bz2:
+      bayt: 11242
+      sha256: 874ec1f5398b6cd6b939a2316083dc2eb75bfd4a11bce91e4ab8e64f07935e7f
+    kjh_sentences.tsv.bz2:
+      bayt: 1538
+      sha256: cf711521780600ceeb9ecfc37f8d6df7ebce8ac0856e86b7a1d9ced3a1f991a9
+    krc_sentences.tsv.bz2:
+      bayt: 5344
+      sha256: 1bc7dcb6a9ee809e5fb61ee102496b73d0f9f7922ca9fb9ec690704acea32e3c
+    kum_sentences.tsv.bz2:
+      bayt: 3015
+      sha256: df1d32eb80959498331d71e856e68f0ee7ab32de117c802eb6d7e3b508e0bdcc
+    nog_sentences.tsv.bz2:
+      bayt: 4643
+      sha256: 36b6d2d4cafd53d3dfcdcd7b2a000f8e29e124223b68cad9cf55b07fce231232
+    sah_sentences.tsv.bz2:
+      bayt: 15031
+      sha256: 413af94a5121501386e80b5737a409472a056d774eccd801b9ccfced69e5bc91
+    tat_sentences.tsv.bz2:
+      bayt: 1493832
+      sha256: 6e7454bb3fdab8d8c53e61b093f8ed15959ab119604b901b66136a63873670e1
+    tuk_sentences.tsv.bz2:
+      bayt: 90196
+      sha256: 3c28f9bac26d246685f1e8964fe5db037c5e7c268ec8cdaa5cb59a08253bf2f5
+    tur_sentences.tsv.bz2:
+      bayt: 8598019
+      sha256: c904729b5313c12a726b1245590c5cecc3c8d7eb0af98efd3ae39218c6dee9c4
+    tyv_sentences.tsv.bz2:
+      bayt: 1369
+      sha256: c1c2008309c20c6baff3cb87ce17586421be1ae3c51a78d55c402e6c8d2a3e89
+    uig_sentences.tsv.bz2:
+      bayt: 119685
+      sha256: e548e25c42401c18ea98a70019a29e87bb0eae0434066f184831f5d715498455
+    uzb_sentences.tsv.bz2:
+      bayt: 16996
+      sha256: 31b3c4f5d51fcfd0f5ef85e34d016ab92d39af4d5d0963905e5b9213bf8a06df
+  tarih: '2026-12-18'
 universal-dependencies:
 - adres: raw.githubusercontent.com/UniversalDependencies/UD_<Dil>-<Derlem>/master/
   dosyalar:
@@ -1537,6 +1663,19 @@ wiktionary-ana-turkce:
       bayt: 1581
       sha256: bd1c4e16f1a527ae06920a2216cd7576c325ad329be1191c047ee60f04f089a2
   tarih: '2026-11-14'
+wiktionary-madde:
+- adres: en.wiktionary.org/w/index.php?title=<ek>&action=raw (kaynaklar/wiktionary/ek/)
+  dosyalar:
+    an.txt:
+      bayt: 54444
+      sha256: 130250475ef114249d346394b10bd09b836b5374a66e232be01d2eadcd84923f
+    dir.txt:
+      bayt: 5200
+      sha256: b1d006c2ccdf10bf009b74e6b4d66ce22979bccff08950fe3009d819fa5d583a
+    dyr-kaz.txt:
+      bayt: 1425
+      sha256: b8dcac13fac76bf864aae6f3dbf2ac96adc456a0a0b383c821ce0ae8b16a3fd4
+  tarih: '2026-12-18'
 wilkens-eski-uygurca:
 - adres: univerlag.uni-goettingen.de/bitstream/handle/3/isbn-978-3-86395-481-9/Wilkens_handwoerterbuch.pdf
   dosyalar:

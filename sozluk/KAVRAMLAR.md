@@ -8,6 +8,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 |---|---|---|---|---|---|
 | [ayrılma hâli eki](ek/ayrilma.md) | ablative suffix | **dan** | **dan** | **dan** | uyuşuyor |
 | [belirtme hâli eki](ek/belirtme.md) | accusative suffix | **nı** | **nı** | **nı** | uyuşuyor |
+| [bildirme eki](ek/bildirme.md) | copula / assertive suffix (-DIr) | **dır** | **dır** | **dır** | uyuşuyor |
 | [bulunma hâli eki](ek/bulunma.md) | locative suffix | **da** | **da** | **da** | uyuşuyor |
 | [çoğul eki](ek/cogul.md) | plural suffix | **lar** | **lar** | **lar** | uyuşuyor |
 | [emir eki (3. kişi)](ek/emir-3.md) | 3rd person imperative | **sın** | **sın** | **sın** | uyuşuyor |
@@ -31,6 +32,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [olumsuzluk eki](ek/olumsuzluk.md) | negative suffix | **ma** | **ma** | **ma** | uyuşuyor |
 | [-lI eki (sahiplik sıfatı)](ek/sahiplik.md) | -lI (having) suffix | **lı** | **lı** | **lı** | uyuşuyor |
 | [şart eki](ek/sart.md) | conditional suffix | **sa** | **sa** | **sa** | uyuşuyor |
+| [sıfat-fiil eki](ek/sifat-fiil.md) | participle suffix (-GAn / -(y)An) | **ğan** | **ğan** | **an** | ayrişiyor |
 | [şimdiki zaman eki](ek/simdiki-zaman.md) | present tense suffix | **a** | **a** | **ıyor** | ayrişiyor |
 | [soru eki](ek/soru.md) | question particle | **mı** | **mı** | **mı** | uyuşuyor |
 | [-lIk eki (soyut isim)](ek/soyut-isim.md) | -lIk (abstract noun) suffix | **lık** | **lık** | **lık** | uyuşuyor |

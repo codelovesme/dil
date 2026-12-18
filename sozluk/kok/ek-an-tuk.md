@@ -4,7 +4,7 @@
 
 - **Anlam:** Türkmencede "geçmiş sıfat-fiil eki -An"
 - **Köken:** türkçe
-- **Kavramlar:** [ogrenilen-gecmis](../temel/ogrenilen-gecmis.yaml)
+- **Kavramlar:** [ogrenilen-gecmis](../temel/ogrenilen-gecmis.yaml), [sifat-fiil](../temel/sifat-fiil.yaml)
 - **Etimoloji:** Türkmence -An; -GAn ile ilişkisi bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

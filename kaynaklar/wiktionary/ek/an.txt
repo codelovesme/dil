@@ -1,0 +1,1495 @@
+{{also|Appendix:Variations of "an"}}
+{{minitoc}}
+==English==
+
+===Alternative forms===
+* {{alter|en|-ian||euphonic variant, also spelled -aean or -æan}}
+* {{alter|en|-n||when added to a word ending in ''a''}}
+
+===Etymology===
+{{ety|en|id=adjectival|:inh|enm:-an<ety:der<fro:-ain>>|tree=1}}
+From {{inh|en|enm|-an}}, regularly {{m|enm|-ain}}, {{m|enm|-ein}}, {{m|enm|-en}}, from {{der|en|fro|-ain}}, {{m|fro|-ein}}, or before ''i'', {{m|fro|-en}} (modern {{cog|fr|-ain}}, {{m|fr|-en}}, feminine {{m|fr|-aine}}, {{m|fr|-enne}}), from {{der|en|la|-ānus}} (feminine {{m|la|-āna}}), which forms adjectives of belonging or origin from a noun, being {{m|la|-nus}} [cognate with {{cog|grc|-νος}}] preceded by a vowel, from {{der|en|ine-pro|*-nós}}. Cognate with {{cog|en|-en}}. Compare with {{m|en|-in}}, {{m|en|-ine}}.
+
+===Pronunciation===
+* {{IPA|en|/ən/|a=SSB}}
+
+===Suffix===
+{{en-adj}}<br>
+{{en-noun|s}}
+
+# {{senseid|en|pertaining to}} Of or pertaining to; {{non-gloss|an adjectival suffix appended to various words, often nouns, to make an adjective form}}. {{qualifier|Often added to words of Latin origin, but also used with words of other origins. When a word ends in ''a'', {{m|en|-n}} is used instead.}}
+#: {{syn|en|-al|-ar|-ese|-esque|-ic|-id|-ish|-like|-oid|-ous|-y}}
+#: {{suffixusex|en|Rome|[[Roman|Rom'''an''']]}}
+# One from, belonging to, relating to, or like.
+# {{senseid|en|occupation}} {{non-gloss|Appended to nouns to form an occupation}}. {{qualifier|When males with a profession are distinguished from females, males are ''-an'', females ''-(i)enne''.}}
+#: {{suffixusex|en|comedy|comedian}}
+#: {{suffixusex|en|history|historian}}
+# {{senseid|en|polysaccharide suffix}} {{non-gloss|Appended to words indicating [[sugar|sugars]] to form a polysaccharide}}.
+#: {{suffixusex|en|glucose|glucan}}
+#: {{suffixusex|en|dextrose|dextran}}
+
+====Derived terms====
+{{suffixsee|en}}
+
+====Translations====
+{{trans-top|of or pertaining to}}
+* Arabic: {{t+|ar|ـِيّ}}
+* Catalan: {{t+|ca|-à}}
+* Czech: {{t+|cs|-ský}}
+* Finnish: {{t+|fi|-lainen}}, {{t+|fi|-läinen}}
+* Galician: {{t|gl|-an|m}}, {{t|gl|-á|f}}
+* German: {{t+|de|-isch}}
+* Hungarian: {{t+|hu|-i}}, {{t+|hu|-s}}
+* Ido: {{t|io|-an-}}
+* Interlingua: {{t|ia|-an}}
+* Italian: {{t+|it|-ano}}
+* Latin: {{t|la|-ānus}}
+* Portuguese: {{t+|pt|-ão|m}}, {{t+|pt|-ano|m}}, {{t|pt|-ana|f}}
+* Spanish: {{t+|es|-ano}}
+* Swedish: {{t|sv|-sk}}, {{t+|sv|-isk}}
+{{trans-bottom}}
+
+{{trans-top|occupational suffix}}
+* Hungarian: {{t+|hu|-ász}}, {{t+|hu|-ész}}, {{t|hu|-ikus}}
+* Interlingua: {{t|ia|-ano|m}}, {{t|ia|-ana|f}}
+{{trans-bottom}}
+
+===Anagrams===
+* {{anagrams|en|a=an|n.a.|NA|-na|N/A|N.A.|n/a|Na|na}}
+
+==Azerbaijani==
+
+===Etymology===
+{{inh+|az|trk-oat}}, from {{inh|az|trk-pro|*-gan}}.
+
+===Suffix===
+{{az-suffix-forms|a=an|ə=ən|v=y}}
+{{head|az|suffix form}}
+
+# {{non-gloss|Postconsonantal form of {{m|az|-ən}} after the vowels A / I / O / U.}}
+
+==Cebuano==
+
+===Alternative forms===
+* {{alt|ceb|-han}}
+
+===Etymology===
+{{etymon|ceb|id=suffix|:inh|phi-pro:*-an<id:suffix>}}
+From {{inh|ceb|phi-pro|*-an}}, from {{inh|ceb|poz-pro|*-an}}, from {{inh|ceb|map-pro|*-an}}.
+
+===Pronunciation===
+{{ceb-pr}}
+
+===Suffix===
+{{head|ceb|suffix|verb-forming suffix||inchoative|gi- -an|contemplative|-an|imperative|-i|negative|-i}}
+
+# {{n-g|locative trigger verb suffix}}; to [[do]] at, in, on a [[place]]
+#: {{ux|ceb|Palit'''an''' nako ang tindahan og kendi|I will buy candy at the store {{q|'''store''' is focused.}}}}
+## {{n-g|directive verb suffix}}; to do at, [[towards]] [[someone]]
+##: {{uxi|ceb|Gikataw-'''an''' niya ang lalaki|He laughed at the man}}
+## {{n-g|partitive verb suffix}}; to do to a [[part]] of something
+##: {{uxi|ceb|Gikuha'''an''' niyag gamay ang keyk|He took a little of the cake.}}
+# {{n-g|benefactive trigger verb suffix}}; to do [[something]] for someone/something [[else]]
+#: {{ux|ceb|Palit'''an''' nako ang bata og keyk|I will buy cake for the child {{q|'''child''' is focused.}}}}
+## {{n-g|causative verb affix}}; to do [[because of]], [[due to]]
+##: {{uxi|ceb|Unsay gihilak'''an''' nimo?|What is it you are crying about?}}
+# {{lb|ceb|with adjective bases}} to [[consider]] something as
+#: {{uxi|ceb|Lisor'''an''' siya magtinagalog|He finds speaking in Tagalog hard}}
+# {{lb|ceb|with noun bases}} to [[put]] something on someone; to [[give]] someone
+#: {{uxi|ceb|Sero'''han''' ta ka|I will give you a zero}}
+#: {{uxi|ceb|Sapatos'''an''' nako ang bata|I will put shoes on the child}}
+
+====Derived terms====
+{{col3|ceb|ma- -an|mag- -an|tig- -an|pag- -an|paga- -an|ka- -an|kina- -an|gin- -an}}
+
+===Suffix===
+{{head|ceb|suffix|noun-forming suffix}}
+
+# {{lb|ceb|added to nouns and verbs}} {{n-g|indicates a place where such objects are found, placed, or action done}}
+#: {{syn|ceb|-anan|ka- -an}}
+#: {{suffixusex|ceb|humay|t1=rice|humayan|t2=rice paddy}}
+#: {{suffixusex|ceb|tinda|t1=to sell|tindahan|t2=store}}
+#: {{suffixusex|ceb|tuba|t1=palm toddy|tubaan|t2=place where toddy is sold}}
+#: {{suffixusex|ceb|basketbol|basketbolan|t2=basketball court}}
+# {{lb|ceb|uncommon}} {{n-g|indicates an object used as an instrument}}
+#: {{syn|ceb|pang-}}
+#: {{suffixusex|ceb|baid|t1=to sharpen|bairan|t2=whetstone}}
+
+===Suffix===
+{{head|ceb|suffix|adjective-forming suffix}}
+
+# {{lb|ceb|added to nouns}} {{n-g|characterized by having something in abundance}}; [[-ful]]
+#: {{suffixusex|ceb|utok|t1=brain|utokan|t2=brainy}}
+#: {{suffixusex|ceb|kuwarta|t1=money|kuwartahan|t2=rich}}
+# {{lb|ceb|uncommon|added to adjectives or verbs}} {{n-g|characterized by being or doing such}}; [[-ly]]
+#: {{syn|ceb|-on|-anon}}
+#: {{suffixusex|ceb|talaw|t1=to back off|talawan|t2=cowardly}}
+#: {{suffixusex|ceb|langas|t1=moving about a lot|langasan}} {{q|same meaning}}
+
+====Derived terms====
+{{col3|ceb|-in- -an}}
+
+===References===
+* {{R:Wolff 1972|41}}
+
+==Central Bikol==
+
+===Etymology===
+From {{inh|bcl|phi-pro|*-an}}, from {{inh|bcl|poz-pro|*-an}}, from {{inh|bcl|map-pro|*-an}}.
+
+===Suffix===
+{{head|bcl|suffix}}
+
+# a place where a large quantity of the thing meant by the root is put, planted, or can be found
+#: {{suffixusex|bcl|basura|t1=trash|basurahan|t2=trash can}}
+# a place where the action expressed by the root is performed
+#: {{suffixusex|bcl|kawat|t1=play|kawatan|t2=playground}}
+
+==Chuukese==
+
+===Suffix===
+{{head|chk|suffix}}
+
+# {{lb|chk|added to possessive nouns}} [[his]], [[hers]], [[its]]
+
+====Related terms====
+{{chk-possessive adjectives}}
+
+==Cimbrian==
+
+===Etymology===
+From {{inh|cim|gmh|-en}}, a merger of various terminations in {{inh|cim|goh|-}} reflecting different conjugational patterns, namely {{m|goh|-an}}, {{m|goh|-ōn}}, {{m|goh|-en}} ({{m|goh|-ien}}), and {{m|goh|-nen}}, from {{der|cim|gem-pro|*-aną}}, {{m|gem-pro|*-ōną}}, {{m|gem-pro|*-janą}}, {{m|gem-pro|*-āną}}, and {{m|gem-pro|*-naną}}. Cognate with {{cog|de|-en}}.
+
+===Suffix===
+{{head|cim|suffix}}
+
+# {{ng|A suffix of all verbs in their infinitive form.}}
+
+==Cornish==
+
+===Etymology===
+From {{inh|kw|cel-pro|*-agnos}}. Cognate with {{cog|cy|-an}}.
+
+===Suffix===
+{{head|kw|suffix}}
+
+# {{ng|diminutive suffix}}
+
+====Derived terms====
+{{suffixsee|kw}}
+
+==Czech==
+
+===Etymology===
+{{etymon|cs|:inh|zlw-ocs:-ěnín|text=+|tree=1}}
+
+===Pronunciation===
+* {{cs-IPA}}
+
+===Suffix===
+{{cs-noun|m-an|f=-anka}}
+
+# {{n-g|forms nouns, including inhabitant names}}
+
+====Derived terms====
+{{suffixsee|cs}}
+
+===Further reading===
+* {{R:cs:Slovnik afixu}}
+
+==Danish==
+
+===Etymology===
+Ultimately from {{der|da|la|-anus}}.
+
+===Suffix===
+{{head|da|suffix}}
+
+# {{l|en|-an}}; {{n-g|making a noun, describing a [[person]] or [[characteristic]]}}
+#: {{suffixusex|da|human}}
+#: {{suffixusex|da|sopran|}}
+# {{lb|da|organic compound}} {{n-g|suffix used for [[acyclic]] [[saturated]] [[hydrocarbons]] ([[methane]], [[ethane]], etc.).}}
+
+===References===
+* {{R:DDO}}
+
+==Finnish==
+
+===Etymology 1===
+From earlier {{m|fi|-han|id=impersonal ending}}, {{m|fi|-hVn|pos=now dialectal}}, from {{inh|fi|urj-fin-pro|*-hën}}, {{m|urj-fin-pro|*-sën|pos=passive or reflexive suffix}}, the same as the third-person singular possessive suffix (see the possessive suffix entry on {{m|fi|-Vn|id=illative}}). Initial {{m|fi||-ta-}} is from the passive marker {{m|urj-fin-pro|*-tta-}}.
+
+====Suffix====
+{{fi-suffix|inflectional|var=än}}
+
+# {{lb|fi|personal}} {{n-g|Forms the [[impersonal]] [[indicative]] [[present]] forms of verbs, appended to the first infinitive.}}
+
+=====Usage notes=====
+Attached to the passive verb stem.
+
+===Etymology 2===
+See {{m|fi|-Vn|id=illative|pos=illative suffix}}.
+
+====Suffix====
+{{fi-suffix|inflectional|var=än}}
+
+# {{alt form|fi|-Vn|from=one|id=illative|pos=illative case ending}}
+#: {{sufex|fi|laiva|laivaan}}
+
+===Etymology 3===
+{{etymid|fi|possessive}}
+See {{from|fi|-Vn|id=possessive|pos=possessive suffix}}.
+
+====Suffix====
+{{fi-suffix|inflectional|var=än}}
+
+# {{lb|fi|possessive}} {{n-g|A variant for the third-person suffix {{m|fi|-nsa}}.}}
+
+=====Usage notes=====
+See the usage notes under {{m|fi|-Vn|id=possessive}} and {{m|fi|-nsa}}.
+
+===Anagrams===
+* {{anagrams|fi|a=an|-na}}
+
+{{cln|fi|case suffixes|personal suffixes|possessive suffix variants}}
+
+==French==
+
+===Etymology===
+From {{bor|fr|la|-ānus}}. {{doublet|fr|-ain|-en}}.
+
+===Pronunciation===
+* {{audio|fr|LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick--an.wav|a=<<France>> (<<Somain>>)}}
+
+===Suffix===
+{{fr-noun|m|f=+}}<br>
+{{fr-adj|m|f=+}}
+
+# {{alternative form of|fr|-ain}}
+
+====Derived terms====
+{{suffixsee|fr}}
+
+==Fula==
+
+===Affix===
+{{head|ff|affix}}
+
+# {{lb|ff|Pulaar}} {{ng|indicates that the subject is doing the verb for someone or something}}
+#: {{suffixusex|ff|defde|defande|t1=to cook|t2=to cook for someone}}
+
+===References===
+* {{R:Niang 1997}}
+
+==German==
+
+===Etymology===
+{{etymon|de|:der|la:-ānus}}
+From {{der|de|la|-ānus}}.
+
+===Pronunciation===
+* {{IPA|de|/aːn/}}
+
+===Suffix===
+{{head|de|suffix|cat2=noun-forming suffixes|g=n|genitive|-ans|plural|-ane}}
+
+# {{lb|de|hydrocarbon chain suffix}} {{l|en|-ane}}
+
+====Related terms====
+* {{l|de|Alkan}}
+* {{l|de|-en}}
+* {{l|de|-in}}
+* {{l|de|-yl}}
+
+==Hiligaynon==
+
+===Etymology===
+{{ety|hil|:inh|phi-pro:*-an|text=+|tree=+}}
+
+===Suffix===
+{{hil-head|suffix}}
+
+# {{ng|used to form place names}}
+#: {{suffixusex|hil|tigbaw<t:common reed>|Tigbauan<t:the place where there is common reed>}}
+#: {{suffixusex|hil|balas<t:sand>|Balasan<t:the place where there is sand>}}
+# {{ng|used to form adjectives}}
+
+==Hungarian==
+
+===Pronunciation===
+* {{hu-IPA}}
+* {{rhymes|hu|ɒn|s=1}}
+
+===Etymology 1===
+{{rfe|hu}}
+
+====Suffix====
+{{head|hu|suffix}}
+
+# {{senseid|hu|adverb}} {{lb|hu|[[deadjectival]] adverb-forming suffix}} {{n-g|Added to an [[adjective]] to create an [[adverb]]. However, it cannot be added to adjectives suffixed with {{m|hu|[[-i]], [[-beli]], [[-nyi]], [[-tlan]] [[-talan]], [[-atlan]].}}}}
+#: {{afex|hu|pontos|t1=accurate|pontos'''an'''|t2=accurate'''ly'''}}
+# {{senseid|hu|number}} {{lb|hu|[[denumeral]] and [[depronominal]] adverb-forming suffix}} {{n-g|Added to a [[numeral]] or a [[pronoun]] with this sense to create an [[adverb]], expressing the number of people.}}
+#: {{afex|hu|hat|t1=six|hat'''an'''|t2=six people, six of us/you/them}}
+#: {{uxi|hu|'''Hatan''' mentünk moziba.|'''Six of us''' went to the cinema.}}
+#: {{afex|hu|nyolc|t1=eight|nyolc'''an'''|t2=eight people, eight of us/you/them}}
+#: {{uxi|hu|'''Nyolcan''' vannak a szobában.|There are '''eight people''' in the room.}}
+#: {{afex|hu|hány|t1=how many|hány'''an'''|t2=how many (of us/you/them)}}
+#: {{afex|hu|néhány|t1=some, a few|néhány'''an'''|t2=some (of us/you/them)}}
+#: {{afex|hu|sok|t1=many|sok'''an'''|t2=many (of us/you/them)}}
+#: {{uxi|hu|'''Sokan''' vannak a meghívottak, de kevesen a választottak.|For '''many''' are called, but few are chosen.}}
+#: {{afex|hu|millió|t1=million|millió'''an'''|t2=a million (of us/you/them)}}
+
+=====Usage notes=====
+{{U:hu:adverb-an}}
+
+=====Derived terms=====
+{{suffixsee|hu|pos=adverb}}
+'''{{catlink|Hungarian adverbs suffixed with -an (number)}}'''
+
+===Etymology 2===
+{{rfe|hu}}
+
+====Suffix====
+{{head|hu|suffix}}
+
+# {{senseid|hu|verb}} {{lb|hu|verb-forming suffix}} {{n-g|Added to a [[stem]] ― often an [[onomatopoeia]] ― to form a [[verb]] expressing an [[instantaneous]] action.}}
+#: {{m|hu|katt'''an'''|t=to click, to make one clicking sound}}
+#: {{m|hu|robb'''an'''|t=to explode}}
+
+=====Usage notes=====
+* {{q|verb-forming suffix}} Variants:
+*: '''{{l|hu|-on|id=verb}}''' is added to some back-vowel words
+*: '''{{l|hu|-an|id=verb}}''' is added to back-vowel words
+*: '''{{l|hu|-en|id=verb}}''' is added to front-vowel words
+
+=====Derived terms=====
+{{suffixsee|hu|pos=verb}}
+
+===See also===
+* [[Appendix:Hungarian suffixes]]
+
+===Further reading===
+* {{sense|suffix of the adverb of number}} {{R:Rounds 2001}}, p.&nbsp;189 {{nowrap|(p. 204 in the PDF)}}
+
+{{cln|hu|terms with multiple lemma etymologies|terms with multiple morpheme etymologies}}
+
+==Ilocano==
+
+===Etymology===
+{{ety|ilo|:inh|phi-pro:*-an|text=+|tree=1}}
+
+===Suffix===
+{{head|ilo|affix|perfective|-in- -an|past progressive|CinVC- -an|progressive|CVC- -an|future|-anto|potentive|ma- -an}} {{tlb|ilo|verb-forming suffix}}
+
+# {{n-g|specifies [[directional]] focus}}
+# {{n-g|denotes an action performed by the actor on behalf of someone else (in focused object position)}}
+# {{n-g|sometimes used to express [[augmentation]] or [[diminishment]]}}
+# {{n-g|sometimes specifies human patient, as opposed to {{m|ilo|-en}}}}
+# {{n-g|used to express payment or offering}}
+# {{n-g|may indicate that something is earned by the action}}
+
+===Suffix===
+{{head|ilo|affix}}
+
+# {{lb|ilo|of body parts}} {{n-g|used to denote existence or unusual size}}
+# {{n-g|used to name species for their renowned large body part}}
+
+===Suffix===
+{{head|ilo|affix}}
+{{tlb|ilo|nominalizing suffix}}
+
+# {{n-g|used for instrumental purposes}}
+# {{n-g|used for finite verbs; forms aspectual gerunds}}
+# {{n-g|used for denoting occupation; forms agentive nouns}}
+
+===Derived terms===
+{{prefixsee|ilo}}
+
+===Related terms===
+{{col3|ilo|CV- -an|CVC- -an}}
+
+===References===
+* {{R:Rubino 2000|page=37-38}}
+
+==Indonesian==
+
+===Pronunciation===
+{{id-pr|an}}
+
+===Etymology 1===
+{{ety|id|:inh|ms:-an<id:suffix>}}
+From {{inh|id|ms|-an}}, from {{inh|id|poz-mly-pro|*-an}}, from {{inh|id|poz-pro|*-an}}, from {{inh|id|map-pro|*-an}}. {{false cognate|en|[[-ant]], [[-and]]}}, and {{noncog|ar|ان||adjective forming suffix}}.
+
+====Suffix====
+{{head|id|suffix|cat2=noun-forming suffixes}}
+
+# {{ng|added to a noun}}
+## {{ng|suffix for collectivity}}
+##: {{suffixusex|id|laut|t1=sea|lautan|t2=ocean}}
+## {{ng|suffix for place}}
+##: {{suffixusex|id|pangkal|t1=origin|pangkalan|t2=base}}
+## {{ng|suffix for value}}
+##: {{suffixusex|id|ribu|t1=thousand|ribuan|t2=}}
+## {{ng|suffix for measurement result}}; [[-s]]
+##: {{suffixusex|id|kilo|t1=kilo|kiloan|t2=}}
+## {{lb|id|colloquial}} [[-s]]; {{ng|suffix for quantity (about value)}}
+##: {{suffixusex|id|ratus|t1=hundred|ratusan|t2=hundreds}}
+## [[-ly]], specifying time intervals, having the sense of "occurring at such intervals"
+##: {{suffixusex|id|hari|t1=day|harian|t2=daily}}
+# {{ng|added to a verb to create a noun}}
+## {{ng|suffix for object}}
+##: {{suffixusex|id|makan|t1=to eat|makanan|t2=food}}
+## {{ng|suffix for place}}
+##: {{suffixusex|id|kubur|t1=to bury|kuburan|t2=grave}}
+## {{ng|suffix for result}}
+##: {{suffixusex|id|didik|t1=to educate|didikan|t2=}}
+## {{ng|suffix for tool}}
+##: {{suffixusex|id|timbang|t1=to weigh|timbangan|t2=balance}}
+## {{ng|suffix for way or method}}
+##: {{suffixusex|id|pimpin|t1=to lead|pimpinan|t2=leader}}
+# {{ng|added to an adjective to create a noun}}
+## {{ng|suffix for having property}}
+##: {{suffixusex|id|asin|t1=salty|asinan|t2=pickle}}
+## {{lb|id|colloquial}} {{ng|suffix for intensity (quality or quantity)}}
+##: {{suffixusex|id|tinggi|t1=high|tinggian|t2=higher}}
+# {{ng|suffix for similarity}}
+
+===Etymology 2===
+{{sl|id|jv|-ꦲꦤ꧀}}.
+
+====Suffix====
+{{head|id|suffix|cat2=noun-forming suffixes}}
+
+# {{ng|verb-forming}}
+#: {{syn|id|ber-}}
+## {{lb|id|colloquial}} to [[use]] of [base]
+##: {{suffixusex|id|sepeda|t1=bicycle|sepedaan|t2=to ride a bicycle}}
+## {{lb|id|colloquial}} to [[hold]] or to [[have]] [base]
+##: {{suffixusex|id|selamat|t1=safe|selamatan|t2=to celebrate with offerings to the spirits to assure safety}}
+##: {{suffixusex|id|rujak|t1=a kind of salad|rujakan|t2=to have ''rujak'' to be eaten or made}}
+## {{lb|id|colloquial}} to [[do]] as indicated by the [base]
+##: {{suffixusex|id|sendiri|t1=alone|sendirian|t2=by oneself}}
+# {{ng|noun-forming}}
+## {{lb|id|colloquial}} the location of [base]
+##: {{suffixusex|id|sekolah|t1=school|sekolahan|t2=school complex}}
+## {{lb|id|colloquial}} the cost of [base]
+##: {{suffixusex|id|becak|t1=rickshaw|becakan|t2=rickshaw fare}}
+## {{lb|id|colloquial}} [base]-[[usage]]
+##: {{suffixusex|id|sepeda|t1=bicycle|sepedaan|t2=bicycle-riding}}
+## {{lb|id|colloquial}} event of [base]
+##: {{suffixusex|id|selamat|t1=safe|selamatan|t2=celebration with offerings to the spirits to assure safety}}
+##: {{suffixusex|id|rujak|t1=a kind of salad|rujakan|t2=''rujak'' eating or production}}
+##: {{suffixusex|id|susu|t1=milk|susuan|t2=breast-feeding period}}
+
+===Etymology 3===
+{{sl|id|jv|-ꦲꦼꦤ꧀}}.
+
+====Suffix====
+{{head|id|suffix|cat2=noun-forming suffixes}}
+
+# {{lb|id|colloquial}} [[suffering]] of [base]
+#: {{suffixusex|id|koreng|t1=ulcer|korengan|t2=serious infection disease}}
+#: {{suffixusex|id|uban|t1=grey hair|ubanan|t2=grey haired condition}}
+
+===Derived terms===
+{{col|id
+|ber- -an
+|ke- -an
+|peng- -an
+|per- -an
+}}
+{{suffixsee|id}}
+
+===References===
+* {{cite-book|id|author=Badan Pengembangan dan Pembinaan Bahasa|title=Tata Bahasa Baku Bahasa Indonesia|trans-title=Standard Grammar of Indonesian Language|url=https://acuanbahasa.kemdikbud.go.id/book/12/5cb467d936a24|archiveurl=https://web.archive.org/web/20220613233214/https://acuanbahasa.kemdikbud.go.id/book/12/5cb467d936a24|archivedate=13 June 2022|edition=4|location=Jakarta|publisher=Kementerian Pendidikan dan Kebudayaan|year=2017|isbn=978-979-069-263-3|accessdate=8 July 2022}}
+* {{cite-book|author=James N. Sneddon|title=Indonesian : a comprehensive grammar|year=2010|publisher=Roultedge|location=London|edition=2|isbn=978-0-415-58154-7|oclc=564132877}}
+
+{{cln|id|terms inherited from Classical Malay}}
+
+==Irish==
+
+===Etymology===
+From {{der|ga|sga|-on}}, {{m|sga|-an}}, {{m|sga|-en}}.<ref>{{R:sga:GOI|p=454|s=736}}</ref>
+
+===Suffix===
+{{ga-suffix|n}}
+
+# {{n-g|forms verbal nouns}}
+
+====Derived terms====
+{{suffixsee|ga}}
+
+===References===
+{{reflist|size=smaller}}
+
+===Further reading===
+* {{cite-book|title=Modern Irish: A Comprehensive Grammar |first=Nancy |last=Stenson |location=London |publisher=Routledge |year=2020 |isbn=978-1-138-23652-3 |page=117}}
+
+==Japanese==
+
+===Romanization===
+{{ja-romaji}}
+
+# {{ja-romanization of|あん}}
+
+==Kapampangan==
+
+===Alternative forms===
+* {{alt|pam|-nan}}
+
+===Etymology===
+{{ety|pam|:inh|phi-pro:*-an|tree=+}}
+From {{inh|pam|phi-pro|*-an}}, from {{inh|pam|poz-pro|*-an}}, from {{inh|pam|map-pro|*-an}}. Compare {{cog|tl|-an}} {{cog|bcl|-an}}, {{cog|ceb|-an}}.
+
+===Pronunciation===
+* {{IPA|pam|/an/}}
+
+===Suffix===
+{{head|pam|suffix}}
+
+# {{n-g|object trigger}}: to do something to a person or a thing
+#: {{uxi|pam|Buklat'''an''' me ining lata.|(You) open this can}} {{q|'''can''' is focused).}}
+# {{n-g|object trigger}}: to cause something to become; to make; because; due
+#: {{uxi|pam|Begal'''an''' neng Julia ing pamamasa.|Julia slowed down her reading.}} {{q|'''reading''' is focused.}}
+# {{n-g|directional trigger}}: to do something in the direction of
+#: {{uxi|pam|Salubung'''an''' ke I Reniel.|I'm going to meet Reniel.}} {{q|'''Reniel''' is focused).}}
+# {{n-g|benefactive trigger}}: to do something for
+#: {{uxi|pam|Panag'''an''' keng pamangan I Simon.|I'll leave some food for Simon.}} {{q|'''food''' is focused).}}
+# {{n-g|object trigger}}: {{q|with root word reduplication}} to do something occasionally, at random, a little, a bit, now and then or here and there
+#: {{uxi|pam|Wawasan-'''wasan''' koreng pinggan.|I'm washing the plates.}} {{q|'''The plates''' is focused).}}
+# {{n-g|directional trigger}}: {{q|with root word reduplication}} to do something in the direction of, occasionally, at random, a little, a bit, now and then or here and there
+#: {{uxi|pam|Susopan-'''sopan''' neng Eli I Kate.|Eli helped Kate a bit.}} {{q|'''Kate''' is focused).}}
+# {{n-g|object trigger}}: to perform the action of the verb on something
+#: {{uxi|pam|Esusulatan'''an''' ing libru.| Don't write anything on the book.}}
+
+===Suffix===
+{{head|pam|suffix}}
+
+# {{n-g|Forms locative nouns indicating places where a significant object referred to by the root is placed, planted, or commonly found.}}
+#: {{suffixusex|pam|tambay|t1=idle|tambayan|t2=place to hangout}}
+#: {{suffixusex|pam|basura|t1=trash|basuran|t2=trash can}}
+# {{n-g|Forms Locative nouns for places where the root's action occurs}}
+#: {{suffixusex|pam|pagawa|t1=create|pagawaan|t2=workshop}}
+#: {{suffixusex|pam|sake|t1=ride|sakayan|t2=station, car, vehicle...}}
+# {{n-g|Forms nouns for periods when the root's action is collectively performed.}}
+#: {{suffixusex|pam|libang|t1=hobby|libangan|t2=entertainment}}
+#: {{suffixusex|pam|pilub|t1=entry, class, work|piluban|t2=school time, school year}}
+# {{n-g|Forms nouns indicating a tool or an object that is used to perform what is meant by the root}}
+#: {{suffixusex|pam|oras|t1=time|orasan|t2=clock, watch}}
+#: {{suffixusex|pam|timbang|t1=weight|timbangan|t2=weighing scale}}
+# {{n-g|Forms nouns signifying reciprocal or joint performance of the action expressed by the root}}
+#: {{suffixusex|pam|terak|t1=dance|terakan|t2=dancing together}}
+#: {{suffixusex|pam|dalit|t1=sing|dalitan|t2=singing together}}
+# {{n-g|Used to create a diminutive, pretensive, or imitative form of something}} {{qualifier|used with reduplication of root word}}
+#: {{suffixusex|pam|bale|t1=house|bale-balayan|t2=toy house}}
+#: {{suffixusex|pam|biasa|t1=knowledge|biasa-biasan|t2=know-it-all}}
+#: {{suffixusex|pam|baril|t1=gun|baril-barilan|t2=toy gun}}
+
+===Suffix===
+{{head|pam|suffix}}
+
+# {{lb|pam|appended to numbers}} {{n-g|Used to indicate groups.}}
+#: {{suffixusex|pam|Adua|t1=two|aduaan|t2=in twos, two at a time}}
+#: {{suffixusex|pam|Atlu|t1=three|atluan|t2=in groups of three, three at a time}}
+
+====Usage notes====
+* Phoneme change can occur by adding {{IPAchar|/n/}}.
+*: {{suffixusex|pam|Samasan|samasnan}}
+*: {{suffixusex|pam|kabiasa|kabiasnan}}
+*: {{suffixusex|pam|Kutang|kutnan}}
+* Sometimes, the final vowel of the root word disappears when the suffix is added.
+*: {{suffixusex|pam|dakap|dakpan}}
+*: {{suffixusex|pam|takap|takpan}}
+*: {{suffixusex|pam|talan|talnan}}
+* Due to [[allophony]], {{IPAchar|/d/}} turns into {{IPAchar|/r/}} when inserted before ''-an''.
+*: {{suffixusex|pam|lugud|luguran<alt:lugu'''r'''an>}}
+*: {{suffixusex|pam|bakud|bakuran<alt:baku'''r'''an>}}
+*: {{suffixusex|pam|bayad|bayaran<alt:baya'''r'''an>}}
+
+====Derived terms====
+{{suffixsee|pam}}
+
+====Related terms====
+* {{l|pam|ka- -an}}
+* {{l|pam|ma- -an}}
+* {{l|pam|pa- -an}}
+* {{l|pam|a- -an}}
+
+==Malay==
+
+===Etymology 1===
+{{ety|ms|:inh|poz-mly-pro:*-an|id=suffix}}
+From {{inh|ms|poz-mly-pro|*-an}}, from {{inh|ms|poz-pro|*-an}}, from {{inh|ms|map-pro|*-an}}.
+
+====Pronunciation====
+* {{IPA|ms|/-an/}}
+** {{IPA|ms|[-an]|a=after consonant}}{{ref|group=n|For some speakers, when the Etymology 1 form of this suffix (along with {{m|ms|-i}}) is added to a stem that starts with any consonant except /r/, the consonant would be geminated, so that {{m|ms|tarikan||attraction}} and {{m|ms|makanan||food}} which respectively are affixations of {{m|ms|tarik||to pull}} and {{m|ms|makan||to eat}} with the {{m|ms|-an}} suffix, are pronounced as /tarikkan/ [ta.riʔ.kan] and /makannan/ [ma.kan.nan], not as /tarikan/ [ta.ri.kan] and /makanan/ [ma.ka.nan].}}
+** {{IPA|ms|[-wan]|a=after [u]}}
+** {{IPA|ms|[-jan]|a=after [i]}}
+** {{IPA|ms|[-ʔan]|a=after non-[i] or [u] vowel}}
+* {{hyph|ms|-an}}
+
+====Suffix====
+{{head|ms|suffix|Jawi spelling after consonant or [i]|ـن|Jawi spelling after [u]|ـان|Jawi spelling after non-[i] or [u] vowel|ـاءن}}
+
+# Forms a noun representing the '''result''' or '''product''' of an action, or the '''object''' being acted upon.
+#: {{suffixusex|ms|tulis|t1=to write|tulisan|t2=writing; something written}}
+#: {{suffixusex|ms|makan|t1=to eat|makanan|t2=food; something eaten}}
+# Forms a noun representing a '''tool''' or '''instrument''' used to perform an action.
+#: {{suffixusex|ms|timbang|t1=to weigh|timbangan|t2=a weighing scale}}
+#: {{suffixusex|ms|tapis|t1=to filter|tapisan|t2=a filter; a strainer}}
+# Forms a noun representing a '''place''' or '''location''' associated with the action.
+#: {{suffixusex|ms|kurung|t1=to confine|kurungan|t2=a cage; a prison}}
+#: {{suffixusex|ms|henti|t1=to stop|hentian|t2=a stop; a station}}
+# Forms a noun representing a '''collection''', '''variety''', or large expanse of something.
+#: {{suffixusex|ms|laut|t1=sea|lautan|t2=ocean; vast sea}}
+#: {{suffixusex|ms|sayur|t1=vegetable|sayur-sayuran|t2=a variety of vegetables}}
+# Forms a noun or adjective indicating something that '''resembles''' the root or possesses its '''quality'''.
+#: {{suffixusex|ms|manis|t1=sweet|manisan|t2=sweets; candy}}
+#: {{suffixusex|ms|kuning|t1=yellow|kekuningan|t2=yellowish}}
+
+=====Usage notes=====
+<references group="n"/>
+
+=====Descendants=====
+* {{desc|id|-an}}
+
+===Etymology 2===
+{{ety|ms|:bor|en:-ant|id=-ant}}
+{{bor+|ms|en|-ant}}, from {{der|ms|enm|-ant}}, {{m|enm|-aunt}}, partly from {{der|ms|fro|-ant}}, from {{der|ms|la|-āns}}; and partly (in adjectival derivations) continuing {{der|ms|enm|-ant}}, a variant of {{m|enm|-and}}, {{m|enm|-end}}, from {{der|ms|ang|-ende|pos=present participle ending}}.
+
+====Pronunciation====
+* {{IPA|ms|[-ən]|a=English-based}}
+* {{IPA|ms|[-an]|a=spelling-based}}
+* {{hyph|ms|-an}}
+
+====Suffix====
+{{ms-suffix|j=ـن}}
+
+# {{lb|ms|non-productive}} Forms words borrowed from English ending in '''[[-ant]]'''.
+#: {{suffixusex|ms|militan|t1=militant}}
+#: {{suffixusex|ms|reaktan|t1=reactant}}
+
+===Derived terms===
+{{suffixsee|ms}}
+
+{{cln|ms|unproductive suffixes}}
+
+==Manx==
+
+===Etymology===
+From {{inh|gv|sga|-án}}, from {{inh|gv|pgl|-ᚐᚌᚅᚔ}}.
+
+===Suffix===
+{{gv-suffix|n|m}}
+
+# {{alt form|gv|-ane}}
+
+====Derived terms====
+{{suffixsee|gv}}
+
+==Middle English==
+
+===Suffix===
+{{head|enm|suffix|var=1}}
+
+# {{alt form|enm|-ene|id=genitive plural}}
+
+==Mokilese==
+
+===Suffix===
+{{head|mkj|suffix}}
+
+# Used to form [[stative verb]]s from [[noun]]s
+
+===References===
+* {{R:mkj:MED|page=8}}
+
+==Norwegian Bokmål==
+
+===Pronunciation===
+* {{IPA|nb|/ɑːn/}}
+* {{rhymes|nb|ɑːn|s=1}}
+* {{hyphenation|nb|-an}}
+
+===Etymology 1===
+{{der+|nb|la|-ānus|t=of or pertaining to; noun- and adjective-forming suffix}}, with many individual words entering Bokmål through other European languages.
+
+Compare {{cog|da|-an}}, {{cog|sv|-an}} and {{cog|de|-an|t=noun-forming suffix}}.
+
+====Suffix====
+{{head|nb|suffix|g=m|definite singular|-anen|indefinite plural|-aner|definite plural|-anene}}
+
+# A suffix occurring in masculine [[noun]]s, especially learned loanwords.
+#: {{m|nb|membran|t=membrane}}
+#: {{m|nb|meridian|t=meridian}}
+
+=====Usage notes=====
+* Nouns containing this suffix normally form the definite singular in {{m|nb|-anen}}, the indefinite plural in {{m|nb|-aner}} and the definite plural in {{m|nb|-anene}}:
+** {{m|nb|membran|t=membrane}} — {{m|nb|membranen|t=the membrane}} — {{m|nb|membraner|t=membranes}} — {{m|nb|membranene|t=the membranes}}
+** {{m|nb|veteran|t=veteran}} — {{m|nb|veteranen|t=the veteran}} — {{m|nb|veteraner|t=veterans}} — {{m|nb|veteranene|t=the veterans}}
+* The ending is found chiefly in borrowed and learned vocabulary and is not freely added to arbitrary native Bokmål words.
+* The precise historical formation and immediate source language may differ between individual words.
+
+=====Derived terms=====
+{{top2}}
+* {{l|nb|dekan||dean}}
+* {{l|nb|median||median}}
+* {{l|nb|membran||membrane}}
+* {{l|nb|meridian||meridian}}
+* {{l|nb|roman||novel}}
+* {{l|nb|sopran||soprano}}
+* {{l|nb|veteran||veteran}}
+{{bottom}}
+
+===Etymology 2===
+Ultimately from {{der|nb|la|-ānus|t=noun- and adjective-forming suffix}}, specialized through international chemical nomenclature.
+
+Compare {{cog|da|-an}}, {{cog|sv|-an}} and {{cog|de|-an}}, as well as {{m|en|-ane|t=alkane-name ending}}.
+
+====Suffix====
+{{head|nb|suffix|g=n|definite singular|-anet|indefinite plural|-an|definite plural|-ana}}
+
+# {{lb|nb|organic chemistry}} A suffix used in the names of [[alkane]]s, [[saturated]] acyclic [[hydrocarbon]]s.
+#: {{m|nb|metan|t=methane}}
+#: {{m|nb|etan|t=ethane}}
+#: {{m|nb|propan|t=propane}}
+#: {{m|nb|butan|t=butane}}
+
+=====Usage notes=====
+* In systematic alkane names, {{m|nb|-an}} indicates that the compound is a saturated hydrocarbon containing only single carbon–carbon bonds.
+* The first four members of the series have the retained names {{m|nb|metan|t=methane}}, {{m|nb|etan|t=ethane}}, {{m|nb|propan|t=propane}} and {{m|nb|butan|t=butane}}. Longer unbranched alkanes are named using a numerical stem followed by {{m|nb|-an}}.
+* As a neuter suffix, it has definite singular {{m|nb|-anet}}, an unchanged indefinite plural in {{m|nb|-an}}, and definite plural {{m|nb|-ana}}.
+* The corresponding endings for hydrocarbons containing double and triple bonds are {{m|nb|-en}} and {{m|nb|-yn}}, respectively.
+
+=====Derived terms=====
+{{top2}}
+* {{l|nb|metan||methane}}
+* {{l|nb|etan||ethane}}
+* {{l|nb|propan||propane}}
+* {{l|nb|butan||butane}}
+* {{l|nb|pentan||pentane}}
+* {{l|nb|heksan||hexane}}
+* {{l|nb|heptan||heptane}}
+* {{l|nb|oktan||octane}}
+* {{l|nb|nonan||nonane}}
+* {{l|nb|dekan||decane}}
+{{bottom}}
+
+=====See also=====
+* {{l|nb|-en||alkene-name ending}}
+* {{l|nb|-yn||alkyne-name ending}}
+* {{l|nb|-yl||substituent-forming suffix}}
+
+===Etymology 3===
+{{der+|nb|la|-ānus|t=of or pertaining to}}, often through learned words borrowed from other European languages.
+
+Compare {{cog|da|-an}}, {{cog|sv|-an}} and {{cog|de|-an|t=adjective-forming suffix}}.
+
+====Suffix====
+{{head|nb|suffix|neuter singular|-ant|definite singular and plural|-ane}}
+
+# A suffix occurring in [[adjective]]s and expressing that something is of the kind or has the characteristics indicated by the base.
+#: {{m|nb|human|t=humane, human}}
+#: {{m|nb|momentan|t=momentary, instantaneous}}
+#: {{m|nb|simultan|t=simultaneous}}
+
+=====Usage notes=====
+* Adjectives in {{m|nb|-an}} normally form the neuter singular in {{m|nb|-ant}} and the definite singular and plural in {{m|nb|-ane}}:
+** {{m|nb|human|t=humane, human}} — {{m|nb|humant|t=humane, human; neuter singular}} — {{m|nb|humane|t=humane, human; definite singular and plural}}
+** {{m|nb|spontan|t=spontaneous}} — {{m|nb|spontant|t=spontaneous; neuter singular}} — {{m|nb|spontane|t=spontaneous; definite singular and plural}}
+** {{m|nb|urban|t=urban}} — {{m|nb|urbant|t=urban; neuter singular}} — {{m|nb|urbane|t=urban; definite singular and plural}}
+* The suffix occurs chiefly in learned and international vocabulary.
+
+=====Derived terms=====
+{{top2}}
+* {{l|nb|human||humane, human}}
+* {{l|nb|mediterran||Mediterranean}}
+* {{l|nb|momentan||momentary, instantaneous}}
+* {{l|nb|profan||profane, secular}}
+* {{l|nb|simultan||simultaneous}}
+* {{l|nb|spontan||spontaneous}}
+* {{l|nb|urban||urban}}
+{{bottom}}
+
+===References===
+* {{R:nb:OB|-an}}
+* {{R:nb:NAOB|-an}}
+* [https://iupac.qmul.ac.uk/BlueBook/P1.html ''Nomenclature of Organic Chemistry: IUPAC Recommendations and Preferred Names 2013'', section P-15.1.7.1.1.]
+
+==Ojibwe==
+
+===Final===
+{{head|oj|final|cat2=verb finals|cat3=inanimate intransitive verb finals}}
+
+# be in a state or condition
+
+====Derived terms====
+* {{l|oj|waaban}}
+* {{l|oj|aawan}}
+
+====See also====
+* {{l|oj|-aa}}
+* {{l|oj|-izi}}
+
+====References====
+* The Ojibwe People's Dictionary https://ojibwe.lib.umn.edu/word-part/an-final
+
+===Suffix===
+{{head|oj|suffix|cat2=noun suffixes|cat3=verb suffixes|cat4=verb class markers}}
+
+# {{non-gloss|A suffix denoting the [[plural]] of an inanimate noun}}
+# {{non-gloss|A suffix denoting the obviative form of an animate noun}}
+# {{non-gloss|A suffix denoting the [[second-person singular]] [[imperative]] of a transitive inanimate verb (vti)}}
+
+====Usage notes====
+As the suffix denoting the second-person singular imperative form, '''-an''' also acts as the class marker for unmarked ''(-am theme)'' transitive inanimate verbs (vti).
+
+====See also====
+* {{l|oj|-n}}
+* {{l|oj|-iin}}
+* {{l|oj|-oon}}
+* {{l|oj|-wan}}
+* {{l|oj|-yan}}
+
+{{cln|oj|imperative verb suffixes}}
+
+==Old English==
+
+===Pronunciation===
+* {{ang-IPA|-an}}
+
+===Etymology 1===
+{{etymon|ang|id=infinitival|:inh|gem-pro:*-aną|gem-pro:*-janą<id:causative>}}
+From {{inh|ang|gem-pro|*-aną}} and {{inh|ang|gem-pro|*-janą|id=causative}}.
+
+====Suffix====
+{{ang-head|verbf|inflsuf=1}}
+
+# {{ng|marks the infinitive of most strong, class I weak, and preterite-present verbs (exceptions are verbs like {{m|ang|flēon|t=to flee}})}}
+#: {{uxi|ang|[[sing'''an''']]|t=to sing}}
+#: {{uxi|ang|[[nim'''an''']]|t=to take}}
+
+====Suffix====
+{{ang-head|verb}}
+
+# {{ng|forms transitive, often causative, class I {{lg|weak verb}}s from nouns and adjectives, with {{lg|i-mutation}}}}
+#: {{afex|ang|fōda<t:food>|fēdan<t:to feed>}}
+#: {{afex|ang|dōm<t:judgment>|dēman<t:to judge, to decide>}}
+#: {{afex|ang|fūl<t:dirty, foul>|fȳlan<t:to befoul, to defile, to pollute>}}
+#: {{afex|ang|full<t:full>|fyllan<t:to fill>}}
+#: {{afex|ang|frōfor<t:consolation, joy>|frēfran<t:to console, to cheer>}}
+
+=====Conjugation=====
+{{ang-conj|-an<w1/ge:0>}}
+{{ang-conj-anglian|-an<w1/ge:0>}}
+
+====Descendants====
+* {{desctree|enm|-en|id=infinitival}}
+
+===Etymology 2===
+{{etymon|ang|id=ablative adverbial}}
+From {{inh|ang|gmw-pro|*-anā}}, from {{inh|ang|gem-pro|*-anē}}.
+
+====Alternative forms====
+* {{alt|ang|-ane}}
+
+====Suffix====
+{{ang-adv}}
+
+# {{ng|forms adverbs with ablative direction}}
+#: {{afex|ang|ēast<t:east>|ēastan<t:from the east>}}
+#: {{afex|ang|west<t:west>|westan<t:from the west>}}
+
+===Etymology 3===
+{{etymon|ang|id=n-stem}}
+{{inh+|ang|gmw-pro|*-an|id=n-stem}}, from a conflation of several {{inh|ang|gem-pro|-}} ''n-''stem suffixes: {{m|gem-pro|*-anų|pos=accusative singular}}, {{m|gem-pro|*-aniz|pos=genitive singular, nominative/vocative plural}} and {{m|gem-pro|*-anunz|pos=accusative plural}}.
+
+Supplanted {{m+|gmw-pro|*-ōn}} during the prehistory of Old English except for in relic forms such as {{m|ang|ēastron}} and {{m|ang|foldu}}.
+
+====Suffix====
+{{ang-head|nounf|inflsuf=1}}
+
+# {{ng|marks the accusative, genitive, and dative singular and nominative and accusative plural of ''n''-stem nouns}}
+#: {{afex|ang|bera<t:bear>|beran<t:bear, bear's, bears>}}
+
+=====Declension=====
+{{ang-decl-noun-n-m|-}}
+
+=====Descendants=====
+* {{desctree|enm|-en|id=noun plural}}
+
+===Etymology 4===
+
+====Suffix====
+{{ang-head|verbf|inflsuf=1}}
+
+# {{alt form|ang|-on|pos=strong plural past indicative suffix}}
+
+===Etymology 5===
+
+====Suffix====
+{{ang-head|adjf|inflsuf=1}}
+
+# {{ng|marks the following inflections of weak adjectives:}}
+## masculine and feminine accusative, genitive, dative, and instrumental singular
+## neuter genitive, dative, and instrumental singular
+## masculine, feminine, and neuter nominative and accusative plural
+
+===Etymology 6===
+{{etymid|ang|-um}}
+
+====Suffix====
+{{ang-head|nounf|addlpos=adjf|inflsuf=1}}
+
+# {{lb|ang|Late Old English}} {{alt form|ang|-um}}
+
+=====Usage notes=====
+* This form appears in late texts either due to reduction of the original {{m|ang|-um}} ending, influence from the ''n''-stem oblique singular and nominative/accusative plural {{m|ang|-an|id=n-stem}}, or most likely, a combination of both.
+
+==Old Galician-Portuguese==
+
+===Etymology===
+{{ety|roa-opt|:inh|la:-ant|text=+|tree=1}}
+
+===Suffix===
+{{head|roa-opt|suffix|1st conj.}}
+
+# {{n-g|a suffix indicating the [[third-person plural]] [[indicative]] [[present]] of a verb in {{m|roa-opt|-ar}}}}
+#: {{suffixusex|roa-opt|amar|gloss1=to love|aman|gloss2=[They] love}}
+#: {{suffixusex|roa-opt|cantar|gloss1=to sing|cantan|gloss2=[They] sing}}
+
+====Descendants====
+* {{desc|gl|-an}}
+* {{desc|pt|-am}}
+
+==Old Norse==
+
+===Etymology 1===
+Presumably from {{inh|non|gem-pro|*-ōniz}}.
+
+====Suffix====
+{{head|non|suffix}}
+
+# {{lb|non|deverbative suffix}} {{n-g|used to derive nouns from class 2 weak verbs}}
+#: {{suffixusex|non|friða|t1=to pacify|friðan|t2=pacifying}}
+#: {{suffixusex|non|sanna|t1=to assert, prove|sannan|t2=assertion, confirmation}}
+#: {{suffixusex|non|synja|t1=to deny|synjan|t2=denial}}
+
+=====Derived terms=====
+{{suffixsee|non}}
+{{suffixsee|non|-un}}
+
+===Etymology 2===
+{{inh+|non|gmq-pro|-ᚨᚾᚨ}}, from {{inh|non|gem-pro|*-anē}}.
+
+====Suffix====
+{{head|non|suffix}}
+
+# {{n-g|forms adverbs with ablative direction}}
+
+=====Derived terms=====
+{{suffixsee|non|-an|id=ablative adverb}}
+
+===Etymology 3===
+{{rfe|non}}
+
+====Suffix====
+{{head|non|suffix|cat2=inflectional suffixes}}
+
+# {{n-g|strong masculine accusative singular ending of adjectives}}
+
+==Old Saxon==
+
+===Etymology===
+From {{inh|osx|gem-pro|*-aną}}.
+
+===Suffix===
+{{head|osx|suffix}}
+
+# {{lb|osx|verbal suffix}} {{n-g|used to form the infinitive of strong verbs (exceptions are a few verbs ending in {{m|osx|-ian}} like {{m|osx|biddian}} or {{m|osx|liggian}})}}
+#: {{m|osx|drinkan|drink'''an'''|t=to drink}}
+#: {{m|osx|hwerƀan|hwerƀ'''an'''|t=to travel}}
+
+{{cln|osx|strong verbs}}
+
+==Oromo==
+
+===Etymology===
+Cognate with {{cog|gax|-ani}}.
+
+===Suffix===
+{{head|om|suffix}}
+
+# {{lb|om|obsolete|dialectal}} {{ngd|plural suffix.}}
+
+====Derived terms====
+{{top4}}
+* {{l|om|aannan|t=milk}}
+* {{l|om|afaan|t=mouth}}
+* {{l|om|bishaan|t=water}}
+* {{l|om|fincaan|t=urine}}
+* {{l|om|foon|t=meat}}
+* {{l|om|isaan|t=they}}
+* {{l|om|isin|t=you (pl.)}}
+* {{l|om|-wwan|pos=plural suffix}}
+{{bottom}}
+
+==Palula==
+
+===Etymology===
+{{etymon|phl|id=suffix|pos=suffix|:inh|sa:-अन्ति|tree=1|text=++}}
+
+===Pronunciation===
+* {{IPA|phl|/-an/}}
+
+===Suffix===
+{{phl-head|suffix}}
+
+# {{ngd|third person plural suffix}}
+
+====Alternative forms====
+* {{alter|phl|-íin||with e-ending verb stems}}
+* {{alter|phl|-óon||with a-ending verb stems}}
+* {{alter|phl|-en||Biori}}
+* {{alter|phl|-éen||with e-ending verb stems|Biori}}
+* {{alter|phl|-áan||with a-ending verb stems|Biori}}
+
+===References===
+* {{R:phl:Liljegren:Vocab}}
+
+==Polish==
+
+===Pronunciation===
+{{pl-pr}}
+
+===Etymology 1===
+{{ety|pl|:bf|-any|:bor|la:-ānus|tree=1|text=1}}
+
+====Suffix====
+{{head|pl|suffix|g=m}}
+
+# {{lb|pl|chemistry}} [[-ate]], {{ng|used to form names of derivates of [[oxyacid]]s whose name ends with}} {{l|pl|-owy}} {{gl|''[[-ic]]''}}
+#: {{suffixusex|pl|chlor|chloran|t1=chlorine|t2=chlorate}}
+# {{ng|forms people}}
+#: {{suffixusex|pl|młody|młodzian}}
+
+=====Declension=====
+Inanimate declension:
+{{pl-ndecl|<m.inan>}}
+
+Animate declension:
+{{pl-ndecl|<m.pr>}}
+
+=====Derived terms=====
+{{suffixsee|pl}}
+
+===Etymology 2===
+{{ety|pl|nl=1}}
+
+====Suffix====
+{{pl-head|noun form|-anin}}
+
+===Further reading===
+* {{R:pl:PWN}}
+
+==Romanian==
+
+===Pronunciation===
+* {{IPA|ro|/an/}}
+
+===Etymology 1===
+{{ety|ro|:lbor|la:-anus|text=+|tree=1|doublet=-ân}}
+
+====Suffix====
+{{ro-adj|suff=1|cat2=noun-forming suffixes}}
+
+# {{n-g|Forms adjectives and nouns describing things and characteristics of a city, region, or country;}} {{l|en|-an}}
+#: {{suffixusex|ro|Australia|t1=Australia|australian|t2=Australian}}
+#: {{suffixusex|ro|America|t1=America|american|t2=American}}
+
+=====Usage notes=====
+For the countries that end in ''-ia'', the plural form of the suffix is ''-ieni'' when masculine and ''-iene'' when feminine/neuter.
+
+===Etymology 2===
+{{rfe|ro}}
+
+====Suffix====
+{{ro-adj|suff=1|cat2=noun-forming suffixes}}
+
+# {{n-g|Added to nouns and adjectives as an [[augmentative]] suffix.}}
+#: {{suffixusex|ro|gras|t1=fat|grăsan|t2=fatso}}
+# {{n-g|Forms names of male animals.}}
+#: {{suffixusex|ro|gâscă|t1=goose|gâscan|t2=[[gander]]}}
+
+=====Declension=====
+{{ro-decl-adj}}
+
+=====Derived terms=====
+{{suffixsee|ro}}
+
+==Scottish Gaelic==
+
+===Etymology 1===
+{{dercat|gd|pgl|cel-pro|inh=1}}
+From {{inh|gd|mga}}, from {{inh|gd|sga|-án}}.
+
+====Pronunciation====
+* {{IPA|gd|/-an/}}
+* Note the difference with Etymology 2
+
+====Suffix====
+{{head|gd|suffix|g=m}}
+
+# {{n-g|A masculine suffix used to form [[noun]]s meaning a smaller form of something, often used for male [[given name]]s.}}
+#: {{suffixusex|gd|crùb|t1=dug|crùban|t2=crouching}}
+
+=====Derived terms=====
+{{suffixsee|gd}}
+
+===Etymology 2===
+Originally the {{der|gd|sga|-}} accusative and vocative plural ending of ''n''-stem nouns. For example {{noncog|sga|imbliu}}, vocative/accusative plural {{m|sga|imblenna}}. Cognate with {{cog|ga|-anna}}, {{cog|gv|-yn}}.
+
+====Pronunciation====
+* {{IPA|gd|/ən/}}
+* Note the difference with Etymology 1
+
+====Suffix====
+{{head|gd|suffix|cat2=inflectional suffixes}}
+
+# {{non-gloss|Used to form the [[regular]] [[nominative]] [[plural]]s of nouns.}}
+#: {{suffixusex|gd|clach|t1=stone|clachan|t2=stone'''s'''}}
+
+===References===
+* {{R:gd:Mark:2003|page=641}}
+
+==Serbo-Croatian==
+
+===Etymology 1===
+{{rfe|sh}}
+
+====Suffix====
+{{sh-suffix}}
+
+# {{n-g|Suffix appended to words to create a masculine noun, usually denoting a (often negative) feature or endearment.}}
+
+===Etymology 2===
+{{inh+|sh|sla-pro|*-ьnъ}}.
+
+====Suffix====
+{{sh-suffix}}
+
+# {{n-g|Suffix appended to words to create an adjective.}}
+#: {{suffixusex|sh|jaditi|alt1=jad(iti)|jadan|t2=miserable}}
+
+=====Derived terms=====
+{{suffixsee|sh}}
+
+===See also===
+{{col2|sh
+|-ašan
+|-ešan
+}}
+
+==Slovak==
+
+===Etymology===
+{{ety|sk|:inh|sla-pro:*-ěninъ|text=+|tree=1}}
+
+===Pronunciation===
+* {{sk-IPA}}
+
+===Suffix===
+{{head|sk|suffix|g=m-pr}}
+
+# {{n-g|suffix used to form masculine demonyms from the names of places (cities, countries, regions)}}
+#: {{suffixusex|sk|Prievidza|Prievidžan|t2=Prievidza inhabitant}}
+#: {{suffixusex|sk|Liptovský Mikuláš|Liptovskomikulášan|t2=Liptovský Mikuláš inhabitant}}
+#: {{suffixusex|sk|Paríž|Parížan|t1=Paris|t2=Parisian}}
+#: {{suffixusex|sk|Rím|Riman|t1=Rome|t2=Roman}}
+#: {{suffixusex|sk|sever|severan|t1=North|t2=Northerner}}
+#: {{suffixusex|sk|ostrov|ostrovan|t1=island|t2=islander}}
+# {{n-g|suffix used to form agent nouns from verbs, typically denoting a person characterized by excessive or negative behavior}}
+#: {{suffixusex|sk|ožrať|alt1=ožrať sa|ožran|t1=to get drunk|t2=drunkard}}
+#: {{suffixusex|sk|piť|alt1=pije|pijan|t1=he drinks|t2=drunkard; heavy drinker}}
+
+====Usage notes====
+* In Slovak, the formation of masculine demonyms (names of inhabitants) is closely tied to the corresponding adjective ending in {{m|sk|-ský}} or {{m|sk|-cký}}. The choice between ''-an'', {{m|sk|-čan}}, and {{m|sk|-šťan}} follows three primary patterns:
+*# Stems with {{m|sk|-ský}} (where ''-s-'' is not part of the stem):
+*#: The suffix {{m|sk|-ský}} is removed and replaced by either ''-an'' or {{m|sk|-čan}}. The choice depends usually on the final consonant of the stem, although these are not exact rules:
+*#:# If the stem ends in a sibilant (''s'', ''z'', ''š'', ''ž'', ''c'', ''dz'', ''č'', ''dž''), ''-an'' is usually preferred (e.g., {{m|sk|Praha}} → {{m|sk|pražský}} → {{m|sk|Pražan}}).
+*#:# If the stem ends in any other consonant, {{m|sk|-čan}} is the standard choice (e.g., {{m|sk|Bratislava}} → {{m|sk|bratislavský}} → {{m|sk|Bratislavčan}}).
+*# Stems with {{m|sk|-ský}} (where ''-s-'' is merged with the stem):
+*#: If the adjective's ''-sk-'' cluster is the result of assimilation or reduction (e.g., {{m|sk|novoveský}} from {{m|sk|Nová Ves}} or {{m|sk|mestský}} from {{m|sk|mesto}}), the suffix {{m|sk|-šťan}} is applied.
+*#: Examples: {{m|sk|Nová Ves}} → {{m|sk|novoveský}} → {{m|sk|Novovešťan}}; {{m|sk|mesto}} → {{m|sk|mestský}} (pron. as “meský”) → {{m|sk|mešťan}}.
+*# Stems with {{m|sk|-cký}}:
+*#: The adjectival ending {{m|sk|-cký}} is removed and replaced by the suffix {{m|sk|-čan}}.
+*#: Examples: {{m|sk|Maroko}} → {{m|sk|marocký}} → {{m|sk|Maročan}}; {{m|sk|Belgicko}} → {{m|sk|belgický}} → {{m|sk|Belgičan}}.
+* The suffix ''-an'' causes the preceding consonant to soften, e.g. {{m|sk|Čína}} → {{m|sk|čínsky}} → {{m|sk|Číňan}} or {{m|sk|Čile}} → {{m|sk|čilský}} → {{m|sk|Čiľan}}, whereas {{m|sk|-čan}} always preserves the original hardness of the stem.
+* While these rules cover the vast majority of cases, exceptions exist due to historical development (e.g. {{m|sk|Turiec}} → {{m|sk|Turčan}}, {{m|sk|Orava}} → {{m|sk|Oravan}}).
+* The feminine equivalent is formed using the suffix {{m|sk|-anka}} (''-an'' + {{m|sk|-ka}}; e.g., {{m|sk|Belgičan}} → {{m|sk|Belgičanka}}).
+
+====Declension====
+{{sk-ndecl|m-pr|pl=ia}}
+
+====Derived terms====
+{{suffixsee|sk}}
+
+==Somali==
+
+===Etymology===
+Compare {{cog|rel|-an}}.
+
+===Suffix===
+{{head|so|suffix|head=-án}}
+
+# {{n-g|Forms adjectives from verbs and nouns}}.
+
+====Derived terms====
+{{suffixsee|so}}
+
+===References===
+* {{R:so:Saeed1999|page=147}}
+
+==Spanish==
+
+===Etymology 1===
+From {{inh|es|la|-ant}}, the third-person plural present active indicative ending of first conjugation verbs. Cognate with {{cog|ast|-}} and {{cog|ca|-en}}, {{cog|fr|-ent}}, {{cog|it|-ano}}, {{cog|pt|-am}}, {{cog|ro|-ă}}.
+
+====Suffix====
+{{head|es|suffix form}}
+
+# {{es-verb form of|-ar}}
+
+===Etymology 2===
+From {{inh|es|la|-eant}}, {{inh|es|la|-ant}}, and {{inh|es|la|-iant}}, the third-person plural present active subjunctive endings of second, third, and fourth conjugation verbs, respectively.
+
+====Suffix====
+{{head|es|suffix form}}
+
+# {{es-verb form of|-er}}
+# {{es-verb form of|-ir}}
+
+=====See also=====
+* {{l|es|-en}}
+
+==Swedish==
+
+===Etymology 1===
+From {{inh|sv|non|-an}}.
+
+====Suffix====
+{{head|sv|suffix}}
+
+# {{senseid|sv|verbal noun}} {{n-g|making a noun from a verb, similar to {{m|sv|-ing}} and {{m|sv|-ning}}, having ''-ningar'' as the plural.}}
+#: {{suffixusex|sv|predika|t1=to preach|predikan|t2=a sermon}}
+
+===Etymology 2===
+Ultimately from {{der|sv|la|-anus}}.
+
+====Suffix====
+{{head|sv|suffix}}
+
+# {{senseid|sv|-an}}{{l|en|-an}}; {{n-g|making a noun, describing a person by belief or nationality}}
+#: {{suffixusex|sv|Tibet|tibetan}}
+#: {{suffixusex|sv|Luther|lutheran}}
+#: {{m|sv|vegetarian}}
+
+===Derived terms===
+{{suffixsee|sv|id=verbal noun}}
+{{suffixsee|sv}}
+
+===Anagrams===
+* {{anagrams|sv|a=an|-na|na}}
+
+==Tagalog==
+
+===Alternative forms===
+* {{alt|tl|-han}}
+* {{alt|tl|-nan}}
+
+===Etymology===
+{{etymon|tl|id=suffix|:inh|phi-pro:*-an<id:suffix>|text=++|tree=1}}
+
+===Pronunciation===
+{{tl-pr}}
+
+===Suffix===
+{{tl-verb|b=+,an}}
+
+# {{n-g|object trigger}}: to do something to a person or a thing
+#: {{uxi|tl|Buks'''an''' mo ang pinto.|(You) open the door}} {{q|'''door''' is focused).}}
+# {{n-g|object trigger}}: to cause something to become; to make
+#: {{uxi|tl|Binagal'''an''' ni Sue ang kotse.|Sue slowed down the car.}} {{q|'''The car''' is focused.}}
+# {{n-g|directional trigger}}: to do something in the (physical or psychological) direction of
+#: {{uxi|tl|Tinitingn'''an''' ko ang manwal.|I'm looking at the manual.}} {{q|'''The manual''' is focused).}}
+# {{n-g|benefactive trigger}}: to do something for
+#: {{uxi|tl|Titir'''han''' ko si Roy ng keyk.|I'll leave some cake for Roy.}} {{q|'''Roy''' is focused).}}
+# {{n-g|object trigger}}: {{q|with root word reduplication}} to do something occasionally, at random, a little, a bit, now and then or here and there
+#: {{uxi|tl|Winawalis-'''walisan''' ko ang sahig.|I'm sweeping the floor a bit.}} {{q|'''The floor''' is focused).}}
+# {{n-g|directional trigger}}: {{q|with root word reduplication}} to do something in the (physical or psychological) direction of, occasionally, at random, a little, a bit, now and then or here and there
+#: {{uxi|tl|Tinutulung-'''tulungan''' ni Jessy si Patty.|Jessy helped Patty a bit.}} {{q|'''Patty''' is focused).}}
+# {{n-g|object trigger}}: to perform the action of the verb on something
+#: {{uxi|tl|Huwag mong sulat'''an''' ang dokumento.| Don't write anything on the document.}}
+
+===Suffix===
+{{tl-noun|b=+,an}}
+
+# {{n-g|Forms locative nouns expressing where a large quantity of the thing meant by the root is put, planted, or can be found}}
+#: {{suffixusex|tl|aklat|t1=book|aklatan|t2=library}}
+#: {{suffixusex|tl|basura|t1=trash|basurahan|t2=trash can}}
+# {{n-g|Forms locative nouns where the action expressed by the root is performed}}
+#: {{suffixusex|tl|kain|t1=eat|kainan|t2=place where people eat e.g. restaurant, café,...}}
+# {{n-g|Forms nouns expressing period in which the action expressed by the root is collectively performed}}
+#: {{suffixusex|tl|ani|t1=harvest|anihan|t2=harvest time}}
+#: {{suffixusex|tl|pasok|t1=entry, class, work|pasukan|t2=school time, school year}}
+# {{n-g|Forms nouns indicating a tool or an object that is used to perform what is meant by the root}}
+#: {{suffixusex|tl|oras|t1=time|orasan|t2=clock, watch}}
+#: {{suffixusex|tl|timbang|t1=weight|timbangan|t2=weighing scale}}
+# {{n-g|Forms nouns signifying reciprocal or joint performance of the action expressed by the root}}
+#: {{suffixusex|tl|sayaw|t1=dance|sayawan|t2=dancing together}}
+#: {{suffixusex|tl|kanta|t1=sing|kantahan|t2=singing together}}
+# {{n-g|Used to create a diminutive, pretensive, or imitative form of something}} {{qualifier|used with reduplication of root word}}
+#: {{suffixusex|tl|bahay|t1=house|bahay-bahayan|t2=toy house}}
+#: {{suffixusex|tl|Diyos|t1=God|diyos-diyosan|t2=false god}}
+#: {{suffixusex|tl|baril|t1=gun|baril-barilan|t2=toy gun}}
+
+===Suffix===
+{{tl-adv|b=+,an}}
+
+# {{lb|tl|appended to numbers}} {{n-g|Used to indicate groups.}}
+#: {{suffixusex|tl|tatlo|t1=three|tatluhan|t2=in threes, three at a time}}
+#: {{suffixusex|tl|dalawampu|t1=twenty|dalawampuan|t2=in groups of twenty, twenty at a time}}
+
+====Usage notes====
+* Normally, {{IPAchar|/h/}} is inserted before ''-an'' when a root word ending with a vowel is not followed by a glottal stop. In some cases, phoneme change can occur and {{IPAchar|/h/}} becomes {{IPAchar|/n/}}.
+*: {{suffixusex|tl|ganti|gantihan<alt:ganti'''h'''an>}}
+*: {{suffixusex|tl|talo|talunan<alt:talu'''n'''an>}}
+* Sometimes, the final vowel of the root word disappears when the suffix is added.
+*: {{suffixusex|tl|sunod|sundan}}
+*: {{suffixusex|tl|takip|takpan}}
+* Due to [[allophony]], {{IPAchar|/d/}} turns into {{IPAchar|/r/}} when inserted before ''-an''.
+*: {{suffixusex|tl|buklod|bukluran<alt:buklu'''r'''an>}}
+*: {{suffixusex|tl|bakod|bakuran<alt:baku'''r'''an>}}
+*: {{suffixusex|tl|bayad|bayaran<alt:baya'''r'''an>}}
+
+====Derived terms====
+{{suffixsee|tl}}
+
+====Related terms====
+* {{l|tl|ka- -an}}
+
+===Anagrams===
+* {{anagrams|tl|a=an|na|na-}}
+
+==Turkish==
+
+===Etymology===
+{{ety|tr|:inh|ota:ـان<tr:-ân><ety:inh<trk-oat:ـان<tr:-an><ety:inh<trk-pro:*-gan>>>>|text=++|tree=1}}
+
+===Pronunciation===
+* {{IPA|tr|/ˈɑn/}}
+{{tr-suffix-forms|a=an|e=en|v=y}}
+
+===Suffix===
+{{tr-suffix|adjective}}
+
+# {{n-g|Creates participles and relative clauses where}}
+## {{n-g|the relativized element is the grammatical subject  of the clause}}
+##: {{uxi|tr|şarkı söyleyen çocuk|the child who is singing}}
+##: {{uxi|tr|burada satılan bir ürün|a product which is sold here}}
+## {{n-g|the relativized element is the possessor of the grammatical subject  of the clause}}
+##: {{uxi|tr|bacağı ağrıyan hasta|a patient whose leg hurts}}
+##: {{uxi|tr|şapkası ters duran adam|a man whose hat is backwards}}
+## {{n-g|the relativized element is the possessor of some other element of the clause, and the subject is categorial and indefinite}}
+##: {{uxi|tr|koyunlarını kurt kapan köylü|a villager whose sheep were caught by wolves}}
+##: {{uxi|tr|kafasında şapka olan çocuk|a child who has a hat on their head}}
+# {{n-g|Creates nouns with the meaning of "the one who ...", "those who ...", "those which ..." etc. when one of the aforementioned conditions apply}}
+#: {{uxi|tr|savaşı kaybedenler|those who lost the war}}
+#: {{uxi|tr|trenden inenler|those who are disembarking the train}}
+# {{n-g|Combines with the dative suffix and the postpositions [[kadar#Turkish|kadar]], [[dek#Turkish|dek]] or [[değin#Turkish|değin]] to mean [[until]]}}
+#: {{uxi|tr|ölene kadar|till I die/he dies}}
+#: {{uxi|tr|dönene dek|till I return/he returns}}
+
+====Usage notes====
+* For all other relative clauses, see [[-dık]] and [[-acak]]
+
+===References===
+* {{cite-book|isbn=9780415114943|title=Turkish: A Comprehensive Grammar|year=2005}}
+
+==Volapük==
+
+===Suffix===
+{{head|vo|suffix}}
+
+# {{non-gloss|Used to indicate someone who is or does something}}
+
+====Derived terms====
+{{suffixsee|vo}}
+
+==Welsh==
+
+===Pronunciation===
+* {{IPA|cy|/an/}}
+
+===Etymology 1===
+From {{inh|cy|cel-pro|*-agnos}}.
+
+====Suffix====
+{{cy-noun|mf|au<qq:in terms for objects>,-ion<qq:in terms for male people>,~od<qq:in terms for female people and animals>}}
+
+# {{lb|cy|obsolete}} {{ng|forms diminutive nouns}}; [[-let]]
+#: {{afex|cy|bwyell<t:axe>|bwyellan<t:small axe, hatchet>}}
+#: {{afex|cy|gwraig<t:woman, wife>|gwreigan<t:little woman, little wife>}}
+#: {{afex|cy|barf<t:beard>|barfan<t:little beard, goatee, whiskers>}}
+# {{ng|forms nouns from adjectives and nouns that have the characteristics of the root word}}
+#: {{afex|cy|mud<t:mute>|mudan<t:mute person>}}
+#: {{afex|cy|llai<t:grey>|lleian<t:nun>}}
+#: {{afex|cy|crwm<t:crooked, curved>|cryman<t:sickle, pruning hook>}}
+#: {{afex|cy|teg<t:pretty, beautiful>|tegan<t:toy>}}
+#: {{afex|cy|sur<t:sour>|suran<t:sorrel>}}
+#: {{afex|cy|pair<t:cauldron>|peiran<t:cirque, cwm>}}
+#: {{afex|cy|cyngaf<t:burdock, burr>|cynghafan<t:cleavers, goosegrass>}}
+
+====Suffix====
+{{cy-proper noun|mfbysense|cat=diminutive suffixes}}
+
+# {{ng|forms diminutives of given names}}
+#: {{afex|cy|Gwen<g:f>|Gwennan}}
+#: {{afex|cy|Dai<t:Dave><g:m>|Deian}}
+#: {{afex|cy|Elisabeth<g:f>|Beth<arrow:1>|Bethan}}
+#: {{afex|cy|Elisabeth<g:f>|Betsi<arrow:1>|Betsan}}
+
+===Etymology 2===
+{{etymid|cy|chemistry}}
+{{bor+|cy|en|-ane}}.
+
+====Suffix====
+{{cy-noun|m|au}}
+
+{{lb|cy|functional group suffix}} [[-ane]]
+
+=====Derived terms=====
+{{suffixsee|cy|-an (chemistry)}}
+
+===Etymology 3===
+
+====Alternative forms====
+* {{alt|cy|-ian}}
+
+====Suffix====
+{{cy-verb|-af}}
+
+# {{ng|forms {{w|verbnoun|verbnouns}}}}
+
+===Etymology 4===
+
+====Suffix====
+{{cy-head|verbf|inflsuf=1}}
+
+# {{lb|cy|colloquial}} {{ng|marks the [[third person|third-person]] [[future]] [[plural]] of verbs}}
+
+===Derived terms===
+{{suffixsee|cy}}
+
+===Further reading===
+{{R:cy:GPC}}

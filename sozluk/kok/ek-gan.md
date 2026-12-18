@@ -5,7 +5,7 @@
 - **Anlam:** "geçmiş sıfat-fiil ve zaman eki -GAn"
 - **Ana Türkçe:** *-GAn
 - **Köken:** türkçe
-- **Kavramlar:** [ogrenilen-gecmis](../temel/ogrenilen-gecmis.yaml)
+- **Kavramlar:** [ogrenilen-gecmis](../temel/ogrenilen-gecmis.yaml), [sifat-fiil](../temel/sifat-fiil.yaml)
 - **Etimoloji:** Kıpçak, Karluk ve Sibirya dillerinde geçmiş zaman ve sıfat-fiil; ünlüden sonra gan, ğan, ötümsüzden sonra kan, qan.
 - **En eski tanık:** günümüz
 
