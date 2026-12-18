@@ -2,10 +2,10 @@
  "ad": "Bitig",
  "aciklama": "Ortak Türk dili: öz Türkçe kökler, tanıklı sözlük ve kaynaklar",
  "sayilar": {
-  "kavram": 259,
-  "kok": 716,
-  "tanik": 7962,
-  "kaynak": 176,
+  "kavram": 261,
+  "kok": 718,
+  "tanik": 7979,
+  "kaynak": 177,
   "dil": 40
  },
  "sayfalar": [
@@ -97,6 +97,11 @@
   {
    "yol": "sozluk/ek/belirtme.md",
    "baslik": "belirtme hâli eki",
+   "tur": "dizin"
+  },
+  {
+   "yol": "sozluk/ek/bildirme.md",
+   "baslik": "bildirme eki",
    "tur": "dizin"
   },
   {
@@ -212,6 +217,11 @@
   {
    "yol": "sozluk/ek/sart.md",
    "baslik": "şart eki",
+   "tur": "dizin"
+  },
+  {
+   "yol": "sozluk/ek/sifat-fiil.md",
+   "baslik": "sıfat-fiil eki",
    "tur": "dizin"
   },
   {
@@ -820,6 +830,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/ek-an.md",
+   "baslik": "ek-an",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/ek-ar-chv.md",
    "baslik": "ek-ar-chv",
    "tur": "kok"
@@ -882,6 +897,11 @@
   {
    "yol": "sozluk/kok/ek-dı.md",
    "baslik": "ek-dı",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/ek-dır.md",
+   "baslik": "ek-dır",
    "tur": "kok"
   },
   {
@@ -4996,6 +5016,19 @@
   },
   {
    "t": "kavram",
+   "ad": "bildirme eki",
+   "alt": "copula / assertive suffix (-DIr)",
+   "yol": "sozluk/ek/bildirme.md",
+   "ozet": "Ortak dil: dır · Ana Türkçe tahmini: dır · En çok kişinin anladığı: dır",
+   "anahtar": [
+    "dir",
+    "dur",
+    "dır",
+    "lır"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "bulunma hâli eki",
    "alt": "locative suffix",
    "yol": "sozluk/ek/bulunma.md",
@@ -5327,6 +5360,20 @@
     "san",
     "tar",
     "za"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "sıfat-fiil eki",
+   "alt": "participle suffix (-GAn / -(y)An)",
+   "yol": "sozluk/ek/sifat-fiil.md",
+   "ozet": "Ortak dil: ğan · Ana Türkçe tahmini: ğan · En çok kişinin anladığı: an",
+   "anahtar": [
+    "an",
+    "bıt",
+    "gan",
+    "nă",
+    "ğan"
    ]
   },
   {
@@ -12158,6 +12205,16 @@
   },
   {
    "t": "kok",
+   "ad": "ek-an",
+   "alt": "\"Oğuz sıfat-fiil eki -(y)An\"",
+   "yol": "sozluk/kok/ek-an.md",
+   "ozet": "3 tanık, en eski günümüz",
+   "anahtar": [
+    "an"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "ek-ar-chv",
    "alt": "Çuvaşçada \"1. çoğul istek eki -Ar\"",
    "yol": "sozluk/kok/ek-ar-chv.md",
@@ -12316,6 +12373,19 @@
     "nı",
     "rĕ",
     "tı"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "ek-dır",
+   "alt": "\"bildirme eki -DIr\"",
+   "yol": "sozluk/kok/ek-dır.md",
+   "ozet": "14 tanık, en eski günümüz",
+   "anahtar": [
+    "dir",
+    "dur",
+    "dır",
+    "lır"
    ]
   },
   {
@@ -21325,6 +21395,14 @@
    "alt": "wiktionary-cekim",
    "yol": "kaynaklar/KAYNAKLAR.md#wiktionary-cekim",
    "ozet": "Türk dillerindeki isim maddelerinin hâl ve iyelik çekim tabloları. Eklerin ikinci kaynağı olarak kullanılır.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Wiktionary — Türk dillerindeki ek ve sözcük maddeleri",
+   "alt": "wiktionary-madde",
+   "yol": "kaynaklar/KAYNAKLAR.md#wiktionary-madde",
+   "ozet": "Dil maddelerindeki ek sayfaları (ör. Azerbaycanca -dir, Kazakça -дыр): ekin biçimleri ve kökeni. Aracı kaynaktır; sayfa bir kaynak gösteriyorsa (ESTJa…) o kayna",
    "anahtar": []
   },
   {

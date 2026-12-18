@@ -4,11 +4,12 @@ anlam: Sahacada "geçmiş (sonuç) zaman eki -BIt"
 koken: türkçe
 kavramlar:
 - ogrenilen-gecmis
+- sifat-fiil
 etimoloji: Sahaca -BIt; kökeni bu çalışmada araştırılmadı.
 kaynak: apertium; universal-dependencies; tatoeba
 
 taniklar:
-  - {atif: 'apertium-sah.sah.lexc; UD_Yakut-YKTDT: bıt, bit, pit (Tense=Past); Tatoeba metinleri (13 örnek: kıraabıtın, tarbaabıt, kıaraabıt)', bicim: bıt, dil: sah, kaynak: apertium; universal-dependencies; tatoeba, not: 'Apertium: -{B}{I}t. Sonucu süren geçmiş.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, tatoeba], anlam: [apertium, universal-dependencies]}}
+  - {atif: 'apertium-sah.sah.lexc; UD_Yakut-YKTDT: bıt, bit, pit (Tense=Past); aynı derlemde sıfat-fiil: bıt, bit, pıt, pit (VerbForm=Part, 4); Tatoeba metinleri (13 örnek: kıraabıtın, tarbaabıt, kıaraabıt)', bicim: bıt, dil: sah, kaynak: apertium; universal-dependencies; tatoeba, not: 'Apertium: -{B}{I}t. Sonucu süren geçmiş.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, tatoeba], anlam: [apertium, universal-dependencies]}}
 
 yok:
   tur: yerine mış (ek-mış)

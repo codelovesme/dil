@@ -1,0 +1,52 @@
+kavram: sıfat-fiil eki
+ingilizce: participle suffix (-GAn / -(y)An)
+anlam: Fiilden, işi yapanı ya da olmuş işi niteleyen sıfat yapan ek (gelen, kelgen).
+dogrulandi: false
+kokler:
+- kok: ek-gan
+  koken: türkçe
+  ana_turkce: '*-GAn'
+  kaynak: apertium; universal-dependencies; tatoeba
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ek-gan.yaml).
+  bicimler:
+    bak: ğan
+    crh: ğan
+    krc: ğan
+    kaa: ğan
+    kaz: ğan
+    kjh: ğan
+    kir: gan
+    kum: ğan
+    nog: gan
+    alt: gan
+    tat: gan
+    uig: ğan
+    uzb: gan
+- kok: ek-an
+  koken: türkçe
+  kaynak: apertium; universal-dependencies; tatoeba; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ek-an.yaml).
+  bicimler:
+    tur: an
+    aze: an
+    gag: an
+- kok: ek-an-tuk
+  koken: türkçe
+  kaynak: apertium; tatoeba
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ek-an-tuk.yaml).
+  bicimler:
+    tuk: an
+- kok: ek-bıt
+  koken: türkçe
+  kaynak: apertium; universal-dependencies; tatoeba
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ek-bıt.yaml).
+  bicimler:
+    sah: bıt
+- kok: ek-nă
+  koken: türkçe
+  kaynak: apertium; tatoeba
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ek-nă.yaml).
+  bicimler:
+    chv: nă
+yok: []
+tarihi_yok: []

@@ -1,0 +1,27 @@
+kavram: bildirme eki
+ingilizce: copula / assertive suffix (-DIr)
+anlam: İsim cümlesinde bildirme (ek-fiil) eki -DIr; Kıpçak dillerinde ve Tuvacada olasılık bildirir.
+dogrulandi: false
+kokler:
+- kok: ek-dır
+  koken: türkçe
+  ana_turkce: '*turur'
+  kaynak: apertium; universal-dependencies; tatoeba; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ek-dır.yaml).
+  bicimler:
+    tur: dır
+    aze: dır
+    crh: dır
+    gag: dır
+    tuk: dır
+    uzb: dir
+    uig: dur
+    kaz: dır
+    kir: dır
+    tat: dır
+    bak: lır
+    kum: dır
+    tyv: dır
+    kjh: dır
+yok: []
+tarihi_yok: []

@@ -4,7 +4,7 @@
 
 - **Anlam:** Sahacada "geçmiş (sonuç) zaman eki -BIt"
 - **Köken:** türkçe
-- **Kavramlar:** [ogrenilen-gecmis](../temel/ogrenilen-gecmis.yaml)
+- **Kavramlar:** [ogrenilen-gecmis](../temel/ogrenilen-gecmis.yaml), [sifat-fiil](../temel/sifat-fiil.yaml)
 - **Etimoloji:** Sahaca -BIt; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

@@ -4,12 +4,13 @@
 
 Üç hedef aynı kökü seçiyorsa **UYUŞUYOR**, farklı kök seçiyorsa **AYRIŞIYOR**. Ayrışan kavramlar tartışmaya açıktır. Hücrelerde biçim ve *(kök)* yazılıdır.
 
-Toplam 259 kavram, 35 tanesi ayrışıyor.
+Toplam 261 kavram, 36 tanesi ayrışıyor.
 
 | Kavram | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Durum |
 |---|---|---|---|---|
 | ayrılma hâli eki | dan *(ek-dan)* | dan *(ek-dan)* | dan *(ek-dan)* | UYUŞUYOR |
 | belirtme hâli eki | nı *(ek-nı)* | nı *(ek-nı)* | nı *(ek-nı)* | UYUŞUYOR |
+| bildirme eki | dır *(ek-dır)* | dır *(ek-dır)* | dır *(ek-dır)* | UYUŞUYOR |
 | bulunma hâli eki | da *(ek-da)* | da *(ek-da)* | da *(ek-da)* | UYUŞUYOR |
 | çoğul eki | lar *(ek-lar)* | lar *(ek-lar)* | lar *(ek-lar)* | UYUŞUYOR |
 | emir eki (3. kişi) | sın *(ek-sın)* | sın *(ek-sın)* | sın *(ek-sın)* | UYUŞUYOR |
@@ -33,6 +34,7 @@ Toplam 259 kavram, 35 tanesi ayrışıyor.
 | olumsuzluk eki | ma *(ek-ma)* | ma *(ek-ma)* | ma *(ek-ma)* | UYUŞUYOR |
 | -lI eki (sahiplik sıfatı) | lı *(ek-lıg)* | lı *(ek-lıg)* | lı *(ek-lıg)* | UYUŞUYOR |
 | şart eki | sa *(ek-sa)* | sa *(ek-sa)* | sa *(ek-sa)* | UYUŞUYOR |
+| sıfat-fiil eki | ğan *(ek-gan)* | ğan *(ek-gan)* | an *(ek-an)* | AYRIŞIYOR |
 | şimdiki zaman eki | a *(ek-a-simdi)* | a *(ek-a-simdi)* | ıyor *(ek-yor)* | AYRIŞIYOR |
 | soru eki | mı *(ek-mı)* | mı *(ek-mı)* | mı *(ek-mı)* | UYUŞUYOR |
 | -lIk eki (soyut isim) | lık *(ek-lık)* | lık *(ek-lık)* | lık *(ek-lık)* | UYUŞUYOR |

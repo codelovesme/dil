@@ -444,6 +444,27 @@ kaynaklar:
       uşak, ana (Azerbaycanca) tabloları okundu.
     surum: canlı sayfa, 2026-11-12 ile 2026-11-14 arasında okundu; sayfa dosyası saklanmadı (parmak izi yok)
 
+  - kimlik: wiktionary-madde
+    ad: Wiktionary — Türk dillerindeki ek ve sözcük maddeleri
+    url: https://en.wiktionary.org
+    tur: sozluk
+    diller: [aze, gag, kaz, tur]
+    kullanim: [dilbilgisi, ana_turkce]
+    ne: >-
+      Dil maddelerindeki ek sayfaları (ör. Azerbaycanca -dir, Kazakça -дыр): ekin
+      biçimleri ve kökeni. Aracı kaynaktır; sayfa bir kaynak gösteriyorsa (ESTJa…) o
+      kaynak atıfa yazılır.
+    nasil: >-
+      Ham metin: en.wiktionary.org/w/index.php?title=<ek>&action=raw. Okunan sayfalar
+      kaynaklar/wiktionary/ek/ klasöründe saklanır.
+    erisim: acik
+    bicim: html
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-18: -dir, -дыр, -an sayfaları okundu ve saklandı.
+    surum: 2026-12-18 (kaynaklar/wiktionary/ek/, parmak izleri surumler.yaml)
+
   - kimlik: agiralioglu-akcan-2025
     ad: "Ağıralioğlu & Akçan 2025 — Türkçe kişi zamirlerinin bazı dil ve lehçelerdeki kişi zamirleriyle karşılaştırılması"
     url: https://dergipark.org.tr/en/download/article-file/4453399

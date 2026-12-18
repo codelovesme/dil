@@ -1,0 +1,22 @@
+==Kazakh==
+
+===Alternative forms===
+* {{alt|kk|-дір|-тір|-тыр}}
+
+===Etymology===
+From {{inh|kk|trk-pro|*-tur}}. Cognate to {{cog|ky|-дыр}}, {{cog|alt|-дыр}}, etc.
+
+===Suffix===
+{{head|kk|suffix form}}
+
+# {{non-gloss|Used to form [[causative]] verbs.}}
+#: {{syn|kk|-іт|-гіз|-із|-ір|-дір}}
+#: {{suffixusex|kk|сыну|alt1=сын-|t1=to break|сындыру|alt2=сын'''дыр'''-|t2=to make someone break}}
+
+====Usage notes====
+* All the causative suffixes are synonymous and carry the same meaning, but the usage is irregular and you can't know which one should be used. The only rule is that {{l|kk|-т}} is always used after a vowel. Sometimes some verbs may have a few synonymous causatives formed by different suffixes:
+*: {{l|kk|жазу|жаз-|t=to write}} + {{l|kk|-ғыз}} > {{l|kk|жазғызу|жазғыз-|t=to make someone write}}
+*: {{l|kk|жазу|жаз-|t=to write}} + {{l|kk|-дыр}} > {{l|kk|жаздыру|жаздыр-|t=to make someone write}}
+* And it is also possible to attach multiple suffixes, either forming a new meaning or just keeping the same one:
+*: {{l|kk|оқу|оқы-|t=to read}} + {{l|kk|-т}} {{l|kk|-қыз}} > {{l|kk|оқытқызу|оқытқыз-|t=to make someone read}}
+*: {{l|kk|өлу|өл-|t=to die}} + {{l|kk|-тір}} > {{l|kk|өлтіру|өлтір-|t=to kill}} + {{l|kk|-т}} > {{l|kk|өлтірту|өлтірт-|t=to make someone kill}}
