@@ -53,6 +53,7 @@ araclar/sozluk.py   sözlük: doğrulama, kapsam, sayfa üretimi
 araclar/puanla.py   puanlama ve ağaç üzerinde seçim
 araclar/ceviri_veri.py  Hedef 5: Tatoeba'dan ölçüm seti seçer (ceviri/olcu/)
 araclar/ceviri_olc.py   Hedef 5: chrF ölçümü; --kopya ile çevirisiz taban çizgisi
+araclar/cevir.py    Hedef 5: kurallı çeviri motoru (taban + ek çevirisi, Apertium twol ses kuralları); --olc (ceviri/MOTOR.md)
 araclar/terim.py    Hedef 5: terim sözlüğü (cikti/sozluk.json) ve cümleden terim listesi; --olc ile ölçüm (ceviri/TERIM.md)
 araclar/yazim.py    yazıları çalışma yazımına aktarır (Kiril, Latin, Uygur)
 araclar/capraz_dogrula.py  tanıkları Apertium, Tatoeba, UD ve ASJP ile çapraz doğrular (inceleme listesi: sozluk/CAPRAZ.md)

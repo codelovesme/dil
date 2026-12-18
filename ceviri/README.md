@@ -54,3 +54,18 @@ Bilinen sınırlar:
 - Eş sesliler ayrılmaz (Kazakça *men* hem "ben" hem "ile"); ikisi de listelenir.
 - Kapalı sınıf kelimeler (edat, bağlaç) sözlükte yok; *için* yanlışlıkla *iç-* fiiline
   eşlenebilir.
+
+## Kurallı motor (Aşama 4, ilk sürüm)
+
+`araclar/cevir.py`: kelime kelime çeviri. Sözlükteki kelimenin tabanı hedef dildeki
+karşılığıyla değiştirilir; ekleri hedef dilin ekleriyle değiştirilip hedef dilin ses
+kurallarıyla (ünlü uyumu, ek başı ünsüz benzeşmesi, kaynaştırma) yeniden kurulur. Ses
+kuralları Apertium twol dosyalarından alınmıştır; twol'u okunmamış diller tabloda
+`yaklasik` diye işaretlidir. Sözlükte olmayan kelime olduğu gibi kalır.
+
+```bash
+python3 araclar/cevir.py --kaynak tur --hedef kir "Kollarımız."     # koldorubuz
+```
+
+Ölçüm: [MOTOR.md](MOTOR.md). Çıktı çalışma yazımındadır; dilin kendi yazısına geri
+aktarım henüz yok. En büyük sınır sözlüğün küçüklüğüdür.

@@ -212,6 +212,7 @@ def site_json(ciktilar: dict[Path, str], kavramlar, agac, hedefler, b, maddeler)
              ("ORGU.md", "Örgü denetimi", "proje"), ("uygulama/CEVIRI.md", "Çeviri planı", "proje"),
              ("ceviri/README.md", "Çeviri ölçümü", "proje"), ("ceviri/KOPYA.md", "Çevirisiz örtüşme", "proje"),
              ("ceviri/TERIM.md", "Terim listesi ölçümü", "proje"),
+             ("ceviri/MOTOR.md", "Kurallı motor ölçümü", "proje"),
              ("sozluk/CAPRAZ.md", "Çapraz doğrulama: inceleme", "dizin")]
     sayfalar = []
     for yol, baslik, tur in sabit:
