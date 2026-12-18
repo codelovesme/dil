@@ -1,8 +1,11 @@
 # Hedef 5: Çeviri — plan
 
-> Durum (2026-12-08): Aşama 1 bitti. Aşama 2'de 33 ek girildi (bildirme ve sıfat-fiil
-> kaldı). Aşama 3 bitti: `cikti/sozluk.json` ve başvuru çıkarıcısı `araclar/terim.py`;
-> ölçüm [ceviri/TERIM.md](../ceviri/TERIM.md).
+> Durum (2026-12-18): Aşama 1 ve 3 bitti; Aşama 2'de 33 ek girildi (bildirme ve
+> sıfat-fiil kaldı). Claude API anahtarı yok (2026-12-18), bu yüzden Aşama 4'e
+> **kurallı motorla** başlandı (`araclar/cevir.py`, ölçüm
+> [ceviri/MOTOR.md](../ceviri/MOTOR.md)): 68 yönün 67'sinde kopyanın üstünde.
+> LLM için seçenekler: Euglena'daki yerel LocalAI modeli (sahibin makinesinde,
+> buradan erişilemiyor) ya da açık model NLLB-200 (`huggingface.co` erişimi gerekir).
 
 ## Amaç
 

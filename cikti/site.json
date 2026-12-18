@@ -55,6 +55,11 @@
    "tur": "proje"
   },
   {
+   "yol": "ceviri/MOTOR.md",
+   "baslik": "Kurallı motor ölçümü",
+   "tur": "proje"
+  },
+  {
    "yol": "sozluk/CAPRAZ.md",
    "baslik": "Çapraz doğrulama: inceleme",
    "tur": "dizin"
