@@ -2,23 +2,23 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iste.yaml`](iste.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "istemek"
+- **Anlam:** istemek; aramak; sormak
 - **Köken:** türkçe
-- **Kavramlar:** [sor](../temel/sor.yaml)
-- **Etimoloji:** iste- 'istemek, aramak'; Gagavuzcada 'sormak'.
-- **En eski tanık:** günümüz
+- **Kavramlar:** [sor](../temel/sor.yaml), [iste](../temel/iste.yaml)
+- **Etimoloji:** iste- 'istemek, aramak'; Gagavuzcada 'sormak'. Eski anlamı 'aramak, izlemek'; 'istemek' anlamı Oğuz ve Karluk dillerinde gelişmiştir (Clauson s. 243). iz 'iz' ile bağı (izde-) Clauson'a göre çekici ama kanıtlanmış değildir.
+- **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 1 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓1**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 5/7 · tanık 12 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓4 ◑3 ◐5**
 
-- ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
 - · Volga Bulgarcası, 10-14. yy
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
-- ✗ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy
-- ✗ Eski Anadolu Türkçesi, 13-15. yy
-- ✗ Çağatayca, 15-19. yy
+- ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (1 tanık)
+- ✓ Eski Anadolu Türkçesi, 13-15. yy (1 tanık)
+- ✓ Çağatayca, 15-19. yy (1 tanık)
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
@@ -26,16 +26,33 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
+## Zaman çizelgesi
+
+| Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
+|---|---|---|---|---|---|---|---|---|
+| 8.–14. yy | Eski Türkçe |  | **iste** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 243 (U I 6, 1; Hüen-ts. 1961); Wilkens 2021, madde istä- | ✓ doğrulandı |
+| 11. yy | Karahanlıca |  | **iste** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 243 (Kaş. I 272) | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **izde** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 243 (CCI, CCG) | ◐ tek kaynak |
+| 14.–16. yy | Eski Anadolu Türkçesi |  | **iste** |  | Osmanlı metinleri (Tarama Sözlüğü) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 243 (TTS I 391) | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **iste** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 243 (Vel. 59; San. 101r) | ◐ tek kaynak |
+
+🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
+
 ## Yaşayan diller ve ağızlar
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Oğuz kolu | Türkiye Türkçesi |  | **iste** |  | istemek | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [tdk-portal](../../kaynaklar/KAYNAKLAR.md#tdk-portal), [nisanyan](../../kaynaklar/KAYNAKLAR.md#nisanyan), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **iste** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Oğuz kolu | Gagavuzca |  | **iste** |  | istemek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
+| Oğuz kolu | Azerbaycan Türkçesi |  | **istä** | istə | istemek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) |  |
+| Kıpçak kolu | Kırım Tatarcası |  | **iste** |  | istemek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
+| Karluk kolu | Özbekçe |  | **ista** |  | istemek | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Karluk kolu | Uygurca |  | **istä** | ئىستە | istemek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ◑ kısmen (biçim) |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine sora (sora) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine sura (sora) |
 | | Güney Altayca | | — | | | | | kök yok: yerine sura (sora) |
 | | Başkurtça | | — | | | | | kök yok: yerine hora (sora) |
-| | Kırım Tatarcası | | — | | | | | kök yok: yerine sora (sora) |
 | | Karakalpakça | | — | | | | | kök yok: yerine sora (sora) |
 | | Kazakça | | — | | | | | kök yok: yerine sura (sora) |
 | | Hakasça | | — | | | | | kök yok: yerine sur (sora) |
@@ -44,11 +61,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | | Nogayca | | — | | | | | kök yok: yerine sora (sora) |
 | | Şorca | | — | | | | | kök yok: yerine sura (sora) |
 | | Tatarca | | — | | | | | kök yok: yerine sora (sora) |
-| | Türkiye Türkçesi | | — | | | | | kök yok: yerine sor (sora) |
 | | Türkmence | | — | | | | | kök yok: yerine sora (sora) |
-| | Uygurca | | — | | | | | kök yok: yerine sora (sora) |
-| | Özbekçe | | — | | | | | kök yok: yerine sora (sora) |
-| | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine dilä (tile) |
 | | Karaçay-Malkarca | | — | | | | | kök yok: yerine tile (tile) |
 | | Kumukça | | — | | | | | kök yok: yerine tile (tile) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine tele (tile) |
@@ -61,5 +74,12 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 ## Kaynakça
 
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 7 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 5 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
+- [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık

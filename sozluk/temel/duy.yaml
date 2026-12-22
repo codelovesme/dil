@@ -1,0 +1,72 @@
+kavram: duy- (hisset-)
+ingilizce: feel, sense
+anlam: Bir duyguyu ya da etkiyi hissetmek (kulakla işitmek için isit kavramına bakın).
+dogrulandi: false
+kokler:
+- kok: tuy
+  koken: türkçe
+  ana_turkce: '*tuy-'
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tuy.yaml).
+  tarihi:
+    otk: tuy
+    xqa: tuy
+    qwm: tuy
+    chg: tuy
+  bicimler:
+    tur: duy
+    gag: duy
+    aze: duy
+    tuk: duy
+    crh: duy
+    kir: tuy
+    bak: toy
+    tat: toy
+    uzb:
+      bicim: tuy
+      tercih: 0.5
+    uig: tuy
+    chv: tuy
+- kok: sez
+  koken: türkçe
+  ana_turkce: '*sez-'
+  kaynak: clauson; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sez.yaml).
+  tarihi:
+    qwm: sez
+    chg: sez
+  bicimler:
+    tur:
+      bicim: sez
+      tercih: 0.25
+    aze:
+      bicim: sez
+      tercih: 0.25
+    kum: sez
+    krc: sez
+    nog: sez
+    kaa: sez
+    kaz: sez
+    kir: sez
+    bak:
+      bicim: hiz
+      tercih: 0.5
+    tat:
+      bicim: siz
+      tercih: 0.5
+    uzb: sez
+    uig: säz
+    alt: ses
+    chv:
+      bicim: sis
+      tercih: 0.5
+- kok: bil
+  koken: türkçe
+  ana_turkce: '*bil-'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bil.yaml).
+  bicimler:
+    sah: bil
+    tyv: bilin
+yok: []
+tarihi_yok: []

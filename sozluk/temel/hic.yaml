@@ -1,0 +1,38 @@
+kavram: hiç
+ingilizce: not at all, none
+anlam: Olumsuz cümlede olumsuzluğu pekiştirir.
+dogrulandi: false
+kokler:
+- kok: hiç
+  koken: alıntı:fa
+  kaynak: tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hiç.yaml).
+  bicimler:
+    tur: hiç
+    gag: hiç
+    aze: heç
+    tuk: hiç
+    crh: iç
+    kum: geç
+    nog: eş
+    kaa: heş
+    kaz: eş
+    kir: eç
+    tat: hiç
+    bak: his
+    uzb: heç
+    uig: heç
+- kok: neñ
+  koken: türkçe
+  ana_turkce: '*nǟŋ'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/neñ.yaml).
+  tarihi:
+    otk: neñ
+  bicimler:
+    slr: nañ
+    chv:
+      bicim: nim
+      tercih: 0.5
+yok: []
+tarihi_yok: []

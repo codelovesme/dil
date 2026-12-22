@@ -4,13 +4,13 @@ anlam: '"yapmak" (Sahaca)'
 koken: türkçe
 kavramlar:
 - et
-etimoloji: Sahaca ve Dolganca oñor-; oñ 'doğru, düzgün' gövdesinden olabilir, bu çalışmada
-  araştırılmadı.
-kaynak: savelyev-turkic
+- yap
+etimoloji: 'Sahaca ve Dolganca oñor-; oñ ''doğru, düzgün'' gövdesinden olabilir, bu çalışmada araştırılmadı. '
+kaynak: savelyev-turkic; northeuralex
 
 taniklar:
   - {atif: 'aksenova1992, stachowski1993', bicim: oñor, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 2 kez', bicim: oñor, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba, yazi: оҥор-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
+  - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: anlamı "do"; tatoeba sah_sentences: 2 kez; NorthEuraLex ''make'': оҥор/оҥоһун', bicim: oñor, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; northeuralex, yazi: оҥор-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, northeuralex], anlam: [savelyev-turkic, apertium, northeuralex]}}
 
 yok:
   sty-baraba: yerine et (et)

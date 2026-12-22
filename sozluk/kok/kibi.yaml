@@ -1,0 +1,31 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kibi
+anlam: gibi
+koken: türkçe
+ana_turkce: '*kǟpi'
+kavramlar:
+- gibi
+etimoloji: 'kib ''kalıp, örnek'' + iyelik eki: ''onun kalıbında'' (Clauson s. 686). Aynı yerde Azerbaycanca
+  kimi ve Tatarca kebek de verilir.'
+kaynak: wiktionary-ana-turkce; clauson; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kibi, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', yazi: كِبٖی, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: kibi, kaynak: clauson, atif: Clauson s. 686, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: kibi, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', yazi: كِبٖی, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: gibi, kaynak: tdk-portal; nisanyan; clauson; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde gibi; Nişanyan Sözlük, madde gibi; Clauson s. 686; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 8954 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, clauson, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal, nisanyan, clauson]}}
+  - {dil: aze, bicim: kimi, kaynak: clauson; tatoeba, atif: 'Clauson s. 686; tatoeba aze_sentences: 107 kez', not: Apertium satırı başka bir kelimeyi (kimi 'bazıları') verir; alınmadı., denetim: {durum: dogrulandi, bicim: [clauson, tatoeba], anlam: [clauson]}}
+  - {dil: gag, bicim: gibi, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: kibi, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-crh.crh.lexc: anlamı "as, like"; tatoeba crh_sentences: 8 kez; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: kimin, kaynak: tatoeba; wiktionary-ana-turkce, atif: 'tatoeba tuk_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: kabi, kaynak: apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'apertium-uzb.uzb.lexc: anlamı "like, such as"; UD_Uzbek-UzUDT/UT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: käbi, yazi: كەبى, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: keüek, yazi: кеүек, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 3 kez; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: kebek, yazi: кебек, kaynak: clauson; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'Clauson s. 686; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 1028 kez; UD_Tatar-NMCTT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [clauson, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [clauson, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: yimik, yazi: йимик, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-kum.kum.lexc: sözlükte var; tatoeba kum_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: kibik, yazi: кибик, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: sözlükte var; tatoeba krc_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: kimik, yazi: кимик, kaynak: tatoeba; wiktionary-ana-turkce, atif: 'tatoeba nog_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: kebi, yazi: кеби, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

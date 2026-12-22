@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: buolbatax
+anlam: Sahacada "değil"
+koken: türkçe
+kavramlar:
+- degil
+etimoloji: 'buol- ''olmak'' (bol-) + olumsuzluk + sıfat-fiil: ''olmamış''.'
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: buolbatax, yazi: буолбатах, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''not'': буолбатах; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

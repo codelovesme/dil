@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: degül
+anlam: değil
+koken: türkçe
+kavramlar:
+- degil
+etimoloji: Kâşgarlı'ya göre Oğuzca tegül, Argu dilindeki dāġ ol 'değil o' sözünden alınmıştır (Kaş.
+  III 153). Clauson bunu halk etimolojisine benzetir ama doğru olabileceğini söyler; kelimeyi 'Batılı'
+  sayar (s. 480).
+kaynak: clauson; northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk (Oğuzca diye), bicim: tegül, kaynak: clauson, atif: Clauson s. 480 (Kaş. I 393; III 153), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: dewül, kaynak: clauson, atif: Clauson s. 480 (CCG), yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-16, metin: Osmanlı metinleri (Tarama Sözlüğü), bicim: degül, kaynak: clauson, atif: Clauson s. 480 (TTS I 188), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: değil, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''not'': -mi-/değil; TDK Güncel Türkçe Sözlük, madde değil; Nişanyan Sözlük, madde değil; apertium-tur.tur.lexc: anlamı "not"; tatoeba tur_sentences: 18381 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: aze, bicim: deyil, kaynak: clauson; tatoeba, atif: 'Clauson s. 480; tatoeba aze_sentences: 225 kez', denetim: {durum: dogrulandi, bicim: [clauson, tatoeba], anlam: [clauson]}}
+  - {dil: gag, bicim: diil, kaynak: apertium; tatoeba, atif: 'apertium-gag.gag.lexc: sözlükte var; tatoeba gag_sentences: 1 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: tuk, bicim: däl, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: sözlükte var; tatoeba tuk_sentences: 200 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: crh, bicim: degil, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 23 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: krc, bicim: tüyül, yazi: тюйюл, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: kum, bicim: tügül, yazi: тюгюл, kaynak: clauson; apertium; tatoeba, atif: 'Clauson s. 480; apertium-kum.kum.lexc: anlamı "нет"; tatoeba kum_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [clauson, apertium, tatoeba], anlam: [clauson, apertium]}}
+  - {dil: nog, bicim: tuvıl, yazi: тувыл, kaynak: clauson; apertium; tatoeba, atif: 'Clauson s. 480; apertium-nog.nog.lexc: sözlükte var; tatoeba nog_sentences: 9 kez', denetim: {durum: dogrulandi, bicim: [clauson, apertium, tatoeba], anlam: [clauson]}}
+  - {dil: kaz, bicim: tügil, yazi: түгіл, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var', not: Kazakçada 'değil yalnız' anlamında bağlaç; asıl kelime emes., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: tügel, yazi: түгел, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''not'': тугел; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 5 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+  - {dil: tat, bicim: tügel, yazi: түгел, kaynak: northeuralex; clauson; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''not'': түгел; Clauson s. 480; apertium-tat.tat.lexc: anlamı "not only, but also/even"; tatoeba tat_sentences: 2808 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, clauson, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, clauson, apertium]}}
+
+yok: {}
+tarihi_yok: {}

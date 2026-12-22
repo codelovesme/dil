@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: pek-gibi
+anlam: gibi
+koken: belirsiz
+kavramlar:
+- gibi
+etimoloji: Çuvaşça pek 'gibi'. Kökeni denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: chv, bicim: pek, yazi: пек, kaynak: apertium; tatoeba, atif: 'apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 9 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+
+yok: {}
+tarihi_yok: {}

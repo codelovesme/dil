@@ -1,0 +1,123 @@
+kavram: şu, o (işaret)
+ingilizce: that (demonstrative)
+anlam: Uzaktaki ya da az önce sözü edilen şeyi gösterir.
+dogrulandi: false
+kokler:
+- kok: ol
+  koken: türkçe
+  ana_turkce: '*ol'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ol.yaml).
+  tarihi:
+    otk: ol
+    xqa: ol
+    xbo: wal
+    eski-anadolu: ol
+    qwm: ol
+    chg: u
+  bicimler:
+    tur: o
+    gag: o
+    bgx: o
+    aze: o
+    kerkuk: o
+    tuk: ol
+    slr: u
+    tat: ul
+    bak: ul
+    crh: ol
+    kum: ol
+    krc: ol
+    kaz: ol
+    kaa: ol
+    nog: ol
+    kir: al
+    alt: ol
+    uzb: u
+    uig: u
+    chv:
+      bicim: văl
+      tercih: 0.5
+      miras: true
+    klj:
+      bicim: o
+      miras: true
+    sah:
+      bicim: ol
+      tercih: 0.5
+    dlg: ol
+    tyv: ol
+    kim: ol
+    kjh: ol
+    cjs: ol
+    atv: ol
+- kok: şol
+  koken: türkçe
+  ana_turkce: '*oš ol'
+  kaynak: clauson; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şol.yaml).
+  tarihi:
+    eski-anadolu: şol
+    chg: oşol
+  bicimler:
+    tur: şu
+    crh: şu
+    gag: şu
+    tuk: şol
+    kum:
+      bicim: şu
+      tercih: 0.5
+    kaz: sol
+    kaa: sol
+    nog: sol
+    kir: oşol
+    bak: şul
+    tat: şul
+    uzb: şu
+    uig:
+      bicim: şu
+      tercih: 0.5
+- kok: tigi
+  koken: türkçe
+  ana_turkce: '*te'
+  kaynak: wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tigi.yaml).
+  bicimler:
+    bak:
+      bicim: tege
+      tercih: 0.5
+    tat:
+      bicim: tege
+      tercih: 0.5
+    kir:
+      bicim: tigi
+      tercih: 0.5
+    alt:
+      bicim: tigi
+      tercih: 0.5
+    kim:
+      bicim: tee
+      tercih: 0.5
+    tyv:
+      bicim: döö
+      tercih: 0.5
+    sah:
+      bicim: iti
+      tercih: 0.5
+    dlg:
+      bicim: iti
+      tercih: 0.5
+- kok: şav
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şav.yaml).
+  bicimler:
+    chv: şav
+- kok: bili
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bili.yaml).
+  bicimler:
+    sah: bili
+yok: []
+tarihi_yok: []

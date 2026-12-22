@@ -1,0 +1,92 @@
+kavram: şimdi
+ingilizce: now
+anlam: Şu anda.
+dogrulandi: false
+kokler:
+- kok: amtı
+  koken: türkçe
+  ana_turkce: '*ämti'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/amtı.yaml).
+  tarihi:
+    otk: amtı
+    xqa: amdı
+    qwm: emdi
+    chg: emdi
+    eski-anadolu: şimdi
+  bicimler:
+    tur: şimdi
+    gag: şindi
+    crh: şimdi
+    aze: indi
+    tuk: indi
+    kdr: endi
+    uum: endi
+    krc: endi
+    kum: endi
+    nog: endi
+    kaa:
+      bicim: endi
+      tercih: 0.5
+    kaz:
+      bicim: endi
+      tercih: 0.5
+    kir:
+      bicim: emi
+      tercih: 0.5
+    bak:
+      bicim: inde
+      tercih: 0.25
+    tat:
+      bicim: inde
+      tercih: 0.25
+    uzb:
+      bicim: endi
+      tercih: 0.5
+    uig:
+      bicim: ämdi
+      tercih: 0.5
+    alt: emdi
+    tyv: am
+    kim: am
+    kjh: am
+    cjs: amdı
+    clw: emde
+    atv: emdi
+    sah:
+      bicim: anı
+      tercih: 0.5
+    dlg: anı
+    chv:
+      bicim: ĕntĕ
+      tercih: 0.25
+- kok: hazır
+  koken: alıntı:ar
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hazır.yaml).
+  bicimler:
+    tuk: häzir
+    kaa: häzir
+    kaz: kazir
+    kir: azır
+    bak: xäzer
+    tat: xäzer
+    uzb: hozir
+    uig: hazir
+- kok: hali
+  koken: alıntı:ar
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hali.yaml).
+  bicimler:
+    kum:
+      bicim: gali
+      tercih: 0.5
+    chv: xal
+- kok: biligin
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/biligin.yaml).
+  bicimler:
+    sah: biligin
+yok: []
+tarihi_yok: []

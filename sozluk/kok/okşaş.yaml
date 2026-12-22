@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: okşaş
+anlam: benzer, gibi
+koken: türkçe
+kavramlar:
+- gibi
+etimoloji: okşa- 'benzemek' fiilinden -ş ile türemiş görünür (Uygurca oxşa- 'benze-'). Denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: uig, bicim: oxşaş, yazi: ئوخشاش, kaynak: tatoeba, atif: 'tatoeba uig_sentences: 12 kez', not: 'Apertium''da sıfat: ''similar''.', denetim: {durum: kismen, bicim: [tatoeba]}}
+  - {dil: alt, bicim: oşkoş, yazi: ошкош, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: kjh, bicim: osxas, yazi: осхас, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+
+yok: {}
+tarihi_yok: {}

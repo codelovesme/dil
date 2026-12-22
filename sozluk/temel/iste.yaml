@@ -1,0 +1,94 @@
+kavram: iste-
+ingilizce: want
+anlam: Bir şeyin olmasını ya da bir şeyi elde etmeyi arzulamak.
+dogrulandi: false
+kokler:
+- kok: iste
+  koken: türkçe
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/iste.yaml).
+  tarihi:
+    otk: iste
+    xqa: iste
+    qwm: izde
+    chg: iste
+    eski-anadolu: iste
+  bicimler:
+    tur: iste
+    gag: iste
+    aze: istä
+    crh: iste
+    uzb: ista
+    uig:
+      bicim: istä
+      tercih: 0.5
+- kok: tile
+  koken: türkçe
+  ana_turkce: '*tile-'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tile.yaml).
+  tarihi:
+    otk: tile
+    xqa: tile
+    qwm: tile
+    chg: tile
+  bicimler:
+    tur:
+      bicim: dile
+      tercih: 0.25
+    bak: telä
+    tat: telä
+    kaz:
+      bicim: tile
+      tercih: 0.5
+    kir:
+      bicim: tile
+      tercih: 0.5
+    uzb:
+      bicim: tila
+      tercih: 0.5
+    uig:
+      bicim: tilä
+      tercih: 0.5
+- kok: izle
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/izle.yaml).
+  bicimler:
+    tuk: isle
+    krc:
+      bicim: izle
+      tercih: 0.5
+- kok: kala-iste
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kala-iste.yaml).
+  bicimler:
+    kaz: kala
+    kir: kaala
+    kaa: käle
+- kok: küse
+  koken: türkçe
+  ana_turkce: '*küse-'
+  kaynak: clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küse.yaml).
+  tarihi:
+    otk: küse
+  bicimler:
+    tyv: küze
+    alt: küünze
+- kok: bağar
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bağar.yaml).
+  bicimler:
+    sah: bağar
+- kok: xohla
+  koken: alıntı:fa
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xohla.yaml).
+  bicimler:
+    uzb: xohla
+    uig: xahla
+yok: []
+tarihi_yok: []

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ozal
+anlam: önce
+koken: türkçe
+kavramlar:
+- once
+etimoloji: oz- 'geçmek, ileri gitmek' fiilinden görünür (Türkmence ozal, Altayca ozo). Denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: tuk, bicim: ozal, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "before"; tatoeba tuk_sentences: 11 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: alt, bicim: ozo, yazi: озо, kaynak: tatoeba, atif: 'tatoeba alt_sentences: 1 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
+
+yok: {}
+tarihi_yok: {}

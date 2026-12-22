@@ -1,0 +1,58 @@
+kavram: da / de (dahi)
+ingilizce: also, too
+anlam: Söz edilene ekleme bildirir.
+dogrulandi: false
+kokler:
+- kok: takı
+  koken: türkçe
+  ana_turkce: '*takï'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; nisanyan; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/takı.yaml).
+  tarihi:
+    otk: takı
+    xqa: takı
+    qwm: dağı
+    chg: dağı
+    eski-anadolu: dağı
+  bicimler:
+    tur: da
+    aze: dä
+    gag: da
+    tuk: da
+    crh: da
+    kum: da
+    krc: da
+    nog: da
+    kaa: da
+    kaz: da
+    kir: da
+    bak: da
+    tat: da
+    uzb:
+      bicim: da
+      tercih: 0.5
+    alt: da
+    slr: da
+    sah: da
+    kim: ta
+    tyv: daa
+    kjh: daa
+    chv: ta
+- kok: hem
+  koken: alıntı:fa
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hem.yaml).
+  bicimler:
+    tuk: hem
+    uzb: ham
+    bak:
+      bicim: häm
+      tercih: 0.5
+- kok: mu-da
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mu-da.yaml).
+  bicimler:
+    uig: mu
+yok: []
+tarihi_yok: []

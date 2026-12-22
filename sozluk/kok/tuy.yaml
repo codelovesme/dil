@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tuy
+anlam: duymak, hissetmek, fark etmek
+koken: türkçe
+ana_turkce: '*tuy-'
+kavramlar:
+- duy
+etimoloji: 'Clauson: tuy- ''fark etmek, hissetmek''; kuzeydoğu dışında bütün büyük öbeklerde, güneybatıda
+  duy- olarak yaşar (s. 567). Türkiye Türkçesinde anlamı ''işitmek''e de genişlemiştir.'
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: tuy, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 567 (Tonyukuk 38; Irk Bitig 61); Wilkens 2021, madde tuy-', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: tuy, kaynak: clauson, atif: Clauson s. 567 (Kaş. III 244), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: tuy, kaynak: clauson, atif: Clauson s. 567 (CCG), yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: tuy, kaynak: clauson, atif: Clauson s. 567 (San. 187r), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: duy, kaynak: northeuralex; tdk-portal; clauson; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''feel'': duymak/hissetmek; TDK Güncel Türkçe Sözlük, madde duymak; Clauson s. 567; apertium-tur.tur.lexc: anlamı "hear"; tatoeba tur_sentences: 13 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, clauson, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, clauson, apertium]}}
+  - {dil: gag, bicim: duy, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: aze, bicim: duy, kaynak: clauson; apertium, atif: 'Clauson s. 567; apertium-aze.aze.lexc: anlamı "hear"', denetim: {durum: dogrulandi, bicim: [clauson, apertium], anlam: [clauson, apertium]}}
+  - {dil: tuk, bicim: duy, yazi: duý, kaynak: clauson, atif: Clauson s. 567, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: crh, bicim: duy, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "відчути"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: tuy, yazi: туй, kaynak: apertium, atif: 'apertium-kir.kir.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: toy, yazi: той, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''feel'': тойоу; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: tat, bicim: toy, yazi: той, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''feel'': тою/сизү; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: uzb, bicim: tuy, kaynak: apertium; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
+  - {dil: uig, bicim: tuy, yazi: تۇي, kaynak: apertium; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
+  - {dil: chv, bicim: tuy, yazi: туй, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''feel'': туй/сис; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,94 @@
+{{also|Reconstruction:Proto-Turkic/ol-}}
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+The oblique form {{m|trk-pro|*ol|*an-}} is comparable to {{noncog|xgn-pro|*ï|*ïn-|t=third person singular pronoun}} and {{m|xgn-pro|*a|*an-|t=third person plural pronoun}}, neither of which appear in the nominative case.
+
+===Pronoun===
+{{head|trk-pro|pronoun|cat2=demonstrative pronouns|cat3=personal pronouns}}
+
+# (personal) [[third person]] [[singular]] and [[plural]] [[pronoun]]; [[he]], [[she]], [[it]]
+# (demonstrative) [[that]]
+#: {{syn|trk-pro|*tẹ}}
+#: {{ant|trk-pro|*bū}}
+
+===Postposition===
+{{head|trk-pro|postposition}}
+
+# ''Denotes "to [[be]]" for [[third person]] [[singular]] when at the end of a [[noun]]; [[is]]''.
+# ''Denotes [[third person]] [[singular]] after various [[verb]] [[tenses]]''.
+
+====Declension====
+{{trk-pro-decl-pron|*ol|*anï|*anïŋ|*aŋa|*anta|*antan|*aŋaru|*anïn|*anča|*anlayu|*anlïgu}}
+
+====Derived terms====
+* {{l|trk-pro|*ol-ar|t=they }}
+
+====Descendants====
+* Oghur:
+** {{desc|xbo-vol|ول|tr=wal}}
+*** {{desc|cv|вӑл}}
+* Common Turkic:
+** {{desc|zh|兀|bor=1|tr=wù}} (that)
+{{top3}}
+* Old Turkic:
+** {{desc|otk|𐰆𐰞|ts=ol}}
+** {{desc|xqa|اُلْ|tr=ol}}
+* Arghu:
+** {{desc|klj|ô}}
+* Oghuz:
+** {{desc|trk-oat|اول|tr=ol}}
+*** {{desc|az|o}}
+*** {{desc|gag|o}}
+*** {{desc|ota|او|tr=o|اول|tr2=ol}}
+**** {{desc|tr|o}}
+** {{desc|slr|u}}
+** {{desc|tk|ol}}
+* Kipchak:
+** {{desc|qwm|tr=ol}}
+** West Kipchak:
+*** {{desc|crh|ол}}
+*** {{desc|krc|ол}}
+*** {{desc|kum|ол}}
+** North Kipchak:
+*** {{desc|ba|ул}}
+*** {{desc|tt|ул|tr=ul}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|ол}}
+**** {{desc|kaa|ol}}
+**** {{desc|nog|ол}}
+***Kyrgyz-Kipchak:
+**** {{desc|ky|ал}}, {{l|ky|ол}}
+**** {{desc|alt|ол}}
+* Karluk:
+** {{desc|chg|او|tr=u|اول|tr2=ul}}
+*** {{desc|uz|u}}
+*** {{desc|ug|ئۇ}}
+* Siberian:
+** North Siberian:
+*** {{desc|dlg|ол|tr=ol}}
+*** {{desc|sah|ол}} (inanimate)
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|ол|tr=ol}}
+**** {{desc|tyv|ол}}
+*** Yenisei Turkic:
+**** {{desc|kjh|ол}}
+**** {{desc|cjs|ол|tr=ol}}
+*** {{desc|atv|ол|ул}}
+{{bottom}}
+
+===References===
+* {{R:xbo:Erdal1993|page=99, 132}}
+* {{R:xqa:DLT}}
+* {{R:trk:Clauson|page=123|entry=ol}}
+* {{R:xgn:Janhunen|page=18}}
+* {{R:trk:ESTJa|vol=I|page=444}}
+* {{R:tr:Nishanyan|o}}
+* {{R:trk:Rasanen|page=360}}
+[[ru:*ol]]
+
+{{cln|trk-pro|personal pronouns}}

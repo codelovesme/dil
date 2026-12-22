@@ -1,0 +1,54 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# younger [[brother]]
+
+====Descendants====
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|ini}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|اینی|tr=ini}}
+*** {{desc|az|ini|q=dialectal}}
+*** {{desc|tr|q=dialectal|ini}}
+** {{desc|slr|ini}}
+** {{desc|tk|ini}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|эне}}
+*** {{desc|tt|эне}}
+** {{desc|trk-kcu}}
+*** {{desc|kum|ини}}
+** {{desc|trk-kno}}
+*** {{desc|kk|іні}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|ини}}
+*** {{desc|alt|ини}}
+* Karluk:
+** {{desc|xqa|اِنٖی|ts=ini}}
+*** {{desc|chg|اینی|tr=ini}}
+**** {{desc|ug|ئىنى}}
+**** {{desc|uz|ini}}
+* {{desc|trk-sib}}
+** {{desc|otk|𐰃𐰤𐰃|ts=ini}}
+** {{desc|oui|ts=ini}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|ини}}
+{{bottom}}
+
+====See also====
+* {{l|trk-pro|*āka|t=elder brother}}
+
+===References===
+* {{R:trk:Clauson|page=170|ini:}}
+* {{R:trk:VEWT|page=172}}
+* {{R:trk:ESTJa|page=362-363|vol=1}}
+* {{R:trk:SIGTJa|page=292}}
+* {{R:TMN|page=226|vol=2}}
+* {{R:trk-pro:SDM|*ini|465}}
+
+{{top|trk-pro|Male family members}}

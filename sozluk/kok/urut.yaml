@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: urut
+anlam: önce
+koken: belirsiz
+kavramlar:
+- once
+etimoloji: Sahaca urut 'önce'. Kökeni denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: urut, yazi: урут, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''before'': урут; apertium-sah.sah.lexc: anlamı "previously, before;"; tatoeba sah_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

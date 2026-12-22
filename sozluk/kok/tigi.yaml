@@ -1,0 +1,23 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tigi
+anlam: şu, o (öte yandaki)
+koken: türkçe
+ana_turkce: '*te'
+kavramlar:
+- su-isaret
+etimoloji: Ana Türkçe *te 'o, öteki'; bazı biçimler *te-ki türevine dayanır (Wiktionary, Räsänen
+  s. 479). Konuşandan uzaktakini gösterir.
+kaynak: wiktionary-ana-turkce
+
+taniklar:
+  - {dil: bak, bicim: tege, yazi: теге, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/te; sayfanın kaynakları: rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: tege, yazi: теге, kaynak: apertium; tatoeba, atif: 'apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 96 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: kir, bicim: tigi, yazi: тиги, kaynak: apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: anlamı "that (yonder)"; UD_Kyrgyz-KTMU/TueCL: baş biçim; Wiktionary Reconstruction:Proto-Turkic/te; sayfanın kaynakları: rasanen', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: tigi, yazi: тиги, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/te; sayfanın kaynakları: rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kim, bicim: tee, yazi: тээ, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/te; sayfanın kaynakları: rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: döö, yazi: дөө, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tyv.tyv.lexc: anlamı "тот, вон тот"; Wiktionary Reconstruction:Proto-Turkic/te; sayfanın kaynakları: rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: iti, yazi: ити, kaynak: apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 14 kez; UD_Yakut-YKTDT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/te; sayfanın kaynakları: rasanen', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: iti, yazi: ити, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/te; sayfanın kaynakları: rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

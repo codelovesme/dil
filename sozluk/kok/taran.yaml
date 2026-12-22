@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: taran
+anlam: kadar
+koken: belirsiz
+kavramlar:
+- kadar
+etimoloji: Çuvaşça taran 'kadar'. Kökeni denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: chv, bicim: taran, yazi: таран, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

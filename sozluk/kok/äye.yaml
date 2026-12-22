@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: äye
+anlam: evet
+koken: belirsiz
+kavramlar:
+- evet
+etimoloji: Ünlem kökenli görünen 'evet' sözleri. Tatarca, Başkurtça, Kazakça, Altayca ve Tuvaca biçimlerin
+  aynı kökten geldiği denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: tat, bicim: äye, yazi: әйе, kaynak: apertium; tatoeba, atif: 'apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 161 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: bak, bicim: äye, yazi: әйе, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: iä, yazi: иә, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kaz.kaz.lexc: anlamı "yes"; tatoeba kaz_sentences: 5 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: alt, bicim: eye, yazi: эйе, kaynak: tatoeba, atif: 'tatoeba alt_sentences: 7 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
+  - {dil: tyv, bicim: iye, yazi: ийе, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "да"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

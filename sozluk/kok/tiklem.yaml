@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tiklem
+anlam: kadar
+koken: belirsiz
+kavramlar:
+- kadar
+etimoloji: Başkurtça tiklem 'kadar'. teg- ile ilişkisi denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: bak, bicim: tiklem, yazi: тиклем, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

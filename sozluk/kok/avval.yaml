@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: avval
+anlam: önce, ilk
+koken: alıntı:ar
+kavramlar:
+- once
+etimoloji: Arapça avval 'ilk'. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: aze, bicim: ävväl, yazi: əvvəl, kaynak: apertium; tatoeba, atif: 'apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 40 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: crh, bicim: evel, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: anlamı "before"; tatoeba crh_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: uzb, bicim: avval, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''before'': avval; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex]}}
+  - {dil: uig, bicim: avval, yazi: ئاۋۋال, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 6 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+
+yok: {}
+tarihi_yok: {}

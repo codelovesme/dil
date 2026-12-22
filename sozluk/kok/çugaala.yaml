@@ -4,11 +4,12 @@ anlam: Tuvacada "söylemek"
 koken: türkçe
 kavramlar:
 - de
-etimoloji: Tuvaca çugaala-; çugaa 'söz, konuşma' adından.
+- soyle
+etimoloji: 'Tuvaca çugaala-; çugaa ''söz, konuşma'' adından. '
 kaynak: savelyev-turkic
 
 taniklar:
-  - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: çugaala, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: чугаала-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: anlamı "сказать, говорить"', bicim: çugaala, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: чугаала-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
 
 yok:
   sty-baraba: yerine äyt (ayt)

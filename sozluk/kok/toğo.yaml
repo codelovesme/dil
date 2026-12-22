@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: toğo
+anlam: niçin
+koken: belirsiz
+kavramlar:
+- nicin
+etimoloji: Sahaca toğo 'niçin', tuox 'ne' ile ilişkili görünür; denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: toğo, yazi: тоҕо, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''why'': тоҕо; apertium-sah.sah.lexc: anlamı "почему"; tatoeba sah_sentences: 7 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

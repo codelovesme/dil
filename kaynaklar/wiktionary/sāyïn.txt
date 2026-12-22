@@ -1,0 +1,58 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+The form {{m|trk-pro|*sāyu}} seen in the Siberian languages are from {{suf|trk-pro|*sā-|t1=to count|*ü|alt2=*-yu|t2=gerundive suffix}} and the rest of the forms seem to be extended with {{m|trk-pro|*-n|*-ïn|t=instrumental suffix}} from that.
+
+===Postposition===
+{{head|trk-pro|postposition}}
+
+# [[every]]
+
+====Descendants====
+* Oghur:
+** {{desc|xbo-vol|ـسم|tr=sam}}
+*** {{desc|cv-mid}}
+**** {{desc|cv-ana|-сем}}
+**** {{desc|cv-vir|-сам|-сем}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|tk|sāýyn}}
+* Karluk:
+** {{desc|xqa|}}
+*** {{desc|chg|}}
+**** {{desc|uz|sayin}}
+**** {{desc|ug||tr=sayın}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|һайын}}
+*** {{desc|tt|саен}}
+** West Kipchak:
+*** {{desc|kum|сайын}}
+*** {{desc|krc|сайын}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|sayın}}
+**** {{desc|kk|сайын}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|сайын}}
+**** {{desc|alt|сайын}}
+{{bottom}}
+* {{desc|trk-cmn-pro|*sāyu}}
+{{top2}}
+* Siberian:
+** {{desc|otk|𐰽𐰖𐰆|tr=sayu}}
+*** {{desc|oui|s՚yw}}
+** North Siberian:
+*** {{desc|sah|аайы}}
+** South Siberian:
+*** Yenisei:
+**** {{desc|kjh|сай}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|entry=sayu:|page=858}}
+
+{{cln|trk-pro|terms suffixed with *-n}}

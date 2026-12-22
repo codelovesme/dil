@@ -4,11 +4,12 @@ anlam: Hakasçada "söylemek"
 koken: türkçe
 kavramlar:
 - de
-etimoloji: Hakasça çooxta-; çoox 'söz, haber' adından.
+- soyle
+etimoloji: 'Hakasça çooxta-; çoox ''söz, haber'' adından. '
 kaynak: savelyev-turkic
 
 taniklar:
-  - {atif: 'baskakov1953, cankov1961, subrakova2006', bicim: çooxta, dil: kjh, kaynak: savelyev-turkic, yazi: чоохта-, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {atif: 'baskakov1953, cankov1961, subrakova2006', bicim: çooxta, dil: kjh, kaynak: savelyev-turkic; bilgi, yazi: чоохта-, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine äyt (ayt)

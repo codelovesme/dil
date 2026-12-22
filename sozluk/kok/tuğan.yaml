@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tuğan
+anlam: kardeş, akraba; doğan
+koken: türkçe
+kavramlar:
+- kardes
+etimoloji: 'tuğ- ''doğmak'' + sıfat-fiil -gan: ''doğmuş''. Kırgızca bir tuugan ''aynı yerden doğmuş'',
+  yani öz kardeş. Çözümleme bizimdir.'
+kaynak: northeuralex
+
+taniklar:
+  - {dil: tuk, bicim: dogan, kaynak: tatoeba, atif: 'tatoeba tuk_sentences: 1 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
+  - {dil: kir, bicim: tuugan, yazi: тууган, kaynak: apertium; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "relative"; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium]}}
+  - {dil: bak, bicim: tuğan, yazi: туған, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: tugan, yazi: туган, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 348 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: kaa, bicim: tuwıskan, yazi: tuwısqan, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: tăvan, yazi: тӑван, kaynak: northeuralex, atif: 'NorthEuraLex ''brother'': ар тӑван', not: 'Ödünç sayıldı: -an Çuvaşçanın kendi sıfat-fiil eki (-nă) değil, Kıpçakça -gan''dır. Bu bizim değerlendirmemizdir, kaynakla denetlenmedi.', denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bäli
+anlam: evet
+koken: alıntı:fa
+kavramlar:
+- evet
+etimoloji: Farsça bale / Arapça balā 'evet'. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: aze, bicim: bäli, yazi: bəli, kaynak: apertium; tatoeba, atif: 'apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 15 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+
+yok: {}
+tarihi_yok: {}

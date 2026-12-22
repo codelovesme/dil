@@ -1,0 +1,31 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sez
+anlam: sezmek, hissetmek
+koken: türkçe
+ana_turkce: '*sez-'
+kavramlar:
+- duy
+etimoloji: 'Clauson: asıl anlamı ''düşünmek'' ya da ''kuşkulanmak'' görünür, bugün ''hissetmek, anlamak''
+  (s. 861). 13. yüzyıldan önce yalın fiil tanığı vermez.'
+kaynak: clauson; northeuralex
+
+taniklar:
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: sez, kaynak: clauson, atif: 'Clauson s. 861 (CCI, CCG)', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: sez, kaynak: clauson, atif: Clauson s. 861 (San. 251v), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: sez, kaynak: clauson; apertium; universal-dependencies, atif: 'Clauson s. 861; apertium-tur.tur.lexc: anlamı "perceive"; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [clauson, apertium, universal-dependencies], anlam: [clauson, apertium]}}
+  - {dil: aze, bicim: sez, kaynak: clauson; apertium, atif: 'Clauson s. 861; apertium-aze.aze.lexc: anlamı "perceive"', denetim: {durum: dogrulandi, bicim: [clauson, apertium], anlam: [clauson, apertium]}}
+  - {dil: kum, bicim: sez, yazi: сез, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "чувствовать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: sez, yazi: сез, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "почувствовать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: sez, yazi: сез, kaynak: apertium, atif: 'apertium-nog.nog.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: sez, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: sez, yazi: сез, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''feel'': сезу/сезіну; apertium-kaz.kaz.lexc: anlamı "feel,forsee"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: kir, bicim: sez, yazi: сез, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "feel"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: bak, bicim: hiz, yazi: һиҙ, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: siz, yazi: сиз, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''feel'': тою/сизү; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+  - {dil: uzb, bicim: sez, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''feel'': sezmoq; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex]}}
+  - {dil: uig, bicim: säz, yazi: سەز, kaynak: apertium; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
+  - {dil: alt, bicim: ses, yazi: сес, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: chv, bicim: sis, yazi: сис, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''feel'': туй/сис; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

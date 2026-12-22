@@ -1,10 +1,16 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: yap
-anlam: '"yapmak"'
+anlam: yapmak; (asıl) kapamak, örtmek
 koken: türkçe
-kavramlar: [et, ort]
-etimoloji: yap- 'yapmak, örtmek'; Kırım Tatarcasında ve Türkiye Türkçesinde 'yapmak'.
-kaynak: savelyev-turkic
+ana_turkce: '*yap-'
+kavramlar:
+- et
+- ort
+- yap
+etimoloji: yap- 'yapmak, örtmek'; Kırım Tatarcasında ve Türkiye Türkçesinde 'yapmak'. Asıl anlamı
+  'kapamak, örtmek, inşa etmek'; 'yapmak, etmek' anlamına genişlemesi 13. yüzyıldan sonradır ve Oğuzcaya
+  özgüdür (Nişanyan). Öbür dillerde hâlâ 'örtmek'tir.
+kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan
 
 taniklar:
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: yap, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -32,35 +38,15 @@ taniklar:
   - {anlam: örtmek, atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: yop, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {anlam: örtmek, atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; UD_Yakut-YKTDT: baş biçim', bicim: sap, dil: sah, kaynak: savelyev-turkic; apertium; universal-dependencies, yazi: сап-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {anlam: örtmek, atif: dmitrijeva1981, bicim: yap, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tur, bicim: yap, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''make'': yapmak, ''do'': etmek/yapmak; TDK Güncel Türkçe Sözlük, madde yapmak; Nişanyan Sözlük, madde yap; apertium-tur.tur.lexc: anlamı "make, do"; tatoeba tur_sentences: 577 kez; UD_Turkish-BOUN/IMST: baş biçim', anlam: yapmak, denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: gag, bicim: yap, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', anlam: yapmak, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: yap, yazi: ýap, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "do"; tatoeba tuk_sentences: 2 kez', anlam: yapmak, denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
 
 yok:
-  sty-baraba: yerine et (et)
-  alt: yerine et (et)
   aze: yerine et (et)
-  gag: yerine et (et)
-  krc: yerine et (et)
-  kjh: yerine it (et)
-  kum: yerine et (et)
-  clw: yerine ät (et)
   ybe: yerine et (et)
-  cjs: yerine et (et)
-  tur: yerine et (et)
   uig: yerine ät (et)
-  tyv: yerine kıl (kıl)
-  uzb: yerine kil (kıl)
-  atv: yerine taza (yasa)
-  kaa: yerine jasa (yasa)
-  kdr: yerine yasa (yasa)
-  kaz: yerine jasa (yasa)
-  kir: yerine jasa (yasa)
-  nog: yerine yasa (yasa)
   slr: yerine yasa (yasa)
-  tat: yerine yasa (yasa)
-  kim: yerine çaasa (yasa)
-  tuk: yerine yasa (yasa)
-  bak: yerine eşlä (işle)
-  dlg: yerine oñor (oñor)
-  sah: yerine oñor (oñor)
   chv: yerine tu (tu)
   klj: yerine şa (şa)
 tarihi_yok: {}

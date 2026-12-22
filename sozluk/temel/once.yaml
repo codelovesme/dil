@@ -1,0 +1,102 @@
+kavram: önce
+ingilizce: before, earlier
+anlam: Daha geride kalan bir zamanda.
+dogrulandi: false
+kokler:
+- kok: öñ
+  koken: türkçe
+  ana_turkce: '*öŋ'
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öñ.yaml).
+  tarihi:
+    otk: öñre
+  bicimler:
+    tur: önce
+    aze: öncä
+    tuk: öñ
+- kok: burun
+  koken: türkçe
+  ana_turkce: '*burun'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/burun.yaml).
+  tarihi:
+    otk: burun
+    xqa: burun
+    qwm: burun
+    chg: burun
+  bicimler:
+    nog: burın
+    kaa: burın
+    kaz: burın
+    kir: murun
+    bak:
+      bicim: boron
+      tercih: 0.5
+    tat:
+      bicim: borın
+      tercih: 0.5
+    uzb:
+      bicim: burun
+      tercih: 0.25
+    uig: burun
+- kok: ilk
+  koken: türkçe
+  kaynak: clauson; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ilk.yaml).
+  bicimler:
+    bak: elek
+    tat: elek
+    chv:
+      bicim: ĕlĕk
+      tercih: 0.5
+    uig:
+      bicim: ilgiri
+      tercih: 0.5
+- kok: avval
+  koken: alıntı:ar
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/avval.yaml).
+  bicimler:
+    aze: ävväl
+    crh: evel
+    uzb: avval
+    uig:
+      bicim: avval
+      tercih: 0.5
+- kok: ozal
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ozal.yaml).
+  bicimler:
+    tuk:
+      bicim: ozal
+      tercih: 0.5
+    alt: ozo
+- kok: oldin
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oldin.yaml).
+  bicimler:
+    uzb:
+      bicim: oldin
+      tercih: 0.5
+- kok: murnay
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/murnay.yaml).
+  bicimler:
+    tyv: murnay
+- kok: urut
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/urut.yaml).
+  bicimler:
+    sah: urut
+- kok: malta
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/malta.yaml).
+  bicimler:
+    chv: maltan
+yok: []
+tarihi_yok: []

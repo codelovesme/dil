@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uka
+anlam: küçük kardeş
+koken: belirsiz
+kavramlar:
+- kardes
+etimoloji: Özbekçe uka, Uygurca uka 'küçük erkek kardeş'. Kökeni denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: uzb, bicim: uka, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''brother'': og''a/uka; apertium-uzb.uzb.lexc: anlamı "younger brother"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: uig, bicim: uka, yazi: ئۇكا, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 2 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+
+yok: {}
+tarihi_yok: {}

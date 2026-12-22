@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıl.yaml`](kıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "kılmak, yapmak"
+- **Anlam:** kılmak, yapmak
 - **Ana Türkçe:** *kïl-
 - **Köken:** türkçe
-- **Kavramlar:** [et](../temel/et.yaml)
+- **Kavramlar:** [et](../temel/et.yaml), [yap](../temel/yap.yaml)
 - **Etimoloji:** Ana Türkçe *kïl-; Eski Türkçenin asıl 'yapmak' fiili. Bugün Özbekçe ve Tuvacada asıl, öteki dillerde yardımcı fiil.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓2 ◐1**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 1/7 · tanık 5 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓3 ◑1 ◐1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -39,7 +39,9 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Karluk kolu | Özbekçe |  | **kil** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
+| Kıpçak kolu | Kırgızca |  | **kıl** | кыл |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
+| Karluk kolu | Özbekçe |  | **kil** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex) | ✓ doğrulandı |  |
+| Karluk kolu | Uygurca |  | **kil** | قىل |  | [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) |  |
 | Sibirya kolu | Tuvaca |  | **kıl** | кыл- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine et (et) |
 | | Güney Altayca | | — | | | | | kök yok: yerine et (et) |
@@ -52,12 +54,10 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Sarı Uygurca | | — | | | | | kök yok: yerine et (et) |
 | | Şorca | | — | | | | | kök yok: yerine et (et) |
 | | Türkiye Türkçesi | | — | | | | | kök yok: yerine et (et) |
-| | Uygurca | | — | | | | | kök yok: yerine ät (et) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine taza (yasa) |
 | | Karakalpakça | | — | | | | | kök yok: yerine jasa (yasa) |
 | | Karayca | | — | | | | | kök yok: yerine yasa (yasa) |
 | | Kazakça | | — | | | | | kök yok: yerine jasa (yasa) |
-| | Kırgızca | | — | | | | | kök yok: yerine jasa (yasa) |
 | | Nogayca | | — | | | | | kök yok: yerine yasa (yasa) |
 | | Salarca | | — | | | | | kök yok: yerine yasa (yasa) |
 | | Tatarca | | — | | | | | kök yok: yerine yasa (yasa) |
@@ -73,6 +73,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
-- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
-- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 3 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 3 tanık
+- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 3 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık

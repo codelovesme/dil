@@ -1,0 +1,65 @@
+kavram: değil
+ingilizce: not (copular negation)
+anlam: İsim cümlesini olumsuz yapar.
+dogrulandi: false
+kokler:
+- kok: degül
+  koken: türkçe
+  kaynak: clauson; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/degül.yaml).
+  tarihi:
+    xqa: tegül
+    qwm: dewül
+    eski-anadolu: degül
+  bicimler:
+    tur: değil
+    aze: deyil
+    gag: diil
+    tuk: däl
+    crh: degil
+    krc: tüyül
+    kum: tügül
+    nog: tuvıl
+    kaz:
+      bicim: tügil
+      tercih: 0.25
+    bak: tügel
+    tat: tügel
+- kok: ermez
+  koken: türkçe
+  ana_turkce: '*ärmärᶻ'
+  kaynak: wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ermez.yaml).
+  tarihi:
+    otk: ermez
+    eski-anadolu: imez
+    chg: emes
+  bicimler:
+    chv:
+      bicim: mar
+      miras: true
+    slr: emes
+    tuk:
+      bicim: imes
+      tercih: 0.25
+    uzb: emas
+    uig: ämäs
+    kaa: emes
+    kaz: emes
+    bak:
+      bicim: imäs
+      tercih: 0.25
+    kir: emes
+    alt: emes
+    tyv: eves
+    cjs: ebes
+    atv: eves
+    kjh: nimes
+- kok: buolbatax
+  koken: türkçe
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/buolbatax.yaml).
+  bicimler:
+    sah: buolbatax
+yok: []
+tarihi_yok: []

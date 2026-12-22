@@ -4,7 +4,7 @@
 
 - **Anlam:** Hakasçada "söylemek"
 - **Köken:** türkçe
-- **Kavramlar:** [de](../temel/de.yaml)
+- **Kavramlar:** [de](../temel/de.yaml), [soyle](../temel/soyle.yaml)
 - **Etimoloji:** Hakasça çooxta-; çoox 'söz, haber' adından.
 - **En eski tanık:** günümüz
 
@@ -30,7 +30,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Sibirya kolu | Hakasça |  | **çooxta** | чоохта- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Hakasça |  | **çooxta** | чоохта- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), ⚠ doğrulanmadı | ◐ tek kaynak | Doğrulanmadı: biçim bizim bilgimizden. |
 | | Baraba ağzı | | — | | | | | kök yok: yerine äyt (ayt) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine ayt (ayt) |
 | | Güney Altayca | | — | | | | | kök yok: yerine ayt (ayt) |

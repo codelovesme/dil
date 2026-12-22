@@ -1,14 +1,18 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: işle
-anlam: '"işlemek, yapmak"'
+anlam: işlemek, yapmak
 koken: türkçe
 kavramlar:
 - et
-etimoloji: iş 'iş' adından işle-; Başkurtçada 'yapmak'.
-kaynak: savelyev-turkic
+- yap
+etimoloji: 'iş ''iş'' adından işle-; Başkurtçada ''yapmak''. '
+kaynak: savelyev-turkic; northeuralex
 
 taniklar:
-  - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez', bicim: eşlä, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, yazi: эшлә-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
+  - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez; NorthEuraLex ''make'': яһау/эшләү', bicim: eşlä, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba; northeuralex, yazi: эшлә-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, northeuralex], anlam: [savelyev-turkic, northeuralex]}}
+  - {dil: tat, bicim: eşlä, yazi: эшлә, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''make'': ясау/эшләү; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 72 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex]}}
+  - {dil: kaz, bicim: iste, yazi: істе, kaynak: apertium; universal-dependencies, atif: 'apertium-kaz.kaz.lexc: anlamı "do,make"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium]}}
+  - {dil: kum, bicim: işle, yazi: ишле, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "работать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
 
 yok:
   sty-baraba: yerine et (et)
@@ -17,7 +21,6 @@ yok:
   gag: yerine et (et)
   krc: yerine et (et)
   kjh: yerine it (et)
-  kum: yerine et (et)
   clw: yerine ät (et)
   ybe: yerine et (et)
   cjs: yerine et (et)
@@ -28,11 +31,9 @@ yok:
   atv: yerine taza (yasa)
   kaa: yerine jasa (yasa)
   kdr: yerine yasa (yasa)
-  kaz: yerine jasa (yasa)
   kir: yerine jasa (yasa)
   nog: yerine yasa (yasa)
   slr: yerine yasa (yasa)
-  tat: yerine yasa (yasa)
   kim: yerine çaasa (yasa)
   tuk: yerine yasa (yasa)
   dlg: yerine oñor (oñor)

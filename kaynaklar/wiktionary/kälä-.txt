@@ -1,0 +1,52 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+The verb is rather poorly attested within Turkic making it uncertain whether some of the descendants borrowed from Mongolic. The morphology of {{m|trk-pro|*kelečü}} is obscure as there is no deverbal ''*-čü'' suffix, compare however {{m|trk-pro|*-nčü}}.<ref>{{R:otk:Erdal:1991|vol=I}}</ref>
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[speak]]
+#: {{syn|trk-pro|*āy-|*āyït-|*söŕle-|*tē-}}
+# {{lb|trk-pro|transitive}} to [[ask]]
+#: {{syn|trk-pro|*āyït-|*sōr-}}
+
+====Conjugation====
+{{trk-cmn-conj-v|kele|e}}
+
+====Derived terms====
+* {{desc|trk-cmn-pro|*kelečü|nolang=1|der=1|unc=1}}
+* {{desc|trk-cmn-pro|*keleĺč-|alt=*kele-ĺč-|nolang=1|der=1}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|кала}}
+*** {{desc|cv|калаҫ|der=1}}
+{{top2}}
+* {{desc|trk-ogz-pro|}} {{l|und|كَلاجُو|tr=kelēçü:}}
+** {{desc|trk-oat|}}
+*** {{desc|ota|كلجى}}
+**** {{desc|tr|keleci}}
+** {{desc|slr|kelegüsi}}
+* Karluk:
+** {{desc|ug|tr=kele-}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|tt|кэлеу}}
+*** {{desc|cv|кӗле|bor=1}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|келече|келеч}}
+* Siberian:
+** {{desc|kjh|tr=kǝle-}}
+* {{desc|xgn-pro|*kelen|alt=*kele-n|t=tongue|der=1|unc=1}}<ref name="nugteren">{{R:Nugteren 2011|pages=409-410}}</ref><ref name="esmja">{{R:xgn:ESMJa|vol=II|pages=115}}</ref>
+** {{desc|xgn-pro|*kelele-|alt=*kele-le-|t=to talk|der=1}}<ref name="nugteren"/><ref name="esmja"/>
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:xqa:DLT|vol=I|page=24}}
+* {{R:trk:Clauson|page=716}}
+* {{R:trk:ESTJa|vol=V|page=32}}
+* {{R:trk:Rasanen|page=248}}

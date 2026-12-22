@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kadar
+anlam: kadar
+koken: alıntı:ar
+kavramlar:
+- kadar
+etimoloji: Arapça ḳadar 'ölçü, nicelik' (TDK; Nişanyan).
+kaynak: tdk-portal; nisanyan
+
+taniklar:
+  - {dil: tur, bicim: kadar, kaynak: tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde kadar; Nişanyan Sözlük, madde kadar; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 18501 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal, nisanyan]}}
+  - {dil: aze, bicim: kädär, yazi: qədər, kaynak: tatoeba; universal-dependencies, atif: 'tatoeba aze_sentences: 94 kez; UD_Azerbaijani-TueCL: baş biçim', denetim: {durum: kismen, bicim: [tatoeba, universal-dependencies]}}
+  - {dil: gag, bicim: kadar, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: kadar, yazi: qadar, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: anlamı "until/до"; tatoeba crh_sentences: 11 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: tat, bicim: kadär, yazi: кадәр, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 353 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: uzb, bicim: kadar, yazi: qadar, kaynak: apertium; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: anlamı "up to"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium]}}
+  - {dil: uig, bicim: kädär, yazi: قەدەر, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 12 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+
+yok: {}
+tarihi_yok: {}

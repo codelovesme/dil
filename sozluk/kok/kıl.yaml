@@ -1,13 +1,14 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: kıl
-anlam: '"kılmak, yapmak"'
+anlam: kılmak, yapmak
 koken: türkçe
 ana_turkce: '*kïl-'
 kavramlar:
 - et
-etimoloji: Ana Türkçe *kïl-; Eski Türkçenin asıl 'yapmak' fiili. Bugün Özbekçe ve Tuvacada
-  asıl, öteki dillerde yardımcı fiil.
-kaynak: savelyev-turkic
+- yap
+etimoloji: 'Ana Türkçe *kïl-; Eski Türkçenin asıl ''yapmak'' fiili. Bugün Özbekçe ve Tuvacada asıl,
+  öteki dillerde yardımcı fiil. '
+kaynak: savelyev-turkic; northeuralex
 
 taniklar:
   - dil: otk
@@ -17,8 +18,10 @@ taniklar:
     kaynak: savelyev-turkic
     atif: clauson1972
     denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
-  - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: kıl, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: кыл-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
-  - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 4 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: kil, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: anlamı "делать"', bicim: kıl, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: кыл-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
+  - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: anlamı "to do"; tatoeba uzb_sentences: 4 kez; UD_Uzbek-UzUDT/UT: baş biçim; NorthEuraLex ''make'': qilmoq', bicim: kil, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; northeuralex, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, northeuralex], anlam: [savelyev-turkic, apertium, northeuralex]}}
+  - {dil: uig, bicim: kil, yazi: قىل, kaynak: tatoeba; universal-dependencies, atif: 'tatoeba uig_sentences: 32 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [tatoeba, universal-dependencies]}}
+  - {dil: kir, bicim: kıl, yazi: кыл, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "do, make"; tatoeba kir_sentences: 1 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
 
 yok:
   sty-baraba: yerine et (et)
@@ -32,12 +35,10 @@ yok:
   ybe: yerine et (et)
   cjs: yerine et (et)
   tur: yerine et (et)
-  uig: yerine ät (et)
   atv: yerine taza (yasa)
   kaa: yerine jasa (yasa)
   kdr: yerine yasa (yasa)
   kaz: yerine jasa (yasa)
-  kir: yerine jasa (yasa)
   nog: yerine yasa (yasa)
   slr: yerine yasa (yasa)
   tat: yerine yasa (yasa)

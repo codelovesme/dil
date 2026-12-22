@@ -1,25 +1,29 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: yasa
-anlam: '"yapmak, düzenlemek"'
+anlam: yapmak, düzenlemek
 koken: türkçe
 ana_turkce: '*yasa-'
 kavramlar:
 - et
-etimoloji: yasa- 'düzenlemek, yapmak'; Kıpçak, Kırgız ve Sayan dillerinde ve Türkmencede asıl
-  'yapmak' fiili (jasa-, çaasa-).
-kaynak: savelyev-turkic
+- yap
+etimoloji: 'yasa- ''düzenlemek, yapmak''; Kıpçak, Kırgız ve Sayan dillerinde ve Türkmencede asıl
+  ''yapmak'' fiili (jasa-, çaasa-). '
+kaynak: savelyev-turkic; northeuralex
 
 taniklar:
   - {atif: baskakov1974, bicim: yasa, dil: kdr, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1958, baskakov1967; apertium-kaa.kaa.lexc: sözlükte var', bicim: jasa, dil: kaa, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
-  - {atif: 'bektaev1995, bekturov2001, sauranbaev1954; apertium-kaz.kaz.lexc: sözlükte var; tatoeba kaz_sentences: 1 kez; UD_Kazakh-KTB: baş biçim', bicim: jasa, dil: kaz, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, yazi: жаса-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {atif: 'bektaev1995, bekturov2001, sauranbaev1954; apertium-kaz.kaz.lexc: anlamı "do,make"; tatoeba kaz_sentences: 1 kez; UD_Kazakh-KTB: baş biçim; NorthEuraLex ''make'': ету/жасау/жасап шығару', bicim: jasa, dil: kaz, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; northeuralex, yazi: жаса-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, northeuralex], anlam: [savelyev-turkic, apertium, northeuralex]}}
   - {atif: 'judakhin1985, judakhin1957; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', bicim: jasa, dil: kir, kaynak: savelyev-turkic; apertium; universal-dependencies, yazi: жаса-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
-  - {atif: 'baskakov1963, baskakov1956, kapajev2007', bicim: yasa, dil: nog, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {atif: 'baskakov1963, baskakov1956, kapajev2007', bicim: yasa, dil: nog, kaynak: savelyev-turkic; bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: baskakov1985, bicim: taza, dil: atv, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: tenisev1976, bicim: yasa, dil: slr, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {atif: 'dmitrijev1955, osmanov1966; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 16 kez; UD_Tatar-NMCTT: baş biçim', bicim: yasa, dil: tat, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, yazi: ясa-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {atif: 'dmitrijev1955, osmanov1966; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 16 kez; UD_Tatar-NMCTT: baş biçim; NorthEuraLex ''make'': ясау/эшләү', bicim: yasa, dil: tat, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; northeuralex, yazi: ясa-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, northeuralex], anlam: [savelyev-turkic, northeuralex]}}
   - {atif: 'rassadin1971, rassadin2005', bicim: çaasa, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1968, khamzajev1968', bicim: yasa, dil: tuk, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: yaha, yazi: яһа, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''make'': яһау/эшләү; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: uzb, bicim: yasa, kaynak: apertium; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: anlamı "to make, to put together, to decorate"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium]}}
+  - {dil: uig, bicim: yasa, yazi: ياسا, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
 
 yok:
   sty-baraba: yerine et (et)
@@ -33,10 +37,7 @@ yok:
   ybe: yerine et (et)
   cjs: yerine et (et)
   tur: yerine et (et)
-  uig: yerine ät (et)
   tyv: yerine kıl (kıl)
-  uzb: yerine kil (kıl)
-  bak: yerine eşlä (işle)
   dlg: yerine oñor (oñor)
   sah: yerine oñor (oñor)
   crh: yerine yap (yap)

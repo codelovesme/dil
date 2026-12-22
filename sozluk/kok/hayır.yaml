@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hayır
+anlam: hayır (olumsuz cevap)
+koken: alıntı:ar
+kavramlar:
+- hayir
+etimoloji: Arapça ḫayr 'iyilik'. Olumsuz cevap anlamı Farsça na ḫayr 'iyi değil' sözünden kısalmıştır
+  ve 17. yüzyıldan sonra yayılmıştır (Nişanyan).
+kaynak: tdk-portal; nisanyan
+
+taniklar:
+  - {dil: tur, bicim: hayır, kaynak: tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde hayır; Nişanyan Sözlük, madde hayır; apertium-tur.tur.lexc: anlamı "no"; tatoeba tur_sentences: 1059 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal, nisanyan, apertium]}}
+  - {dil: aze, bicim: xeyr, kaynak: apertium; tatoeba, atif: 'apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 6 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bugün
+anlam: bugün
+koken: türkçe
+kavramlar:
+- bugun
+etimoloji: bu + kün 'gün'. Bütün öbeklerde aynı kuruluş var; Kıpçak ve Sibirya dillerinde ilk hece
+  ince sıraya uymuştur (bügün).
+kaynak: wilkens-eski-uygurca; northeuralex; tdk-portal
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: bökün, kaynak: wilkens-eski-uygurca, atif: 'Wilkens 2021, madde bökün', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: tur, bicim: bugün, kaynak: northeuralex; tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''today'': bugün; TDK Güncel Türkçe Sözlük, madde bugün; apertium-tur.tur.lexc: anlamı "today"; tatoeba tur_sentences: 5250 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, apertium]}}
+  - {dil: aze, bicim: bugün, kaynak: apertium; tatoeba, atif: 'apertium-aze.aze.lexc: anlamı "today"; tatoeba aze_sentences: 17 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: gag, bicim: bugün, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: bugün, yazi: bu gün, kaynak: tatoeba, atif: 'tatoeba tuk_sentences: 5 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
+  - {dil: crh, bicim: bugün, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 15 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: kum, bicim: bugün, yazi: бугюн, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "сегодня"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: bügün, yazi: бюгюн, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "сегодня"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: bügün, yazi: буьгуьн, kaynak: apertium; tatoeba, atif: 'apertium-nog.nog.lexc: anlamı "сегодня"; tatoeba nog_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: kaa, bicim: bügin, yazi: búgin, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: anlamı "today"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: bügin, yazi: бүгін, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''today'': бүгін; apertium-kaz.kaz.lexc: anlamı "today > today''s"; tatoeba kaz_sentences: 58 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: kir, bicim: bügün, yazi: бүгүн, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "today''s"; tatoeba kir_sentences: 12 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: bak, bicim: bögön, yazi: бөгөн, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''today'': бөгөн; apertium-bak.bak.lexc: anlamı "today"; tatoeba bak_sentences: 6 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
+  - {dil: tat, bicim: bügen, yazi: бүген, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''today'': бүген; apertium-tat.tat.lexc: anlamı "today"; tatoeba tat_sentences: 1023 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: uzb, bicim: bugun, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''today'': bugun; apertium-uzb.uzb.lexc: anlamı "today"; tatoeba uzb_sentences: 13 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: uig, bicim: bügün, yazi: بۈگۈن, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: anlamı "today"; tatoeba uig_sentences: 120 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: alt, bicim: bügün, yazi: бӱгӱн, kaynak: apertium; tatoeba, atif: 'apertium-alt.alt.lexc: anlamı "сегодня"; tatoeba alt_sentences: 9 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: tyv, bicim: bögün, yazi: бөгүн, kaynak: apertium; tatoeba, atif: 'apertium-tyv.tyv.lexc: anlamı "сегодня"; tatoeba tyv_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: kjh, bicim: pügün, yazi: пӱгӱн, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: sah, bicim: bügün, yazi: бүгүн, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''today'': бүгүн; apertium-sah.sah.lexc: anlamı "сегодня"; tatoeba sah_sentences: 14 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

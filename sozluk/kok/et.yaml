@@ -1,13 +1,14 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: et
-anlam: '"etmek, yapmak"'
+anlam: etmek, yapmak
 koken: türkçe
 ana_turkce: '*ẹt-'
 kavramlar:
 - et
-etimoloji: Ana Türkçe *ẹt- 'yapmak, düzenlemek'. Oğuz, Kafkas Kıpçak ve Karluk dillerinde
-  yardımcı ve asıl fiil.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+- yap
+etimoloji: 'Ana Türkçe *ẹt- ''yapmak, düzenlemek''. Oğuz, Kafkas Kıpçak ve Karluk dillerinde yardımcı
+  ve asıl fiil. '
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
 
 taniklar:
   - dil: qwm
@@ -22,16 +23,18 @@ taniklar:
     denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 70 kez; UD_Azerbaijani-TueCL: baş biçim', bicim: et, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016', bicim: et, dil: gag, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {atif: 'tenisev1989, sujuncev1965; apertium-krc.krc.lexc: sözlükte var', bicim: et, dil: krc, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {atif: 'tenisev1989, sujuncev1965; apertium-krc.krc.lexc: anlamı "делать"', bicim: et, dil: krc, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
   - {atif: 'baskakov1953, cankov1961, subrakova2006; apertium-kjh.kjh.lexc: sözlükte var', bicim: it, dil: kjh, kaynak: savelyev-turkic; apertium, yazi: ит-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
-  - {atif: 'adzijev1992, bammatov1960, bammatov1969; apertium-kum.kum.lexc: sözlükte var; tatoeba kum_sentences: 1 kez', bicim: et, dil: kum, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
+  - {atif: 'adzijev1992, bammatov1960, bammatov1969; apertium-kum.kum.lexc: anlamı "делать"; tatoeba kum_sentences: 1 kez', bicim: et, dil: kum, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic, apertium]}}
   - {atif: savelyev2015, bicim: ät, dil: clw, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'malov1957, tenisev1966', bicim: et, dil: ybe, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: kurpesko-tannagaseva1993, bicim: et, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {atif: 'baskakov1947; apertium-alt.alt.lexc: sözlükte var; tatoeba alt_sentences: 2 kez', bicim: et, dil: alt, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
+  - {atif: 'baskakov1947; apertium-alt.alt.lexc: anlamı "make"; tatoeba alt_sentences: 2 kez', bicim: et, dil: alt, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic, apertium]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 1631 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: et, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', bicim: ät, dil: uig, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: et, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: et, yazi: ет, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''make'': ету/жасау/жасап шығару; apertium-kaz.kaz.lexc: anlamı "do,make"; tatoeba kaz_sentences: 11 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: crh, bicim: et, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
 
 yok:
   tyv: yerine kıl (kıl)
@@ -39,7 +42,6 @@ yok:
   atv: yerine taza (yasa)
   kaa: yerine jasa (yasa)
   kdr: yerine yasa (yasa)
-  kaz: yerine jasa (yasa)
   kir: yerine jasa (yasa)
   nog: yerine yasa (yasa)
   slr: yerine yasa (yasa)
@@ -49,7 +51,6 @@ yok:
   bak: yerine eşlä (işle)
   dlg: yerine oñor (oñor)
   sah: yerine oñor (oñor)
-  crh: yerine yap (yap)
   chv: yerine tu (tu)
   klj: yerine şa (şa)
 tarihi_yok: {}

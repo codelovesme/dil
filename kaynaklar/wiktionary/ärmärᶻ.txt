@@ -1,0 +1,43 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{suffix|trk-pro|*är-|*-märᶻ|t1=to be}}.
+
+===Preposition===
+{{head|trk-pro|preposition}}
+
+# [[not]]
+
+====Descendants====
+* Oghur:
+** {{desc|cv|мар}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat||tr=imez}}
+*** {{desc|ota|ايمَز|tr=imez}}
+** {{desc|slr|emes}}
+** {{desc|tk|imes}}
+* Karluk:
+** {{desc|chg|ایماس|ts=emäs}}
+*** {{desc|uz|emas}}
+*** {{desc|ug|ئەمەس}}
+* Kipchak:
+** South Kipchak:
+*** {{desc|kaa|emes}}
+*** {{desc|kk|емес}}
+** North Kipchak
+*** {{desc|ba|имәҫ}} {{q|dated}}
+** East Kipchak:
+*** {{desc|ky|эмес}}
+*** {{desc|alt|эмес}}
+* Siberian:
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|эвес}}
+*** Yenisei:
+**** {{desc|cjs|эбес|tr=ebes}}
+*** {{desc|atv|эвес|эбес}}
+**** {{desc|kjh|нимес|unc=1}}
+{{bottom}}
