@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kança
+anlam: ne kadar, kaç
+koken: türkçe
+kavramlar:
+- kac
+etimoloji: '*kan- soru kökü + -ça ''ne kadar''. Kıpçak ve Karluk dillerinde hem ''kaç'' hem ''ne
+  kadar'' için kullanılır. Kök çözümlemesi bizim bilgimizdir, denetlenmedi.'
+kaynak: northeuralex
+
+taniklar:
+  - {dil: kaz, bicim: kanşa, yazi: қанша, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''how much'': неше/қанша; apertium-kaz.kaz.lexc: anlamı "how many"; tatoeba kaz_sentences: 20 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: kaa, bicim: kanşa, yazi: qansha, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: anlamı "how many"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: kança, yazi: канча, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "how many"; tatoeba kir_sentences: 9 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: alt, bicim: kança, yazi: канча, kaynak: tatoeba, atif: 'tatoeba alt_sentences: 18 kez', not: Anlamı bizim bilgimiz; Tatoeba yalnız biçimi gösterir., denetim: {durum: kismen, bicim: [tatoeba]}}
+  - {dil: uzb, bicim: kança, yazi: qancha, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''how much'': qancha; apertium-uzb.uzb.lexc: anlamı "how many"; tatoeba uzb_sentences: 14 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

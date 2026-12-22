@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kod
+anlam: koymak, bırakmak
+koken: türkçe
+ana_turkce: '*kōd-'
+kavramlar:
+- koy
+etimoloji: Eski Türkçe kod- 'aşağı koymak, bırakmak, vazgeçmek' (Clauson s. 595; Wiktionary *ko-
+  + -d diye çözümler). Bugün hemen her yerde koy-; Çuvaşça xur- (d > r), Sarı Uygurca kuz- eski -d-'yi
+  gösterir.
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: kod, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 595 (Eski Uygurca); Wilkens 2021, madde kod-', anlam: 'koymak, bırakmak', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: koḏ, kaynak: clauson, atif: Clauson s. 595 (Kaş. III 440), yazi: قُذْماقْ, anlam: bırakmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: koy, kaynak: clauson, atif: 'Clauson s. 596 (CCI, CCG)', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: koy, yazi: koymak, kaynak: northeuralex; tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''put'': koymak, ''lay'': koymak/yatırmak; TDK Güncel Türkçe Sözlük, madde koymak; apertium-tur.tur.lexc: anlamı "put"; tatoeba tur_sentences: 275 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, apertium]}}
+  - {dil: aze, bicim: koy, yazi: qoymaq, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''put'': qoymaq, ''lay'': qoymaq; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 11 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+  - {dil: gag, bicim: koy, yazi: koymaa, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: goy, yazi: goýmak, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-tuk.tuk.lexc: anlamı "put, submit, finish"; tatoeba tuk_sentences: 12 kez; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: koy, yazi: qoymaq, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 2 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: kum, bicim: koy, yazi: къоймакъ, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: koy, yazi: къояргъа, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: kuy, yazi: ҡуйыу, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''put'': ҡуйыу, ''lay'': һалыу; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: kuy, yazi: кую, kaynak: northeuralex; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''put'': кую, ''lay'': яткыру; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 52 kez; UD_Tatar-NMCTT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: koy, yazi: қою, kaynak: northeuralex; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''put'': қою/қойдыру, ''lay'': салу/калау; apertium-kaz.kaz.lexc: sözlükte var; UD_Kazakh-KTB: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: koy, yazi: qoyıw, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: koy, yazi: коюв, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-nog.nog.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: koy, yazi: коюу, kaynak: apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: anlamı "put, place"; UD_Kyrgyz-KTMU/TueCL: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: koy, yazi: койор, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-alt.alt.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: köy, yazi: qoʻymoq, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''put'': qo''ymoq, ''lay'': yotqizmoq; apertium-uzb.uzb.lexc: anlamı "to put"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: uig, bicim: koy, yazi: قويماق, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: ybe, bicim: kuz, yazi: quz-, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: koy, yazi: койарга, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: xur, yazi: хур, kaynak: northeuralex; wiktionary-ana-turkce, atif: 'NorthEuraLex ''put'': ларт/тӑрат, ''lay'': хур; Wiktionary Reconstruction:Proto-Turkic/kod-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

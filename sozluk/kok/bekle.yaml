@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bekle
+anlam: beklemek
+koken: türkçe
+kavramlar:
+- bekle
+etimoloji: Eski Türkçe bekle- 'sağlamlaştırmak, korumak', bek 'sağlam' + -le-. Anlam 'korumak' >
+  'nöbet tutmak' > 'beklemek' yolunu izlemiştir; Türkiye Türkçesinde 16. yüzyıldan sonra güy- (küd-)
+  fiilinin yerini almıştır (Nişanyan).
+kaynak: northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: tur, bicim: bekle, yazi: beklemek, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''await'': beklemek, ''wait'': beklemek; TDK Güncel Türkçe Sözlük, madde beklemek; Nişanyan Sözlük, madde bekle; apertium-tur.tur.lexc: anlamı "wait"; tatoeba tur_sentences: 321 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: aze, bicim: bäklä, yazi: bəkləmək, kaynak: northeuralex, atif: 'NorthEuraLex ''await'': bəkləmək, ''wait'': gözləmək', denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+  - {dil: gag, bicim: bekle, yazi: beklemää, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: bekle, yazi: beklemek, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

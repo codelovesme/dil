@@ -1,0 +1,61 @@
+kavram: kaç
+ingilizce: how many
+anlam: Sayı sormak için.
+dogrulandi: false
+kokler:
+- kok: kaç-soru
+  koken: türkçe
+  kaynak: wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaç-soru.yaml).
+  tarihi:
+    otk: kaç
+  bicimler:
+    tur: kaç
+    gag: kaç
+    crh: kaç
+    tyv: kaş
+    sah: xas
+- kok: neçe
+  koken: türkçe
+  ana_turkce: '*nǟčä'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/neçe.yaml).
+  tarihi:
+    otk: neçe
+    qwm: neçe
+    xqa: neçe
+  bicimler:
+    aze: neçä
+    tuk: näçe
+    slr: nece
+    klj: näççä
+    kum: neçe
+    krc: nença
+    bak: nisä
+    tat: niçä
+    kaz: neşe
+    nog: neşe
+    kir:
+      bicim: neçe
+      tercih: 0.5
+    uzb: neça
+    uig: näççä
+    ybe: nici
+- kok: kança
+  koken: türkçe
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kança.yaml).
+  bicimler:
+    kaz: kanşa
+    kaa: kanşa
+    kir: kança
+    alt: kança
+    uzb: kança
+- kok: mişe
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mişe.yaml).
+  bicimler:
+    chv: mişe
+yok: []
+tarihi_yok: []

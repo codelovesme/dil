@@ -1,0 +1,32 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: küt
+anlam: beklemek
+koken: türkçe
+ana_turkce: '*kǖd-'
+kavramlar:
+- bekle
+etimoloji: Eski Türkçe küd- 'beklemek; gözetmek; (hayvan) gütmek' (Clauson s. 701). Ses gelişmesi
+  d > y (küy-) ve d > t (küt-) olarak ikiye ayrılmıştır. Türkiye Türkçesinde güt- yalnız 'hayvan
+  gütmek' anlamında kalmış, güy- 'beklemek' 16. yüzyıldan sonra yerini bekle-'ye bırakmıştır (Nişanyan).
+  Azerbaycan, Gagavuz, Altay ve Hakas biçimleri 'gütmek' anlamında olduğu, Karay ve Karaçay-Malkar
+  biçimlerinin ise anlamı doğrulanamadığı için yazılmadı.
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: küd, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 701 (Şine Usu, Doğu 5); Wilkens 2021, madde küd-', anlam: beklemek, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: küḏ, kaynak: clauson, atif: Clauson s. 701 (Kaş. III 441), yazi: كوُذْماكْ, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: küy, kaynak: clauson, atif: 'Clauson s. 701 (CCI, CCG)', anlam: beklemek, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: uzb, bicim: kut, yazi: kutmoq, kaynak: northeuralex; clauson; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''await'': kutmoq, ''wait'': poylamoq; Clauson s. 701; apertium-uzb.uzb.lexc: anlamı "to wait"; UD_Uzbek-UzUDT/UT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, clauson, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, clauson, apertium, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: küt, yazi: كۈتمەك, kaynak: clauson; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'Clauson s. 701; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [clauson, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [clauson, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: köt, yazi: көтөү, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''await'': көтөү, ''wait'': көтөп тороу; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: köt, yazi: көтү, kaynak: northeuralex; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''await'': көтү, ''wait'': көтү; apertium-tat.tat.lexc: anlamı "wait"; tatoeba tat_sentences: 21 kez; UD_Tatar-NMCTT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: küt, yazi: күту, kaynak: northeuralex; clauson; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''await'': күту, ''wait'': тосу; Clauson s. 701; apertium-kaz.kaz.lexc: anlamı "wait"; UD_Kazakh-KTB: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, clauson, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, clauson, apertium, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: küt, yazi: kütiw, kaynak: clauson; wiktionary-ana-turkce, atif: 'Clauson s. 701; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: tek-kaynak, bicim: [clauson, wiktionary-ana-turkce], anlam: [clauson, wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: küt, yazi: куьтуьв, kaynak: clauson, atif: Clauson s. 701, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kir, bicim: küt, yazi: күтүү, kaynak: clauson; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'Clauson s. 701; apertium-kir.kir.lexc: anlamı "wait"; UD_Kyrgyz-KTMU/TueCL: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [clauson, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [clauson, apertium, wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: küüt, yazi: күүт, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''await'': күүт/көһүт, ''wait'': көһүт; apertium-sah.sah.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: küüt, yazi: күүт, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: kĕt, yazi: кӗт, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''await'': кӗт, ''wait'': кӗт; apertium-chv.chv.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

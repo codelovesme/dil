@@ -1,0 +1,39 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+From {{suf|trk-pro|*karïš-|*-kïr|t1=to gnash}}, formed as a tabooistic replacement to {{m|trk-pro|*bȫrü}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Kipchak|Karluk}} [[wolf]]
+#: {{syn|trk-pro|*bȫrü|*kūrt}}
+
+====Descendants====
+* Common Turkic:
+{{top2}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|crh|qaşqır}}
+*** {{desc|jct|qaşqır}}
+*** {{desc|kdr|tr=qaşqır}}
+*** {{desc|cv|кашкӑр|bor=1}}
+*** {{desc|tr|kaşkır|bor=1}} (''dial.'')
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|tr=qasqır}}
+**** {{desc|kk|қасқыр}}
+**** {{desc|nog|карыскыр}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|карышкыр}}
+* Karluk:
+** {{desc|ili|tr=qarïšqï}}
+** {{desc|ug|tr=qarïšqur}} (''dial.'')
+** {{desc|uz|qarshiqul|qashqir}}
+{{bottom}}
+
+===References===
+* {{R:trk-pro:SDM}}
+* In Turkic Database.[https://turkic.elegantlexicon.com/turkforms.php?form=wolfwolf]
+* In Sputniks Uzbekistan. [https://oz.sputniknews.uz/20230517/yovvoyi-hayvonlar-ozbekcha-nomlari-34874324.html]

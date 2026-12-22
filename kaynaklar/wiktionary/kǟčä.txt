@@ -1,0 +1,75 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Not derived from {{m|trk-pro|*käč-|t=to pass, wade}}. Related to {{m|trk-pro|*kǟč|t= late}}.
+
+===Adverb===
+{{head|trk-pro|adverb}}
+
+# [[evening]]
+# [[night]]
+# [[yesterday]]
+# [[long time]]
+# [[late]]
+
+====Descendants====
+* Oghur:
+** {{desc|cv|каҫ<gloss:evening; night>}}
+* {{desc|trk-cmn-pro|*kǟčä}}
+{{top3}}
+* Arghu
+** {{desc|klj|kêçə|t=night}}
+* Oghuz:
+** {{desctree|trk-oat|كیجه|tr=gejä}}
+** East Oghuz:
+*** {{desc|tk|gije|t=night}}
+*** {{desc|slr|gece}}
+* Karluk:
+** {{desc|xqa||tr=kečä|t= night}}
+*** {{desc|ug|كېچە<gloss:night>|كېچا<gloss:night; yesterday>}}
+*** {{desc|uz|kecha|t= yesterday}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|кисә|t= yesterday|кисәге}}
+*** {{desc|tt|кичә|t= yesterday}}
+** West Kipchak:
+*** {{desc|krc|кече|tr=keçe|t=night}}
+*** {{desc|crh|gece|t=night}}
+*** {{desc|kum|гече|геч|tr=geçe|t=night|t2=evening}}
+*** {{desc|uum|йэдже|t=night}}
+** South Kipchak:
+*** {{desc|kaa|кеш|t=yesterday}}
+*** {{desc|kk|кеше|кеш|t=yesterday|t2= evening}}
+*** {{desc|nog|кеше|t=night}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|кеч|кечээ|t= evening|t2= yesterday}}
+*** {{desc|alt|кеч|кече|t1= evening|t2= yesterday}}
+* Siberian:
+** {{desc|otk|𐰛𐰃𐰲𐰀|tr=kéče|t=evening, late in the evening}}
+** North Siberian:
+*** {{desc|dlg|киэһэ|tr=kiehe}}
+*** {{desc|sah|киэһэ}}
+** South Siberian:
+*** Yenisei:
+**** {{desc|kjh|киӌее|tr=kice}} geǰe
+*** Sayan:
+**** {{desc|trk-dkh|geǰe|t=evening}}
+**** Soyot: {{l|tyv|кеҷе|t=evening}}
+**** {{desc|kim|кеҷе|tr=kece|t=evening}}
+**** {{desc|tyv|кежээ|t=evening}}
+*** {{desc|atv|кедже}}
+{{bottom}}
+
+====See also====
+* {{l|trk-pro|*kün ortu|t=midday, noon}}
+* {{l|trk-pro|*yarïn|t=morning; tomorrow}}
+* {{l|trk-pro|*tǖn|t=night}}
+
+===References===
+* {{R:trk:Clauson|page=692-693, 694-695}}
+* {{R:trk:VEWT|page= 245}}
+* {{R:trk:ESTJa|vol=3|page=40-41, 50-51}}
+* {{R:trk:SIGTJa|page= 82}}
+
+{{top|trk-pro|Times of day}}

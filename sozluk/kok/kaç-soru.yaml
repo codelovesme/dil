@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kaç-soru
+anlam: kaç, ne kadar
+koken: türkçe
+kavramlar:
+- kac
+etimoloji: Eski Türkçe kaç 'ne kadar, kaç' (Wilkens); *ka- soru köküyle (kanı, kayu) ilişkilidir
+  (Nişanyan). Bugün batı Oğuz, Kırım, Tuva ve Saha dillerinde günlük kelimedir.
+kaynak: wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: kaç, kaynak: wilkens-eski-uygurca, atif: 'Wilkens 2021, madde kač', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: tur, bicim: kaç, kaynak: northeuralex; tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'NorthEuraLex ''how much'': kaç/ne kadar; TDK Güncel Türkçe Sözlük, madde kaç; Nişanyan Sözlük, madde kaç; apertium-tur.tur.lexc: sözlükte var; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan]}}
+  - {dil: gag, bicim: kaç, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: kaç, yazi: qaç, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "how much/many"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tyv, bicim: kaş, yazi: каш, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "сколько"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: sah, bicim: xas, yazi: хас, kaynak: apertium; universal-dependencies, atif: 'apertium-sah.sah.lexc: anlamı "сколько"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

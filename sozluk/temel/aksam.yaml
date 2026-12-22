@@ -1,0 +1,54 @@
+kavram: akşam
+ingilizce: evening
+anlam: Günün gün batımından geceye kadarki bölümü.
+dogrulandi: false
+kokler:
+- kok: keçe
+  koken: türkçe
+  ana_turkce: '*kēčä'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/keçe.yaml).
+  tarihi:
+    otk: keçe
+    xqa: keçe
+    qwm: keçe
+  bicimler:
+    bak: kis
+    tat: kiç
+    kaz: keş
+    kaa: keş
+    nog: keş
+    kir: keç
+    alt: keç
+    sah: kiehe
+    dlg: kiehe
+    tyv: kejee
+    chv:
+      bicim: kaş
+      miras: true
+- kok: akşam
+  koken: alıntı:sogd
+  kaynak: clauson; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/akşam.yaml).
+  tarihi:
+    chg: akşam
+  bicimler:
+    tur: akşam
+    aze: axşam
+    gag: avşam
+    tuk: agşam
+    crh: akşam
+    krc:
+      bicim: aşxam
+      tercih: 0.5
+    kum: axşam
+    uzb: okşom
+    uig: axşam
+- kok: iñir
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/iñir.yaml).
+  bicimler:
+    krc: iñir
+yok: []
+tarihi_yok: []

@@ -273,7 +273,7 @@ def uret() -> dict[Path, str]:
     hedefler = P.hedefleri_yukle(taniklar, agac, ag)
     kavramlar = P.kavramlari_yukle([], agac, taniklar)
     for kv in kavramlar:   # puanla.Kavram anlamı tutmuyor; sayfa için ham veriyi oku
-        kv.v = P.yaml.safe_load(kv.yol.read_text(encoding="utf-8"))
+        kv.v = P.yaml_oku(kv.yol.read_text(encoding="utf-8"))
     b = S.Baglam()
     maddeler = S.maddeleri_yukle(b, [])
     kok_dosyalari = {m.kok for m in maddeler}

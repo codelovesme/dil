@@ -1,0 +1,55 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[put]], [[throw]], [[drop]]
+#: {{syn|trk-pro|*kod-|t=to put}}
+
+====Descendants====
+* {{desc|cv|сул}}, {{desc|cv|сулӑм|t=heaviness|nolang=1}}
+* {{desc|trk-cmn-pro|*sal-}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|صالمق|tr=salmaq}}
+*** {{desc|az|salmaq}}
+*** {{desc|gag|salmaa}}
+*** {{desctree|ota|صالمق}}
+**** {{desc|tr|salmak}}
+** {{desc|tk|salmak|t=to put; tax}}
+** {{desc|slr|salğusı}}
+* Karluk:
+** {{desctree|chg|سالماق|tr=salmaq}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|tt|салу}}
+*** {{desc|ba|һалыу}}
+** West Kipchak:
+*** {{desc|krc|салыргъа}}
+*** {{desc|crh|salmaq}}
+*** {{desc|kum|салмакъ}}
+** North Kipchak:
+*** {{desc|kaa|салыў}}
+*** {{desc|kk|салу}}
+*** {{desc|nog|салув}}
+** East Kipchak:
+*** {{desc|ky|салуу}}
+*** {{desc|alt|салар}}
+* Siberian:
+** South Siberian
+*** {{desc|ybe|sal}}
+*** Sayan
+**** {{desc|tyv|салыр}}
+**** {{desc|kim|салыр}}
+*** Yenisei:
+**** {{desc|cjs|сал}}
+**** {{desc|kjh|саларға}}
+*** {{desc|atv|саларга}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=824}}
+* {{R:TMN|vol=3|page=265-266}}
+* {{R:trk:ESTJa|vol=VII|page=139-140}}
+* {{R:trk:VEWT|page=397}}

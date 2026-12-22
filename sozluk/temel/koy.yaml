@@ -1,0 +1,88 @@
+kavram: koy-
+ingilizce: put
+anlam: Bir şeyi bir yere koymak.
+dogrulandi: false
+kokler:
+- kok: kod
+  koken: türkçe
+  ana_turkce: '*kōd-'
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kod.yaml).
+  tarihi:
+    otk: kod
+    xqa: koḏ
+    qwm: koy
+  bicimler:
+    tur: koy
+    aze: koy
+    gag: koy
+    tuk: goy
+    crh: koy
+    kum: koy
+    krc: koy
+    bak: kuy
+    tat: kuy
+    kaz: koy
+    kaa: koy
+    nog: koy
+    kir: koy
+    alt:
+      bicim: koy
+      tercih: 0.5
+    uzb: köy
+    uig: koy
+    ybe: kuz
+    atv: koy
+    chv:
+      bicim: xur
+      miras: true
+- kok: sal
+  koken: türkçe
+  ana_turkce: '*sal-'
+  kaynak: wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sal.yaml).
+  tarihi:
+    otk: sal
+  bicimler:
+    tuk:
+      bicim: sal
+      tercih: 0.5
+    crh:
+      bicim: sal
+      tercih: 0.5
+    kum:
+      bicim: sal
+      tercih: 0.5
+    krc: sal
+    bak:
+      bicim: hal
+      tercih: 0.5
+    tat:
+      bicim: sal
+      tercih: 0.5
+    kaz:
+      bicim: sal
+      tercih: 0.5
+    nog:
+      bicim: sal
+      tercih: 0.5
+    uzb:
+      bicim: sol
+      tercih: 0.5
+    tyv: sal
+    kim: sal
+    cjs: sal
+    kjh: sal
+    atv:
+      bicim: sal
+      tercih: 0.5
+- kok: ur-koy
+  koken: türkçe
+  kaynak: wilkens-eski-uygurca; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ur-koy.yaml).
+  tarihi:
+    otk: ur
+  bicimler:
+    sah: uur
+yok: []
+tarihi_yok: []

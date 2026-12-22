@@ -1,0 +1,55 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{suf|trk-pro|*büt-|*n|alt2=*ün|t1=to end, finish}}.
+
+===Determiner===
+{{head|trk-pro|determiner}}
+
+# [[all]]
+
+===Adjective===
+{{head|trk-pro|adjective}}
+
+# [[whole]]
+# [[entire]]
+
+====Descendants====
+* Oghur:
+** {{desc|cv|пӗтӗм}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|trk-oat|}}
+**** {{desc|az|bütün}}
+**** {{desc|ota|بتون|tr=bütün}}
+***** {{desc|tr|bütün}}
+**  East Oghuz:
+*** {{desc|tk|bütin|bitin}}
+* Karluk:
+** {{desc|ug|پۈتۈن}}
+** {{desc|uz|butun}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|бөтөн}}
+*** {{desc|tt|бөтен}}
+** West Kipchak:
+*** {{desc|crh|bütün}}
+*** {{desc|krc|бютеу}}
+*** {{desc|kum|бютюн}}
+** South Kipchak:
+*** {{desc|kk|бүтін}}
+*** {{desc|nog|буьтуьн}}
+** East Kipchak:
+*** {{desc|ky|бүтүн}}
+*** {{desc|alt|бӱдӱн}}
+* Siberian:
+** {{desc|oui|tr=bütün|t=entire, integral; undamaged}}
+** North Siberian:
+*** {{desc|sah|бүттүүн}}
+** South Siberian:
+*** {{desc|atv|пӱдӱн}}
+{{bottom}}

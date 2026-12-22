@@ -1,0 +1,44 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+There have been two proposals for the etymology:
+* A borrowing from {{noncog|pal|hmʾk'|tr=hamāg|t=all}}, it also has a secure PIE etymology and as such cannot be a Turkic or Mongolic borrowing. This would also explain the ''-a-'' instead of ''-u-'' seen in Old Turkic.
+* A borrowing from {{noncog|xgn-pro|*kamug|t=all}} from {{m|xgn-pro|*kamu-|t=to gather}} whence also {{m|xgn-pro|*kamtu|t=together}}. Compare also {{noncog|tuw-pro|*kamur|t=together}}, whence {{cog|gld|камор|t=together}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[all]], [[everything]]
+
+====Declension====
+{{trk-pro-decl-noun|u}}
+
+====Descendants====
+* Common Turkic:
+{{top2}}
+* Oghuz:
+** {{desc|trk-oat|قمو|tr=qamu}}
+*** Ajem-Turkic: {{desc|az|هامو|nolang=1|tr=hamu}}
+**** {{desc|az|hamı}}
+*** {{desc|ota|قمو|قموق|tr=kamu|tr2=kamuk|خمو|tr3=hamu}} {{q|all obsolete by 16th Century in İstanbul}}
+**** {{desc|tr|hamu|hamı|t1=everyone, all|q1=dialectal}}
+**** {{desc|tr|kamu|t=public|lbor=1}}
+** {{desc|tk|hamu}}
+* Siberian:
+** {{desc|otk|𐰴𐰢𐰍|tr=qamaɣ}}
+*** {{desc|oui|qʾmʾq|qʾmwq|tr1=qamaɣ|tr2=qamuɣ}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|хамык}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=627}}
+* {{R:xqa:DLT}}
+* {{R:tr:Nishanyan|kamu}}
+* {{R:trk:ESTJa|vol=V|page=243}}
+* {{R:trk:Rasanen|page=229}}
+
+===Further reading===
+* Lyrics of a folk song from Iğdır province, Turkey in lyricstranslate.com[https://lyricstranslate.com/tr/figen-genc-bu-dagda-maral-gezer-lyrics.html].

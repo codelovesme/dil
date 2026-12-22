@@ -1,0 +1,71 @@
+kavram: kurt (hayvan)
+ingilizce: wolf
+anlam: Kurt (yırtıcı hayvan).
+dogrulandi: false
+kokler:
+- kok: börü
+  koken: türkçe
+  ana_turkce: '*bȫrü'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/börü.yaml).
+  tarihi:
+    otk: böri
+    xqa: böri
+    qwm: börü
+    chg: böri
+  bicimler:
+    tuk:
+      bicim: böri
+      tercih: 0.5
+    slr: büri
+    klj: böri
+    uzb: böri
+    uig: börä
+    kum: börü
+    krc: börü
+    uum: börü
+    bak: büre
+    tat: büre
+    kaz: böri
+    kaa: böri
+    nog: böri
+    kir: börü
+    alt: börü
+    sah: börö
+    dlg: börö
+    tyv: börü
+    clw: pörä
+    cjs: pörü
+    kjh: püür
+    atv: pöri
+- kok: karışkır
+  koken: türkçe
+  ana_turkce: '*karïškïr'
+  kaynak: wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karışkır.yaml).
+  bicimler:
+    crh: kaşkır
+    kdr: kaşkır
+    kaz: kaskır
+    kaa: kaskır
+    nog:
+      bicim: karıskır
+      tercih: 0.5
+    kir: karışkır
+    uzb:
+      bicim: kaşkir
+      tercih: 0.5
+    chv:
+      bicim: kaşkăr
+      odunc: tat
+- kok: kurt
+  koken: türkçe
+  ana_turkce: '*kurt'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kurt.yaml).
+  bicimler:
+    tur: kurt
+    aze: kurd
+    tuk: gurt
+yok: []
+tarihi_yok: []

@@ -22,7 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import puanla  # noqa: E402
-from puanla import yaml  # noqa: E402
+from puanla import yaml, yaml_oku  # noqa: E402
 
 KOK = puanla.KOK_DIZIN
 KOK_DIZIN = KOK / "sozluk" / "kok"
@@ -84,9 +84,9 @@ class Baglam:
                 self.dil_of[k] = L
         self.agizlar = sorted(k for L in self.agac.diller for k in L.yaprak_kodlari if k != L.kod)
         with open(KAYNAK_DOSYASI, encoding="utf-8") as f:
-            self.kaynaklar = {k["kimlik"]: k for k in yaml.safe_load(f)["kaynaklar"]}
+            self.kaynaklar = {k["kimlik"]: k for k in yaml_oku(f)["kaynaklar"]}
         with open(puanla.HEDEF_DOSYASI, encoding="utf-8") as f:
-            self.hedef = next(h for h in yaml.safe_load(f) if h["yontem"] == "derleme")
+            self.hedef = next(h for h in yaml_oku(f) if h["yontem"] == "derleme")
         self.duraklar = self.hedef.get("duraklar", [])
         self.sira = {d.kod: i for i, d in enumerate(self.agac.tum_dugumler())}
         self.sira.update({k: -10 + t.sira for k, t in self.tarihi.items()})
@@ -165,7 +165,7 @@ class Madde:
     def __init__(self, yol: Path, b: Baglam):
         self.yol = yol
         with open(yol, encoding="utf-8") as f:
-            v = yaml.safe_load(f) or {}
+            v = yaml_oku(f) or {}
         self.hatalar: list[str] = []
         if fazla := set(v) - MADDE_ALANLARI:
             self.hatalar.append(f"{yol.name}: bilinmeyen alan {sorted(fazla)}")
@@ -480,7 +480,7 @@ def denetim_doldur(yeniden: bool = False) -> int:
         while i < len(satirlar):
             s = satirlar[i]
             if s.startswith("  - {") and s.rstrip().endswith("}"):           # akış biçimli tanık
-                t = yaml.safe_load(s[4:])
+                t = yaml_oku(s[4:])
                 if isinstance(t, dict) and (yeniden or "denetim" not in t):
                     t["denetim"] = denetim_cikar(t, ek)
                     s = "  - " + yaml.safe_dump(t, allow_unicode=True, default_flow_style=True, width=10000,
@@ -491,7 +491,7 @@ def denetim_doldur(yeniden: bool = False) -> int:
                 blok = [s]; i += 1
                 while i < len(satirlar) and satirlar[i].startswith("    "):
                     blok.append(satirlar[i]); i += 1
-                t = yaml.safe_load("\n".join(x[2:] for x in blok))[0]
+                t = yaml_oku("\n".join(x[2:] for x in blok))[0]
                 if isinstance(t, dict) and "dil" in t and (yeniden or "denetim" not in t):
                     blok = [x for x in blok if not x.startswith("    denetim:")]
                     d = yaml.safe_dump(denetim_cikar(t, ek), allow_unicode=True, default_flow_style=True,
@@ -503,7 +503,7 @@ def denetim_doldur(yeniden: bool = False) -> int:
                 cikti.append(s); i += 1
         if degisti:
             metin = "\n".join(cikti)
-            yaml.safe_load(metin)
+            yaml_oku(metin)
             yol.write_text(metin, encoding="utf-8")
     return n
 
@@ -515,7 +515,7 @@ def etki(kaynak: str, desen: str | None = None) -> None:
     sira = ["dogrulandi", "kismen", "tek-kaynak", "celiski", "dogrulanmadi"]
     dusen, etkilenen = [], 0
     for yol in sorted(KOK_DIZIN.glob("*.yaml")):
-        v = yaml.safe_load(yol.read_text(encoding="utf-8")) or {}
+        v = yaml_oku(yol.read_text(encoding="utf-8")) or {}
         for t in v.get("taniklar") or []:
             kay = kaynak_listesi(t.get("kaynak"))
             if kaynak not in kay or (rx and not rx.search(str(t.get("atif") or ""))):

@@ -35,6 +35,7 @@ altına bakarak seçer; verisi olmayan ya da Türkçe kökü kaybetmiş düğüm
 from __future__ import annotations
 
 import argparse
+import functools
 import math
 import sys
 from collections import Counter
@@ -44,6 +45,14 @@ try:
     import yaml
 except ImportError:  # pragma: no cover
     sys.exit("PyYAML gerekli:  pip install -r requirements.txt")
+
+# C ile yazılmış okuyucu varsa o (aynı sonuç, çok daha hızlı)
+_YUKLEYICI = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
+def yaml_oku(kaynak):
+    return yaml.load(kaynak, Loader=_YUKLEYICI)
+
 
 KOK_DIZIN = Path(__file__).resolve().parent.parent
 AGAC_DOSYASI = KOK_DIZIN / "agac.yaml"
@@ -113,7 +122,7 @@ class Dugum:
 
 def agac_yukle() -> Dugum:
     with open(AGAC_DOSYASI, encoding="utf-8") as f:
-        kok = Dugum(yaml.safe_load(f))
+        kok = Dugum(yaml_oku(f))
     kodlar = [d.kod for d in kok.tum_dugumler() if not d.yazi_dili]
     if tekrar := {k for k in kodlar if kodlar.count(k) > 1}:
         sys.exit(f"agac.yaml içinde tekrar eden kodlar: {sorted(tekrar)}")
@@ -129,7 +138,7 @@ class Ag:
 
     def __init__(self, agac: Dugum):
         with open(AG_DOSYASI, encoding="utf-8") as f:
-            veri = yaml.safe_load(f) or {}
+            veri = yaml_oku(f) or {}
         self.diller = {d.kod: d for d in agac.diller}
         self.anla: dict[tuple[str, str], float] = {}     # dilbilimsel
         self.ikinci: dict[tuple[str, str], float] = {}   # ikinci dil (dinleyen, konusan)
@@ -198,7 +207,7 @@ class Tanik:
 def taniklari_yukle(agac: Dugum) -> list[Tanik]:
     dugumler = {d.kod: d for d in agac.tum_dugumler() if not d.yazi_dili}
     with open(TARIHI_DOSYASI, encoding="utf-8") as f:
-        veri = yaml.safe_load(f) or []
+        veri = yaml_oku(f) or []
     taniklar = []
     for t in veri:
         if t["dal"] not in dugumler:
@@ -264,7 +273,7 @@ def hedefleri_yukle(taniklar, agac, ag) -> dict[str, Hedef]:
     """Seçim yapan hedefler. `derleme` yöntemli hedef (sözlük) kelime seçmez; onu
     araclar/sozluk.py işler."""
     with open(HEDEF_DOSYASI, encoding="utf-8") as f:
-        return {h.kod: h for h in (Hedef(v, taniklar, agac, ag) for v in yaml.safe_load(f)
+        return {h.kod: h for h in (Hedef(v, taniklar, agac, ag) for v in yaml_oku(f)
                                    if v["yontem"] not in ("derleme", "ceviri"))}
 
 
@@ -305,6 +314,7 @@ def ses_mesafesi(a: str, b: str) -> float:
     return onceki[-1]
 
 
+@functools.lru_cache(maxsize=None)   # aynı biçim çiftleri binlerce kez sorulur
 def benzerlik(a: str, b: str) -> float:
     uzun = max(len(_normal(a)), len(_normal(b)), 1)
     return max(0.0, 1.0 - ses_mesafesi(a, b) / uzun)
@@ -369,7 +379,7 @@ def kavramlari_yukle(secilenler: list[str], agac: Dugum, taniklar: list[Tanik]) 
     kavramlar = []
     for d in dosyalar:
         with open(d, encoding="utf-8") as f:
-            kv = Kavram(d, yaml.safe_load(f))
+            kv = Kavram(d, yaml_oku(f))
         if bilinmeyen := kv.bilinen_diller - agac.yaprak_kodlari:
             sys.exit(f"{d.name}: agac.yaml'da olmayan dil/ağız kodları: {sorted(bilinmeyen)}")
         if bilinmeyen := kv.bilinen_taniklar - gecerli_taniklar:
@@ -445,6 +455,7 @@ def yayilim(dugum, kok, kv, h) -> float | None:
     return toplam(dugum, lambda L: dil_degeri(L, yaprak, h), yaprak, h)
 
 
+@functools.lru_cache(maxsize=None)   # ağacın her düğümünde aynı diller yeniden sorulur
 def dil_anlamasi(L: Dugum, kok, bicim, kv, h) -> float | None:
     """L dilinin konuşurlarının `bicim`i anlama düzeyi (ikinci dil dahil, hedef izin verirse)."""
     yaprak = _anlama_yapragi(kok, bicim, kv, h)

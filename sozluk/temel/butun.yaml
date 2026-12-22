@@ -1,0 +1,109 @@
+kavram: bütün, hep
+ingilizce: all, whole
+anlam: Eksiksiz, hepsi.
+dogrulandi: false
+kokler:
+- kok: bütün
+  koken: türkçe
+  ana_turkce: '*bütün'
+  kaynak: clauson; wilkens-eski-uygurca; tdk-portal; nisanyan; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bütün.yaml).
+  tarihi:
+    otk: bütün
+    xqa: bütün
+    qwm: bütün
+    chg: bütün
+  bicimler:
+    tur: bütün
+    aze: bütün
+    tuk: bütin
+    crh:
+      bicim: bütün
+      tercih: 0.5
+    kum: bütün
+    krc: büteu
+    bak:
+      bicim: bötön
+      tercih: 0.5
+    tat:
+      bicim: böten
+      tercih: 0.5
+    kaz:
+      bicim: bütin
+      tercih: 0.5
+    nog:
+      bicim: bütün
+      tercih: 0.5
+    kir: bütün
+    alt: büdün
+    uzb:
+      bicim: butun
+      tercih: 0.5
+    uig:
+      bicim: pütün
+      tercih: 0.5
+    sah:
+      bicim: büttüün
+      tercih: 0.5
+    atv: püdün
+    chv: pĕtĕm
+- kok: barça
+  koken: türkçe
+  kaynak: wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/barça.yaml).
+  tarihi:
+    otk: barça
+  bicimler:
+    uzb:
+      bicim: barça
+      tercih: 0.5
+    kaz: barlık
+    kaa: barlık
+    kir: baarı
+    krc: barı
+    bak:
+      bicim: barı
+      tercih: 0.5
+    tat: barı
+    nog: bari
+    sah: barı
+- kok: kamug
+  koken: alıntı:fa
+  ana_turkce: '*kamug'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kamug.yaml).
+  tarihi:
+    otk: kamag
+    xqa: kamug
+    eski-anadolu: kamu
+  bicimler:
+    tyv:
+      bicim: xamık
+      tercih: 0.5
+- kok: hep
+  koken: alıntı:fa
+  kaynak: northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hep.yaml).
+  bicimler:
+    tur: hep
+    gag: hep
+    crh: ep
+- kok: hemme
+  koken: alıntı:fa
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hemme.yaml).
+  bicimler:
+    tuk: hemme
+    uzb: hamma
+    uig: hämmä
+    tat:
+      bicim: hämmä
+      tercih: 0.5
+- kok: bötä
+  koken: türkçe
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bötä.yaml).
+  bicimler:
+    bak: bötä
+yok: []
+tarihi_yok: []

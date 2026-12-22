@@ -252,6 +252,55 @@ gemalmaz-erzurum:
       bayt: 727625
       sha256: 547a7ce61ed9b522e4d42e1662cdc417b86a9a661180dd7ea0d1d8aab8013892
   tarih: '2026-11-14'
+nisanyan:
+- adres: www.nisanyansozluk.com/kelime/<kelime>
+  dosyalar:
+    akşam.html:
+      bayt: 84303
+      sha256: 7e1dc4692b308b8861bde3e8d03b3ef20fd54d60f6534fd8ec50b92c4e93a134
+    bekle.html:
+      bayt: 81979
+      sha256: da1841d5179ec0f3303840155ab3ee58487e5d7f883683590cec757fa9912c88
+    bütün.html:
+      bayt: 77522
+      sha256: 26b65071a12a3829c39ce916f352d75e4dc13663ce45a139758fc539afcdaf44
+    gözle.html:
+      bayt: 68258
+      sha256: 3a4d11b42837ff9d294de4e0c5d395de45e231ffc035b9fc6c5aebca3fc27274
+    hemen.html:
+      bayt: 84956
+      sha256: 77a2c3c0f3bce28dbcae4f16aebd4462b84c09bbad5fc1b3370fa264c548bf82
+    hep.html:
+      bayt: 84146
+      sha256: def17235c483698e534e49c0c1aa0004cc428cd6c38336b67af258a3112942b3
+    için.html:
+      bayt: 75706
+      sha256: ed78a7661f1b5ed576728cfab76434e63cb84df6cc31424bdf6ab39a32784b78
+    kamu.html:
+      bayt: 82158
+      sha256: 32fe013f4be258ad7449d06e80d7fb259d769e3a90cccbc36fc8931203adce5c
+    kaç.html:
+      bayt: 102571
+      sha256: cbb1310e59bc43b6921b3b9b25d872d61767dfe74510684781e6411390d7b452
+    kendi.html:
+      bayt: 72468
+      sha256: 8f0e9b5631df9b3022f5e6daa15d2c9a8f5a488a15e24979bc607187a64de235
+    koy.html:
+      bayt: 121037
+      sha256: 1dbf624c8a819c1063f5fe537e21f7c6167115dc8d3de569323c8eab77b78cdf
+    kurt.html:
+      bayt: 93262
+      sha256: 7412d790612ba8534b216c69e100d52e6ae2e391a50e1d792f588d0672d5f39e
+    sabah.html:
+      bayt: 80565
+      sha256: abae11d262c8ebfbd5681b56f87a18def4c2b10a3106755013592c5457134dd2
+    sal.html:
+      bayt: 116385
+      sha256: 7d9c63d9d66c960bf36b24a407e7d558f1aee50d03ec424f9baf6aed8368a1be
+    sonra.html:
+      bayt: 75631
+      sha256: 77422c5be020a34eb1ba66dce1214f41db7d7520afb7eb575f1d18602e3c2bb5
+  tarih: '2026-12-22'
 northeuralex:
 - adres: raw.githubusercontent.com/lexibank/northeuralex/master/cldf/
   dosyalar:
@@ -1269,30 +1318,51 @@ tatoeba:
 tdk-portal:
 - adres: sozluk.gov.tr/gts?ara=<madde>
   dosyalar:
+    akşam.json:
+      bayt: 3023
+      sha256: 52858eed9c4fa4909f0737456edffd1d9aeb98abde44f369dd7ee90ee796849c
     at.json:
       bayt: 5858
       sha256: c17e13e189c3f8d6d61633221762bf93874287c788d4bb0fa9c2b4dc690beef7
     az.json:
       bayt: 4115
       sha256: 208e7d2ecbb85939493e9e5d2820fcee3e733578c969096b0efb35a9b0af9375
+    beklemek.json:
+      bayt: 3738
+      sha256: 3dfe8b317a0279555aafde3012fa24337b51ae5ab5b1347137cd69935a55849a
+    bütün.json:
+      bayt: 3259
+      sha256: da9354298ba6c4233650a033bc77ca7fd03889e701d9bf545fceb3d2969296ef
     girmek.json:
       bayt: 7133
       sha256: 7ceb7f7bf63670c599fbeca54fae960db884e3d21801e460e78eda045f11acd3
     gök.json:
       bayt: 3588
       sha256: 2eec483e3bab2a90acb02a9d78b538b8e8e5e1b4ef8883f0ca3647c7ee0f7162
+    hep.json:
+      bayt: 1841
+      sha256: 6d60b6ea6aa590ca332a5276e282ba947690883c359eb96e5fe50cac2cad711e
     inek.json:
       bayt: 1744
       sha256: 3725f080d5d6cf1ac44e69e9b6ec0572af4dae558bf9b55f5a9e5e2a70376061
     için.json:
       bayt: 5555
       sha256: ddf5543f8b99e528b2b02e5959dad4c8e3784e9e6820e9b923dde5dedcd124d7
+    kaç.json:
+      bayt: 2060
+      sha256: 205d4b5f3f770a7256d07e80b97fdad708857f60aa8f5e007087f47457fdb458
     kendi.json:
       bayt: 8384
       sha256: f2f10451d95e9c9e1a44386bd2426d1d1efba97142ec94e589096e85513fc5cc
+    koymak.json:
+      bayt: 4748
+      sha256: bf8c330ce8333edcf41a452d6905a7207454b266b17ae4ca21ba1d6bac3d46a0
     koyun.json:
       bayt: 3758
       sha256: a6d96226046ce8db025d7fb90360c6546306f170fd14ee90d38b972adf86608e
+    kurt.json:
+      bayt: 5960
+      sha256: a78c729bb254a4f55986fba548c6c1b781627df5e5ce39fbe1d55bb94fceda29
     kız.json:
       bayt: 2977
       sha256: 1cf26c24557f22306d599b04a68542491edafca9b8fdbe5da1d1886960303152
@@ -1305,9 +1375,15 @@ tdk-portal:
     oğul.json:
       bayt: 2896
       sha256: d5ee5724e6eb1f510674b46a9dbc10ee34f5b4c21f766021a9afbe5f9168a117
+    sabah.json:
+      bayt: 2958
+      sha256: 35b5d77ce2e17884b76aa4cccdb40d38267e34dfde3f143084e7f2243c34398e
     sevmek.json:
       bayt: 2771
       sha256: 9bf2166a23d3327ed3e8a61aef7a89ab0d6721646b0fee58736bdf24573169c1
+    sonra.json:
+      bayt: 2681
+      sha256: c58da18d961296775399358694023fa69126aca094f7f70f41c8aae9c22e18fc
     sığır.json:
       bayt: 1856
       sha256: 4c02311206da481bcb2e8d4c911a902cfd7525aecac692285cd03b17aef0b844
@@ -1757,12 +1833,27 @@ wiktionary-ana-turkce:
     bol-.txt:
       bayt: 1782
       sha256: bf93e5806c0151d2c7a8fb81f1e3c8337d43c836c95a26b11038b205f4c121af
+    bütün.txt:
+      bayt: 1066
+      sha256: 70492e78656e2bea1bf9205ed56030b56bad36101dd9fa487fdcc1d9a9a5a2be
+    bȫrü.txt:
+      bayt: 1397
+      sha256: e4321b35910aedf19b7317bd02e21b1d9a268a8a60bd5e0f22a64f017650675d
     ingek.txt:
       bayt: 1886
       sha256: 67db14ad1c31b2d792aa07d3225735a19935bccf63a4545db3dfd7e1ccdc462c
+    kamug.txt:
+      bayt: 1557
+      sha256: 098e206972d2a73b1e13c6118b2a8e74e9a7eec4e09698edeefd424951b66e21
+    karïškïr.txt:
+      bayt: 1047
+      sha256: 21f032a588df7c73629a6d74a21dc0f8c0b0b2bf276cb31dfd93633e0fd6c7fb
     kentü.txt:
       bayt: 927
       sha256: f6e233174bd394a35d7e9286894cda1008ddbfb0fc5a67d365fdc57e38b13fdc
+    kod-.txt:
+      bayt: 1133
+      sha256: 8a579d1b2be706b85945a22ec1e9500fcd0db9f34d4615029188fafb814d028b
     kï̄rᶻ.txt:
       bayt: 2893
       sha256: 39c7cdbc28c9d0a41b59e6f04ce5c51352a1f49b192ffb189b8077d81cbf07ab
@@ -1772,9 +1863,21 @@ wiktionary-ana-turkce:
     kōnʸ.txt:
       bayt: 3973
       sha256: e97dd195a8cf7f118026d91e0112d15baf965e0b79777273fc7364dee72be20b
+    kǖd-.txt:
+      bayt: 2743
+      sha256: 9e75f00fcd76ed42b5b595271c3587b782950fe1f73644174eb9d138555194f0
+    kǟčä.txt:
+      bayt: 2045
+      sha256: 6abf0ae6493638db1639e24119bfcb672f532dcfee07ca3a37c71cf6c150b2f7
+    nǟčä.txt:
+      bayt: 970
+      sha256: f917db6004eaf602905967c9c18fd32bc9764513a8a2b9330a9839fa34fa8838
     ogul.txt:
       bayt: 2413
       sha256: 5db4b9c2e94fc06346cfcf939b043a774ace676f69ed4d270ac05953427f94eb
+    sal-.txt:
+      bayt: 1291
+      sha256: 2b432f637768e30b16f9c89df3f591194644f9de90f3496ab2c48cf255f49df3
     sarïk.txt:
       bayt: 664
       sha256: 65c024f2b0609b4e6584f0197596d38a45e3aaa1a4f5fe83f4b356055fd72183
@@ -1784,6 +1887,9 @@ wiktionary-ana-turkce:
     sïgïr.txt:
       bayt: 1153
       sha256: c44d512da3e0b51ed6e4f0c53657ecaf4140eddbaacbe50cd671a32b9172b724
+    taŋ.txt:
+      bayt: 1235
+      sha256: f042a4b4f1d7894f86f4d577d16f0548ba2f6c4c47d61fa97086b014ebdb0941
     yōl.txt:
       bayt: 1491
       sha256: 99db825b6bb33f160a1722769443c0331a011a2499b27735b24897b121569633
@@ -1796,6 +1902,9 @@ wiktionary-ana-turkce:
     čïk-.txt:
       bayt: 1881
       sha256: 05dd793aec4a3033c4eaa67b177ce0cfe86ac65fce09540c785d6d4724d35067
+    ērtä.txt:
+      bayt: 848
+      sha256: 89c63a25de2bc51539eb4bd5e2e2678ca28fb7b3714a97368aa394e1cefbfd35
     ūd.txt:
       bayt: 649
       sha256: d47551939f1fd6d20424c2581b886b89c2502d8d60ed2c935e3fbe5f3c3e7e83
