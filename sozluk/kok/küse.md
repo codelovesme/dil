@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 1/7 · tanık 3 (kaynaklı %67) · kaynak 2 · yabancı kayıt 0 · denetim ◐2 ⚠1**
+**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓1 ◐2**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -39,10 +39,12 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Kıpçak kolu | Güney Altayca |  | **küünze** | кӱӱнзе |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Kıpçak kolu | Güney Altayca |  | **küünze** | кӱӱнзе |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Sibirya kolu | Tuvaca |  | **küze** | күзе |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
 
 ## Kaynakça
 
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 1 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

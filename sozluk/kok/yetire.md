@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 0/7 · tanık 2 (kaynaklı %50) · kaynak 1 · yabancı kayıt 0 · denetim ◐1 ⚠1**
+**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ◑1 ◐1**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -30,9 +30,10 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Kıpçak kolu | Güney Altayca |  | **jetire** | јетире |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Kıpçak kolu | Güney Altayca |  | **jetire** | јетире |  | [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ◑ kısmen (biçim) |  |
 | Sibirya kolu | Tuvaca |  | **çedir** | чедир |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
 
 ## Kaynakça
 
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

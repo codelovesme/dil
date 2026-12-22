@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 22/40 · ağızlar 0/89 · duraklar 0/7 · tanık 22 (kaynaklı %86) · kaynak 4 · yabancı kayıt 0 · denetim ✓17 ◐2 ⚠3**
+**seviye 0 · diller 22/40 · ağızlar 0/89 · duraklar 0/7 · tanık 22 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓17 ◐5**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -39,20 +39,20 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | Kıpçak kolu | Tatarca |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı | Apertium: -{D}{A}. |
 | Kıpçak kolu | Başkurtça |  | **la** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Apertium: -{L}{A}. Başkurtçada ünlüden sonra la. |
 | Kıpçak kolu | Kırım Tatarcası |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-cekim](../../kaynaklar/KAYNAKLAR.md#wiktionary-cekim) | ✓ doğrulandı | Apertium: -{D}{A}. |
-| Kıpçak kolu | Karayca |  | **da** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba'da bu dil için veri yok ya da yetersiz). |
+| Kıpçak kolu | Karayca |  | **da** |  |  | [csato-karayca](../../kaynaklar/KAYNAKLAR.md#csato-karayca) | ◐ tek kaynak | Tek kaynak: iki makale aynı araştırmacının (Trakay ve Haliç ağızları). |
 | Kıpçak kolu | Kumukça |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak | Apertium: -{D}{A}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı. |
 | Kıpçak kolu | Karaçay-Malkarca |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Apertium: -{D}{A}. |
 | Kıpçak kolu | Kazakça |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-cekim](../../kaynaklar/KAYNAKLAR.md#wiktionary-cekim), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı | Apertium: -{D}{A}. |
 | Kıpçak kolu | Karakalpakça |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak | Apertium: -{D}{A}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı. |
 | Kıpçak kolu | Nogayca |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Apertium: -{D}{A}. |
-| Kıpçak kolu | Sibirya Tatarcası |  | **ta** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba'da bu dil için veri yok ya da yetersiz). |
+| Kıpçak kolu | Sibirya Tatarcası |  | **ta** |  |  | [yusupov-tatar](../../kaynaklar/KAYNAKLAR.md#yusupov-tatar) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırgızca |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-cekim](../../kaynaklar/KAYNAKLAR.md#wiktionary-cekim), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı | Apertium: -{D}{A}. |
 | Kıpçak kolu | Güney Altayca |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Apertium: -{D}{A}. |
 | Karluk kolu | Özbekçe |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-cekim](../../kaynaklar/KAYNAKLAR.md#wiktionary-cekim), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı | Apertium: -da. |
 | Karluk kolu | Uygurca |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-cekim](../../kaynaklar/KAYNAKLAR.md#wiktionary-cekim), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı | Apertium: -{D}{A}. |
 | Sibirya kolu | Tuvaca |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Apertium: -{D}{A}. Tatoeba'da tek örnek; zayıf kanıt. |
 | Sibirya kolu | Hakasça |  | **da** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Apertium: -{D}{A}. |
-| Sibirya kolu | Şorca |  | **ta** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba'da bu dil için veri yok ya da yetersiz). |
+| Sibirya kolu | Şorca |  | **ta** |  |  | [babaturk-2020](../../kaynaklar/KAYNAKLAR.md#babaturk-2020) | ◐ tek kaynak |  |
 
 ## Kaynakça
 
@@ -60,3 +60,6 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 9 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 7 tanık
 - [Wiktionary — dil maddelerindeki çekim (declension) tabloları](../../kaynaklar/KAYNAKLAR.md#wiktionary-cekim) — 6 tanık
+- [Csató, É. Á. — Karayca: Lithuanian Karaim (TDD 2012) ve Southwest (Halich) Karaim (JofEL 13/23, 2023)](../../kaynaklar/KAYNAKLAR.md#csato-karayca) — 1 tanık
+- [Babatürk, S. 2020 — Şor Türklerinin bilmeceleri (MANAS Sosyal Araştırmalar Dergisi 9/3)](../../kaynaklar/KAYNAKLAR.md#babaturk-2020) — 1 tanık
+- [Yusupov, F. — Tatar Türkçesi ağızları: geçmiş zaman (Türkbilig 24, 2012) ve şimdiki zaman ortaçları II (Avrasya UAD 3/5, 2014)](../../kaynaklar/KAYNAKLAR.md#yusupov-tatar) — 1 tanık

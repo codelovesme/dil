@@ -5,7 +5,7 @@
   "kavram": 302,
   "kok": 861,
   "tanik": 9242,
-  "kaynak": 177,
+  "kaynak": 197,
   "dil": 40
  },
  "sayfalar": [
@@ -5919,6 +5919,7 @@
     "nan",
     "ran",
     "tan",
+    "tañ",
     "ttan"
    ]
   },
@@ -6124,6 +6125,7 @@
    "anahtar": [
     "n",
     "u",
+    "y",
     "ñ"
    ]
   },
@@ -6938,13 +6940,15 @@
    "ad": "bazı",
    "alt": "some, certain",
    "yol": "sozluk/temel/bazi.md",
-   "ozet": "Ortak dil: keybir · Ana Türkçe tahmini: keybir · En çok kişinin anladığı: käbir",
+   "ozet": "Ortak dil: kaybir · Ana Türkçe tahmini: keybir · En çok kişinin anladığı: käbir",
    "anahtar": [
     "bazi",
     "bazı",
     "bägze",
     "bäzi",
     "kayber",
+    "kaybir",
+    "kayhıber",
     "keebir",
     "keybir",
     "kezik",
@@ -7212,7 +7216,7 @@
     "bügin",
     "bügün",
     "payan",
-    "pügün"
+    "pün"
    ]
   },
   {
@@ -9103,7 +9107,7 @@
     "tila",
     "tile",
     "tilä",
-    "xahla",
+    "xala",
     "xohla"
    ]
   },
@@ -9849,7 +9853,7 @@
    "ad": "koş-",
    "alt": "run",
    "yol": "sozluk/temel/kos.md",
-   "ozet": "Ortak dil: yügür · Ana Türkçe tahmini: çap · En çok kişinin anladığı: koş",
+   "ozet": "Ortak dil: jügür · Ana Türkçe tahmini: çap · En çok kişinin anladığı: koş",
    "anahtar": [
     "dügür",
     "hüür",
@@ -9868,6 +9872,7 @@
     "yüger",
     "yügür",
     "yükür",
+    "yüğür",
     "çap",
     "çop",
     "çup",
@@ -10294,6 +10299,7 @@
     "niyä",
     "niçin",
     "niçün",
+    "niñä",
     "toğo",
     "çop"
    ]
@@ -13841,7 +13847,7 @@
     "bügen",
     "bügin",
     "bügün",
-    "pügün",
+    "pün",
     "бугюн",
     "буьгуьн",
     "бюгюн",
@@ -13851,7 +13857,7 @@
     "бөгүн",
     "бөгөн",
     "бӱгӱн",
-    "пӱгӱн",
+    "пӱӱн",
     "بۈگۈن"
    ]
   },
@@ -14692,6 +14698,7 @@
     "nan",
     "ran",
     "tan",
+    "tañ",
     "ttan"
    ]
   },
@@ -15282,6 +15289,7 @@
    "ozet": "23 tanık, en eski günümüz",
    "anahtar": [
     "n",
+    "y",
     "ñ"
    ]
   },
@@ -16854,14 +16862,16 @@
    "ozet": "6 tanık, en eski günümüz",
    "anahtar": [
     "kayber",
+    "kaybir",
+    "kayhıber",
     "keebir",
     "keybir",
     "käbir",
+    "кай бир",
     "кайбер",
-    "кейбир",
     "кейбір",
     "кээбир",
-    "ҡайбер"
+    "ҡайһы бер"
    ]
   },
   {
@@ -19030,8 +19040,10 @@
     "nigä",
     "niyä",
     "niyə",
+    "niñä",
     "неге",
-    "нигә"
+    "нигә",
+    "ниңә"
    ]
   },
   {
@@ -22526,9 +22538,9 @@
    "yol": "sozluk/kok/xohla.md",
    "ozet": "2 tanık, en eski günümüz",
    "anahtar": [
-    "xahla",
+    "xala",
     "xohla",
-    "خاھلا"
+    "خالا"
    ]
   },
   {
@@ -25881,6 +25893,166 @@
    "alt": "ersoz-ahiska",
    "yol": "kaynaklar/KAYNAKLAR.md#ersoz-ahiska",
    "ozet": "Ahıska ağzının ses ve biçim özelliklerinin Türkiye Türkçesi ağızlarıyla karşılaştırması; karşılaştırma tablosunda örn. 'bana' için bahan/bene.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)",
+   "alt": "dinar-2015",
+   "yol": "kaynaklar/KAYNAKLAR.md#dinar-2015",
+   "ozet": "Yöre etiketli ağız cümleleri; Denizli, Muğla, Manisa, Aydın, Afyon, Antalya, Ankara, Rize, Giresun ağız kitaplarından aktarır (ikincil derleme).",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Tor, G. 2014 — Mersin (İçel) ve Kıbrıs Türk ağızlarında geniş zaman çekimi (62/2)",
+   "alt": "tor-2014",
+   "yol": "kaynaklar/KAYNAKLAR.md#tor-2014",
+   "ozet": "Mersin ve Kıbrıs köylerinden yer etiketli konuşma cümleleri.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Yılmaz Çal, G. & Altunsu, A. 2024 — Rize Ketenli Köyü ağzından Derleme Sözlüğü'ne katkılar",
+   "alt": "yilmaz-cal-2024",
+   "yol": "kaynaklar/KAYNAKLAR.md#yilmaz-cal-2024",
+   "ozet": "Rize'nin Ketenli köyünden örnek cümleli söz derlemesi.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Acar, E. 2025 — Sinop ili ağızlarında zarf-fiil ekleri (SUTAD 66)",
+   "alt": "acar-2025",
+   "yol": "kaynaklar/KAYNAKLAR.md#acar-2025",
+   "ozet": "Sinop'un ilçe ve köylerinden yer etiketli, çevirili cümleler.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Özden, M. 2018 — Batı Trakya Türk ağızlarında şimdiki zaman ekinin varyantları üzerine (Trakya Üniv. EFD 8/16)",
+   "alt": "ozden-2018",
+   "yol": "kaynaklar/KAYNAKLAR.md#ozden-2018",
+   "ozet": "İskeçe ve Gümülcine metinlerinden numaralı cümleler.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Kemik, F. & Jable, E. 2025 — Prizren Türk ağzında Eski Anadolu Türkçesi yansıması: hem/em (Türkiyat Mecmuası 35)",
+   "alt": "kemik-jable-2025",
+   "yol": "kaynaklar/KAYNAKLAR.md#kemik-jable-2025",
+   "ozet": "Prizren ağzı üzerine dört çalışmadan alınmış, çevirili cümleler.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Koç, R. 2023 — Kuzey Makedonya Kalkandelen ağzının ses özellikleri (Temel Eğitim Dergisi 18)",
+   "alt": "koc-2023",
+   "yol": "kaynaklar/KAYNAKLAR.md#koc-2023",
+   "ozet": "Kalkandelen'den derlenmiş ağız metni ve ses özellikleri.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Sülçevsi, İ. & Sülçevsi, N. 2013 — Kosova Türkçesi: İpek değişkesi (TDD/JofEL)",
+   "alt": "sulcevsi-2013",
+   "yol": "kaynaklar/KAYNAKLAR.md#sulcevsi-2013",
+   "ozet": "İpek'ten çevirili konuşma metinleri.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Efendioğlu, S. 2018 — Ağrı ili ağızlarından derlemeler (Atatürk Üniv. SBED 22/3)",
+   "alt": "efendioglu-2018",
+   "yol": "kaynaklar/KAYNAKLAR.md#efendioglu-2018",
+   "ozet": "Ağrı'dan dokuz ağız metni; dördüncüsü Eleşkirt'teki bir Ahıska göçmeninden (2008).",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Gülensoy, T. 1979 — Erzurum ağzı ile \"Hâtemi Tâ'i Masalı\" (Türkoloji Dergisi 8/1)",
+   "alt": "gulensoy-1979",
+   "yol": "kaynaklar/KAYNAKLAR.md#gulensoy-1979",
+   "ozet": "Erzurumlu masalcı Behçet Mahir'in 1974'te banda alınmış masalının sesçil yazıyla tam metni. PDF'in metin katmanı taramadan; işaretler yer yer bozuk.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Eryiğit, C. 2023 — Bucak (Burdur) ağzından Derleme Sözlüğü'ne katkılar (Karadeniz Araştırmaları 80)",
+   "alt": "eryigit-2023",
+   "yol": "kaynaklar/KAYNAKLAR.md#eryigit-2023",
+   "ozet": "Bucak ağzından örnek cümleli söz derlemesi.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Şık, Ü. & Dinar, T. 2023 — Antalya Honamlı Yörüklerinde şimdiki ve geçmiş zaman kullanımları (SDÜ SBE Dergisi 47)",
+   "alt": "sik-dinar-2023",
+   "yol": "kaynaklar/KAYNAKLAR.md#sik-dinar-2023",
+   "ozet": "Honamlı Yörüklerinden numaralı konuşma cümleleri.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Özdemirel, S. 2021 — Niğde yöresinden (Dündarlı kasabası) Derleme Sözlüğü'ne katkılar II",
+   "alt": "ozdemirel-2021",
+   "yol": "kaynaklar/KAYNAKLAR.md#ozdemirel-2021",
+   "ozet": "Dündarlı ağzından örnek cümleli söz derlemesi.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Okan, C. 2024 — Anadolu ağızlarında -(I)l- çatı ekinin fonksiyonları (Korkut Ata 16)",
+   "alt": "okan-2024",
+   "yol": "kaynaklar/KAYNAKLAR.md#okan-2024",
+   "ozet": "Yer etiketli ağız cümleleri (Antalya/Gündoğmuş, Kırıkkale, Karaman…).",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Däbritz, C. L. 2023 — Dolgan (JofEL 13/23)",
+   "alt": "dabritz-2023",
+   "yol": "kaynaklar/KAYNAKLAR.md#dabritz-2023",
+   "ozet": "Dolganca kısa dilbilgisi ve INEL derleminden ekleri ayrılmış, çevirili metin.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Csató, É. Á. — Karayca: Lithuanian Karaim (TDD 2012) ve Southwest (Halich) Karaim (JofEL 13/23, 2023)",
+   "alt": "csato-karayca",
+   "yol": "kaynaklar/KAYNAKLAR.md#csato-karayca",
+   "ozet": "İki makale, aynı araştırmacı: Trakay ağzının ek dizgesi ve Haliç ağzından ekleri ayrılmış, çevirili metin. Bağımsızlık sayımında tek kaynaktır.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Öztürk, A. 2018 — Kuman, Memlûk, Ermeni Kıpçak ve Karay Türkçelerindeki kip eklerinde görülen farklılıklar (RumeliDE Özel Sayı 4)",
+   "alt": "ozturk-2018",
+   "yol": "kaynaklar/KAYNAKLAR.md#ozturk-2018",
+   "ozet": "Kip ve olumsuzluk ekleri; Karayca örnekler başka bir dilbilgisinden (KTD) aktarılır.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Babatürk, S. 2020 — Şor Türklerinin bilmeceleri (MANAS Sosyal Araştırmalar Dergisi 9/3)",
+   "alt": "babaturk-2020",
+   "yol": "kaynaklar/KAYNAKLAR.md#babaturk-2020",
+   "ozet": "Kiril ve Latin yazılı, çevirili Şorca bilmeceler; Şorca yayınlardan derlenmiş.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Kürüm, M. 2026 — Halaç Türkçesinin arkaik fonolojik ve morfolojik göstergeleri (GÜSBD 17/2)",
+   "alt": "kurum-2026",
+   "yol": "kaynaklar/KAYNAKLAR.md#kurum-2026",
+   "ozet": "Halaççanın eski ses ve ek özellikleri; örnekler Cemrasi'nin metinlerinden.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Yusupov, F. — Tatar Türkçesi ağızları: geçmiş zaman (Türkbilig 24, 2012) ve şimdiki zaman ortaçları II (Avrasya UAD 3/5, 2014)",
+   "alt": "yusupov-tatar",
+   "yol": "kaynaklar/KAYNAKLAR.md#yusupov-tatar",
+   "ozet": "İki makale, aynı araştırmacı: ağız etiketli, çevirili cümleler; Sibirya Tatarcasından (Tobol-İrtiş, Baraba) çok örnek var. Yalnız o etiketli cümleler kullanıldı",
    "anahtar": []
   },
   {

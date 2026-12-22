@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 19/40 · ağızlar 0/89 · duraklar 1/7 · tanık 20 (kaynaklı %95) · kaynak 6 · yabancı kayıt 0 · denetim ✓12 ◑3 ◐4 ⚠1**
+**seviye 0 · diller 19/40 · ağızlar 0/89 · duraklar 1/7 · tanık 20 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓13 ◑3 ◐4**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -56,13 +56,14 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 | Karluk kolu | Uygurca |  | **bügün** | بۈگۈن |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | **bügün** | бүгүн |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Sibirya kolu | Tuvaca |  | **bögün** | бөгүн |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
-| Sibirya kolu | Hakasça |  | **pügün** | пӱгӱн |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Sibirya kolu | Hakasça |  | **pün** | пӱӱн |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Biçim düzeltildi: kaynaksız "pügün" (пӱгӱн) yazılmıştı; iki kaynak da kaynaşmış пӱӱн veriyor. Ünlü uzundur. |
 
 ## Kaynakça
 
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 17 tanık
-- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 14 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 15 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 7 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 6 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık

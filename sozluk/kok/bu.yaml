@@ -10,7 +10,7 @@ etimoloji: Ana Türkçe *bu; eğik durumlar en eski metinlerden beri m-'li gövd
   burada gibi b-'li eğik biçimleri genelleştirmiştir; Özbekçe ve Uygurca munda ~ bunda ikiliğini
   korur. Kazakça, Karakalpakça ve Başkurtçada -l eklenmiş biçim (bul, bıl), Güney Sibirya'da
   başta p- (pu, po), Sayan'da o (bo).
-kaynak: savelyev-turkic; clauson
+kaynak: savelyev-turkic; clauson; acar-2025; dinar-2015; efendioglu-2018; eryigit-2023; gulensoy-1979; kemik-jable-2025; okan-2024; ozden-2018; sulcevsi-2013; tor-2014; yilmaz-cal-2024
 
 taniklar:
   - dil: otk
@@ -129,16 +129,16 @@ taniklar:
   - {atif: 'dmitrijev1955, osmanov1966; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 7511 kez; UD_Tatar-NMCTT: baş biçim; ASJP TATAR_2: bu', bicim: bu, dil: tat, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'rassadin1971, rassadin2005', bicim: bo, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 48981 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP TURKISH: bu', bicim: bu, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
-  - {dil: tur-ahiska, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-bkaradeniz, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-brumeli, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-dkaradeniz, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-drumeli, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-ege, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-erzurum, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-kibris, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-orta, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-teke, bicim: bu, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-ahiska, bicim: bu, kaynak: efendioglu-2018, atif: 'efendioglu-2018: "bu yiyecaḫlara" (Ağrı/Eleşkirt, Ahıska göçmeni)', denetim: {durum: tek-kaynak, bicim: [efendioglu-2018], anlam: [efendioglu-2018]}}
+  - {dil: tur-bkaradeniz, bicim: bu, kaynak: acar-2025, atif: 'acar-2025: "bu doḳdur" (Sinop/Dikmen)', denetim: {durum: tek-kaynak, bicim: [acar-2025], anlam: [acar-2025]}}
+  - {dil: tur-brumeli, bicim: bu, kaynak: sulcevsi-2013; kemik-jable-2025, atif: 'sulcevsi-2013: "bu Mahir Zatriç" (İpek); kemik-jable-2025: "bu cece" (Prizren)', denetim: {durum: dogrulandi, bicim: [sulcevsi-2013, kemik-jable-2025], anlam: [sulcevsi-2013, kemik-jable-2025]}}
+  - {dil: tur-dkaradeniz, bicim: bu, kaynak: yilmaz-cal-2024, atif: 'yilmaz-cal-2024: "Ḉayĺuḳĺarum bu sene" (Rize/Ketenli)', denetim: {durum: tek-kaynak, bicim: [yilmaz-cal-2024], anlam: [yilmaz-cal-2024]}}
+  - {dil: tur-drumeli, bicim: bu, kaynak: ozden-2018, atif: 'ozden-2018: "eh bu ġıdara" (Batı Trakya)', denetim: {durum: tek-kaynak, bicim: [ozden-2018], anlam: [ozden-2018]}}
+  - {dil: tur-ege, bicim: bu, kaynak: dinar-2015, atif: 'dinar-2015: "bu muhdālıḳ yapdı on sene" (Aydın/Çine)', denetim: {durum: tek-kaynak, bicim: [dinar-2015], anlam: [dinar-2015]}}
+  - {dil: tur-erzurum, bicim: bu, kaynak: gulensoy-1979, atif: 'gulensoy-1979: "bu cinayeti, bu soyğunnuği" (Erzurum, masalcı Behçet Mahir)', denetim: {durum: tek-kaynak, bicim: [gulensoy-1979], anlam: [gulensoy-1979]}}
+  - {dil: tur-kibris, bicim: bu, kaynak: tor-2014, atif: 'tor-2014: "bu gızı isderim" (Kıbrıs)', denetim: {durum: tek-kaynak, bicim: [tor-2014], anlam: [tor-2014]}}
+  - {dil: tur-orta, bicim: bu, kaynak: dinar-2015; okan-2024, atif: 'dinar-2015: "yoħsan şo, bu, yerdim" (Ankara/Evren); okan-2024: "bu cāmi elli yėdide yapıldı" (Kırıkkale)', denetim: {durum: dogrulandi, bicim: [dinar-2015, okan-2024], anlam: [dinar-2015, okan-2024]}}
+  - {dil: tur-teke, bicim: bu, kaynak: eryigit-2023, atif: 'eryigit-2023: "ıspanak ettiK bu sene" (Burdur/Bucak)', denetim: {durum: tek-kaynak, bicim: [eryigit-2023], anlam: [eryigit-2023]}}
   - {atif: 'baskakov1968, khamzajev1968; apertium-tuk.tuk.lexc: sözlükte var; tatoeba tuk_sentences: 527 kez', bicim: bu, dil: tuk, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var; tatoeba tyv_sentences: 10 kez', bicim: bo, dil: tyv, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 959 kez; UD_Uyghur-UDT: baş biçim', bicim: bu, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}

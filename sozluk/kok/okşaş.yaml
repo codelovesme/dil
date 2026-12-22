@@ -5,12 +5,12 @@ koken: türkçe
 kavramlar:
 - gibi
 etimoloji: okşa- 'benzemek' fiilinden -ş ile türemiş görünür (Uygurca oxşa- 'benze-'). Denetlenmedi.
-kaynak: ''
+kaynak: wiktionary-madde
 
 taniklar:
   - {dil: uig, bicim: oxşaş, yazi: ئوخشاش, kaynak: tatoeba, atif: 'tatoeba uig_sentences: 12 kez', not: 'Apertium''da sıfat: ''similar''.', denetim: {durum: kismen, bicim: [tatoeba]}}
-  - {dil: alt, bicim: oşkoş, yazi: ошкош, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
-  - {dil: kjh, bicim: osxas, yazi: осхас, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: alt, bicim: oşkoş, yazi: ошкош, kaynak: wiktionary-madde, atif: 'Wiktionary ошкош (Southern Altai): "similar"; sayfa Verbitskiy, Baskakov ve Balakina''yı gösterir', denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
+  - {dil: kjh, bicim: osxas, yazi: осхас, kaynak: wiktionary-madde, atif: Wiktionary ошкош sayfasında Hakasça akraba olarak осхас, denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
 
 yok: {}
 tarihi_yok: {}

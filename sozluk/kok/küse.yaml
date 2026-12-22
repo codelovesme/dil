@@ -7,12 +7,12 @@ kavramlar:
 - iste
 etimoloji: Eski Türkçe küse:- 'istemek, özlemek' (Clauson s. 749). Tuvaca küze- ve Altayca küünze-
   buraya bağlandı; Altayca biçim küün 'gönül' ile de ilişkili olabilir, denetlenmedi.
-kaynak: clauson
+kaynak: clauson; elegant-lexicon; tatoeba
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: küse, kaynak: clauson, atif: Clauson s. 749, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: tyv, bicim: küze, yazi: күзе, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "желать, хотеть"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
-  - {dil: alt, bicim: küünze, yazi: кӱӱнзе, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: alt, bicim: küünze, yazi: кӱӱнзе, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, Altay, "want": кӱӱнзе- (küünze-); tatoeba alt_sentences: кӱӱнзеген, кӱӱнзейдим', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
 
 yok: {}
 tarihi_yok: {}

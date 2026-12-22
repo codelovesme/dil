@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 24/40 · ağızlar 0/89 · duraklar 0/7 · tanık 2 (kaynaklı %50) · kaynak 2 · yabancı kayıt 0 · denetim ✓1 ⚠1**
+**seviye 0 · diller 24/40 · ağızlar 0/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓1 ◐1**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -31,7 +31,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Sibirya kolu | Sahaca (Yakutça) |  | **ta** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı | Apertium: -{t}{A}. Ünsüzden sonra a. |
-| Sibirya kolu | Dolganca |  | **ta** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba'da bu dil için veri yok ya da yetersiz). |
+| Sibirya kolu | Dolganca |  | **ta** |  |  | [dabritz-2023](../../kaynaklar/KAYNAKLAR.md#dabritz-2023) | ◐ tek kaynak |  |
 | | Türkiye Türkçesi | | — | | | | | kök yok: yerine sı (ek-sı) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine sı (ek-sı) |
 | | Gagavuzca | | — | | | | | kök yok: yerine sı (ek-sı) |
@@ -57,5 +57,6 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 ## Kaynakça
 
+- [Däbritz, C. L. 2023 — Dolgan (JofEL 13/23)](../../kaynaklar/KAYNAKLAR.md#dabritz-2023) — 1 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

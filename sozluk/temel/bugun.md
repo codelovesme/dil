@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bugün](../kok/bugün.md) | türkçe | 0.99 (*bögün*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~188 milyon (%97, *bugün*) |  |
+| [bugün](../kok/bugün.md) | türkçe | 0.98 (*bögün*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~188 milyon (%97, *bugün*) |  |
 | [payan](../kok/payan.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *bögün* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %88, Kazakça %88, Karakalpakça %88, Özbekçe %90, Başkurtça %95, Kırım Tatarcası %95, Kumukça %95, Uygurca %95, Sahaca %95, Türkiye Türkçesi %95, Gagavuzca %95, Azerbaycan Türkçesi %95, Türkmence %95, Karaçay-Malkarca %95, Kırgızca %95, Tuvaca %100.
@@ -114,16 +114,16 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | bögün ↑ | bögün ↑ | bögün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | bögün ↑ | bögün ↑ | bögün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | bögün ↑ | bögün ↑ | bögün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | pügün | pügün | pügün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | pügün | pügün | pügün | pügün |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pügün | pügün | pügün | pügün |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | pügün ↑ | pügün ↑ | pügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pügün ↑ | pügün ↑ | pügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | pügün ↑ | pügün ↑ | pügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pügün ↑ | pügün ↑ | pügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | pügün ↑ | pügün ↑ | pügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | pügün ↑ | pügün ↑ | pügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pügün ↑ | pügün ↑ | pügün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | pün | pün | pün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | pün | pün | pün | pün |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pün | pün | pün | pün |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | pün ↑ | pün ↑ | pün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pün ↑ | pün ↑ | pün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | pün ↑ | pün ↑ | pün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pün ↑ | pün ↑ | pün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | pün ↑ | pün ↑ | pün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | pün ↑ | pün ↑ | pün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pün ↑ | pün ↑ | pün ↑ |  |
 
 ## Dillerdeki biçimler
 
@@ -148,7 +148,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Karluk kolu | Uygurca |  | bügün |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | bügün |  |
 | Sibirya kolu | Tuvaca |  | bögün |  |
-| Sibirya kolu | Hakasça |  | pügün |  |
+| Sibirya kolu | Hakasça |  | pün |  |
 
 **Tarihî tanıklar:** Eski Türkçe *bökün*.
 

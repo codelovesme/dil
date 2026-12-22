@@ -9,7 +9,7 @@ etimoloji: Ana Türkçe *kem, soru gövdesi *ka-'dan türemiştir (krş. kaç, k
   Türkçede ünlü daralmış (kim), Kıpçak-Bulgar, Altay ve Yenisey dillerinde e korunmuş (kem);
   Çuvaşça kam, Volga Bulgarcası kem. Eski Türkçeden beri "kim ki, ki" anlamında ilgi zamiri
   ve bağlaç olarak da kullanılır (ki'nin kaynağı); kimse, kimerse, kimesne türevleri.
-kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce
+kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; dinar-2015; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; tor-2014
 
 taniklar:
   - dil: otk
@@ -131,14 +131,14 @@ taniklar:
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 3887 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP TURKISH: kim', bicim: kim, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {dil: tur-ahiska, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
   - {dil: tur-bkaradeniz, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-brumeli, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-brumeli, bicim: kim, kaynak: kemik-jable-2025; koc-2023, atif: 'kemik-jable-2025: "kim isterse" (Prizren); koc-2023: "kim ülmiştır" (Kalkandelen)', denetim: {durum: dogrulandi, bicim: [kemik-jable-2025, koc-2023], anlam: [kemik-jable-2025, koc-2023]}}
   - {dil: tur-dkaradeniz, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-drumeli, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-ege, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-erzurum, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-kibris, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-drumeli, bicim: kim, kaynak: ozden-2018, atif: 'ozden-2018: "kim bıraķcaķ seni" (Batı Trakya)', denetim: {durum: tek-kaynak, bicim: [ozden-2018], anlam: [ozden-2018]}}
+  - {dil: tur-ege, bicim: kim, kaynak: dinar-2015, atif: 'dinar-2015: "kim gelirseñ hȫlü" (Denizli/Acıpayam)', denetim: {durum: tek-kaynak, bicim: [dinar-2015], anlam: [dinar-2015]}}
+  - {dil: tur-erzurum, bicim: kim, kaynak: gulensoy-1979, atif: 'gulensoy-1979: "kim götürlyir belli deil" (Erzurum, masalcı Behçet Mahir)', denetim: {durum: tek-kaynak, bicim: [gulensoy-1979], anlam: [gulensoy-1979]}}
+  - {dil: tur-kibris, bicim: kim, kaynak: tor-2014, atif: 'tor-2014: "Kimsiŋiz" (Kıbrıs, Dilekkaya/Lefkoşa)', denetim: {durum: tek-kaynak, bicim: [tor-2014], anlam: [tor-2014]}}
   - {dil: tur-orta, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-teke, bicim: kim, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-teke, bicim: kim, kaynak: eryigit-2023, atif: 'eryigit-2023: "kim varısa, ev" (Burdur/Bucak)', denetim: {durum: tek-kaynak, bicim: [eryigit-2023], anlam: [eryigit-2023]}}
   - {atif: 'baskakov1968, khamzajev1968; apertium-tuk.tuk.lexc: sözlükte var; tatoeba tuk_sentences: 63 kez', bicim: kim, dil: tuk, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var; tatoeba tyv_sentences: 2 kez', bicim: kım, dil: tyv, kaynak: savelyev-turkic; apertium; tatoeba, yazi: кым, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 105 kez; UD_Uyghur-UDT: baş biçim', bicim: kim, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}

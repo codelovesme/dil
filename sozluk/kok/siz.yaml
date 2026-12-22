@@ -10,7 +10,7 @@ etimoloji: >-
   dillerinde çokluk eki -lAr eklenmiş türev yaygındır (siler, sler, sirer); Sahaca ve
   Dolgancada genişlemiş biçim (ehigi). Saygı tekili olarak kullanımı 11. yüzyılda
   Kâşgarlı'da kayıtlıdır.
-kaynak: wiktionary-ana-turkce; clauson
+kaynak: wiktionary-ana-turkce; clauson; dinar-2015; elegant-lexicon; eryigit-2023; gulensoy-1979; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -136,21 +136,21 @@ taniklar:
   - {dil: chv, bicim: esir, yazi: эсир, kaynak: wiktionary-ana-turkce; apertium; tatoeba, not: Oğur -r; başta e-. Miras., atif: 'apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 31 kez', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, tatoeba], anlam: [wiktionary-ana-turkce]}}
   - {dil: klj, bicim: siz, kaynak: wiktionary-ana-turkce, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: tur, bicim: siz, kaynak: wiktionary-ana-turkce; apertium; tatoeba; universal-dependencies, atif: 'apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 1646 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, tatoeba, universal-dependencies], anlam: [wiktionary-ana-turkce]}}
-  - {dil: tur-ege, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-teke, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-ege, bicim: siz, kaynak: dinar-2015, atif: 'dinar-2015: "siz bu ine’lerẹ nėyẹ" (Manisa/Sarıgöl)', denetim: {durum: tek-kaynak, bicim: [dinar-2015], anlam: [dinar-2015]}}
+  - {dil: tur-teke, bicim: siz, kaynak: sik-dinar-2023; eryigit-2023, atif: 'sik-dinar-2023: "mi siz dedim" (Antalya, Honamlı Yörükleri); eryigit-2023: "o hayvancā heş bakmadīz mı siz" (Burdur/Bucak)', denetim: {durum: dogrulandi, bicim: [sik-dinar-2023, eryigit-2023], anlam: [sik-dinar-2023, eryigit-2023]}}
   - {dil: tur-orta, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
   - {dil: tur-bkaradeniz, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-dkaradeniz, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-erzurum, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-dkaradeniz, bicim: siz, kaynak: yilmaz-cal-2024, atif: 'yilmaz-cal-2024: "siz ćidun" (Rize/Ketenli)', denetim: {durum: tek-kaynak, bicim: [yilmaz-cal-2024], anlam: [yilmaz-cal-2024]}}
+  - {dil: tur-erzurum, bicim: siz, kaynak: gulensoy-1979, atif: 'gulensoy-1979: "siz devriş deyilsiniz" (Erzurum, masalcı Behçet Mahir)', denetim: {durum: tek-kaynak, bicim: [gulensoy-1979], anlam: [gulensoy-1979]}}
   - {dil: tur-ahiska, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-drumeli, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-brumeli, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-kibris, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-drumeli, bicim: siz, kaynak: ozden-2018, atif: 'ozden-2018: "ama siz bilmiyorsunuz" (Batı Trakya)', denetim: {durum: tek-kaynak, bicim: [ozden-2018], anlam: [ozden-2018]}}
+  - {dil: tur-brumeli, bicim: siz, kaynak: koc-2023, atif: 'koc-2023: "gürecesınız siz" (Kalkandelen)', denetim: {durum: tek-kaynak, bicim: [koc-2023], anlam: [koc-2023]}}
+  - {dil: tur-kibris, bicim: siz, kaynak: tor-2014, atif: 'tor-2014: "siz kesdiŋiz gendine" (Kıbrıs, Gazimagosa)', denetim: {durum: tek-kaynak, bicim: [tor-2014], anlam: [tor-2014]}}
   - {dil: gag, bicim: siz, kaynak: wiktionary-ana-turkce; apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
   - {dil: bgx, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
   - {dil: aze, bicim: siz, kaynak: wiktionary-ana-turkce; apertium; tatoeba; universal-dependencies, atif: 'apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 153 kez; UD_Azerbaijani-TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, tatoeba, universal-dependencies], anlam: [wiktionary-ana-turkce]}}
-  - {dil: kerkuk, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: qxq, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: kerkuk, bicim: siz, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, Iraqi Turcoman, "you (pl.)": siz', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: siz, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, Qashqa''i, "you (pl.)": siz', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: tuk, bicim: siz, kaynak: wiktionary-ana-turkce; tatoeba, atif: 'tatoeba tuk_sentences: 115 kez', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, tatoeba], anlam: [wiktionary-ana-turkce]}}
   - {dil: kmz, bicim: siz, kaynak: agiralioglu-akcan-2025, atif: 'Ağıralioğlu & Akçan 2025, Tablo 4', not: Tek kaynak (ikincil derleme)., denetim: {durum: tek-kaynak, bicim: [agiralioglu-akcan-2025], anlam: [agiralioglu-akcan-2025]}}
   - {dil: tat, bicim: sez, yazi: сез, kaynak: wiktionary-ana-turkce; apertium; tatoeba; universal-dependencies, atif: 'apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 3311 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, tatoeba, universal-dependencies], anlam: [wiktionary-ana-turkce]}}
@@ -159,7 +159,7 @@ taniklar:
   - {dil: kum, bicim: siz, yazi: сиз, kaynak: wiktionary-ana-turkce; apertium, atif: 'apertium-kum.kum.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
   - {dil: krc, bicim: siz, yazi: сиз, kaynak: wiktionary-ana-turkce, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: kdr, bicim: siz, kaynak: wiktionary-sozluk; agiralioglu-akcan-2025, atif: 'Wiktionary siz (Karayca; kaynak Baskakov); Ağıralioğlu & Akçan 2025, Tablo 4', not: 'Doğrulandı: iki kaynak.', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, agiralioglu-akcan-2025], anlam: [wiktionary-sozluk, agiralioglu-akcan-2025]}}
-  - {dil: jct, bicim: siz, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: jct, bicim: siz, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, Krymchak, "you (pl.)": siz, sizler', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: uum, bicim: siz, kaynak: wiktionary-sozluk, atif: 'Wiktionary, Appendix:Urum Swadesh list: сиз', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
   - {dil: kaz, bicim: siz, yazi: сіз, kaynak: wiktionary-ana-turkce; apertium; tatoeba; universal-dependencies, not: Saygı biçimi; düz çoğul sender (sen + -der)., atif: 'apertium-kaz.kaz.lexc: sözlükte var; tatoeba kaz_sentences: 128 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, tatoeba, universal-dependencies], anlam: [wiktionary-ana-turkce]}}
   - {dil: kaa, bicim: siz, kaynak: wiktionary-ana-turkce; apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}

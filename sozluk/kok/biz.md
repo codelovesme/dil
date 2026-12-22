@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 34/40 · ağızlar 10/89 · duraklar 7/7 · tanık 57 (kaynaklı %77) · kaynak 15 · yabancı kayıt 2 · denetim ✓32 ◑2 ◐10 ✗1 ⚠12**
+**seviye 0 · diller 34/40 · ağızlar 10/89 · duraklar 7/7 · tanık 57 (kaynaklı %98) · kaynak 30 · yabancı kayıt 2 · denetim ✓34 ◑2 ◐19 ✗1 ⚠1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -65,20 +65,20 @@ Notlar:
 | Oğur kolu | Çuvaşça |  | **epir** | эпир |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı | Oğur -r (Ortak Türkçe -z); b- düşmüş. Miras. |
 | Halaç kolu | Halaçça |  | **biz** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Oğuz kolu | Türkiye Türkçesi |  | **biz** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
-| Oğuz kolu | Türkiye Türkçesi | Ege ağzı | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Teke-Akdeniz ağzı | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Orta Anadolu ağzı | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Batı Karadeniz ağzı (Kastamonu-Sinop) | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Erzurum-Kars ağzı | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Ahıska ağzı | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Doğu Karadeniz ağzı (Trabzon-Rize) | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Doğu Rumeli ağzı (Bulgaristan, Batı Trakya) | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Batı Rumeli ağzı (Makedonya, Kosova) | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Kıbrıs ağzı | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
+| Oğuz kolu | Türkiye Türkçesi | Ege ağzı | **biz** |  |  | [dinar-2015](../../kaynaklar/KAYNAKLAR.md#dinar-2015) | ◐ tek kaynak | Tanık Afyonkarahisar'dan: İç Batı Anadolu, Ege ağız alanının doğu kenarı. |
+| Oğuz kolu | Türkiye Türkçesi | Teke-Akdeniz ağzı | **biz** |  |  | [sik-dinar-2023](../../kaynaklar/KAYNAKLAR.md#sik-dinar-2023), [eryigit-2023](../../kaynaklar/KAYNAKLAR.md#eryigit-2023), [okan-2024](../../kaynaklar/KAYNAKLAR.md#okan-2024) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkiye Türkçesi | Orta Anadolu ağzı | **biz** |  |  | [ozdemirel-2021](../../kaynaklar/KAYNAKLAR.md#ozdemirel-2021) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Batı Karadeniz ağzı (Kastamonu-Sinop) | **biz** |  |  | [acar-2025](../../kaynaklar/KAYNAKLAR.md#acar-2025) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Erzurum-Kars ağzı | **biz** |  |  | [gulensoy-1979](../../kaynaklar/KAYNAKLAR.md#gulensoy-1979) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Ahıska ağzı | **biz** |  |  | [efendioglu-2018](../../kaynaklar/KAYNAKLAR.md#efendioglu-2018) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Doğu Karadeniz ağzı (Trabzon-Rize) | **biz** |  |  | [yilmaz-cal-2024](../../kaynaklar/KAYNAKLAR.md#yilmaz-cal-2024) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Doğu Rumeli ağzı (Bulgaristan, Batı Trakya) | **biz** |  |  | [ozden-2018](../../kaynaklar/KAYNAKLAR.md#ozden-2018) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Batı Rumeli ağzı (Makedonya, Kosova) | **biz** |  |  | [kemik-jable-2025](../../kaynaklar/KAYNAKLAR.md#kemik-jable-2025), [koc-2023](../../kaynaklar/KAYNAKLAR.md#koc-2023), [sulcevsi-2013](../../kaynaklar/KAYNAKLAR.md#sulcevsi-2013) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkiye Türkçesi | Kıbrıs ağzı | **biz** |  |  | [tor-2014](../../kaynaklar/KAYNAKLAR.md#tor-2014) | ◐ tek kaynak |  |
 | Oğuz kolu | Gagavuzca |  | **biz** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Oğuz kolu | Balkan Gagavuz Türkçesi |  | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **biz** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
-| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | **biz** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
+| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | **biz** |  |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Oğuz kolu | Kaşkayca |  | **biz** |  |  | [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ◐ tek kaynak | Tek kaynak. |
 | Oğuz kolu | Türkmence |  | **biz** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Oğuz kolu | Horasan Türkçesi |  | **biz** |  |  | [asjp](../../kaynaklar/KAYNAKLAR.md#asjp), [agiralioglu-akcan-2025](../../kaynaklar/KAYNAKLAR.md#agiralioglu-akcan-2025) | ✓ doğrulandı | Doğrulandı: iki bağımsız kaynak. ASJP'de bazı ağızlarda mo, man (Farsçadan) da var. |
@@ -87,7 +87,7 @@ Notlar:
 | Kıpçak kolu | Başkurtça |  | **bez** | беҙ |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı | ҙ diş arası sızıcı (ð); çalışma yazımında z. |
 | Kıpçak kolu | Kırım Tatarcası |  | **biz** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karayca |  | **biz** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [agiralioglu-akcan-2025](../../kaynaklar/KAYNAKLAR.md#agiralioglu-akcan-2025), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı | Doğrulandı: iki kaynak. |
-| Kıpçak kolu | Kırımçakça |  | **biz** |  |  | ⚠ doğrulanmadı | ✗ çelişki | Doğrulanmadı ve kaynakla çelişiyor: ASJP Kırımçakça 'biz' için buz veriyor ('kim' için de kum); Kırımçakçada bir i > u değişimi olabilir. Üçüncü bir kaynak bulunamadı, çözülmedi. |
+| Kıpçak kolu | Kırımçakça |  | **biz** |  |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ✗ çelişki | ASJP buz veriyor ('kim' için de kum); Elegant Lexicon biz'i destekliyor. Fark ağız ya da yazım ayrılığı olabilir, çözülmedi. |
 | Kıpçak kolu | Urumca |  | **biz** |  |  | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak | Tek kaynak. |
 | Kıpçak kolu | Kumukça |  | **biz** | биз |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | **biz** | биз |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
@@ -115,6 +115,7 @@ Notlar:
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 15 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 11 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 8 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Ağıralioğlu & Akçan 2025 — Türkçe kişi zamirlerinin bazı dil ve lehçelerdeki kişi zamirleriyle karşılaştırılması](../../kaynaklar/KAYNAKLAR.md#agiralioglu-akcan-2025) — 2 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
@@ -123,4 +124,18 @@ Notlar:
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
 - [Mirza Mehdi Han — Senglâh (1759-60; Clauson 1960 tıpkıbasım)](../../kaynaklar/KAYNAKLAR.md#senglah) — 1 tanık
+- [Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)](../../kaynaklar/KAYNAKLAR.md#dinar-2015) — 1 tanık
+- [Şık, Ü. & Dinar, T. 2023 — Antalya Honamlı Yörüklerinde şimdiki ve geçmiş zaman kullanımları (SDÜ SBE Dergisi 47)](../../kaynaklar/KAYNAKLAR.md#sik-dinar-2023) — 1 tanık
+- [Eryiğit, C. 2023 — Bucak (Burdur) ağzından Derleme Sözlüğü'ne katkılar (Karadeniz Araştırmaları 80)](../../kaynaklar/KAYNAKLAR.md#eryigit-2023) — 1 tanık
+- [Okan, C. 2024 — Anadolu ağızlarında -(I)l- çatı ekinin fonksiyonları (Korkut Ata 16)](../../kaynaklar/KAYNAKLAR.md#okan-2024) — 1 tanık
+- [Özdemirel, S. 2021 — Niğde yöresinden (Dündarlı kasabası) Derleme Sözlüğü'ne katkılar II](../../kaynaklar/KAYNAKLAR.md#ozdemirel-2021) — 1 tanık
+- [Acar, E. 2025 — Sinop ili ağızlarında zarf-fiil ekleri (SUTAD 66)](../../kaynaklar/KAYNAKLAR.md#acar-2025) — 1 tanık
+- [Yılmaz Çal, G. & Altunsu, A. 2024 — Rize Ketenli Köyü ağzından Derleme Sözlüğü'ne katkılar](../../kaynaklar/KAYNAKLAR.md#yilmaz-cal-2024) — 1 tanık
+- [Gülensoy, T. 1979 — Erzurum ağzı ile "Hâtemi Tâ'i Masalı" (Türkoloji Dergisi 8/1)](../../kaynaklar/KAYNAKLAR.md#gulensoy-1979) — 1 tanık
+- [Efendioğlu, S. 2018 — Ağrı ili ağızlarından derlemeler (Atatürk Üniv. SBED 22/3)](../../kaynaklar/KAYNAKLAR.md#efendioglu-2018) — 1 tanık
+- [Özden, M. 2018 — Batı Trakya Türk ağızlarında şimdiki zaman ekinin varyantları üzerine (Trakya Üniv. EFD 8/16)](../../kaynaklar/KAYNAKLAR.md#ozden-2018) — 1 tanık
+- [Kemik, F. & Jable, E. 2025 — Prizren Türk ağzında Eski Anadolu Türkçesi yansıması: hem/em (Türkiyat Mecmuası 35)](../../kaynaklar/KAYNAKLAR.md#kemik-jable-2025) — 1 tanık
+- [Koç, R. 2023 — Kuzey Makedonya Kalkandelen ağzının ses özellikleri (Temel Eğitim Dergisi 18)](../../kaynaklar/KAYNAKLAR.md#koc-2023) — 1 tanık
+- [Sülçevsi, İ. & Sülçevsi, N. 2013 — Kosova Türkçesi: İpek değişkesi (TDD/JofEL)](../../kaynaklar/KAYNAKLAR.md#sulcevsi-2013) — 1 tanık
+- [Tor, G. 2014 — Mersin (İçel) ve Kıbrıs Türk ağızlarında geniş zaman çekimi (62/2)](../../kaynaklar/KAYNAKLAR.md#tor-2014) — 1 tanık
 - [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık

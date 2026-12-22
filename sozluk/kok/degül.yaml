@@ -7,7 +7,7 @@ kavramlar:
 etimoloji: Kâşgarlı'ya göre Oğuzca tegül, Argu dilindeki dāġ ol 'değil o' sözünden alınmıştır (Kaş.
   III 153). Clauson bunu halk etimolojisine benzetir ama doğru olabileceğini söyler; kelimeyi 'Batılı'
   sayar (s. 480).
-kaynak: clauson; northeuralex; tdk-portal; nisanyan
+kaynak: clauson; northeuralex; tdk-portal; nisanyan; elegant-lexicon; tatoeba
 
 taniklar:
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk (Oğuzca diye), bicim: tegül, kaynak: clauson, atif: Clauson s. 480 (Kaş. I 393; III 153), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
@@ -18,7 +18,7 @@ taniklar:
   - {dil: gag, bicim: diil, kaynak: apertium; tatoeba, atif: 'apertium-gag.gag.lexc: sözlükte var; tatoeba gag_sentences: 1 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
   - {dil: tuk, bicim: däl, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: sözlükte var; tatoeba tuk_sentences: 200 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
   - {dil: crh, bicim: degil, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 23 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
-  - {dil: krc, bicim: tüyül, yazi: тюйюл, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: krc, bicim: tüyül, yazi: тюйюл, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, Karachay-Balkar, "not": тюл, тюйюл; tatoeba krc_sentences: тюйюл 4 cümlede', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
   - {dil: kum, bicim: tügül, yazi: тюгюл, kaynak: clauson; apertium; tatoeba, atif: 'Clauson s. 480; apertium-kum.kum.lexc: anlamı "нет"; tatoeba kum_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [clauson, apertium, tatoeba], anlam: [clauson, apertium]}}
   - {dil: nog, bicim: tuvıl, yazi: тувыл, kaynak: clauson; apertium; tatoeba, atif: 'Clauson s. 480; apertium-nog.nog.lexc: sözlükte var; tatoeba nog_sentences: 9 kez', denetim: {durum: dogrulandi, bicim: [clauson, apertium, tatoeba], anlam: [clauson]}}
   - {dil: kaz, bicim: tügil, yazi: түгіл, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var', not: Kazakçada 'değil yalnız' anlamında bağlaç; asıl kelime emes., denetim: {durum: kismen, bicim: [apertium]}}

@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-ma](../kok/ek-ma.md) | türkçe | 0.96 (*ma*) | Kırgızca %75 | Ana Türkçe (2 hat) | ~192 milyon (%99, *ma*) | *-mA |
+| [ek-ma](../kok/ek-ma.md) | türkçe | 0.95 (*ma*) | Kırgızca %75 | Ana Türkçe (2 hat) | ~192 milyon (%99, *ma*) | *-mA |
 
 **Büyük topluluklarda *ma* biçiminin anlaşılırlığı:** Kırgızca %75, Tuvaca %75, Çuvaşça %100, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Özbekçe %100, Uygurca %100, Sahaca %100.
 
@@ -98,11 +98,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | ma | ma | ma | ma |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ma | ma | ma | ma |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | ma ↑ | ma ↑ | ma ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ba | ma | ma |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ba | ba | ba |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ma | ma | ma |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ma | ma | ma | ma |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ma | ma | ma | ma |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ma | ma | ma | ma |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ba | ba | ba | ba |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | ba | ba | ba |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | ba ↑ | ba ↑ | ba ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | ba | ba | ba |  |
@@ -148,7 +148,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Karluk kolu | Özbekçe |  | ma |
 | Karluk kolu | Uygurca |  | ma |
 | Sibirya kolu | Sahaca (Yakutça) |  | ma |
-| Sibirya kolu | Dolganca |  | ma |
+| Sibirya kolu | Dolganca |  | ba |
 | Sibirya kolu | Tuvaca |  | ba |
 | Sibirya kolu | Şorca |  | ba |
 

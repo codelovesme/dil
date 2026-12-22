@@ -5791,7 +5791,7 @@
    "ortak": {
     "ortak": {
      "kok": "kaybir",
-     "bicim": "keybir"
+     "bicim": "kaybir"
     },
     "ana": {
      "kok": "kaybir",
@@ -5862,9 +5862,9 @@
      "bicimler": {
       "bak": [
        {
-        "bicim": "kayber",
-        "durum": "dogrulanmadi",
-        "yazi": "ҡайбер"
+        "bicim": "kayhıber",
+        "durum": "tek-kaynak",
+        "yazi": "ҡайһы бер"
        }
       ],
       "kaz": [
@@ -5883,9 +5883,9 @@
       ],
       "nog": [
        {
-        "bicim": "keybir",
-        "durum": "dogrulanmadi",
-        "yazi": "кейбир"
+        "bicim": "kaybir",
+        "durum": "tek-kaynak",
+        "yazi": "кай бир"
        }
       ],
       "tat": [
@@ -6251,7 +6251,7 @@
       "kerkuk": [
        {
         "bicim": "men",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kim": [
@@ -6332,7 +6332,7 @@
       "sty": [
        {
         "bicim": "min",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tat": [
@@ -6363,31 +6363,31 @@
       "tur-bkaradeniz": [
        {
         "bicim": "ben",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-brumeli": [
        {
         "bicim": "ben",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-dkaradeniz": [
        {
         "bicim": "ben",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-drumeli": [
        {
         "bicim": "ben",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-ege": [
        {
         "bicim": "ben",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-erzurum": [
@@ -6399,19 +6399,19 @@
       "tur-kibris": [
        {
         "bicim": "ben",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-orta": [
        {
         "bicim": "ben",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-teke": [
        {
         "bicim": "ben",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tyv": [
@@ -7584,7 +7584,7 @@
       "kerkuk": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kim": [
@@ -7682,61 +7682,61 @@
       "tur-ahiska": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-bkaradeniz": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-brumeli": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-dkaradeniz": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-drumeli": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-ege": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-erzurum": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-kibris": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-orta": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-teke": [
        {
         "bicim": "biz",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tyv": [
@@ -8794,61 +8794,61 @@
       "tur-ahiska": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-bkaradeniz": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-brumeli": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-dkaradeniz": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-drumeli": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-ege": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-erzurum": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-kibris": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-orta": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-teke": [
        {
         "bicim": "bu",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tyv": [
@@ -8970,9 +8970,9 @@
       ],
       "kjh": [
        {
-        "bicim": "pügün",
-        "durum": "dogrulanmadi",
-        "yazi": "пӱгӱн"
+        "bicim": "pün",
+        "durum": "dogrulandi",
+        "yazi": "пӱӱн"
        }
       ],
       "krc": [
@@ -13347,7 +13347,7 @@
       "gag": [
        {
         "bicim": "da",
-        "durum": "dogrulanmadi"
+        "durum": "kismen"
        }
       ],
       "kaa": [
@@ -14178,7 +14178,7 @@
       "krc": [
        {
         "bicim": "tüyül",
-        "durum": "dogrulanmadi",
+        "durum": "dogrulandi",
         "yazi": "тюйюл"
        }
       ],
@@ -21366,14 +21366,14 @@
       "alt": [
        {
         "bicim": "oşkoş",
-        "durum": "dogrulanmadi",
+        "durum": "tek-kaynak",
         "yazi": "ошкош"
        }
       ],
       "kjh": [
        {
         "bicim": "osxas",
-        "durum": "dogrulanmadi",
+        "durum": "tek-kaynak",
         "yazi": "осхас"
        }
       ],
@@ -21393,7 +21393,7 @@
       "kaz": [
        {
         "bicim": "sıyaktı",
-        "durum": "dogrulanmadi",
+        "durum": "dogrulandi",
         "yazi": "сияқты"
        }
       ],
@@ -27369,7 +27369,7 @@
       "alt": [
        {
         "bicim": "küünze",
-        "durum": "dogrulanmadi",
+        "durum": "dogrulandi",
         "yazi": "кӱӱнзе"
        }
       ],
@@ -27401,15 +27401,15 @@
      "bicimler": {
       "uig": [
        {
-        "bicim": "xahla",
-        "durum": "dogrulanmadi",
-        "yazi": "خاھلا"
+        "bicim": "xala",
+        "durum": "dogrulandi",
+        "yazi": "خالا"
        }
       ],
       "uzb": [
        {
         "bicim": "xohla",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ]
      }
@@ -28021,7 +28021,7 @@
        {
         "bicim": "yahşi",
         "tercih": 0.25,
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "uig": [
@@ -28053,7 +28053,7 @@
        {
         "bicim": "eyi",
         "tercih": 0.5,
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "gag": [
@@ -28694,7 +28694,7 @@
       "alt": [
        {
         "bicim": "jetire",
-        "durum": "dogrulanmadi",
+        "durum": "kismen",
         "yazi": "јетире"
        }
       ],
@@ -33012,7 +33012,7 @@
       "tur-brumeli": [
        {
         "bicim": "kim",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-dkaradeniz": [
@@ -33024,25 +33024,25 @@
       "tur-drumeli": [
        {
         "bicim": "kim",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-ege": [
        {
         "bicim": "kim",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-erzurum": [
        {
         "bicim": "kim",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-kibris": [
        {
         "bicim": "kim",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-orta": [
@@ -33054,7 +33054,7 @@
       "tur-teke": [
        {
         "bicim": "kim",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tyv": [
@@ -34780,7 +34780,7 @@
    "ortak": {
     "ortak": {
      "kok": "yügür",
-     "bicim": "yügür"
+     "bicim": "jügür"
     },
     "ana": {
      "kok": "çap",
@@ -34894,9 +34894,9 @@
       ],
       "tur": [
        {
-        "bicim": "yügür",
+        "bicim": "yüğür",
         "tercih": 0.25,
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ]
      }
@@ -38661,49 +38661,49 @@
       "tur-ahiska": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-bkaradeniz": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-brumeli": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-dkaradeniz": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tur-drumeli": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-ege": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-erzurum": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-kibris": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-orta": [
@@ -38715,7 +38715,7 @@
       "tur-teke": [
        {
         "bicim": "ne",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "uig": [
@@ -39114,9 +39114,9 @@
       ],
       "bak": [
        {
-        "bicim": "nigä",
-        "durum": "dogrulanmadi",
-        "yazi": "нигә"
+        "bicim": "niñä",
+        "durum": "tek-kaynak",
+        "yazi": "ниңә"
        }
       ],
       "kaa": [
@@ -39142,7 +39142,7 @@
       "kum": [
        {
         "bicim": "nege",
-        "durum": "dogrulanmadi",
+        "durum": "dogrulandi",
         "yazi": "неге"
        }
       ],
@@ -39354,7 +39354,7 @@
       "kerkuk": [
        {
         "bicim": "o",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kim": [
@@ -46595,7 +46595,7 @@
       "jct": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kaa": [
@@ -46620,7 +46620,7 @@
       "kerkuk": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kim": [
@@ -46680,7 +46680,7 @@
       "qxq": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "sah": [
@@ -46724,37 +46724,37 @@
       "tur-brumeli": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-dkaradeniz": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-drumeli": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-ege": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-erzurum": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-kibris": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tur-orta": [
@@ -46766,7 +46766,7 @@
       "tur-teke": [
        {
         "bicim": "siz",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "tyv": [
@@ -47944,7 +47944,7 @@
       "kerkuk": [
        {
         "bicim": "o",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kim": [
@@ -59325,8 +59325,8 @@
       ],
       "cjs": [
        {
-        "bicim": "tan",
-        "durum": "dogrulanmadi"
+        "bicim": "tañ",
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -59339,7 +59339,7 @@
       "dlg": [
        {
         "bicim": "ttan",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "gag": [
@@ -59366,7 +59366,7 @@
       "kdr": [
        {
         "bicim": "dan",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -59414,7 +59414,7 @@
       "sty": [
        {
         "bicim": "tan",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -59511,7 +59511,7 @@
       "cjs": [
        {
         "bicim": "nı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -59524,7 +59524,7 @@
       "dlg": [
        {
         "bicim": "nı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "gag": [
@@ -59551,7 +59551,7 @@
       "kdr": [
        {
         "bicim": "nı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -59599,7 +59599,7 @@
       "sty": [
        {
         "bicim": "nı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -59822,7 +59822,7 @@
       "cjs": [
        {
         "bicim": "ta",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -59856,7 +59856,7 @@
       "kdr": [
        {
         "bicim": "da",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -59897,7 +59897,7 @@
       "sty": [
        {
         "bicim": "ta",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -59994,7 +59994,7 @@
       "cjs": [
        {
         "bicim": "lar",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -60007,7 +60007,7 @@
       "dlg": [
        {
         "bicim": "lar",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "gag": [
@@ -60034,7 +60034,7 @@
       "kdr": [
        {
         "bicim": "lar",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -60054,7 +60054,7 @@
       "klj": [
        {
         "bicim": "lar",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "krc": [
@@ -60094,7 +60094,7 @@
       "sty": [
        {
         "bicim": "lar",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -60341,7 +60341,7 @@
       "cjs": [
        {
         "bicim": "tı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -60375,7 +60375,7 @@
       "kdr": [
        {
         "bicim": "dı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -60409,7 +60409,7 @@
       "sty": [
        {
         "bicim": "tı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -60748,7 +60748,7 @@
       "cjs": [
        {
         "bicim": "nıñ",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -60781,8 +60781,8 @@
       ],
       "kdr": [
        {
-        "bicim": "nıñ",
-        "durum": "dogrulanmadi"
+        "bicim": "nın",
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -60823,7 +60823,7 @@
       "sty": [
        {
         "bicim": "nıñ",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -61365,7 +61365,7 @@
       "cjs": [
        {
         "bicim": "m",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -61378,7 +61378,7 @@
       "dlg": [
        {
         "bicim": "m",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "gag": [
@@ -61405,7 +61405,7 @@
       "kdr": [
        {
         "bicim": "m",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -61453,7 +61453,7 @@
       "sty": [
        {
         "bicim": "m",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -61723,7 +61723,7 @@
       "cjs": [
        {
         "bicim": "ñ",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -61736,7 +61736,7 @@
       "dlg": [
        {
         "bicim": "ñ",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "gag": [
@@ -61762,8 +61762,8 @@
       ],
       "kdr": [
        {
-        "bicim": "ñ",
-        "durum": "dogrulanmadi"
+        "bicim": "y",
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -61811,7 +61811,7 @@
       "sty": [
        {
         "bicim": "ñ",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -61921,7 +61921,7 @@
       "cjs": [
        {
         "bicim": "zı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -61955,7 +61955,7 @@
       "kdr": [
        {
         "bicim": "sı",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -62050,7 +62050,7 @@
       "dlg": [
        {
         "bicim": "ta",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "sah": [
@@ -62975,7 +62975,7 @@
       "cjs": [
        {
         "bicim": "ba",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -62987,8 +62987,8 @@
       ],
       "dlg": [
        {
-        "bicim": "ma",
-        "durum": "dogrulanmadi"
+        "bicim": "ba",
+        "durum": "tek-kaynak"
        }
       ],
       "gag": [
@@ -63015,7 +63015,7 @@
       "kdr": [
        {
         "bicim": "ma",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "kir": [
@@ -63056,7 +63056,7 @@
       "sty": [
        {
         "bicim": "ma",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -63290,7 +63290,7 @@
       "cjs": [
        {
         "bicim": "za",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -63324,7 +63324,7 @@
       "kdr": [
        {
         "bicim": "sa",
-        "durum": "dogrulanmadi"
+        "durum": "dogrulandi"
        }
       ],
       "kir": [
@@ -63358,7 +63358,7 @@
       "sty": [
        {
         "bicim": "sa",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [
@@ -64414,7 +64414,7 @@
       "cjs": [
        {
         "bicim": "ğa",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "crh": [
@@ -64427,7 +64427,7 @@
       "dlg": [
        {
         "bicim": "ğa",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "gag": [
@@ -64454,7 +64454,7 @@
       "kdr": [
        {
         "bicim": "ğa",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "kir": [
@@ -64502,7 +64502,7 @@
       "sty": [
        {
         "bicim": "ğa",
-        "durum": "dogrulanmadi"
+        "durum": "tek-kaynak"
        }
       ],
       "tat": [

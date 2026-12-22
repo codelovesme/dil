@@ -5,12 +5,12 @@
 - **Anlam:** istemek
 - **Köken:** alıntı:fa
 - **Kavramlar:** [iste](../temel/iste.yaml)
-- **Etimoloji:** Özbekçe xohla-, Uygurca xahla-: Farsça ḫvāh- 'istemek' + -la-. Köken bizim bilgimizdir, denetlenmedi.
+- **Etimoloji:** Özbekçe xohla-, Uygurca xala-: Farsça ḫvāh- 'istemek' + -la-. Köken bizim bilgimizdir, denetlenmedi.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 0/7 · tanık 2 (kaynaklı %0) · kaynak 0 · yabancı kayıt 0 · denetim ⚠2**
+**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓2**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -30,8 +30,11 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Karluk kolu | Özbekçe |  | **xohla** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
-| Karluk kolu | Uygurca |  | **xahla** | خاھلا |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Karluk kolu | Özbekçe |  | **xohla** |  |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [wiktionary-madde](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Karluk kolu | Uygurca |  | **xala** | خالا |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Biçim düzeltildi: kaynaksız "xahla" yazılmıştı; iki kaynak da xala- veriyor. |
 
 ## Kaynakça
 
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) — 1 tanık

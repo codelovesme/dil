@@ -69,7 +69,7 @@ Toplam 302 kavram, 46 tanesi ayrışıyor.
 | balık | balık *(balık)* | balık *(balık)* | balık *(balık)* | UYUŞUYOR |
 | baş | baş *(baş)* | baş *(baş)* | baş *(baş)* | UYUŞUYOR |
 | başka | başka *(başka)* | başka *(başka)* | başka *(başka)* | UYUŞUYOR |
-| bazı | keybir *(kaybir)* | keybir *(kaybir)* | käbir *(kaybir)* | UYUŞUYOR |
+| bazı | kaybir *(kaybir)* | keybir *(kaybir)* | käbir *(kaybir)* | UYUŞUYOR |
 | bekle- | küt *(küt)* | küd *(küt)* | küt *(küt)* | UYUŞUYOR |
 | ben | män *(ben)* | bän *(ben)* | ben *(ben)* | UYUŞUYOR |
 | beş | beş *(beş)* | beş *(beş)* | beş *(beş)* | UYUŞUYOR |
@@ -201,7 +201,7 @@ Toplam 302 kavram, 46 tanesi ayrışıyor.
 | kızıl | kızıl *(kızıl)* | kızıl *(kızıl)* | kızıl *(kızıl)* | UYUŞUYOR |
 | kök | tamır *(tamır)* | tamır *(tamır)* | kök *(kök-bitki)* | AYRIŞIYOR |
 | kork- | kork *(kork)* | kork *(kork)* | kork *(kork)* | UYUŞUYOR |
-| koş- | yügür *(yügür)* | çap *(çap)* | koş *(koş)* | AYRIŞIYOR |
+| koş- | jügür *(yügür)* | çap *(çap)* | koş *(koş)* | AYRIŞIYOR |
 | kötü | yaman *(yaman)* | yaman *(yaman)* | yaman *(yaman)* | UYUŞUYOR |
 | koy- | koy *(kod)* | kod *(kod)* | koy *(kod)* | UYUŞUYOR |
 | koyun | koy *(koyn)* | sarık *(sarık)* | koyun *(koyn)* | AYRIŞIYOR |

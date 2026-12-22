@@ -6,19 +6,19 @@ kavramlar:
 - nicin
 etimoloji: 'ne ''ne'' + yönelme eki: ''neye''. Aynı yapı Tonyukuk yazıtında neke ''niçin'' olarak
   geçer (Clauson s. 774).'
-kaynak: clauson; northeuralex
+kaynak: clauson; northeuralex; elegant-lexicon; wiktionary-madde
 
 taniklar:
   - {dil: otk, yuzyil: 8, metin: Tonyukuk yazıtı 38-39, bicim: neke, kaynak: clauson, atif: Clauson s. 774 (T 38-39), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: nege, kaynak: clauson, atif: Clauson s. 774, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, bicim: niyä, yazi: niyə, kaynak: apertium; tatoeba, atif: 'apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 147 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
-  - {dil: kum, bicim: nege, yazi: неге, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: kum, bicim: nege, yazi: неге, kaynak: elegant-lexicon; wiktionary-madde, atif: 'Elegant Lexicon, Kumyk, "why": не учун, неге; Wiktionary неге (Kumyk): "why?"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-madde], anlam: [elegant-lexicon, wiktionary-madde]}}
   - {dil: nog, bicim: nege, yazi: неге, kaynak: tatoeba, atif: 'tatoeba nog_sentences: 1 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
   - {dil: kaa, bicim: nege, kaynak: tatoeba, atif: 'tatoeba kaa_sentences: 1 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
   - {dil: kaz, bicim: nege, yazi: неге, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kaz.kaz.lexc: anlamı "why"; tatoeba kaz_sentences: 26 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
   - {dil: kir, bicim: nege, yazi: неге, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "why"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: alt, bicim: nege, yazi: неге, kaynak: tatoeba, atif: 'tatoeba alt_sentences: 1 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
-  - {dil: bak, bicim: nigä, yazi: нигә, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: bak, bicim: niñä, yazi: ниңә, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, Bashkir, "why": ни өсөн, ниңә, нишләп', not: 'Biçim düzeltildi: kaynaksız "nigä" (нигә) yazılmıştı; o biçim Tatarcanındır (Elegant Lexicon, Tatar).', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: tat, bicim: nigä, yazi: нигә, kaynak: northeuralex; tatoeba, atif: 'NorthEuraLex ''why'': нигә; tatoeba tat_sentences: 815 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, tatoeba], anlam: [northeuralex]}}
   - {dil: uzb, bicim: nega, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''why'': nega; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 11 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex]}}
 

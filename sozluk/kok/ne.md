@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 11/89 · duraklar 4/7 · tanık 40 (kaynaklı %75) · kaynak 8 · yabancı kayıt 1 · denetim ✓21 ◐9 ⚠10**
+**seviye 0 · diller 29/40 · ağızlar 11/89 · duraklar 4/7 · tanık 40 (kaynaklı %98) · kaynak 18 · yabancı kayıt 1 · denetim ✓25 ◐14 ⚠1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -50,16 +50,16 @@ Notlar:
 |---|---|---|---|---|---|---|---|---|
 | Halaç kolu | Halaçça |  | **nääsä** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | ne'nin genişlemiş biçimi; uzun ünlü. |
 | Oğuz kolu | Türkiye Türkçesi |  | **ne** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
-| Oğuz kolu | Türkiye Türkçesi | Ege ağzı | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Teke-Akdeniz ağzı | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
+| Oğuz kolu | Türkiye Türkçesi | Ege ağzı | **ne** |  |  | [dinar-2015](../../kaynaklar/KAYNAKLAR.md#dinar-2015) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Teke-Akdeniz ağzı | **ne** |  |  | [sik-dinar-2023](../../kaynaklar/KAYNAKLAR.md#sik-dinar-2023), [tor-2014](../../kaynaklar/KAYNAKLAR.md#tor-2014) | ✓ doğrulandı |  |
 | Oğuz kolu | Türkiye Türkçesi | Orta Anadolu ağzı | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Batı Karadeniz ağzı (Kastamonu-Sinop) | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Erzurum-Kars ağzı | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Ahıska ağzı | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Doğu Karadeniz ağzı (Trabzon-Rize) | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Doğu Rumeli ağzı (Bulgaristan, Batı Trakya) | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Batı Rumeli ağzı (Makedonya, Kosova) | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Kıbrıs ağzı | **ne** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
+| Oğuz kolu | Türkiye Türkçesi | Batı Karadeniz ağzı (Kastamonu-Sinop) | **ne** |  |  | [acar-2025](../../kaynaklar/KAYNAKLAR.md#acar-2025), [dinar-2015](../../kaynaklar/KAYNAKLAR.md#dinar-2015) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkiye Türkçesi | Erzurum-Kars ağzı | **ne** |  |  | [gulensoy-1979](../../kaynaklar/KAYNAKLAR.md#gulensoy-1979) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Ahıska ağzı | **ne** |  |  | [efendioglu-2018](../../kaynaklar/KAYNAKLAR.md#efendioglu-2018) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Doğu Karadeniz ağzı (Trabzon-Rize) | **ne** |  |  | [yilmaz-cal-2024](../../kaynaklar/KAYNAKLAR.md#yilmaz-cal-2024), [dinar-2015](../../kaynaklar/KAYNAKLAR.md#dinar-2015) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkiye Türkçesi | Doğu Rumeli ağzı (Bulgaristan, Batı Trakya) | **ne** |  |  | [ozden-2018](../../kaynaklar/KAYNAKLAR.md#ozden-2018) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Batı Rumeli ağzı (Makedonya, Kosova) | **ne** |  |  | [kemik-jable-2025](../../kaynaklar/KAYNAKLAR.md#kemik-jable-2025), [koc-2023](../../kaynaklar/KAYNAKLAR.md#koc-2023) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkiye Türkçesi | Kıbrıs ağzı | **ne** |  |  | [tor-2014](../../kaynaklar/KAYNAKLAR.md#tor-2014) | ◐ tek kaynak |  |
 | Oğuz kolu | Gagavuzca |  | **ne** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Ayrıca naşey (ne + şey, Farsça şey ile). |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **nä** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Oğuz kolu | Türkmence |  | **näme** | näme |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | ne + -mä genişlemesi. |
@@ -96,5 +96,15 @@ Notlar:
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 6 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 4 tanık
+- [Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)](../../kaynaklar/KAYNAKLAR.md#dinar-2015) — 3 tanık
+- [Tor, G. 2014 — Mersin (İçel) ve Kıbrıs Türk ağızlarında geniş zaman çekimi (62/2)](../../kaynaklar/KAYNAKLAR.md#tor-2014) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Mirza Mehdi Han — Senglâh (1759-60; Clauson 1960 tıpkıbasım)](../../kaynaklar/KAYNAKLAR.md#senglah) — 1 tanık
+- [Efendioğlu, S. 2018 — Ağrı ili ağızlarından derlemeler (Atatürk Üniv. SBED 22/3)](../../kaynaklar/KAYNAKLAR.md#efendioglu-2018) — 1 tanık
+- [Acar, E. 2025 — Sinop ili ağızlarında zarf-fiil ekleri (SUTAD 66)](../../kaynaklar/KAYNAKLAR.md#acar-2025) — 1 tanık
+- [Kemik, F. & Jable, E. 2025 — Prizren Türk ağzında Eski Anadolu Türkçesi yansıması: hem/em (Türkiyat Mecmuası 35)](../../kaynaklar/KAYNAKLAR.md#kemik-jable-2025) — 1 tanık
+- [Koç, R. 2023 — Kuzey Makedonya Kalkandelen ağzının ses özellikleri (Temel Eğitim Dergisi 18)](../../kaynaklar/KAYNAKLAR.md#koc-2023) — 1 tanık
+- [Yılmaz Çal, G. & Altunsu, A. 2024 — Rize Ketenli Köyü ağzından Derleme Sözlüğü'ne katkılar](../../kaynaklar/KAYNAKLAR.md#yilmaz-cal-2024) — 1 tanık
+- [Özden, M. 2018 — Batı Trakya Türk ağızlarında şimdiki zaman ekinin varyantları üzerine (Trakya Üniv. EFD 8/16)](../../kaynaklar/KAYNAKLAR.md#ozden-2018) — 1 tanık
+- [Gülensoy, T. 1979 — Erzurum ağzı ile "Hâtemi Tâ'i Masalı" (Türkoloji Dergisi 8/1)](../../kaynaklar/KAYNAKLAR.md#gulensoy-1979) — 1 tanık
+- [Şık, Ü. & Dinar, T. 2023 — Antalya Honamlı Yörüklerinde şimdiki ve geçmiş zaman kullanımları (SDÜ SBE Dergisi 47)](../../kaynaklar/KAYNAKLAR.md#sik-dinar-2023) — 1 tanık

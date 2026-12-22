@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **keybir** | [kaybir](../kok/kaybir.md) |
+| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaybir** | [kaybir](../kok/kaybir.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **keybir** | [kaybir](../kok/kaybir.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **käbir** | [kaybir](../kok/kaybir.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [bazı](../kok/bazı.md) (seviye 0), [kaybir](../kok/kaybir.md) (seviye 0), [kezik](../kok/kezik.md) (seviye 0), [çamdık](../kok/çamdık.md) (seviye 0), [sorox](../kok/sorox.md) (seviye 0), [xăş](../kok/xăş.md) (seviye 0) |
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [bazı](../kok/bazı.md) | alıntı:ar | seçilemez | | | |  |
-| [kaybir](../kok/kaybir.md) | türkçe | -0.03 (*keybir*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~103 milyon (%53, *käbir*) |  |
+| [kaybir](../kok/kaybir.md) | türkçe | -0.04 (*kaybir*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~103 milyon (%53, *käbir*) |  |
 | [kezik](../kok/kezik.md) | belirsiz | seçilemez | | | |  |
 | [çamdık](../kok/çamdık.md) | belirsiz | seçilemez | | | |  |
 | [sorox](../kok/sorox.md) | belirsiz | seçilemez | | | |  |
@@ -31,7 +31,7 @@
 
 - ⚠ **Canlandırma:** *kaybir* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
-**Büyük topluluklarda *keybir* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Özbekçe %0, Uygurca %0, Sahaca %0, Tuvaca %0, Türkmence %88, Tatarca %90, Başkurtça %90, Kırgızca %92, Kazakça %100.
+**Büyük topluluklarda *kaybir* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Özbekçe %0, Uygurca %0, Sahaca %0, Tuvaca %0, Başkurtça %83, Türkmence %88, Kırgızca %88, Tatarca %94, Kazakça %96.
 
 ## Ağaç üzerinde seçimler
 
@@ -39,13 +39,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | keybir | keybir | käbir |  |
-| &nbsp;&nbsp;**Oğur kolu** | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | keybir ↑ | keybir ↑ | käbir ↑ | xăş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ | xăş |
-| &nbsp;&nbsp;**Ortak Türkçe** | keybir | keybir | käbir |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | keybir ↑ | keybir ↑ | käbir ↑ |  |
+| **Türk dilleri** | kaybir | keybir | käbir |  |
+| &nbsp;&nbsp;**Oğur kolu** | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kaybir ↑ | keybir ↑ | käbir ↑ | xăş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ | xăş |
+| &nbsp;&nbsp;**Ortak Türkçe** | kaybir | keybir | käbir |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kaybir ↑ | keybir ↑ | käbir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | käbir | käbir | käbir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | käbir ↑ | käbir ↑ | käbir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | käbir ↑ | käbir ↑ | käbir ↑ |  |
@@ -66,11 +66,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | käbir ↑ | käbir ↑ | käbir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | käbir ↑ | käbir ↑ | käbir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | kayber | keybir | keybir |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | kayber | kayber | kayber |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | kayhıber | kayber | kayber |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | kayber | kayber | kayber | kayber |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kayber | kayber | kayber | kayber |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | kayber | kayber | kayber | kayber |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kayber | kayber | kayber | kayber |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | kayhıber | kayhıber | kayhıber | kayhıber |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kayhıber | kayhıber | kayhıber | kayhıber |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | kayber ↑ | keybir ↑ | keybir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | kayber ↑ | keybir ↑ | keybir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | kayber ↑ | keybir ↑ | keybir ↑ | bazı |
@@ -89,8 +89,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir | keybir | keybir | keybir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | keybir ↑ | keybir ↑ | keybir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | keybir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | keybir | keybir | keybir | keybir |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir | keybir | keybir | keybir |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | kaybir | kaybir | kaybir | kaybir |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir | kaybir | kaybir | kaybir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | keybir ↑ | keybir ↑ | keybir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | keybir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | keebir | keebir | keebir |  |
@@ -98,38 +98,38 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keebir | keebir | keebir | keebir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | keebir ↑ | keebir ↑ | keebir ↑ | kezik |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keebir ↑ | keebir ↑ | keebir ↑ | kezik |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | keybir ↑ | keybir ↑ | käbir ↑ | bazi |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ | bazi |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | keybir ↑ | keybir ↑ | käbir ↑ | bäzi |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ | bäzi |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | keybir ↑ | keybir ↑ | käbir ↑ | sorox |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ | sorox |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | keybir ↑ | keybir ↑ | käbir ↑ | çamdık |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ | çamdık |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | keybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | kaybir ↑ | keybir ↑ | käbir ↑ | bazi |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ | bazi |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | kaybir ↑ | keybir ↑ | käbir ↑ | bäzi |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ | bäzi |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | kaybir ↑ | keybir ↑ | käbir ↑ | sorox |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ | sorox |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | kaybir ↑ | keybir ↑ | käbir ↑ | çamdık |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ | çamdık |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | kaybir ↑ | keybir ↑ | käbir ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ |  |
 
 ## Dillerdeki biçimler
 
@@ -141,10 +141,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Azerbaycan Türkçesi |  | bäzi |  |  |  |  |  |
 | Oğuz kolu | Türkmence |  |  | käbir |  |  |  |  |
 | Kıpçak kolu | Tatarca |  | bägze (tercih 0.25) | kayber |  |  |  |  |
-| Kıpçak kolu | Başkurtça |  |  | kayber |  |  |  |  |
+| Kıpçak kolu | Başkurtça |  |  | kayhıber |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  | bazı |  |  |  |  |  |
 | Kıpçak kolu | Kazakça |  |  | keybir |  |  |  |  |
-| Kıpçak kolu | Nogayca |  |  | keybir |  |  |  |  |
+| Kıpçak kolu | Nogayca |  |  | kaybir |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  |  | keebir |  |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  |  | kezik |  |  |  |
 | Karluk kolu | Özbekçe |  | bazi |  |  |  |  |  |

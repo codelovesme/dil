@@ -9,7 +9,7 @@ etimoloji: 'Ana Türkçe *nē. Eski Türkçeden beri "ne?" sorusunun yanında ü
   zamiri olarak da kullanılır. Birçok dilde -mA ile genişlemiş biçim asıl kelime olmuştur:
   nemä, nime, näme, nima, emne (Kırgızca, ön ses n- düşerek). Kıpçak-Bulgar dillerinde ünlü
   daralmış (ni). Bu çalışmada genişlemiş biçimler aynı kökte toplandı.'
-kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce
+kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; acar-2025; dinar-2015; efendioglu-2018; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024
 
 taniklar:
   - dil: otk
@@ -74,16 +74,16 @@ taniklar:
   - {atif: 'baskakov1947; tatoeba alt_sentences: 5 kez', bicim: neme, dil: alt, kaynak: savelyev-turkic; tatoeba, yazi: неме, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'dmitrijev1955, osmanov1966; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 1175 kez; ASJP TATAR_2: ni', bicim: ni, dil: tat, kaynak: savelyev-turkic; apertium; tatoeba; asjp, yazi: ни, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 30532 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP TURKISH: ne', bicim: ne, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
-  - {dil: tur-ahiska, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-bkaradeniz, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-brumeli, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-dkaradeniz, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-drumeli, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-ege, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-erzurum, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-kibris, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-ahiska, bicim: ne, kaynak: efendioglu-2018, atif: 'efendioglu-2018: "Gene aḳlıma ne geliyir" (Ağrı/Eleşkirt, Ahıska göçmeni)', denetim: {durum: tek-kaynak, bicim: [efendioglu-2018], anlam: [efendioglu-2018]}}
+  - {dil: tur-bkaradeniz, bicim: ne, kaynak: acar-2025; dinar-2015, atif: 'acar-2025: "ne dedile" (Sinop/Dikmen); dinar-2015: "ne vardın" (Bolu/Mudurnu)', denetim: {durum: dogrulandi, bicim: [acar-2025, dinar-2015], anlam: [acar-2025, dinar-2015]}}
+  - {dil: tur-brumeli, bicim: ne, kaynak: kemik-jable-2025; koc-2023, atif: 'kemik-jable-2025: "ne yapsınlar" (Prizren); koc-2023: "Ne var ne yok" (Kalkandelen)', denetim: {durum: dogrulandi, bicim: [kemik-jable-2025, koc-2023], anlam: [kemik-jable-2025, koc-2023]}}
+  - {dil: tur-dkaradeniz, bicim: ne, kaynak: yilmaz-cal-2024; dinar-2015, atif: 'yilmaz-cal-2024: "Hayvana ne oĺdi bilmem" (Rize/Ketenli); dinar-2015: "gönnünden ne coşīysan" (Giresun/Yağlıdere)', denetim: {durum: dogrulandi, bicim: [yilmaz-cal-2024, dinar-2015], anlam: [yilmaz-cal-2024, dinar-2015]}}
+  - {dil: tur-drumeli, bicim: ne, kaynak: ozden-2018, atif: 'ozden-2018: "ne mekTep bil+iyeris ne bi şey" (Batı Trakya)', denetim: {durum: tek-kaynak, bicim: [ozden-2018], anlam: [ozden-2018]}}
+  - {dil: tur-ege, bicim: ne, kaynak: dinar-2015, atif: 'dinar-2015: "ne ġadā ġudureti varsa" (Denizli/Acıpayam)', denetim: {durum: tek-kaynak, bicim: [dinar-2015], anlam: [dinar-2015]}}
+  - {dil: tur-erzurum, bicim: ne, kaynak: gulensoy-1979, atif: 'gulensoy-1979: "nerde ne olsa" (Erzurum, masalcı Behçet Mahir)', denetim: {durum: tek-kaynak, bicim: [gulensoy-1979], anlam: [gulensoy-1979]}}
+  - {dil: tur-kibris, bicim: ne, kaynak: tor-2014, atif: 'tor-2014: "Arkama ne ġaçaŋ be" (Kıbrıs)', denetim: {durum: tek-kaynak, bicim: [tor-2014], anlam: [tor-2014]}}
   - {dil: tur-orta, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
-  - {dil: tur-teke, bicim: ne, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur-teke, bicim: ne, kaynak: sik-dinar-2023; tor-2014, atif: 'sik-dinar-2023: "nē oturuyeŋ" (Antalya, Honamlı Yörükleri; "niye"); tor-2014: "Ne yapaŋ" (Mersin, Bayındır/Silifke)', denetim: {durum: dogrulandi, bicim: [sik-dinar-2023, tor-2014], anlam: [sik-dinar-2023, tor-2014]}}
   - {atif: 'baskakov1968, khamzajev1968; apertium-tuk.tuk.lexc: sözlükte var; tatoeba tuk_sentences: 296 kez', bicim: näme, dil: tuk, kaynak: savelyev-turkic; apertium; tatoeba, not: ne + -mä genişlemesi., yazi: näme, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 5 kez', bicim: nimä, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba, not: ne + -mä genişlemesi., yazi: نېمە, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 48 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: nima, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, not: ne + -mä genişlemesi., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}

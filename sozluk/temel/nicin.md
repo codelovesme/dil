@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [neçün](../kok/neçün.md) | türkçe | -0.19 (*neçin*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~146 milyon (%75, *niçin*) |  |
-| [nege](../kok/nege.md) | türkçe | 0.30 (*nege*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~132 milyon (%68, *nege*) |  |
+| [nege](../kok/nege.md) | türkçe | 0.29 (*nege*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~132 milyon (%68, *nege*) |  |
 | [nelük](../kok/nelük.md) | türkçe | -0.27 (*nik*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~73 milyon (%37, *nik*) |  |
 | [nek](../kok/nek.md) | belirsiz | seçilemez | | | |  |
 | [çop](../kok/çop.md) | belirsiz | seçilemez | | | |  |
@@ -31,7 +31,7 @@
 | [toğo](../kok/toğo.md) | belirsiz | seçilemez | | | |  |
 | [mĕnşĕn](../kok/mĕnşĕn.md) | belirsiz | seçilemez | | | |  |
 
-**Büyük topluluklarda *nege* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Uygurca %0, Sahaca %0, Tuvaca %0, Azerbaycan Türkçesi %72, Tatarca %84, Başkurtça %84, Özbekçe %94, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100.
+**Büyük topluluklarda *nege* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Uygurca %0, Sahaca %0, Tuvaca %0, Azerbaycan Türkçesi %72, Başkurtça %72, Tatarca %84, Özbekçe %94, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -69,8 +69,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | nigä | nigä | *nik* (nelük) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | *nik* (nelük) | *nik* (nelük) | nik | nik |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | nik | nik | nik | nik |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | nigä | nigä | *nigä* (nege) | nigä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | nigä | nigä | nigä | nigä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | niñä | niñä | *niñä* (nege) | niñä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | niñä | niñä | niñä | niñä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | nege | nege | nege |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *niçün* (neçün) | *niçün* (neçün) | *niçün* (neçün) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | niçün | niçün | niçün | niçün |
@@ -140,7 +140,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Gagavuzca |  | neçin |  |  |  |  |  |  |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  |  | niyä |  |  |  |  |  |  |
 | Kıpçak kolu | Tatarca |  |  | nigä | nik |  |  |  |  |  |
-| Kıpçak kolu | Başkurtça |  |  | nigä |  |  |  |  |  |  |
+| Kıpçak kolu | Başkurtça |  |  | niñä |  |  |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  | niçün |  |  |  |  |  |  |  |
 | Kıpçak kolu | Kumukça |  |  | nege |  |  |  |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  |  |  |  | nek |  |  |  |  |

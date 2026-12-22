@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yügür** | [yügür](../kok/yügür.md) |
+| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **jügür** | [yügür](../kok/yügür.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **çap** | [çap](../kok/çap.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **koş** | [koş](../kok/koş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yügür](../kok/yügür.md) (seviye 0), [çap](../kok/çap.md) (seviye 0), [kaç](../kok/kaç.md) (seviye 0), [koş](../kok/koş.md) (seviye 0), [ılga](../kok/ılga.md) (seviye 0), [sun](../kok/sun.md) (seviye 0), [mañna](../kok/mañna.md) (seviye 0) |
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yügür](../kok/yügür.md) | türkçe | 0.36 (*yügür*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~93 milyon (%48, *jügür*) | *yügür- |
+| [yügür](../kok/yügür.md) | türkçe | 0.36 (*jügür*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~93 milyon (%48, *jügür*) | *yügür- |
 | [çap](../kok/çap.md) | türkçe | -0.08 (*çap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~125 milyon (%64, *çap*) | *čap- |
 | [kaç](../kok/kaç.md) | türkçe | -0.40 (*kaç*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~123 milyon (%63, *kaç*) | *kač- |
 | [koş](../kok/koş.md) | türkçe | -0.39 (*koş*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~139 milyon (%71, *koş*) |  |
@@ -30,7 +30,7 @@
 | [sun](../kok/sun.md) | türkçe | -0.49 (*sun*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *sun*) |  |
 | [mañna](../kok/mañna.md) | türkçe | -0.42 (*mañna*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *mañna*) |  |
 
-**Büyük topluluklarda *yügür* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Özbekçe %0, Uygurca %0, Tuvaca %0, Türkiye Türkçesi %25, Karakalpakça %72, Sahaca %80, Tatarca %88, Kazakça %88, Sibirya Tatarcası %88, Başkurtça %93, Kırgızca %95.
+**Büyük topluluklarda *jügür* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Özbekçe %0, Uygurca %0, Tuvaca %0, Türkiye Türkçesi %22, Karakalpakça %78, Sahaca %80, Tatarca %82, Sibirya Tatarcası %82, Başkurtça %88, Kazakça %93, Kırgızca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -38,14 +38,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | yügür | çap | koş |  |
+| **Türk dilleri** | jügür | çap | koş |  |
 | &nbsp;&nbsp;**Oğur kolu** | *çup* (çap) | çup | *çup* (çap) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çup | çup | çup | çup |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çup | çup | çup | çup |
-| &nbsp;&nbsp;**Ortak Türkçe** | yügür | *yügür* (yügür) | koş |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | jügür | *yügür* (yügür) | koş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yiiir | yiiir | *yiiir* (yügür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yiiir | yiiir | yiiir | yiiir |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yügür | yügür | koş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yükür | yügür | koş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *koş* (koş) | *kaç* (kaç) | koş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | koş | kaç | koş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | koş | *koş* (koş) | koş | koş |
@@ -57,8 +57,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | kaç | kaç | kaç | kaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaç | kaç | kaç | kaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | kaç ↑ | kaç ↑ | kaç ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | yügür ↑ | yügür ↑ | koş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | yügür ↑ | yügür ↑ | koş ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | yükür ↑ | yügür ↑ | koş ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | yükür ↑ | yügür ↑ | koş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *ılga* (ılga) | *ılga* (ılga) | *ılga* (ılga) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | ılga | ılga | ılga | ılga |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ılga | ılga | ılga | ılga |
@@ -137,7 +137,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 |---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | çup |  |  |  |  |  |
 | Halaç kolu | Halaçça |  | yiiir |  |  |  |  |  |  |
-| Oğuz kolu | Türkiye Türkçesi |  | yügür (tercih 0.25) |  |  | koş |  |  |  |
+| Oğuz kolu | Türkiye Türkçesi |  | yüğür (tercih 0.25) |  |  | koş |  |  |  |
 | Oğuz kolu | Gagavuzca |  |  |  | kaç |  |  |  |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  |  |  | kaç | koş (tercih 0.5) |  |  |  |
 | Oğuz kolu | Türkmence |  |  |  |  |  | ılga |  |  |

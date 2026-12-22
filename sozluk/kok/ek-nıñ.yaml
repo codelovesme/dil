@@ -7,7 +7,7 @@ kavramlar:
 - ilgi
 etimoloji: Ana Türkçe *-nIŋ. Oğuz'da (Türkmence hariç) ve Kırgızcada ñ > n; Kumuk ve Karaçay-Malkarcada
   ñ düşer; Çuvaşça -(ă)n. Sahacada ilgi hâli yoktur.
-kaynak: apertium; wiktionary-cekim; universal-dependencies; tatoeba
+kaynak: apertium; wiktionary-cekim; universal-dependencies; tatoeba; babaturk-2020; csato-karayca; yusupov-tatar
 
 taniklar:
   - {atif: apertium-aze.aze.lexc; UD_Azerbaijani-TueCL, bicim: nın, dil: aze, kaynak: apertium; universal-dependencies, not: 'Apertium: -{n}{I}n.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
@@ -16,14 +16,14 @@ taniklar:
   - {atif: apertium-crh.crh.lexc; Wiktionary bala çekim tablosu, bicim: nıñ, dil: crh, kaynak: apertium; wiktionary-cekim, not: 'Apertium: -n{Y}ñ.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim], anlam: [apertium, wiktionary-cekim]}}
   - {atif: apertium-gag.gag.lexc; Wiktionary uşak çekim tablosu, bicim: nın, dil: gag, kaynak: apertium; wiktionary-cekim, not: 'Apertium: -{N}{I}n. Wiktionary: uşaan (ünsüzden sonra).', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim], anlam: [apertium, wiktionary-cekim]}}
   - {atif: apertium-krc.krc.lexc, bicim: nı, dil: krc, kaynak: apertium, not: 'Apertium: -{N}{I}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
-  - {bicim: nıñ, dil: kdr, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: kdr, bicim: nın, kaynak: csato-karayca, atif: 'csato-karayca: "at-nyn" (Trakay); csato-karayca: "senin kołuna" (Haliç)', not: 'Biçim düzeltildi: kaynaksız "nıñ" yazılmıştı; ek iki ağızda da n ile biter. Tek kaynak: iki makale aynı araştırmacının (Trakay ve Haliç ağızları).', denetim: {durum: tek-kaynak, bicim: [csato-karayca], anlam: [csato-karayca]}}
   - {atif: apertium-kaa.kaa.lexc, bicim: nıñ, dil: kaa, kaynak: apertium, not: 'Apertium: -{N}{I}ñ. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-kaz.kaz.lexc; Wiktionary бала çekim tablosu; UD_Kazakh-KTB, bicim: nıñ, dil: kaz, kaynak: apertium; wiktionary-cekim; universal-dependencies, not: 'Apertium: -{N}{I}ñ.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim, universal-dependencies], anlam: [apertium, wiktionary-cekim, universal-dependencies]}}
   - {atif: apertium-kjh.kjh.lexc, bicim: nıñ, dil: kjh, kaynak: apertium, not: 'Apertium: -{N}{I}ñ. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: 'apertium-kir.kir.lexc; Wiktionary бала çekim tablosu; UD_Kyrgyz-KTMU, TueCL', bicim: nın, dil: kir, kaynak: apertium; wiktionary-cekim; universal-dependencies, not: 'Apertium: -{N}{I}n.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim, universal-dependencies], anlam: [apertium, wiktionary-cekim, universal-dependencies]}}
   - {atif: apertium-kum.kum.lexc, bicim: nı, dil: kum, kaynak: apertium, not: 'Apertium: -{N}{I}{ñ}. Sondaki ñ Apertium''da isteğe bağlı. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-nog.nog.lexc, bicim: nıñ, dil: nog, kaynak: apertium, not: 'Apertium: -{D}{I}ñ. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
-  - {bicim: nıñ, dil: cjs, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: cjs, bicim: nıñ, kaynak: babaturk-2020, atif: 'babaturk-2020: "orunnıŋ"', denetim: {durum: tek-kaynak, bicim: [babaturk-2020], anlam: [babaturk-2020]}}
   - {atif: 'apertium-alt.alt.lexc; Tatoeba metinleri (2 örnek: mariyanıñ, akçanıñ)', bicim: nıñ, dil: alt, kaynak: apertium; tatoeba, not: 'Apertium: -{N}{I}ñ.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
   - {atif: apertium-tat.tat.lexc; UD_Tatar-NMCTT, bicim: nıñ, dil: tat, kaynak: apertium; universal-dependencies, not: 'Apertium: -n{I}ñ.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
   - {atif: 'apertium-tur.tur.lexc; UD_Turkish-BOUN, IMST', bicim: nın, dil: tur, kaynak: apertium; universal-dependencies, not: 'Apertium: -{N}{I}n.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
@@ -31,7 +31,7 @@ taniklar:
   - {atif: apertium-tyv.tyv.lexc, bicim: nıñ, dil: tyv, kaynak: apertium, not: 'Apertium: -{N}{I}ñ. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-uig.uig.lexc; Wiktionary بالا çekim tablosu; UD_Uyghur-UDT, bicim: niñ, dil: uig, kaynak: apertium; wiktionary-cekim; universal-dependencies, not: 'Apertium: -niñ.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim, universal-dependencies], anlam: [apertium, wiktionary-cekim, universal-dependencies]}}
   - {atif: 'apertium-uzb.uzb.lexc; Wiktionary bola çekim tablosu; UD_Uzbek-UzUDT, UT', bicim: niñ, dil: uzb, kaynak: apertium; wiktionary-cekim; universal-dependencies, not: 'Apertium: -niñ.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim, universal-dependencies], anlam: [apertium, wiktionary-cekim, universal-dependencies]}}
-  - {bicim: nıñ, dil: sty, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: sty, bicim: nıñ, kaynak: yusupov-tatar, atif: 'yusupov-tatar: "alarnıŋ" (Sibirya Tatarcası)', denetim: {durum: tek-kaynak, bicim: [yusupov-tatar], anlam: [yusupov-tatar]}}
 
 yok: {}
 tarihi_yok: {}

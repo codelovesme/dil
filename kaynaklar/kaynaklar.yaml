@@ -325,7 +325,7 @@ kaynaklar:
     ad: Elegant Lexicon — Turkic database (C. A. Straughn)
     url: https://turkic.elegantlexicon.com
     tur: veri-seti
-    diller: [tum, qxq, aze, kmz, klj]
+    diller: [tum, qxq, aze, kmz, klj, kerkuk, jct, sty, alt, kjh, krc, kum, nog, bak, uig, uzb]
     kullanim: [bicim, toplu]
     ne: >-
       ~30.000 kayıtlık karşılaştırmalı Türk sözlüğü; 575 çekirdek kavram (uzun
@@ -502,6 +502,366 @@ kaynaklar:
     dogrulama: >-
       2026-11-14: PDF indirildi ve okundu.
     surum: PDF, 2026-11-14 indirildi
+
+  - kimlik: dinar-2015
+    ad: "Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)"
+    url: https://dergipark.org.tr/tr/download/article-file/33763
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Yöre etiketli ağız cümleleri; Denizli, Muğla, Manisa, Aydın, Afyon, Antalya, Ankara, Rize, Giresun ağız kitaplarından aktarır (ikincil derleme).
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: tor-2014
+    ad: "Tor, G. 2014 — Mersin (İçel) ve Kıbrıs Türk ağızlarında geniş zaman çekimi (62/2)"
+    url: https://dergipark.org.tr/tr/download/article-file/378551
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Mersin ve Kıbrıs köylerinden yer etiketli konuşma cümleleri.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: yilmaz-cal-2024
+    ad: "Yılmaz Çal, G. & Altunsu, A. 2024 — Rize Ketenli Köyü ağzından Derleme Sözlüğü'ne katkılar"
+    url: https://dergipark.org.tr/tr/download/article-file/3994742
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Rize'nin Ketenli köyünden örnek cümleli söz derlemesi.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: acar-2025
+    ad: "Acar, E. 2025 — Sinop ili ağızlarında zarf-fiil ekleri (SUTAD 66)"
+    url: https://dergipark.org.tr/tr/download/article-file/4551002
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Sinop'un ilçe ve köylerinden yer etiketli, çevirili cümleler.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: ozden-2018
+    ad: "Özden, M. 2018 — Batı Trakya Türk ağızlarında şimdiki zaman ekinin varyantları üzerine (Trakya Üniv. EFD 8/16)"
+    url: https://dergipark.org.tr/tr/download/article-file/590777
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      İskeçe ve Gümülcine metinlerinden numaralı cümleler.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: kemik-jable-2025
+    ad: "Kemik, F. & Jable, E. 2025 — Prizren Türk ağzında Eski Anadolu Türkçesi yansıması: hem/em (Türkiyat Mecmuası 35)"
+    url: https://dergipark.org.tr/tr/download/article-file/5069806
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Prizren ağzı üzerine dört çalışmadan alınmış, çevirili cümleler.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: koc-2023
+    ad: "Koç, R. 2023 — Kuzey Makedonya Kalkandelen ağzının ses özellikleri (Temel Eğitim Dergisi 18)"
+    url: https://dergipark.org.tr/tr/download/article-file/2945809
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Kalkandelen'den derlenmiş ağız metni ve ses özellikleri.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: sulcevsi-2013
+    ad: "Sülçevsi, İ. & Sülçevsi, N. 2013 — Kosova Türkçesi: İpek değişkesi (TDD/JofEL)"
+    url: https://dergipark.org.tr/tr/download/article-file/305246
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      İpek'ten çevirili konuşma metinleri.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: efendioglu-2018
+    ad: "Efendioğlu, S. 2018 — Ağrı ili ağızlarından derlemeler (Atatürk Üniv. SBED 22/3)"
+    url: https://dergipark.org.tr/tr/download/article-file/553623
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Ağrı'dan dokuz ağız metni; dördüncüsü Eleşkirt'teki bir Ahıska göçmeninden (2008).
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: gulensoy-1979
+    ad: "Gülensoy, T. 1979 — Erzurum ağzı ile \"Hâtemi Tâ'i Masalı\" (Türkoloji Dergisi 8/1)"
+    url: https://dergipark.org.tr/tr/download/article-file/650213
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Erzurumlu masalcı Behçet Mahir'in 1974'te banda alınmış masalının sesçil yazıyla tam metni. PDF'in metin katmanı taramadan; işaretler yer yer bozuk.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: eryigit-2023
+    ad: "Eryiğit, C. 2023 — Bucak (Burdur) ağzından Derleme Sözlüğü'ne katkılar (Karadeniz Araştırmaları 80)"
+    url: https://dergipark.org.tr/tr/download/article-file/3625782
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Bucak ağzından örnek cümleli söz derlemesi.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: sik-dinar-2023
+    ad: "Şık, Ü. & Dinar, T. 2023 — Antalya Honamlı Yörüklerinde şimdiki ve geçmiş zaman kullanımları (SDÜ SBE Dergisi 47)"
+    url: https://dergipark.org.tr/tr/download/article-file/3434933
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Honamlı Yörüklerinden numaralı konuşma cümleleri.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: ozdemirel-2021
+    ad: "Özdemirel, S. 2021 — Niğde yöresinden (Dündarlı kasabası) Derleme Sözlüğü'ne katkılar II"
+    url: https://dergipark.org.tr/tr/download/article-file/2125475
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Dündarlı ağzından örnek cümleli söz derlemesi.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: okan-2024
+    ad: "Okan, C. 2024 — Anadolu ağızlarında -(I)l- çatı ekinin fonksiyonları (Korkut Ata 16)"
+    url: https://dergipark.org.tr/tr/download/article-file/3821314
+    tur: sozluk
+    diller: [tur]
+    kullanim: [agiz]
+    ne: >-
+      Yer etiketli ağız cümleleri (Antalya/Gündoğmuş, Kırıkkale, Karaman…).
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: dabritz-2023
+    ad: "Däbritz, C. L. 2023 — Dolgan (JofEL 13/23)"
+    url: https://dergipark.org.tr/tr/download/article-file/3631398
+    tur: sozluk
+    diller: [dlg]
+    kullanim: [bicim]
+    ne: >-
+      Dolganca kısa dilbilgisi ve INEL derleminden ekleri ayrılmış, çevirili metin.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: csato-karayca
+    ad: "Csató, É. Á. — Karayca: Lithuanian Karaim (TDD 2012) ve Southwest (Halich) Karaim (JofEL 13/23, 2023)"
+    url: https://dergipark.org.tr/tr/download/article-file/305296
+    tur: sozluk
+    diller: [kdr]
+    kullanim: [bicim]
+    ne: >-
+      İki makale, aynı araştırmacı: Trakay ağzının ek dizgesi ve Haliç ağzından ekleri ayrılmış, çevirili metin. Bağımsızlık sayımında tek kaynaktır.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir. İkinci makale: article-file/3631355.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: ozturk-2018
+    ad: "Öztürk, A. 2018 — Kuman, Memlûk, Ermeni Kıpçak ve Karay Türkçelerindeki kip eklerinde görülen farklılıklar (RumeliDE Özel Sayı 4)"
+    url: https://dergipark.org.tr/tr/download/article-file/525217
+    tur: sozluk
+    diller: [kdr]
+    kullanim: [bicim]
+    ne: >-
+      Kip ve olumsuzluk ekleri; Karayca örnekler başka bir dilbilgisinden (KTD) aktarılır.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: babaturk-2020
+    ad: "Babatürk, S. 2020 — Şor Türklerinin bilmeceleri (MANAS Sosyal Araştırmalar Dergisi 9/3)"
+    url: https://dergipark.org.tr/tr/download/article-file/1208791
+    tur: sozluk
+    diller: [cjs]
+    kullanim: [bicim]
+    ne: >-
+      Kiril ve Latin yazılı, çevirili Şorca bilmeceler; Şorca yayınlardan derlenmiş.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: kurum-2026
+    ad: "Kürüm, M. 2026 — Halaç Türkçesinin arkaik fonolojik ve morfolojik göstergeleri (GÜSBD 17/2)"
+    url: https://dergipark.org.tr/tr/download/article-file/4933379
+    tur: sozluk
+    diller: [klj]
+    kullanim: [bicim]
+    ne: >-
+      Halaççanın eski ses ve ek özellikleri; örnekler Cemrasi'nin metinlerinden.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
+
+  - kimlik: yusupov-tatar
+    ad: "Yusupov, F. — Tatar Türkçesi ağızları: geçmiş zaman (Türkbilig 24, 2012) ve şimdiki zaman ortaçları II (Avrasya UAD 3/5, 2014)"
+    url: https://dergipark.org.tr/tr/download/article-file/155090
+    tur: sozluk
+    diller: [sty]
+    kullanim: [bicim]
+    ne: >-
+      İki makale, aynı araştırmacı: ağız etiketli, çevirili cümleler; Sibirya Tatarcasından (Tobol-İrtiş, Baraba) çok örnek var. Yalnız o etiketli cümleler kullanıldı. Bağımsızlık sayımında tek kaynaktır.
+    nasil: >-
+      PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir. 2012 makalesi: article-file/990288; metin katmanının harf kodlaması bozuk, harf eşlemesiyle okunur.
+    erisim: acik
+    bicim: pdf
+    guven: orta
+    durum: denendi
+    dogrulama: >-
+      2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+    surum: PDF, 2026-12-22 indirildi
 
   - kimlik: gemalmaz-erzurum
     ad: "Gemalmaz, E. — Erzurum İli Ağızları (özet makale)"
