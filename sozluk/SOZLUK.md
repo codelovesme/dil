@@ -298,7 +298,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [ket](kok/ket.md) | "gitmek, ayrılmak" | 0 | 30/40 | 1/89 | 0/7 | 3 | %100 | ✓2 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [keyin](kok/keyin.md) | sonra, arkadan | 0 | 5/40 | 0/89 | 0/7 | 5 | %100 | ✓3 ◑1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kez](kok/kez.md) | "gezmek, dolaşmak" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [keçe](kok/keçe.md) | akşam, gece; dün | 0 | 30/40 | 1/89 | 3/7 | 37 | %100 | ✓27 ◐10 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [keçe](kok/keçe.md) | akşam, gece; dün | 0 | 30/40 | 1/89 | 3/7 | 37 | %100 | ✓28 ◐9 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [keñ](kok/keñ.md) | "geniş" | 0 | 27/40 | 1/89 | 5/7 | 33 | %100 | ✓17 ◐16 | 10 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [keş](kok/keş.md) | "deri, post" | 0 | 29/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kim](kok/kim.md) | kişiyi soran soru zamiri ("kim"); eski dilde ilgi zamiri ve bağlaç da | 0 | 30/40 | 11/89 | 6/7 | 51 | %80 | ✓24 ◑1 ◐16 ⚠10 | 11 | 8. yy | Osmanlıca |
