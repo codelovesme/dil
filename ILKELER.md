@@ -516,6 +516,10 @@ Kurallar:
   "Doğrulanmadı" yazar; sayfalarda ⚠ işaretiyle görünür. Kaynakla denetlenene kadar
   kanıt sayılmaz. Bir kaynak biçimin dilde var olduğunu gösterip anlamını
   göstermiyorsa bu da notta ayrıca yazılır.
+- **Apertium'da anlam.** Apertium sözlükleri kelimede normalde yalnız biçim kanıtıdır.
+  Satırın kendi açıklaması aranan anlamı veriyorsa (ör. Tuvaca oruk: "дорога, путь")
+  atıfta `apertium-<dil>.<dil>.lexc: anlamı "…"` yazılır ve anlam kanıtı da sayılır.
+  Açıklama başka bir anlam veriyorsa (eş sesli kelime) o satır kanıt olarak alınmaz.
 
 ## 13. Parametreler
 

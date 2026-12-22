@@ -448,6 +448,9 @@ def denetim_cikar(t: dict, ek: bool) -> dict:
     yalniz = YALNIZ_BICIM | (set() if ek else YALNIZ_BICIM_KELIME)
     anlam = [k for k in kay if k not in yalniz
              and not (k == "wilkens-eski-uygurca" and "anlam eşleşmedi" in str(t.get("atif") or ""))]
+    # Apertium satırının kendi açıklaması anlamı veriyorsa (atıfta: anlamı "…") anlam kanıtıdır da
+    if not ek and "apertium" in kay and re.search(r'apertium-[^;]*anlamı "', str(t.get("atif") or "")):
+        anlam = [k for k in kay if k in anlam or k == "apertium"]
     bagimsiz = {("clauson" if (k in CLAUSON_ARACILI and "clauson" in kay) else k) for k in kay}
     # Wiktionary bir aracıdır: sayfanın gösterdiği kaynak tanıkta da varsa ayrı sayılmaz
     m = re.search(r"sayfanın kaynakları: ([^;]+)", str(t.get("atif") or ""))

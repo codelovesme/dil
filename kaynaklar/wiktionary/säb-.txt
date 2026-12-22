@@ -1,0 +1,101 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[love]]; to [[like]]
+
+====Däriväd tärms====
+{{col|trk-pro
+|[[*säbig|*säb-ig]]
+|[[*säbinč|*säb-inč]]
+|[[*säbük|*säb-ük]]
+|[[*säbiĺ|*säb-iĺ]]
+|[[*säbgü|*säb-gü]]
+|[[*säbigmä|*säb-igmä]]
+|[[*säbmäk|*säb-mäk]]
+|[[*säbär|*säb-är]]
+|[[*säbdäči|*säb-däči]]
+|[[*säbgäy|*säb-gäy]]
+|[[*säbmiĺ|*säb-miĺ]]
+|[[*säbdük|*säb-dük]]
+|[[*säbgän|*säb-gän]]
+|[[*säbä|*säb-ä]]
+|[[*säbü|*säb-ü]]
+|[[*säbip|*säb-ip]]
+|[[*säbgäli|*säb-gäli]]
+|[[*säbsä-|*säb-sä-]]
+|[[*säbmä-|*säb-mä-]]
+|* [[*säbmäŕ|*säb-mä-ŕ]]
+|[[*säbin-|*säb-in-]]
+|[[*säbil-|*säb-il-]]
+|[[*säbiĺ-|*säb-iĺ-]]
+|[[*säbit-|*säb-it-]]
+|* [[*säbtür-|*säb-t-ür-]]
+|[[*säbik-|*säb-ik-]]
+}}
+
+====Descendants====
+* {{desc|xgn-pro|*sebki-|alt=*seb-ki-|t=to rest, refresh oneself, relax|bor=1|unc=1}}
+* {{desc|tuw-pro|*sebje-|alt=*seb-je-|t=to have fun; fun|bor=1|unc=1}}
+* Oghur:
+** {{desc|xbo-vol|سَو|tr=sev}}
+*** {{desc|cv|сав}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|səvmək}}
+* Oghuz:
+** {{desc|trk-oat|سومك|tr=sẹvmek}}
+*** {{desc|az|sevmək}}
+*** {{desc|gag|sevmää}}
+*** {{desc|ota|سومك|tr=sevmek}}
+**** {{desc|tr|sevmek}}
+**** {{desc|crh|sevmek|bor=1}}
+** {{desc|tk|söýmek}}
+** {{desc|slr|söyğüsi}}
+* Karluk:
+** {{desc|xqa|سَڤْماكْ|tr=sevmek}}
+*** {{desc|chg|tr=séwmek}}
+**** {{desc|uz|sevmoq}}
+**** {{desc|ug|سۆيمەك}}
+* Kipchak:
+** {{desc|qwm|tr=söw-|3=|tr2=sew-}}
+** {{desc|qwm-mam|tr=sew-|sc=Arab}}
+** West Kipchak:
+*** {{desc|crh|süymek}}
+*** {{desc|krc|сюерге}}
+*** {{desc|kum|сюймек}}
+*** {{desc|kdr|}}
+*** {{desc|uum|сӱймейе}}
+** North Kipchak:
+*** {{desc|ba|һөйөү}}
+*** {{desc|tt|сөю}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|сүю}}
+**** {{desc|nog|суьюв}}
+**** {{desc|kaa|}}
+***Kyrgyz-Kipchak:
+**** {{desc|ky|сүйүү}}
+**** {{desc|alt|сӱӱр}}
+* Siberian:
+** {{desc|oui|𐽻𐽰𐽱𐽹𐽰𐽷|ts=sev-}}
+** North Siberian:
+*** {{desc|sah|иэй}}
+*** {{desc|dlg|}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|}}
+**** {{desc|kim|}}
+*** Yenisei:
+**** {{desc|ybe|}}
+**** {{desc|cjs|}}
+**** {{desc|kjh|}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|entry=sev-|page=784}}
+
+{{top|trk-pro|Emotions}}

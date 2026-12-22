@@ -1,0 +1,61 @@
+kavram: sev-
+ingilizce: love
+anlam: Sevgi duymak.
+dogrulandi: false
+kokler:
+- kok: sev
+  koken: türkçe
+  ana_turkce: '*säb-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sev.yaml).
+  tarihi:
+    otk: sev
+    xqa: sev
+    qwm: söw
+    chg: söw
+    xbo: sev
+    eski-anadolu: sev
+  bicimler:
+    tur: sev
+    aze: sev
+    gag: sev
+    tuk: söy
+    slr: söy
+    crh: süy
+    kum: süy
+    krc: süy
+    uum: süy
+    bak:
+      bicim: höy
+      tercih: 0.5
+    tat: söy
+    kaz: süy
+    kaa: süy
+    nog: süy
+    kir: süy
+    alt: sü
+    uzb: sev
+    uig: söy
+    klj: säv
+    chv:
+      bicim: sav
+      tercih: 0.5
+      miras: true
+- kok: yarat-sev
+  koken: türkçe
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yarat-sev.yaml).
+  bicimler:
+    bak: yarat
+    tat: yarat
+    chv:
+      bicim: yurat
+      odunc: tat
+- kok: tapta
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tapta.yaml).
+  bicimler:
+    sah: taptaa
+yok: []
+tarihi_yok: []

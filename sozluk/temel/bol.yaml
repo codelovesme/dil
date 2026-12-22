@@ -1,0 +1,51 @@
+kavram: ol-
+ingilizce: be, become
+anlam: Bir hâle gelmek; olmak.
+dogrulandi: false
+kokler:
+- kok: bol
+  koken: türkçe
+  ana_turkce: '*bol-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bol.yaml).
+  tarihi:
+    otk: bol
+    xqa: bol
+    qwm: bol
+    chg: bol
+    xbo: bal
+    eski-anadolu: ol
+  bicimler:
+    tur: ol
+    aze: ol
+    gag: ol
+    tuk: bol
+    slr: bol
+    crh: ol
+    kum: bol
+    krc: bol
+    kdr: bol
+    uum: bol
+    bak: bul
+    tat: bul
+    kaz: bol
+    kaa: bol
+    nog: bol
+    kir: bol
+    alt: bol
+    uzb: böl
+    uig: bol
+    sah: buol
+    dlg: buol
+    tyv: bol
+    kim: bol
+    kjh: pol
+    cjs: pol
+    ybe: pol
+    atv: pol
+    klj: ol
+    chv:
+      bicim: pul
+      miras: true
+yok: []
+tarihi_yok: []

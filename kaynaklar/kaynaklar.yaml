@@ -592,7 +592,7 @@ kaynaklar:
     ad: NorthEuraLex
     url: https://lexibank.clld.org/contributions/northeuralex
     tur: veri-seti
-    diller: [tur, aze, kaz, uzb, tat, bak, chv, sah, kjh, kir]
+    diller: [tur, aze, kaz, uzb, tat, bak, chv, sah]
     kullanim: [ag, toplu, bicim]
     ne: >-
       107 Kuzey Avrasya dilinde 1.016 kavram, IPA ile. Türk dillerinin bir kısmı
@@ -603,8 +603,10 @@ kaynaklar:
     guven: yuksek
     durum: denendi
     dogrulama: >-
-      2026-11-12: lexibank katkı sayfası açıldı (HTTP 200).
-    not: Kapsanan Türk dillerinin tam listesi doğrulanmadı.
+      2026-12-22: veri raw.githubusercontent.com/lexibank/northeuralex/master/cldf/ altından
+      indirildi ve kullanıldı. languages.csv'ye göre içindeki Türk dilleri sekizdir: Türkçe,
+      Azerbaycanca, Özbekçe, Kazakça, Başkurtça, Tatarca, Sahaca, Çuvaşça (Hakasça ve
+      Kırgızca yoktur).
 
   - kimlik: asjp
     ad: ASJP Database (Automated Similarity Judgment Program)

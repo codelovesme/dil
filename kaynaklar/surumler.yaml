@@ -206,6 +206,18 @@ asjp:
       bayt: 1948
       sha256: 2ed306c24552ea61e48ad6dc067859d8b70029abfc1d36668246214a5a1183ec
   tarih: '2026-11-14'
+- adres: raw.githubusercontent.com/lexibank/asjp/master/cldf/
+  dosyalar:
+    forms.csv:
+      bayt: 51272436
+      sha256: 4ee30b771a2cba59e7e904587f7f60dc3d823824a7b9aae9dd6f73a960139321
+    languages.csv:
+      bayt: 3292247
+      sha256: 647174df2eb812eff370355b02b6843d76bfb2b082147bc263e5ccd4cc628be5
+    parameters.csv:
+      bayt: 1948
+      sha256: 2ed306c24552ea61e48ad6dc067859d8b70029abfc1d36668246214a5a1183ec
+  tarih: '2026-12-22'
 clauson:
 - adres: altaica.ru (Clauson 1972, An Etymological Dictionary of Pre-Thirteenth-Century Turkish, PDF)
   dosyalar:
@@ -213,6 +225,12 @@ clauson:
       bayt: 107148138
       sha256: e6dfe699774a0f014eb7af4f0215b4120a26662c2b6540ec12b4b86087384477
   tarih: '2026-11-12'
+- adres: altaica.ru/LIBRARY/CLAUSON/Clauson_EDT.pdf (Clauson 1972; PDF sayfası = kitap sayfası + 45)
+  dosyalar:
+    c.pdf:
+      bayt: 189841613
+      sha256: c8a2cdcc547d881b93c8cf2f884c1752a1f14a1f49c2072a5b8193f5fde2d5a7
+  tarih: '2026-12-22'
 dasdemir-2008:
 - adres: dergipark.org.tr/en/download/article-file/33159
   dosyalar:
@@ -234,6 +252,19 @@ gemalmaz-erzurum:
       bayt: 727625
       sha256: 547a7ce61ed9b522e4d42e1662cdc417b86a9a661180dd7ea0d1d8aab8013892
   tarih: '2026-11-14'
+northeuralex:
+- adres: raw.githubusercontent.com/lexibank/northeuralex/master/cldf/
+  dosyalar:
+    forms.csv:
+      bayt: 13373712
+      sha256: 30601828761662c5bf8a3f1e4d8f07aa7de485a48ce2e165dd5e8f4017f21565
+    languages.csv:
+      bayt: 8523
+      sha256: 47f2b7190b3ebe5d978805474a65c7b63707190eb1a2ac400234a64cb7c20df0
+    parameters.csv:
+      bayt: 39643
+      sha256: b32bacf932a08b511e762d0fb14093314cb43d791626737a53a90f8a7213206b
+  tarih: '2026-12-22'
 savelyev-turkic:
 - adres: raw.githubusercontent.com/lexibank/savelyevturkic/master/cldf/
   dosyalar:
@@ -1235,6 +1266,61 @@ tatoeba:
       bayt: 16996
       sha256: 31b3c4f5d51fcfd0f5ef85e34d016ab92d39af4d5d0963905e5b9213bf8a06df
   tarih: '2026-12-18'
+tdk-portal:
+- adres: sozluk.gov.tr/gts?ara=<madde>
+  dosyalar:
+    at.json:
+      bayt: 5858
+      sha256: c17e13e189c3f8d6d61633221762bf93874287c788d4bb0fa9c2b4dc690beef7
+    az.json:
+      bayt: 4115
+      sha256: 208e7d2ecbb85939493e9e5d2820fcee3e733578c969096b0efb35a9b0af9375
+    girmek.json:
+      bayt: 7133
+      sha256: 7ceb7f7bf63670c599fbeca54fae960db884e3d21801e460e78eda045f11acd3
+    gök.json:
+      bayt: 3588
+      sha256: 2eec483e3bab2a90acb02a9d78b538b8e8e5e1b4ef8883f0ca3647c7ee0f7162
+    inek.json:
+      bayt: 1744
+      sha256: 3725f080d5d6cf1ac44e69e9b6ec0572af4dae558bf9b55f5a9e5e2a70376061
+    için.json:
+      bayt: 5555
+      sha256: ddf5543f8b99e528b2b02e5959dad4c8e3784e9e6820e9b923dde5dedcd124d7
+    kendi.json:
+      bayt: 8384
+      sha256: f2f10451d95e9c9e1a44386bd2426d1d1efba97142ec94e589096e85513fc5cc
+    koyun.json:
+      bayt: 3758
+      sha256: a6d96226046ce8db025d7fb90360c6546306f170fd14ee90d38b972adf86608e
+    kız.json:
+      bayt: 2977
+      sha256: 1cf26c24557f22306d599b04a68542491edafca9b8fdbe5da1d1886960303152
+    mavi.json:
+      bayt: 1830
+      sha256: f407482cbdde6cc8b4605b5a9992b001ff3763d1e699bcb83b16515021f0536d
+    olmak.json:
+      bayt: 11366
+      sha256: 4dce0af444826665aa9016e3c3ac08603d687751fdf8cd5045c0ac915260c236
+    oğul.json:
+      bayt: 2896
+      sha256: d5ee5724e6eb1f510674b46a9dbc10ee34f5b4c21f766021a9afbe5f9168a117
+    sevmek.json:
+      bayt: 2771
+      sha256: 9bf2166a23d3327ed3e8a61aef7a89ab0d6721646b0fee58736bdf24573169c1
+    sığır.json:
+      bayt: 1856
+      sha256: 4c02311206da481bcb2e8d4c911a902cfd7525aecac692285cd03b17aef0b844
+    yol.json:
+      bayt: 11082
+      sha256: a792938c00e7dc8f4b352917cfc2958c4abdba00e243d5a60bd28cff343b06b6
+    çıkmak.json:
+      bayt: 30623
+      sha256: 07b7d88bb1eb57b703822f231aa3012f3a21642612fdf89a81e820693045b640
+    öz.json:
+      bayt: 6290
+      sha256: 0a4e6d5d9c1d2eb50b14d98078b4509949d440fe1a9eefa1b3595fbb2b9bbbf6
+  tarih: '2026-12-22'
 universal-dependencies:
 - adres: raw.githubusercontent.com/UniversalDependencies/UD_<Dil>-<Derlem>/master/
   dosyalar:
@@ -1663,6 +1749,60 @@ wiktionary-ana-turkce:
       bayt: 1581
       sha256: bd1c4e16f1a527ae06920a2216cd7576c325ad329be1191c047ee60f04f089a2
   tarih: '2026-11-14'
+- adres: en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/<sayfa>?action=raw
+  dosyalar:
+    at.txt:
+      bayt: 1645
+      sha256: 1ea660caa98e7c1fdf4045ecbcfd6dcc80c9372ab0bbae7177a47987cc071b3c
+    bol-.txt:
+      bayt: 1782
+      sha256: bf93e5806c0151d2c7a8fb81f1e3c8337d43c836c95a26b11038b205f4c121af
+    ingek.txt:
+      bayt: 1886
+      sha256: 67db14ad1c31b2d792aa07d3225735a19935bccf63a4545db3dfd7e1ccdc462c
+    kentü.txt:
+      bayt: 927
+      sha256: f6e233174bd394a35d7e9286894cda1008ddbfb0fc5a67d365fdc57e38b13fdc
+    kï̄rᶻ.txt:
+      bayt: 2893
+      sha256: 39c7cdbc28c9d0a41b59e6f04ce5c51352a1f49b192ffb189b8077d81cbf07ab
+    kīr-.txt:
+      bayt: 1645
+      sha256: 6825c6e9b84dbcb102d397b941a885968931e6b08fabb52ba64cab76bce69e71
+    kōnʸ.txt:
+      bayt: 3973
+      sha256: e97dd195a8cf7f118026d91e0112d15baf965e0b79777273fc7364dee72be20b
+    ogul.txt:
+      bayt: 2413
+      sha256: 5db4b9c2e94fc06346cfcf939b043a774ace676f69ed4d270ac05953427f94eb
+    sarïk.txt:
+      bayt: 664
+      sha256: 65c024f2b0609b4e6584f0197596d38a45e3aaa1a4f5fe83f4b356055fd72183
+    säb-.txt:
+      bayt: 2349
+      sha256: 0eb26ec58f33146ec6f9153f6ba2049a416aaadcd3a400be8f6761de6175b5ff
+    sïgïr.txt:
+      bayt: 1153
+      sha256: c44d512da3e0b51ed6e4f0c53657ecaf4140eddbaacbe50cd671a32b9172b724
+    yōl.txt:
+      bayt: 1491
+      sha256: 99db825b6bb33f160a1722769443c0331a011a2499b27735b24897b121569633
+    üčün.txt:
+      bayt: 2214
+      sha256: c6cf39102b6b2ad3bcdc5cc0ec49a33ea1dcd53f0f0a47a04bd42a2d71a8eb68
+    ārᶻ.txt:
+      bayt: 1404
+      sha256: ca04a649aab5d48ec56af7ff8ee0eb927ab8b25851f7dd372ab47099e0b31875
+    čïk-.txt:
+      bayt: 1881
+      sha256: 05dd793aec4a3033c4eaa67b177ce0cfe86ac65fce09540c785d6d4724d35067
+    ūd.txt:
+      bayt: 649
+      sha256: d47551939f1fd6d20424c2581b886b89c2502d8d60ed2c935e3fbe5f3c3e7e83
+    ȫrᶻ.txt:
+      bayt: 1848
+      sha256: fc377c7e70c75e04911037d39fbcb2481be1f2f52b9b669d97df574a0005bd41
+  tarih: '2026-12-22'
 wiktionary-madde:
 - adres: en.wiktionary.org/w/index.php?title=<ek>&action=raw (kaynaklar/wiktionary/ek/)
   dosyalar:

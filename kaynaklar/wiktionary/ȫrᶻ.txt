@@ -1,0 +1,77 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{ety|trk-pro|:af|*ȫ-<aftype:naf>|*-rᶻ}}
+Räsänen and Nişanyan suggest a derivation from {{suf|trk-pro|*ȫ-|*-rᶻ|gloss1=to think, to be aware}}. Nişanyan compares to {{cog|xgn-pro|*öxer}}, Doerfer suggests {{cog|mn|өөр}} is a Turkic borrowing from the form {{m|trk-pro|*ȫrᶻe}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[self]], [[essence]]
+#: {{syn|trk-pro|*kentü}}
+# [[inside]], the [[essential]] [[part]]
+#: {{syn|trk-pro|*ič}}
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+===Pronoun===
+{{head|trk-pro|pronoun|cat2=reflexive pronouns}}
+
+# {{lb|trk-pro|Common Turkic}} [[self]], [[-self]]
+
+====Descendants====
+* Oghur:
+** {{desc|cv|вар|t=inside; stomach, belly}}
+* {{desc|trk-cmn-pro|*ȫz}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|اوز|tr=öz}}
+*** {{desc|az|öz}}
+*** {{desc|gag|öz}}
+*** {{desc|ota|اوز|tr=öz}}
+**** {{desc|tr|öz}}
+** {{desc|slr|iz}}
+** {{desc|tk|ȫz}}
+* Karluk:
+** {{desc|xqa|اُوزْ|tr=öz}}
+*** {{desc|chg|tr=öz}}
+**** {{desc|ug|ئۆز}}
+**** {{desc|uz|oʻz}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|үҙ|үҙ-}}
+*** {{desc|tt|үз}}
+** West Kipchak:
+*** {{desc|crh|öz}}
+*** {{desc|kum|оьз}}
+*** {{desc|krc|ёз|tr=öz}}
+*** {{desc|kdr||tr=öz}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|өз}}
+**** {{desc|kk|өз}}
+**** {{desc|nog|оьз}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|өз}}
+**** {{desc|alt|ӧс}}
+* Siberian:
+** {{desc|otk|𐰇𐰔|tr=öz}}
+** {{desctree|oui|𐽰𐽳𐽶𐽴|ts=öz}}
+** North Siberian:
+*** {{desc|sah|үөс}}
+*** {{desc|dlg|үөс}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|эътөс|der=1}}
+*** Yenisei:
+**** {{desc|clw|ӧс|tr=ös}}
+*** {{desc|atv|ӧс|t=one's own}}
+{{bottom}}
+
+===References===
+* {{R:tr:Nişanyan|öz}}
+* {{R:trk:Clauson|ö:z|page=278}}
+* {{R:trk:Rasanen|page=376, 377}}
+* {{R:TMN}}

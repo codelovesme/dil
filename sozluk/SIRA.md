@@ -10,7 +10,7 @@ aşamasında ele alınacak.
 ## 1. Zamirler ve soru sözleri
 
 - [x] [ben](temel/ben.yaml) · [x] [sen](temel/sen.yaml) · [x] [o](temel/o.yaml) · [x] [biz](temel/biz.yaml) · [x] [siz](temel/siz.yaml) · [x] [onlar](temel/onlar.yaml)
-- [x] [bu](temel/bu.yaml) · [ ] şu/o (işaret) · [ ] kendi
+- [x] [bu](temel/bu.yaml) · [ ] şu/o (işaret) · [x] [kendi](temel/kendi.yaml)
 - [x] [kim](temel/kim.yaml) · [x] [ne](temel/ne.yaml) · [x] [nere](temel/nere.yaml) · [x] [nasıl](temel/nasil.yaml) · [ ] kaç · [ ] niçin
 - [ ] hep/bütün · [ ] her · [ ] bazı · [ ] hiç
 
@@ -22,15 +22,15 @@ aşamasında ele alınacak.
 ## 3. Varlık, olumsuzluk, bağlaçlar
 
 - [x] [var](temel/var.yaml) · [x] [yok](temel/yok.yaml) · [ ] değil · [ ] evet · [ ] hayır
-- [x] [ile](temel/ile.yaml) · [ ] için · [ ] gibi · [ ] kadar · [ ] sonra · [ ] önce · [ ] da/de (dahi)
+- [x] [ile](temel/ile.yaml) · [x] [için](temel/icin.yaml) · [ ] gibi · [ ] kadar · [ ] sonra · [ ] önce · [ ] da/de (dahi)
 
 ## 4. Temel fiiller
 
-- [ ] ol- (bol-) · [x] [et-/kıl-](temel/et.yaml) · [x] [de-/ayt-](temel/de.yaml) · [x] [gel-](temel/gel.yaml) · [x] [git-/bar-](temel/git.yaml)
+- [x] [ol- (bol-)](temel/bol.yaml) · [x] [et-/kıl-](temel/et.yaml) · [x] [de-/ayt-](temel/de.yaml) · [x] [gel-](temel/gel.yaml) · [x] [git-/bar-](temel/git.yaml)
 - [x] [ver-](temel/ver.yaml) · [x] [al-](temel/al.yaml) · [x] [gör-](temel/gor.yaml) · [x] [bil-](temel/bil.yaml) · [ ] iste-
 - [x] [ye-](temel/ye.yaml) · [x] [iç-](temel/ic.yaml) · [x] [otur-](temel/otur.yaml) · [x] [dur-/tur-](temel/tur.yaml) · [x] [yat-](temel/yat.yaml) · [x] [uyu-](temel/uyu.yaml)
-- [x] [bak-](temel/bak.yaml) · [ ] çık- · [ ] gir- · [x] [tut-](temel/tut.yaml) · [ ] koy-/sal- · [ ] yap-/kıl-
-- [ ] sev- · [x] [öl-](temel/ol.yaml) · [x] [yaşa-](temel/yasa.yaml) · [ ] duy- · [ ] söyle-/sözle- · [x] [sor-](temel/sor.yaml)
+- [x] [bak-](temel/bak.yaml) · [x] [çık-](temel/cik.yaml) · [x] [gir-](temel/gir.yaml) · [x] [tut-](temel/tut.yaml) · [ ] koy-/sal- · [ ] yap-/kıl-
+- [x] [sev-](temel/sev.yaml) · [x] [öl-](temel/ol.yaml) · [x] [yaşa-](temel/yasa.yaml) · [ ] duy- · [ ] söyle-/sözle- · [x] [sor-](temel/sor.yaml)
 - [x] [işit-](temel/isit.yaml) · [x] [yürü-](temel/yuru.yaml) · [x] [koş-](temel/kos.yaml) · [x] [düş-](temel/dus.yaml) · [x] [kal-](temel/kal.yaml) · [ ] bekle-
 
 ## 5. Zaman
@@ -39,7 +39,7 @@ aşamasında ele alınacak.
 
 ## 6. İnsan ve aile
 
-- [x] [kişi](temel/kisi.yaml) · [x] [er (erkek)](temel/er.yaml) · [x] [kadın/kız](temel/kadin.yaml) · [x] [ata](temel/ata.yaml) · [x] [ana](temel/ana.yaml) · [ ] oğul · [ ] kız · [ ] kardeş · [x] [çocuk](temel/cocuk.yaml) · [x] [ad](temel/ad.yaml)
+- [x] [kişi](temel/kisi.yaml) · [x] [er (erkek)](temel/er.yaml) · [x] [kadın/kız](temel/kadin.yaml) · [x] [ata](temel/ata.yaml) · [x] [ana](temel/ana.yaml) · [x] [oğul](temel/ogul.yaml) · [x] [kız](temel/kiz.yaml) · [ ] kardeş · [x] [çocuk](temel/cocuk.yaml) · [x] [ad](temel/ad.yaml)
 
 ## 7. Beden
 
@@ -48,16 +48,16 @@ aşamasında ele alınacak.
 ## 8. Doğa
 
 - [x] [su](temel/su.yaml) · [x] [ateş](temel/ates.yaml) · [x] [taş](temel/tas.yaml) · [x] [yer](temel/yer.yaml) · [x] [gök](temel/gok.yaml) · [x] [güneş](temel/gunes.yaml) · [x] [yıldız](temel/yildiz.yaml)
-- [x] [dağ](temel/dag.yaml) · [x] [ağaç](temel/agac.yaml) · [ ] yol · [x] [ev](temel/ev.yaml) · [x] [kar](temel/kar.yaml) · [x] [yağmur](temel/yagmur.yaml) · [x] [yel](temel/yel.yaml) · [x] [göl](temel/gol.yaml) · [x] [deniz](temel/deniz.yaml)
+- [x] [dağ](temel/dag.yaml) · [x] [ağaç](temel/agac.yaml) · [x] [yol](temel/yol.yaml) · [x] [ev](temel/ev.yaml) · [x] [kar](temel/kar.yaml) · [x] [yağmur](temel/yagmur.yaml) · [x] [yel](temel/yel.yaml) · [x] [göl](temel/gol.yaml) · [x] [deniz](temel/deniz.yaml)
 
 ## 9. Hayvanlar
 
-- [ ] at · [x] [it](temel/it.yaml) · [ ] koyun · [ ] inek/sığır · [x] [kuş](temel/kus.yaml) · [x] [balık](temel/balik.yaml) · [ ] kurt
+- [x] [at](temel/at-hayvan.yaml) · [x] [it](temel/it.yaml) · [x] [koyun](temel/koyun.yaml) · [x] [inek/sığır](temel/inek.yaml) · [x] [kuş](temel/kus.yaml) · [x] [balık](temel/balik.yaml) · [ ] kurt
 
 ## 10. Sıfatlar
 
 - [x] [büyük](temel/buyuk.yaml) · [x] [küçük](temel/kucuk.yaml) · [x] [iyi](temel/iyi.yaml) · [x] [kötü](temel/kotu.yaml) · [x] [yeni](temel/yeni.yaml) · [x] [eski](temel/eski.yaml) · [x] [uzun](temel/uzun.yaml) · [x] [kısa](temel/kisa.yaml)
-- [x] [ak](temel/ak.yaml) · [x] [kara](temel/kara.yaml) · [x] [kızıl](temel/kizil.yaml) · [x] [sarı](temel/sari.yaml) · [ ] gök (mavi) · [x] [yaşıl](temel/yesil.yaml) · [x] [sıcak](temel/sicak.yaml) · [x] [soğuk](temel/soguk.yaml) · [x] [çok](temel/cok.yaml) · [ ] az
+- [x] [ak](temel/ak.yaml) · [x] [kara](temel/kara.yaml) · [x] [kızıl](temel/kizil.yaml) · [x] [sarı](temel/sari.yaml) · [x] [gök (mavi)](temel/gok-mavi.yaml) · [x] [yaşıl](temel/yesil.yaml) · [x] [sıcak](temel/sicak.yaml) · [x] [soğuk](temel/soguk.yaml) · [x] [çok](temel/cok.yaml) · [x] [az](temel/az.yaml)
 
 ## 11. Ek kavramlar (Savelyev & Robbeets temel listesinden)
 

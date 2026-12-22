@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tapta
+anlam: Sahacada "sevmek"
+koken: belirsiz
+kavramlar:
+- sev
+etimoloji: Sahaca taptaa- 'sevmek'. Kökeni bu çalışmada araştırılmadı.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: taptaa, yazi: таптаа, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''love'': таптаа; apertium-sah.sah.lexc: anlamı "любить"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

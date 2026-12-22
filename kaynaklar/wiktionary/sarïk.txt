@@ -1,0 +1,35 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[sheep]]
+#: {{syn|trk-pro|*koń}}
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|xbo-vol}}
+*** {{desc|cv-ana|сурӑх}}
+*** {{desc|cv-vir|сорӑх}}
+** {{desc|mhr|шорык|bor=1}}
+** {{desc|mrj|шарык|bor=1}}
+* Common Turkic
+{{top3}}
+* Kipchak
+** North Kipchak
+*** {{desc|ba|һарыҡ}}
+*** {{desc|tt|сарык}}
+** South Kipchak
+*** {{desc|kaa|sariq|t=a type of sheep}}
+*** {{desc|kk|сарық|t=a type of sheep}}
+* Siberian
+** South Siberian
+*** {{desc|tyv|сарадак|t=a 2-year-old maral}}
+{{bottom}}
+
+{{top|trk-pro|Sheep}}

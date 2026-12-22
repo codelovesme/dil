@@ -1,0 +1,57 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Not attested until 11th century, due to this it has been suggested that the verb comes from a crasis of {{m|trk-pro|*taĺïk-|t=to exit}} from {{m|trk-pro|*taĺ|t=exterior}}, compare {{noncog|otk|𐱃𐱁𐰶|tr=tašïq-|t=to exit}}<ref>{{R:otk:Aydın:2018|page=174}}</ref>,<ref>{{R:otk:Tekin:1968|page=377|entry=tašïq-}}</ref> {{noncog|oui|tʾšyq|tr=tašïq-|t=to exit}}<ref>{{R:oui:Caferoğlu:1968|page=227|entry=taşıḳmaḳ}}</ref><ref>{{R:oui:Wilkens|page=681}}</ref> and {{noncog|cv|тух|t=to leave, exit}}<ref>{{R:cv:Fedotov|pages=257-258|vol=II|тух/тох}}</ref>.<ref>{{R:cv:Yegorov|page=263|тух}}</ref>
+
+Clauson, however, disagrees with this stating that it should be considered a coincidence.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[go out]], to [[exit]]
+#: {{ant|trk-pro|*kīr-}}
+
+=====Conjugation=====
+{{trk-cmn-conj-c|čïk|ï|a|d}}
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|چِیقْمَقْ |tr=çıqmaq}}
+*** {{desc|az|çıxmaq}}
+*** {{desc|gag|çıkmaa}}
+*** {{desctree|ota|چیقمق|tr=çıkmak}}
+** {{desc|slr|çıq}}
+** {{desc|tk|çykmak}}
+* Karluk:
+** {{desc|ug|چىقماق}}
+** {{desc|uz|chiqmoq}}
+* Kipchak:
+** West Kipchak
+*** {{desc|kum|чыкъмакъ}}
+** South Kipchak
+*** {{desc|kk|шығу}}
+*** {{desc|nog|шыгув}}
+** East Kipchak
+*** {{desc|ky|чыгуу}}
+*** {{desc|alt|чыгар}}
+** North Kipchak
+*** {{desc|tt|чыгу}}
+*** {{desc|ba|сығыу}}
+* Siberian:
+** {{desc|clw|сығарға|tr=sïɣarɣa}}
+** {{desc|kjh|сығарға}}
+** {{desc|atv|шыгарга|чыгарга}}
+** {{desc|cjs|шығарға|tr=šïɣarɣa}}
+
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|pages=405-406|entry=çık-}}
+* {{R:tr:Eren|çıkmak|page=89}}
+* {{R:tr:Nishanyan|çıkmak}}
+* {{R:trk:VEWT|pages=107}}

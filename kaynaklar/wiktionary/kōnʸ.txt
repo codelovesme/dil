@@ -1,0 +1,126 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology 1===
+Relation to {{noncog|hy|խոյ|t=ram}} is uncertain and possible loaning both ways have been discussed with no consensus reached.<ref name=eren>{{R:tr:Eren|pages=254-255|koyun}}</ref>
+
+Some sources consider Oghuz forms to include a supposed diminutive suffix ''*-un'',<ref name=eren/><ref>{{R:trk:Besli2010|pages=206-208}}</ref> however such a suffix does not exist<ref>{{R:otk:Erdal:1991|vol=I}}</ref> and it instead appears to be a developement from ''*-nʸ-'', compare etymology 2, {{m|trk-pro|*benʸi|t=brain}}, {{m|trk-pro|*könʸ-|t=to burn}}, {{m|trk-pro|*tunʸak|t=hoof}} and {{m|trk-pro|*kanʸak|t=cream}}.
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic}} [[sheep]]
+#: {{syn|trk-pro|*sarïk}}
+
+=====Descendants=====
+{{top3}}
+* Arghu: {{l|xqa|قُونْ|tr=kōn}}
+** {{desc|klj|qôn}}
+* {{desc|trk-ogz-pro|*koyn}}
+** {{desc|trk-oat|قوین|tr1=qoyn, qoyın|قویون|قیون|قوی|tr2=qoyun|tr3=qoyun|tr4=qoy}}
+*** Ajem-Turkic:
+**** {{desc|az|qoyun}}
+**** {{desc|qxq|گوْیین|tr=goyin}}
+**** Turkmeneli Turkish/Turcoman: {{l|und|tr=ḳoyṷn}}
+*** {{desc|gag|koyun}}
+*** {{desc|ota|قویون|tr=koyun}}
+**** {{desc|tr|koyun}}
+**** {{desc|crh|qoyun|bor=1}}
+** {{desc|slr|goy|goy yılı}} (affected or borrowed from {{w|Old Uyghur}})
+** {{desc|tk|goýun}}
+*Karluk:
+** {{desc|xqa|قُوىْ|tr=kōy|t=sheep|قُوݧُغ|tr2=kōńug|t2=sheep (accusative)}}<ref>{{R:xqa:DLT|vol=I|page=31}}</ref>
+*** {{desctree|chg|قوی|tr=qoy}}
+*Kipchak:
+** North Kipchak:
+*** {{desc|ba|ҡуй}}
+*** {{desc|tt|куй}}
+** West Kipchak:
+*** {{desc|crh|qoy}}
+*** {{desc|kum|къой}}
+*** {{desc|krc|къой}}
+*** {{desc|kdr|кой|къой}}
+*** {{desc|uum|хойун}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|qoy}}
+**** {{desc|kk|қой}}
+**** {{desc|nog|кой}}
+*** Kyrgyz-Kipchak:
+**** {{desc|alt|кой}}
+**** {{desc|ky|кой}}
+* Siberian:
+** {{desc|otk|𐰸𐰆𐰪|tr=koń}}
+*** {{desc|oui|tr=koy, koń, koyın}}
+**** {{desc|oui|𐰴𐰆𐰪|tr=koń}} ({{w|Irk Bitig}})
+**** {{desc|ybe|ɢoj|tr=qoy}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim|һой}}
+**** {{desc|tyv|хой}}
+*** Yenisei:
+**** {{desc|kjh|хой}}
+**** {{desc|cjs|қой|tr=qoy}}
+*** {{desc|atv|кой}}
+* {{desc|xgn-pro|*konïn|t=sheep|bor=1}}<ref>{{R:xgn:ESMJa|page=54}}</ref><ref>{{R:Nugteren 2011|page=419}}</ref>
+** {{desc|tuw-pro|*konin|t=sheep|bor=1}}<ref name=tung>{{R:tuw:TMC|vol=II|pages=409-410}}</ref> {{see desc}}
+*** {{desc|tuw-pro|*koniska|t=sheepskin|der=1}}<ref name=tung/>
+{{bottom}}
+
+===Etymology 2===
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|anatomy}} [[bosom]]
+
+=====Descendants=====
+* Oghur:
+** {{desc|cv|хӳ}}
+* Common Turkic:
+{{top2}}
+* Arghu:
+** {{desc|klj|qôn}}
+* Oghuz:
+** {{desc|trk-oat|قوینو|tr1=qoynu|قوی|tr2=qoy}}
+*** {{desc|az|qoyun}}
+*** {{desc|gag|koynu}}
+*** {{desc|ota|قوین|tr=koyun}}
+**** {{desc|tr|koyun|koy|t2=cove}}
+** {{desc|slr|goynu}}
+** {{desc|tk|goýun}}
+* Karluk:
+** {{desc|xqa|قُوىْ|tr=kōy|t=bosom}}
+*** {{desc|chg|}}
+**** {{desc|ug|قويۇن}}
+**** {{desc|uz|qoʻyin}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|ҡуйын}}
+*** {{desc|tt|куен}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|қойын}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|койын}}
+**** {{desc|alt|койын}}
+*Siberian:
+** {{desc|otk}}
+*** {{desc|oui|tr=koy|tr2=koyun}}
+** North Siberian:
+*** {{desc|sah|хоой}}
+*** South Siberian:
+**** Sayan:
+***** {{desc|tyv|хой}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* “sheep” in Turkic Database.[https://turkic.elegantlexicon.com/turkforms.php?form=sheep]
+* {{R:trk:Clauson|pages=631|ko:ñ}}
+* “Bilge Kaghan Inscription” in Turkbitig.[https://www.turkbitig.com/p/bilgekagan.html]
+* Durukoğlu, Gökçen. (2021). Kaşgarlı'da /ny/ Sesi. Uluslararası Türk Lehçe Araştırmaları Dergisi (TÜRKLAD). [https://doi.org/10.30563/TURKLAD.916593]
+* {{R:fa:TMN|volume=III|pages=563-565}}
+
+{{C|trk-pro|Sheep}}

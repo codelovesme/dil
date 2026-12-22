@@ -1,0 +1,30 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[ox]], [[bovine]]
+
+====Descendants====
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|ota|اوز|tr=oz|اوط|tr2=ot}}
+* {{desc|trk-kip}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|уй}}
+*** {{desc|alt|уй}}
+* Karluk:
+** {{desc|xqa|اُوذْ|tr=ʾūḏ|ts=ūḏ|𐽰𐽳𐽸|tr2=ʾwd|ts2=ūḏ}}
+*** {{desc|zkh|اوذ|tr=ʾwḏ|ts=uḏ, ūḏ}}
+**** {{desc|chg|اوی|tr=uy}}
+***** {{desc|ug|ئۇي}}
+* {{desc|trk-sib}}
+** {{desc|oui||ts=ud}}
+** {{desc|atv|уй}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|page=34|u:ḏ⁠}}
+* {{R:trk:Räsänen|page=509|ud}}

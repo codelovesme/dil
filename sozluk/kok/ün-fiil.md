@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ün-fiil.yaml`](ün-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "çıkmak, yetişmek"
+- **Anlam:** çıkmak, yetişmek
 - **Ana Türkçe:** *ün-
 - **Köken:** türkçe
-- **Kavramlar:** [buyu](../temel/buyu.yaml)
-- **Etimoloji:** ün- 'çıkmak, yükselmek, yetişmek'; Saha, Dolgan ve Sarı Uygur dillerinde 'büyümek'.
+- **Kavramlar:** [buyu](../temel/buyu.yaml), [cik](../temel/cik.yaml)
+- **Etimoloji:** ün- 'çıkmak, yükselmek, yetişmek'; Saha, Dolgan ve Sarı Uygur dillerinde 'büyümek'. Tuvacada 'çıkmak' (gitmek, dışarı çıkmak).
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓1 ◐2**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 4 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓1 ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -34,6 +34,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Sibirya kolu | Sahaca (Yakutça) |  | **üün** | үүн- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Sibirya kolu | Dolganca |  | **üün** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **ün** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **ün** | үнер |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine ös (ös) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine ös (ös) |
 | | Güney Altayca | | — | | | | | kök yok: yerine ös (ös) |
@@ -53,7 +54,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Tatarca | | — | | | | | kök yok: yerine üs (ös) |
 | | Tofaca | | — | | | | | kök yok: yerine ös (ös) |
 | | Türkmence | | — | | | | | kök yok: yerine ös (ös) |
-| | Tuvaca | | — | | | | | kök yok: yerine ös (ös) |
 | | Uygurca | | — | | | | | kök yok: yerine ös (ös) |
 | | Özbekçe | | — | | | | | kök yok: yerine ös (ös) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine böyü (büyü) |
@@ -64,5 +64,5 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

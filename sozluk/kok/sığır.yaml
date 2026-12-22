@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sığır
+anlam: inek, sığır
+koken: türkçe
+ana_turkce: '*sïgïr'
+kavramlar:
+- inek
+etimoloji: Ana Türkçe *sïgïr. Kıpçak, Karluk ve Türkmen dillerinde 'inek' için günlük kelimedir (sıyır,
+  sigir); Türkiye ve Azerbaycan Türkçesinde türün adıdır ('sığır').
+kaynak: wiktionary-ana-turkce; tdk-portal; northeuralex
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: sığır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', yazi: سِغِرْ, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: sığır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', yazi: صغر, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, yuzyil: 16-19, metin: Osmanlı Türkçesi, bicim: sığır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', yazi: صیغیر, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: sığır, kaynak: tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde sığır; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 83 kez; UD_Turkish-BOUN/IMST: baş biçim', not: Anlamı 'sığır (tür)'; 'inek' için inek kullanılır., denetim: {durum: dogrulandi, bicim: [tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal]}}
+  - {dil: aze, bicim: sığır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', not: Wiktionary 'inek' başlığı altında verir; NorthEuraLex 'inek' için inək verir., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: sıır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: sığır, yazi: sygyr, kaynak: tatoeba; wiktionary-ana-turkce, atif: 'tatoeba tuk_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: slr, bicim: sıxır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: sıyır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: sıyır, yazi: сыйыр, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-kum.kum.lexc: anlamı "корова"; tatoeba kum_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: uum, bicim: sığır, yazi: сыгыр, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: hıyır, yazi: һыйыр, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''cow'': һыйыр; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: sıyer, yazi: сыер, kaynak: northeuralex; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''cow'': сыер; tatoeba tat_sentences: 38 kez; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: siyır, yazi: сиыр, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''cow'': сиыр; apertium-kaz.kaz.lexc: anlamı "cow"; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: sıyır, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaa.kaa.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: sıyır, yazi: сыйыр, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-nog.nog.lexc: anlamı "cow"; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: sıyır, yazi: сыйыр, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: sigir, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: siyir, yazi: سىيىر, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: klj, bicim: sığır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

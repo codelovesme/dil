@@ -1,0 +1,76 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{m|trk-pro|*üč-}}{{suffix|trk-pro||*-n|alt2=*-ün}}.
+
+===Postposition===
+{{head|trk-pro|postposition}}
+
+# [[because of]], [[for the sake of]], [[for]]
+
+====Descendants====
+* Oghur:
+** {{desc|xbo-vol|وجن|tr=weçin}}
+*** {{desc|cv|-шӑн|-шӗн}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|اِیچُونْ|tr=içün}}
+*** Ajem-Turkic:
+**** {{desc|az|üçün|үчүн|اوچون}}
+**** {{desc|qxq|ایچی|tr=içi}}
+*** {{desc|gag|için}}
+*** {{desctree|ota|ایچون|tr=içün}}
+** {{desc|slr|üçün}}
+** {{desc|tk|üçin}}
+* Karluk:
+** {{desc|xqa||tr=üçün}}
+*** {{desc|ili|ičin}}
+*** {{desc|zkh|}}
+**** {{desctree|chg|اوچون|ts=üčün}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|crh|içün}}
+**** {{desc|uum|ичин|ичӱн|ӱчӱ|ӱчӱн|чин|чӱн|tr1=için|tr2=içün|tr3=üçü|tr4=üçün|tr5=çin|tr6=çün}}
+*** {{desc|krc|ючюн}}
+*** {{desc|kdr|учун|ицин|ӱчюнь|tr=uçun|tr2=itsin|tr3=üçyuń}}
+*** {{desc|kum|учун|tr=uçun}}
+*** {{desc|jct|ичӱн|ӱчӱн|tr=içün|tr2=üçün}}
+** North Kipchak:
+*** {{desc|ba|өсөн}}
+*** {{desc|tt|өчен}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|үшін}}
+**** {{desc|kaa|ушын|tr=uşın}}
+**** {{desc|nog|уьшин}}
+**** {{desc|sty|өцөн|tr=ötsön}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|үчүн}}
+**** {{desc|alt|учун|ӱчӱн}}
+* Siberian:
+** Old Turkic:
+*** Yenisei Kyrgyz: {{l|otk|𐰇𐰲𐰥|ts=üčün}}
+*** {{desc|otk|𐰇𐰲𐰤|ts=üčün}}
+**** {{desc|oui||tr=üčün}}
+** North Siberian:
+*** {{desc|sah|иһин}}
+*** {{desc|dlg|иһин|tr=ihin}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|ужун}}
+*** Yenisei Turkic:
+**** {{desc|clw|tr=üçün}}
+**** {{desc|kjh|ӱчӱн}}
+**** {{desc|cjs|ӱчӱн|tr=üǯün}}
+**** {{desc|atv}}
+***** Kumandy-Kizhi: {{desc|atv|учун|ушун|nolang=1}}
+***** Kuu-Kizhi: {{desc|atv|ӱжӱн|nolang=1}}
+***** Tuba-Kizhi: {{desc|atv|учун|nolang=1}}
+{{bottom}}
+
+===References===
+* {{cite-web|title=for|titleurl=https://turkic.elegantlexicon.com/turkforms.php?form=for|author=Straughn, Christopher A.|work=Turkic database at Elegant Lexicon|year=2023}}
+[[ru:*üčün]]

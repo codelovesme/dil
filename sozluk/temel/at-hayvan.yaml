@@ -1,0 +1,61 @@
+kavram: at
+ingilizce: horse
+anlam: At (hayvan).
+dogrulandi: false
+kokler:
+- kok: at-hayvan
+  koken: türkçe
+  ana_turkce: '*at'
+  kaynak: clauson; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/at-hayvan.yaml).
+  tarihi:
+    otk: at
+    xqa: at
+    qwm: at
+    chg: at
+    eski-anadolu: at
+  bicimler:
+    tur: at
+    aze: at
+    gag: at
+    tuk: at
+    slr: at
+    crh: at
+    kum: at
+    bak: at
+    tat: at
+    kaz: at
+    kaa: at
+    nog: at
+    kir: at
+    alt: at
+    uzb: ot
+    uig: at
+    sah: at
+    dlg: at
+    tyv: at
+    kim: at
+    kjh: at
+    cjs: at
+    ybe: aht
+    atv: at
+    klj: hat
+    chv:
+      bicim: ut
+      tercih: 0.5
+      miras: true
+- kok: yılkı
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yılkı.yaml).
+  bicimler:
+    kaz: jılkı
+    sah: sılgı
+- kok: laşa
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/laşa.yaml).
+  bicimler:
+    chv: laşa
+yok: []
+tarihi_yok: []

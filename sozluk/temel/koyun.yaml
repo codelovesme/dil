@@ -1,0 +1,59 @@
+kavram: koyun
+ingilizce: sheep
+anlam: Koyun.
+dogrulandi: false
+kokler:
+- kok: koyn
+  koken: türkçe
+  ana_turkce: '*koń'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koyn.yaml).
+  tarihi:
+    otk: koñ
+    xqa: koy
+    qwm: koy
+    chg: koy
+    eski-anadolu: koyun
+  bicimler:
+    tur: koyun
+    aze: koyun
+    gag: koyun
+    tuk: goyun
+    slr: goy
+    qxq: goyin
+    crh: koy
+    kum: koy
+    krc: koy
+    kdr: koy
+    uum: xoyun
+    bak:
+      bicim: kuy
+      tercih: 0.5
+    tat:
+      bicim: kuy
+      tercih: 0.5
+    kaz: koy
+    kaa: koy
+    nog: koy
+    kir: koy
+    alt: koy
+    uzb: köy
+    uig: koy
+    tyv: xoy
+    kim: hoy
+    kjh: xoy
+    cjs: koy
+    ybe: koy
+    atv: koy
+    klj: kon
+- kok: sarık
+  koken: türkçe
+  ana_turkce: '*sarïk'
+  kaynak: northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sarık.yaml).
+  bicimler:
+    bak: harık
+    tat: sarık
+    chv: surăx
+yok: []
+tarihi_yok: []

@@ -1,0 +1,50 @@
+kavram: kız
+ingilizce: girl, daughter
+anlam: Kız çocuk; kız evlat.
+dogrulandi: false
+kokler:
+- kok: kız
+  koken: türkçe
+  ana_turkce: '*kï̄ŕ'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kız.yaml).
+  tarihi:
+    otk: kız
+    xqa: kız
+    qwm: kız
+    xbo: hir
+    eski-anadolu: kız
+  bicimler:
+    tur: kız
+    aze: kız
+    gag: kız
+    tuk: gız
+    slr: kız
+    crh: kız
+    kum: kız
+    krc: kız
+    kdr: kız
+    uum: xız
+    bak: kız
+    tat: kız
+    kaz: kız
+    kaa: kız
+    nog: kız
+    kir: kız
+    alt: kıs
+    uzb: kiz
+    uig: kiz
+    sah: kııs
+    dlg: kııs
+    tyv: kıs
+    kim: kıs
+    clw: kıs
+    kjh: xıs
+    cjs: kıs
+    atv: kıs
+    klj: kıız
+    chv:
+      bicim: xĕr
+      miras: true
+yok: []
+tarihi_yok: []

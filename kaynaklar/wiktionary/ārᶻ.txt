@@ -1,0 +1,68 @@
+{{reconstructed}}
+{{see also|Reconstruction:Proto-Turkic/ārᶻ-}}
+==Proto-Turkic==
+{{ety|trk-pro|id=few|pos=root}}
+
+===Adverb===
+{{head|trk-pro|adverb}}
+
+# [[few]], [[a little]]
+#: {{ant|trk-pro|*čok|t=many, very}}
+
+====Alternative reconstructions====
+* {{alter|trk-pro|*hārᶻ}}
+
+====Descendants====
+* {{desc|xgn-pro|*aray|bor=1}}
+* Oghur:
+** {{desc|bor=1|der=1|mhr|орлу́до|оръе́ҥ|орйы́лме}}
+** {{desc|bor=1|der=1|mrj|аргек|арвӓты}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|hâz}}
+* Oghuz:
+** {{desc|trk-oat|آزْ|tr=az, āz}}
+*** {{desc|az|az}}
+**** {{desc|gag|aaz|az}}
+*** {{desc|ota|آز|tr=az}}
+**** {{desc|tr|az}}
+** {{desc|slr|az}}
+** {{desc|tk|āz}}
+* Karluk:
+** {{desc|xqa||tr=az}}
+*** {{desc|chg||tr=az}}
+**** {{desc|uz|oz}}
+**** {{desc|ug|ئاز}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|әҙ|аҙ}}
+*** {{desc|tt|аз}}
+** West Kipchak:
+*** {{desc|krc|аз}}
+*** {{desc|crh|az}}
+*** {{desc|kum|аз}}
+*** {{desc|kdr|аз}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|аз}}
+**** {{desc|kaa|аз}}
+**** {{desc|nog|аз}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|аз}}
+**** {{desc|alt|ас}}
+* Siberian:
+** {{desc|otk||tr=az}}
+*** {{desc|oui||tr=az}}
+**** {{desc|ybe|az}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|аз}}
+*** Yenisei:
+**** {{desc|kjh||tr=as}}
+**** {{desc|cjs||tr=as}}
+*** {{desc|atv|ас}}
+{{bottom}}
+
+===References===
+{{reflist}}

@@ -1,0 +1,51 @@
+kavram: için
+ingilizce: for, because of
+anlam: Amaç ya da neden bildiren edat.
+dogrulandi: false
+kokler:
+- kok: üçün
+  koken: türkçe
+  ana_turkce: '*üčün'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üçün.yaml).
+  tarihi:
+    otk: üçün
+    xqa: üçün
+    chg: üçün
+    xbo: weçin
+    eski-anadolu: içün
+  bicimler:
+    tur: için
+    aze: üçün
+    gag: için
+    tuk: üçin
+    slr: üçün
+    qxq: içi
+    crh: içün
+    kum: uçun
+    krc: üçün
+    kdr: üçün
+    uum: üçün
+    bak: ösön
+    tat: öçen
+    kaz: üşin
+    kaa: uşın
+    nog: üşin
+    sty: ötsön
+    kir: üçün
+    alt: uçun
+    uzb: uçun
+    uig: üçün
+    ili: için
+    sah: ihin
+    dlg: ihin
+    tyv: ujun
+    clw: üçün
+    kjh: üçün
+    cjs: üçün
+    atv: uçun
+    chv:
+      bicim: şĕn
+      miras: true
+yok: []
+tarihi_yok: []

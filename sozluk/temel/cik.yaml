@@ -1,0 +1,57 @@
+kavram: çık-
+ingilizce: go out, exit
+anlam: İçeriden dışarıya geçmek.
+dogrulandi: false
+kokler:
+- kok: çık
+  koken: türkçe
+  ana_turkce: '*čïk-'
+  kaynak: clauson; wiktionary-ana-turkce; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çık.yaml).
+  tarihi:
+    xqa: çık
+    qwm: çık
+    chg: çık
+    eski-anadolu: çık
+  bicimler:
+    tur: çık
+    aze: çıx
+    gag: çık
+    tuk: çık
+    slr: çık
+    crh: çık
+    kum: çık
+    krc: çık
+    bak: sık
+    tat: çık
+    kaz: şık
+    nog: şık
+    kir: çık
+    alt: çık
+    uzb: çik
+    uig: çik
+    kjh: sıx
+    clw: sıx
+    cjs: şık
+    atv: şık
+- kok: taşık
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/taşık.yaml).
+  tarihi:
+    otk: taşık
+    xqa: taşık
+  bicimler:
+    chv:
+      bicim: tux
+      miras: true
+    sah: tağıs
+- kok: ün-fiil
+  koken: türkçe
+  ana_turkce: '*ün-'
+  kaynak: savelyev-turkic
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ün-fiil.yaml).
+  bicimler:
+    tyv: ün
+yok: []
+tarihi_yok: []

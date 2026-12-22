@@ -1,0 +1,86 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[child]]
+#: {{cot|trk-pro|*urï<t:boy; son>|*kï̄rᶻ<t:girl; daughter>}}
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Derived terms====
+* {{l|trk-pro|*oglak}}
+* {{l|trk-pro|*oglan}}
+
+====Descendants====
+* {{desc|trk-ogr|*oɣul|*aɣul}}
+** {{desc|trk-bul-pro|*ȧɣul|*ȧwul}}<ref>{{R:cv:Agyagasi:2019|page=231}}</ref>
+*** {{desc|xbo-vol|اَول|tr=awïl, awl-|t=son|اَولِ|tr2=awl-ï|t2=son|qq2=positive possessive}}
+**** {{desc|cv-old|*ȧvŭl}}
+***** {{desc|cv-mid|*ăvăl}}
+****** {{desc|cv-vir|ӑвӑл}}
+***** {{desc|cv-mid|*ïvŭl}}
+****** {{desc|cv|ывӑл}}
+** {{desc|trk-ogr|*oɣul-aɣ|*oɣlaɣ|der=1|t2=young of an animal}}
+*** {{desc|trk-bul-pro|*oɣlaɣ}}
+**** {{desc|xbo-dan|*oɣloŭ}}
+***** {{desc|ohu|bor=1|olo|ollow|ollō|t3=young goat}}
+****** {{desc|hu|olló|der=1|t=kid of a goat; scissors}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|oğul}}
+* Oghuz:
+** {{desctree|trk-oat|اوغل|tr=oġul}}
+** {{desc|tk|ogul}}
+** {{desc|slr|oğul}}
+* Karluk:
+** {{desc|xqa|اُغُل|tr=oğul}}<ref>{{R:xqa:DLT|page=74|vol=1}}</ref>
+*** {{desc|chg|اوغول|tr=oɣul}}
+**** {{desc|uz|oʻgʻil}}
+**** {{desc|ug|ئوغۇل}}
+* Kipchak:
+** Old Kipchak:<ref>{{R:qwm:Caferoğlu|pages=61, 64, 16}}</ref>
+**: Cuman: {{l|qwm|اُوُلْ|tr=ovul}}
+**: {{desc|qwm-mam|اُغُلْ|tr=oğul}}
+** North Kipchak:
+*** {{desc|tt|ул}}
+*** {{desc|ba|ул}}
+** West Kipchak:
+*** {{desc|crh|oğul}}; {{l|crh|oğlu|t=3rd singular}}
+*** {{desc|kdr|ovul|ohul|ohyl|uvul}}
+*** {{desc|krc|ул}}
+*** {{desc|kum|улан|der=1}}
+** South Kipchak:
+*** Kipchak-Nogai:
+**** {{desc|kk|ұл}}
+**** {{desc|nog|увыл}}
+**** {{desc|sty|ул|tr=ul}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|уул}}
+**** {{desc|alt|уул}}
+* Siberian:
+** {{desc|otk|𐰆𐰍𐰞|ts=oġul}}
+** {{desctree|oui|𐽰𐽳𐽲𐽳𐾁|ts=oġul}}
+** North Siberian:
+*** {{desc|dlg|уол|tr=uol}}
+*** {{desc|sah|уол}}
+** South Siberian:
+*** Yenisei Turkic:
+**** {{desc|clw|оол|tr=ool}}
+**** {{desc|kjh|оол|оғыл}}
+**** {{desc|cjs|оол|tr=ool}}
+*** Sayan Turkic:
+**** {{desc|kim|оол|tr=ool}}
+**** {{desc|tyv|оол}}; {{l|tyv|оглу|t=3rd singular}}
+*** {{desc|atv|оол|угыл|углы}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=83-84|entry=oğul}}
+* {{R:trk:WOT|page=638-642|vol=2}}
+
+{{top|trk-pro|Children|Male family members}}

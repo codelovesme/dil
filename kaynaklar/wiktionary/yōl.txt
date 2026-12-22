@@ -1,0 +1,69 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[road]]
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv-mid|*śål}}<ref>{{R:cv:Agyagasi:2019|page=205}}</ref>
+*** {{desc|cv-ana|ҫул}}
+*** {{desc|cv-vir|ҫол}}
+* {{desc|trk-cmn-pro|*yōl}}
+{{top3}}
+* Arghu:
+** {{desc|klj|yôl}}
+* Oghuz:
+** {{desc|trk-oat|-}}
+*** {{desc|az|yol}}
+*** {{desctree|ota|یول|tr=yol}}
+** {{desc|tk|ýōl}}
+** {{desc|slr|yol}}
+* Karluk:
+** Khorezmian: {{l|zkh|tr=yol}}
+** {{desc|xqa|يُولْ|tr=yōl}}
+*** {{desc|chg|يول|tr=yol}}
+**** {{desc|uz|yoʻl|йўл}}
+**** {{desc|ug|يول}}
+* Kipchak:
+** {{desc|qwm-mam|tr=yol|sc=Arab}}
+** North Kipchak:
+*** {{desc|tt|юл}}
+*** {{desc|ba|юл}}
+** Kipchak-Cuman:
+*** {{desctree|qwm|iol|tr=yol}}
+** Kipchak-Nogai:
+*** {{desc|kk|жол}}
+*** {{desc|kaa|jol}}
+*** {{desc|nog|йол}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|жол}}
+*** {{desc|alt|јол}}
+* Siberian:
+** {{desc|otk|𐰖𐰆𐰞|tr=yol}}
+** {{desctree|oui|𐽶𐽳𐾁|ts=yol}}
+**North Siberian:
+***{{desc|sah|суол}}
+***{{desc|dlg|һуол|tr=huol}}
+** South Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|чол}}
+**** {{desc|cjs|чол}}
+*** Sayan Turkic:
+**** {{desc|tyv|чол}}
+**** {{desc|kim|чол}}
+*** {{desc|atv|чол}}
+** {{desc|xgn-pro|*jol|t=luck|bor=1}}
+*** {{desc|sah|дьол|bor=1}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:ESTJa|vol=4|page=217-218}}
+* {{R:trk:VEWT|page=205-6}}
+* {{R:trk:Clauson|page=917}}
