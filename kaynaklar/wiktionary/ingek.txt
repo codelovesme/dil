@@ -1,0 +1,76 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Derived from the unattested root {{m|trk-pro|*in-}} and cognate to {{m|trk-pro|*ingen|*in-gen|t=female camel}}.<ref>{{R:trk:Clauson|page=184|entry=ingek}}</ref>
+
+Akin to {{cog|zkt|𘭌|t=ox}} and {{cog|xgn-pro|*ünixen|t=cow}}, compare {{cog|mn|үнээ}}.<ref>{{R:tr:Nishanyan|inek}}</ref>
+
+===Noun===
+{{head|trk-pro|noun|head=*ingek}}
+
+# {{topics|trk-pro|Cattle|Female animals}} [[cow]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Related terms====
+* {{l|trk-pro|*in}}
+* {{l|trk-pro|*ingen}}
+* {{l|trk-pro|*-gek|*-gak}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ӗне}}
+* {{desc|trk-cmn-pro|}}
+{{top3}}
+* Medieval:
+** {{desc|xqa|اِنكاكْ|tr=ingek|اِنْكَكْ|tr2=ingek}}
+** Old Turkic:
+*** {{desc|otk|𐰃𐰤𐰏𐰛|tr=ingek}}
+*** {{desc|oui|՚ynk՚k|tr=ingek}}
+** Kipchak:
+*** {{desc|qwm|tr=inek}}
+*** {{desc|qwm-mam|tr=inek|sc=Arab}}
+** Khorezmian: {{l|zkh|tr=inek}}
+* Oghuz:
+** {{desc|trk-oat|ایكك|tr=iŋäk}}
+*** {{desc|az|inək}}
+*** {{desc|gag|inek}}
+*** {{desctree|ota|اینك|tr=inek}}
+** {{desc|slr|inek}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|эңгәк|t=female cattle}}
+** West Kipchak:
+*** {{desc|kum|инек}}
+*** {{desc|krc|ийнек}}
+** South Kipchak:
+*** {{desc|kk|инек}}
+** East Kipchak:
+*** {{desc|ky|инек}}
+*** {{desc|alt|ийнек|инек}}
+* Karluk:
+** {{desc|chg| اینک |tr=inek}}
+*** {{desc|ug|ئىنەك}}
+* Siberian:
+** North Siberian:
+*** {{desc|sah|ынах}}
+** South Siberian:
+*** {{desc|ybe|tr=inek}}
+*** Sayan Turkic:
+**** {{desc|tyv|инек}}
+**** {{desc|kim|инэк}}
+**** Soyot: {{l|tyv|инэк}}, {{l|tyv|инәк}}
+*** Yenisei Turkic:
+**** {{desc|kjh|інек}}
+**** {{desc|cjs|нек|tr=nek}}
+*** {{desc|atv|ийнек|нек|ник}}
+* {{desc|hu|ünő|bor=1}}
+{{bottom}}
+
+====See also====
+{{table:animals/trk-pro}}
+
+===References===
+{{reflist}}

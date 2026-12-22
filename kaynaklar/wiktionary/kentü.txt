@@ -1,0 +1,43 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Pronoun===
+{{head|trk-pro|pronoun|cat2=reflexive pronouns}}
+
+# [[self]]
+#: {{syn|trk-pro|*ȫŕ}}
+
+===Adjective===
+{{head|trk-pro|adjective}}
+
+# [[self]], [[own]]
+
+====Derived terms====
+* {{l|trk-pro|*kẹntüm|*kẹntü-m|t=myself}}
+** {{desc|qwm|tr=kendim}}
+
+====Descendants====
+{{top3}}
+* {{desc|trk-ogz-pro|*gendü}}
+** West Oghuz:
+*** {{desc|trk-oat|كندو|tr=gändü}}
+**** {{desc|az|gəndi}} {{q|dialectal}}
+**** {{desc|gag|kendi}}
+**** {{desc|ota|كندو|tr=kendü}}
+***** {{desc|tr|kendi}}
+* Karluk:
+** {{desc|xqa|كَنْدُو|tr=kendǖ}}
+*** {{desc|zkh|tr=kendü}}
+* Kipchak:
+** {{desc|qwm-mam|tr=kendü}}
+* Siberian Turkic:
+** {{desc|otk|𐰚𐰦𐰇|tr=kentü}}
+** {{desc|oui|k՚ntw|tr=kentü}}
+** North Siberian:
+*** {{desc|dlg|гини|tr=gini}}
+*** {{desc|sah|кини}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=728|entry=kentü:}}
+* {{R:tr:Nişanyan|kendi}}

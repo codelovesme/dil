@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: en-gir
+anlam: Başkurt, Tatar ve Kazak Türkçesinde "girmek"
+koken: türkçe
+kavramlar:
+- gir
+etimoloji: Başkurt ve Tatarca in-, Kazakça en- 'girmek'. Türkiye Türkçesi in- (Eski Türkçe en- 'aşağı
+  inmek') ile aynı kök olması ses bakımından düzenlidir, ama bu bağlantı bir etimoloji kaynağıyla
+  denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: bak, bicim: in, yazi: инеү, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''go in'': инеү, ''enter'': инеү; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: tat, bicim: in, yazi: инү, kaynak: northeuralex, atif: 'NorthEuraLex ''go in'': инү, ''enter'': инү', denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+  - {dil: kaz, bicim: en, yazi: ену, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''go in'': кіру, ''enter'': ену; apertium-kaz.kaz.lexc: anlamı "enter"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

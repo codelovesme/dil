@@ -1,0 +1,117 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Most likely related to {{m|trk-pro|*kï̄rkïn|t=maiden, slave girl}} and {{m|trk-pro|*kïrnak|t=slave girl}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[girl]]
+# [[daughter]]
+#: {{cot|trk-pro|*ogul|t=son; child}}
+# [[woman]]
+#: {{cot|trk-pro|*ǟr|t=man}}
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* Oghur:
+** Volga {{desc|xbo|هير|tr=hīr}}
+*** {{desc|cv|хӗр}}
+{{top3}}
+* Arghu:
+** Old Khalaj: {{l|xqa|خٖيزْ|tr=xï̄z}}
+*** {{desc|klj|qıız}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|trk-oat|قز|قیز|tr=qız}}
+**** {{desc|az|qız}}
+**** {{desc|gag|kız}}
+**** {{desctree|ota|قیز|tr=kız}}
+***** {{desc|sv|guss|bor=1}}
+** {{desc|slr|qız}}
+** {{desc|tk|gyz|alt=gȳz}}
+* Karluk:
+** {{desc|xqa|قٖيزْ|tr=qï̄z}}
+*** {{desc|chg|tr=qïz}}
+**** {{desc|ug|قىز}}
+**** {{desc|uz|qiz}}
+* {{desc|qwm|tr=qïz}}
+** West Kipchak:
+*** {{desc|crh|qız}}
+*** {{desc|krc|къыз|tr=qız}}
+*** {{desc|kdr|kyz}}
+*** {{desc|kum|къыз}}
+*** {{desc|uum|хыз|tr=xız}}
+** North Kipchak:
+*** {{desc|ba|ҡыҙ}}
+*** {{desc|tt|кыз}}
+** South Kipchak:
+*** {{desc|kaa|qız}}
+*** {{desc|kk|қыз}}
+*** {{desc|nog|кыз}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|кыз}}
+*** {{desc|alt|кыс}}
+* Siberian:
+** {{desc|otk|𐰶𐰃𐰕|tr=qïz}}
+** {{desctree|oui|𐽲𐽶𐽴|ts=kïz}}
+** North Siberian:
+*** {{desc|dlg|кыыс|tr=kııs}}
+*** {{desc|sah|кыыс}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|кыс}}
+**** {{desc|kim|кыс|tr=kıs}}
+*** Yenisei Turkic:
+**** {{desc|clw|қыс|tr=qıs}}
+**** {{desc|kjh|хыс}}
+**** {{desc|cjs|қыс|tr=qıs}}
+*** {{desc|atv|кыс}}
+{{bottom}}
+* {{desc|trk-pro|*kïrnāk}}
+{{top2}}
+* Oghuz: {{l|und|قِرْناقْ}}
+** {{desc|trk-oat|قرناق|tr=qırnaq}}
+*** {{desc|az|qırnaq}}
+*** {{desc|gag|kırnak}}
+*** {{desc|ota|قرناق}}
+**** {{desc|tr|kırnak}}
+** {{desc|tk|gyrnak}}
+* {{desc|trk-kip}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm|قِرْناقْ}}
+** {{desc|trk-kno}}
+*** {{desc|kk|қырнақ}} {{q|dialectal}}
+* Karluk:
+** {{desc|xqa|قِرْناقْ}}
+
+{{bottom}}
+* {{desc|trk-pro|*kï̄rkïn}}
+{{top2}}
+* {{desc|trk-ogr|}}
+** {{desc|cv|хӑрхӑм}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|ҡырҡын}}
+* Karluk:
+** {{desc|xqa|قِرقِنْ}}
+* Siberian:
+** North Siberian:
+*** {{desc|dlg|кыргыттар|tr=kırgıttar}} {{q|from *kırgın, irregular plural of {{m|dlg|кыыс|tr=kııs|t=daughter}}}}
+*** {{desc|sah|кыргыттар}} {{q|from *kırgın, irregular plural of {{m|sah|кыыс|t=daughter}}}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=679|entry=kı:z}}
+* {{R:trk:Clauson|page=654|entry=kırkın}}
+* {{R:trk:Clauson|page=661|entry=kırna:k}}
+* {{R:xqa:DLT|vol=III|page=218}}
+* {{R:xqa:DLT|vol=I|page=473}}
+* {{R:xqa:DLT|vol=II|page=110}}
+* {{R:xbo:Tekin1988|page=58-59}}
+
+{{top|trk-pro|Female people}}

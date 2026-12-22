@@ -1,0 +1,60 @@
+kavram: gir-
+ingilizce: enter
+anlam: Dışarıdan içeriye geçmek.
+dogrulandi: false
+kokler:
+- kok: kir
+  koken: türkçe
+  ana_turkce: '*kīr-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kir.yaml).
+  tarihi:
+    otk: kir
+    xqa: kir
+    qwm: kir
+    chg: kir
+    eski-anadolu: gir
+  bicimler:
+    tur: gir
+    aze: gir
+    gag: gir
+    tuk: gir
+    slr: gir
+    crh: kir
+    kum: gir
+    krc: kir
+    uum: dir
+    bak:
+      bicim: ker
+      tercih: 0.5
+    tat: ker
+    kaz: kir
+    kaa: kir
+    nog: kir
+    kir: kir
+    alt: kir
+    uzb: kir
+    uig: kir
+    sah: kiir
+    dlg: kiir
+    tyv: kir
+    kim: kir
+    kjh: kir
+    cjs: kir
+    ybe: kir
+    atv: kir
+    chv:
+      bicim: kĕr
+      miras: true
+- kok: en-gir
+  koken: türkçe
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/en-gir.yaml).
+  bicimler:
+    bak: in
+    tat: in
+    kaz:
+      bicim: en
+      tercih: 0.5
+yok: []
+tarihi_yok: []

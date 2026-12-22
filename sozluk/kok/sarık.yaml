@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sarık
+anlam: koyun
+koken: türkçe
+ana_turkce: '*sarïk'
+kavramlar:
+- koyun
+etimoloji: Wiktionary Ana Türkçe *sarïk 'koyun' kurar. Volga-Ural dillerinde (Çuvaş, Tatar, Başkurt)
+  günlük kelimedir; Karakalpakçada bir koyun cinsinin adıdır. Clauson'da ve Wilkens'te tanığı bulunamadı;
+  yalnız Volga-Ural'da yaygın olduğu için bölge içinde yayılmış (Bulgarca-Çuvaşça ile Tatarca-Başkurtça
+  arasında ödünç) olabilir. Bu yüzden Çuvaşça biçim kesin miras diye işaretlenmedi.
+kaynak: northeuralex; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: bak, bicim: harık, yazi: һарыҡ, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''sheep'': һарыҡ; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/sarïk; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: sarık, yazi: сарык, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''sheep'': сарык; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 41 kez; Wiktionary Reconstruction:Proto-Turkic/sarïk; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: surăx, yazi: сурӑх, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''sheep'': сурӑх; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/sarïk; sayfanın kaynakları: yok', not: 'Miras mı, bölge içi ödünç mü belli değil.', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,71 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[become]]
+
+====Descendants====
+* {{desc|xgn-pro|*bol-|bor=1}}
+** {{desc|mn-kha|болох}}
+* Oghur:
+** {{desctree|xbo|بل|tr=bal}}
+{{top3}}
+* Arghu:
+** {{desc|klj|ôlmaq}}
+* {{desc|trk-ogz}}
+** West Oghuz:
+*** {{desc|trk-oat|اُولْمَقْ|بُولْمَقْ |t1=olmaq|t2=bolmaq}}
+**** {{desc|az|olmaq}}
+**** {{desc|gag|olmaa}}
+**** {{desctree|ota|اولمق|tr=olmak}} (''if not < {{m|trk-pro|*ol-}}'')
+** East Oghuz:
+*** {{desc|tk|bolmak|alt=bolmak}}
+*** {{desc|slr|voğusı|bolğusı|q2=dialectal}}
+* Karluk:
+** {{desc|xqa|بُلْماقْ|tr=bolmāq}}
+*** {{desc|zkh|tr=bol-|3=|tr2=ol-}} (''if not < {{m|trk-pro|*ol-}}'')
+**** {{desc|chg|tr=bolmaq}}
+***** {{desc|ug|بولماق}}
+***** {{desc|uz|boʻlmoq}}
+* Kipchak:
+** {{desc|qwm|بُولْ|tr=bol-}}
+** West Kipchak:
+*** {{desc|crh|bolmaq}}
+*** {{desc|kum|болмакъ}}
+*** {{desc|krc|болургъа}}
+*** {{desc|kdr|bolmak}}
+*** {{desc|uum|болмайа}}
+** North Kipchak:
+*** {{desc|ba|булыу}}
+*** {{desc|tt|булу}}
+** East Kipchak:
+*** {{desc|ky|болуу}}
+*** {{desc|alt|болор}}
+** South Kipchak:
+*** {{desc|kk|болу}}
+*** {{desc|nog|болув}}
+*** {{desc|kaa|boli'w}}
+* Siberian:
+** Old Turkic:
+*** {{desc|otk|𐰉𐰆𐰞|ts=bol-}}
+**** {{desc|oui|pwlmʾk|tr=bolmak}}
+** North Siberian:
+*** {{desc|dlg|буол|tr=buol}}
+*** {{desc|sah|буол}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|болур}}
+**** {{desc|kim|болур|tr=bolur}}
+*** Yenisei:
+**** {{desc|kjh|поларға}}
+**** {{desc|cjs|пол|tr=pol-}}
+**** {{desc|ybe|pol}}
+*** {{desc|atv|поларга}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=331|entry=bol-}}
+
+[[tr:YeniKurum:Ana Türkçe/bol-]]

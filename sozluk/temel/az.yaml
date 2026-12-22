@@ -1,0 +1,45 @@
+kavram: az
+ingilizce: few, little (quantity)
+anlam: Miktarı az olan.
+dogrulandi: false
+kokler:
+- kok: az
+  koken: türkçe
+  ana_turkce: '*āŕ'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/az.yaml).
+  tarihi:
+    otk: az
+    xqa: az
+    qwm: az
+    chg: az
+    eski-anadolu: az
+  bicimler:
+    tur: az
+    aze: az
+    gag: aaz
+    tuk: az
+    slr: az
+    crh: az
+    kum: az
+    krc: az
+    kdr: az
+    bak: äz
+    tat: az
+    kaz: az
+    kaa: az
+    nog: az
+    kir: az
+    alt: as
+    uzb: oz
+    uig: az
+    tyv:
+      bicim: az
+      tercih: 0.25
+    kjh: as
+    cjs: as
+    ybe: az
+    atv: as
+    klj: haz
+yok: []
+tarihi_yok: []

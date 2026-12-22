@@ -2,28 +2,28 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oğul.yaml`](oğul.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "oğul, çocuk"
+- **Anlam:** oğul, çocuk
 - **Ana Türkçe:** *ogul
 - **Köken:** türkçe
-- **Kavramlar:** [cocuk](../temel/cocuk.yaml)
-- **Etimoloji:** oğul 'oğul, çocuk'; Kuman ve Eski Türkçede 'çocuk'.
+- **Kavramlar:** [cocuk](../temel/cocuk.yaml), [ogul](../temel/ogul.yaml)
+- **Etimoloji:** Ana Türkçe *ogul 'çocuk', özellikle erkek çocuk. Tekilde 'oğul', çoğulda (oğlan) 'çocuklar' anlamı eskidir (Clauson). Kıpçak ve Sibirya dillerinde -ğ- erimiştir: ul, uul, ool, Sahaca uol. Çuvaşça ıvăl. Kumukça ulan, çokluk/küçültme biçimi oğlan'dandır.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 2/7 · tanık 2 (kaynaklı %100) · kaynak 1 · yabancı kayıt 1 · denetim ◐2**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 5/7 · tanık 36 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓15 ◑3 ◐18**
 
-- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
-- · Volga Bulgarcası, 10-14. yy
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
+- ✓ Volga Bulgarcası, 10-14. yy (1 tanık)
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
 - ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (1 tanık)
-- ✗ Eski Anadolu Türkçesi, 13-15. yy
-- ✗ Çağatayca, 15-19. yy
+- ✓ Eski Anadolu Türkçesi, 13-15. yy (1 tanık)
+- ✓ Çağatayca, 15-19. yy (1 tanık)
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
-Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Kırımçakça, Urumca, İli Türkçesi, Sahaca (Yakutça), Dolganca, Duhaca (Tsaatan), Soyotça, Fuyu Kırgızcası.
+Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Kırımçakça, Urumca, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -31,44 +31,65 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
+| 8.–14. yy | Eski Türkçe |  | **oğul** | 𐰆𐰍𐰞 | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 83-84; Wilkens 2021, madde ogul | ✓ doğrulandı |
 | 8.–14. yy | Eski Türkçe |  | **oğlan** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — clauson1972 | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **oğul** | اُغُل | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 84 (Kaş. I 74) | ◐ tek kaynak |
+| 13.–14. yy | Volga Bulgarcası |  | **avıl** | اَول | Volga Bulgar mezar taşları |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ogul; sayfanın kaynakları: clauson, dlt | ◑ kısmen |
+| 13.–15. yy | Eski Anadolu Türkçesi |  | **oğul** | اوغل | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ogul; sayfanın kaynakları: clauson, dlt | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **ogul** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — noauthor1880 | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **oğul** | اوغول | Çağatay metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ogul; sayfanın kaynakları: clauson, dlt | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
+
+Notlar:
+
+- 13.–14. yy, Volga Bulgarcası: Kısmen doğrulandı: Arap harfli mezar taşı yazısından Wiktionary editörünün okuması.
+- 13.–15. yy, Eski Anadolu Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
 
 ## Yaşayan diller ve ağızlar
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Oğur kolu | Çuvaşça |  | **ıvăl** | ывӑл |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Halaç kolu | Halaçça |  | **oğul** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi |  | **oğul** |  |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [tdk-portal](../../kaynaklar/KAYNAKLAR.md#tdk-portal), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
+| Oğuz kolu | Gagavuzca |  | **ool** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
+| Oğuz kolu | Azerbaycan Türkçesi |  | **oğul** |  |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkmence |  | **oğul** | ogul |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Oğuz kolu | Salarca |  | **oğul** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Kıpçak kolu | Tatarca |  | **ul** | ул |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Başkurtça |  | **ul** | ул |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Kırım Tatarcası |  | **oğul** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Kıpçak kolu | Karayca |  | **ovul** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kumukça |  | **ulan** | улан |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı | oğlan türevinden. |
+| Kıpçak kolu | Karaçay-Malkarca |  | **ulan** | улан |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak | oğlan türevinden; Wiktionary ул verir. |
+| Kıpçak kolu | Kazakça |  | **ul** | ұл |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Karakalpakça |  | **ul** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
+| Kıpçak kolu | Nogayca |  | **uvıl** | увыл |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Sibirya Tatarcası |  | **ul** | ул |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kırgızca |  | **uul** | уул |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Güney Altayca |  | **uul** | уул |  | [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Karluk kolu | Özbekçe |  | **öğil** | oʻgʻil |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Karluk kolu | Uygurca |  | **oğul** | ئوغۇل |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Sibirya kolu | Sahaca (Yakutça) |  | **uol** | уол |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Sibirya kolu | Dolganca |  | **uol** | уол |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **ool** | оол |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Sibirya kolu | Tofaca |  | **ool** | оол |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Sibirya kolu | Hakasça |  | **ool** | оол |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Sibirya kolu | Şorca |  | **ool** | оол |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Sibirya kolu | Çulımca |  | **ool** | оол |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **ool** | оол |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine pala (bala) |
-| | Kuzey Altayca | | — | | | | | kök yok: yerine bala (bala) |
-| | Güney Altayca | | — | | | | | kök yok: yerine bala (bala) |
-| | Başkurtça | | — | | | | | kök yok: yerine bala (bala) |
-| | Kırım Tatarcası | | — | | | | | kök yok: yerine bala (bala) |
-| | Karakalpakça | | — | | | | | kök yok: yerine bala (bala) |
-| | Karaçay-Malkarca | | — | | | | | kök yok: yerine bala (bala) |
-| | Karayca | | — | | | | | kök yok: yerine bala (bala) |
-| | Kazakça | | — | | | | | kök yok: yerine bala (bala) |
-| | Hakasça | | — | | | | | kök yok: yerine pala (bala) |
-| | Halaçça | | — | | | | | kök yok: yerine bala (bala) |
-| | Kırgızca | | — | | | | | kök yok: yerine bala (bala) |
-| | Kumukça | | — | | | | | kök yok: yerine bala (bala) |
-| | Nogayca | | — | | | | | kök yok: yerine bala (bala) |
-| | Salarca | | — | | | | | kök yok: yerine pala (bala) |
-| | Şorca | | — | | | | | kök yok: yerine pala (bala) |
-| | Tatarca | | — | | | | | kök yok: yerine bala (bala) |
-| | Uygurca | | — | | | | | kök yok: yerine bala (bala) |
-| | Özbekçe | | — | | | | | kök yok: yerine bola (bala) |
-| | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine uşak (uşak) |
-| | Gagavuzca | | — | | | | | kök yok: yerine uşak (uşak) |
-| | Türkiye Türkçesi | | — | | | | | kök yok: yerine çocuk (çocuk) |
-| | Türkmence | | — | | | | | kök yok: yerine çaga (çaga) |
-| | Tuvaca | | — | | | | | kök yok: yerine çaş uruğ (uruğ) |
-| | Tofaca | | — | | | | | kök yok: yerine uruğ (uruğ) |
-| | Çuvaşça | | — | | | | | kök yok: yerine aça (aça) |
-| | Çulımca | | — | | | | | kök yok: yerine käç (käç) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine mula (mula) |
 
 ## Kaynakça
 
+- [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 27 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 14 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 8 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 7 tanık
+- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 2 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık

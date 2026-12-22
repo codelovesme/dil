@@ -1,0 +1,97 @@
+kavram: inek
+ingilizce: cow
+anlam: Dişi sığır, inek.
+dogrulandi: false
+kokler:
+- kok: ingek
+  koken: türkçe
+  ana_turkce: '*ingek'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ingek.yaml).
+  tarihi:
+    otk: ingek
+    xqa: ingek
+    qwm: inek
+    chg: inek
+    eski-anadolu: iñek
+  bicimler:
+    tur: inek
+    aze: inäk
+    gag: inek
+    slr: inek
+    uzb:
+      bicim: inak
+      tercih: 0.25
+    uig: inäk
+    kum:
+      bicim: inek
+      tercih: 0.5
+    krc: iynek
+    bak:
+      bicim: eñgäk
+      tercih: 0.25
+    kaz:
+      bicim: inek
+      tercih: 0.25
+    kir:
+      bicim: inek
+      tercih: 0.25
+    alt: iynek
+    sah: ınax
+    tyv: inek
+    kim: inek
+    kjh: inek
+    cjs: nek
+    ybe: inek
+    atv: iynek
+    chv:
+      bicim: ĕne
+      miras: true
+- kok: sığır
+  koken: türkçe
+  ana_turkce: '*sïgïr'
+  kaynak: wiktionary-ana-turkce; tdk-portal; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sığır.yaml).
+  tarihi:
+    xqa: sığır
+    eski-anadolu: sığır
+  bicimler:
+    tur:
+      bicim: sığır
+      tercih: 0.25
+    aze:
+      bicim: sığır
+      tercih: 0.25
+    gag:
+      bicim: sıır
+      tercih: 0.5
+    tuk: sığır
+    slr: sıxır
+    crh: sıyır
+    kum: sıyır
+    uum: sığır
+    bak: hıyır
+    tat: sıyer
+    kaz: siyır
+    kaa: sıyır
+    nog: sıyır
+    alt:
+      bicim: sıyır
+      tercih: 0.5
+    uzb: sigir
+    uig: siyir
+    klj: sığır
+- kok: ud
+  koken: türkçe
+  ana_turkce: '*ūd'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ud.yaml).
+  tarihi:
+    otk: ud
+    xqa: uḏ
+  bicimler:
+    kir: uy
+    alt: uy
+    atv: uy
+yok: []
+tarihi_yok: []

@@ -1,0 +1,67 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[enter]]
+#: {{ant|trk-pro|*čïk-}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|кӗр}}
+* {{desc|trk-cmn-pro|*kīr}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|كِیرْمَكْ|tr=girmäk}}
+*** {{desc|az|girmək}}
+*** {{desc|gag|girmää}}
+*** {{desctree|ota|گیرمك|tr=girmek}}
+*** {{desc|ota|گیورمك|der=1|t=givirmek, güvürmek}}
+** {{desc|slr|girğüsi}}
+** {{desc|tk|gīrmek}}
+* Karluk:
+** {{desc|xqa|کِرْماكْ|tr=kirmek}}
+*** {{desc|chg|كرماك|tr=kirmek}}
+**** {{desc|uz|kirmoq}}
+**** {{desc|ug|كىرمەك}}
+* Kipchak:
+** {{desc|qwm|kriv|der=1|t=entrance}} {{q|Codex Cumanicus}}
+** {{desc|zkh|کیکورماک|tr=kigürmäk|der=1}}
+** North Kipchak:
+*** {{desc|ba|кереү}}
+*** {{desc|tt|керү}}
+** West Kipchak:
+*** {{desc|crh|kirmek}}
+*** {{desc|kum|гирмек}}
+*** {{desc|krc|кирирге}}
+*** {{desc|uum|дʼирмейе}}
+** East Kipchak:
+*** {{desc|alt|кирер}}
+**** Teleut {{m|und|кир}}
+*** {{desc|ky|кирүү}}
+** South Kipchak:
+*** {{desc|kaa|кириў}}
+*** {{desc|kk|кіру}}
+*** {{desc|nog|кируьв}}
+* Siberian:
+** {{desc|otk|𐰚𐰃𐰼}}
+** {{desc|oui|tr=kir-}}
+*** North Siberian:
+**** {{desc|dlg|киир}}
+**** {{desc|sah|киир}}
+*** South Siberian:
+**** Sayan:
+***** {{desc|kim|кір}}
+***** {{desc|tyv|кирер}}
+**** Yenisei:
+***** {{desc|cjs|кир}}
+***** {{desc|kjh|кир}}
+***** {{desc|ybe|kʰïr-}}
+**** {{desc|atv|кирерге}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=735-736}}
+* {{R:trk:ESTJa|vol=III|page=47-49}}
+* {{R:trk:VEWT|page=271}}

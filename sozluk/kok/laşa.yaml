@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: laşa
+anlam: Çuvaşçada "at"
+koken: belirsiz
+kavramlar:
+- at-hayvan
+etimoloji: Çuvaşça laşa 'at'. Tatarca alaşa ve Rusça лошадь ile ilişkisi bu çalışmada araştırılmadı.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: chv, bicim: laşa, yazi: лаша, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''horse'': лаша; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

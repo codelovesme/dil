@@ -1,0 +1,51 @@
+kavram: oğul
+ingilizce: son
+anlam: Erkek evlat.
+dogrulandi: false
+kokler:
+- kok: oğul
+  koken: türkçe
+  ana_turkce: '*ogul'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oğul.yaml).
+  tarihi:
+    otk: oğul
+    xqa: oğul
+    chg: oğul
+    eski-anadolu: oğul
+    xbo: avıl
+    qwm: ogul
+  bicimler:
+    tur: oğul
+    aze: oğul
+    gag: ool
+    tuk: oğul
+    slr: oğul
+    crh: oğul
+    kum: ulan
+    krc: ulan
+    kdr: ovul
+    bak: ul
+    tat: ul
+    kaz: ul
+    kaa: ul
+    nog: uvıl
+    sty: ul
+    kir: uul
+    alt: uul
+    uzb: öğil
+    uig: oğul
+    sah: uol
+    dlg: uol
+    clw: ool
+    kjh: ool
+    cjs: ool
+    kim: ool
+    tyv: ool
+    atv: ool
+    klj: oğul
+    chv:
+      bicim: ıvăl
+      miras: true
+yok: []
+tarihi_yok: []

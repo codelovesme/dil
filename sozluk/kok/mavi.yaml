@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: mavi
+anlam: mavi
+koken: alıntı:ar
+kavramlar:
+- gok-mavi
+etimoloji: Arapça māʾī 'su renginde, suya ilişkin' (māʾ 'su') sözünden; Osmanlı Türkçesinde yayılmıştır.
+  Alıntı olduğu için seçilmez.
+kaynak: northeuralex; tdk-portal
+
+taniklar:
+  - {dil: tur, bicim: mavi, kaynak: northeuralex; tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''blue'': mavi; TDK Güncel Türkçe Sözlük, madde mavi; apertium-tur.tur.lexc: anlamı "blue"; tatoeba tur_sentences: 442 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, apertium]}}
+  - {dil: aze, bicim: mavi, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''blue'': göy/mavi; apertium-aze.aze.lexc: anlamı "blue"; tatoeba aze_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
+  - {dil: crh, bicim: mavı, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: anlamı "синий"; tatoeba crh_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

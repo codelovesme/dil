@@ -1,0 +1,78 @@
+{{also|Reconstruction:Proto-Turkic/āt|Reconstruction:Proto-Turkic/at-}}
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[horse]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Alternative reconstructions====
+* {{l|trk-pro|*hat}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ут}}
+*** {{desc|cv-ana|ут}}
+**** {{desc|cv-vir|от}}
+* {{desc|trk-cmn-pro|*at}} {{top3}}
+** Arghu:
+*** {{desc|klj|hat}}
+** {{desc|trk-ogz-pro|*at}}
+*** {{desc|trk-oat|آت|tr=at}}
+**** {{desc|az|at}}
+**** {{desc|ota|آت|tr=at}}
+***** {{desc|gag|at}}
+***** {{desc|tr|at}}
+*** {{desc|slr|at}}
+*** {{desc|tk|at}}
+** Karluk:
+*** {{desc|xqa|اَتْ|tr=at}}
+**** {{desc|zkh|tr=at}}
+***** {{desc|chg|ات<tr:at>|آط<tr:at>}}
+****** {{desc|uz|ot}}
+****** {{desc|ug|ئات}}
+** Kipchak:
+*** {{desc|qwm|ات|tr=at}}
+**** North Kipchak:
+***** {{desc|ba|ат}}
+***** {{desc|tt|ат}}
+**** West Kipchak:
+***** {{desc|qwm|ադ|tr=at}}
+***** {{desc|crh|at}}
+***** {{desc|kum|ат}}
+**** South Kipchak:
+***** {{desc|kaa|at}}
+***** {{desc|kk|ат}}
+***** {{desc|nog|ат|tr=at}}
+**** East Kipchak:
+***** {{desc|ky|ат}}
+***** {{desc|alt|ат}}
+** {{desc|trk-sib}}
+*** {{desc|otk|𐱃|ts=at}}
+*** {{desc|otk-kir|𐱄|ts=at}}
+*** {{desc|oui|𐽰𐽰𐾀|tr=at}}
+**** {{desc|ybe|aht}}
+*** {{desc|trk-nsb}}
+**** {{desc|dlg|ат|tr=at}}
+**** {{desc|sah|ат}}
+*** {{desc|trk-ssb}}
+**** {{desc|cjs|ат|tr=at}}
+**** {{desc|kjh|ат}}
+**** {{desc|kim|аът|tr=aʺt}}
+**** {{desc|tyv|аът}}
+**** {{desc|atv|ат}}
+
+{{bottom}}
+
+===See also===
+* {{l|trk-pro|*adgïr|t=stallion}}
+
+===References===
+* {{R:trk:Clauson|entry=2 at|page=33}}
+
+{{top|trk-pro|Horses}}

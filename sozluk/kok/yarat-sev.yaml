@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yarat-sev
+anlam: Başkurt, Tatar ve Çuvaşçada "sevmek"
+koken: türkçe
+kavramlar:
+- sev
+etimoloji: Eski Türkçe yarat- 'hazırlamak, yaratmak'. Başkurt ve Tatarcada 'beğenmek, sevmek' anlamı
+  gelişmiştir. Çuvaşça yurat- söz başındaki y- yüzünden Tatarcadan geçmedir (miras kelimede y- >
+  ś- beklenir).
+kaynak: northeuralex
+
+taniklar:
+  - {dil: bak, bicim: yarat, yazi: яратыу, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''love'': яратыу; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: tat, bicim: yarat, yazi: ярату, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''love'': сөю/ярату; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 12 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+  - {dil: chv, bicim: yurat, yazi: юрат, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''love'': юрат; apertium-chv.chv.lexc: anlamı "любить, обожать"; tatoeba chv_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

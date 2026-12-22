@@ -46,7 +46,7 @@ ASJP_ISO = {"azj": "aze", "uzn": "uzb"}             # öbürleri aynı kodla
 ASJP_KAVRAM = {"I": "ben", "you": "sen", "we": "biz", "this": "bu", "who": "kim", "what": "ne", "many": "cok",
                "one": "bir", "two": "iki", "big": "buyuk", "long": "uzun", "small": "kucuk", "woman": "kadin",
                "man": "er", "person": "kisi", "fish": "balik", "bird": "kus", "dog": "it", "louse": "bit",
-               "tree": "agac", "seed": "tohum", "leaf": "yaprak", "root": "kok-bitki", "bark": "kabuk",
+               "path": "yol", "tree": "agac", "seed": "tohum", "leaf": "yaprak", "root": "kok-bitki", "bark": "kabuk",
                "skin": "deri", "blood": "kan", "bone": "kemik", "egg": "yumurta", "horn": "boynuz",
                "tail": "kuyruk", "feather": "tuy", "hair": "sac", "head": "bas", "ear": "kulak", "eye": "goz",
                "nose": "burun", "mouth": "agiz", "tooth": "dis", "tongue": "dil", "knee": "diz", "hand": "el",

@@ -1,0 +1,62 @@
+kavram: yol
+ingilizce: road, way
+anlam: Üzerinde gidilen yol.
+dogrulandi: false
+kokler:
+- kok: yol
+  koken: türkçe
+  ana_turkce: '*yōl'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; asjp
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yol.yaml).
+  tarihi:
+    otk: yol
+    xqa: yol
+    qwm: yol
+    chg: yol
+  bicimler:
+    tur: yol
+    aze: yol
+    gag: yol
+    tuk: yol
+    slr: yol
+    crh: yol
+    kum: yol
+    krc: col
+    bak: yul
+    tat: yul
+    kaz: jol
+    kaa: jol
+    nog: yol
+    kir: jol
+    alt: yol
+    uzb: yöl
+    uig: yol
+    sah: suol
+    dlg: huol
+    tyv:
+      bicim: çol
+      tercih: 0.25
+    kim:
+      bicim: çol
+      tercih: 0.5
+    kjh: çol
+    cjs: çol
+    atv: çol
+    klj: yol
+    chv:
+      bicim: şul
+      miras: true
+- kok: oruk
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; asjp
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oruk.yaml).
+  tarihi:
+    otk: oruk
+  bicimler:
+    tyv: oruk
+    kim: oruk
+    dlg:
+      bicim: orok
+      tercih: 0.5
+yok: []
+tarihi_yok: []

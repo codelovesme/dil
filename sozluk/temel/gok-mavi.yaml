@@ -1,0 +1,66 @@
+kavram: mavi (gök)
+ingilizce: blue
+anlam: Mavi renk.
+dogrulandi: false
+kokler:
+- kok: kök
+  koken: türkçe
+  ana_turkce: '*kȫk'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kök.yaml).
+  tarihi:
+    otk: kök
+    qwm: kök
+    eski-anadolu: gök
+  bicimler:
+    aze: göy
+    gag: gök
+    tuk: gök
+    slr: gök
+    crh: kök
+    kum: gök
+    krc: kök
+    kdr: kök
+    bak: kük
+    tat: kük
+    kaz: kök
+    kaa: kök
+    nog: kök
+    kir: kök
+    alt: kök
+    uzb: kök
+    uig: kök
+    sah: küöx
+    dlg: küök
+    tyv: kök
+    kim: kök
+    kjh: kök
+    cjs: kök
+    atv: kök
+    klj: küök
+    tur:
+      bicim: gök
+      tercih: 0.25
+    chv:
+      bicim: kăvak
+      miras: true
+- kok: mavi
+  koken: alıntı:ar
+  kaynak: northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mavi.yaml).
+  bicimler:
+    tur: mavi
+    aze:
+      bicim: mavi
+      tercih: 0.5
+    crh:
+      bicim: mavı
+      tercih: 0.5
+- kok: zangori
+  koken: alıntı:fa
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zangori.yaml).
+  bicimler:
+    uzb: zangori
+yok: []
+tarihi_yok: []

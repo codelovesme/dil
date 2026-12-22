@@ -1,0 +1,55 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[cow]]
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*sïgar}}<ref>{{R:klj:Materials|page=303}}</ref>
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Arghu: '''*sïgïr'''
+** {{desc|klj|sığır}}
+* Oghuz: '''*sïgïr'''
+** {{desc|trk-oat|صغر|tr=sıġır}}
+*** {{desc|az-cls|}}
+**** {{desc|az|sığır}}
+**** {{desc|qxq|}}
+*** {{desc|gag|sıır}}
+*** {{desctree|ota|صیغیر}}
+**** {{desc|crh|sığır|bor=1}}
+** {{desc|slr|sıxır}}
+** {{desc|tk|sygyr}}
+* Karluk: '''*sïgïr''', '''*sïyïr'''
+** {{desc|xqa|سِغِرْ|tr=sıyır}}
+*** {{desc|ug|سىيىر}}
+*** {{desc|uz|sigir}}
+* Kipchak: '''*sïyïr'''
+** North Kipchak:
+*** {{desc|ba|һыйыр}}
+*** {{desc|tt|сыер}}
+** West Kipchak:
+*** {{desc|crh|sıyır}}
+*** {{desc|kum|сыйыр}}
+*** {{desc|kdr|}}
+*** {{desc|krc|}}
+*** {{desc|uum|сыгыр}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|sıyır}}
+**** {{desc|kk|сиыр}}
+**** {{desc|nog|сыйыр}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|}}
+**** {{desc|alt|сыйыр}}
+{{bottom}}
+
+===References===
+{{reflist}}

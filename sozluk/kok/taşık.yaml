@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: taşık
+anlam: çıkmak
+koken: türkçe
+kavramlar:
+- cik
+etimoloji: 'taş ''dış'' + -ık-: ''dışarı çıkmak''. Göktürk ve Uygur metinlerinde ''çıkmak'' anlamının
+  asıl kelimesi. Çuvaşça tux- ve Sahaca tağıs- (taxs-) bu kökle birleştirilir; Çuvaşça için Wiktionary
+  Yegorov ve Fedotov''u gösterir, Sahaca bağlantısı bizim bilgimizdir.'
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: taşık, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 563 (Kül Tigin, Doğu 11; Kuzey 8); Wilkens 2021, madde tašık-', yazi: 𐱃𐱁𐰶, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: taşık, kaynak: clauson, atif: Clauson s. 563 (Kaş. II 116), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chv, bicim: tux, yazi: тух, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-chv.chv.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/čïk-; sayfanın kaynakları: clauson, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: tağıs, yazi: таҕыс-, kaynak: tatoeba, atif: 'tatoeba sah_sentences: çekimli biçimleri geçiyor', not: 'Tatoeba''da çekimli biçimleriyle geçer: таҕыста, таҕыстылар, тахсыа.', denetim: {durum: kismen, bicim: [tatoeba]}}
+
+yok: {}
+tarihi_yok: {}

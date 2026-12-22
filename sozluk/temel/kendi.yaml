@@ -1,0 +1,72 @@
+kavram: kendi
+ingilizce: self
+anlam: Dönüşlülük zamiri.
+dogrulandi: false
+kokler:
+- kok: öz
+  koken: türkçe
+  ana_turkce: '*ȫŕ'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öz.yaml).
+  tarihi:
+    otk: öz
+    xqa: öz
+    qwm: öz
+    chg: öz
+    eski-anadolu: öz
+  bicimler:
+    tur:
+      bicim: öz
+      tercih: 0.25
+    aze: öz
+    gag:
+      bicim: öz
+      tercih: 0.5
+    tuk: öz
+    slr: iz
+    crh: öz
+    kum: öz
+    krc: öz
+    kdr: öz
+    bak: üz
+    tat: üz
+    kaz: öz
+    kaa: öz
+    nog: öz
+    kir: öz
+    alt:
+      bicim: ös
+      tercih: 0.25
+    uzb: öz
+    uig: öz
+    clw: ös
+    atv: ös
+- kok: kentü
+  koken: türkçe
+  ana_turkce: '*kentü'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kentü.yaml).
+  tarihi:
+    otk: kentü
+    xqa: kendü
+    qwm: kendi
+    eski-anadolu: gendü
+  bicimler:
+    tur: kendi
+    gag: kendi
+- kok: bod-boy
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bod-boy.yaml).
+  bicimler:
+    tyv: bot
+    kjh: pos
+    alt: boy
+- kok: xăy
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xăy.yaml).
+  bicimler:
+    chv: xăy
+yok: []
+tarihi_yok: []
