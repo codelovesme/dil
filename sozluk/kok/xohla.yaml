@@ -4,13 +4,13 @@ anlam: istemek
 koken: alıntı:fa
 kavramlar:
 - iste
-etimoloji: 'Özbekçe xohla-, Uygurca xahla-: Farsça ḫvāh- ''istemek'' + -la-. Köken bizim bilgimizdir,
+etimoloji: 'Özbekçe xohla-, Uygurca xala-: Farsça ḫvāh- ''istemek'' + -la-. Köken bizim bilgimizdir,
   denetlenmedi.'
-kaynak: ''
+kaynak: elegant-lexicon; tatoeba; wiktionary-madde
 
 taniklar:
-  - {dil: uzb, bicim: xohla, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
-  - {dil: uig, bicim: xahla, yazi: خاھلا, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: uzb, bicim: xohla, kaynak: elegant-lexicon; wiktionary-madde; tatoeba, atif: 'Elegant Lexicon, Uzbek, "want": xohla-; Wiktionary xohlamoq (Uzbek): "to desire, want"; tatoeba uzb_sentences: xohlaysan, xohlaysiz', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-madde, tatoeba], anlam: [elegant-lexicon, wiktionary-madde]}}
+  - {dil: uig, bicim: xala, yazi: خالا, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, Uyghur, "want": خالىماق (xala-); tatoeba uig_sentences: خالايمەن, خالايدۇ', not: 'Biçim düzeltildi: kaynaksız "xahla" yazılmıştı; iki kaynak da xala- veriyor.', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
 
 yok: {}
 tarihi_yok: {}

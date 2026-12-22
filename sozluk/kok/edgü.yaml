@@ -7,7 +7,7 @@ kavramlar:
 - iyi
 etimoloji: Ana Türkçe *edgü; Eski Türkçe edgü. Türkiye Türkçesi ve Gagavuzca iyi, Sayan eki/ekki
   bu kökten.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wiktionary-madde
 
 taniklar:
   - dil: otk
@@ -17,7 +17,7 @@ taniklar:
     kaynak: savelyev-turkic
     atif: clauson1972
     denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
-  - {dil: aze, bicim: eyi, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: aze, bicim: eyi, kaynak: wiktionary-madde, atif: 'Wiktionary eyi (Azerbaijani): "good"; Kerkük ve Irak Bayat ağızlarında, onun dışında eskimiş', not: 'Yazı dilinde yaşamıyor (yazı dili: yaxşı).', denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: iyi, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'rassadin1971, rassadin2005', bicim: ekki, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 17564 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP TURKISH: iyi', bicim: iyi, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}

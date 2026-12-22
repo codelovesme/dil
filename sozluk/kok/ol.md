@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 5/7 · tanık 34 (kaynaklı %94) · kaynak 8 · yabancı kayıt 0 · denetim ✓21 ◑2 ◐9 ⚠2**
+**seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 5/7 · tanık 34 (kaynaklı %97) · kaynak 9 · yabancı kayıt 0 · denetim ✓21 ◑2 ◐10 ⚠1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -55,7 +55,7 @@ Notlar:
 | Oğuz kolu | Gagavuzca |  | **o** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Oğuz kolu | Balkan Gagavuz Türkçesi |  | **o** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **o** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
-| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | **o** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | **o** |  |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Oğuz kolu | Türkmence |  | **ol** |  |  | [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı | Clauson: konuşma dilinde o da var. |
 | Oğuz kolu | Salarca |  | **u** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 | Kıpçak kolu | Tatarca |  | **ul** | ул |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
@@ -88,3 +88,4 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık

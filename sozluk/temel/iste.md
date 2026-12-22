@@ -103,8 +103,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | ista | ista | ista | xohla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ista | ista | ista | xohla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *tilä* (tile) | istä | istä |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tilä | *tilä* (tile) | istä | xahla |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tilä | tilä | *tilä* (tile) | xahla |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tilä | *tilä* (tile) | istä | xala |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tilä | tilä | *tilä* (tile) | xala |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tilä ↑ | istä ↑ | istä ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *küze* (küse) | *küze* (küse) | *küze* (küse) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | küze ↑ | küze ↑ | küze ↑ |  |
@@ -149,7 +149,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kırgızca |  |  | tile (tercih 0.5) |  | kaala |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  |  |  |  | küünze |  |  |
 | Karluk kolu | Özbekçe |  | ista | tila (tercih 0.5) |  |  |  |  | xohla |
-| Karluk kolu | Uygurca |  | istä (tercih 0.5) | tilä (tercih 0.5) |  |  |  |  | xahla |
+| Karluk kolu | Uygurca |  | istä (tercih 0.5) | tilä (tercih 0.5) |  |  |  |  | xala |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  |  |  |  | bağar |  |
 | Sibirya kolu | Tuvaca |  |  |  |  |  | küze |  |  |
 

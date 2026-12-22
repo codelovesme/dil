@@ -6,7 +6,7 @@ kavramlar:
 - bugun
 etimoloji: bu + kün 'gün'. Bütün öbeklerde aynı kuruluş var; Kıpçak ve Sibirya dillerinde ilk hece
   ince sıraya uymuştur (bügün).
-kaynak: wilkens-eski-uygurca; northeuralex; tdk-portal
+kaynak: wilkens-eski-uygurca; northeuralex; tdk-portal; elegant-lexicon; tatoeba
 
 taniklar:
   - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: bökün, kaynak: wilkens-eski-uygurca, atif: 'Wilkens 2021, madde bökün', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
@@ -27,7 +27,7 @@ taniklar:
   - {dil: uig, bicim: bügün, yazi: بۈگۈن, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: anlamı "today"; tatoeba uig_sentences: 120 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
   - {dil: alt, bicim: bügün, yazi: бӱгӱн, kaynak: apertium; tatoeba, atif: 'apertium-alt.alt.lexc: anlamı "сегодня"; tatoeba alt_sentences: 9 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
   - {dil: tyv, bicim: bögün, yazi: бөгүн, kaynak: apertium; tatoeba, atif: 'apertium-tyv.tyv.lexc: anlamı "сегодня"; tatoeba tyv_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
-  - {dil: kjh, bicim: pügün, yazi: пӱгӱн, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: kjh, bicim: pün, yazi: пӱӱн, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, Khakas, "today": пӱӱн; tatoeba kjh_sentences: "Кем пӱӱн тайманы чоохтаан"', not: 'Biçim düzeltildi: kaynaksız "pügün" (пӱгӱн) yazılmıştı; iki kaynak da kaynaşmış пӱӱн veriyor. Ünlü uzundur.', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
   - {dil: sah, bicim: bügün, yazi: бүгүн, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''today'': бүгүн; apertium-sah.sah.lexc: anlamı "сегодня"; tatoeba sah_sentences: 14 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
 
 yok: {}

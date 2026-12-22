@@ -6,7 +6,7 @@ ana_turkce: '*-sA'
 kavramlar:
 - sart
 etimoloji: Ana Türkçe *-sA. Bütün kollarda; Başkurtça ha, Altay ve Tuva za; Çuvaşça -san.
-kaynak: apertium; wiktionary-cekim; universal-dependencies; tatoeba
+kaynak: apertium; wiktionary-cekim; universal-dependencies; tatoeba; babaturk-2020; csato-karayca; ozturk-2018; yusupov-tatar
 
 taniklar:
   - {atif: apertium-aze.aze.lexc; UD_Azerbaijani-TueCL, bicim: sa, dil: aze, kaynak: apertium; universal-dependencies, not: 'Apertium: -s{A}.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
@@ -15,13 +15,13 @@ taniklar:
   - {atif: 'apertium-crh.crh.lexc; Tatoeba metinleri (1 örnek: patlasa)', bicim: sa, dil: crh, kaynak: apertium; tatoeba, not: 'Apertium: -s{A}. Tatoeba''da tek örnek; zayıf kanıt.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
   - {atif: apertium-gag.gag.lexc, bicim: sa, dil: gag, kaynak: apertium, not: 'Apertium: -s{A}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-krc.krc.lexc, bicim: sa, dil: krc, kaynak: apertium, not: 'Apertium: -s{A}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
-  - {bicim: sa, dil: kdr, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: kdr, bicim: sa, kaynak: csato-karayca; ozturk-2018, atif: 'csato-karayca: "ajt-sa-m" (Trakay); ozturk-2018: "yeberseyiz"', denetim: {durum: dogrulandi, bicim: [csato-karayca, ozturk-2018], anlam: [csato-karayca, ozturk-2018]}}
   - {atif: apertium-kaa.kaa.lexc, bicim: sa, dil: kaa, kaynak: apertium, not: 'Apertium: -s{A}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-kaz.kaz.lexc; UD_Kazakh-KTB, bicim: sa, dil: kaz, kaynak: apertium; universal-dependencies, not: 'Apertium: -s{A}.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
   - {atif: 'apertium-kir.kir.lexc; UD_Kyrgyz-KTMU, TueCL', bicim: sa, dil: kir, kaynak: apertium; universal-dependencies, not: 'Apertium: -s{A}.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
   - {atif: apertium-kum.kum.lexc, bicim: sa, dil: kum, kaynak: apertium, not: 'Apertium: -s{A}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: 'apertium-nog.nog.lexc; Tatoeba metinleri (1 örnek: karasa)', bicim: sa, dil: nog, kaynak: apertium; tatoeba, not: 'Apertium: -s{A}. Tatoeba''da tek örnek; zayıf kanıt.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
-  - {bicim: za, dil: cjs, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: cjs, bicim: za, kaynak: babaturk-2020, atif: 'babaturk-2020: "polza"', denetim: {durum: tek-kaynak, bicim: [babaturk-2020], anlam: [babaturk-2020]}}
   - {atif: apertium-alt.alt.lexc, bicim: za, dil: alt, kaynak: apertium, not: 'Apertium: -{Z}{A}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-tat.tat.lexc; UD_Tatar-NMCTT, bicim: sa, dil: tat, kaynak: apertium; universal-dependencies, not: 'Apertium: -s{A}.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
   - {atif: 'apertium-tur.tur.lexc; UD_Turkish-BOUN, IMST', bicim: sa, dil: tur, kaynak: apertium; universal-dependencies, not: 'Apertium: -s{A}.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
@@ -29,7 +29,7 @@ taniklar:
   - {atif: apertium-tyv.tyv.lexc, bicim: za, dil: tyv, kaynak: apertium, not: 'Apertium: -{Z}. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-uig.uig.lexc; UD_Uyghur-UDT, bicim: sa, dil: uig, kaynak: apertium; universal-dependencies, not: 'Apertium: -s{A}.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
   - {atif: 'apertium-uzb.uzb.lexc; UD_Uzbek-UzUDT, UT', bicim: sa, dil: uzb, kaynak: apertium; universal-dependencies, not: 'Apertium: -sa.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
-  - {bicim: sa, dil: sty, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: sty, bicim: sa, kaynak: yusupov-tatar, atif: 'yusupov-tatar: "pulsa" (Sibirya Tatarcası)', denetim: {durum: tek-kaynak, bicim: [yusupov-tatar], anlam: [yusupov-tatar]}}
 
 yok:
   sah: yerine tar (ek-tar)

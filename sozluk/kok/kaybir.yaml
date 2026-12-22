@@ -6,14 +6,14 @@ kavramlar:
 - bazi
 etimoloji: kay 'hangi' + bir 'bir'. Türkiye Türkçesindeki kimi ile aynı mantıkla kurulmuştur. Çözümleme
   bizimdir.
-kaynak: ''
+kaynak: apertium; elegant-lexicon
 
 taniklar:
   - {dil: tuk, bicim: käbir, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "some"; tatoeba tuk_sentences: 5 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
-  - {dil: nog, bicim: keybir, yazi: кейбир, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: nog, bicim: kaybir, yazi: кай бир, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, Nogay, "some": кай бир, бир аз, бир неше', not: 'Biçim düzeltildi: kaynaksız "keybir" yazılmıştı; kaynak кай бир veriyor.', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: kaz, bicim: keybir, yazi: кейбір, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kaz.kaz.lexc: anlamı "some"; tatoeba kaz_sentences: 5 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
   - {dil: kir, bicim: keebir, yazi: кээбир, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "some"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
-  - {dil: bak, bicim: kayber, yazi: ҡайбер, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: bak, bicim: kayhıber, yazi: ҡайһы бер, kaynak: apertium, atif: 'apertium-bak.bak.lexc: ҡайһы бер, anlamı "some"', not: 'Biçim düzeltildi: kaynaksız "kayber" (ҡайбер) yazılmıştı; kaynak ҡайһы бер veriyor. İki kelime yazılır.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: tat, bicim: kayber, yazi: кайбер, kaynak: apertium; tatoeba, atif: 'apertium-tat.tat.lexc: anlamı "some"; tatoeba tat_sentences: 202 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
 
 yok: {}

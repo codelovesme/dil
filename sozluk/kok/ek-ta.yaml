@@ -5,10 +5,10 @@ koken: türkçe
 kavramlar:
 - iyelik-3
 etimoloji: Sahaca -(t)A; kökeni bu çalışmada araştırılmadı.
-kaynak: apertium; wiktionary-cekim; universal-dependencies; tatoeba
+kaynak: apertium; wiktionary-cekim; universal-dependencies; tatoeba; dabritz-2023
 
 taniklar:
-  - {bicim: ta, dil: dlg, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: dlg, bicim: ta, kaynak: dabritz-2023, atif: 'dabritz-2023: "kχarčï-ta"', denetim: {durum: tek-kaynak, bicim: [dabritz-2023], anlam: [dabritz-2023]}}
   - {atif: apertium-sah.sah.lexc; UD_Yakut-YKTDT, bicim: ta, dil: sah, kaynak: apertium; universal-dependencies, not: 'Apertium: -{t}{A}. Ünsüzden sonra a.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
 
 yok:

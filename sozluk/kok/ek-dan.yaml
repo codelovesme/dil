@@ -7,24 +7,24 @@ kavramlar:
 - ayrilma
 etimoloji: Bütün kollarda dan; Başkurtça ünlüden sonra nan, Altay ve Hakas dañ, Uygur din,
   Saha ttan; Çuvaşça -ran/-tan.
-kaynak: apertium; wiktionary-cekim; universal-dependencies; tatoeba
+kaynak: apertium; wiktionary-cekim; universal-dependencies; tatoeba; babaturk-2020; csato-karayca; dabritz-2023; yusupov-tatar
 
 taniklar:
   - {atif: apertium-aze.aze.lexc; UD_Azerbaijani-TueCL, bicim: dan, dil: aze, kaynak: apertium; universal-dependencies, not: 'Apertium: -{D}{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
   - {atif: 'apertium-bak.bak.lexc; Tatoeba metinleri (1 örnek: avstraliyanan)', bicim: nan, dil: bak, kaynak: apertium; tatoeba, not: 'Apertium: -{N}{A}n. Başkurtçada ünlüden sonra nan. Tatoeba''da tek örnek; zayıf kanıt.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
   - {atif: 'apertium-chv.chv.lexc; Tatoeba metinleri (1 örnek: açaran)', bicim: ran, dil: chv, kaynak: apertium; tatoeba, not: 'Apertium: -{T}{A}n. Tatoeba''da tek örnek; zayıf kanıt.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
   - {atif: apertium-crh.crh.lexc; Wiktionary bala çekim tablosu, bicim: dan, dil: crh, kaynak: apertium; wiktionary-cekim, not: 'Apertium: -{D}{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim], anlam: [apertium, wiktionary-cekim]}}
-  - {bicim: ttan, dil: dlg, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: dlg, bicim: ttan, kaynak: dabritz-2023, atif: 'dabritz-2023: "Valačaŋka-ttan"', denetim: {durum: tek-kaynak, bicim: [dabritz-2023], anlam: [dabritz-2023]}}
   - {atif: apertium-gag.gag.lexc; Wiktionary uşak çekim tablosu, bicim: dan, dil: gag, kaynak: apertium; wiktionary-cekim, not: 'Apertium: -{D}{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim], anlam: [apertium, wiktionary-cekim]}}
   - {atif: 'apertium-krc.krc.lexc; Tatoeba metinleri (1 örnek: altıdan)', bicim: dan, dil: krc, kaynak: apertium; tatoeba, not: 'Apertium: -{D}{A}n. Tatoeba''da tek örnek; zayıf kanıt.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
-  - {bicim: dan, dil: kdr, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: kdr, bicim: dan, kaynak: csato-karayca, atif: 'csato-karayca: "-DAN" (Trakay); csato-karayca: "basłyktan" (Haliç)', not: 'Tek kaynak: iki makale aynı araştırmacının (Trakay ve Haliç ağızları).', denetim: {durum: tek-kaynak, bicim: [csato-karayca], anlam: [csato-karayca]}}
   - {atif: apertium-kaa.kaa.lexc, bicim: dan, dil: kaa, kaynak: apertium, not: 'Apertium: -{D}{A}n. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-kaz.kaz.lexc; Wiktionary бала çekim tablosu; UD_Kazakh-KTB, bicim: dan, dil: kaz, kaynak: apertium; wiktionary-cekim; universal-dependencies, not: 'Apertium: -{D}{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim, universal-dependencies], anlam: [apertium, wiktionary-cekim, universal-dependencies]}}
   - {atif: apertium-kjh.kjh.lexc, bicim: dañ, dil: kjh, kaynak: apertium, not: 'Apertium: -{D}{A}ñ. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: 'apertium-kir.kir.lexc; Wiktionary бала çekim tablosu; UD_Kyrgyz-KTMU, TueCL', bicim: dan, dil: kir, kaynak: apertium; wiktionary-cekim; universal-dependencies, not: 'Apertium: -{D}{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim, universal-dependencies], anlam: [apertium, wiktionary-cekim, universal-dependencies]}}
   - {atif: 'apertium-kum.kum.lexc; Tatoeba metinleri (1 örnek: platformadan)', bicim: dan, dil: kum, kaynak: apertium; tatoeba, not: 'Apertium: -{D}{A}n. Tatoeba''da tek örnek; zayıf kanıt.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
   - {atif: 'apertium-nog.nog.lexc; Tatoeba metinleri (2 örnek: moskvadan, anadan)', bicim: dan, dil: nog, kaynak: apertium; tatoeba, not: 'Apertium: -{D}{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
-  - {bicim: tan, dil: cjs, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: cjs, bicim: tañ, kaynak: babaturk-2020, atif: 'babaturk-2020: "Saġaydaŋ"', not: 'Biçim düzeltildi: kaynaksız "tan" yazılmıştı; metinlerde ek ŋ ile biter (Saġaydaŋ, aldınaŋ).', denetim: {durum: tek-kaynak, bicim: [babaturk-2020], anlam: [babaturk-2020]}}
   - {atif: apertium-alt.alt.lexc, bicim: dañ, dil: alt, kaynak: apertium, not: 'Apertium: -{D}{A}ñ. Tek kaynak (Apertium); ikinci kaynakla doğrulanmadı.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {atif: apertium-tat.tat.lexc; UD_Tatar-NMCTT, bicim: dan, dil: tat, kaynak: apertium; universal-dependencies, not: 'Apertium: -{D}{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
   - {atif: 'apertium-tur.tur.lexc; UD_Turkish-BOUN, IMST', bicim: dan, dil: tur, kaynak: apertium; universal-dependencies, not: 'Apertium: -{D}{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
@@ -33,7 +33,7 @@ taniklar:
   - {atif: apertium-uig.uig.lexc; Wiktionary بالا çekim tablosu; UD_Uyghur-UDT, bicim: din, dil: uig, kaynak: apertium; wiktionary-cekim; universal-dependencies, not: 'Apertium: -{D}in.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim, universal-dependencies], anlam: [apertium, wiktionary-cekim, universal-dependencies]}}
   - {atif: 'apertium-uzb.uzb.lexc; Wiktionary bola çekim tablosu; UD_Uzbek-UzUDT, UT', bicim: dan, dil: uzb, kaynak: apertium; wiktionary-cekim; universal-dependencies, not: 'Apertium: -dan.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-cekim, universal-dependencies], anlam: [apertium, wiktionary-cekim, universal-dependencies]}}
   - {atif: apertium-sah.sah.lexc; UD_Yakut-YKTDT, bicim: ttan, dil: sah, kaynak: apertium; universal-dependencies, not: 'Apertium: -tt{A}n.', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium, universal-dependencies]}}
-  - {bicim: tan, dil: sty, kaynak: bilgi, not: 'Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi (Apertium, UD ve Tatoeba''da bu dil için veri yok ya da yetersiz).', denetim: {durum: dogrulanmadi}}
+  - {dil: sty, bicim: tan, kaynak: yusupov-tatar, atif: 'yusupov-tatar: "tarlıqtan" (Sibirya Tatarcası)', denetim: {durum: tek-kaynak, bicim: [yusupov-tatar], anlam: [yusupov-tatar]}}
 
 yok: {}
 tarihi_yok: {}

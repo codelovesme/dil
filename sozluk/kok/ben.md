@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 35/40 · ağızlar 10/89 · duraklar 7/7 · tanık 66 (kaynaklı %83) · kaynak 20 · yabancı kayıt 4 · denetim ✓34 ◑2 ◐19 ⚠11**
+**seviye 0 · diller 35/40 · ağızlar 10/89 · duraklar 7/7 · tanık 66 (kaynaklı %98) · kaynak 32 · yabancı kayıt 4 · denetim ✓38 ◑2 ◐25 ⚠1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (5 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (4 tanık)
@@ -81,20 +81,20 @@ Notlar:
 | Oğur kolu | Çuvaşça |  | **epĕ** | эпӗ |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı | b- düşmüştür; eğik durumlarda man- (manăn, mana). Miras. |
 | Halaç kolu | Halaçça |  | **män** | mən |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı | Temel zamir; Azerbaycan Türkçesinden ödünç değil. |
 | Oğuz kolu | Türkiye Türkçesi |  | **ben** |  |  | [tdk-portal](../../kaynaklar/KAYNAKLAR.md#tdk-portal), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
-| Oğuz kolu | Türkiye Türkçesi | Ege ağzı | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Teke-Akdeniz ağzı | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Orta Anadolu ağzı | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Batı Karadeniz ağzı (Kastamonu-Sinop) | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
+| Oğuz kolu | Türkiye Türkçesi | Ege ağzı | **ben** |  |  | [dinar-2015](../../kaynaklar/KAYNAKLAR.md#dinar-2015) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Teke-Akdeniz ağzı | **ben** |  |  | [dinar-2015](../../kaynaklar/KAYNAKLAR.md#dinar-2015), [sik-dinar-2023](../../kaynaklar/KAYNAKLAR.md#sik-dinar-2023) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkiye Türkçesi | Orta Anadolu ağzı | **ben** |  |  | [ozdemirel-2021](../../kaynaklar/KAYNAKLAR.md#ozdemirel-2021) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Batı Karadeniz ağzı (Kastamonu-Sinop) | **ben** |  |  | [acar-2025](../../kaynaklar/KAYNAKLAR.md#acar-2025) | ◐ tek kaynak |  |
 | Oğuz kolu | Türkiye Türkçesi | Erzurum-Kars ağzı | **ben** |  |  | [gemalmaz-erzurum](../../kaynaklar/KAYNAKLAR.md#gemalmaz-erzurum), [dasdemir-2008](../../kaynaklar/KAYNAKLAR.md#dasdemir-2008) | ✓ doğrulandı | Önceki kayıt men idi ve yanlıştı (yapay zekânın kendi bilgisi); iki kaynak b'li biçim gösteriyor. |
 | Oğuz kolu | Türkiye Türkçesi | Ahıska ağzı | **ben** |  |  | [ersoz-ahiska](../../kaynaklar/KAYNAKLAR.md#ersoz-ahiska) | ◑ kısmen | Önceki kayıt men idi (yapay zekânın kendi bilgisi). Dolaylı kanıt: yönelme hâli b ile; yalın hâl kaynakta okunmadı. Kısmen doğrulandı. |
-| Oğuz kolu | Türkiye Türkçesi | Doğu Karadeniz ağzı (Trabzon-Rize) | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Doğu Rumeli ağzı (Bulgaristan, Batı Trakya) | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Batı Rumeli ağzı (Makedonya, Kosova) | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
-| Oğuz kolu | Türkiye Türkçesi | Kıbrıs ağzı | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
+| Oğuz kolu | Türkiye Türkçesi | Doğu Karadeniz ağzı (Trabzon-Rize) | **ben** |  |  | [dinar-2015](../../kaynaklar/KAYNAKLAR.md#dinar-2015), [yilmaz-cal-2024](../../kaynaklar/KAYNAKLAR.md#yilmaz-cal-2024) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkiye Türkçesi | Doğu Rumeli ağzı (Bulgaristan, Batı Trakya) | **ben** |  |  | [ozden-2018](../../kaynaklar/KAYNAKLAR.md#ozden-2018) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkiye Türkçesi | Batı Rumeli ağzı (Makedonya, Kosova) | **ben** |  |  | [kemik-jable-2025](../../kaynaklar/KAYNAKLAR.md#kemik-jable-2025), [koc-2023](../../kaynaklar/KAYNAKLAR.md#koc-2023), [sulcevsi-2013](../../kaynaklar/KAYNAKLAR.md#sulcevsi-2013) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkiye Türkçesi | Kıbrıs ağzı | **ben** |  |  | [tor-2014](../../kaynaklar/KAYNAKLAR.md#tor-2014) | ◐ tek kaynak |  |
 | Oğuz kolu | Gagavuzca |  | **bän** | ben |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Oğuz kolu | Balkan Gagavuz Türkçesi |  | **ben** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **män** | mən |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı | Sonkor ağzında mä (Elegant Lexicon). |
-| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | **men** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı. Web aramasında görülen bir Ankara Üniversitesi ders notu, Şahbaz'ın Kerkük ağzı tezine dayanarak Kerkük ağzının çoğunlukla m'li olduğunu, b'li kullanışların da bulunduğunu söylüyor; belge bu ortamdan açılamadığı için okunmadı. |
+| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | **men** |  |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak | Web aramasında görülen bir Ankara Üniversitesi ders notu da (Şahbaz'ın Kerkük ağzı tezine dayanarak) ağzın çoğunlukla m'li olduğunu, b'li kullanışların da bulunduğunu söylüyor; belge açılamadığı için okunmadı. |
 | Oğuz kolu | Kaşkayca |  | **män** | من |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Oğuz kolu | Türkmence |  | **men** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Oğuz kolu | Horasan Türkçesi |  | **men** |  |  | [asjp](../../kaynaklar/KAYNAKLAR.md#asjp), [agiralioglu-akcan-2025](../../kaynaklar/KAYNAKLAR.md#agiralioglu-akcan-2025) | ✓ doğrulandı | Doğrulandı: iki bağımsız kaynak. |
@@ -110,7 +110,7 @@ Notlar:
 | Kıpçak kolu | Kazakça |  | **men** | мен |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karakalpakça |  | **men** | мен |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Kıpçak kolu | Nogayca |  | **men** | мен |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
-| Kıpçak kolu | Sibirya Tatarcası |  | **min** |  |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi. |
+| Kıpçak kolu | Sibirya Tatarcası |  | **min** |  |  | [yusupov-tatar](../../kaynaklar/KAYNAKLAR.md#yusupov-tatar), [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırgızca |  | **men** | мен |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Kıpçak kolu | Güney Altayca |  | **men** | мен |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Karluk kolu | Özbekçe |  | **men** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
@@ -133,16 +133,28 @@ Notlar:
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 11 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 7 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 4 tanık
+- [Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)](../../kaynaklar/KAYNAKLAR.md#dinar-2015) — 3 tanık
 - [Mirza Mehdi Han — Senglâh (1759-60; Clauson 1960 tıpkıbasım)](../../kaynaklar/KAYNAKLAR.md#senglah) — 2 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Nadjip 1979 — XIV. yüzyıl Türk dillerinin tarihî-karşılaştırmalı sözlüğü (Rusça)](../../kaynaklar/KAYNAKLAR.md#najip-xiv) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
+- [Şık, Ü. & Dinar, T. 2023 — Antalya Honamlı Yörüklerinde şimdiki ve geçmiş zaman kullanımları (SDÜ SBE Dergisi 47)](../../kaynaklar/KAYNAKLAR.md#sik-dinar-2023) — 1 tanık
+- [Özdemirel, S. 2021 — Niğde yöresinden (Dündarlı kasabası) Derleme Sözlüğü'ne katkılar II](../../kaynaklar/KAYNAKLAR.md#ozdemirel-2021) — 1 tanık
+- [Acar, E. 2025 — Sinop ili ağızlarında zarf-fiil ekleri (SUTAD 66)](../../kaynaklar/KAYNAKLAR.md#acar-2025) — 1 tanık
+- [Yılmaz Çal, G. & Altunsu, A. 2024 — Rize Ketenli Köyü ağzından Derleme Sözlüğü'ne katkılar](../../kaynaklar/KAYNAKLAR.md#yilmaz-cal-2024) — 1 tanık
 - [Gemalmaz, E. — Erzurum İli Ağızları (özet makale)](../../kaynaklar/KAYNAKLAR.md#gemalmaz-erzurum) — 1 tanık
 - [Daşdemir, M. 2008 — Anadolu ağızlarında çekimli yapılarda ortaya çıkan /+(E)n/ eki](../../kaynaklar/KAYNAKLAR.md#dasdemir-2008) — 1 tanık
 - [Ersöz, S. — Ahıska Ağzının Türkçenin Ağızları Arasındaki Yeri](../../kaynaklar/KAYNAKLAR.md#ersoz-ahiska) — 1 tanık
+- [Özden, M. 2018 — Batı Trakya Türk ağızlarında şimdiki zaman ekinin varyantları üzerine (Trakya Üniv. EFD 8/16)](../../kaynaklar/KAYNAKLAR.md#ozden-2018) — 1 tanık
+- [Kemik, F. & Jable, E. 2025 — Prizren Türk ağzında Eski Anadolu Türkçesi yansıması: hem/em (Türkiyat Mecmuası 35)](../../kaynaklar/KAYNAKLAR.md#kemik-jable-2025) — 1 tanık
+- [Koç, R. 2023 — Kuzey Makedonya Kalkandelen ağzının ses özellikleri (Temel Eğitim Dergisi 18)](../../kaynaklar/KAYNAKLAR.md#koc-2023) — 1 tanık
+- [Sülçevsi, İ. & Sülçevsi, N. 2013 — Kosova Türkçesi: İpek değişkesi (TDD/JofEL)](../../kaynaklar/KAYNAKLAR.md#sulcevsi-2013) — 1 tanık
+- [Tor, G. 2014 — Mersin (İçel) ve Kıbrıs Türk ağızlarında geniş zaman çekimi (62/2)](../../kaynaklar/KAYNAKLAR.md#tor-2014) — 1 tanık
 - [Ağıralioğlu & Akçan 2025 — Türkçe kişi zamirlerinin bazı dil ve lehçelerdeki kişi zamirleriyle karşılaştırılması](../../kaynaklar/KAYNAKLAR.md#agiralioglu-akcan-2025) — 1 tanık
+- [Yusupov, F. — Tatar Türkçesi ağızları: geçmiş zaman (Türkbilig 24, 2012) ve şimdiki zaman ortaçları II (Avrasya UAD 3/5, 2014)](../../kaynaklar/KAYNAKLAR.md#yusupov-tatar) — 1 tanık
 - [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık
 - [Sibirya ve Altay'ın eski ve küçük dil sözlükleri (Verbitski 1884, Pekarski, Tumaşeva, Rassadin, Lemskaya)](../../kaynaklar/KAYNAKLAR.md#sibirya-eski-sozlukler) — 1 tanık

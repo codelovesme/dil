@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 6/40 · ağızlar 0/89 · duraklar 0/7 · tanık 6 (kaynaklı %67) · kaynak 3 · yabancı kayıt 0 · denetim ✓3 ◐1 ⚠2**
+**seviye 0 · diller 6/40 · ağızlar 0/89 · duraklar 0/7 · tanık 6 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓3 ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -32,13 +32,14 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 |---|---|---|---|---|---|---|---|---|
 | Oğuz kolu | Türkmence |  | **käbir** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Kıpçak kolu | Tatarca |  | **kayber** | кайбер |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
-| Kıpçak kolu | Başkurtça |  | **kayber** | ҡайбер |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Kıpçak kolu | Başkurtça |  | **kayhıber** | ҡайһы бер |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak | Biçim düzeltildi: kaynaksız "kayber" (ҡайбер) yazılmıştı; kaynak ҡайһы бер veriyor. İki kelime yazılır. |
 | Kıpçak kolu | Kazakça |  | **keybir** | кейбір |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
-| Kıpçak kolu | Nogayca |  | **keybir** | кейбир |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Kıpçak kolu | Nogayca |  | **kaybir** | кай бир |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak | Biçim düzeltildi: kaynaksız "keybir" yazılmıştı; kaynak кай бир veriyor. |
 | Kıpçak kolu | Kırgızca |  | **keebir** | кээбир |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
 
 ## Kaynakça
 
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 5 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 3 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

@@ -6,11 +6,11 @@ kavramlar:
 - kadar
 etimoloji: 'yet- ''yetmek, ulaşmak'' + ettirgen + zarf-fiil: ''ulaştırarak''. Tuvaca çedir açıkça
   çet- ''ulaşmak'' fiiline bağlıdır; çözümleme bizimdir.'
-kaynak: ''
+kaynak: tatoeba
 
 taniklar:
   - {dil: tyv, bicim: çedir, yazi: чедир, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "до"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
-  - {dil: alt, bicim: jetire, yazi: јетире, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: alt, bicim: jetire, yazi: јетире, kaynak: tatoeba, atif: 'tatoeba alt_sentences: "эмдиге јетире"', denetim: {durum: kismen, bicim: [tatoeba]}}
 
 yok: {}
 tarihi_yok: {}

@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 3 (kaynaklı %33) · kaynak 1 · yabancı kayıt 0 · denetim ◑1 ⚠2**
+**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ◑1 ◐2**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -30,10 +30,11 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Kıpçak kolu | Güney Altayca |  | **oşkoş** | ошкош |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Kıpçak kolu | Güney Altayca |  | **oşkoş** | ошкош |  | [wiktionary-madde](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) | ◐ tek kaynak |  |
 | Karluk kolu | Uygurca |  | **oxşaş** | ئوخشاش |  | [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ◑ kısmen (biçim) | Apertium'da sıfat: 'similar'. |
-| Sibirya kolu | Hakasça |  | **osxas** | осхас |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Sibirya kolu | Hakasça |  | **osxas** | осхас |  | [wiktionary-madde](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) | ◐ tek kaynak |  |
 
 ## Kaynakça
 
+- [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) — 2 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

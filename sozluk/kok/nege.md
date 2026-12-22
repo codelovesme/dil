@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 10/40 · ağızlar 0/89 · duraklar 2/7 · tanık 12 (kaynaklı %83) · kaynak 5 · yabancı kayıt 1 · denetim ✓3 ◑4 ◐3 ⚠2**
+**seviye 0 · diller 10/40 · ağızlar 0/89 · duraklar 2/7 · tanık 12 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓4 ◑4 ◐4**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -41,8 +41,8 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 |---|---|---|---|---|---|---|---|---|
 | Oğuz kolu | Azerbaycan Türkçesi |  | **niyä** | niyə |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ◑ kısmen (biçim) |  |
 | Kıpçak kolu | Tatarca |  | **nigä** | нигә |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
-| Kıpçak kolu | Başkurtça |  | **nigä** | нигә |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
-| Kıpçak kolu | Kumukça |  | **nege** | неге |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
+| Kıpçak kolu | Başkurtça |  | **niñä** | ниңә |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak | Biçim düzeltildi: kaynaksız "nigä" (нигә) yazılmıştı; o biçim Tatarcanındır (Elegant Lexicon, Tatar). |
+| Kıpçak kolu | Kumukça |  | **nege** | неге |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [wiktionary-madde](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kazakça |  | **nege** | неге |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karakalpakça |  | **nege** |  |  | [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ◑ kısmen (biçim) |  |
 | Kıpçak kolu | Nogayca |  | **nege** | неге |  | [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ◑ kısmen (biçim) |  |
@@ -55,5 +55,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 7 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık
+- [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) — 1 tanık

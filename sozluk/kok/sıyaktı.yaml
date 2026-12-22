@@ -5,11 +5,11 @@ koken: alıntı:ar
 kavramlar:
 - gibi
 etimoloji: Arapça siyāḳ 'gidiş, biçim' + -lı. Köken bizim bilgimizdir, denetlenmedi.
-kaynak: ''
+kaynak: tatoeba; wiktionary-madde
 
 taniklar:
   - {dil: kir, bicim: sıyaktuu, yazi: сыяктуу, kaynak: apertium; tatoeba, atif: 'apertium-kir.kir.lexc: sözlükte var; tatoeba kir_sentences: 2 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
-  - {dil: kaz, bicim: sıyaktı, yazi: сияқты, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: kaz, bicim: sıyaktı, yazi: сияқты, kaynak: wiktionary-madde; tatoeba, atif: 'Wiktionary сияқты (Kazakh): "similar", "as if, like"; tatoeba kaz_sentences: сияқты 14 cümlede', denetim: {durum: dogrulandi, bicim: [wiktionary-madde, tatoeba], anlam: [wiktionary-madde]}}
 
 yok: {}
 tarihi_yok: {}

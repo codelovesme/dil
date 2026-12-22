@@ -67,7 +67,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [balık](temel/balik.md) | fish | **balık** | **balık** | **balık** | uyuşuyor |
 | [baş](temel/bas.md) | head | **baş** | **baş** | **baş** | uyuşuyor |
 | [başka](temel/baska.md) | other | **başka** | **başka** | **başka** | uyuşuyor |
-| [bazı](temel/bazi.md) | some, certain | **keybir** | **keybir** | **käbir** | uyuşuyor |
+| [bazı](temel/bazi.md) | some, certain | **kaybir** | **keybir** | **käbir** | uyuşuyor |
 | [bekle-](temel/bekle.md) | wait | **küt** | **küd** | **küt** | uyuşuyor |
 | [ben](temel/ben.md) | I | **män** | **bän** | **ben** | uyuşuyor |
 | [beş](temel/bes.md) | five | **beş** | **beş** | **beş** | uyuşuyor |
@@ -199,7 +199,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [kızıl](temel/kizil.md) | red | **kızıl** | **kızıl** | **kızıl** | uyuşuyor |
 | [kök](temel/kok-bitki.md) | root | **tamır** | **tamır** | **kök** | ayrişiyor |
 | [kork-](temel/kork.md) | fear | **kork** | **kork** | **kork** | uyuşuyor |
-| [koş-](temel/kos.md) | run | **yügür** | **çap** | **koş** | ayrişiyor |
+| [koş-](temel/kos.md) | run | **jügür** | **çap** | **koş** | ayrişiyor |
 | [kötü](temel/kotu.md) | bad | **yaman** | **yaman** | **yaman** | uyuşuyor |
 | [koy-](temel/koy.md) | put | **koy** | **kod** | **koy** | uyuşuyor |
 | [koyun](temel/koyun.md) | sheep | **koy** | **sarık** | **koyun** | ayrişiyor |

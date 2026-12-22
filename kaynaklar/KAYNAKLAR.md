@@ -2,11 +2,11 @@
 
 > Bu dosya `python3 araclar/kaynaklar.py > kaynaklar/KAYNAKLAR.md` komutuyla [`kaynaklar.yaml`](kaynaklar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-Toplam **177 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
+Toplam **197 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
 
 - **Güven:** yüksek = hakemli ya da uzman eseri; orta = derlenmiş ya da topluluk ürünü; düşük = küçük liste ya da kaba tahmin.
 - **Ortam:** ✓ bu oturumun ağ izni olan adres; ✗ izin listesine eklenmesi gerekir (bkz. [Erişim](#bu-ortamdan-erisim)).
-- **Durum:** 93 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
+- **Durum:** 113 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
 - **Hızlı arama:** `python3 araclar/kaynaklar.py --ara <dil kodu ya da ihtiyaç>` (ör. `--ara chv`, `--ara odunc`).
 
 ## İhtiyaca göre
@@ -82,10 +82,14 @@ Toplam **177 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Özbekçe kaynaklar (CTILD Indiana, Chicago CEERES)](#ozbek-kaynaklari) — açık, güven: yüksek, ortam: ✗
 - [Этимологический словарь тюркских языков (ЭСТЯ, Sevortyan ve devamı)](#estja) — kısmen, güven: yüksek, ortam: ✓
 - [Ağıralioğlu & Akçan 2025 — Türkçe kişi zamirlerinin bazı dil ve lehçelerdeki kişi zamirleriyle karşılaştırılması](#agiralioglu-akcan-2025) — açık, güven: orta, ortam: ✓
+- [Babatürk, S. 2020 — Şor Türklerinin bilmeceleri (MANAS Sosyal Araştırmalar Dergisi 9/3)](#babaturk-2020) — açık, güven: orta, ortam: ✓
 - [Budagov — Türk-Tatar lehçelerinin karşılaştırmalı sözlüğü (1869-71, 2 cilt)](#budagov) — açık, güven: orta, ortam: ✓
+- [Csató, É. Á. — Karayca: Lithuanian Karaim (TDD 2012) ve Southwest (Halich) Karaim (JofEL 13/23, 2023)](#csato-karayca) — açık, güven: orta, ortam: ✓
 - [DergiPark](#dergipark) — açık, güven: orta, ortam: ✓
+- [Däbritz, C. L. 2023 — Dolgan (JofEL 13/23)](#dabritz-2023) — açık, güven: orta, ortam: ✓
 - [Elegant Lexicon — Turkic database (C. A. Straughn)](#elegant-lexicon) — açık, güven: orta, ortam: ✓
 - [Kuzey, Sibirya ve Uzak Doğu yerli halkları etkileşimli atlası](#atlaskmns) — açık, güven: orta, ortam: ✗
+- [Kürüm, M. 2026 — Halaç Türkçesinin arkaik fonolojik ve morfolojik göstergeleri (GÜSBD 17/2)](#kurum-2026) — açık, güven: orta, ortam: ✓
 - [Kırım Tatarcası Ulusal Derlemi ve sözlükleri](#kirim-tatar-derlem) — açık, güven: orta, ortam: ✗
 - [Lexilogos — dil bazlı sözlük portalı](#lexilogos) — açık, güven: orta, ortam: ✗
 - [Qamus — Türk Devletleri Parlamenter Asamblesi (TÜRKPA) karşılaştırmalı sözlüğü](#qamus) — kısmen, güven: orta, ortam: ✗
@@ -99,6 +103,7 @@ Toplam **177 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](#wiktionary-ana-turkce) — açık, güven: orta, ortam: ✓
 - [Wiktionary — Türk dilleri Swadesh listeleri](#wiktionary-swadesh) — açık, güven: orta, ortam: ✓
 - [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](#wiktionary-sozluk) — açık, güven: orta, ortam: ✓
+- [Yusupov, F. — Tatar Türkçesi ağızları: geçmiş zaman (Türkbilig 24, 2012) ve şimdiki zaman ortaçları II (Avrasya UAD 3/5, 2014)](#yusupov-tatar) — açık, güven: orta, ortam: ✓
 - [YÖK Açık Bilim ve Tez Merkezi — Türkiye'deki lisansüstü tezler](#yok-acik-bilim) — kısmen, güven: orta, ortam: ✗
 - [kaikki.org — Wiktionary'nin makinece okunabilir hâli (wiktextract)](#kaikki) — açık, güven: orta, ortam: ✓
 - [neurotatarlar/tt-dictionaries — Tatarca sözlükler veri seti](#tatar-sozluk-veri) — açık, güven: orta, ortam: ✗
@@ -106,6 +111,7 @@ Toplam **177 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [sozdik.kz — Kazakça-Rusça / Rusça-Kazakça sözlük](#sozdik) — açık, güven: orta, ortam: ✗
 - [til.im — Kumukça kitaplar ve sözlükler](#kumuk-kaynaklari) — açık, güven: orta, ortam: ✗
 - [translate.chv.su — Çuvaşça-Rusça derlem, çeviri ve sözlük (Plotnikov)](#cuvasca-ceviri) — açık, güven: orta, ortam: ✗
+- [Öztürk, A. 2018 — Kuman, Memlûk, Ermeni Kıpçak ve Karay Türkçelerindeki kip eklerinde görülen farklılıklar (RumeliDE Özel Sayı 4)](#ozturk-2018) — açık, güven: orta, ortam: ✓
 - [Freelang kelime listeleri](#freelang) — açık, güven: düşük, ortam: ✗
 - [Gagavuzca sözlükler](#gagavuzca) — kısmen, güven: düşük, ortam: ✗
 - [PanLex](#panlex) — açık, güven: düşük, ortam: ✗
@@ -137,15 +143,29 @@ Toplam **177 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Özbekçe kaynaklar (CTILD Indiana, Chicago CEERES)](#ozbek-kaynaklari) — açık, güven: yüksek, ortam: ✗
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](#ibn-muhenna) — açık, güven: yüksek, ortam: ✓
 - [ASK REAL — Kore Altayistik Derneği saha araştırmaları (2003-2009)](#kore-ask-real) — kısmen, güven: orta, ortam: ✗
+- [Acar, E. 2025 — Sinop ili ağızlarında zarf-fiil ekleri (SUTAD 66)](#acar-2025) — açık, güven: orta, ortam: ✓
 - [Daşdemir, M. 2008 — Anadolu ağızlarında çekimli yapılarda ortaya çıkan /+(E)n/ eki](#dasdemir-2008) — açık, güven: orta, ortam: ✓
 - [DergiPark](#dergipark) — açık, güven: orta, ortam: ✓
+- [Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)](#dinar-2015) — açık, güven: orta, ortam: ✓
+- [Efendioğlu, S. 2018 — Ağrı ili ağızlarından derlemeler (Atatürk Üniv. SBED 22/3)](#efendioglu-2018) — açık, güven: orta, ortam: ✓
 - [Ersöz, S. — Ahıska Ağzının Türkçenin Ağızları Arasındaki Yeri](#ersoz-ahiska) — açık, güven: orta, ortam: ✓
+- [Eryiğit, C. 2023 — Bucak (Burdur) ağzından Derleme Sözlüğü'ne katkılar (Karadeniz Araştırmaları 80)](#eryigit-2023) — açık, güven: orta, ortam: ✓
+- [Gülensoy, T. 1979 — Erzurum ağzı ile "Hâtemi Tâ'i Masalı" (Türkoloji Dergisi 8/1)](#gulensoy-1979) — açık, güven: orta, ortam: ✓
+- [Kemik, F. & Jable, E. 2025 — Prizren Türk ağzında Eski Anadolu Türkçesi yansıması: hem/em (Türkiyat Mecmuası 35)](#kemik-jable-2025) — açık, güven: orta, ortam: ✓
 - [Klaproth — Asia Polyglotta (1823) ve Uygur dili ve yazısı üzerine (1812/1820)](#klaproth) — açık, güven: orta, ortam: ✓
+- [Koç, R. 2023 — Kuzey Makedonya Kalkandelen ağzının ses özellikleri (Temel Eğitim Dergisi 18)](#koc-2023) — açık, güven: orta, ortam: ✓
 - [Novye issledovaniya Tuvy (Tuva üzerine yeni araştırmalar) dergisi](#tuva-dergi) — açık, güven: orta, ortam: ✗
+- [Okan, C. 2024 — Anadolu ağızlarında -(I)l- çatı ekinin fonksiyonları (Korkut Ata 16)](#okan-2024) — açık, güven: orta, ortam: ✓
 - [Pallas — Linguarum totius orbis vocabularia comparativa (1786-89)](#pallas-1787) — açık, güven: orta, ortam: ✓
 - [Strahlenberg 1730 ve Witsen 1692 — Sibirya kelime listeleri (Almanca, Felemenkçe)](#strahlenberg-witsen) — açık, güven: orta, ortam: ✓
+- [Sülçevsi, İ. & Sülçevsi, N. 2013 — Kosova Türkçesi: İpek değişkesi (TDD/JofEL)](#sulcevsi-2013) — açık, güven: orta, ortam: ✓
+- [Tor, G. 2014 — Mersin (İçel) ve Kıbrıs Türk ağızlarında geniş zaman çekimi (62/2)](#tor-2014) — açık, güven: orta, ortam: ✓
 - [Türkmence etimoloji ve açıklamalı sözlükler (Atanyýazow; Türkmen diliniň düşündirişli sözlügi)](#turkmen-etimoloji) — basılı, güven: orta
 - [YÖK Açık Bilim ve Tez Merkezi — Türkiye'deki lisansüstü tezler](#yok-acik-bilim) — kısmen, güven: orta, ortam: ✗
+- [Yılmaz Çal, G. & Altunsu, A. 2024 — Rize Ketenli Köyü ağzından Derleme Sözlüğü'ne katkılar](#yilmaz-cal-2024) — açık, güven: orta, ortam: ✓
+- [Özdemirel, S. 2021 — Niğde yöresinden (Dündarlı kasabası) Derleme Sözlüğü'ne katkılar II](#ozdemirel-2021) — açık, güven: orta, ortam: ✓
+- [Özden, M. 2018 — Batı Trakya Türk ağızlarında şimdiki zaman ekinin varyantları üzerine (Trakya Üniv. EFD 8/16)](#ozden-2018) — açık, güven: orta, ortam: ✓
+- [Şık, Ü. & Dinar, T. 2023 — Antalya Honamlı Yörüklerinde şimdiki ve geçmiş zaman kullanımları (SDÜ SBE Dergisi 47)](#sik-dinar-2023) — açık, güven: orta, ortam: ✓
 
 ### Tarihî tanık biçimleri
 
@@ -394,42 +414,42 @@ Yalnızca o dili **özellikle** kapsayan kaynaklar. Bütün diller için geçerl
 | Dil | Kaynaklar |
 |---|---|
 | Çuvaşça (`chv`) | [cuvasca-asmarin](#cuvasca-asmarin), [northeuralex](#northeuralex), [ronatas-bati-eski-turkce](#ronatas-bati-eski-turkce), [cuvasca-etimoloji](#cuvasca-etimoloji), [unal-2026](#unal-2026), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatoeba](#tatoeba), [cuvasca-ceviri](#cuvasca-ceviri) |
-| Halaçça (`klj`) | [halacca](#halacca), [iran-dil-atlasi](#iran-dil-atlasi), [wold-halac](#wold-halac), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon), [tatoeba](#tatoeba), [freelang](#freelang) |
-| Türkiye Türkçesi (`tur`) | [osmanlica-batili-sozlukler](#osmanlica-batili-sozlukler), [scil-2026](#scil-2026), [gemalmaz-erzurum](#gemalmaz-erzurum), [meninski-transkripsiyon](#meninski-transkripsiyon), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [tdk-portal](#tdk-portal), [tietze](#tietze), [tnc](#tnc), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [dasdemir-2008](#dasdemir-2008), [en-sik-1000](#en-sik-1000), [ersoz-ahiska](#ersoz-ahiska), [karamanlica](#karamanlica), [komsu-dillerde-turkce](#komsu-dillerde-turkce), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [nisanyan](#nisanyan), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [lehceler-com](#lehceler-com) |
+| Halaçça (`klj`) | [halacca](#halacca), [iran-dil-atlasi](#iran-dil-atlasi), [wold-halac](#wold-halac), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon), [kurum-2026](#kurum-2026), [tatoeba](#tatoeba), [freelang](#freelang) |
+| Türkiye Türkçesi (`tur`) | [osmanlica-batili-sozlukler](#osmanlica-batili-sozlukler), [scil-2026](#scil-2026), [gemalmaz-erzurum](#gemalmaz-erzurum), [meninski-transkripsiyon](#meninski-transkripsiyon), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [tdk-portal](#tdk-portal), [tietze](#tietze), [tnc](#tnc), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [acar-2025](#acar-2025), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [dasdemir-2008](#dasdemir-2008), [dinar-2015](#dinar-2015), [efendioglu-2018](#efendioglu-2018), [en-sik-1000](#en-sik-1000), [ersoz-ahiska](#ersoz-ahiska), [eryigit-2023](#eryigit-2023), [gulensoy-1979](#gulensoy-1979), [karamanlica](#karamanlica), [kemik-jable-2025](#kemik-jable-2025), [komsu-dillerde-turkce](#komsu-dillerde-turkce), [koc-2023](#koc-2023), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [nisanyan](#nisanyan), [okan-2024](#okan-2024), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [sulcevsi-2013](#sulcevsi-2013), [tatoeba](#tatoeba), [tor-2014](#tor-2014), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [yilmaz-cal-2024](#yilmaz-cal-2024), [ozdemirel-2021](#ozdemirel-2021), [ozden-2018](#ozden-2018), [sik-dinar-2023](#sik-dinar-2023), [lehceler-com](#lehceler-com) |
 | Gagavuzca (`gag`) | [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [tatoeba](#tatoeba), [wiktionary-madde](#wiktionary-madde), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [gagavuzca](#gagavuzca) |
 | Balkan Gagavuz Türkçesi (`bgx`) | *özel kaynak bulunamadı* |
 | Azerbaycan Türkçesi (`aze`) | [azerbaycan-kaynaklari](#azerbaycan-kaynaklari), [azerbaycan-diyalekt](#azerbaycan-diyalekt), [scil-2026](#scil-2026), [iran-dil-atlasi](#iran-dil-atlasi), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [apertium](#apertium), [elegant-lexicon](#elegant-lexicon), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [lehceler-com](#lehceler-com) |
-| Irak Türkmencesi (Kerkük) (`kerkuk`) | *özel kaynak bulunamadı* |
+| Irak Türkmencesi (Kerkük) (`kerkuk`) | [elegant-lexicon](#elegant-lexicon) |
 | Kaşkayca (`qxq`) | [iran-dil-atlasi](#iran-dil-atlasi), [kaskayca](#kaskayca), [wowa](#wowa), [elegant-lexicon](#elegant-lexicon) |
 | Türkmence (`tuk`) | [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [apertium](#apertium), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turkmen-etimoloji](#turkmen-etimoloji), [turkmen-sozluk](#turkmen-sozluk), [turk-akademisi-terim](#turk-akademisi-terim), [freelang](#freelang), [lehceler-com](#lehceler-com) |
 | Horasan Türkçesi (`kmz`) | [iran-dil-atlasi](#iran-dil-atlasi), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon) |
 | Salarca (`slr`) | [salarca](#salarca), [cin-turk-dilleri](#cin-turk-dilleri), [kore-ask-real](#kore-ask-real), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025) |
 | Tatarca (`tat`) | [northeuralex](#northeuralex), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [tugan-tel](#tugan-tel), [tatar-akademi-sozluk](#tatar-akademi-sozluk), [universal-dependencies](#universal-dependencies), [apertium](#apertium), [komsu-dillerde-turkce](#komsu-dillerde-turkce), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatar-derlem](#tatar-derlem), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [tatar-sozluk-veri](#tatar-sozluk-veri), [lehceler-com](#lehceler-com) |
-| Başkurtça (`bak`) | [northeuralex](#northeuralex), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [apertium](#apertium), [leipzig-corpora](#leipzig-corpora), [qamus](#qamus), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [lehceler-com](#lehceler-com) |
+| Başkurtça (`bak`) | [northeuralex](#northeuralex), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [apertium](#apertium), [elegant-lexicon](#elegant-lexicon), [leipzig-corpora](#leipzig-corpora), [qamus](#qamus), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [lehceler-com](#lehceler-com) |
 | Kırım Tatarcası (`crh`) | [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [apertium](#apertium), [komsu-dillerde-turkce](#komsu-dillerde-turkce), [kirim-tatar-derlem](#kirim-tatar-derlem), [lexilogos](#lexilogos), [tatoeba](#tatoeba), [wiktionary-cekim](#wiktionary-cekim) |
-| Karayca (`kdr`) | [karayca-eski-kayitlar](#karayca-eski-kayitlar), [karay-sozluk](#karay-sozluk), [kore-ask-real](#kore-ask-real), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025) |
-| Kırımçakça (`jct`) | *özel kaynak bulunamadı* |
+| Karayca (`kdr`) | [karayca-eski-kayitlar](#karayca-eski-kayitlar), [karay-sozluk](#karay-sozluk), [kore-ask-real](#kore-ask-real), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [csato-karayca](#csato-karayca), [ozturk-2018](#ozturk-2018) |
+| Kırımçakça (`jct`) | [elegant-lexicon](#elegant-lexicon) |
 | Urumca (`uum`) | [kore-ask-real](#kore-ask-real) |
-| Kumukça (`kum`) | [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba), [kumuk-kaynaklari](#kumuk-kaynaklari), [freelang](#freelang) |
-| Karaçay-Malkarca (`krc`) | [abaev-osetce](#abaev-osetce), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba) |
+| Kumukça (`kum`) | [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba), [kumuk-kaynaklari](#kumuk-kaynaklari), [freelang](#freelang) |
+| Karaçay-Malkarca (`krc`) | [abaev-osetce](#abaev-osetce), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba) |
 | Kazakça (`kaz`) | [scil-2026](#scil-2026), [qazcorpus](#qazcorpus), [northeuralex](#northeuralex), [kazak-15-cilt](#kazak-15-cilt), [universal-dependencies](#universal-dependencies), [apertium](#apertium), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [wiktionary-cekim](#wiktionary-cekim), [sozdik](#sozdik), [lehceler-com](#lehceler-com) |
 | Karakalpakça (`kaa`) | [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [tatoeba](#tatoeba) |
-| Nogayca (`nog`) | [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba), [freelang](#freelang) |
-| Sibirya Tatarcası (`sty`) | [sibirya-tatar-agiz](#sibirya-tatar-agiz), [nsc-filoloji](#nsc-filoloji), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen) |
+| Nogayca (`nog`) | [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba), [freelang](#freelang) |
+| Sibirya Tatarcası (`sty`) | [sibirya-tatar-agiz](#sibirya-tatar-agiz), [nsc-filoloji](#nsc-filoloji), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [elegant-lexicon](#elegant-lexicon), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [yusupov-tatar](#yusupov-tatar) |
 | Kırgızca (`kir`) | [scil-2026](#scil-2026), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [universal-dependencies](#universal-dependencies), [el-sozduk](#el-sozduk), [apertium](#apertium), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-cekim](#wiktionary-cekim), [lehceler-com](#lehceler-com) |
-| Güney Altayca (`alt`) | [elar](#elar), [khabtagaeva](#khabtagaeva), [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba) |
-| Özbekçe (`uzb`) | [scil-2026](#scil-2026), [northeuralex](#northeuralex), [ozbek-izohli](#ozbek-izohli), [ozbek-etimoloji](#ozbek-etimoloji), [universal-dependencies](#universal-dependencies), [ozbek-kaynaklari](#ozbek-kaynaklari), [apertium](#apertium), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-cekim](#wiktionary-cekim), [lehceler-com](#lehceler-com) |
-| Uygurca (`uig`) | [scil-2026](#scil-2026), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [universal-dependencies](#universal-dependencies), [bes-dilli-ayna](#bes-dilli-ayna), [apertium](#apertium), [cagatay-izahli](#cagatay-izahli), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [lehceler-com](#lehceler-com) |
+| Güney Altayca (`alt`) | [elar](#elar), [khabtagaeva](#khabtagaeva), [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [elegant-lexicon](#elegant-lexicon), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba) |
+| Özbekçe (`uzb`) | [scil-2026](#scil-2026), [northeuralex](#northeuralex), [ozbek-izohli](#ozbek-izohli), [ozbek-etimoloji](#ozbek-etimoloji), [universal-dependencies](#universal-dependencies), [ozbek-kaynaklari](#ozbek-kaynaklari), [apertium](#apertium), [elegant-lexicon](#elegant-lexicon), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-cekim](#wiktionary-cekim), [lehceler-com](#lehceler-com) |
+| Uygurca (`uig`) | [scil-2026](#scil-2026), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [universal-dependencies](#universal-dependencies), [bes-dilli-ayna](#bes-dilli-ayna), [apertium](#apertium), [cagatay-izahli](#cagatay-izahli), [elegant-lexicon](#elegant-lexicon), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [lehceler-com](#lehceler-com) |
 | İli Türkçesi (`ili`) | *özel kaynak bulunamadı* |
 | Sahaca (Yakutça) (`sah`) | [castren-bohtlingk](#castren-bohtlingk), [khabtagaeva](#khabtagaeva), [northeuralex](#northeuralex), [nsc-filoloji](#nsc-filoloji), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [tunguzca](#tunguzca), [universal-dependencies](#universal-dependencies), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatoeba](#tatoeba), [sakhatyla](#sakhatyla) |
-| Dolganca (`dlg`) | [tunguzca](#tunguzca), [kore-ask-real](#kore-ask-real), [rosstat-2021](#rosstat-2021) |
+| Dolganca (`dlg`) | [tunguzca](#tunguzca), [kore-ask-real](#kore-ask-real), [dabritz-2023](#dabritz-2023), [rosstat-2021](#rosstat-2021) |
 | Sarı Uygurca (`ybe`) | [elar](#elar), [cin-turk-dilleri](#cin-turk-dilleri), [kore-ask-real](#kore-ask-real), [dogu-yugur-sozluk](#dogu-yugur-sozluk) |
 | Tuvaca (`tyv`) | [khabtagaeva](#khabtagaeva), [nsc-filoloji](#nsc-filoloji), [tatarintsev-tuvaca](#tatarintsev-tuvaca), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [tuva-dergi](#tuva-dergi), [rosstat-2021](#rosstat-2021), [tatoeba](#tatoeba), [tuva-sozluk](#tuva-sozluk), [freelang](#freelang) |
 | Tofaca (`kim`) | [castren-bohtlingk](#castren-bohtlingk), [elar](#elar), [khabtagaeva](#khabtagaeva), [nsc-filoloji](#nsc-filoloji), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [tuva-dergi](#tuva-dergi), [rosstat-2021](#rosstat-2021), [lingsib](#lingsib), [tuva-sozluk](#tuva-sozluk) |
 | Duhaca (Tsaatan) (`duha`) | [tuva-dergi](#tuva-dergi) |
 | Soyotça (`soyot`) | [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [atlaskmns](#atlaskmns), [tuva-dergi](#tuva-dergi), [rosstat-2021](#rosstat-2021), [lingsib](#lingsib) |
-| Hakasça (`kjh`) | [castren-bohtlingk](#castren-bohtlingk), [khabtagaeva](#khabtagaeva), [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatoeba](#tatoeba), [freelang](#freelang) |
-| Şorca (`cjs`) | [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [kore-ask-real](#kore-ask-real), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [atlaskmns](#atlaskmns), [rosstat-2021](#rosstat-2021) |
+| Hakasça (`kjh`) | [castren-bohtlingk](#castren-bohtlingk), [khabtagaeva](#khabtagaeva), [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatoeba](#tatoeba), [freelang](#freelang) |
+| Şorca (`cjs`) | [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [kore-ask-real](#kore-ask-real), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [babaturk-2020](#babaturk-2020), [atlaskmns](#atlaskmns), [rosstat-2021](#rosstat-2021) |
 | Çulımca (`clw`) | [elar](#elar), [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [kore-ask-real](#kore-ask-real), [atlaskmns](#atlaskmns), [rosstat-2021](#rosstat-2021), [tuva-sozluk](#tuva-sozluk) |
 | Fuyu Kırgızcası (`fuyu`) | [cin-turk-dilleri](#cin-turk-dilleri), [kore-ask-real](#kore-ask-real) |
 | Kuzey Altayca (`atv`) | [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [rosstat-2021](#rosstat-2021) |
@@ -951,7 +971,7 @@ Dünyanın dilleri için 40 kavramlık kararlı kelime listeleri (sürüm 21, 20
 
 **Nasıl kullanılır:** Biçim sayfaları ör. lxforms.php?lx=snq (dil kodu). Wiktionary'de kaynak olarak kullanılıyor.
 
-- **Diller:** bütün diller, Kaşkayca, Azerbaycan Türkçesi, Horasan Türkçesi, Halaçça
+- **Diller:** bütün diller, Kaşkayca, Azerbaycan Türkçesi, Horasan Türkçesi, Halaçça, Irak Türkmencesi (Kerkük), Kırımçakça, Sibirya Tatarcası, Güney Altayca, Hakasça, Karaçay-Malkarca, Kumukça, Nogayca, Başkurtça, Uygurca, Özbekçe
 - **İşe yaradığı yer:** Yaşayan dillerde biçim toplama, Toplu, makinece okunabilir veri
 - **Erişim:** açık · **Biçim:** web · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
 - **Doğrulama:** 2026-11-12: açıldı (HTTP 200).
@@ -2153,6 +2173,38 @@ Indiana Üniversitesi CTILD: Özbekçe-İngilizce sözlük ve çoklu ortamlı Ö
 - **Erişim:** açık · **Biçim:** web · **Güven:** yüksek · **Durum:** aramada görüldü · **Ortam:** izinsiz (ctild.indiana.edu)
 - **Kimlik:** `ozbek-kaynaklari`
 
+<a id="acar-2025"></a>
+#### Acar, E. 2025 — Sinop ili ağızlarında zarf-fiil ekleri (SUTAD 66)
+
+<https://dergipark.org.tr/tr/download/article-file/4551002>
+
+Sinop'un ilçe ve köylerinden yer etiketli, çevirili cümleler.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `acar-2025`
+
+<a id="babaturk-2020"></a>
+#### Babatürk, S. 2020 — Şor Türklerinin bilmeceleri (MANAS Sosyal Araştırmalar Dergisi 9/3)
+
+<https://dergipark.org.tr/tr/download/article-file/1208791>
+
+Kiril ve Latin yazılı, çevirili Şorca bilmeceler; Şorca yayınlardan derlenmiş.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Şorca
+- **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `babaturk-2020`
+
 <a id="budagov"></a>
 #### Budagov — Türk-Tatar lehçelerinin karşılaştırmalı sözlüğü (1869-71, 2 cilt)
 
@@ -2168,6 +2220,22 @@ Rusça açıklamalı, Arap harfli madde başlarıyla Osmanlıca, Azerbaycanca, T
 - **Doğrulama:** 2026-11-12: 1. cilt PDF'i açıldı (HTTP 200/206).
 - **Tanıkların yüzyılı:** 19. yy (sözlük tanıklarında varsayılan)
 - **Kimlik:** `budagov`
+
+<a id="csato-karayca"></a>
+#### Csató, É. Á. — Karayca: Lithuanian Karaim (TDD 2012) ve Southwest (Halich) Karaim (JofEL 13/23, 2023)
+
+<https://dergipark.org.tr/tr/download/article-file/305296>
+
+İki makale, aynı araştırmacı: Trakay ağzının ek dizgesi ve Haliç ağzından ekleri ayrılmış, çevirili metin. Bağımsızlık sayımında tek kaynaktır.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir. İkinci makale: article-file/3631355.
+
+- **Diller:** Karayca
+- **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `csato-karayca`
 
 <a id="dasdemir-2008"></a>
 #### Daşdemir, M. 2008 — Anadolu ağızlarında çekimli yapılarda ortaya çıkan /+(E)n/ eki
@@ -2185,6 +2253,22 @@ A.Ü. Türkiyat Araştırmaları Enstitüsü Dergisi 36. Anadolu ağızlarında 
 - **Kullanılan sürüm:** PDF, 2026-11-14 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
 - **Kimlik:** `dasdemir-2008`
 
+<a id="dinar-2015"></a>
+#### Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)
+
+<https://dergipark.org.tr/tr/download/article-file/33763>
+
+Yöre etiketli ağız cümleleri; Denizli, Muğla, Manisa, Aydın, Afyon, Antalya, Ankara, Rize, Giresun ağız kitaplarından aktarır (ikincil derleme).
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `dinar-2015`
+
 <a id="dogu-yugur-sozluk"></a>
 #### Doğu Yugurca (Moğol dili) - Moğolca - Çince sözlük
 
@@ -2199,6 +2283,38 @@ Sarı Uygurca konuşurlarının komşusu olan Moğol dili Doğu Yugurcanın söz
 - **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
 - **Doğrulama:** 2026-11-12: altaica PDF'i açıldı (HTTP 200/206).
 - **Kimlik:** `dogu-yugur-sozluk`
+
+<a id="dabritz-2023"></a>
+#### Däbritz, C. L. 2023 — Dolgan (JofEL 13/23)
+
+<https://dergipark.org.tr/tr/download/article-file/3631398>
+
+Dolganca kısa dilbilgisi ve INEL derleminden ekleri ayrılmış, çevirili metin.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Dolganca
+- **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `dabritz-2023`
+
+<a id="efendioglu-2018"></a>
+#### Efendioğlu, S. 2018 — Ağrı ili ağızlarından derlemeler (Atatürk Üniv. SBED 22/3)
+
+<https://dergipark.org.tr/tr/download/article-file/553623>
+
+Ağrı'dan dokuz ağız metni; dördüncüsü Eleşkirt'teki bir Ahıska göçmeninden (2008).
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `efendioglu-2018`
 
 <a id="ersoz-ahiska"></a>
 #### Ersöz, S. — Ahıska Ağzının Türkçenin Ağızları Arasındaki Yeri
@@ -2216,6 +2332,102 @@ Ahıska ağzının ses ve biçim özelliklerinin Türkiye Türkçesi ağızları
 - **Kullanılan sürüm:** PDF, 2026-11-14 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
 - **Kimlik:** `ersoz-ahiska`
 
+<a id="eryigit-2023"></a>
+#### Eryiğit, C. 2023 — Bucak (Burdur) ağzından Derleme Sözlüğü'ne katkılar (Karadeniz Araştırmaları 80)
+
+<https://dergipark.org.tr/tr/download/article-file/3625782>
+
+Bucak ağzından örnek cümleli söz derlemesi.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `eryigit-2023`
+
+<a id="gulensoy-1979"></a>
+#### Gülensoy, T. 1979 — Erzurum ağzı ile "Hâtemi Tâ'i Masalı" (Türkoloji Dergisi 8/1)
+
+<https://dergipark.org.tr/tr/download/article-file/650213>
+
+Erzurumlu masalcı Behçet Mahir'in 1974'te banda alınmış masalının sesçil yazıyla tam metni. PDF'in metin katmanı taramadan; işaretler yer yer bozuk.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `gulensoy-1979`
+
+<a id="kemik-jable-2025"></a>
+#### Kemik, F. & Jable, E. 2025 — Prizren Türk ağzında Eski Anadolu Türkçesi yansıması: hem/em (Türkiyat Mecmuası 35)
+
+<https://dergipark.org.tr/tr/download/article-file/5069806>
+
+Prizren ağzı üzerine dört çalışmadan alınmış, çevirili cümleler.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `kemik-jable-2025`
+
+<a id="koc-2023"></a>
+#### Koç, R. 2023 — Kuzey Makedonya Kalkandelen ağzının ses özellikleri (Temel Eğitim Dergisi 18)
+
+<https://dergipark.org.tr/tr/download/article-file/2945809>
+
+Kalkandelen'den derlenmiş ağız metni ve ses özellikleri.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `koc-2023`
+
+<a id="kurum-2026"></a>
+#### Kürüm, M. 2026 — Halaç Türkçesinin arkaik fonolojik ve morfolojik göstergeleri (GÜSBD 17/2)
+
+<https://dergipark.org.tr/tr/download/article-file/4933379>
+
+Halaççanın eski ses ve ek özellikleri; örnekler Cemrasi'nin metinlerinden.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Halaçça
+- **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `kurum-2026`
+
+<a id="okan-2024"></a>
+#### Okan, C. 2024 — Anadolu ağızlarında -(I)l- çatı ekinin fonksiyonları (Korkut Ata 16)
+
+<https://dergipark.org.tr/tr/download/article-file/3821314>
+
+Yer etiketli ağız cümleleri (Antalya/Gündoğmuş, Kırıkkale, Karaman…).
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `okan-2024`
+
 <a id="qamus"></a>
 #### Qamus — Türk Devletleri Parlamenter Asamblesi (TÜRKPA) karşılaştırmalı sözlüğü
 
@@ -2229,6 +2441,38 @@ Ahıska ağzının ses ve biçim özelliklerinin Türkiye Türkçesi ağızları
 - **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
 - **Erişim:** kısmen · **Biçim:** web · **Güven:** orta · **Durum:** aramada görüldü · **Ortam:** izinsiz (www.dailysabah.com)
 - **Kimlik:** `qamus`
+
+<a id="sulcevsi-2013"></a>
+#### Sülçevsi, İ. & Sülçevsi, N. 2013 — Kosova Türkçesi: İpek değişkesi (TDD/JofEL)
+
+<https://dergipark.org.tr/tr/download/article-file/305246>
+
+İpek'ten çevirili konuşma metinleri.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `sulcevsi-2013`
+
+<a id="tor-2014"></a>
+#### Tor, G. 2014 — Mersin (İçel) ve Kıbrıs Türk ağızlarında geniş zaman çekimi (62/2)
+
+<https://dergipark.org.tr/tr/download/article-file/378551>
+
+Mersin ve Kıbrıs köylerinden yer etiketli konuşma cümleleri.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `tor-2014`
 
 <a id="tuva-sozluk"></a>
 #### Tuvan Talking Dictionary (Swarthmore) ve Living Dictionaries
@@ -2320,6 +2564,38 @@ Türk dillerindeki isim maddelerinin hâl ve iyelik çekim tabloları. Eklerin i
 - **Kullanılan sürüm:** canlı sayfa, 2026-11-12 ile 2026-11-14 arasında okundu; sayfa dosyası saklanmadı (parmak izi yok) (dosya parmak izleri: kaynaklar/surumler.yaml)
 - **Kimlik:** `wiktionary-cekim`
 
+<a id="yusupov-tatar"></a>
+#### Yusupov, F. — Tatar Türkçesi ağızları: geçmiş zaman (Türkbilig 24, 2012) ve şimdiki zaman ortaçları II (Avrasya UAD 3/5, 2014)
+
+<https://dergipark.org.tr/tr/download/article-file/155090>
+
+İki makale, aynı araştırmacı: ağız etiketli, çevirili cümleler; Sibirya Tatarcasından (Tobol-İrtiş, Baraba) çok örnek var. Yalnız o etiketli cümleler kullanıldı. Bağımsızlık sayımında tek kaynaktır.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir. 2012 makalesi: article-file/990288; metin katmanının harf kodlaması bozuk, harf eşlemesiyle okunur.
+
+- **Diller:** Sibirya Tatarcası
+- **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `yusupov-tatar`
+
+<a id="yilmaz-cal-2024"></a>
+#### Yılmaz Çal, G. & Altunsu, A. 2024 — Rize Ketenli Köyü ağzından Derleme Sözlüğü'ne katkılar
+
+<https://dergipark.org.tr/tr/download/article-file/3994742>
+
+Rize'nin Ketenli köyünden örnek cümleli söz derlemesi.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `yilmaz-cal-2024`
+
 <a id="sakhatyla"></a>
 #### sakhatyla.ru — Sahaca-Rusça / Sahaca-İngilizce sözlük
 
@@ -2347,6 +2623,70 @@ Türk dillerindeki isim maddelerinin hâl ve iyelik çekim tabloları. Eklerin i
 - **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
 - **Erişim:** açık · **Biçim:** web · **Güven:** orta · **Durum:** aramada görüldü · **Ortam:** izinsiz (sozdik.kz)
 - **Kimlik:** `sozdik`
+
+<a id="ozdemirel-2021"></a>
+#### Özdemirel, S. 2021 — Niğde yöresinden (Dündarlı kasabası) Derleme Sözlüğü'ne katkılar II
+
+<https://dergipark.org.tr/tr/download/article-file/2125475>
+
+Dündarlı ağzından örnek cümleli söz derlemesi.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `ozdemirel-2021`
+
+<a id="ozden-2018"></a>
+#### Özden, M. 2018 — Batı Trakya Türk ağızlarında şimdiki zaman ekinin varyantları üzerine (Trakya Üniv. EFD 8/16)
+
+<https://dergipark.org.tr/tr/download/article-file/590777>
+
+İskeçe ve Gümülcine metinlerinden numaralı cümleler.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `ozden-2018`
+
+<a id="ozturk-2018"></a>
+#### Öztürk, A. 2018 — Kuman, Memlûk, Ermeni Kıpçak ve Karay Türkçelerindeki kip eklerinde görülen farklılıklar (RumeliDE Özel Sayı 4)
+
+<https://dergipark.org.tr/tr/download/article-file/525217>
+
+Kip ve olumsuzluk ekleri; Karayca örnekler başka bir dilbilgisinden (KTD) aktarılır.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Karayca
+- **İşe yaradığı yer:** Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `ozturk-2018`
+
+<a id="sik-dinar-2023"></a>
+#### Şık, Ü. & Dinar, T. 2023 — Antalya Honamlı Yörüklerinde şimdiki ve geçmiş zaman kullanımları (SDÜ SBE Dergisi 47)
+
+<https://dergipark.org.tr/tr/download/article-file/3434933>
+
+Honamlı Yörüklerinden numaralı konuşma cümleleri.
+
+**Nasıl kullanılır:** PDF DergiPark indirme adresinden; pdftotext ile metne çevrilir.
+
+- **Diller:** Türkiye Türkçesi
+- **İşe yaradığı yer:** Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-22: PDF indirildi; tanıklarda verilen her alıntının metinde geçtiği betikle denetlendi.
+- **Kullanılan sürüm:** PDF, 2026-12-22 indirildi (dosya parmak izleri: kaynaklar/surumler.yaml)
+- **Kimlik:** `sik-dinar-2023`
 
 <a id="freelang"></a>
 #### Freelang kelime listeleri

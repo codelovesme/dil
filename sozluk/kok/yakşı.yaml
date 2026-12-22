@@ -7,7 +7,7 @@ kavramlar:
 - iyi
 etimoloji: yakşı 'iyi'; Kıpçak, Karluk, Altay ve Hakas dillerinde ve Azerbaycan Türkçesinde
   asıl 'iyi' kelimesi (jakşı, çaxsı, daxşı).
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wiktionary-madde
 
 taniklar:
   - dil: qwm
@@ -48,7 +48,7 @@ taniklar:
   - {atif: kurpesko-tannagaseva1993, bicim: çakşı, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: baskakov1947, bicim: daxşı, dil: alt, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'dmitrijev1955, osmanov1966; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 1519 kez; UD_Tatar-NMCTT: baş biçim; ASJP TATAR_2: yaxşo', bicim: yaxşı, dil: tat, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, yazi: яхшы, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
-  - {dil: tur, bicim: yahşi, kaynak: bilgi, not: 'Ağızlarda. Doğrulanmadı: yapay zekânın kendi bilgisinden yazıldı; hiçbir kaynakla denetlenmedi.', denetim: {durum: dogrulanmadi}}
+  - {dil: tur, bicim: yahşi, kaynak: wiktionary-madde, atif: 'Wiktionary yahşi (Turkish): "beautiful, good, nice"; ağızlarda, onun dışında eskimiş', not: Ağızlarda., denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
   - {atif: 'baskakov1968, khamzajev1968', bicim: yağşı, dil: tuk, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 475 kez; UD_Uyghur-UDT: baş biçim', bicim: yaxşi, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 26 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: yaxşi, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
