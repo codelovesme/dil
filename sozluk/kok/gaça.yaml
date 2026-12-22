@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gaça
+anlam: kadar
+koken: türkçe
+kavramlar:
+- kadar
+etimoloji: 'Yönelme eki -ga + -ça ''kadar'': -gaça. Karluk ve Kıpçak dillerinde ek olarak da yazılır
+  (Kırgızca çeyin ile Kazakça şeyin ayrıdır). Çözümleme bizimdir.'
+kaynak: ''
+
+taniklar:
+  - {dil: uzb, bicim: gaça, yazi: gacha, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: giçä, yazi: گىچە, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -4,11 +4,12 @@ anlam: Çuvaşçada "yapmak"
 koken: türkçe
 kavramlar:
 - et
-etimoloji: Çuvaşça tu-; kökeni bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic
+- yap
+etimoloji: 'Çuvaşça tu-; kökeni bu çalışmada araştırılmadı. '
+kaynak: savelyev-turkic; northeuralex
 
 taniklar:
-  - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez', bicim: tu, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba, yazi: ту-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
+  - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez; NorthEuraLex ''make'': ту', bicim: tu, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba; northeuralex, yazi: ту-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, northeuralex], anlam: [savelyev-turkic, northeuralex]}}
 
 yok:
   sty-baraba: yerine et (et)

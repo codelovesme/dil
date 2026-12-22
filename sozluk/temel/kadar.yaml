@@ -1,0 +1,93 @@
+kavram: kadar
+ingilizce: until, up to
+anlam: Yer ya da zamanda varılan sınırı gösterir.
+dogrulandi: false
+kokler:
+- kok: kadar
+  koken: alıntı:ar
+  kaynak: tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kadar.yaml).
+  bicimler:
+    tur: kadar
+    aze: kädär
+    gag: kadar
+    crh: kadar
+    tat: kadär
+    uzb:
+      bicim: kadar
+      tercih: 0.5
+    uig: kädär
+- kok: tegi
+  koken: türkçe
+  ana_turkce: '*tegi'
+  kaynak: clauson; wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tegi.yaml).
+  tarihi:
+    otk: tegi
+  bicimler:
+    tur:
+      bicim: değin
+      tercih: 0.25
+    nog: deyim
+    kaa: deyin
+    kaz: deyin
+- kok: tegrü
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tegrü.yaml).
+  bicimler:
+    krc: deri
+    kir:
+      bicim: deyre
+      tercih: 0.5
+    sah: dieri
+- kok: yetire
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yetire.yaml).
+  bicimler:
+    tyv: çedir
+    alt: jetire
+- kok: gaça
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gaça.yaml).
+  bicimler:
+    uzb: gaça
+    uig:
+      bicim: giçä
+      tercih: 0.5
+- kok: çaklı
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çaklı.yaml).
+  bicimler:
+    tat:
+      bicim: çaklı
+      tercih: 0.5
+- kok: çenli
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çenli.yaml).
+  bicimler:
+    tuk: çenli
+- kok: çeyin
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çeyin.yaml).
+  bicimler:
+    kir: çeyin
+- kok: tiklem
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tiklem.yaml).
+  bicimler:
+    bak: tiklem
+- kok: taran
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/taran.yaml).
+  bicimler:
+    chv: taran
+yok: []
+tarihi_yok: []

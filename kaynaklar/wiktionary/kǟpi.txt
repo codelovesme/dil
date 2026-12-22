@@ -1,0 +1,36 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{m|trk-pro|*kǟp|t=form, image, example}}, possibly suffixed with {{m|trk-pro|*-si|*-i}}. {{etystub|trk-pro}}
+
+===Preposition===
+{{head|trk-pro|preposition}}
+
+# {{lb|trk-pro|Common Turkic}} [[like]]
+
+====Descendants====
+{{top2}}
+* Oghuz:
+** West Oghuz:
+***{{desctree|trk-oat|كِبٖی|tr=gibi, kibi}}
+** {{desc|tk|kimin|kibi}}
+* Karluk:
+** {{desc|xqa|كِبٖی|tr=kipi, kibi}}
+*** {{desc|uz|kabi}}
+*** {{desc|ug|كەبى}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|кеүек}}
+*** {{desc|tt|кеби|кебек}}
+** West Kipchak:
+*** {{desc|crh|kibi|киби}}
+*** {{desc|kum|йимик|tr=yimik}}
+*** {{desc|krc|кибик|tr=kibik}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|nog|кимик|tr=kimik}}
+*** Kyrgyz-Kipchak
+**** {{desc|alt|кеби|t=shape}}
+{{bottom}}

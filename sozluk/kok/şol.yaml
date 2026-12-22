@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şol
+anlam: şu, o
+koken: türkçe
+ana_turkce: '*oš ol'
+kavramlar:
+- su-isaret
+etimoloji: 'Dikkat çeken oş/uş (''işte'') + ol birleşmesinden: oşol > şol > şu (Clauson s. 254-255;
+  Nişanyan ''şu''). Clauson Eski Türkçede bu birleşmeyi göstermez, tanıklar 13. yüzyılda başlar.'
+kaynak: clauson; northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: eski-anadolu, yuzyil: 14-17, metin: Osmanlı metinleri (Tarama Sözlüğü), bicim: şol, kaynak: clauson, atif: Clauson s. 255 (TTS I 665; II 866), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: oşol, kaynak: clauson, atif: Clauson s. 255 (Vel. 107-108; San. 76r), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: şu, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''that'': o/şu; TDK Güncel Türkçe Sözlük, madde şu; Nişanyan Sözlük, madde şu; apertium-tur.tur.lexc: anlamı "this"; tatoeba tur_sentences: 3267 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: crh, bicim: şu, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 3 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: gag, bicim: şu, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: şol, kaynak: tatoeba, atif: 'tatoeba tuk_sentences: 55 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
+  - {dil: kum, bicim: şu, yazi: шу, kaynak: apertium, atif: 'apertium-kum.kum.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: sol, yazi: сол, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''that'': сол; apertium-kaz.kaz.lexc: sözlükte var; tatoeba kaz_sentences: 18 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex]}}
+  - {dil: kaa, bicim: sol, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: sol, yazi: сол, kaynak: apertium, atif: 'apertium-nog.nog.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: oşol, yazi: ошол, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "that"; tatoeba kir_sentences: 1 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: bak, bicim: şul, yazi: шул, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: şul, yazi: шул, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 444 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: uzb, bicim: şu, yazi: shu, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: anlamı "this"; tatoeba uzb_sentences: 3 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: uig, bicim: şu, yazi: شۇ, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: anlamı "that (distant / previously mentioned)"; tatoeba uig_sentences: 25 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

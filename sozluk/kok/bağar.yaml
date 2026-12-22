@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bağar
+anlam: istemek
+koken: belirsiz
+kavramlar:
+- iste
+etimoloji: Sahaca bağar- 'istemek'. Kökeni denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: bağar, yazi: баҕар, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''want'': баҕар; apertium-sah.sah.lexc: anlamı "to desire"; tatoeba sah_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

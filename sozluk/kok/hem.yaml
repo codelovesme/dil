@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hem
+anlam: de, hem
+koken: alıntı:fa
+kavramlar:
+- dahi
+etimoloji: Farsça ham 'de, birlikte'. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: tuk, bicim: hem, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "and"; tatoeba tuk_sentences: 100 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: uzb, bicim: ham, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: anlamı "and.. and"; tatoeba uzb_sentences: 25 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: bak, bicim: häm, yazi: һәм, kaynak: apertium; tatoeba, atif: 'apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 10 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+
+yok: {}
+tarihi_yok: {}

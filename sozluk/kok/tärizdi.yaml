@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tärizdi
+anlam: gibi
+koken: alıntı:ar
+kavramlar:
+- gibi
+etimoloji: Arapça/Farsça ṭarz 'biçim, tarz' + -lı. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: kaz, bicim: tärizdi, yazi: тәрізді, kaynak: apertium; tatoeba, atif: 'apertium-kaz.kaz.lexc: anlamı "like, как будто"; tatoeba kaz_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

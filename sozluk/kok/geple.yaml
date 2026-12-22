@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: geple
+anlam: konuşmak
+koken: alıntı:fa
+kavramlar:
+- soyle
+etimoloji: Farsça gap 'söz, laf' + -le- / -ir-. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: tuk, bicim: geple, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "speak"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uzb, bicim: gapir, kaynak: apertium; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
+  - {dil: uig, bicim: gäpir, yazi: گەپىر, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+
+yok: {}
+tarihi_yok: {}

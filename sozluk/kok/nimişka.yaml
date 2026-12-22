@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: nimişka
+anlam: niçin
+koken: belirsiz
+kavramlar:
+- nicin
+etimoloji: Uygurca nemişka 'niçin'. 'Ne iş için' (neme + iş + -ka) çözümlemesi bizim tahminimizdir,
+  denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: uig, bicim: nemişka, yazi: نېمىشقا, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 34 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+
+yok: {}
+tarihi_yok: {}

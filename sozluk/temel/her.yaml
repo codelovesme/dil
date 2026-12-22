@@ -1,0 +1,78 @@
+kavram: her
+ingilizce: every, each
+anlam: Bir bütünün teker teker hepsi.
+dogrulandi: false
+kokler:
+- kok: her
+  koken: alıntı:fa
+  kaynak: tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/her.yaml).
+  bicimler:
+    tur: her
+    gag: her
+    aze: här
+    tuk: her
+    crh: er
+    kum: gar
+    krc: xar
+    nog: ar
+    kaa: här
+    kaz: är
+    kir: ar
+    bak: här
+    tat: här
+    uzb: har
+    uig: här
+- kok: sayın
+  koken: türkçe
+  ana_turkce: '*sāyïn'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sayın.yaml).
+  tarihi:
+    otk: sayu
+  bicimler:
+    tuk:
+      bicim: sayın
+      tercih: 0.5
+    uzb:
+      bicim: sayin
+      tercih: 0.5
+    uig:
+      bicim: sayın
+      tercih: 0.5
+    bak:
+      bicim: hayın
+      tercih: 0.5
+    tat:
+      bicim: sayın
+      tercih: 0.5
+    kum:
+      bicim: sayın
+      tercih: 0.5
+    krc:
+      bicim: sayın
+      tercih: 0.5
+    kaa:
+      bicim: sayın
+      tercih: 0.5
+    kaz:
+      bicim: sayın
+      tercih: 0.5
+    kir:
+      bicim: sayın
+      tercih: 0.5
+    alt:
+      bicim: sayın
+      tercih: 0.5
+    kjh:
+      bicim: say
+      tercih: 0.5
+    sah: aayı
+- kok: kaşni
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaşni.yaml).
+  bicimler:
+    chv: kaşni
+yok: []
+tarihi_yok: []

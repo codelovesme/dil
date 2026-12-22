@@ -1,0 +1,56 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+A derivation from {{m|trk-pro|*tak-|t=to add}}. <ref>{{R:tr:Nişanyan|dahi}}</ref><ref>{{R:trk:Clauson|page=466}}</ref><ref>{{R:trk:Räsänen|page=457|taky}}</ref>
+
+===Conjunction===
+{{head|trk-pro|conjunction}}
+
+# [[and]], [[furthermore]], [[plus]]
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|cv|та}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desctree|trk-oat|دخی}}
+** {{desc|slr|dağı|de|da}}
+** {{desc|tk|dagy}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|тағы|дә}}
+*** {{desc|tt|дә}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm|tage}} {{q|Codex Cumanicus}}
+*** {{desc|crh|daa}}
+** {{desc|trk-kno}}
+*** {{desc|kaa|тағы}}
+*** {{desc|kk|тағы|да}}
+*** {{desc|nog|да}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|дагы}}
+*** {{desc|alt|таа}}
+* Karluk:
+** {{desc|xqa|}}
+*** {{desc|chg|تقی|ts=taqı|تاقی|ts2=taqı}}
+**** {{desc|ug|تېخى}}
+**** {{desc|uz|tagʻin}}
+* {{desc|trk-sib}}
+** {{desc|oui||tr=taqï}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|даҕаны |да}}
+** {{desc|trk-ssb}}
+*** Sayan:
+**** {{desc|tyv|даа}}
+**** {{desc|kim|та}}
+*** Yenisei:
+**** {{desc|kjh|даа}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:Räsänen|page=457|taky}}

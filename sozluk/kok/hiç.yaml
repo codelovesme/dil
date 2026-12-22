@@ -1,0 +1,28 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hiç
+anlam: hiç
+koken: alıntı:fa
+kavramlar:
+- hic
+etimoloji: Farsça hīç 'herhangi bir, hiç' (TDK; Nişanyan). Türkçede 1069'dan beri tanıklıdır (Kutadgu
+  Bilig; Nişanyan).
+kaynak: tdk-portal; nisanyan
+
+taniklar:
+  - {dil: tur, bicim: hiç, kaynak: tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde hiç; Nişanyan Sözlük, madde hiç; apertium-tur.tur.lexc: anlamı "none"; tatoeba tur_sentences: 10895 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal, nisanyan, apertium]}}
+  - {dil: gag, bicim: hiç, kaynak: apertium, atif: 'apertium-gag.gag.lexc: anlamı "none"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: aze, bicim: heç, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 281 kez; UD_Azerbaijani-TueCL: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: tuk, bicim: hiç, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: sözlükte var; tatoeba tuk_sentences: 224 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: crh, bicim: iç, kaynak: tatoeba, atif: 'tatoeba crh_sentences: 9 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
+  - {dil: kum, bicim: geç, yazi: гьеч, kaynak: apertium; tatoeba, atif: 'apertium-kum.kum.lexc: anlamı "никак"; tatoeba kum_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: nog, bicim: eş, yazi: эш, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "нисколько, совсем"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaa, bicim: heş, yazi: hesh, kaynak: apertium; tatoeba, atif: 'apertium-kaa.kaa.lexc: sözlükte var; tatoeba kaa_sentences: 2 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: kaz, bicim: eş, yazi: еш, kaynak: apertium; tatoeba, atif: 'apertium-kaz.kaz.lexc: anlamı "none"; tatoeba kaz_sentences: 3 kez', not: 'Yazımda ешбір, ештеңе gibi birleşiklerde geçer.', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: kir, bicim: eç, yazi: эч, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kir.kir.lexc: sözlükte var; tatoeba kir_sentences: 10 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: tat, bicim: hiç, yazi: һич, kaynak: apertium; tatoeba, atif: 'apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 114 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: bak, bicim: his, yazi: һис, kaynak: apertium; tatoeba, atif: 'apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 2 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: uzb, bicim: heç, yazi: hech, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 23 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: uig, bicim: heç, yazi: ھېچ, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: anlamı "any"; tatoeba uig_sentences: 16 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

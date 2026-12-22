@@ -2,15 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yap.yaml`](yap.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "yapmak"
+- **Anlam:** yapmak; (asıl) kapamak, örtmek
+- **Ana Türkçe:** *yap-
 - **Köken:** türkçe
-- **Kavramlar:** [et](../temel/et.yaml), [ort](../temel/ort.yaml)
-- **Etimoloji:** yap- 'yapmak, örtmek'; Kırım Tatarcasında ve Türkiye Türkçesinde 'yapmak'.
+- **Kavramlar:** [et](../temel/et.yaml), [ort](../temel/ort.yaml), [yap](../temel/yap.yaml)
+- **Etimoloji:** yap- 'yapmak, örtmek'; Kırım Tatarcasında ve Türkiye Türkçesinde 'yapmak'. Asıl anlamı 'kapamak, örtmek, inşa etmek'; 'yapmak, etmek' anlamına genişlemesi 13. yüzyıldan sonradır ve Oğuzcaya özgüdür (Nişanyan). Öbür dillerde hâlâ 'örtmek'tir.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 25 (kaynaklı %100) · kaynak 6 · yabancı kayıt 1 · denetim ✓11 ◑1 ◐13**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 28 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓13 ◑2 ◐13**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -44,7 +45,10 @@ Notlar:
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Oğuz kolu | Türkiye Türkçesi |  | **yap** |  | yapmak | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [tdk-portal](../../kaynaklar/KAYNAKLAR.md#tdk-portal), [nisanyan](../../kaynaklar/KAYNAKLAR.md#nisanyan), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
+| Oğuz kolu | Gagavuzca |  | **yap** |  | yapmak | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
 | Oğuz kolu | Türkmence |  | **yap** |  | örtmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkmence |  | **yap** | ýap | yapmak | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Kıpçak kolu | Tatarca |  | **yap** |  | örtmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Kıpçak kolu | Başkurtça |  | **yap** |  | örtmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **yap** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
@@ -66,41 +70,21 @@ Notlar:
 | Sibirya kolu | Şorca |  | **çap** |  | örtmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Çulımca |  | **çap** |  | örtmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **yap** |  | örtmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | cap- de. |
-| | Baraba ağzı | | — | | | | | kök yok: yerine et (et) |
-| | Güney Altayca | | — | | | | | kök yok: yerine et (et) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine et (et) |
-| | Gagavuzca | | — | | | | | kök yok: yerine et (et) |
-| | Karaçay-Malkarca | | — | | | | | kök yok: yerine et (et) |
-| | Hakasça | | — | | | | | kök yok: yerine it (et) |
-| | Kumukça | | — | | | | | kök yok: yerine et (et) |
-| | Çulımca | | — | | | | | kök yok: yerine ät (et) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine et (et) |
-| | Şorca | | — | | | | | kök yok: yerine et (et) |
-| | Türkiye Türkçesi | | — | | | | | kök yok: yerine et (et) |
 | | Uygurca | | — | | | | | kök yok: yerine ät (et) |
-| | Tuvaca | | — | | | | | kök yok: yerine kıl (kıl) |
-| | Özbekçe | | — | | | | | kök yok: yerine kil (kıl) |
-| | Kuzey Altayca | | — | | | | | kök yok: yerine taza (yasa) |
-| | Karakalpakça | | — | | | | | kök yok: yerine jasa (yasa) |
-| | Karayca | | — | | | | | kök yok: yerine yasa (yasa) |
-| | Kazakça | | — | | | | | kök yok: yerine jasa (yasa) |
-| | Kırgızca | | — | | | | | kök yok: yerine jasa (yasa) |
-| | Nogayca | | — | | | | | kök yok: yerine yasa (yasa) |
 | | Salarca | | — | | | | | kök yok: yerine yasa (yasa) |
-| | Tatarca | | — | | | | | kök yok: yerine yasa (yasa) |
-| | Tofaca | | — | | | | | kök yok: yerine çaasa (yasa) |
-| | Türkmence | | — | | | | | kök yok: yerine yasa (yasa) |
-| | Başkurtça | | — | | | | | kök yok: yerine eşlä (işle) |
-| | Dolganca | | — | | | | | kök yok: yerine oñor (oñor) |
-| | Sahaca (Yakutça) | | — | | | | | kök yok: yerine oñor (oñor) |
 | | Çuvaşça | | — | | | | | kök yok: yerine tu (tu) |
 | | Halaçça | | — | | | | | kök yok: yerine şa (şa) |
 
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 24 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 10 tanık
-- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 4 tanık
-- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 13 tanık
+- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 4 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 1 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık
+- [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
+- [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık

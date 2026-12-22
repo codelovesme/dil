@@ -2,15 +2,15 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`işle.yaml`](işle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "işlemek, yapmak"
+- **Anlam:** işlemek, yapmak
 - **Köken:** türkçe
-- **Kavramlar:** [et](../temel/et.yaml)
+- **Kavramlar:** [et](../temel/et.yaml), [yap](../temel/yap.yaml)
 - **Etimoloji:** iş 'iş' adından işle-; Başkurtçada 'yapmak'.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 0/7 · tanık 1 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓1**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 0/7 · tanık 4 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓3 ◐1**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -30,14 +30,16 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Kıpçak kolu | Başkurtça |  | **eşlä** | эшлә- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Kıpçak kolu | Tatarca |  | **eşlä** | эшлә |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
+| Kıpçak kolu | Başkurtça |  | **eşlä** | эшлә- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex) | ✓ doğrulandı |  |
+| Kıpçak kolu | Kumukça |  | **işle** | ишле |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kazakça |  | **iste** | істе |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine et (et) |
 | | Güney Altayca | | — | | | | | kök yok: yerine et (et) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine et (et) |
 | | Gagavuzca | | — | | | | | kök yok: yerine et (et) |
 | | Karaçay-Malkarca | | — | | | | | kök yok: yerine et (et) |
 | | Hakasça | | — | | | | | kök yok: yerine it (et) |
-| | Kumukça | | — | | | | | kök yok: yerine et (et) |
 | | Çulımca | | — | | | | | kök yok: yerine ät (et) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine et (et) |
 | | Şorca | | — | | | | | kök yok: yerine et (et) |
@@ -48,11 +50,9 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Kuzey Altayca | | — | | | | | kök yok: yerine taza (yasa) |
 | | Karakalpakça | | — | | | | | kök yok: yerine jasa (yasa) |
 | | Karayca | | — | | | | | kök yok: yerine yasa (yasa) |
-| | Kazakça | | — | | | | | kök yok: yerine jasa (yasa) |
 | | Kırgızca | | — | | | | | kök yok: yerine jasa (yasa) |
 | | Nogayca | | — | | | | | kök yok: yerine yasa (yasa) |
 | | Salarca | | — | | | | | kök yok: yerine yasa (yasa) |
-| | Tatarca | | — | | | | | kök yok: yerine yasa (yasa) |
 | | Tofaca | | — | | | | | kök yok: yerine çaasa (yasa) |
 | | Türkmence | | — | | | | | kök yok: yerine yasa (yasa) |
 | | Dolganca | | — | | | | | kök yok: yerine oñor (oñor) |
@@ -63,6 +63,8 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 ## Kaynakça
 
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık
+- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
-- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

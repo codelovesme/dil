@@ -1,0 +1,135 @@
+{{reconstructed}}
+{{see also|Reconstruction:Proto-Turkic/em|Reconstruction:Proto-Turkic/am-}}
+==Proto-Turkic==
+
+===Adverb===
+{{head|trk-pro|adverb}}
+
+# [[now]]
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ӗнтӗ}}
+* {{desc|trk-cmn-pro|*em-}}:
+{{top3}}
+* Arghu:
+** {{desc|klj}}
+* {{desctree|trk-eog|امدى|tr=imdi}}
+* Karluk:
+** {{desc|xqa|امدی|tr=ämdi}}
+*** {{desc|chg|ایمدی|tr=emdi}}
+**** {{desc|ili|ämdi|endi}}
+**** {{desc|ug|ئەمدى}}
+**** {{desc|uz|endi}}
+* {{desc|qwm|tr=emdi}}
+** North Kipchak
+*** {{desc|ba|инде}}
+*** {{desc|tt|инде}}
+** {{desc|trk-kcu}}
+*** {{desc|crh|endi}}
+*** {{desc|uum|имди|эмди|энди|эндэ|tr1=imdi|tr2=emdi|tr3=endi|tr4=ende}}
+*** {{desc|kdr|энди|tr=endi}}
+**** {{desc|krc|энди}}
+*** {{desc|kum|энди|tr=endi}}
+** {{desc|trk-kno}}
+*** {{desc|kaa|енди|tr=endi}}
+*** {{desc|kk|енді}}
+*** {{desc|nog|энди}}
+*** {{desc|sty|инди|tr=indi}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|эми, эмди}}
+*** {{desc|alt|эмди}}
+**** Tuba-Kizhi: {{desc|sty|эмди|эмти|tr=emdi|tr2=emti|nolang=1}}
+* {{desc|trk-sib}}
+** {{desc|otk}}
+*** {{desc|otk-ork|𐰢𐱃𐰃|tr=amtı}}
+*** {{desctree|oui|𐽰𐽹𐾀𐽶<ts:amtï>}}
+** {{desc|trk-nsb}}
+*** {{desc|dlg|аны|tr=anı}}
+*** {{desc|sah|аны}}
+** {{desc|trk-ssb}}
+*** Sayan Turkic:
+**** {{desc|trk-dkh|ам|tr=am}}
+**** {{desc|kim|ам|амды|tr=am|tr2=amdı}}
+**** {{desc|tyv|ам}}
+*** Yeniseian Turkic:
+**** {{desc|clw|эмде|tr=emde}}
+**** {{desc|kjh|ам}}
+**** {{desc|cjs|амды|tr=amdı}}
+**** {{desc|atv}}
+***** Kumandy-Kizhi: {{desc|atv|эм|эмде|nolang=1}}
+***** Kuu-Kizhi: {{desc|atv|эм|эмди|эме|эми|nolang=1}}
+{{bottom}}
+* {{desc|trk-cmn-pro|*oš emdi|der=1}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desctree|trk-oat|شمدی|tr=şimdi}}
+** {{desc|tk|şindi|şindiz}}
+* {{desc|trk-kip}}
+** {{desc|trk-kcu}}
+*** {{desc|crh|şimdi}}
+*** {{desc|krc|шинди}}
+*** {{desc|kdr|шинди|шынды|tr=şindi|tr2=şındı}}
+**** {{desc|jct|шёндю|tr=şöndü}}
+*** {{desc|uum|шинди|шиндик|tr1=şindi|tr2=şindik}}
+{{bottom}}
+
+===Verb===
+{{head|trk-pro|verb|head1=*em-ig|head2=*em-ček}}
+
+# {{lb|trk-pro|transitive}} to [[suck]] (breast of women or animals)
+#: {{syn|trk-pro|*sim-}}
+
+===Derived terms===
+* {{l|trk-pro|*emiŕ-|t=to suckle}}
+
+===Descendants===
+* Oghur:
+** {{desc|cv|ӗм}}
+{{top3}}
+* Arghu:
+** {{desc|klj|əmmək}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|əmmək}}
+*** {{desc|ota|اممك|tr=emmek}}
+**** {{desc|tr|emmek}}
+**** {{desc|gag|emmää}}
+** {{desc|slr|emgüsi}}
+** {{desc|tk|emmek}}
+* Karluk:
+** {{desc|xqa|اماك|tr=emmēk}}
+*** {{desc|chg|tr=émmek}}
+**** {{desc|ug|ئەممەك}}
+**** {{desc|uz|emmoq}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|crh|emmek}}
+*** {{desc|krc|эмерге}}
+** North Kipchak:
+*** {{desc|ba|имеү}}
+*** {{desc|tt|имәргә}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|ему}}
+**** {{desc|nog|tr=em-}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|эмүү}}
+**** {{desc|alt|эмер}}
+* Siberian
+** North Siberian:
+*** {{desc|sah|эм}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|эмер}}
+*** Yenisei:
+**** {{desc|kjh|эмерге}}
+**** {{desc|ybe|tr=yim-}}
+*** {{desc|atv|эмерге}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{cite-web|title=now|titleurl=https://turkic.elegantlexicon.com/turkforms.php?form=now|author=Straughn, Christopher A.|work=Turkic database at Elegant Lexicon|year=2023}}
+
+{{top|trk-pro|Babies}}

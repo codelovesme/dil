@@ -1,0 +1,136 @@
+kavram: kardeş
+ingilizce: sibling, brother
+anlam: Aynı ana babadan doğan kişi.
+dogrulandi: false
+kokler:
+- kok: karındaş
+  koken: türkçe
+  ana_turkce: '*karïndaš'
+  kaynak: clauson; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karındaş.yaml).
+  tarihi:
+    otk: karındaş
+    xqa: karındaş
+    qwm: karındaş
+    chg: kardaş
+    eski-anadolu: karındaş
+  bicimler:
+    tur: kardeş
+    aze: kardaş
+    gag: kardaş
+    tuk:
+      bicim: garındaş
+      tercih: 0.5
+    crh: kardaş
+    kum: kardaş
+    krc: karındaş
+    nog:
+      bicim: kardaş
+      tercih: 0.5
+    kaa:
+      bicim: karındas
+      tercih: 0.25
+    kaz:
+      bicim: karındas
+      tercih: 0.25
+    kir:
+      bicim: karındaş
+      tercih: 0.25
+    bak:
+      bicim: kärzäş
+      tercih: 0.5
+    tat: kardäş
+    uzb:
+      bicim: karindoş
+      tercih: 0.5
+    uig: kerindaş
+    alt: karındaş
+    kjh: xarındas
+- kok: tuğan
+  koken: türkçe
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tuğan.yaml).
+  bicimler:
+    tuk: dogan
+    kir: tuugan
+    bak: tuğan
+    tat:
+      bicim: tugan
+      tercih: 0.5
+    kaa: tuwıskan
+    chv:
+      bicim: tăvan
+      odunc: tat
+- kok: ini
+  koken: türkçe
+  ana_turkce: '*ini'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ini.yaml).
+  tarihi:
+    otk: ini
+    xqa: ini
+    chg: ini
+    eski-anadolu: ini
+  bicimler:
+    klj: ini
+    slr: ini
+    tuk:
+      bicim: ini
+      tercih: 0.25
+    tat:
+      bicim: ene
+      tercih: 0.25
+    bak:
+      bicim: ene
+      tercih: 0.25
+    kum:
+      bicim: ini
+      tercih: 0.5
+    kaz:
+      bicim: ini
+      tercih: 0.5
+    kir:
+      bicim: ini
+      tercih: 0.5
+    alt:
+      bicim: ini
+      tercih: 0.5
+    uzb:
+      bicim: ini
+      tercih: 0.25
+    uig:
+      bicim: ini
+      tercih: 0.5
+    sah:
+      bicim: ini
+      tercih: 0.5
+- kok: bağır
+  koken: türkçe
+  ana_turkce: '*bagïr'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bağır.yaml).
+  bicimler:
+    kaz: bawır
+- kok: uka
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uka.yaml).
+  bicimler:
+    uzb: uka
+    uig:
+      bicim: uka
+      tercih: 0.5
+- kok: tuñma
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tuñma.yaml).
+  bicimler:
+    tyv: duñma
+- kok: ubay
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ubay.yaml).
+  bicimler:
+    sah: ubay
+yok: []
+tarihi_yok: []

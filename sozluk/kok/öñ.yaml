@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: öñ
+anlam: ön; önce
+koken: türkçe
+ana_turkce: '*öŋ'
+kavramlar:
+- once
+etimoloji: öŋ 'ön' kelimesinden. Türkiye Türkçesi önce = ön + -ce (Nişanyan). Eski Türkçe öŋre önceleri
+  'doğuda', sonra 'ileride, önce' demektir (Clauson s. 189).
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: öñre, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 189 (Chuas. 162-163; TT VIII A.1); Wilkens 2021, madde öŋrä', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: tur, bicim: önce, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''before'': önce/önceden; TDK Güncel Türkçe Sözlük, madde önce; Nişanyan Sözlük, madde önce; apertium-tur.tur.lexc: anlamı "previously"; tatoeba tur_sentences: 7438 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: aze, bicim: öncä, yazi: öncə, kaynak: apertium; tatoeba, atif: 'apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 18 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: tuk, bicim: öñ, yazi: öň, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-tuk.tuk.lexc: anlamı "ago"; tatoeba tuk_sentences: 52 kez; Wiktionary Reconstruction:Proto-Turkic/öŋ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

@@ -4,7 +4,7 @@
 
 - **Anlam:** Tuvacada "söylemek"
 - **Köken:** türkçe
-- **Kavramlar:** [de](../temel/de.yaml)
+- **Kavramlar:** [de](../temel/de.yaml), [soyle](../temel/soyle.yaml)
 - **Etimoloji:** Tuvaca çugaala-; çugaa 'söz, konuşma' adından.
 - **En eski tanık:** günümüz
 

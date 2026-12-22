@@ -1,0 +1,37 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Likely a derivation from {{m|trk-pro|*nǟ-}}.<ref> {{R:trk:Clauson|page=778|ne:ŋ}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[thing]]
+
+===Determiner===
+{{head|trk-pro|determiner}}
+
+# [[any]], at [[all]]
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|cv|ним|unc=1}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|slr|nañ}}
+** {{desc|tk|neneň|der=1}}
+* Karluk:
+** {{desc|xqa|نانْكْ|tr=nʾnk|ts=nēŋ|𐽺𐾂𐽰𐽺𐾂𐽷|tr2=ṅʾṅk|ts2=nēŋ}}
+*** {{desc|zkh|tr=neŋ}}
+* {{desc|trk-sib}}
+** {{desc|otk|𐰤𐰭}}
+** {{desc|oui||ts=neŋ}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:Räsänen|page=352|näŋ}}

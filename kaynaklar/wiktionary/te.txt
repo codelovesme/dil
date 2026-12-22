@@ -1,0 +1,57 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Some of the descendants point to a derivation {{suf|trk-pro|*te|*-ki}}. The reasoning for rounding in some forms is uncertain.
+
+===Pronoun===
+{{head|trk-pro|pronoun|cat2=demonstrative pronouns}}
+
+# [[that]]
+#: {{syn|trk-pro|*ol|t=he, she, it; that}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Oghuz}} [[piece]]
+
+====Declension====
+{{trk-pro-decl-pron|*te|*teni|*teniŋ|*teŋä|*tentä|*tentän|*teŋärü|*ten|*tenčä|*tenläyü|*tenligü}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|те}}
+* Common Turkic: 
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|tikə|t=piece}}
+*** {{desc|gag|te|t=Here!|tekä|t2=a piece of the plow}}
+*** {{desc|ota|تكه تكه|ديكه ديكه|tr=tike tike|tr2=dike dike}}
+**** {{desc|tr|te|q=dialectal|t=Here!|tike|q2=dialectal|t2=piece}}
+** {{desc|slr|tiga|t=piece}}
+** {{desc|tk|tike|t=piece}}
+* Kipchak:
+*** Cuman: {{l|qwm|تیگی}}
+*** North Kipchak:
+**** {{desc|ba|теге}}
+*** South Kipchak:
+**** {{desc|kk|тігі}} {{q|dialectal}}
+**** East Kipchak:
+***** {{desc|ky|тиги|тигил}}
+***** {{desc|alt|тиги|ту}}
+* Siberian:
+** North Siberian:
+*** {{desc|dlg|ити|tr=iti}}
+*** {{desc|sah|ити}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|тээ|tr=tee}}
+**** {{desc|tyv|дөө}}
+*** Yeniseian Turkic:
+**** {{desc|kjh|теге|t=so, thus}}
+{{bottom}}
+
+===References===
+* {{R:trk:Rasanen|page=479}}

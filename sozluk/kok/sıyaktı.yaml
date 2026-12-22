@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sıyaktı
+anlam: gibi
+koken: alıntı:ar
+kavramlar:
+- gibi
+etimoloji: Arapça siyāḳ 'gidiş, biçim' + -lı. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: kir, bicim: sıyaktuu, yazi: сыяктуу, kaynak: apertium; tatoeba, atif: 'apertium-kir.kir.lexc: sözlükte var; tatoeba kir_sentences: 2 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: kaz, bicim: sıyaktı, yazi: сияқты, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+
+yok: {}
+tarihi_yok: {}

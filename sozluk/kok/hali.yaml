@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hali
+anlam: şimdi
+koken: alıntı:ar
+kavramlar:
+- simdi
+etimoloji: Arapça ḥāl 'durum, şimdiki zaman'. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: kum, bicim: gali, yazi: гьали, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "теперь"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: chv, bicim: xal, yazi: халь, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''now'': халь/халӗ; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 11 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

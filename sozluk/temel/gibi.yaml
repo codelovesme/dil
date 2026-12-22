@@ -1,0 +1,92 @@
+kavram: gibi
+ingilizce: like, as
+anlam: Benzetme edatı.
+dogrulandi: false
+kokler:
+- kok: kibi
+  koken: türkçe
+  ana_turkce: '*kǟpi'
+  kaynak: wiktionary-ana-turkce; clauson; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kibi.yaml).
+  tarihi:
+    xqa: kibi
+    chg: kibi
+    eski-anadolu: kibi
+  bicimler:
+    tur: gibi
+    aze: kimi
+    gag: gibi
+    crh: kibi
+    tuk:
+      bicim: kimin
+      tercih: 0.5
+    uzb: kabi
+    uig:
+      bicim: käbi
+      tercih: 0.5
+    bak: keüek
+    tat: kebek
+    kum: yimik
+    krc: kibik
+    nog: kimik
+    alt:
+      bicim: kebi
+      tercih: 0.5
+- kok: teg
+  koken: türkçe
+  ana_turkce: '*teg'
+  kaynak: clauson; wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/teg.yaml).
+  tarihi:
+    otk: teg
+    xqa: teg
+    qwm: dek
+    chg: teg
+  bicimler:
+    tyv: deg
+    uig:
+      bicim: däk
+      tercih: 0.5
+- kok: okşaş
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/okşaş.yaml).
+  bicimler:
+    uig: oxşaş
+    alt: oşkoş
+    kjh: osxas
+- kok: sıyaktı
+  koken: alıntı:ar
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sıyaktı.yaml).
+  bicimler:
+    kir: sıyaktuu
+    kaz: sıyaktı
+- kok: tärizdi
+  koken: alıntı:ar
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tärizdi.yaml).
+  bicimler:
+    kaz:
+      bicim: tärizdi
+      tercih: 0.5
+- kok: yalı
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yalı.yaml).
+  bicimler:
+    tuk: yalı
+- kok: kurduk
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kurduk.yaml).
+  bicimler:
+    sah: kurduk
+- kok: pek-gibi
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pek-gibi.yaml).
+  bicimler:
+    chv: pek
+yok: []
+tarihi_yok: []

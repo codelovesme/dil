@@ -1,0 +1,75 @@
+kavram: niçin
+ingilizce: why
+anlam: Neden sormak için.
+dogrulandi: false
+kokler:
+- kok: neçün
+  koken: türkçe
+  kaynak: clauson; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/neçün.yaml).
+  tarihi:
+    otk: ne üçün
+    chg: ne üçün
+  bicimler:
+    tur: niçin
+    gag: neçin
+    crh: niçün
+- kok: nege
+  koken: türkçe
+  kaynak: clauson; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nege.yaml).
+  tarihi:
+    otk: neke
+    qwm: nege
+  bicimler:
+    aze: niyä
+    kum: nege
+    nog: nege
+    kaa: nege
+    kaz: nege
+    kir: nege
+    alt: nege
+    bak: nigä
+    tat: nigä
+    uzb: nega
+- kok: nelük
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nelük.yaml).
+  tarihi:
+    otk: nelük
+    xqa: nelük
+  bicimler:
+    tat: nik
+- kok: nek
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nek.yaml).
+  bicimler:
+    krc: nek
+- kok: çop
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çop.yaml).
+  bicimler:
+    tyv: çop
+- kok: nimişka
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nimişka.yaml).
+  bicimler:
+    uig: nemişka
+- kok: toğo
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/toğo.yaml).
+  bicimler:
+    sah: toğo
+- kok: mĕnşĕn
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mĕnşĕn.yaml).
+  bicimler:
+    chv: mĕnşĕn
+yok: []
+tarihi_yok: []

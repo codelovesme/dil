@@ -1,0 +1,39 @@
+kavram: bugün
+ingilizce: today
+anlam: İçinde bulunulan gün.
+dogrulandi: false
+kokler:
+- kok: bugün
+  koken: türkçe
+  kaynak: wilkens-eski-uygurca; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bugün.yaml).
+  tarihi:
+    otk: bökün
+  bicimler:
+    tur: bugün
+    aze: bugün
+    gag: bugün
+    tuk: bugün
+    crh: bugün
+    kum: bugün
+    krc: bügün
+    nog: bügün
+    kaa: bügin
+    kaz: bügin
+    kir: bügün
+    bak: bögön
+    tat: bügen
+    uzb: bugun
+    uig: bügün
+    alt: bügün
+    tyv: bögün
+    kjh: pügün
+    sah: bügün
+- kok: payan
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/payan.yaml).
+  bicimler:
+    chv: payan
+yok: []
+tarihi_yok: []

@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kurduk
+anlam: gibi
+koken: belirsiz
+kavramlar:
+- gibi
+etimoloji: Sahaca kurduk 'gibi'. Kökeni denetlenmedi.
+kaynak: ''
+
+taniklar:
+  - {dil: sah, bicim: kurduk, yazi: курдук, kaynak: apertium; tatoeba, atif: 'apertium-sah.sah.lexc: anlamı "как"; tatoeba sah_sentences: 23 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,85 @@
+kavram: yap-
+ingilizce: make
+anlam: Ortaya bir şey koymak, üretmek (genel et- için et kavramına bakın).
+dogrulandi: false
+kokler:
+- kok: yap
+  koken: türkçe
+  ana_turkce: '*yap-'
+  kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yap.yaml).
+  bicimler:
+    tur: yap
+    gag: yap
+    tuk:
+      bicim: yap
+      tercih: 0.25
+- kok: yasa
+  koken: türkçe
+  ana_turkce: '*yasa-'
+  kaynak: savelyev-turkic; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yasa.yaml).
+  bicimler:
+    kaz: jasa
+    kir: jasa
+    kaa: jasa
+    nog: yasa
+    bak: yaha
+    tat: yasa
+    uzb: yasa
+    uig: yasa
+- kok: kıl
+  koken: türkçe
+  ana_turkce: '*kïl-'
+  kaynak: savelyev-turkic; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kıl.yaml).
+  bicimler:
+    uzb: kil
+    uig: kil
+    kir:
+      bicim: kıl
+      tercih: 0.5
+    tyv: kıl
+- kok: işle
+  koken: türkçe
+  kaynak: savelyev-turkic; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/işle.yaml).
+  bicimler:
+    bak: eşlä
+    tat: eşlä
+    kaz:
+      bicim: iste
+      tercih: 0.5
+    kum:
+      bicim: işle
+      tercih: 0.5
+- kok: oñor
+  koken: türkçe
+  kaynak: savelyev-turkic; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oñor.yaml).
+  bicimler:
+    sah: oñor
+- kok: tu
+  koken: türkçe
+  kaynak: savelyev-turkic; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tu.yaml).
+  bicimler:
+    chv: tu
+- kok: et
+  koken: türkçe
+  ana_turkce: '*ẹt-'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/et.yaml).
+  bicimler:
+    aze: et
+    krc: et
+    alt: et
+    kum:
+      bicim: et
+      tercih: 0.5
+    kaz:
+      bicim: et
+      tercih: 0.5
+    crh: et
+yok: []
+tarihi_yok: []

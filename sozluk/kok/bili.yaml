@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bili
+anlam: Sahacada "o, bilinen"
+koken: belirsiz
+kavramlar:
+- su-isaret
+etimoloji: Sahaca bili 'o, sözü edilen'. bil- fiiliyle ilişkisi denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: bili, yazi: били, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''that'': били; apertium-sah.sah.lexc: anlamı "тот, тот самый"; tatoeba sah_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

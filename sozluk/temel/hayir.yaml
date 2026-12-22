@@ -1,0 +1,54 @@
+kavram: hayır
+ingilizce: no (answer)
+anlam: Olumsuz cevap.
+dogrulandi: false
+kokler:
+- kok: yok
+  koken: türkçe
+  ana_turkce: '*yōk'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yok.yaml).
+  bicimler:
+    tur:
+      bicim: yok
+      tercih: 0.5
+    aze:
+      bicim: yox
+      tercih: 0.5
+    gag: yok
+    tuk: yook
+    crh: yok
+    kum: yok
+    nog: yok
+    kaz: jok
+    kir: jok
+    bak: yuk
+    tat: yuk
+    uzb: yök
+    alt: yok
+    tyv: çok
+    kjh: çox
+    sah: suox
+    chv: şuk
+- kok: hayır
+  koken: alıntı:ar
+  kaynak: tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hayır.yaml).
+  bicimler:
+    tur: hayır
+    aze: xeyr
+- kok: yak-hayır
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yak-hayır.yaml).
+  bicimler:
+    uig: yak
+    kaa: yak
+- kok: uğay
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uğay.yaml).
+  bicimler:
+    krc: oğay
+yok: []
+tarihi_yok: []

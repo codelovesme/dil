@@ -1,0 +1,48 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[front]]
+# [[exterior]]
+# [[face]]
+# [[color]]
+#: {{syn|trk-pro|*tǖs|*bodug}}
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Descendants====
+* {{desc|xgn-pro|[[*öŋ-ge|*öŋ]]|bor=1}}
+** {{desc|xgn-pro|*öŋ-ge}}
+*** {{desc|sce|ungie}}
+*** {{desc|mn|өнгө}}
+* {{desc|trk-ogr|'''*öŋĕ'''}}<ref>{{R:trk:WOT|page=1327-1328|vol=2}}</ref>
+** {{desc|ohu|ſcine|der=1|bor=1|unc=1}}
+*** {{desc|hu|szín|unc=1}}
+** {{desc|cv|ум}}
+* {{desc|trk-cmn-pro|*öŋ}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|az|ön}}
+** {{desc|ota|اوك|tr=öñ}}
+*** {{desc|tr|ön}}
+** {{desc|tk|öň}}
+* {{desc|trk-kip}}
+** {{desc|kk|өң}}
+** {{desc|ky|өң}}
+** {{desc|alt|ӧҥ}}
+* {{desc|trk-sib}}
+** {{desc|oui|𐽰𐽳𐽶𐽺𐽷|ts=öŋ}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|өҥ}}
+** {{desc|trk-ssb}}
+*** {{desc|kjh|ӧң}}
+*** {{desc|atv|ӧнъ}}
+*** {{desc|cjs|ӧң}}
+*** {{desc|tyv|өң}}
+{{bottom}}
+
+===References===
+{{reflist}}

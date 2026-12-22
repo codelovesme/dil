@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kala-iste
+anlam: istemek
+koken: belirsiz
+kavramlar:
+- iste
+etimoloji: Kazakça qala-, Kırgızca kaala-, Karakalpakça qa'le- 'istemek'. Kökeni denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: kaz, bicim: kala, yazi: қала, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''want'': қалау; apertium-kaz.kaz.lexc: anlamı "desire"; tatoeba kaz_sentences: 17 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: kir, bicim: kaala, yazi: каала, kaynak: apertium; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "want"; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium]}}
+  - {dil: kaa, bicim: käle, yazi: qále, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

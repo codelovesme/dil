@@ -1,13 +1,14 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: bil
-anlam: '"bilmek"'
+anlam: bilmek
 koken: türkçe
 ana_turkce: '*bil-'
 kavramlar:
 - bil
-etimoloji: Ana Türkçe *bil-. Kıpçak-Bulgar'da i > e (bel-), Güney Sibirya'da p- (pil-), Çuvaşça
-  pĕl-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+- duy
+etimoloji: Ana Türkçe *bil-. Kıpçak-Bulgar'da i > e (bel-), Güney Sibirya'da p- (pil-), Çuvaşça pĕl-.
+  Sahacada ve edilgen/dönüşlü biçimiyle Tuvacada 'hissetmek' anlamı da var.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
 
 taniklar:
   - dil: qwm
@@ -65,6 +66,8 @@ taniklar:
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: bil, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA_2: bil', bicim: bil, dil: sah, kaynak: savelyev-turkic; apertium; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: dmitrijeva1981, bicim: pil, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: sah, bicim: bil, yazi: бил, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''feel'': бил; apertium-sah.sah.lexc: sözlükte var; UD_Yakut-YKTDT: baş biçim', anlam: hissetmek, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex]}}
+  - {dil: tyv, bicim: bilin, yazi: билин, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "чувствовать"', anlam: hissetmek, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
 
 yok:
   atv: yerine oñna (oñna)

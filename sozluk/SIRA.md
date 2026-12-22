@@ -10,9 +10,9 @@ aşamasında ele alınacak.
 ## 1. Zamirler ve soru sözleri
 
 - [x] [ben](temel/ben.yaml) · [x] [sen](temel/sen.yaml) · [x] [o](temel/o.yaml) · [x] [biz](temel/biz.yaml) · [x] [siz](temel/siz.yaml) · [x] [onlar](temel/onlar.yaml)
-- [x] [bu](temel/bu.yaml) · [ ] şu/o (işaret) · [x] [kendi](temel/kendi.yaml)
-- [x] [kim](temel/kim.yaml) · [x] [ne](temel/ne.yaml) · [x] [nere](temel/nere.yaml) · [x] [nasıl](temel/nasil.yaml) · [x] [kaç](temel/kac.yaml) · [ ] niçin
-- [x] [hep/bütün](temel/butun.yaml) · [ ] her · [ ] bazı · [ ] hiç
+- [x] [bu](temel/bu.yaml) · [x] [şu/o (işaret)](temel/su-isaret.yaml) · [x] [kendi](temel/kendi.yaml)
+- [x] [kim](temel/kim.yaml) · [x] [ne](temel/ne.yaml) · [x] [nere](temel/nere.yaml) · [x] [nasıl](temel/nasil.yaml) · [x] [kaç](temel/kac.yaml) · [x] [niçin](temel/nicin.yaml)
+- [x] [hep/bütün](temel/butun.yaml) · [x] [her](temel/her.yaml) · [x] [bazı](temel/bazi.yaml) · [x] [hiç](temel/hic.yaml)
 
 ## 2. Sayılar
 
@@ -21,25 +21,25 @@ aşamasında ele alınacak.
 
 ## 3. Varlık, olumsuzluk, bağlaçlar
 
-- [x] [var](temel/var.yaml) · [x] [yok](temel/yok.yaml) · [ ] değil · [ ] evet · [ ] hayır
-- [x] [ile](temel/ile.yaml) · [x] [için](temel/icin.yaml) · [ ] gibi · [ ] kadar · [x] [sonra](temel/sonra.yaml) · [ ] önce · [ ] da/de (dahi)
+- [x] [var](temel/var.yaml) · [x] [yok](temel/yok.yaml) · [x] [değil](temel/degil.yaml) · [x] [evet](temel/evet.yaml) · [x] [hayır](temel/hayir.yaml)
+- [x] [ile](temel/ile.yaml) · [x] [için](temel/icin.yaml) · [x] [gibi](temel/gibi.yaml) · [x] [kadar](temel/kadar.yaml) · [x] [sonra](temel/sonra.yaml) · [x] [önce](temel/once.yaml) · [x] [da/de (dahi)](temel/dahi.yaml)
 
 ## 4. Temel fiiller
 
 - [x] [ol- (bol-)](temel/bol.yaml) · [x] [et-/kıl-](temel/et.yaml) · [x] [de-/ayt-](temel/de.yaml) · [x] [gel-](temel/gel.yaml) · [x] [git-/bar-](temel/git.yaml)
-- [x] [ver-](temel/ver.yaml) · [x] [al-](temel/al.yaml) · [x] [gör-](temel/gor.yaml) · [x] [bil-](temel/bil.yaml) · [ ] iste-
+- [x] [ver-](temel/ver.yaml) · [x] [al-](temel/al.yaml) · [x] [gör-](temel/gor.yaml) · [x] [bil-](temel/bil.yaml) · [x] [iste-](temel/iste.yaml)
 - [x] [ye-](temel/ye.yaml) · [x] [iç-](temel/ic.yaml) · [x] [otur-](temel/otur.yaml) · [x] [dur-/tur-](temel/tur.yaml) · [x] [yat-](temel/yat.yaml) · [x] [uyu-](temel/uyu.yaml)
-- [x] [bak-](temel/bak.yaml) · [x] [çık-](temel/cik.yaml) · [x] [gir-](temel/gir.yaml) · [x] [tut-](temel/tut.yaml) · [x] [koy-/sal-](temel/koy.yaml) · [ ] yap-/kıl-
-- [x] [sev-](temel/sev.yaml) · [x] [öl-](temel/ol.yaml) · [x] [yaşa-](temel/yasa.yaml) · [ ] duy- · [ ] söyle-/sözle- · [x] [sor-](temel/sor.yaml)
+- [x] [bak-](temel/bak.yaml) · [x] [çık-](temel/cik.yaml) · [x] [gir-](temel/gir.yaml) · [x] [tut-](temel/tut.yaml) · [x] [koy-/sal-](temel/koy.yaml) · [x] [yap-/kıl-](temel/yap.yaml)
+- [x] [sev-](temel/sev.yaml) · [x] [öl-](temel/ol.yaml) · [x] [yaşa-](temel/yasa.yaml) · [x] [duy-](temel/duy.yaml) · [x] [söyle-/sözle-](temel/soyle.yaml) · [x] [sor-](temel/sor.yaml)
 - [x] [işit-](temel/isit.yaml) · [x] [yürü-](temel/yuru.yaml) · [x] [koş-](temel/kos.yaml) · [x] [düş-](temel/dus.yaml) · [x] [kal-](temel/kal.yaml) · [x] [bekle-](temel/bekle.yaml)
 
 ## 5. Zaman
 
-- [x] [gün](temel/gun.yaml) · [x] [gece](temel/gece.yaml) · [x] [ay](temel/ay.yaml) · [x] [yıl](temel/yil.yaml) · [ ] şimdi · [ ] bugün · [x] [dün](temel/dun.yaml) · [x] [yarın](temel/yarin.yaml) · [x] [sabah](temel/sabah.yaml) · [x] [akşam](temel/aksam.yaml)
+- [x] [gün](temel/gun.yaml) · [x] [gece](temel/gece.yaml) · [x] [ay](temel/ay.yaml) · [x] [yıl](temel/yil.yaml) · [x] [şimdi](temel/simdi.yaml) · [x] [bugün](temel/bugun.yaml) · [x] [dün](temel/dun.yaml) · [x] [yarın](temel/yarin.yaml) · [x] [sabah](temel/sabah.yaml) · [x] [akşam](temel/aksam.yaml)
 
 ## 6. İnsan ve aile
 
-- [x] [kişi](temel/kisi.yaml) · [x] [er (erkek)](temel/er.yaml) · [x] [kadın/kız](temel/kadin.yaml) · [x] [ata](temel/ata.yaml) · [x] [ana](temel/ana.yaml) · [x] [oğul](temel/ogul.yaml) · [x] [kız](temel/kiz.yaml) · [ ] kardeş · [x] [çocuk](temel/cocuk.yaml) · [x] [ad](temel/ad.yaml)
+- [x] [kişi](temel/kisi.yaml) · [x] [er (erkek)](temel/er.yaml) · [x] [kadın/kız](temel/kadin.yaml) · [x] [ata](temel/ata.yaml) · [x] [ana](temel/ana.yaml) · [x] [oğul](temel/ogul.yaml) · [x] [kız](temel/kiz.yaml) · [x] [kardeş](temel/kardes.yaml) · [x] [çocuk](temel/cocuk.yaml) · [x] [ad](temel/ad.yaml)
 
 ## 7. Beden
 

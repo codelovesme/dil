@@ -1,0 +1,56 @@
+kavram: bazı
+ingilizce: some, certain
+anlam: Bir bütünün belirsiz bir bölümü.
+dogrulandi: false
+kokler:
+- kok: bazı
+  koken: alıntı:ar
+  kaynak: tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bazı.yaml).
+  bicimler:
+    tur: bazı
+    gag: bazı
+    aze: bäzi
+    crh: bazı
+    tat:
+      bicim: bägze
+      tercih: 0.25
+    uzb: bazi
+    uig: bäzi
+- kok: kaybir
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaybir.yaml).
+  bicimler:
+    tuk: käbir
+    nog: keybir
+    kaz: keybir
+    kir: keebir
+    bak: kayber
+    tat: kayber
+- kok: kezik
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kezik.yaml).
+  bicimler:
+    alt: kezik
+- kok: çamdık
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çamdık.yaml).
+  bicimler:
+    tyv: çamdık
+- kok: sorox
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sorox.yaml).
+  bicimler:
+    sah: sorox
+- kok: xăş
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xăş.yaml).
+  bicimler:
+    chv: xăş
+yok: []
+tarihi_yok: []

@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xohla
+anlam: istemek
+koken: alıntı:fa
+kavramlar:
+- iste
+etimoloji: 'Özbekçe xohla-, Uygurca xahla-: Farsça ḫvāh- ''istemek'' + -la-. Köken bizim bilgimizdir,
+  denetlenmedi.'
+kaynak: ''
+
+taniklar:
+  - {dil: uzb, bicim: xohla, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: uig, bicim: xahla, yazi: خاھلا, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+
+yok: {}
+tarihi_yok: {}

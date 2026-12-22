@@ -1,13 +1,15 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: bağır
-anlam: '"karaciğer"'
+anlam: karaciğer; (Kazakça) kardeş
 koken: türkçe
 ana_turkce: '*bagïr'
 kavramlar:
 - ciger
-etimoloji: Ana Türkçe *bagïr 'karaciğer'. Neredeyse bütün dillerde (bawır, boor, paar, bıar;
-  Çuvaşça pĕvĕr). Türkiye Türkçesinde anlamı 'göğüs'e kaymış.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+- kardes
+etimoloji: Ana Türkçe *bagïr 'karaciğer'. Neredeyse bütün dillerde (bawır, boor, paar, bıar; Çuvaşça
+  pĕvĕr). Türkiye Türkçesinde anlamı 'göğüs'e kaymış. Kazakçada bawır 'ciğer' aynı zamanda yakın
+  akraba ve kardeş demektir.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
 
 taniklar:
   - dil: otk
@@ -61,6 +63,7 @@ taniklar:
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: bağır, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 33 (Clauson, bağır)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: bawur, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 30b 9 (Clauson, bağır)', not: Türkmencesi bağır diye., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 16-18, bicim: bağır, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 125 (Clauson, bağır)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaz, bicim: bawır, yazi: бауыр, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''brother'': бауырым; apertium-kaz.kaz.lexc: anlamı "younger brother,liver"; tatoeba kaz_sentences: 1 kez', anlam: kardeş, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
 
 yok:
   uzb: yerine jigar (ciğer, alıntı:fa)

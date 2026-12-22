@@ -1,0 +1,81 @@
+kavram: söyle-, konuş-
+ingilizce: speak, tell
+anlam: Sözle anlatmak, konuşmak (söz aktaran de- için de kavramına bakın).
+dogrulandi: false
+kokler:
+- kok: sözle
+  koken: türkçe
+  ana_turkce: '*sörᶻlä-'
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sözle.yaml).
+  tarihi:
+    otk: sözle
+    xqa: sözle
+    qwm: sözle
+    chg: sözle
+  bicimler:
+    tur: söyle
+    aze: söylä
+    gag: söle
+    tuk: sözle
+    crh: söyle
+    kum: söyle
+    krc: söleş
+    nog: söyle
+    kaa: söyle
+    kaz: söyle
+    kir: süylö
+    bak: höylä
+    tat: söylä
+    uzb: sözla
+    uig: sözlä
+    tyv:
+      bicim: sögle
+      tercih: 0.5
+- kok: kele
+  koken: türkçe
+  ana_turkce: '*kälä-'
+  kaynak: northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kele.yaml).
+  bicimler:
+    chv: kala
+    slr: kele
+    kjh:
+      bicim: kele
+      tercih: 0.25
+- kok: çugaala
+  koken: türkçe
+  kaynak: savelyev-turkic
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çugaala.yaml).
+  bicimler:
+    tyv: çugaala
+- kok: çooxta
+  koken: türkçe
+  kaynak: savelyev-turkic
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çooxta.yaml).
+  bicimler:
+    kjh: çooxta
+- kok: sañar
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sañar.yaml).
+  bicimler:
+    sah: sañar
+- kok: geple
+  koken: alıntı:fa
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/geple.yaml).
+  bicimler:
+    tuk: geple
+    uzb: gapir
+    uig: gäpir
+- kok: konuş
+  koken: türkçe
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/konuş.yaml).
+  bicimler:
+    tur:
+      bicim: konuş
+      tercih: 0.5
+yok: []
+tarihi_yok: []
