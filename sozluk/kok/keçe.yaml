@@ -1,14 +1,22 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: keçe
-anlam: '"akşam, gece; dün"'
+anlam: akşam, gece; dün
 koken: türkçe
 ana_turkce: '*kēčä'
-kavramlar: [gece, dun]
-etimoloji: Ana Türkçe *kēčä 'akşam'. Oğuz dillerinde 'gece' (gece, giçe), Kıpçak-Bulgar, Kıpçak
-  ve Sibirya dillerinde 'dün' (kiçä, keşe, keçe) anlamına kaymış.
-kaynak: savelyev-turkic
+kavramlar:
+- gece
+- dun
+- aksam
+etimoloji: Ana Türkçe *kēčä 'akşam'. Oğuz dillerinde 'gece' (gece, giçe), Kıpçak-Bulgar, Kıpçak ve
+  Sibirya dillerinde 'dün' (kiçä, keşe, keçe) anlamına kaymış. 'Akşam' anlamı Clauson'a göre en eskisidir
+  ('akşam geç vakit'); Kıpçak dillerinde kısa biçim (keç, kis, kiç) 'akşam', uzun biçim (keçe, kisä)
+  'dün' olarak ayrışmıştır. Sahaca kiehe ve Tuvaca kejee 'akşam'.
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
 
 taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: keçe, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 694-695 (Irk Bitig 1, 2, 22); Wilkens 2021, madde kečä', yazi: 𐰚𐰃𐰲𐰀, anlam: 'akşam, geç vakit', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: keçe, kaynak: clauson, atif: Clauson s. 695 (Kaş. III 219), anlam: gece, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: keçe, kaynak: clauson, atif: Clauson s. 695 (CCI), anlam: gece, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 42 kez; UD_Azerbaijani-TueCL: baş biçim; ASJP AZERBAIJANI: çece', bicim: gecä, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 6 kez; ASJP CRIMEAN_TATAR: keşe', bicim: gece, dil: crh, kaynak: savelyev-turkic; apertium; tatoeba; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: gecä, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -32,25 +40,21 @@ taniklar:
   - {anlam: dün, atif: 'baskakov1947; tatoeba alt_sentences: 6 kez', bicim: keçe, dil: alt, kaynak: savelyev-turkic; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {anlam: dün, atif: 'dmitrijev1955, osmanov1966; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 442 kez; UD_Tatar-NMCTT: baş biçim', bicim: kiçä, dil: tat, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, yazi: кичә, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {anlam: dün, atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 15 kez; UD_Uzbek-UzUDT/UT: baş biçim; ASJP UZBEK: keça', bicim: keça, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: bak, bicim: kis, yazi: кис, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''evening'': кис; apertium-bak.bak.lexc: anlamı "in evening"', anlam: akşam, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: tat, bicim: kiç, yazi: кич, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''evening'': кич; apertium-tat.tat.lexc: anlamı "in evening"', anlam: akşam, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: kaz, bicim: keş, yazi: кеш, kaynak: northeuralex; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''evening'': кеш; apertium-kaz.kaz.lexc: anlamı "late, evening"; tatoeba kaz_sentences: 6 kez; UD_Kazakh-KTB: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǟčä; sayfanın kaynakları: clauson, estja, rasanen, tenishev', anlam: akşam, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: keş, yazi: kesh, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaa.kaa.lexc: anlamı "evening/late"; Wiktionary Reconstruction:Proto-Turkic/kǟčä; sayfanın kaynakları: clauson, estja, rasanen, tenishev', anlam: akşam, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: keş, yazi: кеш, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "вечер"', anlam: akşam, not: 'Clauson s. 694: Nogaycada ''akşam'' keş, ''gece'' keşe. c:694', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: keç, yazi: кеч, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: anlamı "evening"; Wiktionary Reconstruction:Proto-Turkic/kǟčä; sayfanın kaynakları: clauson, estja, rasanen, tenishev', anlam: akşam, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: keç, yazi: кеч, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǟčä; sayfanın kaynakları: clauson, estja, rasanen, tenishev', anlam: akşam, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: kiehe, yazi: киэһэ, kaynak: northeuralex; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''evening'': киэһэ; apertium-sah.sah.lexc: anlamı "evening, night"; tatoeba sah_sentences: 2 kez; UD_Yakut-YKTDT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǟčä; sayfanın kaynakları: clauson, estja, rasanen, tenishev', anlam: akşam, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: kiehe, yazi: киэһэ, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǟčä; sayfanın kaynakları: clauson, estja, rasanen, tenishev', anlam: akşam, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: kejee, yazi: кежээ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tyv.tyv.lexc: anlamı "вечер"; Wiktionary Reconstruction:Proto-Turkic/kǟčä; sayfanın kaynakları: clauson, estja, rasanen, tenishev', anlam: akşam, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: kaş, yazi: каҫ, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''evening'': каҫ; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 10 kez; Wiktionary Reconstruction:Proto-Turkic/kǟčä; sayfanın kaynakları: clauson, estja, rasanen, tenishev', anlam: akşam, not: 'NorthEuraLex ''akşam'', Apertium ''gece'' der.', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
 
 yok:
   sty-baraba: yerine tön (tün)
-  atv: yerine tün (tün)
-  alt: yerine tün (tün)
-  bak: yerine tön (tün)
-  dlg: yerine tüün (tün)
-  kaa: yerine tün (tün)
-  kaz: yerine tün (tün)
-  kjh: yerine tün (tün)
-  kir: yerine tün (tün)
-  clw: yerine tün (tün)
-  nog: yerine tün (tün)
   ybe: yerine tün (tün)
-  cjs: yerine tün (tün)
-  tat: yerine tön (tün)
   kim: yerine dünne (tün)
-  tyv: yerine dün (tün)
   uig: yerine tün (tün)
-  sah: yerine tüün (tün)
-  chv: yerine şĕr (şĕr)
 tarihi_yok: {}

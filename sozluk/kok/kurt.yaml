@@ -1,13 +1,15 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: kurt
-anlam: '"kurt, böcek"'
+anlam: kurt, böcek; (Oğuz) kurt (hayvan)
 koken: türkçe
 ana_turkce: '*kurt'
 kavramlar:
 - kurt-bocek
-etimoloji: Ana Türkçe *kurt 'kurt, böcek'. Bütün kollarda; Kıpçak-Bulgar kort, Hakas xurt,
-  Çuvaşça xurt.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+- kurt
+etimoloji: Ana Türkçe *kurt 'kurt, böcek'. Bütün kollarda; Kıpçak-Bulgar kort, Hakas xurt, Çuvaşça
+  xurt. 'Kurt (hayvan)' anlamı yalnız Oğuzcadadır; börü adını anmama (tabu) sonucu gelişmiş olması
+  muhtemeldir (Wiktionary; Nişanyan).
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
 
 taniklar:
   - dil: qwm
@@ -51,6 +53,9 @@ taniklar:
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: kurt, dil: tyv, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var', bicim: kurut, dil: uig, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: kort, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tur, bicim: kurt, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''wolf'': kurt; TDK Güncel Türkçe Sözlük, madde kurt; Nişanyan Sözlük, madde kurt; apertium-tur.tur.lexc: anlamı "wolf"; tatoeba tur_sentences: 114 kez; UD_Turkish-BOUN/IMST: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kūrt; sayfanın kaynakları: clauson, nisanyan', anlam: kurt (hayvan), denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, tdk-portal, nisanyan, apertium, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: kurd, yazi: qurd, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''wolf'': qurd; apertium-aze.aze.lexc: anlamı "wolf"; Wiktionary Reconstruction:Proto-Turkic/kūrt; sayfanın kaynakları: clauson, nisanyan', anlam: kurt (hayvan), denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: gurt, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tuk.tuk.lexc: anlamı "wolf"; Wiktionary Reconstruction:Proto-Turkic/kūrt; sayfanın kaynakları: clauson, nisanyan', anlam: kurt (hayvan), denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
 
 yok:
   bak: yerine seläwsen (seläwsen)

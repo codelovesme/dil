@@ -1,0 +1,24 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: akşam
+anlam: akşam
+koken: alıntı:sogd
+kavramlar:
+- aksam
+etimoloji: Soğdca χšām 'akşam, akşam yemeği' sözünden (Nişanyan). Kâşgarlı'dan (1073) beri tanıklıdır.
+  Oğuz, Karluk ve Kafkas-Kırım Kıpçak dillerinde keçe'nin yerini almıştır. Alıntı olduğu için seçilmez.
+kaynak: clauson; northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: akşam, kaynak: clauson, atif: Clauson s. 96 (San. 45v), anlam: akşam, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: akşam, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''evening'': akşam; TDK Güncel Türkçe Sözlük, madde akşam; Nişanyan Sözlük, madde akşam; apertium-tur.tur.lexc: anlamı "evening"; tatoeba tur_sentences: 2573 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: aze, bicim: axşam, kaynak: northeuralex; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''evening'': axşam; tatoeba aze_sentences: 15 kez; UD_Azerbaijani-TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tatoeba, universal-dependencies], anlam: [northeuralex]}}
+  - {dil: gag, bicim: avşam, kaynak: apertium; tatoeba, atif: 'apertium-gag.gag.lexc: sözlükte var; tatoeba gag_sentences: 2 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: tuk, bicim: agşam, kaynak: clauson; apertium; tatoeba, atif: 'Clauson s. 695; apertium-tuk.tuk.lexc: anlamı "evening"; tatoeba tuk_sentences: 24 kez', denetim: {durum: dogrulandi, bicim: [clauson, apertium, tatoeba], anlam: [clauson, apertium]}}
+  - {dil: crh, bicim: akşam, yazi: aqşam, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: anlamı "вечер"; tatoeba crh_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: krc, bicim: aşxam, yazi: ашхам, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "вечерний"', not: Apertium'da türevi aşxamğı 'akşamki' var., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: axşam, yazi: ахшам, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "вечер"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uzb, bicim: okşom, yazi: oqshom, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''evening'': oqshom; apertium-uzb.uzb.lexc: anlamı "evening"', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: uig, bicim: axşam, yazi: ئاخشام, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 15 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+
+yok: {}
+tarihi_yok: {}

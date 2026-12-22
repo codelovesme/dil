@@ -1,0 +1,46 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+From {{suf|trk-pro|*nǟ-|*-čä}}.
+
+===Adverb===
+{{head|trk-pro|adv}}
+
+# [[how many]]
+# in what manner, [[how]]
+
+====Descendants====
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* Arghu:
+** {{desc|klj|nəççə}}
+* {{desc|trk-ogz}}
+** {{desctree|trk-oat|نچه|tr=nẹçe}}
+** {{desc|tk|näçe}}
+** {{desc|slr|necce}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|нисә}}
+*** {{desc|tt|ничә}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm|neće}} {{q|Codex Cumanicus}}
+**** {{desc|krc|ненча}}
+**** {{desc|kum|нече}}
+** {{desc|trk-kno}}
+*** {{desc|kk|неше}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|нече}}
+* Karluk:
+** {{desc|xqa|ناجا|ts=nēčē|𐽺𐾂𐽰𐽽𐽰|tr2=ṅʾčʾ}}
+*** {{desc|chg}}
+**** {{desc|uz|necha}}
+**** {{desc|ug|نەچچە}}
+* {{desc|trk-sib}}
+** {{desc|oui|ts=neče}}
+*** {{desc|ybe|nidʒi}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|page=775|ne:çe:}}
+* {{R:tr:Nişanyan|nice}}

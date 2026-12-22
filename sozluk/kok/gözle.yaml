@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gözle
+anlam: gözlemek; beklemek
+koken: türkçe
+kavramlar:
+- bekle
+etimoloji: göz + -le- (Nişanyan). Azerbaycan Türkçesinde 'beklemek' için günlük kelimedir.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: aze, bicim: gözlä, yazi: gözləmək, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''wait'': gözləmək; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 9 kez; UD_Azerbaijani-TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

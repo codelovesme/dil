@@ -1,0 +1,23 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: karışkır
+anlam: kurt (hayvan)
+koken: türkçe
+ana_turkce: '*karïškïr'
+kavramlar:
+- kurt
+etimoloji: Wiktionary *karïš- 'diş gıcırdatmak' + -kır diye çözümler ve börü yerine kullanılan bir
+  örtmece sayar. Kıpçak ve Karluk alanına özgüdür. Çuvaşça kaşkăr Kıpçakçadan geçmedir (Wiktionary).
+kaynak: wiktionary-ana-turkce; northeuralex
+
+taniklar:
+  - {dil: crh, bicim: kaşkır, yazi: qaşqır, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-crh.crh.lexc: anlamı "вовк"; tatoeba crh_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/karïškïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kdr, bicim: kaşkır, yazi: qaşqır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/karïškïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: kaskır, yazi: қасқыр, kaynak: northeuralex; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''wolf'': бөрі/қасқыр; apertium-kaz.kaz.lexc: anlamı "wolf"; tatoeba kaz_sentences: 3 kez; UD_Kazakh-KTB: baş biçim; Wiktionary Reconstruction:Proto-Turkic/karïškïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: kaskır, yazi: qasqır, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaa.kaa.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/karïškïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: karıskır, yazi: карыскыр, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/karïškïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: karışkır, yazi: карышкыр, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/karïškïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: kaşkir, yazi: qashqir, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/karïškïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: kaşkăr, yazi: кашкӑр, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''wolf'': кашкӑр; apertium-chv.chv.lexc: anlamı "волк"; tatoeba chv_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/karïškïr; sayfanın kaynakları: yok', not: 'Kıpçakçadan ödünç (Wiktionary); veren dil olarak Tatarca yazıldı, bu kesin değildir.', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,52 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{suffix|trk-pro|*ko-|*-d}}.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[put]]
+#: {{syn|trk-pro|*sal-}}
+# {{lb|trk-pro|transitive}} to [[leave]], [[abandon]]
+
+====Descendants====
+* Oghur:
+** {{desc|cv|хур}}
+* {{desc|trk-cmn-pro|*kod-}}
+{{top3}}
+* {{desc|trk-ogz-pro|*goy-}}
+** West Oghuz:
+*** {{desctree|trk-oat|قویمق|tr=qoymaq}}
+** East Oghuz:
+*** {{desc|slr|}}
+*** {{desc|tk|goýmak}}
+* Karluk:
+** {{desctree|xqa|قُذْماقْ|tr=qoδmaq}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|ҡуйыу}}
+*** {{desc|tt|куйыу}}
+** West Kipchak:
+*** {{desc|krc|tr=qoy-}}
+*** {{desc|kum|tr=qoy-}}
+** South Kipchak:
+*** {{desc|kk|қою}}
+*** {{desc|nog|tr=qoy-}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|коюу}}
+*** {{desc|alt|койор}}
+* Siberian:
+** {{desc|otk|tr=kōd-|tr2=kōt-|t2=to put, to set down, to lay, to place}}
+** {{desc|oui|tr=qod-}}
+*** {{desc|ybe|tr=quz-}}
+** South Siberian:
+*** {{desc|atv|койарга}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=595-596}}
+* {{R:trk:VEWT|page=274}}
+* {{R:trk:ESTJa|vol=6|page=27-28}}

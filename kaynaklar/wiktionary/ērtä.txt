@@ -1,0 +1,48 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+From {{cog|trk-pro|*ēr|t=early}}.
+
+===Adverb===
+{{head|trk-pro|adverb}}
+
+# [[morning]]
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|ertə}}
+*** {{desc|ota|ایرته|tr=irte, erte}}
+**** {{desc|tr|erte}}
+** {{desc|slr|ette}}
+** {{desc|tk|erte}}
+* Karluk:
+** {{desc|xqa|}}
+*** {{desc|chg|}}
+**** {{desc|ug|ئەرتە}}
+**** {{desc|uz|erta}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|иртә}}
+*** {{desc|tt|иртә}}
+** West Kipchak:
+*** {{desc|crh|}}
+*** {{desc|krc|}}
+*** {{desc|kdr|}}
+*** {{desc|kum|}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|ерте}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|эрте}}
+**** {{desc|alt|эрте}}
+* Siberian:
+** {{desc|sah|эрдэ}}
+** {{desc|trk-ssb}}
+*** {{desc|atv|эрте}}
+{{bottom}}
+
+===References===

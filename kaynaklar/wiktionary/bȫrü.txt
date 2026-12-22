@@ -1,0 +1,65 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[wolf]]
+#: {{syn|trk-pro|*karïškïr|*kūrt}}
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Descendants====
+{{top3}}
+* Arghu:
+** {{desc|klj|bö̂ri}}
+* Oghuz:
+** {{desc|ota|-}}
+*** {{desc|tr|börü|bürü}}
+** {{desc|tk|böri}}
+** {{desc|slr|büri}}
+** {{desc|az|böri}}
+* Karluk:
+** West Karluk:
+*** {{desc|uz|boʻri}}
+** East Karluk:
+*** {{desc|chg|بورى|tr=böri}}
+**** {{desc|ug|بۆرە}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|kdr|bioriu}}
+*** {{desc|kum|бёрю|tr=börü|sc=Cyrl}}
+*** {{desc|krc|бёрю|tr=börü|sc=Cyrl}}
+*** {{desc|uum|бӧрӱ}}
+** East Kipchak:
+*** {{desc|ky|бөрү}}
+*** {{desc|alt|бӧрӱ}}
+** North Kipchak:
+*** {{desc|ba|бүре}}
+*** {{desc|tt|бүре|sc=Cyrl}}
+** South Kipchak: 
+*** {{desc|kk|бөрі}}
+*** {{desc|nog|боьри}}
+*** {{desc|kaa|bo'ri}}
+* Siberian:
+** {{desc|otk|𐰋𐰇𐰼𐰃|tr=böri}}
+** {{desc|oui|𐽼𐽳𐽶𐽾𐽳|ts=börü}}
+** North Siberian:
+*** {{desc|dlg|бөрө|tr=börö}}
+*** {{desc|sah|бөрө|}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|бөрү|sc=Cyrl}}
+*** Yenisei Turkic:
+**** {{desc|clw|пӧрӓ|tr=pörä}}
+**** {{desc|cjs|пӧрӱ|tr=pörü|sc=Cyrl}}
+**** {{desc|kjh|пӱӱр}}
+**** {{desc|atv|пӧри|бӧри|мӱре|мӱри}}
+{{bottom}}
+
+====See also====
+{{table:animals/trk-pro}}
+
+{{top|trk-pro|Canids}}

@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hep
+anlam: hep, hepsi
+koken: alıntı:fa
+kavramlar:
+- butun
+etimoloji: Farsça ham (TDK heb der) sözüyle ilişkili sayılır; Nişanyan bunu olası ama kesin olmayan
+  bir köken olarak verir. Azerbaycan Türkçesinde hamı kullanılır.
+kaynak: northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: tur, bicim: hep, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''everything'': hepsi/her şey; TDK Güncel Türkçe Sözlük, madde hep; Nişanyan Sözlük, madde hep; apertium-tur.tur.lexc: anlamı "all"; tatoeba tur_sentences: 1069 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: gag, bicim: hep, kaynak: apertium, atif: 'apertium-gag.gag.lexc: anlamı "all"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: ep, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: anlamı "all"; tatoeba crh_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

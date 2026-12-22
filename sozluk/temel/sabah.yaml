@@ -1,0 +1,66 @@
+kavram: sabah
+ingilizce: morning
+anlam: Günün başlangıcı.
+dogrulandi: false
+kokler:
+- kok: erte
+  koken: türkçe
+  ana_turkce: '*ẹrte'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/erte.yaml).
+  tarihi:
+    otk: erte
+    xqa: erte
+  bicimler:
+    bak: irtä
+    tat: irtä
+    krc: ertden
+    kum: erten
+    nog: ertenik
+    uzb: ertalab
+    uig: ätigän
+    tuk: irden
+    tyv: erten
+    kjh: irten
+    chv:
+      bicim: ir
+      miras: true
+- kok: tañ
+  koken: türkçe
+  ana_turkce: '*tāŋ'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tañ.yaml).
+  tarihi:
+    otk: tañ
+    xqa: tañ
+    qwm: tañ
+  bicimler:
+    kaz: tañ
+    kaa:
+      bicim: tañ
+      tercih: 0.5
+    nog:
+      bicim: tañ
+      tercih: 0.5
+    kir:
+      bicim: tañ
+      tercih: 0.5
+- kok: sabah
+  koken: alıntı:ar
+  kaynak: northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sabah.yaml).
+  bicimler:
+    tur: sabah
+    aze: sabah
+    crh: saba
+    uzb:
+      bicim: saboh
+      tercih: 0.25
+- kok: sarsın
+  koken: türkçe
+  kaynak: savelyev-turkic; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sarsın.yaml).
+  bicimler:
+    sah: sarsıarda
+yok: []
+tarihi_yok: []

@@ -1,0 +1,76 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{suf|trk-pro|*kǖ-|*-d|t1=to wait; to wait for}}. 
+
+However, the exact morphological nature of some of the descendants with final ''-t'' are uncertain. There have been multiple theories:
+* Clauson and Nishanyan suggest that they are simply variants of {{m|trk-pro|*kǖd-}}.
+* Nishanyan also suggests a backformation from a past form {{m|trk-pro|*kǖtti}}, compare the causative form {{m|trk-pro|*kǖttür-|t=to make wait; to make graze}}.
+* EDAL and Nishanyan also suggest a derivation {{suf|trk-pro|*kǖd-|*t|alt2=*-üt-|nocat=1}}.
+* ESTJa suggests a derivation {{suf|trk-pro|*kǖ-|*t|alt2=*-t-|nocat=1}}.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[wait]]
+# {{lb|trk-pro|transitive}} to [[wait]] for [[someone]]
+# {{lb|trk-pro|intransitive}} to [[attend]]
+# {{lb|trk-pro|intransitive}} to [[respect]]
+# {{lb|trk-pro|transitive}} to [[graze]]
+
+====Conjugation====
+{{trk-cmn-conj-c|kǖd|ü|e|d}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|кӗт|t=to wait; to graze}}
+* Common Turkic:
+{{top3}}
+* Oghuz: {{l|xqa|كوُذْماكْ|t=to wait; to graze|tr=kǖδmēk}}
+** {{desc|trk-oat|كویمك|كوتمك|tr=güymek|tr2=gütmek|t=to wait|t2=to graze}}
+*** {{desc|az|güdmək|t=to graze}}
+*** {{desc|gag|gütmää|t=to graze}}
+*** {{desc|ota|كویمك|كوتمك|tr=güymek|tr2=gütmek|t=to wait|t2=to graze}}
+**** {{desc|tr|gütmek|t=to graze}}, {{l|tr|güymek|t=to wait}} (dial.)
+** Uyghur-Oghuz:
+*** {{desc|slr|güygüsi|t=to wait|kütgüsi|t2=to graze}}
+** East Oghuz:
+*** {{desc|tk|güýmemek|t=to amuse|güýmenmek|t2=to amuse|güýmen-süýmen etmek|t3=to amuse|göze güýdüşmek|t4=to steal secretly|güýdüşik|t5=foolish|der=1}}
+* Karluk:
+** {{desc|xqa|كوُتُّرْماكْ|tr=kǖttürmēk|t=to make graze}}
+*** {{desc|ug|tr=kütmek}}
+*** {{desc|uz|kutmoq}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|көтөү}}
+*** {{desc|tt|көтергә|көйергә}}
+** West Kipchak:
+*** {{desc|krc|кютерге}}
+*** {{desc|kdr|кӱт|кӱтӱ|tr1=küt-|tr2=kütü-}}
+** South Kipchak:
+*** {{desc|kaa|kütüw|küyüw}}
+*** {{desc|kk|күту}}
+** East Kipchak:
+*** {{desc|alt|кӱдер|кӱйер}}
+*** {{desc|ky|күйүү|күтүү}}
+* Siberian:
+** {{desc|otk}}
+*** {{desc|oui|kwyt-|kwyd-|tr1=küt-|tr2=küd-}}
+** North Siberian:
+*** {{desc|dlg|күүт}}
+*** {{desc|sah|күүт}}
+** South Siberian:
+*** Yeniseian Turkic:
+**** {{desc|kjh|кӱзедерге|der=1}}
+{{bottom}}
+
+===References===
+* {{R:xqa:DLT|vol=III|page=187, 441}}
+* {{R:trk:Clauson|page=701|entry=kü:d-}}
+* {{R:trk:Tekin:1995|page=185|entry=kǖ-}}
+* {{R:trk:ESTJa|vol=III|page=107}}
+* {{R:trk:Rasanen|page=312}}
+* {{R:trk-pro:SDM|*gǖd-|998}}
+* {{R:tr:Nishanyan|gütmek}}

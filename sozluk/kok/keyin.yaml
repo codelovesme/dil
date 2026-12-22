@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: keyin
+anlam: sonra, arkadan
+koken: türkçe
+kavramlar:
+- sonra
+etimoloji: Kazak, Karakalpak, Özbek ve Uygurcada 'sonra'; Eski Türkçe kedin 'arkada, batıda' ile
+  aynı kök sayılır (denetlenmedi).
+kaynak: ''
+
+taniklar:
+  - {dil: kaz, bicim: keyin, yazi: кейін, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kaz.kaz.lexc: anlamı "after"; tatoeba kaz_sentences: 36 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: kaa, bicim: keyin, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: anlamı "after"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: kiyin, yazi: кийин, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "next"; tatoeba kir_sentences: 1 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: uzb, bicim: keyin, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: anlamı "after-"; tatoeba uzb_sentences: 4 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: uig, bicim: keyin, yazi: كېيىن, kaynak: apertium; tatoeba, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 148 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+
+yok: {}
+tarihi_yok: {}

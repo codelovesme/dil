@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sal
+anlam: salmak, atmak; koymak
+koken: türkçe
+ana_turkce: '*sal-'
+kavramlar:
+- koy
+etimoloji: Ana Türkçe *sal- 'atmak, bırakmak, koymak'. Eski Türkçede asıl anlam 'sallamak, hareket
+  ettirmek'tir (Clauson s. 824; Wilkens); 'koymak' Kıpçak ve Sibirya dillerinde öne çıkmıştır.
+kaynak: wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: sal, kaynak: wilkens-eski-uygurca, atif: 'Wilkens 2021, madde sal-', anlam: 'sallamak, hareket ettirmek; koymak', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: tuk, bicim: sal, yazi: salmak, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tuk.tuk.lexc: anlamı "place, put"; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: sal, yazi: salmaq, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-crh.crh.lexc: anlamı "put"; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: sal, yazi: салмакъ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kum.kum.lexc: anlamı "положить"; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: sal, yazi: салыргъа, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: anlamı "ставить"; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: hal, yazi: һалыу, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''put'': ҡуйыу, ''lay'': һалыу; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: sal, yazi: салу, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tat.tat.lexc: anlamı "класть"; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: sal, yazi: салу, kaynak: northeuralex; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''put'': қою/қойдыру, ''lay'': салу/калау; apertium-kaz.kaz.lexc: sözlükte var; UD_Kazakh-KTB: baş biçim; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: sal, yazi: салув, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-nog.nog.lexc: anlamı "put"; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: sol, yazi: solmoq, kaynak: apertium; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: anlamı "to put"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium]}}
+  - {dil: tyv, bicim: sal, yazi: салыр, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tyv.tyv.lexc: anlamı "класть"; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kim, bicim: sal, yazi: салыр, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: sal, yazi: сал, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: sal, yazi: саларға, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kjh.kjh.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: sal, yazi: саларга, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sal-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

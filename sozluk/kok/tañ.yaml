@@ -1,15 +1,20 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: tañ
-anlam: '"tan, şafak; yarın"'
+anlam: tan, şafak; sabah; yarın
 koken: türkçe
 ana_turkce: '*tāŋ'
 kavramlar:
 - yarin
-etimoloji: tañ 'tan, şafak' adının bulunma durumu (tañda 'tan vakti'); Kuman, Karay, Kafkas
-  Kıpçak ve Güney Sibirya dillerinde 'yarın'.
-kaynak: savelyev-turkic
+- sabah
+etimoloji: tañ 'tan, şafak' adının bulunma durumu (tañda 'tan vakti'); Kuman, Karay, Kafkas Kıpçak
+  ve Güney Sibirya dillerinde 'yarın'. Asıl anlamı 'tan, şafak'tır; Kazakçada 'sabah' (tañ, tañerteñ)
+  olarak da kullanılır.
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
 
 taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: tañ, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 510; Wilkens 2021, madde taŋ', anlam: 'tan, şafak', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: tañ, kaynak: clauson, atif: Clauson s. 510 (Kaş. III 355), anlam: 'tan, şafak', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: tañ, kaynak: clauson, atif: 'Clauson s. 510 (CCI, CCG)', anlam: 'tan, şafak', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
@@ -29,6 +34,10 @@ taniklar:
   - {atif: baskakov1985, bicim: tañda, dil: atv, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'malov1957, tenisev1966', bicim: tağın, dil: ybe, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: kurpesko-tannagaseva1993, bicim: tañda, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: tañ, yazi: таң, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''morning'': таң/таңертең; apertium-kaz.kaz.lexc: anlamı "dawn"; Wiktionary Reconstruction:Proto-Turkic/taŋ; sayfanın kaynakları: clauson, estja', anlam: sabah; tan, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: tañ, yazi: tań, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/taŋ; sayfanın kaynakları: clauson, estja', anlam: sabah; tan, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: tañ, yazi: танъ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-nog.nog.lexc: anlamı "раннее утро (заря)"; Wiktionary Reconstruction:Proto-Turkic/taŋ; sayfanın kaynakları: clauson, estja', anlam: sabah; tan, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: tañ, yazi: таң, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: anlamı "dawn"; Wiktionary Reconstruction:Proto-Turkic/taŋ; sayfanın kaynakları: clauson, estja', anlam: sabah; tan, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
 
 yok:
   chv: yerine ıran (yarın)
@@ -38,10 +47,6 @@ yok:
   sty-baraba: yerine ärtän (erte)
   alt: yerine erten (erte)
   bak: yerine irtägä (erte)
-  kaa: yerine erteñ (erte)
-  kaz: yerine erteñ (erte)
-  kir: yerine erteñ (erte)
-  nog: yerine erten (erte)
   slr: yerine eetä (erte)
   tat: yerine irtägä (erte)
   tuk: yerine ertir (erte)

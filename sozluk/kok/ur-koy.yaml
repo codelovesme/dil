@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ur-koy
+anlam: Sahacada "koymak"
+koken: türkçe
+kavramlar:
+- koy
+etimoloji: 'Eski Türkçe ur- ''koymak'' (Wilkens 2021, madde ur-: ''setzen, stellen, legen || koymak'').'
+kaynak: wilkens-eski-uygurca; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: ur, kaynak: wilkens-eski-uygurca, atif: 'Wilkens 2021, madde ur-', anlam: koymak, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: sah, bicim: uur, yazi: уур, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''put'': уур/туруор, ''lay'': уур; apertium-sah.sah.lexc: anlamı "place, put decree;"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

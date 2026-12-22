@@ -1,0 +1,47 @@
+kavram: sonra
+ingilizce: after, later
+anlam: Daha ileri bir zamanda.
+dogrulandi: false
+kokler:
+- kok: soñ
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/soñ.yaml).
+  tarihi:
+    otk: soñ
+    xqa: soñ
+    qwm: soñ
+  bicimler:
+    tur: sonra
+    aze: sonra
+    gag: sora
+    tuk: soñra
+    crh: soñ
+    kum: soñ
+    krc: sora
+    bak: huñ
+    tat: soñ
+    kaz: soñ
+    kaa: soñ
+    nog: soñ
+    kir: soñ
+    uzb:
+      bicim: söñra
+      tercih: 0.5
+    uig:
+      bicim: soñrä
+      tercih: 0.5
+- kok: keyin
+  koken: türkçe
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/keyin.yaml).
+  bicimler:
+    kaz: keyin
+    kaa: keyin
+    kir:
+      bicim: kiyin
+      tercih: 0.5
+    uzb: keyin
+    uig: keyin
+yok: []
+tarihi_yok: []

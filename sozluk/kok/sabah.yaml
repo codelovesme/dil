@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sabah
+anlam: sabah
+koken: alıntı:ar
+kavramlar:
+- sabah
+etimoloji: Arapça ṣabāḥ 'gün doğumu' (TDK; Nişanyan). İlk kez Codex Cumanicus'ta geçer (Nişanyan).
+  Alıntı olduğu için seçilmez.
+kaynak: northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: tur, bicim: sabah, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''morning'': sabah; TDK Güncel Türkçe Sözlük, madde sabah; Nişanyan Sözlük, madde sabah; apertium-tur.tur.lexc: anlamı "morning"; tatoeba tur_sentences: 2057 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: aze, bicim: sabah, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''morning'': sabah; apertium-aze.aze.lexc: anlamı "morning"; tatoeba aze_sentences: 50 kez; UD_Azerbaijani-TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: crh, bicim: saba, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: anlamı "утро"; tatoeba crh_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: uzb, bicim: saboh, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''morning'': saboh; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

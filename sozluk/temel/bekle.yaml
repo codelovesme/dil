@@ -1,0 +1,53 @@
+kavram: bekle-
+ingilizce: wait
+anlam: Birini ya da bir şeyi beklemek.
+dogrulandi: false
+kokler:
+- kok: küt
+  koken: türkçe
+  ana_turkce: '*kǖd-'
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küt.yaml).
+  tarihi:
+    otk: küd
+    xqa: küḏ
+    qwm: küy
+  bicimler:
+    uzb: kut
+    uig: küt
+    bak: köt
+    tat: köt
+    kaz: küt
+    kaa: küt
+    nog: küt
+    kir: küt
+    sah: küüt
+    dlg: küüt
+    chv:
+      bicim: kĕt
+      miras: true
+- kok: bekle
+  koken: türkçe
+  kaynak: northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bekle.yaml).
+  bicimler:
+    tur: bekle
+    aze:
+      bicim: bäklä
+      tercih: 0.5
+    gag: bekle
+    crh: bekle
+- kok: gözle
+  koken: türkçe
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gözle.yaml).
+  bicimler:
+    aze: gözlä
+- kok: mana
+  koken: belirsiz
+  kaynak: ''
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mana.yaml).
+  bicimler:
+    tyv: mana
+yok: []
+tarihi_yok: []

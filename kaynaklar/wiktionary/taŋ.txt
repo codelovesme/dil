@@ -1,0 +1,66 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}} {{tlb|trk-pro|Common Turkic}}
+
+# [[dawn]]
+# [[morning]]
+# [[dusk]]
+
+====Declension====
+{{trk-cmn-decl-noun|a}}
+
+====Derived terms====
+* {{l|trk-pro|*taŋla}}
+
+====Descendants====
+{{top3}}
+* Oghuz
+** {{desc|trk-oat|}}
+*** {{desc|az|dan}}
+*** {{desc|ota|طاك|tr=tañ}}
+**** {{desc|tr|tan}}
+** {{desc|tk|daň}}
+* Karluk
+** {{desc|uz|tong}}
+** {{desc|ug|تاڭ}}
+* Kipchak
+** West-Kipchak
+*** {{desc|crh|tañ}}
+*** {{desc|kum|танг}}
+*** {{desc|krc|танг}}
+** North Kipchak
+*** {{desc|ba|таң}}
+*** {{desc|tt|таң}}
+*** {{desc|sty|таң}}
+** South Kipchak
+*** Caspian
+**** {{desc|kk|таң}}
+**** {{desc|kaa|таң|tr=tañ}}
+**** {{desc|nog|танъ}}
+*** Kyrgyz-Kipchak
+**** {{desc|ky|таң|тан}}
+**** {{desc|alt|таҥ}}
+* Siberian
+** North Siberian
+*** {{desc|sah|тыҥ}}
+*** {{desc|dlg||tr=tyŋ}}
+** Sayan Turkic
+*** {{desc|kim|даӈ}}
+*** {{desc|tyv|даң}}
+** Yenisei Turkic
+*** {{desc|cjs|таң}}
+*** {{desc|kjh|таң}}
+*** {{desc|clw|таң}}
+*** {{desc|ybe|taŋ}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|entry=taŋ|page=516}}
+* {{R:trk:ESTJa|vol=III|pages=144-145}}
+
+[[tr:YeniKurum:Ana Türkçe/taŋ]]
+
+{{top|trk-pro|Times of day}}

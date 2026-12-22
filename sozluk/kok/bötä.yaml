@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bötä
+anlam: Başkurt ve Tatarcada "hep"
+koken: türkçe
+kavramlar:
+- butun
+etimoloji: Başkurtça bötä 'hep'. büt- 'bitmek, tamamlanmak' ile ilişkili olması beklenir (Wiktionary
+  *bütägü 'hep' maddesini kurar); denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: bak, bicim: bötä, yazi: бөтә, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''everything'': бөтә; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 4 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

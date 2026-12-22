@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: mişe
+anlam: Çuvaşçada "kaç"
+koken: belirsiz
+kavramlar:
+- kac
+etimoloji: Çuvaşça mişe (миҫе) 'kaç'; soru kökü mĕn 'ne' ile ilişkili görünür. Denetlenmedi.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: chv, bicim: mişe, yazi: миҫе, kaynak: northeuralex; tatoeba, atif: 'NorthEuraLex ''how much'': миҫе; tatoeba chv_sentences: 14 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, tatoeba], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}
