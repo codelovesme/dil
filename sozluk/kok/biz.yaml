@@ -85,7 +85,7 @@ taniklar:
     kaynak: gronbech-kuman; clauson
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
-    denetim: {durum: dogrulandi, bicim: [gronbech-kuman, clauson], anlam: [gronbech-kuman, clauson]}
+    denetim: {durum: tek-kaynak, bicim: [gronbech-kuman, clauson], anlam: [gronbech-kuman, clauson]}
   - dil: qwm
     yer: Kahire
     yuzyil: 14

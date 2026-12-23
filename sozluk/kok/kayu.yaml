@@ -7,7 +7,7 @@ kavramlar:
 - hangi
 etimoloji: Ana Türkçe *kayu 'hangi', soru gövdesi *ka- ile; çoğu dilde iyelik ekiyle kaysı.
   Sahaca xaya, Çuvaşça xăşĕ.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -17,10 +17,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: kayım
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazım chaym.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde kayın'
+    not: 'Latin harfli yazım chaym. Kısmen doğrulandı: Grønbech aynı yeri (63,24) chayin, yani kayın ''hangisi, kim'' okur; m/in elyazmasında kolay karışır.'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; Tatoeba''da 53 kez', bicim: hansı, dil: aze, kaynak: savelyev-turkic; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez', bicim: kayhı, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, yazi: ҡайһы, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez', bicim: xăşĕ, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba, yazi: хӑшӗ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}

@@ -6,10 +6,10 @@ ana_turkce: '*yat-'
 kavramlar: [yat, yasa]
 etimoloji: Ana Türkçe *yat-. Baştaki y- dillere göre j-, c-, ç-, t-, d- ve Sahacada s- olur;
   uzun ünlü Halaççada korunur.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
-  - {atif: noauthor1880, bicim: yat, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde yat-', bicim: yat, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}
   - {atif: 'clauson1972; Wilkens 2021, madde yat', bicim: yat, dil: otk, kaynak: savelyev-turkic; wilkens-eski-uygurca, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), yuzyil: 8-14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}}
   - {dil: aze, bicim: yat, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-aze.aze.lexc; Tatoeba metinlerinde 7 kez; UD_Azerbaijani-TueCL: baş biçim', not: Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi., denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; ASJP BASHKIR_2: yatuu', bicim: yat, dil: bak, kaynak: savelyev-turkic; apertium; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}

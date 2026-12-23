@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 1/40 · ağızlar 0/89 · duraklar 3/7 · tanık 4 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓2 ◑1 ◐1**
+**seviye 0 · diller 1/40 · ağızlar 0/89 · duraklar 3/7 · tanık 4 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓3 ◐1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -33,13 +33,13 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **kamag** | 𐰴𐰢𐰍 | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 627 (Kül Tigin, Doğu 8); Wilkens 2021, madde kamag | ✓ doğrulandı |
 | 11. yy | Karahanlıca |  | **kamug** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 627 (Kaş. I 376) | ◐ tek kaynak |
-| 13.–15. yy | Eski Anadolu Türkçesi |  | **kamu** | قمو | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/kamug; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen | ◑ kısmen |
+| 13.–15. yy | Eski Anadolu Türkçesi |  | **kamu** | قمو | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/kamug; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen; Yeni Tarama Sözlüğü (1983), madde kamu | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 Notlar:
 
-- 13.–15. yy, Eski Anadolu Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
+- 13.–15. yy, Eski Anadolu Türkçesi: Wiktionary'nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü'nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -52,4 +52,5 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık

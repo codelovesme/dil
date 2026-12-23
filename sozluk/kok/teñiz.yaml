@@ -6,7 +6,7 @@ ana_turkce: '*teŋiŕ'
 kavramlar:
 - deniz
 etimoloji: Ana Türkçe *teŋiŕ. Oğuz'da deñiz > deniz, Kıpçak'ta teñiz, Kıpçak-Bulgar diñgez.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu
 
 taniklar:
   - dil: qwm
@@ -16,28 +16,28 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: teñiz
-    kaynak: savelyev-turkic
-    atif: noauthor1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde tengiz'
     not: Latin harfli yazım tengis.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: eski-anadolu
-    atif: "Wiktionary Reconstruction:Proto-Turkic/täŋirᶻ; sayfanın kaynakları: clauson, nisanyan, rasanen"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/täŋirᶻ; sayfanın kaynakları: clauson, nisanyan, rasanen; Yeni Tarama Sözlüğü (1983), madde deñiz'
     yuzyil: 13-15
     bicim: däñiz
     metin: Eski Anadolu Türkçesi metinleri
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: دَكِزْ
-    not: 'Yazım düzeltildi (däŋiz → däñiz). Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Yazım düzeltildi (däŋiz → däñiz). Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - dil: tur
-    atif: "Wiktionary Reconstruction:Proto-Turkic/täŋirᶻ; sayfanın kaynakları: clauson, nisanyan, rasanen"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/täŋirᶻ; sayfanın kaynakları: clauson, nisanyan, rasanen; Yeni Tarama Sözlüğü (1983), madde deñiz'
     yuzyil: 16-19
     bicim: deñiz
     metin: Osmanlı Türkçesi
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: دكز
-    not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; Tatoeba''da 6 kez', bicim: däniz, dil: aze, kaynak: savelyev-turkic; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez', bicim: diñgez, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, yazi: диңгеҙ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 1 kez', bicim: deñiz, dil: crh, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}

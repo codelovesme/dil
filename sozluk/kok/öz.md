@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 26 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓16 ◑1 ◐9**
+**seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 26 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓17 ◐9**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -36,13 +36,13 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **öz** | اوز | Eski Anadolu Türkçesi metinleri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Clauson s. 278 (TTS I 572-574); Wiktionary Reconstruction:Proto-Turkic/ȫrᶻ; sayfanın kaynakları: clauson, nisanyan, rasanen | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **öz** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 278 (CCG) | ◐ tek kaynak |
 | 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **öz** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 278 (San. 73v) | ◐ tek kaynak |
-| 16.–19. yy | Türkiye Türkçesi |  | **öz** | اوز | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ȫrᶻ; sayfanın kaynakları: clauson, nisanyan, rasanen | ◑ kısmen |
+| 16.–19. yy | Türkiye Türkçesi |  | **öz** | اوز | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/ȫrᶻ; sayfanın kaynakları: clauson, nisanyan, rasanen; Yeni Tarama Sözlüğü (1983), madde öz (I) | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 Notlar:
 
-- 16.–19. yy, Türkiye Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
+- 16.–19. yy, Türkiye Türkçesi: Wiktionary'nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü'nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -77,4 +77,5 @@ Notlar:
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 7 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 5 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık

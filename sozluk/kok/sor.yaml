@@ -7,16 +7,16 @@ kavramlar:
 - em
 etimoloji: Ana Türkçe *sor- 'emmek (dudakla çekmek)'. Kıpçak, Karluk, Kırgız, Sibirya dillerinde
   ve Eski Uygurcada (sor-, hur-, şora-).
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: sor
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde sor-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var', bicim: sor, dil: aze, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: hur, dil: bak, kaynak: savelyev-turkic; apertium, yazi: һур-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1958, baskakov1967; apertium-kaa.kaa.lexc: sözlükte var', bicim: sor, dil: kaa, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

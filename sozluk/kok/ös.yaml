@@ -11,7 +11,7 @@ etimoloji: >-
   'büyümek' fiilinden ödünç sayar; Eski Uygurcadaki iki okumanın hatalı olduğunu,
   eski Türkçede tanıklanmadığını yazar. Çuvaşçada da bulunması ödünç görüşüne karşı
   bir kanıttır. Kesin karar verilmedi.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -21,10 +21,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: ös
-    kaynak: savelyev-turkic
-    atif: noauthor1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde ös-'
     not: Latin harfli yazım os-.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 7 kez', bicim: üz, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, yazi: үҫ-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var', bicim: üs, dil: chv, kaynak: savelyev-turkic; apertium, yazi: ӳс-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: ös, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

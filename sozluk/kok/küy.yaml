@@ -6,7 +6,7 @@ ana_turkce: '*küy-'
 kavramlar:
 - yan
 etimoloji: küy- 'yanmak'; Eski Türkçe, Kuman ve Sibirya dillerinde (köy-, koy-).
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -23,10 +23,10 @@ taniklar:
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: küy
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    not: kün- de.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde köy-'
+    not: 'kün- de. Kısmen doğrulandı: kelime ve anlam Wilkens''te de var, ama okunuş köy-.'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'tenisev1989, sujuncev1965', bicim: küy, dil: krc, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1953, cankov1961, subrakova2006', bicim: köy, dil: kjh, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: savelyev2015, bicim: koy, dil: clw, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

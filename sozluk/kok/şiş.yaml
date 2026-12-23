@@ -7,16 +7,16 @@ kavramlar:
 - sis
 etimoloji: şiş- 'şişmek'. Oğuz, Kıpçak-Bulgar ve Kafkas Kıpçak dillerinde (şiş-, şeş-, çiş-);
   Eski Uygurca sış-, Hakas sĕs-.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: sış
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde sıš-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var', bicim: şiş, dil: aze, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: şeş, dil: bak, kaynak: savelyev-turkic; apertium, yazi: шеш-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var', bicim: şış, dil: chv, kaynak: savelyev-turkic; apertium, yazi: шыҫ-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

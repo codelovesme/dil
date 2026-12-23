@@ -6,7 +6,7 @@ ana_turkce: '*tik-'
 kavramlar:
 - dik
 etimoloji: Ana Türkçe *tik- 'dikmek'. Bütün kollarda (tik-, tek-, tĕk-, dik-); Sahaca tik-.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -16,10 +16,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: tik
-    kaynak: savelyev-turkic
-    atif: noauthor1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde tik-'
     not: Latin harfli yazım tich.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var', bicim: tik, dil: aze, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: tek, dil: bak, kaynak: savelyev-turkic; apertium, yazi: тек-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: tik, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

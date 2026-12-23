@@ -7,16 +7,16 @@ kavramlar:
 - yurek
 etimoloji: Ana Türkçe *yürek. Baştaki y- dillere göre j-, c-, ç-, d-, Sahacada s-, Dolgancada
   h-, Çuvaşçada ç- olur; Oğuz'da (Azerbaycan, Gagavuz) düşer.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: yürek
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde yüräk'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: eski-anadolu
     atif: "Wiktionary Reconstruction:Proto-Turkic/yüräk; sayfanın kaynakları: nisanyan"
     yuzyil: 13-15

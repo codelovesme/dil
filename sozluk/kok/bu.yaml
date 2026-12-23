@@ -10,7 +10,7 @@ etimoloji: Ana Türkçe *bu; eğik durumlar en eski metinlerden beri m-'li gövd
   burada gibi b-'li eğik biçimleri genelleştirmiştir; Özbekçe ve Uygurca munda ~ bunda ikiliğini
   korur. Kazakça, Karakalpakça ve Başkurtçada -l eklenmiş biçim (bul, bıl), Güney Sibirya'da
   başta p- (pu, po), Sayan'da o (bo).
-kaynak: savelyev-turkic; clauson; acar-2025; dinar-2015; efendioglu-2018; eryigit-2023; gulensoy-1979; kemik-jable-2025; okan-2024; ozden-2018; sulcevsi-2013; tor-2014; yilmaz-cal-2024
+kaynak: savelyev-turkic; clauson; acar-2025; dinar-2015; efendioglu-2018; eryigit-2023; gulensoy-1979; kemik-jable-2025; okan-2024; ozden-2018; sulcevsi-2013; tor-2014; yilmaz-cal-2024; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
@@ -27,8 +27,10 @@ taniklar:
     yuzyil: 9-14
     bicim: bu
     metin: Eski Uygurca metinler
-    kaynak: clauson
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; wilkens-eski-uygurca
+    atif: 'Wilkens 2021, madde bo'
+    not: 'Kısmen doğrulandı: kelime ve anlam Wilkens''te de var, ama okunuş bo.'
+    denetim: {durum: kismen, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}
   - dil: xqa
     yer: Kâşgar
     yuzyil: 11
@@ -77,8 +79,8 @@ taniklar:
     atif: Grønbech s. 67
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
-    not: Tekilde eğik durumlar m-'li, çoğulda b-'li.
-    denetim: {durum: dogrulandi, bicim: [gronbech-kuman, clauson], anlam: [gronbech-kuman, clauson]}
+    not: 'Tekilde eğik durumlar m-''li, çoğulda b-''li.'
+    denetim: {durum: tek-kaynak, bicim: [gronbech-kuman, clauson], anlam: [gronbech-kuman, clauson]}
   - dil: qwm
     yer: Memlük Mısır'ı
     yuzyil: 13

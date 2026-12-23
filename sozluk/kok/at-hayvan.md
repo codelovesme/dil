@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 6/7 · tanık 32 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓16 ◑2 ◐14**
+**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 6/7 · tanık 32 (kaynaklı %100) · kaynak 8 · yabancı kayıt 0 · denetim ✓19 ◐13**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -31,19 +31,19 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
-| 8.–14. yy | Eski Türkçe |  | **at** | 𐱃 | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 33 | ◐ tek kaynak |
+| 8.–14. yy | Eski Türkçe |  | **at** | 𐱃 | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 33; Wilkens 2021, madde at (Pferd) | ✓ doğrulandı |
 | 11. yy | Karahanlıca |  | **at** | اَتْ | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 33 (Kaş. I 34) | ◐ tek kaynak |
 | 13. yy | Kuman-Kıpçakça |  | **at** | ات | Memlük Kıpçak sözlükleri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 33 (Hou. 12, 6; Id. 15; Tuh. 27b) | ◐ tek kaynak |
-| 13.–15. yy | Eski Anadolu Türkçesi |  | **at** | آت | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/at; sayfanın kaynakları: clauson | ◑ kısmen |
+| 13.–15. yy | Eski Anadolu Türkçesi |  | **at** | آت | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/at; sayfanın kaynakları: clauson; Yeni Tarama Sözlüğü (1983), madde at | ✓ doğrulandı |
 | 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **at** | ات | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 33 (San. 30r) | ◐ tek kaynak |
-| 16.–19. yy | Türkiye Türkçesi |  | **at** | آت | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/at; sayfanın kaynakları: clauson | ◑ kısmen |
+| 16.–19. yy | Türkiye Türkçesi |  | **at** | آت | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/at; sayfanın kaynakları: clauson; Yeni Tarama Sözlüğü (1983), madde at | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 Notlar:
 
-- 13.–15. yy, Eski Anadolu Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
-- 16.–19. yy, Türkiye Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
+- 13.–15. yy, Eski Anadolu Türkçesi: Wiktionary'nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü'nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.
+- 16.–19. yy, Türkiye Türkçesi: Wiktionary'nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü'nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -83,4 +83,6 @@ Notlar:
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 6 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 5 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 4 tanık
+- [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 2 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık

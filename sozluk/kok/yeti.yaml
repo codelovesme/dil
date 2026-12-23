@@ -7,18 +7,18 @@ kavramlar:
 - yedi
 etimoloji: Ana Türkçe *yẹt(t)i. Bütün kollarda (yedi, yetti, jeti, çedi; Saha sette); Çuvaşça
   şiççĕ.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu
 
 taniklar:
   - dil: eski-anadolu
-    atif: "Wiktionary Reconstruction:Proto-Turkic/yẹt(t)i; sayfanın kaynakları: clauson"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/yẹt(t)i; sayfanın kaynakları: clauson; Yeni Tarama Sözlüğü (1983), madde yedi'
     yuzyil: 13-15
     bicim: yedi
     metin: Eski Anadolu Türkçesi metinleri
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: یدی
-    not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {dil: aze, bicim: yeddi, kaynak: tatoeba, atif: Tatoeba metinlerinde 7 kez, not: Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi., denetim: {durum: kismen, bicim: [tatoeba]}}
   - {atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/yẹt(t)i; sayfanın kaynakları: clauson', bicim: yete, dil: bak, kaynak: wiktionary-ana-turkce; apertium, yazi: ете, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
   - {atif: 'apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/yẹt(t)i; sayfanın kaynakları: clauson', bicim: şiççĕ, dil: chv, kaynak: wiktionary-ana-turkce; apertium; tatoeba, yazi: ҫиччӗ, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, tatoeba], anlam: [wiktionary-ana-turkce]}}

@@ -7,16 +7,17 @@ kavramlar:
 - omuz
 etimoloji: Ana Türkçe *egin 'omuz'. Eski Uygurca egin; Kıpçak ve Kırgız iyin, Tuva ve Türkmen
   egin.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: egin
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde äŋin'
+    not: 'Kısmen doğrulandı: kelime ve anlam Wilkens''te de var, ama okunuş äŋin.'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: eski-anadolu
     atif: "Wiktionary Reconstruction:Proto-Turkic/ägin; sayfanın kaynakları: clauson, estja, rasanen, tenishev"
     yuzyil: 13-15

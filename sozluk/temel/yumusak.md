@@ -61,7 +61,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yumşak | yumşak | yumşak | yumşak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yumşak ↑ | yumşak ↑ | yumşak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *miçex* (miçex) | *miçex* (miçex) | *miçex* (miçex) | miçex |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yomşak | yumsak | jumşak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yomşak | yumşak | jumşak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yomşak | yomşak | yomşak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yomşak | yomşak | yomşak | yomşak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yomşak | yomşak | yomşak | yomşak |
@@ -159,5 +159,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Şorca |  | çımçak |  |  |  |
 | Sibirya kolu | Çulımca |  | çımçak |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *yumşak*; Kuman-Kıpçakça *yumsak*.
+**Tarihî tanıklar:** Eski Türkçe *yumşak*; Kuman-Kıpçakça *yumşak*.
 

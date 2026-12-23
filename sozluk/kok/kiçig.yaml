@@ -7,7 +7,7 @@ kavramlar:
 - kucuk
 etimoloji: Ana Türkçe *kičig; Eski Türkçe kiçig. Türkiye Türkçesi küçük, Kıpçak'ta kiçi, kişkene,
   Kıpçak-Bulgar keçkenä, Sahaca küççügüy; küçültme ekleriyle çok sayıda türev.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -17,17 +17,17 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: kiçi
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazımlar kyče, chiči.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde kiçi'
+    not: 'Latin harfli yazımlar kyče, chiči.'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: kiçig
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde kičig'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 17 kez; UD_Azerbaijani-TueCL: baş biçim; ASJP AZERBAIJANI: kiçik', bicim: kiçik, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {dil: chv, bicim: pĕçĕk, yazi: пӗчӗк, kaynak: apertium; tatoeba; asjp, atif: 'apertium-chv.chv.lexc; Tatoeba metinlerinde 1 kez; ASJP CHUVASH_2: pıçık', not: kiçig ile Oğur denkliği tartışmalı. Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi., denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, asjp], anlam: [asjp]}}
   - {atif: 'aksenova1992, stachowski1993', bicim: küççügüy, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

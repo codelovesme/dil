@@ -2,11 +2,11 @@
 
 > Bu dosya `python3 araclar/kaynaklar.py > kaynaklar/KAYNAKLAR.md` komutuyla [`kaynaklar.yaml`](kaynaklar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-Toplam **197 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
+Toplam **198 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
 
 - **Güven:** yüksek = hakemli ya da uzman eseri; orta = derlenmiş ya da topluluk ürünü; düşük = küçük liste ya da kaba tahmin.
 - **Ortam:** ✓ bu oturumun ağ izni olan adres; ✗ izin listesine eklenmesi gerekir (bkz. [Erişim](#bu-ortamdan-erisim)).
-- **Durum:** 113 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
+- **Durum:** 114 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
 - **Hızlı arama:** `python3 araclar/kaynaklar.py --ara <dil kodu ya da ihtiyaç>` (ör. `--ara chv`, `--ara odunc`).
 
 ## İhtiyaca göre
@@ -77,6 +77,7 @@ Toplam **197 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](#tdk-portal) — açık, güven: yüksek, ortam: ✓
 - [Tatar Ulusal Derlemi "Tugan Tel" ve Yazılı Tatarca Derlemi](#tugan-tel) — açık, güven: yüksek, ortam: ✗
 - [Tataristan Bilimler Akademisi — Tatarca sözlükler (Süzlek)](#tatar-akademi-sozluk) — açık, güven: yüksek, ortam: ✗
+- [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](#yeni-tarama-sozlugu) — açık, güven: yüksek, ortam: ✓
 - [el-sozduk.kg — Kırgızca sözlükler (Yudahin dahil)](#el-sozduk) — açık, güven: yüksek, ortam: ✗
 - [Çin'deki küçük Türk dillerinin sözlükleri (Batı Yugurca, Salarca)](#cin-turk-dilleri) — basılı, güven: yüksek
 - [Özbekçe kaynaklar (CTILD Indiana, Chicago CEERES)](#ozbek-kaynaklari) — açık, güven: yüksek, ortam: ✗
@@ -209,6 +210,7 @@ Toplam **197 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [VATEC — İslam öncesi Eski Türkçe metinlerin elektronik derlemi (Frankfurt)](#vatec) — açık, güven: yüksek, ortam: ✗
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](#wilkens-eski-uygurca) — açık, güven: yüksek, ortam: ✓
 - [Wuti Qingwen Jian — Beş Dilli Ayna (18. yy; Mançu-Tibet-Moğol-Çağatay-Çince)](#bes-dilli-ayna) — basılı, güven: yüksek
+- [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](#yeni-tarama-sozlugu) — açık, güven: yüksek, ortam: ✓
 - [Zemahşerî — Mukaddimetü'l-Edeb (1137; Harezm Türkçesi ve Moğolca aralık çevirileri)](#mukaddimet-edeb) — açık, güven: yüksek, ortam: ✓
 - [et-Tuhfetü'z-Zekiyye fi'l-Lügati't-Türkiyye (14. yy; Atalay 1945, TDK)](#tuhfe-zekiyye) — açık, güven: yüksek, ortam: ✓
 - [Çin kaynaklarındaki Eski Türkçe kelimeler (Ligeti 1950, Kasai, Vovin & McCraw)](#cin-transkripsiyonlari) — açık, güven: yüksek, ortam: ✓
@@ -415,7 +417,7 @@ Yalnızca o dili **özellikle** kapsayan kaynaklar. Bütün diller için geçerl
 |---|---|
 | Çuvaşça (`chv`) | [cuvasca-asmarin](#cuvasca-asmarin), [northeuralex](#northeuralex), [ronatas-bati-eski-turkce](#ronatas-bati-eski-turkce), [cuvasca-etimoloji](#cuvasca-etimoloji), [unal-2026](#unal-2026), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [rosstat-2021](#rosstat-2021), [strahlenberg-witsen](#strahlenberg-witsen), [tatoeba](#tatoeba), [cuvasca-ceviri](#cuvasca-ceviri) |
 | Halaçça (`klj`) | [halacca](#halacca), [iran-dil-atlasi](#iran-dil-atlasi), [wold-halac](#wold-halac), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [elegant-lexicon](#elegant-lexicon), [kurum-2026](#kurum-2026), [tatoeba](#tatoeba), [freelang](#freelang) |
-| Türkiye Türkçesi (`tur`) | [osmanlica-batili-sozlukler](#osmanlica-batili-sozlukler), [scil-2026](#scil-2026), [gemalmaz-erzurum](#gemalmaz-erzurum), [meninski-transkripsiyon](#meninski-transkripsiyon), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [tdk-portal](#tdk-portal), [tietze](#tietze), [tnc](#tnc), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [acar-2025](#acar-2025), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [dasdemir-2008](#dasdemir-2008), [dinar-2015](#dinar-2015), [efendioglu-2018](#efendioglu-2018), [en-sik-1000](#en-sik-1000), [ersoz-ahiska](#ersoz-ahiska), [eryigit-2023](#eryigit-2023), [gulensoy-1979](#gulensoy-1979), [karamanlica](#karamanlica), [kemik-jable-2025](#kemik-jable-2025), [komsu-dillerde-turkce](#komsu-dillerde-turkce), [koc-2023](#koc-2023), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [nisanyan](#nisanyan), [okan-2024](#okan-2024), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [sulcevsi-2013](#sulcevsi-2013), [tatoeba](#tatoeba), [tor-2014](#tor-2014), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [yilmaz-cal-2024](#yilmaz-cal-2024), [ozdemirel-2021](#ozdemirel-2021), [ozden-2018](#ozden-2018), [sik-dinar-2023](#sik-dinar-2023), [lehceler-com](#lehceler-com) |
+| Türkiye Türkçesi (`tur`) | [osmanlica-batili-sozlukler](#osmanlica-batili-sozlukler), [scil-2026](#scil-2026), [gemalmaz-erzurum](#gemalmaz-erzurum), [meninski-transkripsiyon](#meninski-transkripsiyon), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [tdk-portal](#tdk-portal), [tietze](#tietze), [tnc](#tnc), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [yeni-tarama-sozlugu](#yeni-tarama-sozlugu), [acar-2025](#acar-2025), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [dasdemir-2008](#dasdemir-2008), [dinar-2015](#dinar-2015), [efendioglu-2018](#efendioglu-2018), [en-sik-1000](#en-sik-1000), [ersoz-ahiska](#ersoz-ahiska), [eryigit-2023](#eryigit-2023), [gulensoy-1979](#gulensoy-1979), [karamanlica](#karamanlica), [kemik-jable-2025](#kemik-jable-2025), [komsu-dillerde-turkce](#komsu-dillerde-turkce), [koc-2023](#koc-2023), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [nisanyan](#nisanyan), [okan-2024](#okan-2024), [opensubtitles-siklik](#opensubtitles-siklik), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [sulcevsi-2013](#sulcevsi-2013), [tatoeba](#tatoeba), [tor-2014](#tor-2014), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [yilmaz-cal-2024](#yilmaz-cal-2024), [ozdemirel-2021](#ozdemirel-2021), [ozden-2018](#ozden-2018), [sik-dinar-2023](#sik-dinar-2023), [lehceler-com](#lehceler-com) |
 | Gagavuzca (`gag`) | [sovyet-iki-dilli-sozlukler](#sovyet-iki-dilli-sozlukler), [kore-ask-real](#kore-ask-real), [apertium](#apertium), [agiralioglu-akcan-2025](#agiralioglu-akcan-2025), [tatoeba](#tatoeba), [wiktionary-madde](#wiktionary-madde), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [gagavuzca](#gagavuzca) |
 | Balkan Gagavuz Türkçesi (`bgx`) | *özel kaynak bulunamadı* |
 | Azerbaycan Türkçesi (`aze`) | [azerbaycan-kaynaklari](#azerbaycan-kaynaklari), [azerbaycan-diyalekt](#azerbaycan-diyalekt), [scil-2026](#scil-2026), [iran-dil-atlasi](#iran-dil-atlasi), [northeuralex](#northeuralex), [salehi-2017](#salehi-2017), [universal-dependencies](#universal-dependencies), [wowa](#wowa), [apertium](#apertium), [elegant-lexicon](#elegant-lexicon), [en-sik-1000](#en-sik-1000), [leipzig-corpora](#leipzig-corpora), [lexilogos](#lexilogos), [qamus](#qamus), [sketch-engine-turk](#sketch-engine-turk), [tatoeba](#tatoeba), [turk-akademisi-terim](#turk-akademisi-terim), [wiktionary-madde](#wiktionary-madde), [wiktionary-cekim](#wiktionary-cekim), [freelang](#freelang), [lehceler-com](#lehceler-com) |
@@ -457,7 +459,7 @@ Yalnızca o dili **özellikle** kapsayan kaynaklar. Bütün diller için geçerl
 | Volga Bulgarcası (`xbo`) | [bizans-kaynaklari](#bizans-kaynaklari), [erdal-volga-bulgar](#erdal-volga-bulgar), [hazarca](#hazarca), [ronatas-bati-eski-turkce](#ronatas-bati-eski-turkce), [cuvasca-etimoloji](#cuvasca-etimoloji), [arap-fars-cografyacilar](#arap-fars-cografyacilar) |
 | Karahanlıca (Dîvânu Lugâti't-Türk, Kutadgu Bilig) (`xqa`) | [boeschoten](#boeschoten), [clauson](#clauson), [dlt](#dlt), [dts](#dts), [suryani-yazitlar](#suryani-yazitlar) |
 | Kuman-Kıpçakça (Codex Cumanicus, Memlük Kıpçakçası) (`qwm`) | [bizans-kaynaklari](#bizans-kaynaklari), [boeschoten](#boeschoten), [bulgat-durre](#bulgat-durre), [codex-cumanicus](#codex-cumanicus), [kitab-idrak](#kitab-idrak), [ermeni-kipcak](#ermeni-kipcak), [gronbech-kuman](#gronbech-kuman), [houtsma-leiden](#houtsma-leiden), [najip-xiv](#najip-xiv), [rasulid-hexaglot](#rasulid-hexaglot), [toparli-kipcak](#toparli-kipcak), [tuhfe-zekiyye](#tuhfe-zekiyye), [ibn-muhenna](#ibn-muhenna), [komsu-dillerde-turkce](#komsu-dillerde-turkce) |
-| Eski Anadolu Türkçesi (`eski-anadolu`) | [meninski-transkripsiyon](#meninski-transkripsiyon), [rasulid-hexaglot](#rasulid-hexaglot), [tdk-portal](#tdk-portal), [tietze](#tietze), [bahsayis](#bahsayis), [karamanlica](#karamanlica) |
+| Eski Anadolu Türkçesi (`eski-anadolu`) | [meninski-transkripsiyon](#meninski-transkripsiyon), [rasulid-hexaglot](#rasulid-hexaglot), [tdk-portal](#tdk-portal), [tietze](#tietze), [yeni-tarama-sozlugu](#yeni-tarama-sozlugu), [bahsayis](#bahsayis), [karamanlica](#karamanlica) |
 | Harezm Türkçesi ve Çağatayca (`chg`) | [boeschoten](#boeschoten), [gaochang-yiyu](#gaochang-yiyu), [senglah](#senglah), [najip-xiv](#najip-xiv), [bedayi-lugat](#bedayi-lugat), [bes-dilli-ayna](#bes-dilli-ayna), [mukaddimet-edeb](#mukaddimet-edeb), [ibn-muhenna](#ibn-muhenna), [abuska](#abuska), [akvius-cagatayca](#akvius-cagatayca), [cagatay-batili-sozlukler](#cagatay-batili-sozlukler), [cagatay-izahli](#cagatay-izahli) |
 
 ## Bütün kaynaklar
@@ -1308,7 +1310,7 @@ Codex Cumanicus'taki bütün Kumanca kelimelerin alfabetik sözlüğü (Grønbec
 - **Diller:** Kuman-Kıpçakça (Codex Cumanicus, Memlük Kıpçakçası)
 - **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
 - **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
-- **Doğrulama:** 2026-11-12: archive.org kaydı açıldı (HTTP 200).
+- **Doğrulama:** 2026-12-23: Türkçe baskının (archive.org/details/k.-gronbech-kuman-lehcesi-sozlugu) ve Almanca aslının (archive.org/details/gronbech-k.-komanisches-worterbuch.-turkischer-wortindex-zu-codex-cumanicus.-kop) tam metni okundu, Savelyev'in Codex tanıklarıyla karşılaştırıldı. İki baskı tek kaynaktır. Clauson Codex kelimelerini Grønbech'ten aldığı için (maddelerde "Gr.") `clauson; gronbech-kuman` da tek kaynak sayılır.
 - **Tanıkların yüzyılı:** 14. yy (sözlük tanıklarında varsayılan)
 - **Kimlik:** `gronbech-kuman`
 
@@ -1612,6 +1614,22 @@ Qing sarayının 18.000 civarı kavramlık beş dilli sözlüğü. Çağatayca k
 - **Erişim:** basılı · **Biçim:** basili · **Güven:** yüksek · **Durum:** aramada görüldü · **Ortam:** —
 - **Doğrulama:** 2026-11-12: Wikipedia maddesi aramada görüldü; sayısal baskı bulunamadı.
 - **Kimlik:** `bes-dilli-ayna`
+
+<a id="yeni-tarama-sozlugu"></a>
+#### Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)
+
+<https://archive.org/details/YeniTaramaSozlugu>
+
+13.-19. yüzyıl Türkiye Türkçesi eserlerinden taranmış, bugün düşmüş ya da anlamı ve biçimi değişmiş kelimeler. Altı ciltlik Tarama Sözlüğü'nün tek ciltlik özeti; tanık cümleleri yok.
+
+**Nasıl kullanılır:** archive.org tam metninde madde başına göre ara. Yüzyıl ayrımı vermez. Bugün de aynı biçim ve anlamla yaşayan kelimeleri çoğu zaman almaz; bulunmaması kelimenin olmadığını göstermez.
+
+- **Diller:** Eski Anadolu Türkçesi, Türkiye Türkçesi
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: iki taramanın (YeniTaramaSozlugu, YeniTaramaSzl) tam metni okundu; OCR yer yer bozuk, yalnız açık okunan maddeler kullanıldı. Clauson'un "TTS" ile verdiği biçimler aynı taramaya dayanır; onlar için bağımsız kaynak değildir.
+- **Tanıkların yüzyılı:** 13-19. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `yeni-tarama-sozlugu`
 
 <a id="mukaddimet-edeb"></a>
 #### Zemahşerî — Mukaddimetü'l-Edeb (1137; Harezm Türkçesi ve Moğolca aralık çevirileri)

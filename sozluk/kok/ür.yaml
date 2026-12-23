@@ -7,18 +7,18 @@ kavramlar:
 - ufle
 etimoloji: Ana Türkçe *ür- 'üflemek'. Eski Türkçe ve Sibirya dillerinde, Karaçay-Malkarcada;
   Kazakça ürle-; Çuvaşça vĕr- (ön ses v- ile).
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wilkens-eski-uygurca; yeni-tarama-sozlugu
 
 taniklar:
   - dil: eski-anadolu
-    atif: "Wiktionary Reconstruction:Proto-Turkic/ür-; sayfanın kaynakları: clauson, nisanyan, rasanen"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/ür-; sayfanın kaynakları: clauson, nisanyan, rasanen; Yeni Tarama Sözlüğü (1983), madde ürmek (I)'
     yuzyil: 13-15
     bicim: ür
     metin: Eski Anadolu Türkçesi metinleri
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: اورمك
-    not: 'Wiktionary''de mastar biçimiyle ürmek. Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''de mastar biçimiyle ürmek. Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - dil: tur
     atif: "Wiktionary Reconstruction:Proto-Turkic/ür-; sayfanın kaynakları: clauson, nisanyan, rasanen"
     yuzyil: 16-19
@@ -32,9 +32,9 @@ taniklar:
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: ür
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde ür-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var', bicim: vĕr, dil: chv, kaynak: savelyev-turkic; apertium, yazi: вӗр-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'aksenova1992, stachowski1993', bicim: ür, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'tenisev1989, sujuncev1965', bicim: ür, dil: krc, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

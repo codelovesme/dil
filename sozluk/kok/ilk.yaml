@@ -6,10 +6,10 @@ kavramlar:
 - once
 etimoloji: 'ilk ''birinci, önce'' ile aynı kök görünür: Tatarca-Başkurtça elek, Çuvaşça ĕlĕk ''önceden''.
   Uygurca ilgiri ''ileri'' de buraya konuldu; bağlantılar denetlenmedi.'
-kaynak: clauson; northeuralex
+kaynak: clauson; northeuralex; wilkens-eski-uygurca
 
 taniklar:
-  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: ilk, kaynak: clauson, atif: 'Clauson s. 140 (USp. 55, 20)', anlam: ilk, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: ilk, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 140 (USp. 55, 20); Wilkens 2021, madde ilk', anlam: ilk, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: ilk, kaynak: clauson, atif: Clauson s. 140 (Kaş. I 43), anlam: ilk, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: bak, bicim: elek, yazi: элек, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''before'': элек; apertium-bak.bak.lexc: anlamı "earlier"; tatoeba bak_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
   - {dil: tat, bicim: elek, yazi: элек, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''before'': элек; apertium-tat.tat.lexc: anlamı "earlier"; tatoeba tat_sentences: 412 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}

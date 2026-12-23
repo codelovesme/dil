@@ -6,10 +6,10 @@ ana_turkce: '*ačïg'
 kavramlar: [aci, eksi]
 etimoloji: Ana Türkçe *ačïg 'acı' (*ač- 'acımak' fiilinden). Bütün kollarda; Kıpçak aşşı,
   Karluk aççik, Saha ahıı. Mecazî 'acı, keder' anlamı Eski Uygurcadan beri var.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
-  - {atif: noauthor1880, bicim: açı, dil: qwm, not: Latin harfli yazım açi., kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde açı', bicim: açı, dil: qwm, not: Latin harfli yazım açi., kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}
   - {atif: 'clauson1972; Wilkens 2021, madde ačıg', bicim: açığ, dil: otk, kaynak: savelyev-turkic; wilkens-eski-uygurca, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), yuzyil: 8-14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 4 kez', bicim: acı, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: äse, dil: bak, kaynak: savelyev-turkic; apertium, not: ası da., yazi: әсе, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 4/40 · ağızlar 0/89 · duraklar 2/7 · tanık 6 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓2 ◑2 ◐2**
+**seviye 0 · diller 4/40 · ağızlar 0/89 · duraklar 2/7 · tanık 6 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓3 ◑2 ◐1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -30,7 +30,7 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
-| 8.–14. yy | Eski Türkçe |  | **ilk** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 140 (USp. 55, 20) | ◐ tek kaynak |
+| 8.–14. yy | Eski Türkçe |  | **ilk** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 140 (USp. 55, 20); Wilkens 2021, madde ilk | ✓ doğrulandı |
 | 11. yy | Karahanlıca |  | **ilk** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 140 (Kaş. I 43) | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -50,4 +50,5 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 3 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

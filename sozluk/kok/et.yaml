@@ -8,7 +8,7 @@ kavramlar:
 - yap
 etimoloji: 'Ana Türkçe *ẹt- ''yapmak, düzenlemek''. Oğuz, Kafkas Kıpçak ve Karluk dillerinde yardımcı
   ve asıl fiil. '
-kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -18,9 +18,9 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: et
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde et-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 70 kez; UD_Azerbaijani-TueCL: baş biçim', bicim: et, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016', bicim: et, dil: gag, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'tenisev1989, sujuncev1965; apertium-krc.krc.lexc: anlamı "делать"', bicim: et, dil: krc, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}

@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 2/7 · tanık 5 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓1 ◑2 ◐2**
+**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 2/7 · tanık 5 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓2 ◑2 ◐1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -30,7 +30,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Azer
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
-| 8.–14. yy | Eski Türkçe |  | **ne üçün** |  | Manici ve Budacı metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 774 (M III 6, 7; PP 4, 5) | ◐ tek kaynak |
+| 8.–14. yy | Eski Türkçe |  | **ne üçün** |  | Manici ve Budacı metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 774 (M III 6, 7; PP 4, 5); Wilkens 2021, madde nä üčün | ✓ doğrulandı |
 | 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **ne üçün** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 774 (San. 322r) | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -48,6 +48,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Azer
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

@@ -8,16 +8,17 @@ kavramlar:
 etimoloji: ne soru zamirinin -çük ekli türevi. Eski Türkçeden beri "nasıl" ve "niçin" anlamında;
   Kâşgarlı'da Yabaku ağzında "niçin". Kıpçak-Bulgar (niçek, nisek), Kuman (neçik), Kumuk,
   Karay, Salar ve Uygurca biçimler bu kökten.
-kaynak: savelyev-turkic; clauson
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     bicim: neçük
     metin: Irk Bitig; Maniheist ve Budist Uygur metinleri
-    kaynak: clauson
+    kaynak: clauson; wilkens-eski-uygurca
     not: Araç durumu neçükin 'nasıl' de geçer.
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    atif: 'Wilkens 2021, madde näčük'
+    denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}
   - dil: xqa
     yer: Kâşgar
     yuzyil: 11

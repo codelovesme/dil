@@ -10,7 +10,7 @@ etimoloji: 'Ol zamirinin çokluğu. İki gövdeden kurulur: yalın gövde ol- (o
   ve Çağatayca anlar; Türkiye Türkçesi ve Azerbaycan Türkçesi onlar (eğik gövde ve -n-), Kırgız,
   Tatar, Karay ve Kuman alar. Çuvaşçada ol kökü vĕl''e, çoğulu Çuvaşçaya özgü -sem ekiyle
   vĕsem''e dönüşür.'
-kaynak: savelyev-turkic; clauson
+kaynak: savelyev-turkic; clauson; gronbech-kuman
 
 taniklar:
   - dil: otk
@@ -59,7 +59,7 @@ taniklar:
     atif: Grønbech s. 175
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
-    denetim: {durum: dogrulandi, bicim: [gronbech-kuman, clauson], anlam: [gronbech-kuman, clauson]}
+    denetim: {durum: tek-kaynak, bicim: [gronbech-kuman, clauson], anlam: [gronbech-kuman, clauson]}
   - dil: qwm
     yer: Kahire
     yuzyil: 14
@@ -95,11 +95,11 @@ taniklar:
     yuzyil: 14
     bicim: alar
     metin: Codex Cumanicus
-    kaynak: savelyev-turkic
-    atif: Kuun 1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'Kuun 1880; Grønbech, Kuman sözlüğü, madde alar'
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 263 kez', bicim: onlar, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 3 kez', bicim: ular, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 34 kez', bicim: vĕsem, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba, not: Oğur v- ön sesi ve Çuvaşça çokluk eki -sem; ol kökünün devamı., yazi: вӗсем, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}

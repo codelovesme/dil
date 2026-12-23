@@ -7,7 +7,7 @@ kavramlar:
 - yesil
 etimoloji: Ana Türkçe *yāĺïl (yaş 'taze, yeşil' ile ilgili). Oğuz'da yeşil, yaşıl; Kıpçak'ta
   jasıl, jaşıl; Kıpçak-Bulgar yäşel; Altay tajıl, dajıl.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; yeni-tarama-sozlugu
 
 taniklar:
   - dil: qwm
@@ -17,26 +17,26 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: yaş
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: '''yaş, taze''.'
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde yaş; yaşıl'
+    not: '''yaş, taze''. Kısmen doğrulandı: Grønbech''te yaş ''taze, genç'', ''yeşil'' ise yaşıl (93,1).'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: yaşıl
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde yašıl'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: eski-anadolu
-    atif: "Wiktionary Reconstruction:Proto-Turkic/yālᶴïl; sayfanın kaynakları: yok"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/yālᶴïl; sayfanın kaynakları: yok; Yeni Tarama Sözlüğü (1983), madde yaşıl'
     yuzyil: 13-15
     bicim: yaşıl
     metin: Eski Anadolu Türkçesi metinleri
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: یاشل
-    not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 11 kez; ASJP AZERBAIJANI: yoşul', bicim: yaşıl, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; ASJP BASHKIR_2: yeşel', bicim: yäşel, dil: bak, kaynak: savelyev-turkic; apertium; asjp, yazi: йәшел, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: yeşil, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

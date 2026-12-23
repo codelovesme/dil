@@ -7,7 +7,7 @@ kavramlar:
 - bes
 etimoloji: 'Ana Türkçe *bēš (uzun ē: Sahacada, Dolgancada ve Halaççada ie). Çuvaşça pilĕk
   Oğur''un ş > l denkliğini gösterir; Kıpçak''ta ş > s (bes), Güney Sibirya''da başta p-.'
-kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce
+kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
   - dil: otk
@@ -21,12 +21,12 @@ taniklar:
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
     metin: Codex Cumanicus
-    kaynak: savelyev-turkic
-    atif: Kuun 1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'Kuun 1880; Grønbech, Kuman sözlüğü, madde beş'
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: beş
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 21 kez; UD_Azerbaijani-TueCL: baş biçim', bicim: beş, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005', bicim: beş, dil: bak, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez', bicim: pilĕk, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba, not: 'Oğur ş > l: *bēš > pilĕk. Ana Türkçe *ĺ''nin kanıtlarından.', yazi: пилӗк, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}

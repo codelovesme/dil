@@ -1994,8 +1994,34 @@ kaynaklar:
     guven: yuksek
     durum: denendi
     dogrulama: >-
-      2026-11-12: archive.org kaydı açıldı (HTTP 200).
+      2026-12-23: Türkçe baskının (archive.org/details/k.-gronbech-kuman-lehcesi-sozlugu) ve
+      Almanca aslının (archive.org/details/gronbech-k.-komanisches-worterbuch.-turkischer-wortindex-zu-codex-cumanicus.-kop)
+      tam metni okundu, Savelyev'in Codex tanıklarıyla karşılaştırıldı. İki baskı tek kaynaktır.
+      Clauson Codex kelimelerini Grønbech'ten aldığı için (maddelerde "Gr.") `clauson; gronbech-kuman`
+      da tek kaynak sayılır.
     yuzyil: 14
+
+  - kimlik: yeni-tarama-sozlugu
+    ad: Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)
+    url: https://archive.org/details/YeniTaramaSozlugu
+    tur: tarihi
+    diller: [eski-anadolu, tur]
+    kullanim: [tarihi, bicim]
+    ne: >-
+      13.-19. yüzyıl Türkiye Türkçesi eserlerinden taranmış, bugün düşmüş ya da anlamı ve biçimi
+      değişmiş kelimeler. Altı ciltlik Tarama Sözlüğü'nün tek ciltlik özeti; tanık cümleleri yok.
+    nasil: >-
+      archive.org tam metninde madde başına göre ara. Yüzyıl ayrımı vermez. Bugün de aynı
+      biçim ve anlamla yaşayan kelimeleri çoğu zaman almaz; bulunmaması kelimenin olmadığını göstermez.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: iki taramanın (YeniTaramaSozlugu, YeniTaramaSzl) tam metni okundu; OCR yer yer
+      bozuk, yalnız açık okunan maddeler kullanıldı. Clauson'un "TTS" ile verdiği biçimler aynı
+      taramaya dayanır; onlar için bağımsız kaynak değildir.
+    yuzyil: 13-19
 
   - kimlik: turkbv
     ad: ILCAA Turkic Basic Vocabulary (Tokyo Yabancı Diller Üniversitesi)

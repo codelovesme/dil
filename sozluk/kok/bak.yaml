@@ -7,7 +7,7 @@ kavramlar:
 - bak
 etimoloji: Ana Türkçe *bak-. Oğuz dillerinde ve Kuman'da asıl 'bakmak' fiili; Halaçça vak-,
   Salarca pax-, Çuvaşça păx-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -17,10 +17,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: bak
-    kaynak: savelyev-turkic
-    atif: noauthor1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde bah-'
     not: Latin harfli yazım bag-.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: tur
     atif: "Wiktionary Reconstruction:Proto-Turkic/bak-; sayfanın kaynakları: clauson"
     yuzyil: 16-19

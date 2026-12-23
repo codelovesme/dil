@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 32/40 · ağızlar 10/89 · duraklar 7/7 · tanık 56 (kaynaklı %93) · kaynak 23 · yabancı kayıt 2 · denetim ✓25 ◑2 ◐25 ⚠4**
+**seviye 0 · diller 32/40 · ağızlar 10/89 · duraklar 7/7 · tanık 56 (kaynaklı %93) · kaynak 23 · yabancı kayıt 2 · denetim ✓24 ◑2 ◐26 ⚠4**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (3 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -38,7 +38,7 @@ Tanığı olmayan diller: Salarca, Sibirya Tatarcası, İli Türkçesi, Sarı Uy
 | 13. yy | Karahanlıca |  | **siz** |  | Atebetü'l-Hakayık; Karahanlıca Kur'an tefsiri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
 | 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **siz** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 50, 8 | ◐ tek kaynak |
 | 13.–15. yy | Eski Anadolu Türkçesi | Anadolu | **siz** |  | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◑ kısmen |
-| 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **siz** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ✓ doğrulandı |
+| 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **siz** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kahire | **siz** |  | Kitâbü'l-İdrâk; Bulgatü'l-Müştâk | Ebû Hayyân ve öteki Memlük sözlükçüleri (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
 | 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **siz** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [najip-xiv](../../kaynaklar/KAYNAKLAR.md#najip-xiv) | ◐ tek kaynak |
 | 14. yy | Ortak Türkçe |  | **sīz** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 5, 17 | ◐ tek kaynak |

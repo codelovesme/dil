@@ -5,7 +5,7 @@
   "kavram": 302,
   "kok": 861,
   "tanik": 9242,
-  "kaynak": 197,
+  "kaynak": 198,
   "dil": 40
  },
  "sayfalar": [
@@ -26605,6 +26605,14 @@
    "alt": "gronbech-kuman",
    "yol": "kaynaklar/KAYNAKLAR.md#gronbech-kuman",
    "ozet": "Codex Cumanicus'taki bütün Kumanca kelimelerin alfabetik sözlüğü (Grønbech 1942, Komanisches Wörterbuch; Türkçesi Kemal Aytaç, TDK 1992). Her kelimenin metindek",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)",
+   "alt": "yeni-tarama-sozlugu",
+   "yol": "kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu",
+   "ozet": "13.-19. yüzyıl Türkiye Türkçesi eserlerinden taranmış, bugün düşmüş ya da anlamı ve biçimi değişmiş kelimeler. Altı ciltlik Tarama Sözlüğü'nün tek ciltlik özeti",
    "anahtar": []
   },
   {

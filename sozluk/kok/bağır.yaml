@@ -9,25 +9,25 @@ kavramlar:
 etimoloji: Ana Türkçe *bagïr 'karaciğer'. Neredeyse bütün dillerde (bawır, boor, paar, bıar; Çuvaşça
   pĕvĕr). Türkiye Türkçesinde anlamı 'göğüs'e kaymış. Kazakçada bawır 'ciğer' aynı zamanda yakın
   akraba ve kardeş demektir.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; wilkens-eski-uygurca; yeni-tarama-sozlugu
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: bağır
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde bagır'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: tur
-    atif: "Wiktionary Reconstruction:Proto-Turkic/bagïr; sayfanın kaynakları: clauson, estja, rasanen, tenishev"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/bagïr; sayfanın kaynakları: clauson, estja, rasanen, tenishev; Yeni Tarama Sözlüğü (1983), madde bağır'
     yuzyil: 16-19
     bicim: bağır
     metin: Osmanlı Türkçesi
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: باغر
-    not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006', bicim: bağır, dil: aze, kaynak: savelyev-turkic, not: Savelyev soru işaretiyle; günlük dilde qara ciyər., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; ASJP BASHKIR: baur', bicim: bawır, dil: bak, kaynak: savelyev-turkic; asjp, yazi: бауыр, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'asmarin1928, savelyev2011; ASJP CHUVASH: pıver', bicim: pĕvĕr, dil: chv, kaynak: savelyev-turkic; asjp, yazi: пӗвӗр, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}

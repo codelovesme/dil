@@ -6,7 +6,7 @@ kavramlar:
 - sis
 etimoloji: köp- 'kabarmak, köpürmek' (köpük ile); Karaçay-Malkar ve Orta Çulımda, Codex Cumanicus'ta
   'şişmek'.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -16,10 +16,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: köp
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazım kob-.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde köbö-'
+    not: 'Latin harfli yazım kob-. Kısmen doğrulandı: Grønbech''te köbö- ''kabarmak, artmak'' (115,38).'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'tenisev1989, sujuncev1965', bicim: köp, dil: krc, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: savelyev2015, bicim: kop, dil: clw, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 

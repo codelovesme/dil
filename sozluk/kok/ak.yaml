@@ -7,7 +7,7 @@ kavramlar:
 - ak
 etimoloji: Ana Türkçe *āk. Neredeyse bütün dillerde; Azerbaycan ağ, Özbek ok, Hakas ax. Türkiye
   Türkçesinde Arapça beyaz yaygınlaşmış.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -17,9 +17,9 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: ak
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde ah'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: tur
     atif: "Wiktionary Reconstruction:Proto-Turkic/āk; sayfanın kaynakları: dlt"
     yuzyil: 16-19

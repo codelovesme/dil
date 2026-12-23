@@ -7,25 +7,26 @@ kavramlar:
 - kemik
 etimoloji: Ana Türkçe *süŋük; Eski Türkçe süñük. Kıpçak'ta süyek, Kırgız-Altay ve Sayan'da
   söök, Başkurtça höyäk, Sahaca uñuox (s- düşmüş), Çuvaşça şămă.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; yeni-tarama-sozlugu
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: süñük
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde süŋök'
+    not: 'Kısmen doğrulandı: kelime ve anlam Wilkens''te de var, ama okunuş süŋök.'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: eski-anadolu
-    atif: "Wiktionary Reconstruction:Proto-Turkic/süŋük; sayfanın kaynakları: clauson, estja, rasanen, tenishev"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/süŋük; sayfanın kaynakları: clauson, estja, rasanen, tenishev; Yeni Tarama Sözlüğü (1983), madde süñük'
     yuzyil: 13-15
     bicim: süñük
     metin: Eski Anadolu Türkçesi metinleri
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: سكوك
-    not: 'Yazım düzeltildi (süŋük → süñük). Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Yazım düzeltildi (süŋük → süñük). Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - dil: tur
     atif: "Wiktionary Reconstruction:Proto-Turkic/süŋük; sayfanın kaynakları: clauson, estja, rasanen, tenishev"
     yuzyil: 16-19

@@ -58,7 +58,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | gün | gün | gün | gün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | gün ↑ | gün ↑ | gün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | kun | kun | kun | kun |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | kün | kun | kün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | kün | kün | kün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | kön | kön | kön |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | kön | kön | kön | kön |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kön | kön | kön | kön |
@@ -160,5 +160,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Çulımca |  | kün |
 | Sibirya kolu | Kuzey Altayca |  | kün |
 
-**Tarihî tanıklar:** Eski Türkçe *kün*; Kuman-Kıpçakça *kun*; Eski Anadolu Türkçesi *gün*.
+**Tarihî tanıklar:** Eski Türkçe *kün*; Kuman-Kıpçakça *kün*; Eski Anadolu Türkçesi *gün*.
 
