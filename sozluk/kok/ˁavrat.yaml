@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ˁavrat
+anlam: karı
+koken: alıntı:ar
+kavramlar:
+- kari
+etimoloji: Arapça ˁawra sözünden (Wiktionary, arvad maddesi). Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: arvad, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''wife'': arvad; Elegant Lexicon, "wife": arvad', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: qxq, bicim: arvad, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": arvad', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

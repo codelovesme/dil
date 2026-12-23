@@ -1,0 +1,69 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Alternative reconstructions===
+* {{alt|trk-pro|*hūn}}
+
+===Etymology===
+{{etymon|trk-pro}}
+Akin to {{cog|ltc|粉}}, perhaps earlier {{m|trk-pro|*hūn}}.<ref>{{R:xbo:Ünal|pages=326-328}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[flour]]
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ҫӑнӑх}}
+{{top3}}
+* Arghu:
+** {{desc|klj|hûn}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|un}}
+*** {{desc|ota||tr=un}}
+**** {{desc|tr|un}}
+**** {{desc|gag|un}}
+** {{desc|slr|un}}
+** {{desc|tk|un|alt=ūn}}
+* Karluk:
+** {{desc|xqa|}}
+*** {{desc|chg|}}
+**** {{desc|ug|ئۇن}}
+**** {{desc|uz|un}}
+* {{desc|qwm|tr=un}}
+** North Kipchak:
+*** {{desc|ba|он}}
+*** {{desc|tt|он}}
+** West Kipchak:
+*** {{desc|crh|un}}
+*** {{desc|krc|ун}}
+*** {{desc|kdr|ун}}
+*** {{desc|kum|ун}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|un}}
+**** {{desc|kk|ұн}}
+**** {{desc|nog|ун}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|ун}}
+**** {{desc|alt|ун}}
+* Siberian:
+** South Siberian:
+*** Yenisei:
+**** {{desc|kjh|ун}}
+**** {{desc|cjs|ун}}
+*** {{desc|atv|ун}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* in Turkic Lexicon. [https://turkic.elegantlexicon.com/turkforms.php?form=flour]
+* Talât Tekin, (1994), “Türk Dillerinde Ön Seste y- Türemesi”, Türk Dilleri Araştırmaları 4, page:53.[http://turkoloji.cu.edu.tr/makale_sistem/tum_list.php?t=tum&psearch=Talat%20Tekin]
+* Eren, H. (1973). Çuvaş Dilinin Etymologique Sözlüğü. Türk Dili Araştırmaları Yıllığı - Belleten, 20, 241-265.[https://dergipark.org.tr/tr/pub/belleten/issue/38410/445393]
+
+{{top|trk-pro|Foods|Cooking}}

@@ -1,0 +1,23 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: serçe
+anlam: serçe
+koken: belirsiz
+kavramlar:
+- serce
+etimoloji: Kaşgarlı'nın Oğuzca saydığı seçe 'serçe'. Clauson (s. 795) seç- fiilinden türemiş olabileceğini
+  söyler; Wiktionary Soğdcadan alıntı sayar, Nişanyan İranî bir dilden alıntıyı güçlü olasılık görür.
+  Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
+kaynak: clauson; dankoff-kelly; elegant-lexicon; seyh-suleyman-durgut; tdk-portal; nisanyan; cuvasca-etimoloji
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: seçe, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 795; Dankoff & Kelly 1985, dizin, madde säčä 541; Elegant Lexicon, "sparrow": säčä', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: serçe, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde serçe', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: aze, bicim: särçä, yazi: sərçə, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "sparrow": sərçə; tatoeba aze_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: serçe, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": serçe', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: slr, bicim: seci, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": seci', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: serçe, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sparrow": serçe; apertium-tuk.tuk.lexc: anlamı "sparrow"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: serçe, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "sparrow": serçe; TDK Güncel Türkçe Sözlük, madde serçe; Nişanyan Sözlük, madde serçe; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 13 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan]}}
+  - {dil: chv, bicim: şerşi, yazi: ҫерҫи, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'Elegant Lexicon, "sparrow": ҫерҫи; Fedotov, madde СЕРСИ; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

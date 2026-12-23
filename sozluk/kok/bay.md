@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bay.yaml`](bay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** zengin
+- **Anlam:** zengin; koca
 - **Ana Türkçe:** *bāy
 - **Köken:** türkçe
-- **Kavramlar:** [zengin](../temel/zengin.yaml)
-- **Etimoloji:** Ana Türkçe *bāy 'zengin' (Clauson s. 384; Nişanyan; Wiktionary). Türkçede bugün yalnız hitap sözüdür; 'zengin' anlamı eskimiştir. Tatarintsev de sözü Türkçe sayar.
+- **Kavramlar:** [zengin](../temel/zengin.yaml), [koca](../temel/koca.yaml)
+- **Etimoloji:** Ana Türkçe *bāy 'zengin' (Clauson s. 384; Nişanyan; Wiktionary). Türkçede bugün yalnız hitap sözüdür; 'zengin' anlamı eskimiştir. Tatarintsev de sözü Türkçe sayar. Nogaycada kaynağımız 'koca' için de verir.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 31/40 · ağızlar 1/89 · duraklar 4/7 · tanık 36 (kaynaklı %100) · kaynak 13 · yabancı kayıt 1 · denetim ✓19 ◐17**
+**seviye 0 · diller 31/40 · ağızlar 1/89 · duraklar 4/7 · tanık 37 (kaynaklı %100) · kaynak 13 · yabancı kayıt 1 · denetim ✓19 ◐18**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -56,6 +56,7 @@ Tanığı olmayan diller: Halaçça, Gagavuzca, Balkan Gagavuz Türkçesi, Irak 
 | Kıpçak kolu | Kazakça |  | **bay** | бай |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karakalpakça |  | **bay** | бай |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Nogayca |  | **bay** | бай |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Nogayca |  | **bay** | бай | koca (eş) | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Sibirya Tatarcası |  | **pay** | пай |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | **bay** | бай |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırgızca |  | **bay** | бай |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
@@ -77,7 +78,7 @@ Tanığı olmayan diller: Halaçça, Gagavuzca, Balkan Gagavuz Türkçesi, Irak 
 
 ## Kaynakça
 
-- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 31 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 32 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 17 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 14 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 10 tanık

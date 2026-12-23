@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kuş-tĕkĕ
+anlam: kirpik
+koken: türkçe
+kavramlar:
+- kirpik
+etimoloji: 'Çuvaşça kuş tĕkĕ ''göz tüyü'': kuş ''göz'' (Türkçe göz) ve tĕk ''tüy'' (Türkçe tüy) sözlerinden;
+  eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: kuş tĕkĕ, yazi: куҫ тӗкӗ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eyelash": куҫ тӗкӗ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

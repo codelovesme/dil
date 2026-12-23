@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: arăm
+anlam: karı, kadın
+koken: türkçe
+kavramlar:
+- kari
+etimoloji: Çuvaşça arăm 'karı'. Fedotov (АРАМ maddesi) ev sözünden, 'evdeki' anlamlı bir türev olarak
+  açıklar.
+kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: arăm, yazi: арӑм, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium; tatoeba, atif: 'NorthEuraLex ''wife'': арӑм; Elegant Lexicon, "wife": арӑм; Fedotov, madde АРАМ; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

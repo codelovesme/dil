@@ -1,0 +1,76 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Clauson suggests a diminutive formation {{af|trk-pro|*kirpi|t1=hedgehog|*-ik|alt2=*-k}}.
+
+Nishanyan and ESTJa instead suggest a derivation {{suf|trk-pro|*kïrp-|t1=to shave; to wink|*-k}}, however this should've yielded the earliest form {{m|trk-pro|*kïrpuk}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|anatomy}} [[eyelash]]
+
+====Declension====
+{{trk-pro-decl-noun|i}}
+
+====Descendants====
+*Oghur:
+** {{desc|cv|хӑрпӑк}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|kirpik}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|trk-oat|tr=kirpik}}
+**** {{desc|az|kirpik}}
+**** {{desc|ota|كرپك|tr=kirpik}}
+***** {{desc|tr|kirpik}}
+***** {{desc|gag|kirpik}}
+** East Oghuz:
+*** {{desc|tk|kirpik}}
+* Karluk:
+** {{desc|xqa|tr=kirpik}}
+*** {{desc|chg|tr=kirpik}}
+**** {{desc|ug|كىرپىك}}
+**** {{desc|uz|kiprik}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|tt|керфек}}
+*** {{desc|ba|керпек}}
+** West Kipchak:
+*** Crimeaic Kipchak:
+**** {{desc|crh|kirpik}}
+**** {{desc|uum|кирпиг|tr=kirpig}}
+*** {{desc|krc|кирпик}}
+*** {{desc|kum|кирпик}}
+** South Kipchak:
+**** {{desc|kaa|кирпик}}
+**** {{desc|kk|кірпік}}
+**** {{desc|nog|киприк}}
+*** East Kipchak:
+**** {{desc|ky|кирпик}}
+**** {{desc|alt|кирбик}}
+* Siberian:
+** {{desc|otk}}
+*** {{desc|oui|kyrpyk|tr=kirpik}}
+**** {{desc|ybe|kərmək}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|чыыпық}}
+**** {{desc|tyv|кирбик}}
+*** Yeniseian Turkic:
+**** {{desc|kjh|кірбік}}
+**** {{desc|cjs|кирбик}}
+*** {{desc|atv|кирбик}}
+{{bottom}}
+
+===References===
+* {{R:trk:ESTJa|vol=V|page=74}}
+* {{R:trk:Rasanen|page=272}}
+* {{R:trk:Clauson|entry=kirpik|page=737}}
+* {{R:tr:Nishanyan|kirpik}}
+
+{{c|trk-pro|Hair}}

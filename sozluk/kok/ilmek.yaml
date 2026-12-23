@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ilmek
+anlam: ilmek; düğüm
+koken: türkçe
+kavramlar:
+- dugum
+etimoloji: il- 'iliştirmek' fiilinden (Fedotov, ЙАЛА maddesinde aynı kökün türevlerini verir). Urumcada
+  'düğüm' için de verilir.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uum, bicim: ilmek, yazi: ильмек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "knot": ильмек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

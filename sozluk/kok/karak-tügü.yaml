@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: karak-tügü
+anlam: kirpik
+koken: türkçe
+kavramlar:
+- kirpik
+etimoloji: 'Tofaca karak tügü ''göz tüyü'': karak ''göz'' ve tük ''tüy'' sözlerinden; eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kim, bicim: karak tügü, yazi: қарақ түгү, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eyelash": қарақ түгү', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

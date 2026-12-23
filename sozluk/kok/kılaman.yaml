@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kılaman
+anlam: kirpik
+koken: belirsiz
+kavramlar:
+- kirpik
+etimoloji: Sahaca kılaman 'kirpik'. Wiktionary kılar 'şaşı' ile karşılaştırır, köken bildirmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: kılaman, yazi: кыламан, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "eyelash": кыламан; apertium-sah.sah.lexc: anlamı "eyelash"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

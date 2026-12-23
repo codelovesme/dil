@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: maska
+anlam: büyük çekiç
+koken: türkçe
+ana_turkce: '*baska'
+kavramlar:
+- cekic
+etimoloji: bas- 'basmak' fiilinden (Tatarintsev, маска maddesi, Radloff'a dayanarak); aynı madde
+  Ana Türkçe *basqa kurulduğunu bildirir. Eski Türkçe bazgan 'demirci çekici' (Clauson s. 390; Dankoff
+  ve Kelly, madde 220) ile de karşılaştırılır.
+kaynak: elegant-lexicon; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: alt, bicim: maska, yazi: маска, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "hammer": маска; tatoeba alt_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: maska, yazi: масқа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": масқа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: pasxa, yazi: пасха, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": пасха', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: maska, yazi: маска, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "hammer": маска; Tatarintsev, madde маска; apertium-tyv.tyv.lexc: anlamı "молот"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+
+yok: {}
+tarihi_yok: {}

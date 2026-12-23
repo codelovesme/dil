@@ -1,0 +1,77 @@
+kavram: beyin
+ingilizce: brain
+anlam: Kafatasının içindeki organ.
+dogrulandi: false
+kokler:
+- kok: beñi
+  koken: türkçe
+  ana_turkce: '*beńi'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce; northeuralex;
+    tdk-portal; nisanyan; cuvasca-etimoloji; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/beñi.yaml).
+  tarihi:
+    otk: meyi
+    xqa: meñi
+    qwm: meñ
+  bicimler:
+    alt: mee
+    atv: mee
+    aze: beyin
+    bak: meye
+    chv-viryal: mime
+    cjs: miis
+    clw: miis
+    crh: miy
+    duha: mẽẽ
+    gag: beyin
+    ili: miyä
+    jct: miy
+    kaa: miy
+    kaz: mi
+    kdr: miy
+    kerkuk: beyin
+    kim: mää
+    kir: mee
+    kjh: miis
+    klj: mein
+    krc: mıyı
+    kum: miy
+    nog: mıy
+    qxq: beyn
+    sah: meyii
+    slr: miñä
+    sty: meyä
+    sty-baraba: miyä
+    tat: mi
+    tuk: beyni
+    tur: beyin
+    uig: meñä
+    uum: miy
+    uzb: miya
+    ybe: muñe
+    chv:
+      bicim: mime
+      miras: true
+    tyv: mee
+- kok: imik
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/imik.yaml).
+  bicimler:
+    gag:
+      bicim: imik
+      tercih: 0.5
+- kok: irgä
+  koken: alıntı:tunguz
+  kaynak: elegant-lexicon; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/irgä.yaml).
+  bicimler:
+    dlg: irgä
+- kok: dırıx
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dırıx.yaml).
+  bicimler:
+    fuyu: dırıx
+yok: []
+tarihi_yok: []

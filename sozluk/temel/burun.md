@@ -14,7 +14,7 @@
 | 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **burun** | [burun](../kok/burun.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **burun** | [burun](../kok/burun.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **burun** | [burun](../kok/burun.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [burun](../kok/burun.md) (seviye 0), [kañrık](../kok/kañrık.md) (seviye 0), [tumçuk](../kok/tumçuk.md) (seviye 0), [xaay](../kok/xaay.md) (seviye 0) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [burun](../kok/burun.md) (seviye 0), [kañrık](../kok/kañrık.md) (seviye 0), [tumşuk](../kok/tumşuk.md) (seviye 0), [xaay](../kok/xaay.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [burun](../kok/burun.md) | türkçe | 0.93 (*burun*) | Tuvaca %0 | Ana Türkçe (2 hat) | ~189 milyon (%98, *burun*) | *burun |
 | [kañrık](../kok/kañrık.md) | türkçe | -0.45 (*kañrık*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%36, *kañrık*) |  |
-| [tumçuk](../kok/tumçuk.md) | türkçe | -0.46 (*tumçuk*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~67 milyon (%34, *tumçuk*) |  |
+| [tumşuk](../kok/tumşuk.md) | türkçe | -0.46 (*tumçuk*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~67 milyon (%34, *tumçuk*) |  |
 | [xaay](../kok/xaay.md) | türkçe | -0.42 (*xaay*) | Çuvaşça %0 | Sayan (2 hat) | ~43 milyon (%22, *xaay*) |  |
 
 **Büyük topluluklarda *burun* biçiminin anlaşılırlığı:** Tuvaca %0, Çuvaşça %52, Gagavuzca %80, Başkurtça %80, Kazakça %82, Karakalpakça %82, Sibirya Tatarcası %82, Tatarca %88, Kırgızca %90, Sahaca %90, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Özbekçe %100, Uygurca %100.
@@ -93,7 +93,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | murun | murun | murun |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | murun | murun | murun | murun |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | murun | murun | murun | murun |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *tumçuk* (tumçuk) | *tumçuk* (tumçuk) | *tumçuk* (tumçuk) | tumçuk |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *tumçuk* (tumşuk) | *tumçuk* (tumşuk) | *tumçuk* (tumşuk) | tumçuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tumçuk | tumçuk | tumçuk | tumçuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | burun | burun | burun |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | burun | burun | burun | burun |
@@ -130,7 +130,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | burun | kañrık | tumçuk | xaay |
+| Kol | Dil | Ağız | burun | kañrık | tumşuk | xaay |
 |---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | sămsa |  |  |  |
 | Halaç kolu | Halaçça |  | burın |  |  |  |

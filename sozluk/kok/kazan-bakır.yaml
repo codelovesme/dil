@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kazan-bakır
+anlam: bakır
+koken: belirsiz
+kavramlar:
+- bakir
+etimoloji: Çulımca kazan 'bakır'; kazan 'kazan' sözünden anlam kayması görünür, bunu söyleyen bir
+  kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: clw, bicim: kazan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": kazan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

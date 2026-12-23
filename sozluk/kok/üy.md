@@ -2,15 +2,15 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üy.yaml`](üy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "eş"
+- **Anlam:** ev; (türevlerinde) eş, karı
 - **Köken:** türkçe
-- **Kavramlar:** [kadin](../temel/kadin.yaml)
-- **Etimoloji:** Güney Altayca üy 'eş'; üy kiji 'kadın'. Kökeni bu çalışmada araştırılmadı.
+- **Kavramlar:** [kadin](../temel/kadin.yaml), [kari](../temel/kari.yaml)
+- **Etimoloji:** Ortak Türkçe ev/üy sözünün 'evdeki' anlamlı türevleri: Karaçay-Balkarca üydegi, Şorca endegi, Güney Altayca üyi, Tofaca öğdääkii 'karı'. Güney Altayca üy kiji 'kadın'. Eşlemeler bizimdir.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 23/40 · ağızlar 1/89 · duraklar 0/7 · tanık 1 (kaynaklı %100) · kaynak 1 · yabancı kayıt 0 · denetim ◐1**
+**seviye 0 · diller 23/40 · ağızlar 1/89 · duraklar 0/7 · tanık 5 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ◐5**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -30,9 +30,11 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Kıpçak kolu | Karaçay-Malkarca |  | **üydegi** | юйдеги | karı (eş) | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Güney Altayca |  | **üy kiji** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
-| | Karaçay-Malkarca | | — | | | | | kök yok: yerine tişiriw (tişi) |
-| | Şorca | | — | | | | | kök yok: yerine tiji kiji (tişi) |
+| Kıpçak kolu | Güney Altayca |  | **üyi** | ÿйи | karı (eş) | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Tofaca |  | **öğdääkii** | өғдәәкии | karı (eş) | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Şorca |  | **endegi** | эндеги | karı (eş) | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | | Nogayca | | — | | | | | kök yok: yerine xatınkız (katun, alıntı:sogd) |
 | | Tatarca | | — | | | | | kök yok: yerine xatınkız (katun, alıntı:sogd) |
 | | Baraba ağzı | | — | | | | | kök yok: yerine katın (katun, alıntı:sogd) |
@@ -51,9 +53,9 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | | Hakasça | | — | | | | | kök yok: yerine ipçi kizi (ipçi) |
 | | Çuvaşça | | — | | | | | kök yok: yerine xĕrarăm (xĕrarăm) |
 | | Tuvaca | | — | | | | | kök yok: yerine xereejen (xereejen) |
-| | Tofaca | | — | | | | | kök yok: yerine kohrhınak (kohrhınak) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine säjdığ (säjdığ) |
 
 ## Kaynakça
 
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 4 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık

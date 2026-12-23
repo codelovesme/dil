@@ -57,7 +57,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine murun (burun) |
 | | Başkurtça | | — | | | | | kök yok: yerine moron (burun) |
 | | Çuvaşça | | — | | | | | kök yok: yerine sămsa (burun) |
-| | Güney Altayca | | — | | | | | kök yok: yerine tumçuk (tumçuk) |
+| | Güney Altayca | | — | | | | | kök yok: yerine tumçuk (tumşuk) |
 | | Tofaca | | — | | | | | kök yok: yerine haay (xaay) |
 | | Tuvaca | | — | | | | | kök yok: yerine xaay (xaay) |
 

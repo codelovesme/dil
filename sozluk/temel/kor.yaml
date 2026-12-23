@@ -1,0 +1,135 @@
+kavram: kör
+ingilizce: blind
+anlam: Gözü görmeyen.
+dogrulandi: false
+kokler:
+- kok: sokur
+  koken: türkçe
+  kaynak: gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; northeuralex; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sokur.yaml).
+  tarihi:
+    qwm: sokur
+    chg: sokur
+  bicimler:
+    alt: sokor
+    atv: sokor köstu
+    bak: hukır
+    crh: sokur
+    duha: soxär
+    fuyu: sıgır
+    kaa: sokır
+    kaz: sokır
+    kdr: sokur
+    kim: soğur
+    kir: sokur
+    krc: sokur
+    kum: sokur
+    nog: sokır
+    soyot: soğır
+    sty: suğır
+    sty-baraba: soğır
+    tat: sukır
+    tuk: sokur
+    tyv: sogur
+    uum: soxur
+    chv: sukkăr
+- kok: kōr
+  koken: alıntı:fa
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kōr.yaml).
+  bicimler:
+    aze: kor
+    crh: kör
+    gag: kör
+    ili: kȯr
+    kaa: gör
+    kaz: kör
+    kerkuk: kȯr
+    kir: kör
+    klj: kuᵒr
+    qxq: kor
+    tuk: kȫr
+    tur: kör
+    uig: kor
+    uum: kör
+    uzb: kör
+- kok: balay
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/balay.yaml).
+  bicimler:
+    dlg: bali
+- kok: aˁmā
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aˁmā.yaml).
+  bicimler:
+    uig: äma
+    uum:
+      bicim: ema
+      tercih: 0.5
+- kok: karak-yok
+  koken: türkçe
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karak-yok.yaml).
+  bicimler:
+    cjs: karak çok
+    kjh: xarax çox
+    sah: xarağa suox
+- kok: közsüz
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; gronbech-kuman; elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/közsüz.yaml).
+  tarihi:
+    otk: közsüz
+    qwm: közsiz
+  bicimler:
+    alt:
+      bicim: közi körbös
+      tercih: 0.5
+    bak:
+      bicim: küzhez
+      tercih: 0.5
+    kaz:
+      bicim: közsiz
+      tercih: 0.25
+    sty: küsses
+    tat:
+      bicim: küzsez
+      tercih: 0.5
+- kok: kuşsăr
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuşsăr.yaml).
+  bicimler:
+    chv:
+      bicim: kuşsăr
+      tercih: 0.5
+- kok: teglük
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; elegant-lexicon; gronbech-kuman
+  not: Tanıklar sözlük maddesinde (sozluk/kok/teglük.yaml).
+  tarihi:
+    otk: teglük
+    xqa: teglük
+    qwm: tövlük
+  bicimler:
+    ybe: telk
+- kok: nakıs
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nakıs.yaml).
+  bicimler:
+    kdr:
+      bicim: nakıs
+      tercih: 0.5
+- kok: zayıf-kör
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zayıf-kör.yaml).
+  bicimler:
+    uum:
+      bicim: zayıf
+      tercih: 0.5
+yok: []
+tarihi_yok: []

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kunan
+anlam: öküz
+koken: belirsiz
+kavramlar:
+- okuz
+etimoloji: Sarı Uygurca kunan 'öküz'. Moğolca gunan 'üç yaşında hayvan' sözüyle aynı görünür; bunu
+  söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: ybe, bicim: kunan, yazi: qunan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "ox": qunan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

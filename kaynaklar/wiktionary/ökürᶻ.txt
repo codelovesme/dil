@@ -1,0 +1,67 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Argued to be borrowed from {{bor|trk-pro|ine-toc-pro|*wəkʷsó|t=draft-ox}},<ref>{{R:trk:Clauson|page=120|entry=öküz}}</ref> yet this is disputed.<ref name="TMN">{{R:TMN|vol=1|page=539}}</ref> Alternatively a [[Wanderwort]].<ref name="Güntert">Güntert, Anders H; ''Festschrift Fr. Panzer'' 10</ref>
+
+Without taking a side in the debate, it should be noted that {{m+|urj-pro|*uškɜ|t=ox, bull}} might be accepted as being derived from PIE, per the sources on the PIE root's page. This is relevant because geographically, Proto-Uralic would have been spoken somewhere between PIE and Proto-Turkic.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[ox]], [[bull]]
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Alternative reconstructions====
+* {{alter|trk-pro|*höküŕ}}
+
+====Descendants====
+* {{desc|xgn-pro|*hüker|t=bovine; ox|bor=1}} {{see desc}}
+* Oghur: '''*ökür'''<ref name="TMN" />
+** {{desc|cv|вӑкӑр}}
+*** {{desc|cv-ana|вӑкӑр}}
+**** {{desc|cv-vir|мӑкӑр}}
+** {{desc|hu|ökör|t=ox|bor=1}}
+* Common Turkic:
+{{top3}}
+* Karluk:
+** {{desc|xqa|اُكُوزْ|tr=ökǖz}}
+*** {{desc|uz|hoʻkiz}}
+*** {{desc|ug|ئۆكۈز}}
+* Kipchak:
+** West Kipchak:
+*** {{desctree|qwm|ochus|tr=öküz}}
+** North Kipchak:
+*** {{desc|ba|үгеҙ}}
+*** {{desc|tt|үгез}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|ögiz}}
+**** {{desc|kk|өгіз}}
+**** {{desc|nog|оьгиз}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|өгүз}}
+**** {{desc|alt|ӧгӱс|t=male bear}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|öküz}}
+*** {{desc|ota|اوكوز|tr=öküz}}
+**** {{desc|gag|öküz}}
+**** {{desc|tr|öküz}}
+** East Oghuz:
+*** {{desc|tk|öküz}}
+* Siberian:
+** {{desc|otk|-}}
+*** {{desc|oui|𐽰𐽳𐽶𐽷𐽳𐽴|ts=öküz|𐰈𐰛𐰈𐰕|ts2=öküz}}
+**** {{desc|ybe|tr=kus}}
+*** North Siberian:
+**** {{desc|dlg|оғус|tr=ogus}}
+**** {{desc|sah|оҕус}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+{{top|trk-pro|Cattle|Male animals}}

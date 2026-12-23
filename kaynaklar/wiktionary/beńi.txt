@@ -1,0 +1,77 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|n}}
+
+# [[brain]], [[cerebrum]]
+
+====Descendants====
+* {{desc|trk-ogr|<alt:*beni>}}
+** {{desc|cv}}
+*** {{desc|mhr|bor=1|unc=1|вем}}
+*** {{desc|kpv|bor=1|unc=1|вем}}
+*** {{desc|udm|bor=1|unc=1|вим}}
+*** {{desc|cv-ana|миме|мине|виме}}
+*** {{desc|cv-vir|миме|ниме}}
+* {{desc|trk-cmn|<alt:*beńi>}}
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|mein|meyn}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|بینی<tr:byny><ts:beyni>}}
+*** {{desc|az|beyin}}
+*** {{desc|gag|beyin}}
+*** {{desc|ota|بینی<tr:byny><ts:beyni>}}
+**** {{desc|tr|beyin}}
+** {{desc|tk|beýni}}
+* {{desc|trk-kar}}
+** {{desc|aib}}
+** {{desc|chg|بين<tr:byn><ts:bäyin>|ميين<tr:myyn><ts:miyn>}}
+*** {{desc|ug|مېڭە}}
+*** {{desc|uz|miya}}
+* {{desc|trk-kip}}
+** {{desc|qwm-cum|meng<tr:meŋ>}}
+** {{desc|qwm-mam|ميي<tr:myy><ts:meyi>}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|мейе}}
+*** {{desc|tt|ми}}
+** {{desc|trk-kcu}}
+*** {{desc|krc|мыйы}}
+*** {{desc|kdr|мий<tr:miy><pos:([[Crimea|C.]]), ([[Halych|H.]]), ([[Thrace|T.]])>}}
+*** {{desc|kum|мий}}
+*** {{desc|sty|мейә<tr:meyä>}}
+*** {{desc|uum|мий}}
+** {{desc|trk-kno}}
+*** {{desc|kk|ми}}
+*** {{desc|kaa|miy}}
+*** {{desc|nog|мый}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|мээ}}
+*** {{desc|alt|мее}}
+* {{desc|trk-sib}}
+** {{desc|otk}}
+*** {{desc|oui|𐽹𐽶𐽶<ts:meyi>}}
+**** {{desc|ybe|muŋej<tr:muŋey>}}
+*** {{desc|xqa|مِنكِ<tr:minki><ts:meŋi>}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|мэйии}}
+** {{desc|trk-ssb}}
+*** {{desc|atv|мее}}
+*** {{desc|kjh|миис}}
+*** {{desc|cjs|миис<tr:miis>|мее<tr:mee>}}
+*** {{desc|tyv|мээ}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* '''Agyagási, K.''' (2019). Chuvash Historical Phonetics. Harrassowitz Verlag. (p. 112)
+* '''Clauson, G.''' (1972). An Etymological Dictionary of Pre-Thirteenth-Century Turkish. Oxford University Press. (pp. 348–349)
+* '''Fedotov, M. R.''' (1996). Etimologičeskij Slovarʹ Čuvašskogo Jazyka. Čuvašskij Gosudarstvennyj Institut Gumanitarnyh Nauka. (pp. 358–359)
+* '''Räsänen, M.''' (1969). Versuch eines etymologischen Wörterbuchs der Türksprachen. Suomalais-Ugrilainen Seura. (p. 70)
+* '''Róna-Tas, A.''', & '''Berta, Á'''. (2011). West Old Turkic. Part II: Lexicon L–Z, Conclusions, Apparatus. Harrassowitz Verlag. (p. 1083)
+* '''Sevortjan, E. V.''' (1978). Etimologičeskij Slovarʹ Tjurkskix Jazykov. Akademija Nauk. Vol. 2 (pp. 106–107)
+* '''Ünal, O.''' (2026). A Compendium of Common Turkic–Chuvash Lexical Correspondences with Proto-Turkic Reconstructions. Universitätsverlag Göttingen. (p. 41)

@@ -1,0 +1,21 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yıldırım
+anlam: yıldırım, şimşek
+koken: türkçe
+kavramlar:
+- simsek
+etimoloji: yıldıra- 'parıldamak' fiilinden (Wiktionary, ýyldyrym maddesi; Räsänen s. 201 aynı aileyi
+  verir).
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: yıldırım, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": yıldırım; apertium-crh.crh.lexc: anlamı "молния"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: jct, bicim: yıldırım, yazi: yïldïrïm, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": yïldïrïm', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: jıldırım, yazi: жылдырым, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": жылдырым; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: ildırım, yazi: илдырым, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": илдырым', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: slr, bicim: yildırcan, yazi: jildɨrʥan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": jildɨrʥan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: yıldırım, yazi: ýyldyrym, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": ýyldyrym; apertium-tuk.tuk.lexc: anlamı "lightnening, thunder"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: yıdırım, yazi: йылдырым, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": йылдырым', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

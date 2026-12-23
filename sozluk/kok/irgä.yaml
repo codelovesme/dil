@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: irgä
+anlam: beyin
+koken: alıntı:tunguz
+kavramlar:
+- beyin
+etimoloji: Dolganca irgä 'beyin'. Räsänen (s. 203) sözü Tunguzca irge 'beyin' ile birlikte verir.
+  Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; rasanen
+
+taniklar:
+  - {dil: dlg, bicim: irgä, kaynak: elegant-lexicon; rasanen, atif: 'Elegant Lexicon, "brain": irgä; Räsänen s. 203', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, rasanen], anlam: [elegant-lexicon, rasanen]}}
+
+yok: {}
+tarihi_yok: {}

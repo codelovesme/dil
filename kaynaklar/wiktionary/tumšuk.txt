@@ -1,0 +1,60 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+According to Clauson, from {{suf|trk-pro|*tam-<t:to drip>|[[RC:Proto-Turkic/-iĺč|*-ïlč]]<pos:causative-reciprocative suffix>|*-k<pos:deverbal suffix>}}.
+
+In another entry<ref>{{R:trk:Clauson|page=509|entry=(1) tomur-}}</ref>, he gives two cognates of this would-be deverbal form: {{cog|oui|𐽲𐽰𐽺 𐾀𐽳𐽹𐽳𐽾𐽹𐽰𐽲𐽲𐽰 𐽰𐽹|ts=ḳan tomurmaḳḳa em|t=remedy for epistaxis}} and {{cog|xqa|تمرماق|alt=تُمُرْماقْ|tr=tamurmāq|t=to bleed (of nose)}}, also {{cog|xqa|تمرغان|alt=تَمُرْغانْ|tr=tamurğān|t=bleeding continuously (of nose)}}, relevant to the assumed semantic shift of '''make-dripping thing > bleeding (of nose) > nose (and also beak)'''.
+
+Gülensoy analyizes as {{suf|trk-pro|*tumuš|*k|alt2=*uk|gloss2=denominal suffix}}<ref>{{R:tr:Gülensoy:2007|page=932}}</ref>
+
+Compare also {{cog|ota|طومشمق|tr=domuşmak|t=for birds to preen each other}}, possibly suggesting a {{m|trk-pro||*tum-|t=to preen{{?}}}} root.
+
+===Noun===
+{{head|trk-pro|noun}}{{tlb|trk-pro|Common Turkic}}
+
+# [[nose]]
+#: {{syn|trk-pro|*burun|*kaŋïr|*tāna}}
+# [[beak]] {{q|of birds}}
+
+====Descendants====
+{{top3}}
+*Oghuz:
+** West Oghuz:
+*** {{desc|ota|طومشوق|tr=tomşuk|t=beak}}
+**** {{desc|tr|tumşuk|t=beak of large birds}}
+** East Oghuz:
+*** {{desc|tk|tumşuk|t=snout}}
+* Karluk:
+** {{desc|xqa||tr=tumšuq|t=beak}}
+*** {{desc|chg|تومشوغ|tr=tumšuğ}}
+**** {{desc|ug|تۇمشۇق|t=beak}}
+**** {{desc|uz|tumshuq|t=beak}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|томшоҡ|t=beak, snout}}
+*** {{desc|tt|томшык|t=beak}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|тұмсық|t=beak}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|тумшук|t=beak}} 
+**** {{desc|alt|тумчук|t=nose, beak}}
+* Siberian:
+** {{desc|oui|𐾀𐽳𐽹𐽿𐽳𐽲|ts=tumšuq|t=nose, beak}}
+** North Siberian:
+*** {{desc|sah|тумус|t=beak}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|думчук|t=nose}}
+*** {{desc|atv|-}}:
+**** Kumandy: {{l|atv|тунчук}}
+**** Kuu-Kizhi: {{l|atv|тунчук}}
+**** Tuba: {{l|atv|тумшук}}
+*** Yenisei:
+**** {{desc|kjh|тумзух|t=nose}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=503, 509, 515-16|entry=tumšuk}}

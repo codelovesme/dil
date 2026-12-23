@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: nakıs
+anlam: kör
+koken: alıntı:ar
+kavramlar:
+- kor
+etimoloji: 'Karayca nakıs ''kör'': Arapça nāqiṣ ''eksik'' sözünden; eşleme bizimdir. Alıntı olduğu
+  için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kdr, bicim: nakıs, yazi: накыс, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": накыс', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

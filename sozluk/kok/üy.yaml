@@ -1,18 +1,23 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: üy
-anlam: '"eş"'
+anlam: ev; (türevlerinde) eş, karı
 koken: türkçe
 kavramlar:
 - kadin
-etimoloji: Güney Altayca üy 'eş'; üy kiji 'kadın'. Kökeni bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic
+- kari
+etimoloji: 'Ortak Türkçe ev/üy sözünün ''evdeki'' anlamlı türevleri: Karaçay-Balkarca üydegi, Şorca
+  endegi, Güney Altayca üyi, Tofaca öğdääkii ''karı''. Güney Altayca üy kiji ''kadın''. Eşlemeler
+  bizimdir.'
+kaynak: savelyev-turkic; elegant-lexicon
 
 taniklar:
   - {atif: baskakov1947, bicim: üy kiji, dil: alt, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: krc, bicim: üydegi, yazi: юйдеги, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": юйдеги', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: alt, bicim: üyi, yazi: ÿйи, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": ÿйи', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: öğdääkii, yazi: өғдәәкии, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": өғдәәкии', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: endegi, yazi: эндеги, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": эндеги', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
-  krc: yerine tişiriw (tişi)
-  cjs: yerine tiji kiji (tişi)
   nog: yerine xatınkız (katun, alıntı:sogd)
   tat: yerine xatınkız (katun, alıntı:sogd)
   sty-baraba: yerine katın (katun, alıntı:sogd)
@@ -31,6 +36,5 @@ yok:
   kjh: yerine ipçi kizi (ipçi)
   chv: yerine xĕrarăm (xĕrarăm)
   tyv: yerine xereejen (xereejen)
-  kim: yerine kohrhınak (kohrhınak)
   ybe: yerine säjdığ (säjdığ)
 tarihi_yok: {}

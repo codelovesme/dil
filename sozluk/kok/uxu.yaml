@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uxu
+anlam: akciğer
+koken: belirsiz
+kavramlar:
+- akciger
+etimoloji: Fuyu Kırgızcası uxu 'akciğer'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: fuyu, bicim: uxu, yazi: uhu, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lung": uhu', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

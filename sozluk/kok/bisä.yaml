@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bisä
+anlam: karı
+koken: belirsiz
+kavramlar:
+- kari
+etimoloji: Başkurtça bisä 'kadın, karı'; Wiktionary Tatarca bičä ile eş köklü sayar, daha eskisini
+  vermez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: bak, bicim: bisä, yazi: бисә, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wife": бисә; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

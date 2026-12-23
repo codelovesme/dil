@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ādam-koca
+anlam: koca
+koken: alıntı:ar
+kavramlar:
+- koca
+etimoloji: 'Türkmence adam ''insan; koca'': Arapça ādam sözünden. Alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tuk, bicim: adam, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "husband": adam; apertium-tuk.tuk.lexc: anlamı "man"; tatoeba tuk_sentences: 55 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

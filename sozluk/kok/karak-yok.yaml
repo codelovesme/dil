@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: karak-yok
+anlam: kör
+koken: türkçe
+kavramlar:
+- kor
+etimoloji: '''Gözü yok'' demektir: karak ''göz'' ve yok sözlerinden (Hakasça xarax çox, Şorca karak
+  çok, Sahaca xarağa suox). Eşleme bizimdir.'
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: cjs, bicim: karak çok, yazi: қарақ чоқ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": қарақ чоқ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: xarax çox, yazi: харах чох, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": харах чох', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: xarağa suox, yazi: хараҕа суох, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''blind'': хараҕа суох; Elegant Lexicon, "blind": хараҕа суох', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

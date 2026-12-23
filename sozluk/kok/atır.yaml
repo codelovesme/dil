@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: atır
+anlam: öküz
+koken: belirsiz
+kavramlar:
+- okuz
+etimoloji: Dolganca atır; başka dillerdeki adgır 'aygır' ile aynı söz olabilir. Bunu 'öküz' anlamı
+  için söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: dlg, bicim: atır, yazi: atȳr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "ox": atȳr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,23 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çıpçık
+anlam: serçe
+koken: türkçe
+kavramlar:
+- serce
+etimoloji: Ortak Türkçe çıpçık ~ çumçuk ~ çımçık 'serçe' (Räsänen s. 109); kuşun sesinden türemiş
+  görünür. Karahanlıca çıpçırga (Dankoff ve Kelly, madde 552) aynı ses kökündendir; eşleme bizimdir.
+kaynak: dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: çıpçırga, kaynak: dankoff-kelly, atif: 'Dankoff & Kelly 1985, dizin, madde čipčirγa 552', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: çıpçık, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde çıpçık', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: çumçuk, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde serçe kuşı (açıklamada çumçuk)', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: kaa, bicim: şımşık, yazi: шымшық, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": шымшық', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: çumçux, yazi: čumčux, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": čumčux', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: şorbat çıpçık, yazi: шорбат чыпчыкъ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": шорбат чыпчыкъ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: jımçık, yazi: жымчыкъ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": жымчыкъ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: çıpçık, yazi: чыпчык, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "sparrow": чыпчык; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 30 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: çumçuk, yazi: chumchuq, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sparrow": chumchuq; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

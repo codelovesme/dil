@@ -1,0 +1,113 @@
+kavram: düğüm
+ingilizce: knot
+anlam: İpin bükülüp sıkılmasıyla oluşan bağ.
+dogrulandi: false
+kokler:
+- kok: tügün
+  koken: türkçe
+  ana_turkce: '*tügün'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; northeuralex;
+    tdk-portal; nisanyan; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tügün.yaml).
+  tarihi:
+    otk: tügün
+    xqa: tügün
+    chg: tügün
+  bicimler:
+    aze: düyün
+    bak: töyön
+    cjs: tüün
+    clw: tün
+    crh: tüyüm
+    gag: düünük
+    kaa: tüyin
+    kaz: tüyin
+    kir: tüyün
+    kjh: tüüncek
+    klj: tin
+    nog: tüyin
+    sty: töyön
+    tat: töençek
+    tuk: düwün
+    tur: düğüm
+    uig: tügüm
+    uum: dügüm
+    uzb: tugun
+    chv:
+      bicim: tĕvĕ
+      miras: true
+- kok: tümük
+  koken: belirsiz
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tümük.yaml).
+  bicimler:
+    dlg: tümük
+    sah: tümük
+- kok: düüşkün
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/düüşkün.yaml).
+  bicimler:
+    kim: düüşkün
+    soyot: düüşkin
+    tyv: düüşkün
+- kok: yălă
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yălă.yaml).
+  bicimler:
+    chv: yălă
+- kok: ilmek
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ilmek.yaml).
+  bicimler:
+    uum:
+      bicim: ilmek
+      tercih: 0.5
+- kok: tokan
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tokan.yaml).
+  bicimler:
+    bak:
+      bicim: tokan
+      tercih: 0.5
+- kok: doñ
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/doñ.yaml).
+  bicimler:
+    tyv:
+      bicim: doñ
+      tercih: 0.5
+- kok: çüs
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çüs.yaml).
+  bicimler:
+    tyv:
+      bicim: çüs
+      tercih: 0.5
+- kok: uktaa
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uktaa.yaml).
+  bicimler:
+    sah:
+      bicim: uktaa
+      tercih: 0.5
+- kok: turvek
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/turvek.yaml).
+  bicimler:
+    atv: turvek
+- kok: çıymu
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çıymu.yaml).
+  bicimler:
+    alt: çıymu
+yok: []
+tarihi_yok: []

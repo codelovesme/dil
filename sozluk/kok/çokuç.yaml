@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çokuç
+anlam: gaga
+koken: belirsiz
+kavramlar:
+- gaga
+etimoloji: Kırım Tatarcası çokuç 'gaga'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: çokuç, yazi: çoquç, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "beak": çoquç; apertium-crh.crh.lexc: anlamı "клюв"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

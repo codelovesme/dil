@@ -1,0 +1,22 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: mis
+anlam: bakır
+koken: alıntı:fa
+kavramlar:
+- bakir
+etimoloji: Farsça mis 'bakır' sözünden (Räsänen s. 339; Wiktionary, mis ve мыс maddeleri). Alıntı
+  olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: mis, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "copper": mis; tatoeba aze_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: mıs, yazi: мыс, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "copper": мыс; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: mıs, yazi: мыс, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "copper": мыс; apertium-kaz.kaz.lexc: sözlükte var; tatoeba kaz_sentences: 1 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: mis, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": mis', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: mis, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": mis', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: mis, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "copper": mis; apertium-tuk.tuk.lexc: anlamı "copper"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: mis, yazi: مىس, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "copper": مىس; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 1 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: mis, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "copper": mis; apertium-uzb.uzb.lexc: anlamı "copper"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

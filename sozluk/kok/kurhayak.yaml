@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kurhayak
+anlam: karı
+koken: belirsiz
+kavramlar:
+- kari
+etimoloji: Soyotça kurhayak, Tofaca korhınak, Fuyu Kırgızcası gurtuyax 'karı'. Eski Türkçe kurtga
+  'yaşlı kadın' (Clauson s. 649) ile ilgili görünür; bunu söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kim, bicim: korhınak, yazi: ӄоърһыняӄ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": ӄоърһыняӄ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: kurhayak, yazi: қуърһайақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": қуърһайақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: gurtuyax, yazi: kurtʰᵘyax, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": kurtʰᵘyax', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

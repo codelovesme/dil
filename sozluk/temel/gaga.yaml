@@ -1,0 +1,139 @@
+kavram: gaga
+ingilizce: beak
+anlam: Kuşların sert, sivri ağzı.
+dogrulandi: false
+kokler:
+- kok: tumşuk
+  koken: türkçe
+  ana_turkce: '*tumšuk'
+  kaynak: savelyev-turkic; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tumşuk.yaml).
+  tarihi:
+    otk: tumşuk
+    xqa: tumşuk
+    chg: tumşuk
+  bicimler:
+    alt: tumçuk
+    atv: tunçuk
+    bak:
+      bicim: tomşok
+      tercih: 0.5
+    cjs: tunçuk
+    clw: tumjuk
+    kaa: tumsık
+    kaz: tumsık
+    kim: tuncuk
+    kir: tumşuk
+    kjh: tumzux
+    sah: tumus
+    sty: tomşok
+    tat: tomşık
+    tuk:
+      bicim: tumşuk
+      tercih: 0.5
+    tur:
+      bicim: tumşuk
+      tercih: 0.25
+    uig: tumşuk
+    uzb: tumşuk
+    ybe: tımsığ
+    tyv: dumçuk
+- kok: gaga
+  koken: belirsiz
+  kaynak: elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gaga.yaml).
+  bicimler:
+    crh:
+      bicim: ğağa
+      tercih: 0.5
+    gag: gaga
+    tur: gaga
+    uum:
+      bicim: gaga
+      tercih: 0.5
+- kok: burun
+  koken: türkçe
+  ana_turkce: '*burun'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; northeuralex; gronbech-kuman; wilkens-eski-uygurca;
+    dankoff-kelly; abuska-guzeldir; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/burun.yaml).
+  bicimler:
+    kdr: burun
+    krc: burun
+    kum: kuş burun
+    nog: kus burnı
+- kok: dimdik
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dimdik.yaml).
+  bicimler:
+    aze: dimdik
+    klj: dunduk
+    qxq: dimdig
+- kok: xaay
+  koken: türkçe
+  kaynak: savelyev-turkic; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xaay.yaml).
+  bicimler:
+    kim: haay
+    soyot: haay
+    tyv:
+      bicim: xaay
+      tercih: 0.5
+- kok: sămsa
+  koken: belirsiz
+  kaynak: elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sămsa.yaml).
+  bicimler:
+    chv: sămsa
+- kok: sukış
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sukış.yaml).
+  bicimler:
+    bak: sukış
+- kok: çüñk
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çüñk.yaml).
+  bicimler:
+    tuk: çüñk
+- kok: çokuç
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çokuç.yaml).
+  bicimler:
+    crh:
+      bicim: çokuç
+      tercih: 0.5
+- kok: xarıx
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xarıx.yaml).
+  bicimler:
+    kjh:
+      bicim: xaxacax
+      tercih: 0.5
+- kok: tek
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tek.yaml).
+  bicimler:
+    uum:
+      bicim: tek
+      tercih: 0.5
+- kok: taki
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/taki.yaml).
+  bicimler:
+    atv: tanak
+    crh:
+      bicim: taki
+      tercih: 0.5
+    uum:
+      bicim: taki
+      tercih: 0.5
+yok: []
+tarihi_yok: []

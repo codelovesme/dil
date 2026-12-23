@@ -6,10 +6,13 @@ ana_turkce: '*burun'
 kavramlar:
 - burun
 - once
+- gaga
 etimoloji: Ana Türkçe *burun. Oğuz ve Karluk'ta burun, Kıpçak ve Sahacada murun/murın (b > m), Güney
   Sibirya purun. Clauson'a göre 'burun'dan 'öndeki', oradan 'önceki, önce' anlamı gelişmiştir (s.
-  366-367); Kutadgu Bilig'de bu künde burun 'bugünden önce'.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; northeuralex; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; abuska-guzeldir
+  366-367); Kutadgu Bilig'de bu künde burun 'bugünden önce'. Karaçay-Balkarca, Karayca, Kumukça ve
+  Nogaycada (kuş burnu) 'gaga' için de kullanılır.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; northeuralex; gronbech-kuman; wilkens-eski-uygurca;
+  dankoff-kelly; abuska-guzeldir; elegant-lexicon
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: burun, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 366 (USp. 14, 9); Wilkens 2021, madde burun', yazi: önce, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -76,10 +79,14 @@ taniklar:
   - {dil: tat, bicim: borın, yazi: борын, kaynak: apertium; tatoeba, atif: 'apertium-tat.tat.lexc: anlamı "earlier"; tatoeba tat_sentences: 32 kez', anlam: önce, denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
   - {dil: uzb, bicim: burun, kaynak: apertium; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', anlam: önce, denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
   - {dil: uig, bicim: burun, yazi: بۇرۇن, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 120 kez; UD_Uyghur-UDT: baş biçim', anlam: önce, denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: kdr, bicim: burun, yazi: бурун, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": бурун', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: burun, yazi: бурун, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "beak": бурун; apertium-krc.krc.lexc: anlamı "nose"', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kum, bicim: kuş burun, yazi: къуш бурун, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": къуш бурун', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: kus burnı, yazi: кус бурны, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": кус бурны', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   ybe: yerine kañrık (kañrık)
-  alt: yerine tumçuk (tumçuk)
+  alt: yerine tumçuk (tumşuk)
   kim: yerine haay (xaay)
   tyv: yerine xaay (xaay)
 tarihi_yok: {}

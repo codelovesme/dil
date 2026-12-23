@@ -14,7 +14,7 @@
 | 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tişiriw** | [tişi](../kok/tişi.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tişi** | [tişi](../kok/tişi.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tişiriw** | [tişi](../kok/tişi.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tişi](../kok/tişi.md) (seviye 0), [karı](../kok/karı.md) (seviye 0), [ipçi](../kok/ipçi.md) (seviye 0), [üy](../kok/üy.md) (seviye 0), [xĕrarăm](../kok/xĕrarăm.md) (seviye 0), [xereejen](../kok/xereejen.md) (seviye 0), [kohrhınak](../kok/kohrhınak.md) (seviye 0), [säjdığ](../kok/säjdığ.md) (seviye 0) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tişi](../kok/tişi.md) (seviye 0), [katun](../kok/katun.md) (seviye 0), [karı](../kok/karı.md) (seviye 0), [ipçi](../kok/ipçi.md) (seviye 0), [üy](../kok/üy.md) (seviye 0), [xĕrarăm](../kok/xĕrarăm.md) (seviye 0), [xereejen](../kok/xereejen.md) (seviye 0), [kohrhınak](../kok/kohrhınak.md) (seviye 0), [säjdığ](../kok/säjdığ.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [tişi](../kok/tişi.md) | türkçe | -0.26 (*tişiriw*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~87 milyon (%45, *tişiriw*) | *tiĺi |
-| katun | alıntı:sogd | seçilemez | | | |  |
+| [katun](../kok/katun.md) | alıntı:sogd | seçilemez | | | |  |
 | [karı](../kok/karı.md) | türkçe | -0.44 (*karı*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~105 milyon (%54, *karı*) | *karï |
 | [ipçi](../kok/ipçi.md) | türkçe | -0.44 (*ipçi kizi*) | Çuvaşça %0 | Hakasça (1 hat) | ~15 milyon (%8, *ipçi kizi*) |  |
 | [üy](../kok/üy.md) | türkçe | -0.45 (*üy kiji*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~67 milyon (%34, *üy kiji*) |  |

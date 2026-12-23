@@ -1,0 +1,84 @@
+kavram: kirpik
+ingilizce: eyelash
+anlam: Göz kapağının kenarındaki kıllar.
+dogrulandi: false
+kokler:
+- kok: kirpik
+  koken: türkçe
+  ana_turkce: '*kirpik'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    tdk-portal; nisanyan; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kirpik.yaml).
+  tarihi:
+    otk: kirpik
+    xqa: kirpik
+    chg: kirpik
+  bicimler:
+    alt: kirbik
+    atv: kirvek
+    aze: kiprik
+    bak: kerpek
+    cjs: kirbik
+    clw: kirvik
+    crh: kirpik
+    gag: kirpik
+    kaa: kirpik
+    kaz: kirpik
+    kdr: kirpik
+    kir: kirpik
+    kjh: kirbik
+    klj: kirpik
+    krc: kirpik
+    kum: kirpik
+    nog: kiprik
+    sty: kerbek
+    tat: kerfek
+    tuk: kirpik
+    tur: kirpik
+    uig: kirpik
+    uum: tiprik
+    uzb: kiprik
+    ybe: kırmık
+    tyv: kirbik
+- kok: kuş-tĕkĕ
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuş-tĕkĕ.yaml).
+  bicimler:
+    chv: kuş tĕkĕ
+- kok: karak-tügü
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karak-tügü.yaml).
+  bicimler:
+    kim: karak tügü
+- kok: kılaman
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kılaman.yaml).
+  bicimler:
+    sah: kılaman
+- kok: pilik
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pilik.yaml).
+  bicimler:
+    kmz:
+      bicim: gözläri pülki
+      tercih: 0.5
+- kok: micä
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/micä.yaml).
+  bicimler:
+    kmz:
+      bicim: micä
+      tercih: 0.5
+- kok: silek
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/silek.yaml).
+  bicimler:
+    fuyu: silek
+yok: []
+tarihi_yok: []

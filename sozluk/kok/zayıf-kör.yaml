@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: zayıf-kör
+anlam: kör
+koken: alıntı:ar
+kavramlar:
+- kor
+etimoloji: 'Urumca zayıf ''kör'': Arapça ḍaˁīf ''zayıf'' sözünden (Wiktionary, zəif maddesi). Alıntı
+  olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uum, bicim: zayıf, yazi: зайыф, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": зайыф', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

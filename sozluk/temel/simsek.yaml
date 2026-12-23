@@ -1,0 +1,141 @@
+kavram: şimşek
+ingilizce: lightning
+anlam: Gökte çakan elektrik ışığı.
+dogrulandi: false
+kokler:
+- kok: yaşın
+  koken: türkçe
+  ana_turkce: '*yaĺčïn'
+  kaynak: elegant-lexicon; clauson; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yaşın.yaml).
+  tarihi:
+    otk: yaşın
+    xqa: yaşın
+  bicimler:
+    bak: yäşen
+    crh:
+      bicim: yaşın
+      tercih: 0.5
+    kaa:
+      bicim: jasıl
+      tercih: 0.5
+    kdr: yas
+    kjh: sağın
+    kum: yaşmın
+    nog: yasın
+    sty: yäşen
+    tat: yaşen
+    uum: yaşın
+- kok: şimşek
+  koken: türkçe
+  kaynak: elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şimşek.yaml).
+  bicimler:
+    aze: şimşäk
+    crh:
+      bicim: şemşek
+      tercih: 0.5
+    tur: şimşek
+- kok: yıldırım
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yıldırım.yaml).
+  bicimler:
+    crh:
+      bicim: yıldırım
+      tercih: 0.5
+    jct: yıldırım
+    kaa:
+      bicim: jıldırım
+      tercih: 0.5
+    kdr: ildırım
+    slr: yildırcan
+    tuk: yıldırım
+    uum:
+      bicim: yıdırım
+      tercih: 0.5
+- kok: çakın
+  koken: türkçe
+  kaynak: seyh-suleyman-durgut; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çakın.yaml).
+  tarihi:
+    chg: çakın
+  bicimler:
+    gag:
+      bicim: çak
+      tercih: 0.5
+    klj: çakın
+    uig: çakmak
+    uzb: çakmok
+- kok: şişĕm
+  koken: türkçe
+  kaynak: elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şişĕm.yaml).
+  bicimler:
+    chv: şişĕm
+- kok: yalın-şimşek
+  koken: türkçe
+  ana_turkce: '*yalïn'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yalın-şimşek.yaml).
+  bicimler:
+    alt: jalkın
+    atv: yaalın
+    kjh:
+      bicim: çalın
+      tercih: 0.5
+    uum:
+      bicim: yalın
+      tercih: 0.5
+- kok: nayza-ğay
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nayza-ğay.yaml).
+  bicimler:
+    kaa: nayzağay
+    kaz: nayzağay
+- kok: çakılğan
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çakılğan.yaml).
+  bicimler:
+    kir: çagılgan
+    sah: çağılğan
+    soyot: çahılğan
+- kok: ätiñ-uota
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ätiñ-uota.yaml).
+  bicimler:
+    dlg: ätiñ uota
+- kok: kızañnaaş
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kızañnaaş.yaml).
+  bicimler:
+    tyv: kızañnaaş
+- kok: çajınak
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çajınak.yaml).
+  bicimler:
+    cjs: çajınak
+    tyv:
+      bicim: çañnık
+      tercih: 0.5
+- kok: çimçirik
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çimçirik.yaml).
+  bicimler:
+    gag:
+      bicim: çimçirik
+      tercih: 0.5
+- kok: şıbıla
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şıbıla.yaml).
+  bicimler:
+    krc: şıbıla
+yok: []
+tarihi_yok: []

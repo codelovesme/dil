@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: turvek
+anlam: düğüm
+koken: belirsiz
+kavramlar:
+- dugum
+etimoloji: Kuzey Altayca turvek 'düğüm'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: atv, bicim: turvek, yazi: турвек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "knot": турвек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

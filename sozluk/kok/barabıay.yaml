@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: barabıay
+anlam: serçe
+koken: alıntı:ru
+kavramlar:
+- serce
+etimoloji: Rusça воробей 'serçe' sözünden (Wiktionary, Sahaca барабыай maddesi). Hakasça poraatay,
+  Çulımca paravik ve Şorca porakiy de aynı kaynağa benzer; o eşlemeler bizimdir. Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: barabıay, yazi: барабыай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sparrow": барабыай; apertium-sah.sah.lexc: anlamı "орнитол. воробей"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: cjs, bicim: porakiy, yazi: поракий, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": поракий', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: poraatay, yazi: пораатай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": пораатай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: paravik, yazi: паравик, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": паравик', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

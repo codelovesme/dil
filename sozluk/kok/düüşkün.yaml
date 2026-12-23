@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: düüşkün
+anlam: düğüm
+koken: belirsiz
+kavramlar:
+- dugum
+etimoloji: Tuvaca, Tofaca ve Soyotça düüşkün 'düğüm'. tüg- 'düğümlemek' fiiliyle ilgili görünür;
+  bunu söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kim, bicim: düüşkün, yazi: дүүшкүн, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "knot": дүүшкүн', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: düüşkin, yazi: дуушкин, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "knot": дуушкин', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: düüşkün, yazi: дүүшкүн, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "knot": дүүшкүн; apertium-tyv.tyv.lexc: anlamı "узел"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

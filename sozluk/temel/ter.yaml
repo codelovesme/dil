@@ -1,0 +1,56 @@
+kavram: ter
+ingilizce: sweat
+anlam: Deriden çıkan tuzlu sıvı.
+dogrulandi: false
+kokler:
+- kok: ter
+  koken: türkçe
+  ana_turkce: '*tẹr'
+  kaynak: elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; tdk-portal; nisanyan; cuvasca-etimoloji;
+    tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ter.yaml).
+  tarihi:
+    otk: ter
+    xqa: ter
+    qwm: ter
+  bicimler:
+    alt: ter
+    atv: ter
+    aze: tär
+    bak: tir
+    cjs: ter
+    crh: ter
+    fuyu: dir
+    gag: ter
+    kaa: ter
+    kaz: ter
+    kdr: ter
+    kerkuk: ter
+    kir: ter
+    kjh: tir
+    klj: tär
+    kmz: der
+    krc: ter
+    kum: ter
+    nog: ter
+    sty: tir
+    tat: tir
+    tuk: der
+    tur: ter
+    uig: tär
+    uum: ter
+    uzb: ter
+    ybe: ter
+    chv:
+      bicim: tar
+      miras: true
+    tyv: der
+- kok: kölöhün
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kölöhün.yaml).
+  bicimler:
+    dlg: kölöhün
+    sah: kölöhün
+yok: []
+tarihi_yok: []

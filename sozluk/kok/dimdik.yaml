@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: dimdik
+anlam: gaga
+koken: belirsiz
+kavramlar:
+- gaga
+etimoloji: Azerbaycan Türkçesi dimdik, Kaşkay Türkçesi dimdig, Halaçça dunduk 'gaga'. Wiktionary
+  (dimdik maddesi) tint- 'aramak' fiilinden türemiş olabileceğini söyler, kesin bulmaz. Yakın çevrede
+  başka kaynak bulunamadığı için belirsiz yazıldı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: dimdik, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": dimdik', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: dunduk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": dunduk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: dimdig, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": dimdig', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,122 @@
+kavram: bakır
+ingilizce: copper
+anlam: Kızıl renkli maden.
+dogrulandi: false
+kokler:
+- kok: bakır
+  koken: türkçe
+  ana_turkce: '*bakïr'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bakır.yaml).
+  tarihi:
+    otk: bakır
+    xqa: bakır
+    qwm: bagır
+  bicimler:
+    alt:
+      bicim: bakır
+      tercih: 0.5
+    bak: bakır
+    clw: pağır
+    crh: bakır
+    gag: bakır
+    jct: bakır
+    kaa:
+      bicim: bakır
+      tercih: 0.5
+    kaz: bakır
+    kdr: bağır
+    kir:
+      bicim: bakır
+      tercih: 0.5
+    kjh:
+      bicim: pağır
+      tercih: 0.5
+    krc: bağır
+    kum: bağır
+    nog: bakır
+    sty: pağır
+    sty-baraba: pakır
+    tat: bakır
+    tuk:
+      bicim: bakır
+      tercih: 0.25
+    tur: bakır
+    ybe: bahɢər
+    chv:
+      bicim: păxăr
+      miras: true
+    uum: bağır
+- kok: mis
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mis.yaml).
+  bicimler:
+    aze: mis
+    kaa: mıs
+    kaz: mıs
+    klj: mis
+    kmz: mis
+    tuk: mis
+    uig: mis
+    uzb: mis
+- kok: yez
+  koken: türkçe
+  ana_turkce: '*yeŕ'
+  kaynak: clauson; gronbech-kuman; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yez.yaml).
+  bicimler:
+    alt: des
+    atv: 'yes'
+    cjs: çes
+    fuyu: ces
+    kaz:
+      bicim: jez
+      tercih: 0.5
+    kim: çes
+    kir:
+      bicim: jez
+      tercih: 0.5
+    kjh: çis
+    sah:
+      bicim: ces
+      tercih: 0.5
+    soyot: çes
+    sty: 'yes'
+    tyv: çes
+    uum:
+      bicim: cez
+      tercih: 0.5
+- kok: altun
+  koken: türkçe
+  ana_turkce: '*altūn'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/altun.yaml).
+  bicimler:
+    dlg: altan
+    sah: altan
+- kok: kola
+  koken: türkçe
+  ana_turkce: '*kōla'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kola.yaml).
+  bicimler:
+    atv:
+      bicim: kola
+      tercih: 0.5
+    tyv:
+      bicim: xola
+      tercih: 0.5
+    ybe: kola
+- kok: kazan-bakır
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kazan-bakır.yaml).
+  bicimler:
+    clw:
+      bicim: kazan
+      tercih: 0.5
+yok: []
+tarihi_yok: []

@@ -1,11 +1,13 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: altun
-anlam: altın
+anlam: altın; bakır
 koken: türkçe
 ana_turkce: '*altūn'
 kavramlar:
 - altin
+- bakir
 etimoloji: Ana Türkçe *altūn 'altın' (Clauson s. 131; Wiktionary). Moğolca altan ile eş kökenlidir.
+  Sahaca ve Dolgancada altan 'bakır' anlamına geçmiştir (Wiktionary, алтан maddeleri).
 kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
   nisanyan
 
@@ -49,6 +51,8 @@ taniklar:
   - {dil: uzb, bicim: oltin, kaynak: elegant-lexicon; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "gold": oltin; apertium-uzb.uzb.lexc: anlamı "gold"; UD_Uzbek-UzUDT/UT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/altūn; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
   - {dil: ybe, bicim: altım, yazi: aʰltïm, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gold": aʰltïm', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: aze, bicim: altun, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''gold'': altun; apertium-aze.aze.lexc: anlamı "gold"; Wiktionary Reconstruction:Proto-Turkic/altūn; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: altan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": altan', anlam: bakır, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: altan, yazi: алтан, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "copper": алтан; apertium-sah.sah.lexc: anlamı "медь"; tatoeba sah_sentences: 1 kez', anlam: bakır, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
 
 yok: {}
 tarihi_yok: {}

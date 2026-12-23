@@ -1,0 +1,115 @@
+kavram: çekiç
+ingilizce: hammer
+anlam: Çivi çakmaya, maden dövmeye yarayan araç.
+dogrulandi: false
+kokler:
+- kok: balka
+  koken: türkçe
+  ana_turkce: '*balka'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/balka.yaml).
+  bicimler:
+    kaa: balğa
+    kaz: balğa
+    kir: balka
+    sty: palkä
+    uig: bolka
+    uzb: bolğa
+- kok: maska
+  koken: türkçe
+  ana_turkce: '*baska'
+  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/maska.yaml).
+  bicimler:
+    alt: maska
+    cjs: maska
+    kjh: pasxa
+    tyv: maska
+- kok: çeküç
+  koken: belirsiz
+  kaynak: clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çeküç.yaml).
+  tarihi:
+    xqa: çekük
+    qwm: çakuç
+    chg: çöküç
+  bicimler:
+    aze: çäkic
+    bak: sükeş
+    crh: çöküç
+    kaa: şökkiş
+    kdr: çokuç
+    klj: çäkkuş
+    krc: çögüç
+    kum: çöküç
+    nog: şökiş
+    sty: tsügets
+    tat: çükeç
+    tuk: çekiç
+    tur: çekiç
+    uum: çakuç
+    gag: çekiç
+- kok: aluka
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aluka.yaml).
+  bicimler:
+    atv:
+      bicim: alka
+      tercih: 0.5
+    dlg: alta
+    kim: alağa
+    soyot: alaha
+    tyv:
+      bicim: alaga
+      tercih: 0.5
+- kok: molotok
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/molotok.yaml).
+  bicimler:
+    chv: mălatuk
+    clw: malatok
+- kok: tokımak
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tokımak.yaml).
+  bicimler:
+    klj: tokmak
+- kok: ötüye
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ötüye.yaml).
+  bicimler:
+    sah: ötüye
+- kok: halta
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/halta.yaml).
+  bicimler:
+    dlg: halta
+- kok: taptavış
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/taptavış.yaml).
+  bicimler:
+    nog:
+      bicim: taptavış
+      tercih: 0.5
+- kok: soñkap
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/soñkap.yaml).
+  bicimler:
+    ybe: soñkap
+- kok: çokan
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çokan.yaml).
+  bicimler:
+    gag:
+      bicim: çokan
+      tercih: 0.5
+yok: []
+tarihi_yok: []

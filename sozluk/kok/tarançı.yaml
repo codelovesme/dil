@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tarançı
+anlam: serçe
+koken: belirsiz
+kavramlar:
+- serce
+etimoloji: Kırgızca tarançı 'serçe'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kir, bicim: tarançı, yazi: таранчы, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sparrow": таранчы; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

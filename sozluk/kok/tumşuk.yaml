@@ -1,0 +1,53 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tumşuk
+anlam: gaga; burun
+koken: türkçe
+ana_turkce: '*tumšuk'
+kavramlar:
+- burun
+- gaga
+etimoloji: Ortak Türkçe *tumšuk 'gaga' (Clauson s. 509; Räsänen s. 499; Wiktionary). Clauson 'damlamak'
+  anlamlı bir fiilden türetir, kesin değildir. Tuvaca dumçuk ve Güney Altayca tumçuk 'burun' için
+  de kullanılır (Tatarintsev, думчук maddesi).
+kaynak: savelyev-turkic; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+  tatarintsev-tuvaca
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: tumşuk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": tumšuk', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: tumşuk, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 509; Dankoff & Kelly 1985, dizin, madde tumšuq 236; Elegant Lexicon, "beak": tumšuq', anlam: gaga, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: tumşuk, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde tumşuk', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {atif: 'baskakov1947; ASJP ALTAI: tumçuk', bicim: tumçuk, dil: alt, kaynak: savelyev-turkic; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: alt, bicim: tumçuk, yazi: тумчук, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": тумчук; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: tunçuk, yazi: тунчук, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: tomşok, yazi: томшоҡ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: tunçuk, yazi: тунчуқ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": тунчуқ', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: tumjuk, yazi: тумжуқ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": тумжуқ', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: tumsık, yazi: тумсық, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "beak": тумсық; apertium-kaa.kaa.lexc: sözlükte var', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: tumsık, yazi: тұмсык, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": тұмсык; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kim, bicim: tuncuk, yazi: туньҷуӄ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": туньҷуӄ', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: tumşuk, yazi: тумшук, kaynak: elegant-lexicon; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": тумшук; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: tumzux, yazi: тумзух, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": тумзух; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: tumus, yazi: тумус, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": тумус; apertium-sah.sah.lexc: anlamı "bill, beak"; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: sty, bicim: tomşok, yazi: томшоҡ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": томшоҡ', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: tomşık, yazi: томшык, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": томшык; apertium-tat.tat.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: tumşuk, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: tumşuk, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: tumşuk, yazi: تۇمسۇق, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": تۇمسۇق; apertium-uig.uig.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: tumşuk, yazi: tumshuk, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": tumshuk; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: ybe, bicim: tımsığ, yazi: tïmsïɣ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": tïmsïɣ', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: dumçuk, yazi: думчук, kaynak: elegant-lexicon; tatarintsev-tuvaca; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "beak": думчук; Tatarintsev, madde думчук; Wiktionary Reconstruction:Proto-Turkic/tumšuk; sayfanın kaynakları: clauson', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, wiktionary-ana-turkce], anlam: [elegant-lexicon, tatarintsev-tuvaca, wiktionary-ana-turkce]}}
+
+yok:
+  sty-baraba: yerine murın (burun)
+  aze: yerine burun (burun)
+  crh: yerine burun (burun)
+  dlg: yerine munnu (burun)
+  gag: yerine burnu (burun)
+  krc: yerine burun (burun)
+  kdr: yerine burun (burun)
+  klj: yerine burın (burun)
+  kum: yerine burun (burun)
+  nog: yerine burın (burun)
+  slr: yerine purnı (burun)
+  chv: yerine sămsa (burun)
+tarihi_yok: {}

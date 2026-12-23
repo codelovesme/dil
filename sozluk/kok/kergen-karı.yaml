@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kergen-karı
+anlam: karı
+koken: alıntı:mn
+kavramlar:
+- kari
+etimoloji: Moğolca gergen 'karı' sözünden (Wiktionary, Sahaca кэргэн maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: kergen, yazi: кэргэн, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "wife": кэргэн; apertium-sah.sah.lexc: anlamı "family, family member"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

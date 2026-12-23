@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: abuçka
+anlam: yaşlı adam; koca
+koken: türkçe
+ana_turkce: '*abučka'
+kavramlar:
+- koca
+etimoloji: Ana Türkçe *abučka 'koca, yaşlı adam' (Wiktionary, упӑшка ve ашак maddeleri). Tatarintsev
+  (ашак maddesi) Tuvaca aşak ile Kırgızca abışka gibi biçimleri aba sözüne bağlar.
+kaynak: elegant-lexicon; northeuralex; wiktionary-madde; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: duha, bicim: aşşak, yazi: aššak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": aššak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: aşnak, yazi: ашняӄ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ашняӄ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: aşşak, yazi: ашшяқ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ашшяқ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: upăşka, yazi: упӑшка, kaynak: northeuralex; elegant-lexicon; wiktionary-madde; apertium; tatoeba, atif: 'NorthEuraLex ''husband'': упӑшка; Elegant Lexicon, "husband": упӑшка; Wiktionary, упӑшка: *abučka; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, wiktionary-madde, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, wiktionary-madde]}}
+  - {dil: tyv, bicim: aşak, yazi: ашак, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "husband": ашак; Tatarintsev, madde ашак; apertium-tyv.tyv.lexc: anlamı "старик"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+
+yok: {}
+tarihi_yok: {}

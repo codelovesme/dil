@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çeküç
+anlam: çekiç
+koken: belirsiz
+kavramlar:
+- cekic
+etimoloji: Karahanlıca çekük 'çekiç' (Clauson s. 415). Clauson Türkçe sayar ve Farsçaya geçip geri
+  alındığını söyler; Wiktionary Ana Türkçe *čeküč kurar ama Farsça ile ilişkisini karışık bulur (Başkurtça
+  сүкеш maddesi). Nişanyan ise Farsça çakuş sözünden alıntı sayar, Avestaca çakuş biçimini gösterir.
+  Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
+kaynak: clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; tdk-portal;
+  nisanyan
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: çekük, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 415; Dankoff & Kelly 1985, dizin, madde čäkäk 409', anlam: çekiç, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: çakuç, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde çakuç', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: çöküç, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde çöküç', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: aze, bicim: çäkic, yazi: çǝkic, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": çǝkic', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: sükeş, yazi: сүкеш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "hammer": сүкеш; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: çöküç, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "hammer": çöküç; apertium-crh.crh.lexc: anlamı "молоток"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kaa, bicim: şökkiş, yazi: шөккиш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": шөккиш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: çokuç, yazi: чёкюч, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": чёкюч', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: çäkkuş, yazi: čäkkụ̄š, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": čäkkụ̄š', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: çögüç, yazi: чёгюч, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": чёгюч', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: çöküç, yazi: чёкюч, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": чёкюч', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: şökiş, yazi: шоькиш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "hammer": шоькиш; apertium-nog.nog.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: tsügets, yazi: цүгец, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": цүгец', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: çükeç, yazi: чүкеч, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "hammer": чүкеч; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 11 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: çekiç, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": çekiç', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: çekiç, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "hammer": çekiç; TDK Güncel Türkçe Sözlük, madde çekiç; Nişanyan Sözlük, madde çekiç; apertium-tur.tur.lexc: anlamı "hammer"; tatoeba tur_sentences: 29 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: çakuç, yazi: чакуч, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": чакуч', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: çekiç, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": çekiç', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
