@@ -1,15 +1,26 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: karı
-anlam: '"yaşlı; karı, eş"'
+anlam: yaşlı; karı, eş
 koken: türkçe
 ana_turkce: '*karï'
 kavramlar:
 - kadin
-etimoloji: karı 'yaşlı'; Gagavuzcada 'kadın'.
-kaynak: savelyev-turkic
+- kari
+etimoloji: Ana Türkçe *karï 'yaşlı' (Clauson s. 644; Wiktionary, karı maddesi); karı- 'yaşlanmak'
+  fiilindendir (Nişanyan). 15. yüzyıldan sonra Oğuzcada 'yaşlı kadın' ve 'evli kadın' anlamına geçmiştir
+  (Nişanyan). Gagavuzcada 'kadın'.
+kaynak: savelyev-turkic; clauson; dankoff-kelly; elegant-lexicon; northeuralex; tdk-portal; nisanyan
 
 taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: karı, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 644; Dankoff & Kelly 1985, dizin, madde qari 543', anlam: yaşlı, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: karı, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: crh, bicim: karı, yazi: qarı, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wife": qarı; apertium-crh.crh.lexc: anlamı "дружина"', anlam: karı (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: karı, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wife": karı; apertium-gag.gag.lexc: sözlükte var', anlam: karı (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: karı, yazi: qarï, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": qarï', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: ğarï, yazi: ġärí, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": ġärí', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: karı, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''wife'': karı; Elegant Lexicon, "wife": karı; TDK Güncel Türkçe Sözlük, madde karı; Nişanyan Sözlük, madde karı; apertium-tur.tur.lexc: anlamı "wife"; tatoeba tur_sentences: 82 kez; UD_Turkish-BOUN/IMST: baş biçim', anlam: karı (eş), denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: xarı, yazi: хары, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": хары', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: kerrï, yazi: ḳērrı̭, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": ḳērrı̭', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   krc: yerine tişiriw (tişi)
@@ -20,13 +31,11 @@ yok:
   atv: yerine kat (katun, alıntı:sogd)
   aze: yerine kadın (katun, alıntı:sogd)
   bak: yerine katın (katun, alıntı:sogd)
-  crh: yerine kadın (katun, alıntı:sogd)
   kaa: yerine katın (katun, alıntı:sogd)
   kdr: yerine katın (katun, alıntı:sogd)
   kum: yerine katın giši (katun, alıntı:sogd)
   clw: yerine katkizi (katun, alıntı:sogd)
   slr: yerine katın kiş (katun, alıntı:sogd)
-  tur: yerine kadın (katun, alıntı:sogd)
   uzb: yerine xotin (katun, alıntı:sogd)
   kjh: yerine ipçi kizi (ipçi)
   alt: yerine üy kiji (üy)

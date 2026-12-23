@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yez
+anlam: pirinç (maden); bakır
+koken: türkçe
+ana_turkce: '*yeŕ'
+kavramlar:
+- bakir
+etimoloji: Ana Türkçe *yeŕ 'bakır, pirinç' (Wiktionary, жез maddesi). Clauson (s. 982) alıntı olabileceğini
+  düşünür ama veren dili göstermez. Moğolca zes 'bakır' ile ortaktır. Kazakça ve Kırgızcada 'pirinç'.
+kaynak: clauson; gronbech-kuman; elegant-lexicon
+
+taniklar:
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: yez, kaynak: clauson; gronbech-kuman, atif: 'Clauson s. 982; Grønbech, Kuman sözlüğü, madde yez', anlam: pirinç, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson, gronbech-kuman], anlam: [clauson, gronbech-kuman]}}
+  - {dil: alt, bicim: des, yazi: jec, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": jec', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: 'yes', yazi: јес, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": јес', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: çes, yazi: чес, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": чес', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: ces, yazi: jes, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": jes', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: jez, yazi: жез, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "copper": жез; apertium-kaz.kaz.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: çes, yazi: чес, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": чес', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: jez, yazi: жез, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "copper": жез; apertium-kir.kir.lexc: anlamı "copper"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kjh, bicim: çis, yazi: чис, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "copper": чис; apertium-kjh.kjh.lexc: anlamı "медь"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: sah, bicim: ces, yazi: дьэс, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "copper": дьэс; apertium-sah.sah.lexc: anlamı "красная медь"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: çes, yazi: чес, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": чес', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: 'yes', yazi: йес, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": йес', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: çes, yazi: чес, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "copper": чес; apertium-tyv.tyv.lexc: anlamı "медь"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: cez, yazi: җез, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": җез', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

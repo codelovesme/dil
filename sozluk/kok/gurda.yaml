@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gurda
+anlam: böbrek
+koken: alıntı:fa
+kavramlar:
+- bobrek
+etimoloji: Farsça gurda 'böbrek' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kmz, bicim: gurdä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": gurdä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,185 @@
+kavram: koca
+ingilizce: husband
+anlam: Kadının evli olduğu erkek.
+dogrulandi: false
+kokler:
+- kok: er
+  koken: türkçe
+  ana_turkce: '*ẹr'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
+    clauson; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/er.yaml).
+  tarihi:
+    otk: er
+    xqa: er
+    qwm: er
+  bicimler:
+    atv: eeri
+    aze: är
+    bak: ir
+    cjs: er
+    clw: er
+    crh: er
+    dlg: är
+    fuyu: ir
+    jct: er
+    kaa: er
+    kaz: er
+    kdr: er
+    kerkuk: er
+    kim: er
+    kir: er
+    kjh: iri
+    klj: här
+    kmz: er
+    krc: er
+    kum: er
+    nog: er
+    qxq: är
+    sah: er
+    soyot: er
+    sty: ir
+    sty-baraba: är
+    tat: ir
+    tuk: är
+    uig: er
+    uzb: er
+- kok: koca
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koca.yaml).
+  bicimler:
+    crh:
+      bicim: koca
+      tercih: 0.5
+    gag: koca
+    jct:
+      bicim: koca
+      tercih: 0.5
+    kerkuk:
+      bicim: koca
+      tercih: 0.5
+    tur: koca
+    uum: xoca
+- kok: abuçka
+  koken: türkçe
+  ana_turkce: '*abučka'
+  kaynak: elegant-lexicon; northeuralex; wiktionary-madde; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/abuçka.yaml).
+  bicimler:
+    duha: aşşak
+    kim: aşnak
+    soyot: aşşak
+    chv:
+      bicim: upăşka
+      miras: true
+    tyv: aşak
+- kok: öbögön
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öbögön.yaml).
+  bicimler:
+    alt: öbögön
+    atv:
+      bicim: öbögön
+      tercih: 0.5
+- kok: kişi
+  koken: türkçe
+  ana_turkce: '*kiĺi'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly;
+    elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kişi.yaml).
+  bicimler:
+    kerkuk:
+      bicim: kişi
+      tercih: 0.5
+    kmz:
+      bicim: kişi
+      tercih: 0.5
+    qxq:
+      bicim: kişi
+      tercih: 0.5
+- kok: küdegü
+  koken: türkçe
+  ana_turkce: '*küdegü'
+  kaynak: clauson; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küdegü.yaml).
+  bicimler:
+    kaa:
+      bicim: küyeö
+      tercih: 0.5
+    kaz: küyeu
+    kir: küyöö
+    nog:
+      bicim: kiev
+      tercih: 0.5
+- kok: kergen
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kergen.yaml).
+  bicimler:
+    sah:
+      bicim: kergen
+      tercih: 0.5
+- kok: akay
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/akay.yaml).
+  bicimler:
+    crh: akay
+- kok: bay
+  koken: türkçe
+  ana_turkce: '*bāy'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bay.yaml).
+  bicimler:
+    nog:
+      bicim: bay
+      tercih: 0.5
+- kok: ādam-koca
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ādam-koca.yaml).
+  bicimler:
+    tuk:
+      bicim: adam
+      tercih: 0.5
+- kok: yoldaş
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yoldaş.yaml).
+  bicimler:
+    tuk:
+      bicim: yoldaş
+      tercih: 0.5
+- kok: refik
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/refik.yaml).
+  bicimler:
+    crh:
+      bicim: refik
+      tercih: 0.25
+- kok: mard
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mard.yaml).
+  bicimler:
+    uum:
+      bicim: merd
+      tercih: 0.5
+- kok: kuziğı
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuziğı.yaml).
+  bicimler:
+    ybe: kuziğı
+- kok: xarsı
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xarsı.yaml).
+  bicimler:
+    slr: xarsı
+yok: []
+tarihi_yok: []

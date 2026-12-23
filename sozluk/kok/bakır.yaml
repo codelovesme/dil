@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bakır
+anlam: bakır
+koken: türkçe
+ana_turkce: '*bakïr'
+kavramlar:
+- bakir
+etimoloji: Ana Türkçe *bakïr 'bakır' (Clauson s. 317; Wiktionary); Çuvaşça păxăr aynı köktendir (Fedotov,
+  ПАХАР maddesi).
+kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+  tdk-portal; nisanyan; cuvasca-etimoloji
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: bakır, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 317; Wilkens 2021, madde bakır; Elegant Lexicon, "copper": bakır', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: bakır, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 317; Dankoff & Kelly 1985, dizin, madde baqir 181; Elegant Lexicon, "copper": baqir', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: bagır, kaynak: clauson; gronbech-kuman, atif: 'Clauson s. 317; Grønbech, Kuman sözlüğü, madde bagır', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson, gronbech-kuman], anlam: [clauson, gronbech-kuman]}}
+  - {dil: alt, bicim: bakır, yazi: бакыр, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: bakır, yazi: баҡыр, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": баҡыр; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: clw, bicim: pağır, yazi: paaɣïr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": paaɣïr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: bakır, yazi: baqır, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": baqır; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: bakır, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": bakır; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: jct, bicim: bakır, yazi: baqïr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": baqïr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: bakır, yazi: baqır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: bakır, yazi: бақыр, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": бақыр; apertium-kaz.kaz.lexc: sözlükte var; tatoeba kaz_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kdr, bicim: bağır, yazi: багъыр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": багъыр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: bakır, yazi: бакыр, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: pağır, yazi: пағыр, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: bağır, yazi: багъыр, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": багъыр; apertium-krc.krc.lexc: anlamı "copper"; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: bağır, yazi: багъыр, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": багъыр; apertium-kum.kum.lexc: anlamı "хим. медь"; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: bakır, yazi: бакыр, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": бакыр; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: sty, bicim: pağır, yazi: пағыр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": пағыр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: pakır, yazi: пақыр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": пақыр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: bakır, yazi: бакыр, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": бакыр; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 11 kez; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: bakır, yazi: bakyr, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: bakır, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "copper": bakır; TDK Güncel Türkçe Sözlük, madde bakır; Nişanyan Sözlük, madde bakır; apertium-tur.tur.lexc: anlamı "copper"; tatoeba tur_sentences: 24 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: ybe, bicim: bahɢər, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: păxăr, yazi: пӑхӑр, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "copper": пӑхӑр; Fedotov, madde ПАХАР; apertium-chv.chv.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/bakïr; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, cuvasca-etimoloji, wiktionary-ana-turkce]}}
+  - {dil: uum, bicim: bağır, yazi: бағыр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": бағыр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

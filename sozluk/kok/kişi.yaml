@@ -1,14 +1,22 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: kişi
-anlam: '"kişi, insan"'
+anlam: '"kişi, insan"; koca'
 koken: türkçe
 ana_turkce: '*kiĺi'
-kavramlar: [kisi, er]
-etimoloji: Ana Türkçe *kiĺi (Wiktionary). Ortak Türkçe kişi; Kıpçak-Bulgar'da keşe, Sahacada
-  kihi, Güney Sibirya'da kiji, kizi.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
+kavramlar:
+- kisi
+- er
+- koca
+- kari
+etimoloji: Ana Türkçe *kiĺi (Wiktionary). Ortak Türkçe kişi; Kıpçak-Bulgar'da keşe, Sahacada kihi,
+  Güney Sibirya'da kiji, kizi. Kerkük ağzında ve İran'daki Oğuz ağızlarında 'koca'; Eski Uygurcada
+  ve Kaşgarlı'nın Yağma tanıklığında 'karı' anlamı da vardır (Wilkens; Dankoff ve Kelly, madde 544).
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly;
+  elegant-lexicon
 
 taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: kişi, kaynak: wilkens-eski-uygurca, atif: 'Wilkens 2021, madde kiši', anlam: karı (eş), denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kişi, kaynak: dankoff-kelly, atif: 'Dankoff & Kelly 1985, dizin, madde kisi 544', anlam: karı (eş); Yağma, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
   - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde kişi', bicim: kişi, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}
   - {atif: 'clauson1972; Wilkens 2021, madde kiši', bicim: kişi, dil: otk, kaynak: savelyev-turkic; wilkens-eski-uygurca, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), yuzyil: 8-14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 4 kez; ASJP BASHKIR: keşe', bicim: keşe, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba; asjp, yazi: кеше, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
@@ -34,6 +42,9 @@ taniklar:
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 37 kez; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA: kihi', bicim: kihi, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, yazi: киһи, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: dmitrijeva1981, bicim: kişi, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {anlam: erkek, atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 19 kez; ASJP AZERBAIJANI: kişi', bicim: kişi, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: kerkuk, bicim: kişi, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": kişi', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: kişi, yazi: kiši, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": kiši', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: kişi, yazi: kiši, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": kiši', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   chv: yerine şın (şın)

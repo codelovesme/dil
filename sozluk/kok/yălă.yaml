@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yălă
+anlam: düğüm; ilmek
+koken: türkçe
+kavramlar:
+- dugum
+etimoloji: Çuvaşça yălă 'ilmek, düğüm'. Fedotov (ЙАЛА maddesi) il- 'iliştirmek' fiilinden türeyen
+  ilik, ilmek sözleriyle birleştirir.
+kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: yălă, yazi: йӑлӑ, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji, atif: 'NorthEuraLex ''knot'': йӑлӑ; Elegant Lexicon, "knot": йӑлӑ; Fedotov, madde ЙАЛА', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

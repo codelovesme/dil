@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yoldaş
+anlam: yol arkadaşı; koca
+koken: türkçe
+kavramlar:
+- koca
+etimoloji: yol ve -daş ekinden (Wiktionary, yoldaş maddesi). Türkmencede 'koca' için de kullanılır.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tuk, bicim: yoldaş, yazi: ýoldaş, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "husband": ýoldaş; apertium-tuk.tuk.lexc: anlamı "friend"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

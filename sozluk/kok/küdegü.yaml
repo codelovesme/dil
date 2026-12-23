@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: küdegü
+anlam: güveyi; koca
+koken: türkçe
+ana_turkce: '*küdegü'
+kavramlar:
+- koca
+etimoloji: Ana Türkçe *küdegü 'güveyi' (Clauson s. 703; Wiktionary, күйеу ve күйөө maddeleri). Kıpçak
+  dillerinde 'koca' anlamına genişlemiştir.
+kaynak: clauson; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: küdegü, kaynak: clauson, atif: Clauson s. 703, anlam: güveyi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaa, bicim: küyeö, yazi: күйеў, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": күйеў', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: küyeu, yazi: күйеу, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "husband": күйеу; apertium-kaz.kaz.lexc: anlamı "groom"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kir, bicim: küyöö, yazi: күйөө, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "husband": күйөө; apertium-kir.kir.lexc: anlamı "husband"; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: kiev, yazi: киев, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "husband": киев; apertium-nog.nog.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

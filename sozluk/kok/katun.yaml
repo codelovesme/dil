@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: katun
+anlam: hanım; karı, eş; kadın
+koken: alıntı:sogd
+kavramlar:
+- kari
+etimoloji: Soğdca xwatēn 'hükümdar eşi' sözünden (Clauson s. 602; Nişanyan, hatun ve kadın maddeleri;
+  Nişanyan Hotan Sakacasını da olası kaynak gösterir). Wiktionary Ana Türkçe *xātun kurar. Tuvaca
+  kadaay ve Soyotça kaday için Wiktionary aynı kökü verir. Alıntı olduğu için seçilmez.
+kaynak: clauson; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: katun, kaynak: clauson; elegant-lexicon, atif: 'Clauson s. 602; Elegant Lexicon, "wife": hatun', anlam: hanım; karı, denetim: {durum: dogrulandi, bicim: [clauson, elegant-lexicon], anlam: [clauson, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: katun, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 602; Dankoff & Kelly 1985, dizin, madde qatun 206', anlam: hanım, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: hatun, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde hatun', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: atv, bicim: kaat, yazi: каат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": каат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: katın, yazi: ҡатын, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''wife'': ҡатын; Elegant Lexicon, "wife": ҡатын; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: cjs, bicim: kat, yazi: қат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": қат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: ka dım, yazi: 'қа:дым', kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": қа:дым', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: duha, bicim: gatay, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": gatay', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: kadın, yazi: qadïn, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": qadïn', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: katın, yazi: катын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": катын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: katın, yazi: катын, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wife": катын; apertium-kir.kir.lexc: anlamı "wife of the хан"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kjh, bicim: xat, yazi: хат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": хат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: katın, yazi: къатын, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wife": къатын; apertium-krc.krc.lexc: anlamı "1) женщина"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kum, bicim: katın, yazi: къатын, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "wife": къатын; apertium-kum.kum.lexc: anlamı "женщина"; tatoeba kum_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: xatın, yazi: хатын, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wife": хатын; apertium-nog.nog.lexc: anlamı "жена"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: kaday, yazi: қадай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": қадай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: katın, yazi: ҡатын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": ҡатын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: katın, yazi: қатын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": қатын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: xatın, yazi: хатын, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''wife'': хатын; Elegant Lexicon, "wife": хатын; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 345 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tyv, bicim: kaday, yazi: кадай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wife": кадай; apertium-tyv.tyv.lexc: anlamı "жена"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: xotun, yazi: خوتۇن, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "wife": خوتۇن; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: xatın, yazi: хатын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": хатын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

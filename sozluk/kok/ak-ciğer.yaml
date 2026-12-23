@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ak-ciğer
+anlam: akciğer
+koken: alıntı:fa
+kavramlar:
+- akciger
+etimoloji: ak ile Farsça cigar 'karaciğer' sözünün birleşiği (Nişanyan; Wiktionary). Gagavuzca ve
+  Urumcada beyaz + ciğer de vardır. Anlamı taşıyan parça alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: ağ ciyär, yazi: ağ ciyər, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lung": ağ ciyər', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: akciger, yazi: aqciger, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lung": aqciger', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: akcer, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lung": akcer', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: akciğer, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "lung": akciğer; TDK Güncel Türkçe Sözlük, madde akciğer; Nişanyan Sözlük, madde akciğer; apertium-tur.tur.lexc: anlamı "lung"; tatoeba tur_sentences: 35 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: axciger, yazi: ахҗигер, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lung": ахҗигер', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

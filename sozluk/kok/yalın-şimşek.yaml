@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yalın-şimşek
+anlam: alev; şimşek
+koken: türkçe
+ana_turkce: '*yalïn'
+kavramlar:
+- simsek
+etimoloji: Ana Türkçe *yalïn 'alev' (Wiktionary, yalın maddesi). Altay dillerinde ve Hakasçada 'şimşek'
+  anlamındadır; Güney Altayca yalkın aynı aileden görünür. Eşlemeler bizimdir.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: jalkın, yazi: jалкын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": jалкын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: yaalın, yazi: јаалын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": јаалын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: çalın, yazi: чалын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": чалын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: yalın, yazi: йалын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": йалын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

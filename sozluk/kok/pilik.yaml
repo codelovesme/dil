@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: pilik
+anlam: kirpik
+koken: alıntı:fa
+kavramlar:
+- kirpik
+etimoloji: İran'daki bir Oğuz ağzında pilik ~ pülk 'kirpik'. Farsça pilk 'göz kapağı' sözüyle uyuşur;
+  eşleme bizimdir. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kmz, bicim: gözläri pülki, yazi: gọ̈zlärị pülki, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eyelash": gọ̈zlärị pülki', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

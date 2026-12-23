@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kōr
+anlam: kör
+koken: alıntı:fa
+kavramlar:
+- kor
+etimoloji: Farsça kōr 'kör' sözünden (Nişanyan; Fedotov, СУККАР maddesi; Wiktionary, kör maddesi).
+  Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: kor, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''blind'': kor; Elegant Lexicon, "blind": kor', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: crh, bicim: kör, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": kör', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: kör, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blind": kör; apertium-gag.gag.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: ili, bicim: kȯr, yazi: kȯr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": kȯr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: gör, yazi: гөр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blind": гөр; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: kör, yazi: көр, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''blind'': көзсіз/көр/көр_соқыр; Elegant Lexicon, "blind": көр; apertium-kaz.kaz.lexc: anlamı "blind"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kerkuk, bicim: kȯr, yazi: kór, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": kór', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: kör, yazi: көр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": көр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: kuᵒr, yazi: kūᵒr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": kūᵒr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: kor, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": kor', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: kȫr, yazi: kȫr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": kȫr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: kör, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''blind'': kör; Elegant Lexicon, "blind": kör; TDK Güncel Türkçe Sözlük, madde kör; Nişanyan Sözlük, madde kör; apertium-tur.tur.lexc: anlamı "blind"; tatoeba tur_sentences: 201 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uig, bicim: kor, yazi: كور, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blind": كور; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: kör, yazi: кӧр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": кӧр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: kör, yazi: koʻr, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''blind'': ko''r; Elegant Lexicon, "blind": koʻr; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

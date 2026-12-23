@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gaga
+anlam: gaga
+koken: belirsiz
+kavramlar:
+- gaga
+etimoloji: Türkçe gaga. Nişanyan kuş sesinden türemiş olabileceğini söyler ama kesin bulmaz; Räsänen
+  (s. 147) Arapça bir söze bağlar. Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
+kaynak: elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: crh, bicim: ğağa, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "beak": ğağa; apertium-crh.crh.lexc: anlamı "клюв"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: gaga, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": gaga', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: gaga, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "beak": gaga; TDK Güncel Türkçe Sözlük, madde gaga; Nişanyan Sözlük, madde gaga; apertium-tur.tur.lexc: anlamı "beak"; tatoeba tur_sentences: 8 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: gaga, yazi: гага, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": гага', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

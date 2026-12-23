@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: balay
+anlam: kör
+koken: alıntı:mn
+kavramlar:
+- kor
+etimoloji: Moğolca balay 'kör' sözünden (Wiktionary, Sahaca балай maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: dlg, bicim: bali, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": bali', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

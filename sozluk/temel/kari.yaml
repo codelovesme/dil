@@ -1,0 +1,231 @@
+kavram: karı
+ingilizce: wife
+anlam: Erkeğin evli olduğu kadın.
+dogrulandi: false
+kokler:
+- kok: karı
+  koken: türkçe
+  ana_turkce: '*karï'
+  kaynak: savelyev-turkic; clauson; dankoff-kelly; elegant-lexicon; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karı.yaml).
+  bicimler:
+    crh:
+      bicim: karı
+      tercih: 0.5
+    gag: karı
+    jct:
+      bicim: karı
+      tercih: 0.5
+    qxq: ğarï
+    tur: karı
+    uum:
+      bicim: xarı
+      tercih: 0.5
+    kerkuk: kerrï
+- kok: katun
+  koken: alıntı:sogd
+  kaynak: clauson; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/katun.yaml).
+  tarihi:
+    otk: katun
+    xqa: katun
+    chg: hatun
+  bicimler:
+    atv: kaat
+    bak: katın
+    cjs: kat
+    clw: ka dım
+    duha: gatay
+    jct:
+      bicim: kadın
+      tercih: 0.5
+    kdr: katın
+    kir: katın
+    kjh: xat
+    krc: katın
+    kum: katın
+    nog: xatın
+    soyot: kaday
+    sty: katın
+    sty-baraba: katın
+    tat: xatın
+    tyv: kaday
+    uig: xotun
+    uum:
+      bicim: xatın
+      tercih: 0.5
+- kok: ipçi
+  koken: türkçe
+  kaynak: savelyev-turkic; elegant-lexicon; gronbech-kuman
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ipçi.yaml).
+  tarihi:
+    otk: evçi
+    qwm: epçi
+  bicimler:
+    cjs: epçi
+    fuyu: ibdik
+- kok: üy
+  koken: türkçe
+  kaynak: savelyev-turkic; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üy.yaml).
+  bicimler:
+    krc: üydegi
+    alt:
+      bicim: üyi
+      tercih: 0.5
+    kim:
+      bicim: öğdääkii
+      tercih: 0.5
+    cjs:
+      bicim: endegi
+      tercih: 0.5
+- kok: ayāl
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayāl.yaml).
+  bicimler:
+    kaa: hayal
+    kaz: äyel
+    kir: ayal
+    tuk: ayal
+    uzb: ayol
+- kok: ˁavrat
+  koken: alıntı:ar
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ˁavrat.yaml).
+  bicimler:
+    aze: arvad
+    qxq: arvad
+- kok: abakay
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/abakay.yaml).
+  bicimler:
+    alt:
+      bicim: abakayı
+      tercih: 0.5
+    atv:
+      bicim: abakay
+      tercih: 0.5
+- kok: eş
+  koken: türkçe
+  ana_turkce: '*ẹ̄ĺ'
+  kaynak: clauson; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eş.yaml).
+  tarihi:
+    otk: eş
+  bicimler:
+    atv:
+      bicim: eş
+      tercih: 0.5
+    uum:
+      bicim: exli
+      tercih: 0.5
+    alt:
+      bicim: eji
+      tercih: 0.5
+- kok: kelin
+  koken: türkçe
+  ana_turkce: '*kẹlin'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kelin.yaml).
+  bicimler:
+    klj: kälün
+    kmz:
+      bicim: gelin
+      tercih: 0.5
+    ybe: keln
+- kok: oyox
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oyox.yaml).
+  bicimler:
+    sah: oyox
+- kok: arăm
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/arăm.yaml).
+  bicimler:
+    chv: arăm
+- kok: bisä
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bisä.yaml).
+  bicimler:
+    bak:
+      bicim: bisä
+      tercih: 0.5
+- kok: rafīqa
+  koken: alıntı:ar
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/rafīqa.yaml).
+  bicimler:
+    uig:
+      bicim: räpikä
+      tercih: 0.5
+    uzb:
+      bicim: rafika
+      tercih: 0.5
+- kok: zaˁīfa
+  koken: alıntı:ar
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zaˁīfa.yaml).
+  bicimler:
+    kaz:
+      bicim: zayıp
+      tercih: 0.5
+    kir:
+      bicim: zayı
+      tercih: 0.5
+- kok: xanım
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xanım.yaml).
+  bicimler:
+    qxq:
+      bicim: xanım
+      tercih: 0.5
+- kok: emegen
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/emegen.yaml).
+  bicimler:
+    alt:
+      bicim: emegeni
+      tercih: 0.5
+- kok: kergen-karı
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kergen-karı.yaml).
+  bicimler:
+    sah:
+      bicim: kergen
+      tercih: 0.5
+- kok: kurhayak
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kurhayak.yaml).
+  bicimler:
+    kim: korhınak
+    soyot: kurhayak
+    fuyu: gurtuyax
+- kok: apay
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/apay.yaml).
+  bicimler:
+    crh:
+      bicim: apay
+      tercih: 0.5
+- kok: kişi
+  koken: türkçe
+  ana_turkce: '*kiĺi'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly;
+    elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kişi.yaml).
+  tarihi:
+    otk: kişi
+    xqa: kişi
+  bicimler: {}
+yok: []
+tarihi_yok: []

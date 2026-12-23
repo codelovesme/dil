@@ -1,12 +1,14 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: bay
-anlam: zengin
+anlam: zengin; koca
 koken: türkçe
 ana_turkce: '*bāy'
 kavramlar:
 - zengin
+- koca
 etimoloji: Ana Türkçe *bāy 'zengin' (Clauson s. 384; Nişanyan; Wiktionary). Türkçede bugün yalnız
-  hitap sözüdür; 'zengin' anlamı eskimiştir. Tatarintsev de sözü Türkçe sayar.
+  hitap sözüdür; 'zengin' anlamı eskimiştir. Tatarintsev de sözü Türkçe sayar. Nogaycada kaynağımız
+  'koca' için de verir.
 kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce;
   northeuralex; tdk-portal; nisanyan; tatarintsev-tuvaca
 
@@ -47,6 +49,7 @@ taniklar:
   - {dil: uzb, bicim: boy, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''rich'': boy; Elegant Lexicon, "rich": boy; apertium-uzb.uzb.lexc: anlamı "rich"; tatoeba uzb_sentences: 1 kez; UD_Uzbek-UzUDT/UT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/bāy; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, apertium, wiktionary-ana-turkce]}}
   - {dil: ybe, bicim: pay, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rich": pay', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: tyv, bicim: bay, yazi: бай, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "rich": бай; Tatarintsev, madde бай I; apertium-tyv.tyv.lexc: anlamı "богатый"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+  - {dil: nog, bicim: bay, yazi: бай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": бай', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok: {}
 tarihi_yok: {}

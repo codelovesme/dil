@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: koca
+anlam: koca; yaşlı
+koken: alıntı:fa
+kavramlar:
+- koca
+etimoloji: Farsça xwāja 'efendi, saygın kişi' sözünden; hoca ile aynı sözdür (Nişanyan; Wiktionary
+  bu bağı olası sayar). 'Yaşlı' ve 'eş' anlamları Türkçede gelişmiştir. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: crh, bicim: koca, yazi: qoca, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "husband": qoca; apertium-crh.crh.lexc: anlamı "чоловік"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: koca, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": koca', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: koca, yazi: qoğa, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": qoğa', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: koca, yazi: ḳoca, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ḳoca', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: koca, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''husband'': koca; Elegant Lexicon, "husband": koca; TDK Güncel Türkçe Sözlük, madde koca; Nişanyan Sözlük, madde koca; apertium-tur.tur.lexc: anlamı "husband"; tatoeba tur_sentences: 98 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: xoca, yazi: хоҗа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": хоҗа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

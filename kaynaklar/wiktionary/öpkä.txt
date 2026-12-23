@@ -1,0 +1,76 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+According to Nişanyan, from {{suffix|trk-pro|*öp-|t1=to kiss|*-ge}}.<ref>{{R:tr:Nişanyan}}</ref>
+
+Unclear relationship with {{cog|mnc|ᡠᡶᡠᡥᡠ|t=lung}}.{{rfv-etym|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[lung]]
+# [[anger]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Descendants====
+*Oghur
+** {{desc|cv|ӳпке}}
+* {{desc|trk-cmn-pro|*öpke}}
+{{top3}}
+*Oghuz: '''*öwke''' ("anger"), '''*öwken''' ("lungs")
+** {{desc|trk-oat|اوكه|tr=öwke|اويكه|ايكن|اويكن|tr3=öyken|tr4=öyken|tr2=öyke|t1=anger|t2=anger|t3=lungs|t4=lungs}}
+*** {{desc|az|öfkə|öxbə|t=lungs; anger|t2=lungs}} (''dial.''), {{l|az|öfgə|t=lungs}} (''dial.''), {{l|az|öfkələnmək|t=to get angry}}
+*** {{desc|ota|اوفكه|tr=öfke|اويكه|tr2=öyke|اويكن|tr3=öyken|اويكهلنمك|tr4=öykelenmek|t=anger|t2=anger|t3=lungs|t4=to get angry}}
+**** {{desc|gag|üfke|t=anger}}
+**** {{desc|tr|öfke|öfkelenmek|öyke|t3=anger}} (''dialectal''), {{l|tr|öyken|t=lungs}} (''dialectal''), {{l|tr|övken|t=asthma}} (''dialectal''), {{l|tr|öykelenmek}} (''dialectal''), {{l|tr|övkelenmek}} (''dialectal'')
+** {{desc|slr|öxen|t=lungs}}
+** {{desc|tk|öýke|t=sadness|öýken|t2=lungs|öýkelemek}}
+* Karluk:
+** {{desc|xqa|اُبْكا|ts=öpke}}
+*** {{desc|chg|اوپکا|tr=öpkä|اوفکا|tr2=öfkä, öṗkä}}
+**** {{desc|ug|ئۆپكە}}
+**** {{desc|uz|oʻpka}}
+* Kypchak:
+** North Kipchak:
+*** {{desc|ba|үпкә|үпкәләү}}
+*** {{desc|tt|үпкә}}
+** West Kipchak:
+*** {{desc|crh|öpke}}
+*** {{desc|krc|ёпке|tr=öpke}}
+*** {{desc|kum|оьпке}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|ókpe}}
+**** {{desc|kk|өкпе}}
+**** {{desc|nog|оьпке}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|өпкө}}
+**** {{desc|alt|ӧкпӧ}}
+*Siberian:
+** {{desc|otk||tr=öpke}} {{qualifier|Yenisei}}
+*** {{desc|oui|tr=öpke, övke}}
+**** {{desc|ybe|üʰkpi|tr2=öhkbe}}
+** Sayan:
+*** {{desc|kim|өъкпэ|tr=ö"kpe}}
+*** {{desc|tyv|өкпе}}
+*** {{desc|trk-dkh|öʰkpe}}
+** Yenisei:
+*** {{desc|kjh|ӧкпе}}
+*** {{desc|cjs|ӧкпе}}
+*** {{desc|ybe|üʰkpi}}
+** {{desc|atv|ӧкпе}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:tr:DS|öyke, öyken|vol=9}}
+* {{R:ota:TS|öyke, öyken}}
+* {{R:trk:Clauson|page=9}}
+* {{R:trk:ESTJa|vol=1|page=540}}
+* {{R:SIGTYA|vol=4|page=276-277}}
+* {{R:cv:Yegorov|ӳпке|page=280}}

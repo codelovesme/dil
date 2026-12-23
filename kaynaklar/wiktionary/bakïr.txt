@@ -1,0 +1,70 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[copper]] (metal)
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|пӑхӑр}}
+* {{desc|trk-cmn-pro|*bakïr}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-ogz-pro|*bakïr}}
+*** {{desc|trk-oat|||tr=baqır}}
+**** {{desc|az|paxır}}
+**** {{desc|gag|bakır}}
+**** {{desctree|ota|باقر|tr=bakır}}
+**** {{desc|tr|bakraç|t=copper cooking pot|der=1}}
+*** {{desc|tk|bakyr|q=archaic}}
+* Karluk:
+** {{desc|xqa|بَقِرْ|tr=baqır}}
+*** {{desc|zkh||tr=baqır}}, {{l|zkh|tr=paqır}}
+**** {{desc|chg|پاقر|tr=paqır}}
+***** {{desc|uz|paqir}}
+***** {{desc|ug||tr=paqır}}
+* Kipchak:
+** {{desc|qwm|بقر|tr=baqır}}
+*** North Kipchak:
+**** {{desc|ba|баҡыр|tr=baqır}}
+**** {{desc|tt|бакыр}}
+*** West Kipchak:
+**** {{desc|crh|baqır}}
+**** {{desc|krc|багъыр}}
+**** {{desc|kdr|tr=baɣır}}
+**** {{desc|kum|багъыр}}
+*** South Kipchak:
+**** Caspian:
+***** {{desc|kk|бақыр}}
+***** {{desc|kaa|baqır}}
+***** {{desc|nog|бакыр}}
+**** Kyrgyz-Kipchak:
+***** {{desc|ky|бакыр}}
+***** {{desc|alt|бакыр|t=copper}}
+***** {{desc|alt|бакрас|der=1}}
+* Siberian:
+** {{desc|oui|𐽼𐽰𐽲𐽶𐽾<ts:baḳïr>}}
+*** {{desc|ybe|bahɢər|bahqər<t:copper, bronze>}}<ref>{{R:ybe:Lei:1998|page=51|entry=銅}}</ref>
+** North Siberian:
+*** {{desc|sah|баҕарах|der=1|t=pot for boiling milk|unc=1}}
+** South Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|пағыр}}
+{{bottom}}
+
+====See also====
+* {{l|trk-pro|*yeŕ}}
+
+===See also===
+{{table:mines/trk-pro}}
+
+===References===
+{{reflist}}
+
+{{C|trk-pro|Metals|Chemical elements}}

@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kulur
+anlam: un
+koken: alıntı:mn
+kavramlar:
+- un
+etimoloji: Moğolca guril 'un' sözünden (Wiktionary, Kuzey Altayca кулур maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: kulur, yazi: кулур, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "flour": кулур', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: kulur, yazi: қулур, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "flour": қулур', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: duha, bicim: gulär, yazi: gulǝr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "flour": gulǝr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

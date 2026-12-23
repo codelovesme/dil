@@ -1,15 +1,21 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: er
-anlam: '"er, erkek"'
+anlam: er, erkek; koca
 koken: türkçe
 ana_turkce: '*ẹr'
 kavramlar:
 - er
-etimoloji: Ana Türkçe *ẹr 'erkek, er'. Tek başına (er, ir, här) ya da türevleriyle (erkek,
-  erkişi, er kişi) bütün kollarda; Çuvaşça ar-şın.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+- koca
+etimoloji: Ana Türkçe *ẹr 'erkek, er'. Tek başına (er, ir, här) ya da türevleriyle (erkek, erkişi,
+  er kişi) bütün kollarda; Çuvaşça ar-şın. Karahanlıcada ve bugünkü dillerin çoğunda 'koca' anlamı
+  da vardır (Clauson s. 192).
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
+  clauson; northeuralex
 
 taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: er, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": är', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: er, kaynak: clauson, atif: Clauson s. 192, anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: er, kaynak: clauson; elegant-lexicon, atif: 'Clauson s. 192; Elegant Lexicon, "husband": er', anlam: koca (eş), yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: dogrulandi, bicim: [clauson, elegant-lexicon], anlam: [clauson, elegant-lexicon]}}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
@@ -54,7 +60,36 @@ taniklar:
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: erkak, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972', bicim: er kihi, dil: sah, kaynak: savelyev-turkic, yazi: эр киһи, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: er, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: eeri, yazi: ээри, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ээри', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: är, yazi: ǝr, kaynak: northeuralex; elegant-lexicon; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''husband'': ər; Elegant Lexicon, "husband": ǝr; tatoeba aze_sentences: 2 kez; UD_Azerbaijani-TueCL: baş biçim', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: bak, bicim: ir, yazi: ир, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''husband'': ир; Elegant Lexicon, "husband": ир; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: cjs, bicim: er, yazi: эр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": эр', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: er, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": er', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: er, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "husband": er; apertium-crh.crh.lexc: anlamı "мужчина"; tatoeba crh_sentences: 16 kez', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: dlg, bicim: är, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": är', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: ir, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ir', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: er, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": er', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: er, yazi: ер, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "husband": ер; apertium-kaa.kaa.lexc: sözlükte var', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: er, yazi: ер, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ер', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: er, yazi: эр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": эр', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: er, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": er', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: er, yazi: эр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": эр', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: er, yazi: эр, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "husband": эр; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: iri, yazi: ирі, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ирі', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: här, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": här', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: er, yazi: ẹr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ẹr', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: er, yazi: эр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": эр', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: er, yazi: эр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "husband": эр; apertium-kum.kum.lexc: anlamı "муж"', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: er, yazi: эр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "husband": эр; apertium-nog.nog.lexc: anlamı "муж"', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: qxq, bicim: är, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": är', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: er, yazi: эр, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''husband'': эр; Elegant Lexicon, "husband": эр; apertium-sah.sah.lexc: anlamı "male;"; tatoeba sah_sentences: 2 kez; UD_Yakut-YKTDT: baş biçim', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: er, yazi: эр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": эр', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: ir, yazi: ир, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ир', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: är, yazi: ӓр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ӓр', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: ir, yazi: ир, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''husband'': ир; Elegant Lexicon, "husband": ир; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 255 kez', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tuk, bicim: är, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "husband": är; apertium-tuk.tuk.lexc: anlamı "husband"; tatoeba tuk_sentences: 3 kez', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: er, yazi: ئېر, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": ئېر', anlam: koca (eş), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: er, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "husband": er; apertium-uzb.uzb.lexc: anlamı "husband"; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', anlam: koca (eş), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
 
-yok:
-  aze: yerine kişi (kişi)
+yok: {}
 tarihi_yok: {}

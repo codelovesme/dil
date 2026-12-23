@@ -1,15 +1,20 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: xaay
-anlam: Sayan dillerinde "burun"
+anlam: Sayan dillerinde "burun; gaga"
 koken: türkçe
 kavramlar:
 - burun
-etimoloji: Tuvaca xaay, Tofaca haay; kökeni bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic
+- gaga
+etimoloji: Tuvaca xaay, Tofaca haay; kökeni bu çalışmada araştırılmadı. Kaynağımız 'gaga' için de
+  verir. Wiktionary (хаай maddesi) Tuvaca biçim için Ana Türkçe *kaŋïr kurar.
+kaynak: savelyev-turkic; elegant-lexicon
 
 taniklar:
   - {atif: 'rassadin1971, rassadin2005; ASJP TOFA: hai', bicim: haay, dil: kim, kaynak: savelyev-turkic; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; ASJP TUVAN: xai', bicim: xaay, dil: tyv, kaynak: savelyev-turkic; asjp, yazi: хаай, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: kim, bicim: haay, yazi: һаай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": һаай', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: haay, yazi: һаай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": һаай', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: xaay, yazi: хаай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": хаай', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   sty-baraba: yerine murın (burun)
@@ -39,5 +44,5 @@ yok:
   bak: yerine moron (burun)
   chv: yerine sămsa (burun)
   ybe: yerine kañrık (kañrık)
-  alt: yerine tumçuk (tumçuk)
+  alt: yerine tumçuk (tumşuk)
 tarihi_yok: {}

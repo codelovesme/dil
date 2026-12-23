@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şişĕm
+anlam: şimşek
+koken: türkçe
+kavramlar:
+- simsek
+etimoloji: Çuvaşça şiş- 'şimşek çakmak' fiilinden (Fedotov, СИС- maddesi). Fedotov yaşın ve çakın
+  ile karşılaştırır; ses denkliği açık olmadığı için ayrı madde yazıldı.
+kaynak: elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: şişĕm, yazi: ҫиҫӗм, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'Elegant Lexicon, "lightning": ҫиҫӗм; Fedotov, madde СИС-; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

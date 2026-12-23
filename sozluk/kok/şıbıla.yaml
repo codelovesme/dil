@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şıbıla
+anlam: şimşek
+koken: belirsiz
+kavramlar:
+- simsek
+etimoloji: Karaçay-Balkarca şıbıla 'şimşek'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: krc, bicim: şıbıla, yazi: шыбыла, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": шыбыла', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

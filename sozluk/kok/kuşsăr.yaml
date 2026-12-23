@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kuşsăr
+anlam: kör
+koken: türkçe
+kavramlar:
+- kor
+etimoloji: Çuvaşça kuş 'göz' ve -săr '-siz' ekinden, 'gözsüz'. Aynı yapı Ortak Türkçede közsüz olarak
+  vardır; iki kolda ayrı ayrı kurulmuş olabileceği için ayrı madde yazıldı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: kuşsăr, yazi: куҫсӑр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blind": куҫсӑр; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

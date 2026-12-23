@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: doñ
+anlam: düğüm
+koken: belirsiz
+kavramlar:
+- dugum
+etimoloji: Tuvaca doñ 'düğüm'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tyv, bicim: doñ, yazi: доң, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "knot": доң', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

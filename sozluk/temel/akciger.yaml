@@ -1,0 +1,90 @@
+kavram: akciğer
+ingilizce: lung
+anlam: Solunum organı.
+dogrulandi: false
+kokler:
+- kok: öpke
+  koken: türkçe
+  ana_turkce: '*öpke'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öpke.yaml).
+  tarihi:
+    otk: öpke
+    xqa: öpke
+    qwm: öpke
+    chg: öpke
+  bicimler:
+    alt: ökpö
+    atv: ökpö
+    bak: üpkä
+    cjs: ökpe
+    clw: ökpe
+    crh:
+      bicim: öpke
+      tercih: 0.5
+    duha: ökpe
+    ili: ȯpkä
+    kaa: ökpe
+    kaz: ökpe
+    kdr: öpka
+    kim: ökpe
+    kir: öpkö
+    kjh: ökpe
+    krc: yopke
+    kum: öpke
+    nog: öpke
+    soyot: ökpe
+    sty: üpkä
+    sty-baraba: öpkä
+    tat: üpkä
+    uig: öpkä
+    uzb: öpka
+    ybe: ükpi
+    chv:
+      bicim: üpke
+      miras: true
+    tyv: ökpe
+    tuk: öyken
+    slr: öxen
+    tur:
+      bicim: öyken
+      tercih: 0.25
+- kok: ak-ciğer
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ak-ciğer.yaml).
+  bicimler:
+    aze: ağ ciyär
+    crh:
+      bicim: akciger
+      tercih: 0.5
+    gag: akcer
+    tur: akciğer
+    uum: axciger
+- kok: hürün-cigär
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hürün-cigär.yaml).
+  bicimler:
+    klj: hürün cigär
+- kok: tıña
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tıña.yaml).
+  bicimler:
+    dlg: tıña
+- kok: uxu
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uxu.yaml).
+  bicimler:
+    fuyu: uxu
+- kok: çepçeki
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çepçeki.yaml).
+  bicimler:
+    sah: çepçeki
+yok: []
+tarihi_yok: []

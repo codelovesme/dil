@@ -2356,6 +2356,328 @@
     }
    ]
   },
+  "akciger": {
+   "kavram": "akciğer",
+   "ingilizce": "lung",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "öpke",
+     "bicim": "öpke"
+    },
+    "ana": {
+     "kok": "öpke",
+     "bicim": "öpke"
+    },
+    "nufus": {
+     "kok": "öpke",
+     "bicim": "öpke"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "öpke",
+     "koken": "türkçe",
+     "ana_turkce": "*öpke",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "ökpö",
+        "durum": "dogrulandi",
+        "yazi": "öкпö"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "ökpö",
+        "durum": "tek-kaynak",
+        "yazi": "ӧкпӧ"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "üpkä",
+        "durum": "dogrulandi",
+        "yazi": "үпкә"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "üpke",
+        "durum": "dogrulandi",
+        "yazi": "ӳпке"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "ökpe",
+        "durum": "dogrulandi",
+        "yazi": "ӧкпе"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "ökpe",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "öpke",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "ökpe",
+        "durum": "tek-kaynak",
+        "yazi": "öʰkpe"
+       }
+      ],
+      "ili": [
+       {
+        "bicim": "ȯpkä",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "ökpe",
+        "durum": "dogrulandi",
+        "yazi": "өкпе"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "ökpe",
+        "durum": "dogrulandi",
+        "yazi": "өкпе"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "öpka",
+        "durum": "tek-kaynak",
+        "yazi": "ӧпкя"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "ökpe",
+        "durum": "dogrulandi",
+        "yazi": "өъкпе"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "öpkö",
+        "durum": "dogrulandi",
+        "yazi": "өпкө"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "ökpe",
+        "durum": "dogrulandi",
+        "yazi": "ӧкпе"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "yopke",
+        "durum": "dogrulandi",
+        "yazi": "ёпке"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "öpke",
+        "durum": "dogrulandi",
+        "yazi": "оьпке"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "öpke",
+        "durum": "dogrulandi",
+        "yazi": "оьпке"
+       }
+      ],
+      "slr": [
+       {
+        "bicim": "öxen",
+        "durum": "dogrulandi",
+        "yazi": "øxen"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "ökpe",
+        "durum": "tek-kaynak",
+        "yazi": "өъкпе"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "üpkä",
+        "durum": "tek-kaynak",
+        "yazi": "үпкә"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "öpkä",
+        "durum": "tek-kaynak",
+        "yazi": "ӧпкӓ"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "üpkä",
+        "durum": "dogrulandi",
+        "yazi": "үпкә"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "öyken",
+        "durum": "dogrulandi",
+        "yazi": "öýken"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "öyken",
+        "tercih": 0.25,
+        "durum": "tek-kaynak",
+        "yazi": "-"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "ökpe",
+        "durum": "dogrulandi",
+        "yazi": "өкпе"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "öpkä",
+        "durum": "dogrulandi",
+        "yazi": "ئۆپكە"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "öpka",
+        "durum": "dogrulandi",
+        "yazi": "oʻpka"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "ükpi",
+        "durum": "tek-kaynak",
+        "yazi": "üʰkpi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ak-ciğer",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "ağ ciyär",
+        "durum": "tek-kaynak",
+        "yazi": "ağ ciyər"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "akciger",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "aqciger"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "akcer",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "akciğer",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "axciger",
+        "durum": "tek-kaynak",
+        "yazi": "ахҗигер"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "hürün-cigär",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "klj": [
+       {
+        "bicim": "hürün cigär",
+        "durum": "tek-kaynak",
+        "yazi": "hụ̈⁶rün ǰi̱gär"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "tıña",
+     "koken": "belirsiz",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "tıña",
+        "durum": "tek-kaynak",
+        "yazi": "tyŋa"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "uxu",
+     "koken": "belirsiz",
+     "bicimler": {
+      "fuyu": [
+       {
+        "bicim": "uxu",
+        "durum": "tek-kaynak",
+        "yazi": "uhu"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çepçeki",
+     "koken": "belirsiz",
+     "bicimler": {
+      "sah": [
+       {
+        "bicim": "çepçeki",
+        "durum": "tek-kaynak",
+        "yazi": "чэпчэки"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "aksam": {
    "kavram": "akşam",
    "ingilizce": "evening",
@@ -7019,6 +7341,412 @@
     }
    ]
   },
+  "bakir": {
+   "kavram": "bakır",
+   "ingilizce": "copper",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "bakır",
+     "bicim": "bakır"
+    },
+    "ana": {
+     "kok": "bakır",
+     "bicim": "bakır"
+    },
+    "nufus": {
+     "kok": "bakır",
+     "bicim": "bakır"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "bakır",
+     "koken": "türkçe",
+     "ana_turkce": "*bakïr",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "bakır",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "бакыр"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "bakır",
+        "durum": "dogrulandi",
+        "yazi": "баҡыр"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "păxăr",
+        "durum": "dogrulandi",
+        "yazi": "пӑхӑр"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "pağır",
+        "durum": "tek-kaynak",
+        "yazi": "paaɣïr"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "bakır",
+        "durum": "dogrulandi",
+        "yazi": "baqır"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "bakır",
+        "durum": "dogrulandi"
+       }
+      ],
+      "jct": [
+       {
+        "bicim": "bakır",
+        "durum": "tek-kaynak",
+        "yazi": "baqïr"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "bakır",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "baqır"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "bakır",
+        "durum": "dogrulandi",
+        "yazi": "бақыр"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "bağır",
+        "durum": "tek-kaynak",
+        "yazi": "багъыр"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "bakır",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "бакыр"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "pağır",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "пағыр"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "bağır",
+        "durum": "dogrulandi",
+        "yazi": "багъыр"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "bağır",
+        "durum": "dogrulandi",
+        "yazi": "багъыр"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "bakır",
+        "durum": "dogrulandi",
+        "yazi": "бакыр"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "pağır",
+        "durum": "tek-kaynak",
+        "yazi": "пағыр"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "pakır",
+        "durum": "tek-kaynak",
+        "yazi": "пақыр"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "bakır",
+        "durum": "dogrulandi",
+        "yazi": "бакыр"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "bakır",
+        "tercih": 0.25,
+        "durum": "tek-kaynak",
+        "yazi": "bakyr"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "bakır",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "bağır",
+        "durum": "tek-kaynak",
+        "yazi": "бағыр"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "bahɢər",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "mis",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "mis",
+        "durum": "dogrulandi"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "mıs",
+        "durum": "dogrulandi",
+        "yazi": "мыс"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "mıs",
+        "durum": "dogrulandi",
+        "yazi": "мыс"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "mis",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kmz": [
+       {
+        "bicim": "mis",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "mis",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "mis",
+        "durum": "dogrulandi",
+        "yazi": "مىس"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "mis",
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "yez",
+     "koken": "türkçe",
+     "ana_turkce": "*yeŕ",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "des",
+        "durum": "tek-kaynak",
+        "yazi": "jec"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "yes",
+        "durum": "tek-kaynak",
+        "yazi": "јес"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "çes",
+        "durum": "tek-kaynak",
+        "yazi": "чес"
+       }
+      ],
+      "fuyu": [
+       {
+        "bicim": "ces",
+        "durum": "tek-kaynak",
+        "yazi": "jes"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "jez",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "жез"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "çes",
+        "durum": "tek-kaynak",
+        "yazi": "чес"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "jez",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "жез"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "çis",
+        "durum": "dogrulandi",
+        "yazi": "чис"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "ces",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "дьэс"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "çes",
+        "durum": "tek-kaynak",
+        "yazi": "чес"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "yes",
+        "durum": "tek-kaynak",
+        "yazi": "йес"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "çes",
+        "durum": "dogrulandi",
+        "yazi": "чес"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "cez",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "җез"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "altun",
+     "koken": "türkçe",
+     "ana_turkce": "*altūn",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "altan",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "altan",
+        "durum": "dogrulandi",
+        "yazi": "алтан"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kola",
+     "koken": "türkçe",
+     "ana_turkce": "*kōla",
+     "bicimler": {
+      "atv": [
+       {
+        "bicim": "kola",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "қола"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "xola",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "хола"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "kola",
+        "durum": "tek-kaynak",
+        "yazi": "qola"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kazan-bakır",
+     "koken": "belirsiz",
+     "bicimler": {
+      "clw": [
+       {
+        "bicim": "kazan",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "bal": {
    "kavram": "bal",
    "ingilizce": "honey",
@@ -9118,6 +9846,716 @@
     }
    ]
   },
+  "besik": {
+   "kavram": "beşik",
+   "ingilizce": "cradle",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "beşik",
+     "bicim": "beşik"
+    },
+    "ana": {
+     "kok": "beşik",
+     "bicim": "beşik"
+    },
+    "nufus": {
+     "kok": "beşik",
+     "bicim": "beşik"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "beşik",
+     "koken": "türkçe",
+     "ana_turkce": "*bēĺčik",
+     "bicimler": {
+      "atv": [
+       {
+        "bicim": "pejik",
+        "durum": "tek-kaynak",
+        "yazi": "пежик"
+       }
+      ],
+      "aze": [
+       {
+        "bicim": "beşik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "bişek",
+        "durum": "dogrulandi",
+        "yazi": "бишек"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "pejik",
+        "durum": "tek-kaynak",
+        "yazi": "пежик"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "pajik",
+        "durum": "tek-kaynak",
+        "yazi": "paažik"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "beşik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "ili": [
+       {
+        "bicim": "beşik",
+        "durum": "tek-kaynak",
+        "yazi": "bešik"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "besik",
+        "durum": "tek-kaynak",
+        "yazi": "бесик"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "besik",
+        "durum": "dogrulandi",
+        "yazi": "бесік"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "beşig",
+        "durum": "tek-kaynak",
+        "yazi": "bėşig"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "becik",
+        "durum": "dogrulandi",
+        "yazi": "беҷик"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "beşik",
+        "durum": "dogrulandi",
+        "yazi": "бешик"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "pizik",
+        "durum": "dogrulandi",
+        "yazi": "пизiк"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "beşik",
+        "durum": "dogrulandi",
+        "yazi": "бешик"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "beşik",
+        "durum": "dogrulandi",
+        "yazi": "бешик"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "besik",
+        "durum": "dogrulandi",
+        "yazi": "бесик"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "bihik",
+        "durum": "dogrulandi",
+        "yazi": "биһик"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "bişek",
+        "durum": "dogrulandi",
+        "yazi": "бишек"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "beşik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "böşük",
+        "durum": "dogrulandi",
+        "yazi": "بۆشۈك"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "beşik",
+        "durum": "tek-kaynak",
+        "yazi": "бешик"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "beşik",
+        "durum": "dogrulandi",
+        "yazi": "beshik"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kabay",
+     "koken": "belirsiz",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "kabay",
+        "durum": "tek-kaynak",
+        "yazi": "кабай"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "gahay",
+        "durum": "tek-kaynak",
+        "yazi": "gaʰhay"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "pubay",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "пубай"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "kavay",
+        "durum": "dogrulandi",
+        "yazi": "кавай"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "nänni",
+     "koken": "belirsiz",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "nänni",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "nənni"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "nänni",
+        "durum": "tek-kaynak",
+        "yazi": "nännị̄"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "nänni",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "zıbka",
+     "koken": "alıntı:ru",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "săpka",
+        "durum": "dogrulandi",
+        "yazi": "сӑпка"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "zıbka",
+        "durum": "tek-kaynak",
+        "yazi": "zïbka"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "lülka",
+     "koken": "alıntı:ru",
+     "bicimler": {
+      "gag": [
+       {
+        "bicim": "lülka",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "şältep",
+     "koken": "belirsiz",
+     "bicimler": {
+      "sty": [
+       {
+        "bicim": "sältep",
+        "durum": "tek-kaynak",
+        "yazi": "сәлтеп"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "bällü",
+     "koken": "belirsiz",
+     "bicimler": {
+      "tat": [
+       {
+        "bicim": "bällü",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "бәллү"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "xundax",
+     "koken": "belirsiz",
+     "bicimler": {
+      "uum": [
+       {
+        "bicim": "xundax",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "хундах"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "säñgeldäk",
+     "koken": "belirsiz",
+     "bicimler": {
+      "bak": [
+       {
+        "bicim": "säñgeldäk",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "сәңгелдәк"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "gaylek",
+     "koken": "belirsiz",
+     "bicimler": {
+      "kum": [
+       {
+        "bicim": "gaylek",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "гьайлек"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "abıtxıs",
+     "koken": "belirsiz",
+     "bicimler": {
+      "kjh": [
+       {
+        "bicim": "abıtxıs",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "абытхыс"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "oray",
+     "koken": "belirsiz",
+     "bicimler": {
+      "kjh": [
+       {
+        "bicim": "oray",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "орай"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "pelek",
+     "koken": "belirsiz",
+     "bicimler": {
+      "ybe": [
+       {
+        "bicim": "pelek",
+        "durum": "tek-kaynak",
+        "yazi": "пельек"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "sallançak",
+     "koken": "türkçe",
+     "bicimler": {
+      "tuk": [
+       {
+        "bicim": "sallançak",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "beyin": {
+   "kavram": "beyin",
+   "ingilizce": "brain",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "beñi",
+     "bicim": "meye"
+    },
+    "ana": {
+     "kok": "beñi",
+     "bicim": "meyi"
+    },
+    "nufus": {
+     "kok": "beñi",
+     "bicim": "beyin"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "beñi",
+     "koken": "türkçe",
+     "ana_turkce": "*beńi",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "mee",
+        "durum": "dogrulandi",
+        "yazi": "мее"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "mee",
+        "durum": "dogrulandi",
+        "yazi": "мее"
+       }
+      ],
+      "aze": [
+       {
+        "bicim": "beyin",
+        "durum": "dogrulandi"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "meye",
+        "durum": "dogrulandi",
+        "yazi": "мейе"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "mime",
+        "durum": "dogrulandi",
+        "yazi": "миме"
+       }
+      ],
+      "chv-viryal": [
+       {
+        "bicim": "mime",
+        "durum": "tek-kaynak",
+        "yazi": "миме"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "miis",
+        "durum": "dogrulandi",
+        "yazi": "миис"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "miis",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "miy",
+        "durum": "dogrulandi"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "mẽẽ",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "beyin",
+        "durum": "dogrulandi"
+       }
+      ],
+      "ili": [
+       {
+        "bicim": "miyä",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "jct": [
+       {
+        "bicim": "miy",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "miy",
+        "durum": "dogrulandi",
+        "yazi": "мий"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "mi",
+        "durum": "dogrulandi",
+        "yazi": "ми"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "miy",
+        "durum": "dogrulandi",
+        "yazi": "мий"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "beyin",
+        "durum": "tek-kaynak",
+        "yazi": "bė̄yin"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "mää",
+        "durum": "tek-kaynak",
+        "yazi": "мәә"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "mee",
+        "durum": "dogrulandi",
+        "yazi": "мээ"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "miis",
+        "durum": "dogrulandi",
+        "yazi": "миис"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "mein",
+        "durum": "dogrulandi",
+        "yazi": "mẹi̯n"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "mıyı",
+        "durum": "dogrulandi",
+        "yazi": "мыйы"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "miy",
+        "durum": "dogrulandi",
+        "yazi": "мий"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "mıy",
+        "durum": "dogrulandi",
+        "yazi": "мый"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "beyn",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "meyii",
+        "durum": "dogrulandi",
+        "yazi": "мэйии"
+       }
+      ],
+      "slr": [
+       {
+        "bicim": "miñä",
+        "durum": "tek-kaynak",
+        "yazi": "miŋǝ"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "meyä",
+        "durum": "dogrulandi",
+        "yazi": "мейә"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "miyä",
+        "durum": "tek-kaynak",
+        "yazi": "мийӓ"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "mi",
+        "durum": "dogrulandi",
+        "yazi": "ми"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "beyni",
+        "durum": "dogrulandi",
+        "yazi": "beýni"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "beyin",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "mee",
+        "durum": "dogrulandi",
+        "yazi": "мээ"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "meñä",
+        "durum": "dogrulandi",
+        "yazi": "مېڭە"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "miy",
+        "durum": "dogrulandi",
+        "yazi": "мий"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "miya",
+        "durum": "dogrulandi"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "muñe",
+        "durum": "tek-kaynak",
+        "yazi": "muŋe"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "imik",
+     "koken": "belirsiz",
+     "bicimler": {
+      "gag": [
+       {
+        "bicim": "imik",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "irgä",
+     "koken": "alıntı:tunguz",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "irgä",
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "dırıx",
+     "koken": "belirsiz",
+     "bicimler": {
+      "fuyu": [
+       {
+        "bicim": "dırıx",
+        "durum": "tek-kaynak",
+        "yazi": "dĭrĭh"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "bicak": {
    "kavram": "bıçak",
    "ingilizce": "knife",
@@ -10519,6 +11957,330 @@
       "ybe": [
        {
         "bicim": "pız",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "bobrek": {
+   "kavram": "böbrek",
+   "ingilizce": "kidney",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "bögür",
+     "bicim": "böörek"
+    },
+    "ana": {
+     "kok": "bögür",
+     "bicim": "bögür"
+    },
+    "nufus": {
+     "kok": "bögür",
+     "bicim": "böbrek"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "bögür",
+     "koken": "türkçe",
+     "ana_turkce": "*bögür",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "böörök",
+        "durum": "tek-kaynak",
+        "yazi": "бööрöк"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "pörenek",
+        "durum": "tek-kaynak",
+        "yazi": "пӧренек"
+       }
+      ],
+      "aze": [
+       {
+        "bicim": "böyräk",
+        "durum": "tek-kaynak",
+        "yazi": "böyrək"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "börö",
+        "durum": "dogrulandi",
+        "yazi": "бөрө"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "püre",
+        "durum": "dogrulandi",
+        "yazi": "пӳре"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "pügrek",
+        "durum": "tek-kaynak",
+        "yazi": "пӱгрек"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "pörü",
+        "durum": "tek-kaynak",
+        "yazi": "pȫrü"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "büyrek",
+        "durum": "dogrulandi"
+       }
+      ],
+      "dlg": [
+       {
+        "bicim": "büör",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "büürek",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "fuyu": [
+       {
+        "bicim": "böör",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "böbrek",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "büyrek",
+        "durum": "dogrulandi",
+        "yazi": "бүйрек"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "büyrek",
+        "durum": "dogrulandi",
+        "yazi": "бүйрек"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "buvrek",
+        "durum": "tek-kaynak",
+        "yazi": "бюврэк"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "böörek",
+        "durum": "tek-kaynak",
+        "yazi": "бөөрек"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "böyrök",
+        "durum": "dogrulandi",
+        "yazi": "бөйрөк"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "püürek",
+        "durum": "tek-kaynak",
+        "yazi": "пӱӱрек"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "bärçük",
+        "durum": "tek-kaynak",
+        "yazi": "bärčük"
+       }
+      ],
+      "kmz": [
+       {
+        "bicim": "böyräk",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "bürek",
+        "durum": "tek-kaynak",
+        "yazi": "бюрек"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "büyrek",
+        "durum": "tek-kaynak",
+        "yazi": "бюйрек"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "büyrek",
+        "durum": "dogrulandi",
+        "yazi": "буьйрек"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "beyräg",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "büör",
+        "durum": "dogrulandi",
+        "yazi": "бүөр"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "böörek",
+        "durum": "tek-kaynak",
+        "yazi": "бөөрек"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "pöyör",
+        "durum": "tek-kaynak",
+        "yazi": "пөйөр"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "püyir",
+        "durum": "tek-kaynak",
+        "yazi": "пӱйир"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "böre",
+        "durum": "dogrulandi",
+        "yazi": "бөре"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "böwrek",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "böbrek",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "büürek",
+        "durum": "dogrulandi",
+        "yazi": "бүүрек"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "böräk",
+        "durum": "dogrulandi",
+        "yazi": "بۆرەك"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "böbrek",
+        "durum": "tek-kaynak",
+        "yazi": "бӧбрек"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "buyrak",
+        "durum": "dogrulandi"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "peğır",
+        "durum": "tek-kaynak",
+        "yazi": "pʰeɣïr"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kösök",
+     "koken": "belirsiz",
+     "bicimler": {
+      "bak": [
+       {
+        "bicim": "kösök",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "көсөк"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "gurda",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "kmz": [
+       {
+        "bicim": "gurdä",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ğulba",
+     "koken": "belirsiz",
+     "bicimler": {
+      "klj": [
+       {
+        "bicim": "ğulba",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "g͔ulba"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "bäk",
+     "koken": "belirsiz",
+     "bicimler": {
+      "klj": [
+       {
+        "bicim": "bäk",
+        "tercih": 0.5,
         "durum": "tek-kaynak"
        }
       ]
@@ -13794,7 +15556,7 @@
      }
     },
     {
-     "kok": "tumçuk",
+     "kok": "tumşuk",
      "koken": "türkçe",
      "bicimler": {
       "alt": [
@@ -15421,6 +17183,357 @@
        {
         "bicim": "çek",
         "durum": "dogrulandi"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "cekic": {
+   "kavram": "çekiç",
+   "ingilizce": "hammer",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "balka",
+     "bicim": "balka"
+    },
+    "ana": {
+     "kok": "balka",
+     "bicim": "balğa"
+    },
+    "nufus": {
+     "kok": "balka",
+     "bicim": "bolka"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "balka",
+     "koken": "türkçe",
+     "ana_turkce": "*balka",
+     "bicimler": {
+      "kaa": [
+       {
+        "bicim": "balğa",
+        "durum": "tek-kaynak",
+        "yazi": "балға"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "balğa",
+        "durum": "dogrulandi",
+        "yazi": "балға"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "balka",
+        "durum": "tek-kaynak",
+        "yazi": "балка"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "palkä",
+        "durum": "tek-kaynak",
+        "yazi": "палкә"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "bolka",
+        "durum": "dogrulandi",
+        "yazi": "بولقا"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "bolğa",
+        "durum": "dogrulandi",
+        "yazi": "bolgʻa"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "maska",
+     "koken": "türkçe",
+     "ana_turkce": "*baska",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "maska",
+        "durum": "dogrulandi",
+        "yazi": "маска"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "maska",
+        "durum": "tek-kaynak",
+        "yazi": "масқа"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "pasxa",
+        "durum": "tek-kaynak",
+        "yazi": "пасха"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "maska",
+        "durum": "dogrulandi",
+        "yazi": "маска"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çeküç",
+     "koken": "belirsiz",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "çäkic",
+        "durum": "tek-kaynak",
+        "yazi": "çǝkic"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "sükeş",
+        "durum": "dogrulandi",
+        "yazi": "сүкеш"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "çöküç",
+        "durum": "dogrulandi"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "çekiç",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "şökkiş",
+        "durum": "tek-kaynak",
+        "yazi": "шөккиш"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "çokuç",
+        "durum": "tek-kaynak",
+        "yazi": "чёкюч"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "çäkkuş",
+        "durum": "tek-kaynak",
+        "yazi": "čäkkụ̄š"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "çögüç",
+        "durum": "tek-kaynak",
+        "yazi": "чёгюч"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "çöküç",
+        "durum": "tek-kaynak",
+        "yazi": "чёкюч"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "şökiş",
+        "durum": "dogrulandi",
+        "yazi": "шоькиш"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "tsügets",
+        "durum": "tek-kaynak",
+        "yazi": "цүгец"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "çükeç",
+        "durum": "dogrulandi",
+        "yazi": "чүкеч"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "çekiç",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "çekiç",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "çakuç",
+        "durum": "tek-kaynak",
+        "yazi": "чакуч"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "aluka",
+     "koken": "alıntı:mn",
+     "bicimler": {
+      "atv": [
+       {
+        "bicim": "alka",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "алқа"
+       }
+      ],
+      "dlg": [
+       {
+        "bicim": "alta",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "alağa",
+        "durum": "tek-kaynak",
+        "yazi": "алаға"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "alaha",
+        "durum": "tek-kaynak",
+        "yazi": "алаһа"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "alaga",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "алага"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "molotok",
+     "koken": "alıntı:ru",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "mălatuk",
+        "durum": "dogrulandi",
+        "yazi": "мӑлатук"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "malatok",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "tokımak",
+     "koken": "türkçe",
+     "bicimler": {
+      "klj": [
+       {
+        "bicim": "tokmak",
+        "durum": "tek-kaynak",
+        "yazi": "to̮qmå̄q"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ötüye",
+     "koken": "belirsiz",
+     "bicimler": {
+      "sah": [
+       {
+        "bicim": "ötüye",
+        "durum": "dogrulandi",
+        "yazi": "өтүйэ"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "halta",
+     "koken": "belirsiz",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "halta",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "taptavış",
+     "koken": "belirsiz",
+     "bicimler": {
+      "nog": [
+       {
+        "bicim": "taptavış",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "таптавыш"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "soñkap",
+     "koken": "belirsiz",
+     "bicimler": {
+      "ybe": [
+       {
+        "bicim": "soñkap",
+        "durum": "tek-kaynak",
+        "yazi": "soŋqap"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çokan",
+     "koken": "belirsiz",
+     "bicimler": {
+      "gag": [
+       {
+        "bicim": "çokan",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
        }
       ]
      }
@@ -23724,6 +25837,323 @@
     }
    ]
   },
+  "dugum": {
+   "kavram": "düğüm",
+   "ingilizce": "knot",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "tügün",
+     "bicim": "tüyün"
+    },
+    "ana": {
+     "kok": "tügün",
+     "bicim": "tügün"
+    },
+    "nufus": {
+     "kok": "tügün",
+     "bicim": "tügüm"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "tügün",
+     "koken": "türkçe",
+     "ana_turkce": "*tügün",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "düyün",
+        "durum": "dogrulandi"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "töyön",
+        "durum": "dogrulandi",
+        "yazi": "төйөн"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "tĕvĕ",
+        "durum": "dogrulandi",
+        "yazi": "тӗвӗ"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "tüün",
+        "durum": "tek-kaynak",
+        "yazi": "тӱӱн"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "tün",
+        "durum": "tek-kaynak",
+        "yazi": "тӱн"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "tüyüm",
+        "durum": "dogrulandi"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "düünük",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "tüyin",
+        "durum": "dogrulandi",
+        "yazi": "түйин"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "tüyin",
+        "durum": "dogrulandi",
+        "yazi": "түйін"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "tüyün",
+        "durum": "dogrulandi",
+        "yazi": "түйүн"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "tüüncek",
+        "durum": "tek-kaynak",
+        "yazi": "тӱӱнӌек"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "tin",
+        "durum": "tek-kaynak",
+        "yazi": "tị̄ⁱn"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "tüyin",
+        "durum": "tek-kaynak",
+        "yazi": "туьйин"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "töyön",
+        "durum": "tek-kaynak",
+        "yazi": "төйөн"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "töençek",
+        "durum": "dogrulandi",
+        "yazi": "төенчек"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "düwün",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "düğüm",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "tügüm",
+        "durum": "tek-kaynak",
+        "yazi": "تۈگۈم"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "dügüm",
+        "durum": "tek-kaynak",
+        "yazi": "дӱгӱм"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "tugun",
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "tümük",
+     "koken": "belirsiz",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "tümük",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "tümük",
+        "durum": "dogrulandi",
+        "yazi": "түмүк"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "düüşkün",
+     "koken": "belirsiz",
+     "bicimler": {
+      "kim": [
+       {
+        "bicim": "düüşkün",
+        "durum": "tek-kaynak",
+        "yazi": "дүүшкүн"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "düüşkin",
+        "durum": "tek-kaynak",
+        "yazi": "дуушкин"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "düüşkün",
+        "durum": "dogrulandi",
+        "yazi": "дүүшкүн"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "yălă",
+     "koken": "türkçe",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "yălă",
+        "durum": "dogrulandi",
+        "yazi": "йӑлӑ"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ilmek",
+     "koken": "türkçe",
+     "bicimler": {
+      "uum": [
+       {
+        "bicim": "ilmek",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "ильмек"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "tokan",
+     "koken": "belirsiz",
+     "bicimler": {
+      "bak": [
+       {
+        "bicim": "tokan",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "тоҡан"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "doñ",
+     "koken": "belirsiz",
+     "bicimler": {
+      "tyv": [
+       {
+        "bicim": "doñ",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "доң"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çüs",
+     "koken": "belirsiz",
+     "bicimler": {
+      "tyv": [
+       {
+        "bicim": "çüs",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "чүс"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "uktaa",
+     "koken": "belirsiz",
+     "bicimler": {
+      "sah": [
+       {
+        "bicim": "uktaa",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "уктаа"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "turvek",
+     "koken": "belirsiz",
+     "bicimler": {
+      "atv": [
+       {
+        "bicim": "turvek",
+        "durum": "tek-kaynak",
+        "yazi": "турвек"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çıymu",
+     "koken": "belirsiz",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "çıymu",
+        "durum": "tek-kaynak",
+        "yazi": "чыйму"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "duman": {
    "kavram": "duman",
    "ingilizce": "smoke",
@@ -28704,6 +31134,392 @@
         "bicim": "çörçä",
         "durum": "tek-kaynak",
         "yazi": "чӧрчӓ"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "gaga": {
+   "kavram": "gaga",
+   "ingilizce": "beak",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "tumşuk",
+     "bicim": "tumşuk"
+    },
+    "ana": {
+     "kok": "tumşuk",
+     "bicim": "tumşuk"
+    },
+    "nufus": {
+     "kok": "tumşuk",
+     "bicim": "tumşuk"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "tumşuk",
+     "koken": "türkçe",
+     "ana_turkce": "*tumšuk",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "tumçuk",
+        "durum": "dogrulandi"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "tunçuk",
+        "durum": "tek-kaynak",
+        "yazi": "тунчук"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "tomşok",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "томшоҡ"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "tunçuk",
+        "durum": "tek-kaynak",
+        "yazi": "тунчуқ"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "tumjuk",
+        "durum": "tek-kaynak",
+        "yazi": "тумжуқ"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "tumsık",
+        "durum": "dogrulandi",
+        "yazi": "тумсық"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "tumsık",
+        "durum": "dogrulandi",
+        "yazi": "тұмсык"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "tuncuk",
+        "durum": "tek-kaynak",
+        "yazi": "туньҷуӄ"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "tumşuk",
+        "durum": "dogrulandi",
+        "yazi": "тумшук"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "tumzux",
+        "durum": "dogrulandi",
+        "yazi": "тумзух"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "tumus",
+        "durum": "dogrulandi",
+        "yazi": "тумус"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "tomşok",
+        "durum": "tek-kaynak",
+        "yazi": "томшоҡ"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "tomşık",
+        "durum": "dogrulandi",
+        "yazi": "томшык"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "tumşuk",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "tumşuk",
+        "tercih": 0.25,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "dumçuk",
+        "durum": "dogrulandi",
+        "yazi": "думчук"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "tumşuk",
+        "durum": "dogrulandi",
+        "yazi": "تۇمسۇق"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "tumşuk",
+        "durum": "dogrulandi",
+        "yazi": "tumshuk"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "tımsığ",
+        "durum": "tek-kaynak",
+        "yazi": "tïmsïɣ"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "gaga",
+     "koken": "belirsiz",
+     "bicimler": {
+      "crh": [
+       {
+        "bicim": "ğağa",
+        "tercih": 0.5,
+        "durum": "dogrulandi"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "gaga",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "gaga",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "gaga",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "гага"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "burun",
+     "koken": "türkçe",
+     "ana_turkce": "*burun",
+     "bicimler": {
+      "kdr": [
+       {
+        "bicim": "burun",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "burun",
+        "durum": "dogrulandi"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "kuş burun",
+        "durum": "tek-kaynak",
+        "yazi": "къуш бурун"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "kus burnı",
+        "durum": "tek-kaynak",
+        "yazi": "кус бурны"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "dimdik",
+     "koken": "belirsiz",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "dimdik",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "dunduk",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "dimdig",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "xaay",
+     "koken": "türkçe",
+     "bicimler": {
+      "kim": [
+       {
+        "bicim": "haay",
+        "durum": "dogrulandi"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "haay",
+        "durum": "tek-kaynak",
+        "yazi": "һаай"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "xaay",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "хаай"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "sămsa",
+     "koken": "belirsiz",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "sămsa",
+        "durum": "dogrulandi",
+        "yazi": "сӑмса"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "sukış",
+     "koken": "belirsiz",
+     "bicimler": {
+      "bak": [
+       {
+        "bicim": "sukış",
+        "durum": "dogrulandi",
+        "yazi": "суҡыш"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çüñk",
+     "koken": "belirsiz",
+     "bicimler": {
+      "tuk": [
+       {
+        "bicim": "çüñk",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çokuç",
+     "koken": "belirsiz",
+     "bicimler": {
+      "crh": [
+       {
+        "bicim": "çokuç",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "çoquç"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "xarıx",
+     "koken": "belirsiz",
+     "bicimler": {
+      "kjh": [
+       {
+        "bicim": "xaxacax",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "хахаӌах"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "tek",
+     "koken": "belirsiz",
+     "bicimler": {
+      "uum": [
+       {
+        "bicim": "tek",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "тэк"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "taki",
+     "koken": "belirsiz",
+     "bicimler": {
+      "atv": [
+       {
+        "bicim": "tanak",
+        "durum": "tek-kaynak",
+        "yazi": "танақ"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "taki",
+        "tercih": 0.5,
+        "durum": "dogrulandi"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "taki",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "таки"
        }
       ]
      }
@@ -40147,7 +42963,8 @@
       "atv": [
        {
         "bicim": "kat",
-        "durum": "maddesiz"
+        "durum": "tek-kaynak",
+        "yazi": "каат"
        }
       ],
       "aze": [
@@ -40159,13 +42976,15 @@
       "bak": [
        {
         "bicim": "katın",
-        "durum": "maddesiz"
+        "durum": "dogrulandi",
+        "yazi": "ҡатын"
        }
       ],
       "clw": [
        {
         "bicim": "katkizi",
-        "durum": "maddesiz"
+        "durum": "tek-kaynak",
+        "yazi": "қа:дым"
        }
       ],
       "crh": [
@@ -40183,19 +43002,22 @@
       "kdr": [
        {
         "bicim": "katın",
-        "durum": "maddesiz"
+        "durum": "tek-kaynak",
+        "yazi": "катын"
        }
       ],
       "kum": [
        {
         "bicim": "katın giši",
-        "durum": "maddesiz"
+        "durum": "dogrulandi",
+        "yazi": "къатын"
        }
       ],
       "nog": [
        {
         "bicim": "xatınkız",
-        "durum": "maddesiz"
+        "durum": "dogrulandi",
+        "yazi": "хатын"
        }
       ],
       "slr": [
@@ -40207,13 +43029,15 @@
       "sty-baraba": [
        {
         "bicim": "katın",
-        "durum": "maddesiz"
+        "durum": "tek-kaynak",
+        "yazi": "қатын"
        }
       ],
       "tat": [
        {
         "bicim": "xatınkız",
-        "durum": "maddesiz"
+        "durum": "dogrulandi",
+        "yazi": "хатын"
        }
       ],
       "tur": [
@@ -42993,6 +45817,590 @@
        }
       ]
      }
+    }
+   ]
+  },
+  "kari": {
+   "kavram": "karı",
+   "ingilizce": "wife",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "karı",
+     "bicim": "karı"
+    },
+    "ana": {
+     "kok": "kelin",
+     "bicim": "gelin"
+    },
+    "nufus": {
+     "kok": "karı",
+     "bicim": "karı"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "karı",
+     "koken": "türkçe",
+     "ana_turkce": "*karï",
+     "bicimler": {
+      "crh": [
+       {
+        "bicim": "karı",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "qarı"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "karı",
+        "durum": "dogrulandi"
+       }
+      ],
+      "jct": [
+       {
+        "bicim": "karı",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "qarï"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "kerrï",
+        "durum": "tek-kaynak",
+        "yazi": "ḳērrı̭"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "ğarï",
+        "durum": "tek-kaynak",
+        "yazi": "ġärí"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "karı",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "xarı",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "хары"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "katun",
+     "koken": "alıntı:sogd",
+     "bicimler": {
+      "atv": [
+       {
+        "bicim": "kaat",
+        "durum": "tek-kaynak",
+        "yazi": "каат"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "katın",
+        "durum": "dogrulandi",
+        "yazi": "ҡатын"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "kat",
+        "durum": "tek-kaynak",
+        "yazi": "қат"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "ka dım",
+        "durum": "tek-kaynak",
+        "yazi": "қа:дым"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "gatay",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "jct": [
+       {
+        "bicim": "kadın",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "qadïn"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "katın",
+        "durum": "tek-kaynak",
+        "yazi": "катын"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "katın",
+        "durum": "dogrulandi",
+        "yazi": "катын"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "xat",
+        "durum": "tek-kaynak",
+        "yazi": "хат"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "katın",
+        "durum": "dogrulandi",
+        "yazi": "къатын"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "katın",
+        "durum": "dogrulandi",
+        "yazi": "къатын"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "xatın",
+        "durum": "dogrulandi",
+        "yazi": "хатын"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "kaday",
+        "durum": "tek-kaynak",
+        "yazi": "қадай"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "katın",
+        "durum": "tek-kaynak",
+        "yazi": "ҡатын"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "katın",
+        "durum": "tek-kaynak",
+        "yazi": "қатын"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "xatın",
+        "durum": "dogrulandi",
+        "yazi": "хатын"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "kaday",
+        "durum": "dogrulandi",
+        "yazi": "кадай"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "xotun",
+        "durum": "dogrulandi",
+        "yazi": "خوتۇن"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "xatın",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "хатын"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ipçi",
+     "koken": "türkçe",
+     "bicimler": {
+      "cjs": [
+       {
+        "bicim": "epçi",
+        "durum": "tek-kaynak",
+        "yazi": "эпчи"
+       }
+      ],
+      "fuyu": [
+       {
+        "bicim": "ibdik",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "üy",
+     "koken": "türkçe",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "üyi",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "ÿйи"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "endegi",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "эндеги"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "öğdääkii",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "өғдәәкии"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "üydegi",
+        "durum": "tek-kaynak",
+        "yazi": "юйдеги"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ayāl",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "kaa": [
+       {
+        "bicim": "hayal",
+        "durum": "dogrulandi",
+        "yazi": "ҳаял"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "äyel",
+        "durum": "dogrulandi",
+        "yazi": "әйел"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "ayal",
+        "durum": "dogrulandi",
+        "yazi": "аял"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "ayal",
+        "durum": "dogrulandi",
+        "yazi": "aýal"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "ayol",
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ˁavrat",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "arvad",
+        "durum": "dogrulandi"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "arvad",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "abakay",
+     "koken": "belirsiz",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "abakayı",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "абакайы"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "abakay",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "абакай"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "eş",
+     "koken": "türkçe",
+     "ana_turkce": "*ẹ̄ĺ",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "eji",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "эжи"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "eş",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "эш"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "exli",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "эхли"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kelin",
+     "koken": "türkçe",
+     "ana_turkce": "*kẹlin",
+     "bicimler": {
+      "klj": [
+       {
+        "bicim": "kälün",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kmz": [
+       {
+        "bicim": "gelin",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "keln",
+        "durum": "tek-kaynak",
+        "yazi": "kʰeln"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "oyox",
+     "koken": "belirsiz",
+     "bicimler": {
+      "sah": [
+       {
+        "bicim": "oyox",
+        "durum": "dogrulandi",
+        "yazi": "ойох"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "arăm",
+     "koken": "türkçe",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "arăm",
+        "durum": "dogrulandi",
+        "yazi": "арӑм"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "bisä",
+     "koken": "belirsiz",
+     "bicimler": {
+      "bak": [
+       {
+        "bicim": "bisä",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "бисә"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "rafīqa",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "uig": [
+       {
+        "bicim": "räpikä",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "رەپىقە"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "rafika",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "rafiqa"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "zaˁīfa",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "kaz": [
+       {
+        "bicim": "zayıp",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "зайып"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "zayı",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "зайы"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "xanım",
+     "koken": "belirsiz",
+     "bicimler": {
+      "qxq": [
+       {
+        "bicim": "xanım",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "xanïm"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "emegen",
+     "koken": "belirsiz",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "emegeni",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "эмегени"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kergen-karı",
+     "koken": "alıntı:mn",
+     "bicimler": {
+      "sah": [
+       {
+        "bicim": "kergen",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "кэргэн"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kurhayak",
+     "koken": "belirsiz",
+     "bicimler": {
+      "fuyu": [
+       {
+        "bicim": "gurtuyax",
+        "durum": "tek-kaynak",
+        "yazi": "kurtʰᵘyax"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "korhınak",
+        "durum": "tek-kaynak",
+        "yazi": "ӄоърһыняӄ"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "kurhayak",
+        "durum": "tek-kaynak",
+        "yazi": "қуърһайақ"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "apay",
+     "koken": "belirsiz",
+     "bicimler": {
+      "crh": [
+       {
+        "bicim": "apay",
+        "tercih": 0.5,
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kişi",
+     "koken": "türkçe",
+     "ana_turkce": "*kiĺi",
+     "bicimler": {}
     }
    ]
   },
@@ -47092,6 +50500,287 @@
     }
    ]
   },
+  "kirpik": {
+   "kavram": "kirpik",
+   "ingilizce": "eyelash",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "kirpik",
+     "bicim": "kirpik"
+    },
+    "ana": {
+     "kok": "kirpik",
+     "bicim": "kirpik"
+    },
+    "nufus": {
+     "kok": "kirpik",
+     "bicim": "kirpik"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "kirpik",
+     "koken": "türkçe",
+     "ana_turkce": "*kirpik",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "kirbik",
+        "durum": "dogrulandi",
+        "yazi": "кирбик"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "kirvek",
+        "durum": "tek-kaynak",
+        "yazi": "кирвек"
+       }
+      ],
+      "aze": [
+       {
+        "bicim": "kiprik",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "kerpek",
+        "durum": "dogrulandi",
+        "yazi": "керпек"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "kirbik",
+        "durum": "dogrulandi",
+        "yazi": "кирбик"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "kirvik",
+        "durum": "tek-kaynak",
+        "yazi": "кирвик"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi",
+        "yazi": "кирпик"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi",
+        "yazi": "кірпік"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "kirpik",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi",
+        "yazi": "кирпик"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "kirbik",
+        "durum": "dogrulandi",
+        "yazi": "кiрбiк"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi",
+        "yazi": "кирпик"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi",
+        "yazi": "кирпик"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "kiprik",
+        "durum": "dogrulandi",
+        "yazi": "киприк"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "kerbek",
+        "durum": "tek-kaynak",
+        "yazi": "кербек"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "kerfek",
+        "durum": "dogrulandi",
+        "yazi": "керфек"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "kirbik",
+        "durum": "dogrulandi",
+        "yazi": "кирбик"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "kirpik",
+        "durum": "dogrulandi",
+        "yazi": "كىرپىك"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "tiprik",
+        "durum": "tek-kaynak",
+        "yazi": "тʹиприк"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "kiprik",
+        "durum": "dogrulandi"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "kırmık",
+        "durum": "tek-kaynak",
+        "yazi": "qïrmïq"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kuş-tĕkĕ",
+     "koken": "türkçe",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "kuş tĕkĕ",
+        "durum": "tek-kaynak",
+        "yazi": "куҫ тӗкӗ"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "karak-tügü",
+     "koken": "türkçe",
+     "bicimler": {
+      "kim": [
+       {
+        "bicim": "karak tügü",
+        "durum": "tek-kaynak",
+        "yazi": "қарақ түгү"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kılaman",
+     "koken": "belirsiz",
+     "bicimler": {
+      "sah": [
+       {
+        "bicim": "kılaman",
+        "durum": "dogrulandi",
+        "yazi": "кыламан"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "pilik",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "kmz": [
+       {
+        "bicim": "gözläri pülki",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "gọ̈zlärị pülki"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "micä",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "kmz": [
+       {
+        "bicim": "micä",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "miǰä"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "silek",
+     "koken": "belirsiz",
+     "bicimler": {
+      "fuyu": [
+       {
+        "bicim": "silek",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "kis": {
    "kavram": "kış",
    "ingilizce": "winter",
@@ -48228,6 +51917,535 @@
     }
    ]
   },
+  "koca": {
+   "kavram": "koca",
+   "ingilizce": "husband",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "er",
+     "bicim": "er"
+    },
+    "ana": {
+     "kok": "abuçka",
+     "bicim": "aşşak"
+    },
+    "nufus": {
+     "kok": "er",
+     "bicim": "er"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "er",
+     "koken": "türkçe",
+     "ana_turkce": "*ẹr",
+     "bicimler": {
+      "atv": [
+       {
+        "bicim": "eeri",
+        "durum": "tek-kaynak",
+        "yazi": "ээри"
+       }
+      ],
+      "aze": [
+       {
+        "bicim": "är",
+        "durum": "dogrulandi",
+        "yazi": "ǝr"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "ir",
+        "durum": "dogrulandi",
+        "yazi": "ир"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak",
+        "yazi": "эр"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "er",
+        "durum": "dogrulandi"
+       }
+      ],
+      "dlg": [
+       {
+        "bicim": "är",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "fuyu": [
+       {
+        "bicim": "ir",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "jct": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "er",
+        "durum": "dogrulandi",
+        "yazi": "ер"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak",
+        "yazi": "ер"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak",
+        "yazi": "эр"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "er",
+        "durum": "dogrulandi",
+        "yazi": "эр"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "iri",
+        "durum": "tek-kaynak",
+        "yazi": "ирі"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "här",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kmz": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak",
+        "yazi": "ẹr"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak",
+        "yazi": "эр"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "er",
+        "durum": "dogrulandi",
+        "yazi": "эр"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "er",
+        "durum": "dogrulandi",
+        "yazi": "эр"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "är",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "er",
+        "durum": "dogrulandi",
+        "yazi": "эр"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak",
+        "yazi": "эр"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "ir",
+        "durum": "tek-kaynak",
+        "yazi": "ир"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "är",
+        "durum": "tek-kaynak",
+        "yazi": "ӓр"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "ir",
+        "durum": "dogrulandi",
+        "yazi": "ир"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "är",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "er",
+        "durum": "tek-kaynak",
+        "yazi": "ئېر"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "er",
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "koca",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "crh": [
+       {
+        "bicim": "koca",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "qoca"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "koca",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "jct": [
+       {
+        "bicim": "koca",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "qoğa"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "koca",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "ḳoca"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "koca",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "xoca",
+        "durum": "tek-kaynak",
+        "yazi": "хоҗа"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "abuçka",
+     "koken": "türkçe",
+     "ana_turkce": "*abučka",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "upăşka",
+        "durum": "dogrulandi",
+        "yazi": "упӑшка"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "aşşak",
+        "durum": "tek-kaynak",
+        "yazi": "aššak"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "aşnak",
+        "durum": "tek-kaynak",
+        "yazi": "ашняӄ"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "aşşak",
+        "durum": "tek-kaynak",
+        "yazi": "ашшяқ"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "aşak",
+        "durum": "dogrulandi",
+        "yazi": "ашак"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "öbögön",
+     "koken": "belirsiz",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "öbögön",
+        "durum": "tek-kaynak",
+        "yazi": "öбöгöн"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "öbögön",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "öбöгöн"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kişi",
+     "koken": "türkçe",
+     "ana_turkce": "*kiĺi",
+     "bicimler": {
+      "kerkuk": [
+       {
+        "bicim": "kişi",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kmz": [
+       {
+        "bicim": "kişi",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "kiši"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "kişi",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "kiši"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "küdegü",
+     "koken": "türkçe",
+     "ana_turkce": "*küdegü",
+     "bicimler": {
+      "kaa": [
+       {
+        "bicim": "küyeö",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "күйеў"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "küyeu",
+        "durum": "dogrulandi",
+        "yazi": "күйеу"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "küyöö",
+        "durum": "dogrulandi",
+        "yazi": "күйөө"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "kiev",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "киев"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kergen",
+     "koken": "alıntı:mn",
+     "bicimler": {
+      "sah": [
+       {
+        "bicim": "kergen",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "кэргэн"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "akay",
+     "koken": "belirsiz",
+     "bicimler": {
+      "crh": [
+       {
+        "bicim": "akay",
+        "durum": "dogrulandi",
+        "yazi": "aqay"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "bay",
+     "koken": "türkçe",
+     "ana_turkce": "*bāy",
+     "bicimler": {
+      "nog": [
+       {
+        "bicim": "bay",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "бай"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ādam-koca",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "tuk": [
+       {
+        "bicim": "adam",
+        "tercih": 0.5,
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "yoldaş",
+     "koken": "türkçe",
+     "bicimler": {
+      "tuk": [
+       {
+        "bicim": "yoldaş",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "ýoldaş"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "refik",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "crh": [
+       {
+        "bicim": "refik",
+        "tercih": 0.25,
+        "durum": "tek-kaynak",
+        "yazi": "refiq"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "mard",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "uum": [
+       {
+        "bicim": "merd",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "мерд"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kuziğı",
+     "koken": "belirsiz",
+     "bicimler": {
+      "ybe": [
+       {
+        "bicim": "kuziğı",
+        "durum": "tek-kaynak",
+        "yazi": "kuziɣï"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "xarsı",
+     "koken": "belirsiz",
+     "bicimler": {
+      "slr": [
+       {
+        "bicim": "xarsı",
+        "durum": "tek-kaynak",
+        "yazi": "xarsɨ"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "kok-bitki": {
    "kavram": "kök",
    "ingilizce": "root",
@@ -49047,6 +53265,452 @@
         "bicim": "pol",
         "durum": "tek-kaynak",
         "yazi": "po̮l"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "kor": {
+   "kavram": "kör",
+   "ingilizce": "blind",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "sokur",
+     "bicim": "sokur"
+    },
+    "ana": {
+     "kok": "sokur",
+     "bicim": "sokur"
+    },
+    "nufus": {
+     "kok": "sokur",
+     "bicim": "sokur"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "sokur",
+     "koken": "türkçe",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "sokor",
+        "durum": "tek-kaynak",
+        "yazi": "сокор"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "sokor köstu",
+        "durum": "tek-kaynak",
+        "yazi": "соқор кӧсту"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "hukır",
+        "durum": "dogrulandi",
+        "yazi": "һуҡыр"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "sukkăr",
+        "durum": "dogrulandi",
+        "yazi": "суккӑр"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "sokur",
+        "durum": "dogrulandi",
+        "yazi": "soqur"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "soxär",
+        "durum": "tek-kaynak",
+        "yazi": "soʰxǝr"
+       }
+      ],
+      "fuyu": [
+       {
+        "bicim": "sıgır",
+        "durum": "tek-kaynak",
+        "yazi": "sĭgĭr"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "sokır",
+        "durum": "dogrulandi",
+        "yazi": "соқыр"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "sokır",
+        "durum": "dogrulandi",
+        "yazi": "соқыр"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "sokur",
+        "durum": "tek-kaynak",
+        "yazi": "сокур"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "soğur",
+        "durum": "tek-kaynak",
+        "yazi": "соғур"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "sokur",
+        "durum": "dogrulandi",
+        "yazi": "сокур"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "sokur",
+        "durum": "dogrulandi",
+        "yazi": "сокъур"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "sokur",
+        "durum": "dogrulandi",
+        "yazi": "сокъур"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "sokır",
+        "durum": "tek-kaynak",
+        "yazi": "сокыр"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "soğır",
+        "durum": "tek-kaynak",
+        "yazi": "соғыр"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "suğır",
+        "durum": "tek-kaynak",
+        "yazi": "суғыр"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "soğır",
+        "durum": "tek-kaynak",
+        "yazi": "со̄ғыр"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "sukır",
+        "durum": "dogrulandi",
+        "yazi": "сукыр"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "sokur",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "sogur",
+        "durum": "tek-kaynak",
+        "yazi": "согур"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "soxur",
+        "durum": "tek-kaynak",
+        "yazi": "сохур"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kōr",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "kor",
+        "durum": "dogrulandi"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "kör",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "kör",
+        "durum": "dogrulandi"
+       }
+      ],
+      "ili": [
+       {
+        "bicim": "kȯr",
+        "durum": "tek-kaynak",
+        "yazi": "kȯr"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "gör",
+        "durum": "dogrulandi",
+        "yazi": "гөр"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "kör",
+        "durum": "dogrulandi",
+        "yazi": "көр"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "kȯr",
+        "durum": "tek-kaynak",
+        "yazi": "kór"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "kör",
+        "durum": "tek-kaynak",
+        "yazi": "көр"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "kuᵒr",
+        "durum": "tek-kaynak",
+        "yazi": "kūᵒr"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "kor",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "kȫr",
+        "durum": "tek-kaynak",
+        "yazi": "kȫr"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "kör",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "kor",
+        "durum": "dogrulandi",
+        "yazi": "كور"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "kör",
+        "durum": "tek-kaynak",
+        "yazi": "кӧр"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "kör",
+        "durum": "dogrulandi",
+        "yazi": "koʻr"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "balay",
+     "koken": "alıntı:mn",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "bali",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "aˁmā",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "uig": [
+       {
+        "bicim": "äma",
+        "durum": "dogrulandi",
+        "yazi": "ئەما"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "ema",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "эма"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "karak-yok",
+     "koken": "türkçe",
+     "bicimler": {
+      "cjs": [
+       {
+        "bicim": "karak çok",
+        "durum": "tek-kaynak",
+        "yazi": "қарақ чоқ"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "xarax çox",
+        "durum": "tek-kaynak",
+        "yazi": "харах чох"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "xarağa suox",
+        "durum": "dogrulandi",
+        "yazi": "хараҕа суох"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "közsüz",
+     "koken": "türkçe",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "közi körbös",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "кöзи кöрбöс"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "küzhez",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "күҙһеҙ"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "közsiz",
+        "tercih": 0.25,
+        "durum": "dogrulandi",
+        "yazi": "көзсіз"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "küsses",
+        "durum": "tek-kaynak",
+        "yazi": "күссес"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "küzsez",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "күзсез"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kuşsăr",
+     "koken": "türkçe",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "kuşsăr",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "куҫсӑр"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "teglük",
+     "koken": "türkçe",
+     "bicimler": {
+      "ybe": [
+       {
+        "bicim": "telk",
+        "durum": "tek-kaynak",
+        "yazi": "tʰelk"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "nakıs",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "kdr": [
+       {
+        "bicim": "nakıs",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "накыс"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "zayıf-kör",
+     "koken": "alıntı:ar",
+     "bicimler": {
+      "uum": [
+       {
+        "bicim": "zayıf",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "зайыф"
        }
       ]
      }
@@ -56657,6 +61321,351 @@
     }
    ]
   },
+  "okuz": {
+   "kavram": "öküz",
+   "ingilizce": "ox",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "öküz",
+     "bicim": "öküz"
+    },
+    "ana": {
+     "kok": "öküz",
+     "bicim": "öküz"
+    },
+    "nufus": {
+     "kok": "öküz",
+     "bicim": "öküz"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "öküz",
+     "koken": "türkçe",
+     "ana_turkce": "*öküŕ",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "ögüs",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "ӧгӱс"
+       }
+      ],
+      "aze": [
+       {
+        "bicim": "öküz",
+        "durum": "dogrulandi"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "ügez",
+        "durum": "dogrulandi",
+        "yazi": "үгеҙ"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "văkăr",
+        "durum": "dogrulandi",
+        "yazi": "вӑкӑр"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "ögüz",
+        "durum": "dogrulandi"
+       }
+      ],
+      "dlg": [
+       {
+        "bicim": "oğus",
+        "durum": "tek-kaynak",
+        "yazi": "оғус"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "öküz",
+        "durum": "dogrulandi"
+       }
+      ],
+      "jct": [
+       {
+        "bicim": "ögüz",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "ögiz",
+        "durum": "dogrulandi",
+        "yazi": "өгиз"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "ögiz",
+        "durum": "dogrulandi",
+        "yazi": "өгіз"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "ögiz",
+        "durum": "tek-kaynak",
+        "yazi": "ӧгюзь"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "öküz",
+        "durum": "tek-kaynak",
+        "yazi": "ökṷ̈z"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "ögüz",
+        "durum": "dogrulandi",
+        "yazi": "өгүз"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "ögüz",
+        "durum": "tek-kaynak",
+        "yazi": "оьгюз"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "ögiz",
+        "durum": "dogrulandi",
+        "yazi": "оьгиз"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "oğus",
+        "durum": "dogrulandi",
+        "yazi": "оҕус"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "üges",
+        "durum": "tek-kaynak",
+        "yazi": "үгес"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "ögis",
+        "durum": "tek-kaynak",
+        "yazi": "ӧгис"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "ügez",
+        "durum": "dogrulandi",
+        "yazi": "үгез"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "öküz",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "öküz",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "öküz",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "ئۆكۈز"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "ögüz",
+        "durum": "tek-kaynak",
+        "yazi": "ӧгӱз"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "hökiz",
+        "durum": "dogrulandi",
+        "yazi": "ho'kiz"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "buka",
+     "koken": "türkçe",
+     "ana_turkce": "*buka",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "buka",
+        "durum": "tek-kaynak",
+        "yazi": "бука"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "pua",
+        "durum": "tek-kaynak",
+        "yazi": "пуа"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "puğa",
+        "durum": "tek-kaynak",
+        "yazi": "пуға"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "puğa",
+        "durum": "tek-kaynak",
+        "yazi": "пуға"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "buğa",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "bua",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "buha",
+        "durum": "tek-kaynak",
+        "yazi": "буъһа"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "puğa",
+        "durum": "tek-kaynak",
+        "yazi": "пуға"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "buğa",
+        "durum": "tek-kaynak",
+        "yazi": "бугъа"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "buha",
+        "durum": "tek-kaynak",
+        "yazi": "буъһа"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "buga",
+        "durum": "dogrulandi",
+        "yazi": "буга"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "buka",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "بۇقا"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "buğa",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "буға"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kala",
+     "koken": "belirsiz",
+     "bicimler": {
+      "uig": [
+       {
+        "bicim": "kala",
+        "durum": "dogrulandi",
+        "yazi": "كالا"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "şarı",
+     "koken": "belirsiz",
+     "bicimler": {
+      "tyv": [
+       {
+        "bicim": "şarı",
+        "durum": "dogrulandi",
+        "yazi": "шары"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "atır",
+     "koken": "belirsiz",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "atır",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "atȳr"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kunan",
+     "koken": "belirsiz",
+     "bicimler": {
+      "ybe": [
+       {
+        "bicim": "kunan",
+        "durum": "tek-kaynak",
+        "yazi": "qunan"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "ol": {
    "kavram": "öl-",
    "ingilizce": "die",
@@ -63478,6 +68487,334 @@
     }
    ]
   },
+  "serce": {
+   "kavram": "serçe",
+   "ingilizce": "sparrow",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "çıpçık",
+     "bicim": "çıpçık"
+    },
+    "ana": {
+     "kok": "kuşgaç",
+     "bicim": "kuşgaç"
+    },
+    "nufus": {
+     "kok": "çıpçık",
+     "bicim": "jımçık"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "torgay",
+     "koken": "türkçe",
+     "ana_turkce": "*torgay",
+     "bicimler": {
+      "bak": [
+       {
+        "bicim": "turğay",
+        "durum": "dogrulandi",
+        "yazi": "турғай"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "torğay",
+        "tercih": 0.5,
+        "durum": "dogrulandi"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "torga",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "torğay",
+        "durum": "dogrulandi",
+        "yazi": "торғай"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "torğay",
+        "durum": "tek-kaynak",
+        "yazi": "торгъай"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "torgay",
+        "durum": "tek-kaynak",
+        "yazi": "торгай"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "turğay",
+        "durum": "tek-kaynak",
+        "yazi": "турғай"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "torğay",
+        "durum": "tek-kaynak",
+        "yazi": "торғай"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "serçe",
+     "koken": "belirsiz",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "särçä",
+        "durum": "dogrulandi",
+        "yazi": "sərçə"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "şerşi",
+        "durum": "dogrulandi",
+        "yazi": "ҫерҫи"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "serçe",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "slr": [
+       {
+        "bicim": "seci",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "serçe",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "serçe",
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çıpçık",
+     "koken": "türkçe",
+     "bicimler": {
+      "kaa": [
+       {
+        "bicim": "şımşık",
+        "durum": "tek-kaynak",
+        "yazi": "шымшық"
+       }
+      ],
+      "kmz": [
+       {
+        "bicim": "çumçux",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "čumčux"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "şorbat çıpçık",
+        "durum": "tek-kaynak",
+        "yazi": "шорбат чыпчыкъ"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "jımçık",
+        "durum": "tek-kaynak",
+        "yazi": "жымчыкъ"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "çıpçık",
+        "durum": "dogrulandi",
+        "yazi": "чыпчык"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "çumçuk",
+        "durum": "dogrulandi",
+        "yazi": "chumchuq"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kuşgaç",
+     "koken": "türkçe",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "boro kuşkaş",
+        "durum": "tek-kaynak",
+        "yazi": "боро-кушкаш"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "poro kuşğaşç",
+        "durum": "tek-kaynak",
+        "yazi": "поро қушғащ"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "xusxacax",
+        "durum": "tek-kaynak",
+        "yazi": "хусхаӌах"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "bora-kuşkaş",
+        "durum": "tek-kaynak",
+        "yazi": "бора-қушқаш"
+       }
+      ],
+      "sty-baraba": [
+       {
+        "bicim": "koçkaçak",
+        "durum": "tek-kaynak",
+        "yazi": "қо̆чқачақ"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "koşkaç",
+        "durum": "tek-kaynak",
+        "yazi": "قۇشقاچ"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "kokaʂ",
+        "durum": "tek-kaynak",
+        "yazi": "qoʰqaʂ"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kuş",
+     "koken": "türkçe",
+     "ana_turkce": "*kuĺ",
+     "bicimler": {
+      "klj": [
+       {
+        "bicim": "ğuş",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "ɢ͔uš"
+       }
+      ],
+      "kmz": [
+       {
+        "bicim": "ğuş",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "ġụš"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "barabıay",
+     "koken": "alıntı:ru",
+     "bicimler": {
+      "cjs": [
+       {
+        "bicim": "porakiy",
+        "durum": "tek-kaynak",
+        "yazi": "поракий"
+       }
+      ],
+      "clw": [
+       {
+        "bicim": "paravik",
+        "durum": "tek-kaynak",
+        "yazi": "паравик"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "poraatay",
+        "durum": "tek-kaynak",
+        "yazi": "пораатай"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "barabıay",
+        "durum": "dogrulandi",
+        "yazi": "барабыай"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "bora-xökpeş",
+     "koken": "belirsiz",
+     "bicimler": {
+      "tyv": [
+       {
+        "bicim": "bora xökpeş",
+        "durum": "tek-kaynak",
+        "yazi": "бора-хөкпеш"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "cur",
+     "koken": "belirsiz",
+     "bicimler": {
+      "atv": [
+       {
+        "bicim": "cur",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "ҷур"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "tarançı",
+     "koken": "belirsiz",
+     "bicimler": {
+      "kir": [
+       {
+        "bicim": "tarançı",
+        "durum": "dogrulandi",
+        "yazi": "таранчы"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "sev": {
    "kavram": "sev-",
    "ingilizce": "love",
@@ -64653,6 +69990,392 @@
         "bicim": "biligin",
         "durum": "dogrulandi",
         "yazi": "билигин"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "simsek": {
+   "kavram": "şimşek",
+   "ingilizce": "lightning",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "yaşın",
+     "bicim": "yaşın"
+    },
+    "ana": {
+     "kok": "yaşın",
+     "bicim": "yaşın"
+    },
+    "nufus": {
+     "kok": "şimşek",
+     "bicim": "şimşek"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "yaşın",
+     "koken": "türkçe",
+     "ana_turkce": "*yaĺčïn",
+     "bicimler": {
+      "bak": [
+       {
+        "bicim": "yäşen",
+        "durum": "dogrulandi",
+        "yazi": "йәшен"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "yaşın",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "jasıl",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "жасыл"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "yas",
+        "durum": "tek-kaynak",
+        "yazi": "йас"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "sağın",
+        "durum": "dogrulandi",
+        "yazi": "сағын"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "yaşmın",
+        "durum": "dogrulandi",
+        "yazi": "яшмын"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "yasın",
+        "durum": "tek-kaynak",
+        "yazi": "ясын"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "yäşen",
+        "durum": "tek-kaynak",
+        "yazi": "йәшен"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "yaşen",
+        "durum": "dogrulandi",
+        "yazi": "яшен"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "yaşın",
+        "durum": "tek-kaynak",
+        "yazi": "йашын"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "şimşek",
+     "koken": "türkçe",
+     "bicimler": {
+      "aze": [
+       {
+        "bicim": "şimşäk",
+        "durum": "tek-kaynak",
+        "yazi": "şimşək"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "şemşek",
+        "tercih": 0.5,
+        "durum": "dogrulandi"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "şimşek",
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "yıldırım",
+     "koken": "türkçe",
+     "bicimler": {
+      "crh": [
+       {
+        "bicim": "yıldırım",
+        "tercih": 0.5,
+        "durum": "dogrulandi"
+       }
+      ],
+      "jct": [
+       {
+        "bicim": "yıldırım",
+        "durum": "tek-kaynak",
+        "yazi": "yïldïrïm"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "jıldırım",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "жылдырым"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "ildırım",
+        "durum": "tek-kaynak",
+        "yazi": "илдырым"
+       }
+      ],
+      "slr": [
+       {
+        "bicim": "yildırcan",
+        "durum": "tek-kaynak",
+        "yazi": "jildɨrʥan"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "yıldırım",
+        "durum": "dogrulandi",
+        "yazi": "ýyldyrym"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "yıdırım",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "йылдырым"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çakın",
+     "koken": "türkçe",
+     "bicimler": {
+      "gag": [
+       {
+        "bicim": "çak",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "çakın",
+        "durum": "tek-kaynak",
+        "yazi": "čaqïn"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "çakmak",
+        "durum": "dogrulandi",
+        "yazi": "چاقماق"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "çakmok",
+        "durum": "dogrulandi",
+        "yazi": "chaqmoq"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "şişĕm",
+     "koken": "türkçe",
+     "bicimler": {
+      "chv": [
+       {
+        "bicim": "şişĕm",
+        "durum": "dogrulandi",
+        "yazi": "ҫиҫӗм"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "yalın-şimşek",
+     "koken": "türkçe",
+     "ana_turkce": "*yalïn",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "jalkın",
+        "durum": "tek-kaynak",
+        "yazi": "jалкын"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "yaalın",
+        "durum": "tek-kaynak",
+        "yazi": "јаалын"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "çalın",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "чалын"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "yalın",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "йалын"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "nayza-ğay",
+     "koken": "alıntı:fa",
+     "bicimler": {
+      "kaa": [
+       {
+        "bicim": "nayzağay",
+        "durum": "dogrulandi",
+        "yazi": "найзағай"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "nayzağay",
+        "durum": "dogrulandi",
+        "yazi": "найзағай"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çakılğan",
+     "koken": "alıntı:mn",
+     "bicimler": {
+      "kir": [
+       {
+        "bicim": "çagılgan",
+        "durum": "dogrulandi",
+        "yazi": "чагылган"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "çağılğan",
+        "durum": "dogrulandi",
+        "yazi": "чаҕылҕан"
+       }
+      ],
+      "soyot": [
+       {
+        "bicim": "çahılğan",
+        "durum": "tek-kaynak",
+        "yazi": "чаъһылған"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "ätiñ-uota",
+     "koken": "belirsiz",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "ätiñ uota",
+        "durum": "tek-kaynak",
+        "yazi": "ätiŋ uota"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kızañnaaş",
+     "koken": "belirsiz",
+     "bicimler": {
+      "tyv": [
+       {
+        "bicim": "kızañnaaş",
+        "durum": "dogrulandi",
+        "yazi": "кызаңнааш"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çajınak",
+     "koken": "belirsiz",
+     "bicimler": {
+      "cjs": [
+       {
+        "bicim": "çajınak",
+        "durum": "tek-kaynak",
+        "yazi": "чажынақ"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "çañnık",
+        "tercih": 0.5,
+        "durum": "dogrulandi",
+        "yazi": "чаңнык"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "çimçirik",
+     "koken": "belirsiz",
+     "bicimler": {
+      "gag": [
+       {
+        "bicim": "çimçirik",
+        "tercih": 0.5,
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "şıbıla",
+     "koken": "belirsiz",
+     "bicimler": {
+      "krc": [
+       {
+        "bicim": "şıbıla",
+        "durum": "tek-kaynak",
+        "yazi": "шыбыла"
        }
       ]
      }
@@ -69949,6 +75672,248 @@
     }
    ]
   },
+  "ter": {
+   "kavram": "ter",
+   "ingilizce": "sweat",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "ter",
+     "bicim": "ter"
+    },
+    "ana": {
+     "kok": "ter",
+     "bicim": "ter"
+    },
+    "nufus": {
+     "kok": "ter",
+     "bicim": "ter"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "ter",
+     "koken": "türkçe",
+     "ana_turkce": "*tẹr",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak",
+        "yazi": "тер"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak",
+        "yazi": "тер"
+       }
+      ],
+      "aze": [
+       {
+        "bicim": "tär",
+        "durum": "tek-kaynak",
+        "yazi": "tər"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "tir",
+        "durum": "dogrulandi",
+        "yazi": "тир"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "tar",
+        "durum": "dogrulandi",
+        "yazi": "тар"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak",
+        "yazi": "тер"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "ter",
+        "durum": "dogrulandi"
+       }
+      ],
+      "fuyu": [
+       {
+        "bicim": "dir",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "ter",
+        "durum": "dogrulandi",
+        "yazi": "тер"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "ter",
+        "durum": "dogrulandi",
+        "yazi": "тер"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak",
+        "yazi": "тер"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "ter",
+        "durum": "dogrulandi",
+        "yazi": "тер"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "tir",
+        "durum": "tek-kaynak",
+        "yazi": "тир"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "tär",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kmz": [
+       {
+        "bicim": "der",
+        "durum": "tek-kaynak",
+        "yazi": "dẹr"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak",
+        "yazi": "тер"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "ter",
+        "durum": "dogrulandi",
+        "yazi": "тер"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak",
+        "yazi": "тер"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "tir",
+        "durum": "tek-kaynak",
+        "yazi": "тир"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "tir",
+        "durum": "dogrulandi",
+        "yazi": "тир"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "der",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "ter",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "der",
+        "durum": "dogrulandi",
+        "yazi": "дер"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "tär",
+        "durum": "dogrulandi",
+        "yazi": "تەر"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak",
+        "yazi": "тэр"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "ter",
+        "durum": "dogrulandi"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "ter",
+        "durum": "tek-kaynak",
+        "yazi": "tʰer"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kölöhün",
+     "koken": "belirsiz",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "kölöhün",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "sah": [
+       {
+        "bicim": "kölöhün",
+        "durum": "dogrulandi",
+        "yazi": "көлөһүн"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "tilki": {
    "kavram": "tilki",
    "ingilizce": "fox",
@@ -72519,6 +78484,314 @@
        {
         "bicim": "kir",
         "durum": "tek-kaynak"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "un": {
+   "kavram": "un",
+   "ingilizce": "flour",
+   "tur": "isim",
+   "ortak": {
+    "ortak": {
+     "kok": "un",
+     "bicim": "un"
+    },
+    "ana": {
+     "kok": "un",
+     "bicim": "un"
+    },
+    "nufus": {
+     "kok": "un",
+     "bicim": "un"
+    }
+   },
+   "kokler": [
+    {
+     "kok": "un",
+     "koken": "türkçe",
+     "ana_turkce": "*ūn",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "un",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "ун"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ун"
+       }
+      ],
+      "aze": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi"
+       }
+      ],
+      "bak": [
+       {
+        "bicim": "on",
+        "durum": "dogrulandi",
+        "yazi": "он"
+       }
+      ],
+      "chv": [
+       {
+        "bicim": "şănăx",
+        "durum": "dogrulandi",
+        "yazi": "ҫӑнӑх"
+       }
+      ],
+      "cjs": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ун"
+       }
+      ],
+      "crh": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi"
+       }
+      ],
+      "fuyu": [
+       {
+        "bicim": "un",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "gag": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi"
+       }
+      ],
+      "ili": [
+       {
+        "bicim": "u̇n",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kaa": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ун"
+       }
+      ],
+      "kaz": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ұн"
+       }
+      ],
+      "kdr": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi"
+       }
+      ],
+      "kerkuk": [
+       {
+        "bicim": "un",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kir": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ун"
+       }
+      ],
+      "kjh": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ун"
+       }
+      ],
+      "klj": [
+       {
+        "bicim": "hun",
+        "durum": "tek-kaynak",
+        "yazi": "hụ̄n"
+       }
+      ],
+      "krc": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ун"
+       }
+      ],
+      "kum": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ун"
+       }
+      ],
+      "nog": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ун"
+       }
+      ],
+      "qxq": [
+       {
+        "bicim": "un",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "slr": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi"
+       }
+      ],
+      "sty": [
+       {
+        "bicim": "on",
+        "durum": "tek-kaynak",
+        "yazi": "он"
+       }
+      ],
+      "tat": [
+       {
+        "bicim": "on",
+        "durum": "dogrulandi",
+        "yazi": "он"
+       }
+      ],
+      "tuk": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi"
+       }
+      ],
+      "tur": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi"
+       }
+      ],
+      "uig": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi",
+        "yazi": "ئۇن"
+       }
+      ],
+      "uum": [
+       {
+        "bicim": "un",
+        "durum": "tek-kaynak",
+        "yazi": "ун"
+       }
+      ],
+      "uzb": [
+       {
+        "bicim": "un",
+        "durum": "dogrulandi"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "kulur",
+     "koken": "alıntı:mn",
+     "bicimler": {
+      "alt": [
+       {
+        "bicim": "kulur",
+        "durum": "tek-kaynak",
+        "yazi": "кулур"
+       }
+      ],
+      "atv": [
+       {
+        "bicim": "kulur",
+        "tercih": 0.5,
+        "durum": "tek-kaynak",
+        "yazi": "қулур"
+       }
+      ],
+      "duha": [
+       {
+        "bicim": "gulär",
+        "durum": "tek-kaynak",
+        "yazi": "gulǝr"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "bürtük",
+     "koken": "türkçe",
+     "ana_turkce": "*bürtük",
+     "bicimler": {
+      "dlg": [
+       {
+        "bicim": "burduk",
+        "durum": "tek-kaynak"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "talkan",
+     "koken": "türkçe",
+     "bicimler": {
+      "clw": [
+       {
+        "bicim": "talgan",
+        "durum": "tek-kaynak",
+        "yazi": "талган"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "talhan",
+        "durum": "tek-kaynak",
+        "yazi": "таълһан"
+       }
+      ],
+      "tyv": [
+       {
+        "bicim": "dalgan",
+        "durum": "dogrulandi",
+        "yazi": "далган"
+       }
+      ],
+      "ybe": [
+       {
+        "bicim": "takan",
+        "durum": "tek-kaynak",
+        "yazi": "tʰaqan"
+       }
+      ]
+     }
+    },
+    {
+     "kok": "meekke",
+     "koken": "belirsiz",
+     "bicimler": {
+      "sah": [
+       {
+        "bicim": "meekke",
+        "durum": "tek-kaynak",
+        "yazi": "мээккэ"
        }
       ]
      }

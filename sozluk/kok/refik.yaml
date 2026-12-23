@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: refik
+anlam: koca
+koken: alıntı:ar
+kavramlar:
+- koca
+etimoloji: Arapça rafīq 'arkadaş' sözünden (Wiktionary, refik maddesi). Uygurca räpikä ve Özbekçe
+  rafika 'karı' aynı sözün dişilidir. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: refik, yazi: refiq, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "husband": refiq', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

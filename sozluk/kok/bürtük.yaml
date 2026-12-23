@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bürtük
+anlam: tane, tahıl; un
+koken: türkçe
+ana_turkce: '*bürtük'
+kavramlar:
+- un
+etimoloji: Ana Türkçe *bürtük 'tane' (Wiktionary, Sahaca бурдук maddesi; Räsänen s. 93 Kumanca ve
+  Kırım Tatarcası bürtük 'tane' biçimini verir). Dolgancada 'un'.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: dlg, bicim: burduk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "flour": burduk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

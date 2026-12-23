@@ -1,0 +1,22 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: balka
+anlam: çekiç
+koken: türkçe
+ana_turkce: '*balka'
+kavramlar:
+- cekic
+etimoloji: Ana Türkçe *balka 'çekiç' (Wiktionary, балға maddesi). Moğolca aluka ve Tunguzca paluka
+  ile ortaktır; balta gibi çok eski bir gezgin söz olabileceği, Ön Asya dilleriyle benzerliği söylenmiştir
+  (Wiktionary; Tatarintsev, t. 1), ama veren dil gösterilemez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kaa, bicim: balğa, yazi: балға, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": балға', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: balğa, yazi: балға, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "hammer": балға; apertium-kaz.kaz.lexc: anlamı "hammer"; tatoeba kaz_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kir, bicim: balka, yazi: балка, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": балка', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: palkä, yazi: палкә, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": палкә', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: bolka, yazi: بولقا, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "hammer": بولقا; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 2 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: bolğa, yazi: bolgʻa, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "hammer": bolgʻa; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

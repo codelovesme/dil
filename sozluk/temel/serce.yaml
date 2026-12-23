@@ -1,0 +1,111 @@
+kavram: serçe
+ingilizce: sparrow
+anlam: İnsanlara yakın yaşayan küçük kuş.
+dogrulandi: false
+kokler:
+- kok: torgay
+  koken: türkçe
+  ana_turkce: '*torgay'
+  kaynak: seyh-suleyman-durgut; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/torgay.yaml).
+  bicimler:
+    bak: turğay
+    crh:
+      bicim: torğay
+      tercih: 0.5
+    duha: torga
+    kaz: torğay
+    kdr: torğay
+    nog: torgay
+    sty: turğay
+    uum: torğay
+- kok: serçe
+  koken: belirsiz
+  kaynak: clauson; dankoff-kelly; elegant-lexicon; seyh-suleyman-durgut; tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/serçe.yaml).
+  tarihi:
+    xqa: seçe
+    chg: serçe
+  bicimler:
+    aze: särçä
+    crh: serçe
+    slr: seci
+    tuk: serçe
+    tur: serçe
+    chv: şerşi
+- kok: çıpçık
+  koken: türkçe
+  kaynak: dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çıpçık.yaml).
+  tarihi:
+    xqa: çıpçırga
+    qwm: çıpçık
+    chg: çumçuk
+  bicimler:
+    kaa: şımşık
+    kmz:
+      bicim: çumçux
+      tercih: 0.5
+    krc: şorbat çıpçık
+    kum: jımçık
+    tat: çıpçık
+    uzb: çumçuk
+- kok: kuşgaç
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuşgaç.yaml).
+  tarihi:
+    otk: kuşgaç
+    xqa: kuşgaç
+  bicimler:
+    alt: boro kuşkaş
+    atv: poro kuşğaşç
+    kjh: xusxacax
+    soyot: bora-kuşkaş
+    sty-baraba: koçkaçak
+    uig: koşkaç
+    ybe: kokaʂ
+- kok: kuş
+  koken: türkçe
+  ana_turkce: '*kuĺ'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuş.yaml).
+  bicimler:
+    klj:
+      bicim: ğuş
+      tercih: 0.5
+    kmz:
+      bicim: ğuş
+      tercih: 0.5
+- kok: barabıay
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/barabıay.yaml).
+  bicimler:
+    sah: barabıay
+    cjs: porakiy
+    kjh: poraatay
+    clw: paravik
+- kok: bora-xökpeş
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bora-xökpeş.yaml).
+  bicimler:
+    tyv: bora xökpeş
+- kok: cur
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cur.yaml).
+  bicimler:
+    atv:
+      bicim: cur
+      tercih: 0.5
+- kok: tarançı
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tarançı.yaml).
+  bicimler:
+    kir: tarançı
+yok: []
+tarihi_yok: []

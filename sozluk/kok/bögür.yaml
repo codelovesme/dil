@@ -1,0 +1,56 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bögür
+anlam: böbrek; böğür
+koken: türkçe
+ana_turkce: '*bögür'
+kavramlar:
+- bobrek
+etimoloji: Ana Türkçe *bögür 'böbrek' ve küçültme ekli *bögrek (Nişanyan; Wiktionary, böbrek ve бүөр
+  maddeleri; Räsänen s. 91). Çuvaşça püre aynı köktendir (Fedotov, ПУРЕ maddesi). Moğolca bögere
+  'böbrek' ile ortaktır.
+kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; tdk-portal; nisanyan;
+  cuvasca-etimoloji
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: bögür, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde bögür; Elegant Lexicon, "kidney": bögür', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: bögür, kaynak: dankoff-kelly; elegant-lexicon, atif: 'Dankoff & Kelly 1985, dizin, madde bögür 182; Elegant Lexicon, "kidney": bögür', denetim: {durum: dogrulandi, bicim: [dankoff-kelly, elegant-lexicon], anlam: [dankoff-kelly, elegant-lexicon]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: bögrek, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde bögrek', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: alt, bicim: böörök, yazi: бööрöк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": бööрöк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: pörenek, yazi: пӧренек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": пӧренек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: böyräk, yazi: böyrək, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": böyrək', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: börö, yazi: бөрө, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": бөрө; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: pügrek, yazi: пӱгрек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": пӱгрек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: pörü, yazi: pȫrü, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": pȫrü', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: büyrek, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": büyrek; apertium-crh.crh.lexc: anlamı "нирка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: dlg, bicim: büör, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": büör', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: duha, bicim: büürek, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": büürek', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: böör, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": böör', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: böbrek, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": böbrek', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: büyrek, yazi: бүйрек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": бүйрек; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: büyrek, yazi: бүйрек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": бүйрек; apertium-kaz.kaz.lexc: anlamı "kidney"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kdr, bicim: buvrek, yazi: бюврэк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": бюврэк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: böörek, yazi: бөөрек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": бөөрек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: böyrök, yazi: бөйрөк, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": бөйрөк; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: püürek, yazi: пӱӱрек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": пӱӱрек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: bärçük, yazi: bärčük, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": bärčük', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: böyräk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": böyräk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: bürek, yazi: бюрек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": бюрек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: büyrek, yazi: бюйрек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": бюйрек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: büyrek, yazi: буьйрек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": буьйрек; apertium-nog.nog.lexc: anlamı "kidney"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: qxq, bicim: beyräg, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": beyräg', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: büör, yazi: бүөр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": бүөр; apertium-sah.sah.lexc: anlamı "почка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: böörek, yazi: бөөрек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": бөөрек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: pöyör, yazi: пөйөр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": пөйөр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: püyir, yazi: пӱйир, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": пӱйир', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: böre, yazi: бөре, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "kidney": бөре; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: böwrek, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": böwrek; apertium-tuk.tuk.lexc: anlamı "kidney"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: böbrek, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "kidney": böbrek; TDK Güncel Türkçe Sözlük, madde böbrek; Nişanyan Sözlük, madde böbrek; apertium-tur.tur.lexc: anlamı "kidney"; tatoeba tur_sentences: 20 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: tyv, bicim: büürek, yazi: бүүрек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": бүүрек; apertium-tyv.tyv.lexc: anlamı "почка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: böräk, yazi: بۆرەك, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": بۆرەك; apertium-uig.uig.lexc: anlamı "kidney"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: böbrek, yazi: бӧбрек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": бӧбрек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: buyrak, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kidney": buyrak; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: peğır, yazi: pʰeɣïr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": pʰeɣïr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: püre, yazi: пӳре, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'Elegant Lexicon, "kidney": пӳре; Fedotov, madde ПУРЕ; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

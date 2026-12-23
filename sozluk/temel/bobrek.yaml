@@ -1,0 +1,88 @@
+kavram: böbrek
+ingilizce: kidney
+anlam: Kanı süzen iki organdan her biri.
+dogrulandi: false
+kokler:
+- kok: bögür
+  koken: türkçe
+  ana_turkce: '*bögür'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; tdk-portal;
+    nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bögür.yaml).
+  tarihi:
+    otk: bögür
+    xqa: bögür
+    chg: bögrek
+  bicimler:
+    alt: böörök
+    atv: pörenek
+    aze: böyräk
+    bak: börö
+    cjs: pügrek
+    clw: pörü
+    crh: büyrek
+    dlg: büör
+    duha: büürek
+    fuyu: böör
+    gag: böbrek
+    kaa: büyrek
+    kaz: büyrek
+    kdr: buvrek
+    kim: böörek
+    kir: böyrök
+    kjh: püürek
+    klj: bärçük
+    kmz: böyräk
+    krc: bürek
+    kum: büyrek
+    nog: büyrek
+    qxq: beyräg
+    sah: büör
+    soyot: böörek
+    sty: pöyör
+    sty-baraba: püyir
+    tat: böre
+    tuk: böwrek
+    tur: böbrek
+    tyv: büürek
+    uig: böräk
+    uum: böbrek
+    uzb: buyrak
+    ybe: peğır
+    chv:
+      bicim: püre
+      miras: true
+- kok: kösök
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kösök.yaml).
+  bicimler:
+    bak:
+      bicim: kösök
+      tercih: 0.5
+- kok: gurda
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gurda.yaml).
+  bicimler:
+    kmz:
+      bicim: gurdä
+      tercih: 0.5
+- kok: ğulba
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ğulba.yaml).
+  bicimler:
+    klj:
+      bicim: ğulba
+      tercih: 0.5
+- kok: bäk
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bäk.yaml).
+  bicimler:
+    klj:
+      bicim: bäk
+      tercih: 0.5
+yok: []
+tarihi_yok: []

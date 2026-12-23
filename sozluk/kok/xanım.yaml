@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xanım
+anlam: karı
+koken: belirsiz
+kavramlar:
+- kari
+etimoloji: 'Kaşkay Türkçesi xanım ''hanım, karı'': xan ve -ım ekinden (Wiktionary, xanım maddesi).
+  xan sözünün kök dili tartışmalı olduğu için belirsiz yazıldı.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: qxq, bicim: xanım, yazi: xanïm, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": xanïm', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

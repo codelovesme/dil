@@ -1,0 +1,71 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+Usually considered [[simplex]], however several proposals have been made:
+# Eren proposes a verb ''*bēlᶴči-'' ("to shake"), however such a verb is unattested.
+# Sevortjan suggests a derivation from {{m|trk-pro|*bǟlä-|t=to swaddle}}, however this poses a morphological and phonological problem as this would've yielded ''*bǟläk'' instead. He also compares words such as {{noncog|ba|бәлләү|t=swing}} and suggests a common ''*bǟl'' noun, however once again this has phonological and morphological problems.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[cradle]]
+
+====Declension====
+{{trk-pro-decl-noun|i}}
+
+====Descendants====
+* {{desc|trk-ogr|}}
+** {{desc|xbo|-}}
+*** {{desc|hu|bölcső|bor=1}}<ref>{{R:trk:WOT|vol=I|pages=170-172}}</ref>
+* {{desc|trk-cmn-pro|*bẹ̄šik}}
+{{top3}}
+* {{desc|trk-ogz|}}
+** {{desc|trk-oat|}}
+*** {{desc|az|beşik}}
+*** {{desctree|ota|بشیك}}
+** {{desc|tk|bişek}}, {{desc|tk|bīşik|nolang=1}}
+* {{desc|trk-kar|}}
+** {{desc|xqa|بِيشِكْ|tr=bẹ̄şik}}<ref>{{R:xqa:DLT|vol=I|page=408}}</ref>
+*** {{desc|chg|بوشوک|tr=böşük|بیشیک|tr2=beşik}}
+**** {{desc|uz|beshik}}
+**** {{desc|ug|بۆشۈك}}
+* {{desc|trk-kip|}}
+** North Kipchak:
+*** {{desc|ba|бишек}}
+*** {{desc|tt|бишек}}
+** West Kipchak:
+*** {{desc|krc|бешик}}
+*** {{desc|crh|beşik}}
+*** {{desc|kum|бешик}}
+** East Kipchak:
+*** {{desc|ky|бешик}}
+*** {{desc|alt|межик|t=coffin, cradle}}
+** South Kipchak:
+*** {{desc|nog|бесик}}
+*** {{desc|kk|бесік}}
+* {{desc|trk-sib|}}
+** {{desc|oui|pyšyk|tr=béšik}}<ref>{{R:otk:DTS|page=97}}</ref>
+** North Siberian:
+*** {{desc|sah|биһик|t=cradle}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim|беӌик}}
+*** Yenisei:
+**** {{desc|clw|пезик|tr=pezik}}
+**** {{desc|kjh|пизік}}
+**** {{desc|cjs|пежик}}
+*** {{desc|atv|бежик}}
+{{bottom}}
+
+====References====
+{{reflist}}
+* {{R:trk:Clauson|page=380|entry=béşük}}
+* {{R:tr:Eren|beşik|pages=48-49}}
+* {{R:tr:Nishanyan|beşik}}
+* {{R:trk:VEWT|pages=72a}}
+* {{R:trk:ESTJa|vol=II|pages=122-123}}
+* [[w:Talât Tekin|Tekin, Talât]] (1979) [https://www.jstor.org/stable/41927254 "Once More Zetacism and Sigmatism"], Central Asiatic Journal, vol. 23, no. 1/2, Harrassowitz Verlag, 1979, page 130
+* {{R:trk:Tekin:1995|page=182}}
+
+{{c|trk-pro|Babies|Containers}}

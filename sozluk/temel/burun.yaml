@@ -46,10 +46,10 @@ kokler:
   not: Tanıklar sözlük maddesinde (sozluk/kok/kañrık.yaml).
   bicimler:
     ybe: kañrık
-- kok: tumçuk
+- kok: tumşuk
   koken: türkçe
   kaynak: savelyev-turkic
-  not: Tanıklar sözlük maddesinde (sozluk/kok/tumçuk.yaml).
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tumşuk.yaml).
   bicimler:
     alt: tumçuk
 - kok: xaay

@@ -1,0 +1,80 @@
+kavram: un
+ingilizce: flour
+anlam: Öğütülmüş tahıl.
+dogrulandi: false
+kokler:
+- kok: un
+  koken: türkçe
+  ana_turkce: '*ūn'
+  kaynak: clauson; dankoff-kelly; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce; tdk-portal;
+    nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/un.yaml).
+  tarihi:
+    xqa: un
+    qwm: un
+  bicimler:
+    alt:
+      bicim: un
+      tercih: 0.5
+    atv: un
+    aze: un
+    bak: 'on'
+    cjs: un
+    crh: un
+    fuyu: un
+    gag: un
+    ili: u̇n
+    kaa: un
+    kaz: un
+    kdr: un
+    kerkuk: un
+    kir: un
+    kjh: un
+    klj: hun
+    krc: un
+    kum: un
+    nog: un
+    qxq: un
+    slr: un
+    sty: 'on'
+    tat: 'on'
+    tuk: un
+    tur: un
+    uig: un
+    uum: un
+    uzb: un
+    chv: şănăx
+- kok: kulur
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kulur.yaml).
+  bicimler:
+    alt: kulur
+    atv:
+      bicim: kulur
+      tercih: 0.5
+    duha: gulär
+- kok: bürtük
+  koken: türkçe
+  ana_turkce: '*bürtük'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bürtük.yaml).
+  bicimler:
+    dlg: burduk
+- kok: talkan
+  koken: türkçe
+  kaynak: clauson; elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/talkan.yaml).
+  bicimler:
+    clw: talgan
+    kim: talhan
+    ybe: takan
+    tyv: dalgan
+- kok: meekke
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/meekke.yaml).
+  bicimler:
+    sah: meekke
+yok: []
+tarihi_yok: []

@@ -1,0 +1,102 @@
+kavram: öküz
+ingilizce: ox
+anlam: Çift sürmekte kullanılan iğdiş erkek sığır.
+dogrulandi: false
+kokler:
+- kok: öküz
+  koken: türkçe
+  ana_turkce: '*öküŕ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öküz.yaml).
+  tarihi:
+    otk: öküz
+    xqa: öküz
+    qwm: ögüz
+    chg: öküz
+  bicimler:
+    alt:
+      bicim: ögüs
+      tercih: 0.5
+    aze: öküz
+    bak: ügez
+    crh: ögüz
+    dlg: oğus
+    gag: öküz
+    jct: ögüz
+    kaa: ögiz
+    kaz: ögiz
+    kdr: ögiz
+    kerkuk: öküz
+    kir: ögüz
+    kum: ögüz
+    nog: ögiz
+    sah: oğus
+    sty: üges
+    sty-baraba: ögis
+    tat: ügez
+    tuk: öküz
+    tur: öküz
+    uig:
+      bicim: öküz
+      tercih: 0.5
+    uum: ögüz
+    uzb: hökiz
+    chv:
+      bicim: văkăr
+      miras: true
+- kok: buka
+  koken: türkçe
+  ana_turkce: '*buka'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/buka.yaml).
+  bicimler:
+    alt: buka
+    atv: pua
+    cjs: puğa
+    clw: puğa
+    crh:
+      bicim: buğa
+      tercih: 0.5
+    gag:
+      bicim: bua
+      tercih: 0.5
+    kim: buha
+    kjh: puğa
+    krc: buğa
+    soyot: buha
+    uig:
+      bicim: buka
+      tercih: 0.5
+    uum:
+      bicim: buğa
+      tercih: 0.5
+    tyv: buga
+- kok: kala
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kala.yaml).
+  bicimler:
+    uig: kala
+- kok: şarı
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şarı.yaml).
+  bicimler:
+    tyv: şarı
+- kok: atır
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/atır.yaml).
+  bicimler:
+    dlg:
+      bicim: atır
+      tercih: 0.5
+- kok: kunan
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kunan.yaml).
+  bicimler:
+    ybe: kunan
+yok: []
+tarihi_yok: []

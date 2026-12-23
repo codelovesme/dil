@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: aluka
+anlam: çekiç
+koken: alıntı:mn
+kavramlar:
+- cekic
+etimoloji: Moğolca aluka 'çekiç' sözünden (Tatarintsev, алага maddesi; Räsänen s. 61). Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: atv, bicim: alka, yazi: алқа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": алқа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: alta, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": alta', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: alağa, yazi: алаға, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": алаға', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: alaha, yazi: алаһа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": алаһа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: alaga, yazi: алага, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "hammer": алага; apertium-tyv.tyv.lexc: anlamı "молоток"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

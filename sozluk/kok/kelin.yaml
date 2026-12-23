@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kelin
+anlam: gelin; karı
+koken: türkçe
+ana_turkce: '*kẹlin'
+kavramlar:
+- kari
+etimoloji: 'Ana Türkçe *kẹlin ''gelin'' (Wiktionary, келін ve gelin maddeleri), kel- ''gelmek'' fiilinden.
+  Halaçça, Sarı Uygurca ve İran''daki bir Oğuz ağzında ''karı'' için de verilir. Bu anlam sonradan
+  gelişmiştir: kaynak Ana Türkçe sözü yalnız ''gelin'' anlamıyla kurar, bu yüzden ''karı'' kavramındaki
+  Ana Türkçe tahmini temkinle okunmalıdır.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: kälün, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": kälün', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: gelin, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": gelin', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: keln, yazi: kʰeln, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": kʰeln', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

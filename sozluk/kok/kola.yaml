@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kola
+anlam: tunç; bakır
+koken: türkçe
+ana_turkce: '*kōla'
+kavramlar:
+- bakir
+etimoloji: Wiktionary Ana Türkçe *kōla kurar (Kuzey Altayca кола maddesi). Räsänen (s. 277) Güney
+  Sibirya, Kırgız ve Sarı Uygur biçimlerini 'pirinç, sarı bakır' anlamıyla verir ve Moğolca gauli
+  'pirinç' sözünü anar.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: atv, bicim: kola, yazi: қола, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": қола', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: xola, yazi: хола, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "copper": хола; apertium-tyv.tyv.lexc: anlamı "медь"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: ybe, bicim: kola, yazi: qola, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "copper": qola', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

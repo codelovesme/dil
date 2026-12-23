@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: zıbka
+anlam: beşik
+koken: alıntı:ru
+kavramlar:
+- besik
+etimoloji: Rusça зыбка 'beşik' sözünden (Fedotov, САПКА maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex; cuvasca-etimoloji
+
+taniklar:
+  - {dil: clw, bicim: zıbka, yazi: zïbka, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "cradle": zïbka', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: săpka, yazi: сӑпка, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'NorthEuraLex ''cradle'': сӑпка; Elegant Lexicon, "cradle": сӑпка; Fedotov, madde САПКА; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

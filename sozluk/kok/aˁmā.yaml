@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: aˁmā
+anlam: kör
+koken: alıntı:ar
+kavramlar:
+- kor
+etimoloji: Arapça aˁmā 'kör' sözünden; Kaşgarlı da Arapça karşılık olarak bu sözü verir (Dankoff
+  ve Kelly, madde 240). Eşleme bizimdir. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uig, bicim: äma, yazi: ئەما, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blind": ئەما; apertium-uig.uig.lexc: anlamı "blind"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: ema, yazi: эма, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blind": эма', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

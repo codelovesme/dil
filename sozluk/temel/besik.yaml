@@ -1,0 +1,141 @@
+kavram: beşik
+ingilizce: cradle
+anlam: Bebeğin sallanarak uyutulduğu yatak.
+dogrulandi: false
+kokler:
+- kok: beşik
+  koken: türkçe
+  ana_turkce: '*bēĺčik'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; northeuralex; wiktionary-ana-turkce;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/beşik.yaml).
+  tarihi:
+    otk: beşik
+    xqa: beşik
+  bicimler:
+    atv: pejik
+    aze: beşik
+    bak: bişek
+    cjs: pejik
+    clw: pajik
+    crh: beşik
+    ili: beşik
+    kaa: besik
+    kaz: besik
+    kerkuk: beşig
+    kim: becik
+    kir: beşik
+    kjh: pizik
+    krc: beşik
+    kum: beşik
+    nog: besik
+    sah: bihik
+    tat: bişek
+    tur: beşik
+    uig: böşük
+    uum: beşik
+    uzb: beşik
+- kok: kabay
+  koken: belirsiz
+  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kabay.yaml).
+  bicimler:
+    alt: kabay
+    duha: gahay
+    kjh:
+      bicim: pubay
+      tercih: 0.5
+    tyv: kavay
+- kok: nänni
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nänni.yaml).
+  bicimler:
+    aze:
+      bicim: nänni
+      tercih: 0.5
+    klj: nänni
+    qxq: nänni
+- kok: zıbka
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zıbka.yaml).
+  bicimler:
+    clw: zıbka
+    chv: săpka
+- kok: lülka
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/lülka.yaml).
+  bicimler:
+    gag: lülka
+- kok: şältep
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şältep.yaml).
+  bicimler:
+    sty: sältep
+- kok: bällü
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bällü.yaml).
+  bicimler:
+    tat:
+      bicim: bällü
+      tercih: 0.5
+- kok: xundax
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xundax.yaml).
+  bicimler:
+    uum:
+      bicim: xundax
+      tercih: 0.5
+- kok: säñgeldäk
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/säñgeldäk.yaml).
+  bicimler:
+    bak:
+      bicim: säñgeldäk
+      tercih: 0.5
+- kok: gaylek
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gaylek.yaml).
+  bicimler:
+    kum:
+      bicim: gaylek
+      tercih: 0.5
+- kok: abıtxıs
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/abıtxıs.yaml).
+  bicimler:
+    kjh:
+      bicim: abıtxıs
+      tercih: 0.5
+- kok: oray
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oray.yaml).
+  bicimler:
+    kjh:
+      bicim: oray
+      tercih: 0.5
+- kok: pelek
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pelek.yaml).
+  bicimler:
+    ybe: pelek
+- kok: sallançak
+  koken: türkçe
+  kaynak: seyh-suleyman-durgut; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sallançak.yaml).
+  tarihi:
+    chg: sallancak
+  bicimler:
+    tuk: sallançak
+yok: []
+tarihi_yok: []

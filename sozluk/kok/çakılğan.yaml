@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çakılğan
+anlam: şimşek
+koken: alıntı:mn
+kavramlar:
+- simsek
+etimoloji: Moğolca tsahilgaan 'şimşek' sözünden (Wiktionary, чагылган ve чаҕылҕан maddeleri; Räsänen
+  s. 96). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kir, bicim: çagılgan, yazi: чагылган, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": чагылган; apertium-kir.kir.lexc: anlamı "lightning"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: sah, bicim: çağılğan, yazi: чаҕылҕан, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": чаҕылҕан; apertium-sah.sah.lexc: anlamı "lightning"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: çahılğan, yazi: чаъһылған, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": чаъһылған', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

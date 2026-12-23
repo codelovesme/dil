@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bäk
+anlam: böbrek
+koken: belirsiz
+kavramlar:
+- bobrek
+etimoloji: Halaçça bäk ~ väk 'böbrek'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: bäk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": bäk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

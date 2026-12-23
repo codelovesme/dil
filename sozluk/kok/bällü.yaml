@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bällü
+anlam: beşik
+koken: belirsiz
+kavramlar:
+- besik
+etimoloji: Tatarca bällü 'beşik'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tat, bicim: bällü, yazi: бәллү, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "cradle": бәллү; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

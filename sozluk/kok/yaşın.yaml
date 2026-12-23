@@ -1,0 +1,27 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yaşın
+anlam: şimşek, yıldırım
+koken: türkçe
+ana_turkce: '*yaĺčïn'
+kavramlar:
+- simsek
+etimoloji: Ana Türkçe *yaĺčïn 'şimşek' (Wiktionary, йәшен maddesi); yaşu- 'parıldamak' fiilindendir
+  (Clauson s. 979).
+kaynak: elegant-lexicon; clauson; dankoff-kelly
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: yaşın, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": yašın', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: yaşın, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 979; Dankoff & Kelly 1985, dizin, madde yašin 453; Elegant Lexicon, "lightning": yašin', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: bak, bicim: yäşen, yazi: йәшен, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": йәшен; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: yaşın, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": yaşın', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: jasıl, yazi: жасыл, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": жасыл', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: yas, yazi: йас, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": йас', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: sağın, yazi: сағын, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": сағын; apertium-kjh.kjh.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: yaşmın, yazi: яшмын, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": яшмын; apertium-kum.kum.lexc: anlamı "молния"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: yasın, yazi: ясын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": ясын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: yäşen, yazi: йәшен, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": йәшен', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: yaşen, yazi: яшен, kaynak: elegant-lexicon; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "lightning": яшен; tatoeba tat_sentences: 22 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: yaşın, yazi: йашын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": йашын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

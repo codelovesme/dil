@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kergen
+anlam: koca
+koken: alıntı:mn
+kavramlar:
+- koca
+etimoloji: Moğolca gergen sözünden (Wiktionary, Sahaca кэргэн maddesi). Sahacada iki eş için de kullanılır.
+  Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: kergen, yazi: кэргэн, kaynak: elegant-lexicon; universal-dependencies, atif: 'Elegant Lexicon, "husband": кэргэн; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, universal-dependencies], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

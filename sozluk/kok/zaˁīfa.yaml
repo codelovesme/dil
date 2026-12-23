@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: zaˁīfa
+anlam: karı
+koken: alıntı:ar
+kavramlar:
+- kari
+etimoloji: Arapça ḍaˁīf 'zayıf' sözünden (Wiktionary, Kazakça ve Kırgızca зайып maddeleri). Alıntı
+  olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: kaz, bicim: zayıp, yazi: зайып, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''wife'': зайып; apertium-kaz.kaz.lexc: anlamı "spouse"', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: kir, bicim: zayı, yazi: зайы, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": зайы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

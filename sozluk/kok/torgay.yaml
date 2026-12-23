@@ -1,0 +1,25 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: torgay
+anlam: serçe; tarla kuşu
+koken: türkçe
+ana_turkce: '*torgay'
+kavramlar:
+- serce
+etimoloji: Ana Türkçe *torgay 'küçük kuş, tarla kuşu' (Clauson s. 550; Räsänen s. 490; Wiktionary,
+  торғай maddesi). Kazakça, Başkurtça, Nogayca ve Kırım Tatarcasında 'serçe', başka dillerde 'tarla
+  kuşu'.
+kaynak: seyh-suleyman-durgut; elegant-lexicon
+
+taniklar:
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: turgay, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde korkulday (açıklamada turğay)', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: bak, bicim: turğay, yazi: турғай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sparrow": турғай; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: torğay, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sparrow": torğay; apertium-crh.crh.lexc: anlamı "воробей"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: duha, bicim: torga, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": torga', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: torğay, yazi: торғай, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "sparrow": торғай; apertium-kaz.kaz.lexc: anlamı "sparrow"; tatoeba kaz_sentences: 2 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kdr, bicim: torğay, yazi: торгъай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": торгъай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: torgay, yazi: торгай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": торгай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: turğay, yazi: турғай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": турғай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: torğay, yazi: торғай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": торғай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şimşek
+anlam: şimşek
+koken: türkçe
+kavramlar:
+- simsek
+etimoloji: Eski Anadolu Türkçesi süñşek ~ süñüşek biçiminden, süñü 'mızrak' ailesinden (Nişanyan,
+  Yavuzarslan 2013'e dayanarak; Wiktionary, şimşek maddesi).
+kaynak: elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: şimşäk, yazi: şimşək, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": şimşək', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: şemşek, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lightning": şemşek; apertium-crh.crh.lexc: anlamı "зарница"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: şimşek, kaynak: elegant-lexicon; tdk-portal; nisanyan; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "lightning": şimşek; TDK Güncel Türkçe Sözlük, madde şimşek; Nişanyan Sözlük, madde şimşek; tatoeba tur_sentences: 22 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan]}}
+
+yok: {}
+tarihi_yok: {}

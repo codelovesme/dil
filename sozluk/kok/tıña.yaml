@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tıña
+anlam: akciğer
+koken: belirsiz
+kavramlar:
+- akciger
+etimoloji: Dolganca tıña 'akciğer'; Wiktionary Sahaca тыҥа biçimini de verir ve tıın 'soluk' sözüne
+  gönderir, köken bildirmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: dlg, bicim: tıña, yazi: tyŋa, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lung": tyŋa', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

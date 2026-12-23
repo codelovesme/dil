@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ğulba
+anlam: böbrek
+koken: belirsiz
+kavramlar:
+- bobrek
+etimoloji: Halaçça ğulba ~ ğulva 'böbrek'; Arapça kulya 'böbrek' ile benzerliği dikkat çeker, bağ
+  kuran bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: ğulba, yazi: g͔ulba, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kidney": g͔ulba', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

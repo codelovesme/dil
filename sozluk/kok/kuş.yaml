@@ -7,8 +7,10 @@ kavramlar:
 - kus
 - tavuk
 - ordek
+- serce
 etimoloji: Ana Türkçe *kuĺ. Kıpçak'ta kus, Kıpçak-Bulgar koş, Hakasça xus. Altayca ve Şorcada 'tavuk'
   için de kullanılır. Sahaca ve Dolgancada kus 'ördek' anlamına daralmıştır (Wiktionary, кус maddeleri).
+  Halaçça ve komşu bir Oğuz ağzında kaynağımız 'serçe' için de verir.
 kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
   northeuralex
 
@@ -68,6 +70,8 @@ taniklar:
   - {dil: cjs, bicim: kuş, yazi: қуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": қуш', anlam: tavuk, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: dlg, bicim: kus, yazi: кус, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "duck": кус', anlam: ördek, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: sah, bicim: kus, yazi: кус, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''duck'': кус; Elegant Lexicon, "duck": кус; apertium-sah.sah.lexc: anlamı "duck;"; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', anlam: ördek, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: klj, bicim: ğuş, yazi: ɢ͔uš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": ɢ͔uš', anlam: serçe, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: ğuş, yazi: ġụš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sparrow": ġụš', anlam: serçe, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   krc: yerine kanatlı (kanat)

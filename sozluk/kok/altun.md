@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`altun.yaml`](altun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** altın
+- **Anlam:** altın; bakır
 - **Ana Türkçe:** *altūn
 - **Köken:** türkçe
-- **Kavramlar:** [altin](../temel/altin.yaml)
-- **Etimoloji:** Ana Türkçe *altūn 'altın' (Clauson s. 131; Wiktionary). Moğolca altan ile eş kökenlidir.
+- **Kavramlar:** [altin](../temel/altin.yaml), [bakir](../temel/bakir.yaml)
+- **Etimoloji:** Ana Türkçe *altūn 'altın' (Clauson s. 131; Wiktionary). Moğolca altan ile eş kökenlidir. Sahaca ve Dolgancada altan 'bakır' anlamına geçmiştir (Wiktionary, алтан maddeleri).
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 34/40 · ağızlar 1/89 · duraklar 4/7 · tanık 39 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓26 ◐13**
+**seviye 0 · diller 36/40 · ağızlar 1/89 · duraklar 4/7 · tanık 41 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓27 ◐14**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -23,7 +23,7 @@
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
-Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Kaşkayca, Horasan Türkçesi, Sahaca (Yakutça), Dolganca.
+Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Kaşkayca, Horasan Türkçesi.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -67,6 +67,8 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Kaşkayca, Horas
 | Karluk kolu | Özbekçe |  | **oltin** |  |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **altun** | ئالتۇن |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Karluk kolu | İli Türkçesi |  | **altın** |  |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Sahaca (Yakutça) |  | **altan** | алтан | bakır | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Sibirya kolu | Dolganca |  | **altan** |  | bakır | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **altım** | aʰltïm |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **aldın** | алдын |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Sibirya kolu | Tofaca |  | **altan** | аълтан |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
@@ -80,10 +82,10 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Kaşkayca, Horas
 
 ## Kaynakça
 
-- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 37 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 39 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 25 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 15 tanık
-- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 11 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 16 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 12 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 6 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık

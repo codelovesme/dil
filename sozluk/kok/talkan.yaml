@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: talkan
+anlam: kavrulmuş tahıl unu; un
+koken: türkçe
+kavramlar:
+- un
+etimoloji: Eski Türkçe talkan 'kavrulup dövülmüş tahıl' (Clauson s. 496; Tatarintsev, далган maddesi).
+  Doğu dillerinde genel olarak 'un' anlamına geçmiştir.
+kaynak: clauson; elegant-lexicon; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: talkan, kaynak: clauson, atif: Clauson s. 496, anlam: kavrulmuş tahıl, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: clw, bicim: talgan, yazi: талган, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "flour": талган', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: talhan, yazi: таълһан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "flour": таълһан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: takan, yazi: tʰaqan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "flour": tʰaqan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: dalgan, yazi: далган, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "flour": далган; Tatarintsev, madde далган; apertium-tyv.tyv.lexc: anlamı "мука"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+
+yok: {}
+tarihi_yok: {}

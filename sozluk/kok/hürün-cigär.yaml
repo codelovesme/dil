@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hürün-cigär
+anlam: akciğer
+koken: alıntı:fa
+kavramlar:
+- akciger
+etimoloji: 'Halaçça hürün cigär ''ak ciğer'': Türkçe ürüñ ''ak'' ile Farsça cigar ''karaciğer'' sözlerinden.
+  Anlamı taşıyan parça alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: hürün cigär, yazi: hụ̈⁶rün ǰi̱gär, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lung": hụ̈⁶rün ǰi̱gär', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

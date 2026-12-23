@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: rafīqa
+anlam: karı
+koken: alıntı:ar
+kavramlar:
+- kari
+etimoloji: Arapça rafīqa 'kadın arkadaş, eş' sözünden (rafīq için Wiktionary, refik maddesi). Alıntı
+  olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: uig, bicim: räpikä, yazi: رەپىقە, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wife": رەپىقە; apertium-uig.uig.lexc: anlamı "wife"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uzb, bicim: rafika, yazi: rafiqa, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''wife'': rafiqa; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

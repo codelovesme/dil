@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çakın
+anlam: şimşek; kıvılcım
+koken: türkçe
+kavramlar:
+- simsek
+etimoloji: çak- 'çakmak, kıvılcım çıkarmak' fiilinden (Fedotov, СИС- maddesi; Räsänen s. 95). Uygurca
+  ve Özbekçede çakmak ~ çakmok biçimi yaşar. Şeyh Süleyman çakın sözünü 'şimşek' diye açıklar.
+kaynak: seyh-suleyman-durgut; elegant-lexicon
+
+taniklar:
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: çakın, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde çakın', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: gag, bicim: çak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": çak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: çakın, yazi: čaqïn, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": čaqïn', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: çakmak, yazi: چاقماق, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "lightning": چاقماق; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 1 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: çakmok, yazi: chaqmoq, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "lightning": chaqmoq; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

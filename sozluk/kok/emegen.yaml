@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: emegen
+anlam: karı
+koken: belirsiz
+kavramlar:
+- kari
+etimoloji: Altayca emegen 'yaşlı kadın, karı' (Räsänen s. 42). Moğolca emgen 'yaşlı kadın' ile aynı
+  görünür; alıntı olduğunu söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: emegeni, yazi: эмегени, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": эмегени', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
