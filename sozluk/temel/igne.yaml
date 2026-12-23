@@ -1,0 +1,69 @@
+kavram: iğne
+ingilizce: needle
+anlam: Dikiş dikmeye yarayan ince, sivri araç.
+dogrulandi: false
+kokler:
+- kok: yigne
+  koken: türkçe
+  ana_turkce: '*ignä'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yigne.yaml).
+  tarihi:
+    otk: yignä
+    xqa: yignä
+    qwm: ine
+  bicimler:
+    alt: iyne
+    atv: iyne
+    aze: iynä
+    bak: enä
+    cjs: inge
+    clw: iñnӓ
+    crh: ine
+    dlg: inä
+    fuyu: ıñı
+    gag: iinä
+    kaa: iyne
+    kaz: ine
+    kdr: ina
+    kerkuk: igne
+    kim: iyne
+    kir: iyne
+    kjh: iӊe
+    klj: inä
+    kmz: ignä
+    krc: iyne
+    kum: ine
+    nog: iyne
+    qxq: iñä
+    sah: inne
+    slr: yiğne
+    soyot: innä
+    sty: enä
+    tat: enä
+    tuk: iññe
+    tur: iğne
+    tyv: ine
+    uig: yiñnä
+    uum: yine
+    uzb: igna
+    ybe: yiñni
+- kok: yĕp
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yĕp.yaml).
+  bicimler:
+    chv: yĕp
+- kok: temen
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/temen.yaml).
+  tarihi:
+    xqa: temen
+  bicimler:
+    kaz:
+      bicim: teben
+      tercih: 0.25
+yok: []
+tarihi_yok: []

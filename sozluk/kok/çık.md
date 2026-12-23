@@ -5,13 +5,13 @@
 - **Anlam:** çıkmak
 - **Ana Türkçe:** *čïk-
 - **Köken:** türkçe
-- **Kavramlar:** [cik](../temel/cik.yaml)
-- **Etimoloji:** Ortak Türkçe *čïk- 'çıkmak'. 11. yüzyıldan önce tanıklanmamıştır; Eski Türkçede yerine tašık- (taş 'dış') kullanılır. čïk-'ın tašık-'tan kısaldığı öne sürülmüştür, Clauson (s. 405) bunu rastlantı sayar. Kazak, Karakalpak ve Nogaycada şık-, Başkurtçada sık-.
+- **Kavramlar:** [cik](../temel/cik.yaml), [dog](../temel/dog.yaml)
+- **Etimoloji:** Ortak Türkçe *čïk- 'çıkmak'. 11. yüzyıldan önce tanıklanmamıştır; Eski Türkçede yerine tašık- (taş 'dış') kullanılır. čïk-'ın tašık-'tan kısaldığı öne sürülmüştür, Clauson (s. 405) bunu rastlantı sayar. Kazak, Karakalpak ve Nogaycada şık-, Başkurtçada sık-. Altayca ve Kumukçada 'doğmak' için de kullanılır.
 - **En eski tanık:** 11. yy
 
 ## Kapsam
 
-**seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 25 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓13 ◑4 ◐8**
+**seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 28 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓13 ◑4 ◐11**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (araştırıldı, yok)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -57,17 +57,20 @@ Notlar:
 | Kıpçak kolu | Başkurtça |  | **sık** | сығыу |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **çık** | çıqmaq |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
 | Kıpçak kolu | Kumukça |  | **çık** | чыкъмакъ |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kumukça |  | **çık** | чыкъ | doğmak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | **çık** | чыкъ |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) | Apertium satırı "входить" (girmek) diye açıklar; bu yanlış olmalı, kelime 'çıkmak' demektir (karşıtı kir-). |
 | Kıpçak kolu | Kazakça |  | **şık** | шығу |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Nogayca |  | **şık** | шыгув |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırgızca |  | **çık** | чыгуу |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Güney Altayca |  | **çık** | чыгар |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Güney Altayca |  | **çık** | чык | doğmak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Karluk kolu | Özbekçe |  | **çik** | chiqmoq |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **çik** | چىقماق |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Sibirya kolu | Hakasça |  | **sıx** | сығарға |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 | Sibirya kolu | Şorca |  | **şık** | шығарға |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 | Sibirya kolu | Çulımca |  | **sıx** | сығарға |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **şık** | шыгарга |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak | Yanında чыгарга da var. |
+| Sibirya kolu | Kuzey Altayca |  | **cık** | ҷық | doğmak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 
 ## Kaynakça
 
@@ -76,5 +79,6 @@ Notlar:
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 7 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 5 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 3 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 3 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık

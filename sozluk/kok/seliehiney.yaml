@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: seliehiney
+anlam: buğday
+koken: belirsiz
+kavramlar:
+- bugday
+etimoloji: Sahaca seliehiney 'buğday'. Rusçadan alıntı gibi görünür (krş. пшеничный 'buğdaydan'),
+  ama kaynaklarımızda bunu söyleyen bir madde bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: seliehiney, yazi: сэлиэһинэй, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wheat": сэлиэһинэй; apertium-sah.sah.lexc: anlamı "пшеница"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

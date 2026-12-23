@@ -1,0 +1,40 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[color]], [[colour]] {{C|trk-pro|Colors}}
+#: {{syn|trk-pro|*bodag|*öŋ}}
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Derived terms====
+* {{l|trk-pro|*tǖslüg}}
+* {{l|trk-pro|*tǖssüŕ}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|тӗс}}
+{{top3}}
+* {{desc|trk-cmn-pro|*tǖs}}
+* Karluk:
+** {{desc|ug|تۈس}}
+** {{desc|uz|tus}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|төҫ}}
+*** {{desc|tt|төс}}
+** East Kipchak:
+*** {{desc|ky|түс}}
+** South Kipchak:
+*** {{desc|kk|түс}}
+*** {{desc|nog|туьс}}
+** West Kipchak:
+*** {{desc|crh|tüs}}
+{{bottom}}
+
+===References===
+* {{R:trk:VEWT|*tǖs|page=507}}

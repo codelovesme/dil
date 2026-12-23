@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: aktar
+anlam: aramak
+koken: türkçe
+ana_turkce: '*agtar-'
+kavramlar:
+- ara
+etimoloji: Eski Türkçe agtar- 'çevirmek, altını üstüne getirmek' (Clauson s. 81); 'aramak' anlamı
+  buradan gelişmiştir (Wiktionary, Azerbaycanca axtarmaq maddesi).
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: axtar, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''look for'': aramaq/axtarmaq; Elegant Lexicon, "seek": axtar; tatoeba aze_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: kdr, bicim: axtar, yazi: ахтар, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": ахтар', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: axtar, yazi: ахтар, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": ахтар', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

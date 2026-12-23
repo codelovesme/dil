@@ -1,0 +1,64 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Probably of onomatopoeic origin. Compare {{m|trk-pro|*ōp-|t=to swallow, gulp down}}.<ref>{{R:trk:WOT|pages=64–66}}</ref>
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# to [[kiss]]
+# to [[sip]]
+
+====Conjugation====
+{{trk-cmn-conj-c|öp|ö|e|d}}
+
+====Derived terms====
+{{col|trk-pro
+|*öpüš-<t:to kiss one another>
+|*öpkä<t:lung><q:?>
+}}
+
+====Descendants====
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj||tr=ep-}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat}}
+*** {{desc|az|öpmək}}
+*** {{desc|gag|öpmää}}
+*** {{desc|ota|اوپمك}}
+**** {{desc|tr|öpmek}}
+** {{desc|tk|öpmek}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|үбеү}}
+*** {{desc|tt|үбү}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam||tr=öp-, öb-}}
+*** {{desc|qwm-cum||tr=öp-}}
+**** {{desc|crh|öpmek}}
+**** {{desc|kdr||tr=öp-, ep-}}
+**** {{desc|kum|оьпмек}}
+** {{desc|trk-kno}}
+*** {{desc|kaa|óbiw}}
+*** {{desc|kk|өбу}}
+*** {{desc|nog|оьбуьв}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|өбүү}}
+*** {{desc|alt|ӧбӧр}}
+* {{desc|trk-kar}}
+** {{desc|chg||tr=öp-}}
+*** {{desc|ug|ئۆپمەك}}
+*** {{desc|uz|oʻpmoq}}
+* {{desc|trk-sib}}
+** {{desc|trk-ssb}}
+*** {{desc|otk}}
+**** {{desc|oui|𐰇𐰯|tr=öp-}}
+**** {{desc|xqa||tr=öp-}}
+{{bottom}}
+
+===References===
+<references/>
+* {{R:trk:Clauson|entry=1 öp-|page=5}}
+* {{R:trk:WOT|pages=64–66}}

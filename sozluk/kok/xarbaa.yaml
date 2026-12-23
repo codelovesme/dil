@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xarbaa
+anlam: süpürmek
+koken: belirsiz
+kavramlar:
+- supur
+etimoloji: Sahaca xarbaa- 'süpürmek'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: xarbaa, yazi: харбаа, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''sweep'': сиппий, ''sweep'': харбаа; Elegant Lexicon, "sweep": харбаа; apertium-sah.sah.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

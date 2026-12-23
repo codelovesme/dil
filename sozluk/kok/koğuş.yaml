@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: koğuş
+anlam: boş, kovuk
+koken: türkçe
+ana_turkce: '*koguĺ'
+kavramlar:
+- bos
+etimoloji: Ana Türkçe *koguĺ 'ağaç kovuğu' (Wiktionary, Azerbaycanca ve Türkçe koğuş maddeleri).
+  Kumukça ve Urumcada 'boş' anlamı vardır.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kum, bicim: kuvuş, yazi: къувуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": къувуш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: xuvuş, yazi: хувуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": хувуш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

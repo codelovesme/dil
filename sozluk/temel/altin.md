@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [altun](../kok/altun.md) | türkçe | 0.93 (*altun*) | Kaşkayca %0 | Ana Türkçe (2 hat) | ~183 milyon (%94, *altın*) | *altūn |
 | [kızıl](../kok/kızıl.md) | türkçe | -0.45 (*kızıl*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *kızıl*) | *kïŕïl |
-| [kömüş](../kok/kömüş.md) | belirsiz | seçilemez | | | | *kümüĺ |
+| [kömüş](../kok/kömüş.md) | türkçe | -0.42 (*kömüs*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *kömüs*) | *kümüĺ |
 | [tilla](../kok/tilla.md) | alıntı:fa | seçilemez | | | |  |
 
 **Büyük topluluklarda *altun* biçiminin anlaşılırlığı:** Kaşkayca %0, Sahaca %0, Azerbaycan Türkçesi %50, Çuvaşça %85, Özbekçe %85, Tuvaca %88, Türkiye Türkçesi %92, Gagavuzca %92, Türkmence %92, Tatarca %92, Karaçay-Malkarca %92, Karakalpakça %92, Sibirya Tatarcası %92, Kırgızca %92, Başkurtça %93, Kırım Tatarcası %93, Kumukça %93, Kazakça %93, Irak Türkmencesi %100, Uygurca %100.
@@ -103,10 +103,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | altun | altun | altun | altun |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | altın | altın | altın | altın |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | altın | altın | altın |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | altın ↑ | altın ↑ | altın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | altın ↑ | altın ↑ | altın ↑ | kömüs |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | altın ↑ | altın ↑ | altın ↑ | kömüs |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | altın ↑ | altın ↑ | altın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *kömüs* (kömüş) | *kömüs* (kömüş) | *kömüs* (kömüş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | kömüs | kömüs | kömüs | kömüs |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kömüs | kömüs | kömüs | kömüs |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | kömüs ↑ | kömüs ↑ | kömüs ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | altın | altın | aldın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | altım | altım | altım | altım |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | altın | altan | aldın |  |
@@ -130,7 +130,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | altun | kızıl | kömüş (belirsiz) | tilla (alıntı:fa) |
+| Kol | Dil | Ağız | altun | kızıl | kömüş | tilla (alıntı:fa) |
 |---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | ıltăn |  |  |  |
 | Halaç kolu | Halaçça |  |  |  |  | tälä |

@@ -1,0 +1,65 @@
+kavram: üzüm
+ingilizce: grape
+anlam: Asmanın salkım salkım yemişi.
+dogrulandi: false
+kokler:
+- kok: üzüm
+  koken: türkçe
+  ana_turkce: '*üŕüm'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üzüm.yaml).
+  tarihi:
+    otk: üzüm
+    xqa: üzüm
+    qwm: yüzüm
+  bicimler:
+    alt: üzüm
+    aze: üzüm
+    bak: yözöm
+    chv: işĕm
+    gag: üzüm
+    ili: u̇zu̇m
+    kaa: jüzim
+    kaz: jüzim
+    kerkuk: üzïm
+    kir: jüzüm
+    klj: hüzüm
+    kmz: üzum
+    nog: yuzim
+    sty: yösöm
+    sty-baraba: ösäm
+    tat: yözem
+    tuk: üzüm
+    tur: üzüm
+    uig: üzüm
+    uum: yüzüm
+    ybe: öcüm
+    crh: yüzüm
+    krc: cüzüm
+    kum: yüzüm
+    uzb: uzum
+- kok: vinograd
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/vinograd.yaml).
+  bicimler:
+    alt: vinograd
+    kjh: vinograd
+    sah: vinograd
+    tyv: vinograd
+- kok: añgur
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/añgur.yaml).
+  bicimler:
+    klj: añgur
+    kmz: añgur
+- kok: borla
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/borla.yaml).
+  bicimler:
+    kdr: borla
+yok: []
+tarihi_yok: []

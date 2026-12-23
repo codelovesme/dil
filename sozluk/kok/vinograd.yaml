@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: vinograd
+anlam: üzüm
+koken: alıntı:ru
+kavramlar:
+- uzum
+etimoloji: Rusça виноград 'üzüm' sözünden (Wiktionary, Sahaca виноград maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: vinograd, yazi: виноград, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "grape": виноград; tatoeba alt_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: vinograd, yazi: виноград, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "grape": виноград', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: vinograd, yazi: виноград, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "grape": виноград', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: vinograd, yazi: виноград, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "grape": виноград', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

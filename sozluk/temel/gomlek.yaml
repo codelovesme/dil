@@ -1,0 +1,97 @@
+kavram: gömlek
+ingilizce: shirt
+anlam: Bedenin üst kısmına giyilen ince giysi.
+dogrulandi: false
+kokler:
+- kok: köñlek
+  koken: türkçe
+  ana_turkce: '*köŋläk'
+  kaynak: clauson; elegant-lexicon; seyh-suleyman-durgut; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/köñlek.yaml).
+  tarihi:
+    xqa: köñlek
+    qwm: köyläk
+    chg: köñlek
+  bicimler:
+    alt: künek
+    atv: köynök
+    aze: köynäk
+    bak: küldäk
+    cjs: künek
+    clw: künek
+    crh: kölmek
+    gag: gölmek
+    ili: kȯynek
+    jct: kolmex
+    kaa: köylek
+    kaz: köylek
+    kdr: kolmak
+    kerkuk: kömleg
+    kir: köynök
+    kjh: kögenek
+    kmz: köyläk
+    krc: kölek
+    nog: köylek
+    qxq: köynäğ
+    sty: köyläk
+    tat: külmäk
+    tuk: köynek
+    tur: gömlek
+    tyv: xöyleñ
+    uig: köñläk
+    uum: gölmek
+    uzb: köylak
+    kum: gölek
+    slr: göñelük
+- kok: kĕpe
+  koken: türkçe
+  ana_turkce: '*küpe'
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kĕpe.yaml).
+  bicimler:
+    chv: kĕpe
+- kok: ırbaaxı
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ırbaaxı.yaml).
+  bicimler:
+    dlg: ırbaakı
+    kim: ırmaakı
+    sah: ırbaaxı
+    uum:
+      bicim: urbaxa
+      tercih: 0.5
+- kok: çamça
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çamça.yaml).
+  bicimler:
+    alt:
+      bicim: çamça
+      tercih: 0.5
+    atv: camca
+    soyot: çamça
+    ybe: çamça
+- kok: pirän
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pirän.yaml).
+  bicimler:
+    klj: pirän
+    qxq:
+      bicim: pirän
+      tercih: 0.5
+- kok: jeyde
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/jeyde.yaml).
+  bicimler:
+    ili:
+      bicim: yeyde
+      tercih: 0.5
+    kaz:
+      bicim: jeyde
+      tercih: 0.5
+yok: []
+tarihi_yok: []

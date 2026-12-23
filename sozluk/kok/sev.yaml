@@ -5,12 +5,16 @@ koken: türkçe
 ana_turkce: '*säb-'
 kavramlar:
 - sev
+- op
 etimoloji: Ana Türkçe *säb- 'sevmek, hoşlanmak'. Sondaki -b Oğuz (batı) ve Özbekçede -v, Kıpçak dillerinde
   ünlüyle birleşip -y olmuştur (süy-, söy-). Wiktionary Sahaca иэй- biçimini de buraya koyar; Sahacada
   'sevmek' taptaa-'dır ve иэй-'in anlamını doğrulayan kaynak bulunamadığı için tanık olarak alınmadı.
-kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; dankoff-kelly; senglah-heyet
+  Kazakça, Karakalpakça ve Uygurcada 'öpmek' anlamı da vardır.
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; dankoff-kelly;
+  senglah-heyet; elegant-lexicon
 
 taniklar:
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri, bicim: söy, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kiss": سوى', anlam: öpmek, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: sev, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 784 (Irk Bitig); Wilkens 2021, madde säv-', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: sev, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 784 (Kaş. II 15); Dankoff & Kelly 1985, dizin, madde säv- 271', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: söw, kaynak: clauson, atif: 'Clauson s. 784 (CCI söw-; CCG sev-, söv-, söy-)', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
@@ -38,6 +42,9 @@ taniklar:
   - {dil: uig, bicim: söy, yazi: سۆيمەك, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/säb-; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: klj, bicim: säv, yazi: səvmək, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/säb-; sayfanın kaynakları: clauson', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: chv, bicim: sav, yazi: сав, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-chv.chv.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/säb-; sayfanın kaynakları: clauson', not: NorthEuraLex günlük kelime olarak юрат verir., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: süy, yazi: сүй, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kiss": сүй; apertium-kaa.kaa.lexc: sözlükte var', anlam: öpmek, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: süy, yazi: сүй, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''kiss'': сүю; Elegant Lexicon, "kiss": сүй; apertium-kaz.kaz.lexc: sözlükte var; UD_Kazakh-KTB: baş biçim', anlam: öpmek, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: uig, bicim: söy, yazi: سۆي, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kiss": سۆي; apertium-uig.uig.lexc: sözlükte var', anlam: öpmek, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
 
 yok: {}
 tarihi_yok: {}

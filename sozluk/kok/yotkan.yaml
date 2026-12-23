@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yotkan
+anlam: yorgan
+koken: belirsiz
+kavramlar:
+- yorgan
+etimoloji: Uygurca yotkan 'yorgan'. yogurkan ile ilgili olabilir, ama ses gelişimi gösterilemedi.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uig, bicim: yotkan, yazi: يوتقان, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "blanket": يوتقان; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

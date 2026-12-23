@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çuptu
+anlam: öpmek
+koken: belirsiz
+kavramlar:
+- op
+etimoloji: Çuvaşça çup tu- 'öpmek'. Fedotov (чуп II maddesi) Türkçe şap ses yansımasıyla ve Marice,
+  Udmurtça benzer sözlerle karşılaştırır.
+kaynak: elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: çuptu, yazi: чупту, kaynak: elegant-lexicon; cuvasca-etimoloji, atif: 'Elegant Lexicon, "kiss": чупту; Fedotov, madde чуп II', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

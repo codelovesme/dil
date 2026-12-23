@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: puç
+anlam: boş
+koken: belirsiz
+kavramlar:
+- bos
+etimoloji: Özbekçe puç 'boş, içi boş'. Farsça pūč ile aynı görünür; bunu söyleyen bir kaynağa bakılamadı.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: uzb, bicim: puç, yazi: puch, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''empty'': puch; Elegant Lexicon, "empty": puch; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

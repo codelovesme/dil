@@ -5,10 +5,12 @@ koken: türkçe
 kavramlar:
 - sor
 - iste
+- ara
 etimoloji: iste- 'istemek, aramak'; Gagavuzcada 'sormak'. Eski anlamı 'aramak, izlemek'; 'istemek'
   anlamı Oğuz ve Karluk dillerinde gelişmiştir (Clauson s. 243). iz 'iz' ile bağı (izde-) Clauson'a
-  göre çekici ama kanıtlanmış değildir.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly; senglah-heyet
+  göre çekici ama kanıtlanmış değildir. Hakasça ve Sibirya Tatarcasında 'aramak' anlamı korunmuştur.
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly;
+  senglah-heyet; elegant-lexicon
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: iste, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 243 (U I 6, 1; Hüen-ts. 1961); Wilkens 2021, madde istä-', anlam: aramak, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -23,6 +25,8 @@ taniklar:
   - {dil: crh, bicim: iste, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "want/хотеть"', anlam: istemek, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: uzb, bicim: ista, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''want'': istamoq; apertium-uzb.uzb.lexc: sözlükte var', anlam: istemek, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
   - {dil: uig, bicim: istä, yazi: ئىستە, kaynak: apertium; tatoeba, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 1 kez', anlam: istemek, denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: kjh, bicim: iste, yazi: істе, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": істе', anlam: aramak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: estä, yazi: эстә, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": эстә', anlam: aramak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   sty-baraba: yerine sora (sora)
@@ -31,7 +35,6 @@ yok:
   bak: yerine hora (sora)
   kaa: yerine sora (sora)
   kaz: yerine sura (sora)
-  kjh: yerine sur (sora)
   kir: yerine sura (sora)
   clw: yerine sur (sora)
   nog: yerine sora (sora)

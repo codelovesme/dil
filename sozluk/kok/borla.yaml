@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: borla
+anlam: üzüm
+koken: belirsiz
+kavramlar:
+- uzum
+etimoloji: Karayca borla 'üzüm'. Eski Türkçe bor 'şarap' (Clauson s. 354) ile ilgili olabilir; bunu
+  açıkça söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kdr, bicim: borla, yazi: борла, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "grape": борла', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,82 @@
+kavram: doğ-
+ingilizce: be born
+anlam: Dünyaya gelmek.
+dogrulandi: false
+kokler:
+- kok: tog
+  koken: türkçe
+  ana_turkce: '*tog-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tog.yaml).
+  tarihi:
+    otk: tug
+    xqa: tuğ
+    qwm: tov
+  bicimler:
+    alt: tu
+    bak: tıu
+    clw: tuğ
+    gag: duu
+    kaz: tu
+    kdr: tuv
+    klj: toğul
+    kmz: doğ
+    krc: tuu
+    kum: tuv
+    nog: tuv
+    sty: tıu
+    sty-baraba: to
+    tat: tu
+    tuk: dog
+    tur: doğ
+    uig: tuğ
+    uum: tu
+    uzb: tuğil
+    ybe: toğ
+    kaa: tuvıl
+    slr: doğ
+    aze: doğ
+    kir: tuul
+    cjs: tug
+    crh: doğ
+- kok: törü
+  koken: türkçe
+  ana_turkce: '*törü-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/törü.yaml).
+  tarihi:
+    otk: törü
+    xqa: törü
+  bicimler:
+    atv: törö
+    dlg: töröö
+    duha: töre
+    kim: törü
+    kir:
+      bicim: töröl
+      tercih: 0.5
+    kjh: töri
+    sah: töröö
+    tyv: törü
+- kok: çık
+  koken: türkçe
+  ana_turkce: '*čïk-'
+  kaynak: clauson; wiktionary-ana-turkce; tdk-portal; dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çık.yaml).
+  bicimler:
+    alt:
+      bicim: çık
+      tercih: 0.5
+    atv: cık
+    kum:
+      bicim: çık
+      tercih: 0.25
+- kok: şural
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şural.yaml).
+  bicimler:
+    chv: şural
+yok: []
+tarihi_yok: []

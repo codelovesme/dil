@@ -1,0 +1,64 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{suf|trk-pro|*yogur-|t1=to knead|*gan}}, the descendants point to a ''*yogurkan'', this is due to a natural development of the consonant cluster ''*-rg-'' to ''*-rk-''.<ref>{{R:otk:Erdal:1991|page=382|vol=II}}</ref> Clauson states that the semantics are not obvious, but may makes sense with {{m|trk-pro|*yogun|t=thick, dense}} in mind.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{tlb|trk-pro|Common Turkic}} [[blanket]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* Common Turkic: {{top3}}
+** Arghu
+*** {{desc|klj|yorğân}}
+** {{desc|trk-ogz-pro}}
+*** West Oghuz:
+**** {{desc|az|yorğan}}
+**** {{desctree|ota|یورغان|tr=yorğan}}
+*** East Oghuz:
+**** {{desc|tk|ýorgan}}
+** Karluk:
+*** {{desc|xqa|یُغُرْقان|tr=yuɣurqan}}
+**** {{desc|chg|یوورقان|tr=yuvurqan}}
+***** {{desc|ug|يوتقان}}
+** Kipchak:
+*** North Kipchak:
+**** {{desc|ba|юрған}}
+**** {{desc|tt|юрган}}
+*** West Kipchak:
+**** {{desc|crh|yorğan}}
+**** {{desc|krc|джууургъан}}
+**** {{desctree|kum|ювургъан}}
+*** South Kipchak:
+**** {{desc|nog|ювыркан|юркан}}
+*** East Kipchak:
+**** {{desc|ky|жууркан}}
+**** {{desc|alt|јууркан}}
+** Siberian:
+*** {{desc|otk}}
+**** {{desc|oui|ywqwrqʾn|tr=yoɣurqan}}
+*** North Siberian:
+**** {{desc|dlg|һуорган|tr=huorgan}}
+**** {{desc|sah|суорҕан}}
+*** South Siberian:
+**** Sayan Turkic:
+***** {{desc|kim|чоорһан|tr=çoorhan}}
+***** {{desc|tyv|чоорган}}
+**** Yenisei:
+***** {{desc|kjh|чорған}}
+**** {{desc|atv|ньуурган|чорган|дьуурган|навырган}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=907}}
+* {{R:trk:VEWT|page=205}}
+* {{R:trk:ESTJa|page=225-226|vol=4}}
+
+{{C|trk-pro|Bedding}}

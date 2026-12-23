@@ -5,10 +5,12 @@ koken: türkçe
 ana_turkce: '*čïk-'
 kavramlar:
 - cik
+- dog
 etimoloji: Ortak Türkçe *čïk- 'çıkmak'. 11. yüzyıldan önce tanıklanmamıştır; Eski Türkçede yerine
   tašık- (taş 'dış') kullanılır. čïk-'ın tašık-'tan kısaldığı öne sürülmüştür, Clauson (s. 405) bunu
-  rastlantı sayar. Kazak, Karakalpak ve Nogaycada şık-, Başkurtçada sık-.
-kaynak: clauson; wiktionary-ana-turkce; tdk-portal; dankoff-kelly
+  rastlantı sayar. Kazak, Karakalpak ve Nogaycada şık-, Başkurtçada sık-. Altayca ve Kumukçada 'doğmak'
+  için de kullanılır.
+kaynak: clauson; wiktionary-ana-turkce; tdk-portal; dankoff-kelly; elegant-lexicon
 
 taniklar:
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: çık, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 405 (Kaş. II 17); Dankoff & Kelly 1985, dizin, madde čïq- 273', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
@@ -36,6 +38,9 @@ taniklar:
   - {dil: clw, bicim: sıx, yazi: сығарға, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/čïk-; sayfanın kaynakları: clauson, nisanyan, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: cjs, bicim: şık, yazi: шығарға, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/čïk-; sayfanın kaynakları: clauson, nisanyan, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: atv, bicim: şık, yazi: шыгарга, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/čïk-; sayfanın kaynakları: clauson, nisanyan, rasanen', not: Yanında чыгарга da var., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: çık, yazi: чык, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "born": чык', anlam: doğmak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: cık, yazi: ҷық, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "born": ҷық', anlam: doğmak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: çık, yazi: чыкъ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "born": чыкъ', anlam: doğmak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok: {}
 tarihi_yok:

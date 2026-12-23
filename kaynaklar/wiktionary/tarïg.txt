@@ -1,0 +1,67 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{suf|trk-pro|*tarï-|*-g|t1=to cultivate}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[millet]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* {{desc|xgn-pro|*tarïxan|bor=1}}
+** {{desc|mn|тариа}}
+** {{desc|atv|тараан|bor=1}}
+* Oghur:
+** {{desc|cv|тырӑ}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat}}
+*** {{desc|az|darı}}
+*** {{desctree|ota|داری}}
+** {{desc|slr|tarı}}
+** {{desc|tk|dary}}
+* Karluk:
+** {{desc|xqa||tr=tarığ}}
+*** {{desc|chg|تاریغ|ts=tarıġ}}
+**** {{desc|uz|tariq}}
+**** {{desc|ug|تېرىق}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|тары}}
+*** {{desc|tt|тары}}
+** West Kipchak:
+*** {{desc|crh|tarı}}
+*** {{desc|kum|тари}}
+*** {{desc|kdr|тары}}
+*** {{desc|krc|тары}}
+** South Kipchak:
+*** South Kipchak:
+**** {{desc|kk|тары}}
+**** {{desc|kaa|tari}}
+*** East Kipchak:
+**** {{desc|ky|таруу}}
+**** {{desc|alt|тару}}
+** {{desc|hu|dara|bor=1}}
+* Siberian:
+** {{desc|oui|tr=tarığ}}
+*** {{desc|ybe|tarığ}}
+** South Siberian:
+*** Yenisei:
+**** {{desc|kjh|тарығ}}
+{{bottom}}
+
+====See also====
+{{table:foods/trk-pro}}
+
+===References===
+{{reflist}}
+* {{R:trk:WOT|page=287-291}}
+
+{{top|trk-pro|Grains}}

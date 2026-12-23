@@ -1,0 +1,76 @@
+{{also|Reconstruction:Proto-Turkic/bol}}
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Adjective===
+{{head|trk-pro|adjective}}
+
+# [[empty]]
+#: {{ant|trk-pro|*tōl-|*bol}}
+# [[free]]
+
+====Alternative reconstructions====
+* {{l|trk-pro|*boĺč}} (see Hungarian descendants)
+* {{l|trk-pro|*boĺča}} (or with another end-vowel; see Chuvash descendant; addition of an end vowel is, however, a late and regular characteristic of Volga-Kipchak borrowings into Chuvash according to {{xlit|ru|Щербак}})<!-- templatize Shcherbak and make this into  a real reference-->
+* {{l|trk-pro|*bōĺ(č)}} (see the long vowel in Karakhanid and Old Uighur)
+
+====Descendants====
+* Oghur:
+** {{desc|hu|búcsú|der=1|t=farewell|unc=1}}
+** {{desc|hu|-|unc=1}} *bocs- ('to excuse, forgive')
+*** {{desc|hu|bocsánik|der=1}}
+**** {{desc|hu|bocsánat|der=1}}
+* {{desc|trk-cmn-pro|*boš}}, {{desc|trk-cmn-pro|*bōš|nolang=1}}, {{desc|trk-cmn-pro|*poš|nolang=1}} (according to {{xlit|ru|Щербак}})
+{{top4}}
+* Arghu:
+** {{desc|klj|bôş}}
+* Oghuz:
+** {{desc|trk-ogz-pro|*boš}}
+*** {{desc|trk-oat|tr=boş}}
+**** {{desctree|az|boş}}
+**** {{desctree|ota|بوش|tr=boş}}
+*** {{desc|tk|boş}}
+* Karluk
+** {{desc|xqa|بُشْ|tr=boš}}, {{desc|xqa|بُوشْ|tr=boš|nolang=1}}
+*** {{desc|zkh|tr=boš}}
+**** {{desc|chg|بوش|tr=boš}}
+***** {{desc|uz|boʻsh}}
+***** {{desc|ug|بوش}}
+* Kipchak:
+** {{desc|qwm|بش|tr=boš}}
+*** North Kipchak:
+**** {{desc|ba|буш}}
+**** {{desc|tt|буш}}
+**** {{desc|cv|пушӑ|bor=1}} {{q|unless the Proto-Turkic form really had a final vowel, in which case inherited directly thence}}
+*** West Kipchak:
+**** {{desc|crh|boş}}
+**** {{desc|krc|бош}}
+**** {{desc|jct|бош|tr=boş}}
+**** {{desc|kum|бош}}
+*** South Kipchak:
+**** Caspian:
+***** {{desc|kk|бос}}
+***** {{desc|kaa|бос}}
+***** {{desc|nog|бос}}
+**** East Kipchak:
+***** {{desc|ky|бош}}
+***** {{desc|alt|бош}}
+* Siberian:
+** {{desc|otk}}
+*** {{desc|oui|𐽼𐽳𐽿|ts=boš}}
+** North Siberian
+*** {{desctree|sah|босхо}}
+** South Siberian
+*** Sayan:
+**** {{desc|tyv|бош}}
+*** Yenisei
+**** {{desc|cjs|пош|tr=poš}}
+*** {{desc|atv|пош}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=376}}
+* {{R:trk:VEWT|page=82}}
+* {{R:trk:ESTJa|бош|vol=II|page=203-204}}
+* {{R:xqa:DLT|vol=I|page=330}}

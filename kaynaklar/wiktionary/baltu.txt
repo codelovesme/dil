@@ -1,0 +1,69 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{uncertain|trk-pro}}.<ref>{{R:lugatim|balta}}</ref> Perhaps from {{cog|akk|pāltu|t=two-headed battle axe}}, or from {{cog|peo|*paraθu }},<ref>{{R:TMN|vol=I|page=199}}</ref> Nişanyan comments that such derivations are beyond his current scope of knowledge.<ref>{{R:tr:Nişanyan|balta}}</ref> Eren describes the proposed relation as complicated.<ref>{{R:tr:Eren|balta}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[battle axe]]
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*balto||per Eren}}
+
+====Descendants====
+* {{desc|xgn-pro|*balta|bor=1}}<ref>{{R:yen:Khabtagaeva:2019|page=120}}</ref>
+** {{desc|mn|балт}}
+* {{desc|hu|balta|bor=1}} {{q|the direct source is disputed}}
+* {{desc|trk-ogr}}
+** {{desc|cv|пуртӑ}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|بالطه|tr=balta}}
+*** {{desc|az|balta}}
+*** {{desc|gag|balta}}
+*** {{desc|ota|بالطه|tr=balta}} {{see desc}}
+**** {{desc|tr|balta}}
+** {{desc|tk|palta}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|балта}}
+*** {{desc|tt|балта}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam||ts=balta}}
+**** {{desc|crh|balta}}
+**** {{desc|uum|балта}}
+** {{desc|trk-kno}}
+*** {{desc|kk|балта}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|балта}}
+*** {{desc|alt|малта}}
+* Karluk:
+** {{desc|xqa|بَلْدُو|ts=baldu, baldo|tr=baldū}}
+*** {{desc|chg|بالتا|tr=balta}}
+**** {{desc|ug|پالتا}}
+**** {{desc|uz|bolta}}
+* {{desc|trk-sib}}
+** {{desc|qfa-yen-pro|*baɬtok|bor=1}} {{see desc}}
+** {{desc|oui|𐽼𐽰𐾁𐾀𐽳|ts=baltu, balto}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|балта}}
+**** {{desc|evn|балта|bor=1}}
+** {{desc|trk-ssb}}
+*** {{desc|atv|палта}}
+*** Sayan:
+**** {{desc|tyv|балды}}
+*** Yenisei:
+**** {{desc|clw|палты|tr=paltı}}
+**** {{desc|kjh|палты}}
+**** {{desc|cjs|малта|tr=malta}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:Räsänen|page=61|baltu}}
+* {{R:trk:Clauson|page=333|baltu: (balto:)}}

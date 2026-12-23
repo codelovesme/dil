@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: oksum
+anlam: soğan
+koken: belirsiz
+kavramlar:
+- sogan
+etimoloji: Güney Sibirya biçimleri (uskum, oksum, uksum, muksun) aynı söz gibi görünür. Eski Uygurca
+  sogun ile bağı ses değişimiyle açıklanamadı; kaynaklarımızda köken bilgisi bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: uskum, yazi: ускум, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "onion": ускум', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: oksum, yazi: оқсум, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "onion": оқсум', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: uksum, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "onion": uksum', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: muksun, yazi: муксун, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "onion": муксун', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

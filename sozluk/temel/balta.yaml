@@ -1,0 +1,67 @@
+kavram: balta
+ingilizce: axe
+anlam: Ağaç kesmeye yarayan ağır, saplı araç.
+dogrulandi: false
+kokler:
+- kok: baltu
+  koken: türkçe
+  ana_turkce: '*baltu'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baltu.yaml).
+  tarihi:
+    otk: baltu
+    xqa: baldu
+    qwm: balta
+  bicimler:
+    alt: malta
+    atv: palta
+    aze: balta
+    bak: balta
+    chv: purtă
+    cjs: malta
+    clw: palta
+    crh: balta
+    gag: balta
+    jct: balta
+    kaa: balta
+    kaz: balta
+    kdr: balta
+    kerkuk: balta
+    kir: balta
+    kjh: paltı
+    krc: balta
+    kum: balta
+    nog: balta
+    slr: palta
+    sty: palta
+    sty-baraba: palta
+    tat: balta
+    tuk: palta
+    tur: balta
+    tyv: baldı
+    uig: palta
+    uum: balta
+    uzb: bolta
+    sah:
+      bicim: balta
+      tercih: 0.25
+- kok: süge
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/süge.yaml).
+  bicimler:
+    dlg: hügä
+    fuyu: suxun
+    kim: süge
+    sah: süge
+    soyot: sügä
+- kok: täbär
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/täbär.yaml).
+  bicimler:
+    klj: tävär
+    kmz: taβär
+yok: []
+tarihi_yok: []

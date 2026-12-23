@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yumuş
+anlam: iş, hizmet
+koken: türkçe
+ana_turkce: '*yumuĺ'
+kavramlar:
+- is
+etimoloji: 'Ana Türkçe *yumuĺ ''iş, hizmet'' (Clauson s. 938: ''görev, ulaklık''; Wiktionary, Kazakça
+  жұмыс ve Kırgızca жумуш maddeleri).'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kaa, bicim: jumıs, yazi: жумыс, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": жумыс; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: jumıs, yazi: жұмыс, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "work": жұмыс; apertium-kaz.kaz.lexc: anlamı "work"; tatoeba kaz_sentences: 76 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kdr, bicim: yumuş, yazi: йумуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": йумуш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: jumuş, yazi: жумуш, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "work": жумуш; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: cumuş, yazi: джумуш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": джумуш; apertium-krc.krc.lexc: anlamı "работа"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

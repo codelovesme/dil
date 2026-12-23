@@ -4,12 +4,26 @@ anlam: izlemek, aramak; istemek
 koken: türkçe
 kavramlar:
 - iste
-etimoloji: iz 'iz' + -le-. Türkmencede isle- 'istemek' olmuştur. Çözümleme bizimdir, denetlenmedi.
-kaynak: ''
+- ara
+etimoloji: iz 'iz' adından izle- (izde-) 'izini sürmek, aramak' (Wiktionary, Türkçe izlemek maddesi).
+  Kıpçak ve Karluk dillerinde 'aramak' için günlük kelimedir. Türkmencede isle- 'istemek' olmuştur.
+kaynak: elegant-lexicon; northeuralex
 
 taniklar:
   - {dil: tuk, bicim: isle, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "want"; tatoeba tuk_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
-  - {dil: krc, bicim: izle, yazi: излe, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "искать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: izle, yazi: излe, kaynak: apertium; elegant-lexicon, atif: 'apertium-krc.krc.lexc: anlamı "искать"; Elegant Lexicon, "seek": изле', denetim: {durum: dogrulandi, bicim: [apertium, elegant-lexicon], anlam: [apertium, elegant-lexicon]}}
+  - {dil: ili, bicim: izzä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": izzä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: izle, yazi: изле, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "seek": изле; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: izde, yazi: ізде, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''look for'': іздеу; Elegant Lexicon, "seek": ізде; apertium-kaz.kaz.lexc: anlamı "seek,look for"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kdr, bicim: izla, yazi: изьля, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": изьля', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: izde, yazi: изде, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "seek": изде; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: izle, yazi: изле, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "seek": изле; apertium-kum.kum.lexc: anlamı "порыться, искать"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: izle, yazi: изле, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "seek": изле; apertium-nog.nog.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: ezlä, yazi: эзлә, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "seek": эзлә; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 12 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: izdi, yazi: ئىزدى, kaynak: elegant-lexicon; universal-dependencies, atif: 'Elegant Lexicon, "seek": ئىزدى; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: izde, yazi: издэ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": издэ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: izla, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''look for'': izlamoq; Elegant Lexicon, "seek": izla; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: bak, bicim: ezlä, yazi: эҙлә, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''look for'': эҙләү; Elegant Lexicon, "seek": эҙлә; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
 
 yok: {}
 tarihi_yok: {}

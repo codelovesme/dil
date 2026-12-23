@@ -1,0 +1,83 @@
+kavram: süpür-
+ingilizce: sweep
+anlam: Yerdeki tozu, çöpü süpürgeyle toplamak.
+dogrulandi: false
+kokler:
+- kok: süpür
+  koken: türkçe
+  ana_turkce: '*sipür-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; wiktionary-ana-turkce; northeuralex;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/süpür.yaml).
+  tarihi:
+    otk: sipir
+    xqa: süpür
+  bicimler:
+    alt: sibir
+    atv: sıbır
+    aze: süpür
+    bak: heper
+    clw: sibir
+    crh: sipir
+    gag: süpür
+    kaa: sıpır
+    kdr: sib
+    kerkuk: sïpïr
+    kir: şıpır
+    kjh: sıbır
+    klj: sipir
+    krc: sibir
+    kum: sibir
+    nog: sıpır
+    qxq: separ
+    sah: sippiy
+    slr: süpse
+    sty: seber
+    tat: seber
+    tuk: süpür
+    tur: süpür
+    uig: süpür
+    uum: sibir
+    uzb: supur
+    kaz: sıpır
+- kok: şăl
+  koken: türkçe
+  ana_turkce: '*sīl-'
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şăl.yaml).
+  bicimler:
+    chv:
+      bicim: şăl
+      miras: true
+- kok: şirbi
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şirbi.yaml).
+  bicimler:
+    tyv: şirbi
+    soyot: şirvü
+- kok: yalma
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yalma.yaml).
+  bicimler:
+    alt:
+      bicim: yalma
+      tercih: 0.5
+- kok: xarbaa
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xarbaa.yaml).
+  bicimler:
+    sah:
+      bicim: xarbaa
+      tercih: 0.5
+- kok: veenik
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/veenik.yaml).
+  bicimler:
+    kim: veenikte
+    dlg: mäniktää
+yok: []
+tarihi_yok: []

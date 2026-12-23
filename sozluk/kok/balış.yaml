@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: balış
+anlam: yastık
+koken: alıntı:fa
+kavramlar:
+- yastik
+etimoloji: Farsça bāliš 'yastık' sözünden (Wiktionary, Azerbaycanca balış maddesi). Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: balış, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pillow": balış', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: ili, bicim: balıs, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pillow": balıs', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: balış, yazi: балыш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pillow": балыш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: boliş, yazi: bolish, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "pillow": bolish; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

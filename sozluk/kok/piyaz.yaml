@@ -1,0 +1,22 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: piyaz
+anlam: soğan
+koken: alıntı:fa
+kavramlar:
+- sogan
+etimoloji: Farsça piyāz 'soğan' sözünden (Wiktionary, Özbekçe piyoz, Kazakça ve Kırgızca пияз maddeleri).
+  Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: kaa, bicim: piyaz, yazi: пияз, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "onion": пияз; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: piyaz, yazi: пияз, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "onion": пияз; apertium-kaz.kaz.lexc: anlamı "onion"; tatoeba kaz_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kir, bicim: piyaz, yazi: пияз, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "onion": пияз; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: piyaz, yazi: piyå̄z, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "onion": piyå̄z', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: pıyas, yazi: пыйас, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "onion": пыйас', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: pıyas, yazi: пыйас, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "onion": пыйас', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: piyaz, yazi: پىياز, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "onion": پىياز; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 1 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: piyoz, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''onion'': piyoz; Elegant Lexicon, "onion": piyoz; apertium-uzb.uzb.lexc: anlamı "onion"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

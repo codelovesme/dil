@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: davlatlı
+anlam: zengin, varlıklı
+koken: alıntı:ar
+kavramlar:
+- zengin
+etimoloji: Arapça dawla 'devlet, talih, servet' sözünden türemiş biçimler; Özbekçe badavlat Farsça
+  ba- önekini taşır. Eşleme bizimdir. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: dövlätli, yazi: dövlətli, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rich": dövlətli', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: devletli, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rich": devletli', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: badavlat, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "rich": badavlat; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

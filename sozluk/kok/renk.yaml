@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: renk
+anlam: renk
+koken: alıntı:fa
+kavramlar:
+- renk
+etimoloji: Farsça rang 'renk, boya' sözünden (Nişanyan; Wiktionary, renk maddesi). Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: räng, yazi: rəng, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "color": rəng; tatoeba aze_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: renk, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": renk; apertium-crh.crh.lexc: anlamı "краска, масть, цвет"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: renk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": renk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: reñ, yazi: рең, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": рең; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: reñ, yazi: рең, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": рең; apertium-kaz.kaz.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: reng, yazi: réng, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": réng', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: reng, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": reng', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: ırañ, yazi: ыраң, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": ыраң; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: rañg, yazi: raŋg, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": raŋg', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: räñk, yazi: räŋk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": räŋk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: renk, yazi: ренк, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": ренк; apertium-kum.kum.lexc: anlamı "цвет"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tuk, bicim: reñk, yazi: reňk, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "color": reňk; tatoeba tuk_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: renk, kaynak: elegant-lexicon; tdk-portal; nisanyan; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "color": renk; TDK Güncel Türkçe Sözlük, madde renk; Nişanyan Sözlük, madde renk; tatoeba tur_sentences: 255 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan]}}
+  - {dil: uig, bicim: räñ, yazi: رەڭ, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "color": رەڭ; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 2 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: rañ, yazi: rang, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "color": rang; apertium-uzb.uzb.lexc: anlamı "color"; tatoeba uzb_sentences: 1 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

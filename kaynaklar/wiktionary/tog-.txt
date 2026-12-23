@@ -1,0 +1,76 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[rise]]
+# {{lb|trk-pro|Common Turkic|intransitive}} to be [[born]]
+#: {{syn|trk-pro|*törü-}}
+# {{lb|trk-pro|Proto-Bulgar|transitive}} to [[do]], [[make]]
+#: {{syn|trk-pro|*ẹ̄t-|*yap-|*kïl-}}
+
+====Conjugation====
+{{trk-cmn-conj-c|tog|o|a|d}}
+
+====Derived terms====
+{{top2}}
+* {{desc|trk-pro|*togur-|alt=*tog-ur-|nolang=1|der=1|t=to raise; give birth to}}
+* {{desc|trk-pro|*togun-|alt=*tog-un-|nolang=1|der=1|t=to rise}}
+* {{desc|trk-pro|*togun|alt=*tog-un|nolang=1|der=1|t=relative}}
+{{bottom}}
+
+====Descendants====
+* {{desc|trk-ogr|}}
+** {{desc|xbo|unc=1}}
+*** {{desc|xbo-vol|طن|tr=tan-}}
+**** {{desc|cv|ту|t=to do, make}}<ref>{{R:cv:Fedotov|ту|pages=240-241|vol=II}}</ref><ref>{{R:cv:Yegorov|ту|pages=254-255}}</ref>
+*** {{desc|xbo-dan|ταγ}}
+{{top3}}
+*Arghu:
+**{{desc|klj|toğmaq}}
+* {{desc|trk-ogz|}}
+** {{desc|trk-oat|طُوغْمَقْ }}
+***{{desc|az|doğmaq}}
+***{{desc|gag|duumaa}}
+***{{desc|ota|طوغمق}}
+****{{desc|tr|doğmak}}
+**{{desc|slr|doqqusı}}
+**{{desc|tk|dogmak}}
+* {{desc|trk-kar|}}
+** {{desc|xqa||tr=tog-}}
+*** {{desc|chg|}}
+****{{desc|ug|تۇغۇلماق}}
+****{{desc|uz|tugʻilmoq}}
+* {{desc|trk-kip|}}
+** {{desc|trk-kcu|}}
+*** {{desc|crh|tuvmaq}}
+*** {{desc|krc||tr=tuv-}}
+*** {{desc|kdr||tr=tuv-}}
+*** {{desc|kum||tr=tuv-}}
+*** {{desc|uum|тумайа}}
+** {{desc|trk-kbu|}}
+***{{desc|ba|тыуыу}}
+***{{desc|tt|туу}}
+** South Kipchak:
+***{{desc|trk-kno|}}
+****{{desc|kaa|туўыў}}
+****{{desc|kk|туу}}
+****{{desc|nog||tr=tuv-}}
+***{{desc|trk-kkp|}}
+****{{desc|ky|туулуу}}
+****{{desc|alt|туур|туулар}}
+*{{desc|trk-sib|}}
+** {{desc|otk|𐱃𐰆𐰍𐰽𐰴|tr=toɣsïq|der=1}}
+*** {{desc|oui||tr=tog-}}
+**** {{desc|ybe|tr=toɣ-}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:xqa:DLT}}
+* {{R:trk:Clauson|page=465}}
+* {{R:tr:Nishanyan|doğmak}}
+* {{R:trk:Rasanen|page=483}}
+* {{R:trk:ESTJa|vol=III|page=245}}

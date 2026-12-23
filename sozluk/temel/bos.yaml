@@ -1,0 +1,129 @@
+kavram: boş
+ingilizce: empty
+anlam: İçinde bir şey bulunmayan.
+dogrulandi: false
+kokler:
+- kok: boş
+  koken: türkçe
+  ana_turkce: '*boĺ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/boş.yaml).
+  tarihi:
+    otk: boş
+    xqa: boş
+    qwm: boş
+    chg: boş
+  bicimler:
+    alt: boş
+    atv: poş
+    aze: boş
+    bak: buş
+    chv:
+      bicim: puşă
+      odunc: tat
+    cjs: poş
+    clw: poş
+    crh: boş
+    fuyu: boş
+    gag: boş
+    kaa: bos
+    kaz: bos
+    kdr: boş
+    kerkuk: boş
+    kim: boş
+    kir: boş
+    kjh: pos
+    klj: boş
+    krc: boş
+    kum: boş
+    nog: bos
+    slr: boş
+    sty: puş
+    tat: buş
+    tuk: boş
+    tur: boş
+    tyv: boş
+    uig: boş
+    uum: boş
+    uzb: böş
+- kok: kuruğ
+  koken: türkçe
+  ana_turkce: '*kurïg'
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir;
+    bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuruğ.yaml).
+  bicimler:
+    alt:
+      bicim: kuru
+      tercih: 0.5
+    atv:
+      bicim: kuru
+      tercih: 0.5
+    kaa:
+      bicim: kurı
+      tercih: 0.5
+    kaz:
+      bicim: kur
+      tercih: 0.5
+    kim:
+      bicim: kuruğ
+      tercih: 0.5
+    kir:
+      bicim: kuru
+      tercih: 0.5
+    kjh:
+      bicim: xuruğ
+      tercih: 0.5
+    krc:
+      bicim: kuru
+      tercih: 0.5
+    sah: kuraanax
+    soyot:
+      bicim: kurığ
+      tercih: 0.5
+    uig:
+      bicim: kuruk
+      tercih: 0.5
+    ybe: kurığ
+- kok: koğuş
+  koken: türkçe
+  ana_turkce: '*koguĺ'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koğuş.yaml).
+  bicimler:
+    kum:
+      bicim: kuvuş
+      tercih: 0.5
+    uum:
+      bicim: xuvuş
+      tercih: 0.5
+- kok: een
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/een.yaml).
+  bicimler:
+    cjs: een
+    kir:
+      bicim: een
+      tercih: 0.5
+    kjh:
+      bicim: een
+      tercih: 0.5
+- kok: içtex
+  koken: türkçe
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/içtex.yaml).
+  bicimler:
+    dlg: iççitäk
+    sah: iççitex
+- kok: puç
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/puç.yaml).
+  bicimler:
+    uzb:
+      bicim: puç
+      tercih: 0.5
+yok: []
+tarihi_yok: []

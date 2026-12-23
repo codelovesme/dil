@@ -1,0 +1,98 @@
+kavram: renk
+ingilizce: colour
+anlam: Bir şeyin gözle görülen al, sarı, gök gibi niteliği.
+dogrulandi: false
+kokler:
+- kok: tüs
+  koken: türkçe
+  ana_turkce: '*tǖs'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tüs.yaml).
+  bicimler:
+    bak: tös
+    chv: tĕs
+    crh: tüs
+    kaa: tüs
+    kaz: tüs
+    kir: tüs
+    kum: tüs
+    nog: tüs
+    sty: tös
+    tat: tös
+    uum: tüs
+- kok: öñ-renk
+  koken: türkçe
+  ana_turkce: '*öŋ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öñ-renk.yaml).
+  tarihi:
+    otk: öñ
+    xqa: öñ
+  bicimler:
+    alt: öñ
+    atv: öñ
+    cjs: öñ
+    dlg: öñ
+    kaz:
+      bicim: öñ
+      tercih: 0.25
+    kir: öñ
+    kjh: öñ
+    sah: öñ
+    soyot: öñ
+    tyv: öñ
+- kok: renk
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/renk.yaml).
+  bicimler:
+    aze: räng
+    crh: renk
+    gag: renk
+    kaa:
+      bicim: reñ
+      tercih: 0.5
+    kaz:
+      bicim: reñ
+      tercih: 0.25
+    kdr: reng
+    kerkuk: reng
+    kir:
+      bicim: ırañ
+      tercih: 0.5
+    klj: rañg
+    kmz: räñk
+    kum:
+      bicim: renk
+      tercih: 0.5
+    tuk: reñk
+    tur: renk
+    uig: räñ
+    uzb: rañ
+- kok: boya
+  koken: türkçe
+  ana_turkce: '*bodog'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/boya.yaml).
+  bicimler:
+    aze:
+      bicim: boya
+      tercih: 0.5
+    duha: budäk
+    kaz:
+      bicim: boyau
+      tercih: 0.25
+    kim: boduğ
+    krc: boyau
+- kok: çüsün
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çüsün.yaml).
+  bicimler:
+    fuyu: cüzın
+    kim: çüsün
+    soyot:
+      bicim: çüsin
+      tercih: 0.5
+yok: []
+tarihi_yok: []

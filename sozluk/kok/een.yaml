@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: een
+anlam: boş, ıssız
+koken: belirsiz
+kavramlar:
+- bos
+etimoloji: Kırgızca, Şorca ve Hakasça een 'ıssız, boş'. Wiktionary (Kırgızca ээн maddesi) Eski Uygurca
+  bir sözle karşılaştırır; kök vermez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: cjs, bicim: een, yazi: ээн, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": ээн', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: een, yazi: ээн, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "empty": ээн; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: een, yazi: ээн, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": ээн', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

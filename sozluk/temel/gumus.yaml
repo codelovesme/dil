@@ -1,0 +1,61 @@
+kavram: gümüş
+ingilizce: silver
+anlam: Ak, parlak, değerli maden.
+dogrulandi: false
+kokler:
+- kok: kömüş
+  koken: türkçe
+  ana_turkce: '*kümüĺ'
+  kaynak: northeuralex; wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly;
+    gronbech-kuman; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kömüş.yaml).
+  tarihi:
+    otk: kümüş
+    xqa: kümüş
+    qwm: kümüş
+  bicimler:
+    alt: kümüş
+    atv: kümiş
+    aze: gümüş
+    bak: kömöş
+    chv:
+      bicim: kĕmĕl
+      miras: true
+    cjs: kümüş
+    clw: kümüş
+    crh: kümüş
+    dlg: kömüs
+    fuyu: gümüş
+    gag: gümüş
+    jct: gümüş
+    kaa: gümis
+    kaz: kümis
+    kdr: kumuş
+    kerkuk: gümüş
+    kir: kümüş
+    kjh: kümüs
+    nog: kümis
+    slr: gümış
+    sty: kömöş
+    sty-baraba: kümiş
+    tat: kömeş
+    tuk: kümüş
+    tur: gümüş
+    uig: kümüş
+    uum: gümüş
+    uzb: kumuş
+    ybe: kumıs
+    sah: kömüs
+    kum: gümüş
+    krc: kümüş
+- kok: möñgün
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/möñgün.yaml).
+  bicimler:
+    alt: möñün
+    kim: ak-möñgün
+    soyot: möñgin
+    tyv: möñgün
+yok: []
+tarihi_yok: []

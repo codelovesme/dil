@@ -1,0 +1,72 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Alternative reconstructions===
+* {{alt|trk-pro|*püzeme}}<ref name=Doerfer>{{R:klj:Materials|page=308, 288-289}}</ref><ref group=n>Doerfer also reconstructs {{m|trk-pro|*püzǖme}}, but  according to him, an etymological assumption of this word from {{m|trk-pro|*üŕ-|t=to cut off}} would leave {{m|trk-pro|*püzeme}} as the only possibility.</ref>
+
+===Etymology===
+From {{suffix|trk-pro|*üŕ-|t1=to rip, pluck|*-üm|pos2=semelfactive deverbal nominal}}.<ref>{{R:trk:Clauson|page=288}}</ref><ref>{{R:tr:Nishanyan|üzüm}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[grape]]
+
+====Reconstruction notes====
+* Initial ''y-'', observed in some descendants, is secondary.<ref>{{R:tr:Eren|üzüm}}</ref>
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|xbo}}
+*** {{desc|xbo-vol}}
+**** {{desc|cv|иҫӗм}}
+* {{desc|trk-cmn-pro|*(h)üzüm}}
+** {{desc|cmg|ᠦᠵᠦᠮ|bor=1}}<ref>{{R:xgn:ESMJa|vol=III|page=209}}</ref>
+*** {{desc|mn|үзэм}}
+*** {{desc|bua|үзэм}}
+** {{desc|xal|үзм|bor=1}}
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|hüzüm}}
+* {{desc|trk-ogz}}
+** {{desc|trk-ogz-pro}}
+*** {{desc|trk-oat}}
+**** {{desc|az|üzüm}}
+***** {{desc|qxq|اۆزۆم|tr=üzüm}}
+**** {{desc|gag|üzüm}}
+**** {{desctree|ota|اوزوم|tr=üzüm}}
+*** {{desc|tk|üzüm}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|йөҙөм}}
+*** {{desc|tt|йөзем}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm}}
+**** {{desc|crh|yüzüm}}
+**** {{desc|krc|джюзюм|жюзюм}}
+**** {{desc|kum|юзюм}}
+** {{desc|trk-kno}}
+*** {{desc|kaa|ju'zim}}
+*** {{desc|kk|жүзім}}
+*** {{desc|nog|юзим}}
+*** {{desc|sty|өsөm}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|жүзүм}}
+*** {{desc|alt|ӱзӱм}}
+* Karluk:
+** {{desc|xqa|اُزُمْ|tr=ʾuzum|ts=üzüm}}
+*** {{desc|chg|اوزوم|ts=üzüm}}
+**** {{desc|ug|ئۈزۈم}}
+**** {{desc|uz|uzum}}
+* {{desc|trk-sib}}
+** {{desc|oui|𐽰𐽳𐽶𐽴𐽳𐽹<ts:üzüm>}}
+{{bottom}}
+
+===Notes===
+{{reflist|group=n}}
+
+===References===
+{{reflist}}

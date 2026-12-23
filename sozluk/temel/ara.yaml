@@ -1,0 +1,125 @@
+kavram: ara-
+ingilizce: seek, look for
+anlam: Bir şeyi bulmaya çalışmak.
+dogrulandi: false
+kokler:
+- kok: ara
+  koken: türkçe
+  ana_turkce: '*ārka-'
+  kaynak: clauson; elegant-lexicon; seyh-suleyman-durgut; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ara.yaml).
+  tarihi:
+    xqa: arka
+    chg: ara
+  bicimler:
+    aze: ara
+    crh: ara
+    gag: aara
+    kerkuk: ara
+    tur: ara
+    uum: ara
+- kok: izle
+  koken: türkçe
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/izle.yaml).
+  bicimler:
+    ili: izzä
+    kaa: izle
+    kaz: izde
+    kdr: izla
+    kir: izde
+    krc: izle
+    kum: izle
+    nog: izle
+    tat: ezlä
+    uig: izdi
+    uum: izde
+    uzb: izla
+    bak: ezlä
+- kok: iste
+  koken: türkçe
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly;
+    senglah-heyet; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/iste.yaml).
+  tarihi:
+    otk: iste
+    xqa: iste
+    qwm: izde
+    eski-anadolu: iste
+  bicimler:
+    kjh: iste
+    sty: estä
+- kok: aktar
+  koken: türkçe
+  ana_turkce: '*agtar-'
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aktar.yaml).
+  bicimler:
+    aze: axtar
+    kdr: axtar
+    kum:
+      bicim: axtar
+      tercih: 0.5
+- kok: kıdır
+  koken: türkçe
+  ana_turkce: '*kıdır-'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kıdır.yaml).
+  bicimler:
+    crh:
+      bicim: kıdır
+      tercih: 0.5
+    kaa:
+      bicim: kıdır
+      tercih: 0.5
+    uig: kidir
+    uum:
+      bicim: xıdır
+      tercih: 0.5
+    uzb: kidir
+- kok: tile
+  koken: türkçe
+  ana_turkce: '*tile-'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; dankoff-kelly; abuska-guzeldir;
+    elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tile.yaml).
+  tarihi:
+    otk: tile
+    xqa: tile
+  bicimler:
+    cjs: tile
+    clw: tilӓ
+    kim: dilä
+    kjh: tile
+    tyv: dile
+    ybe: tıli
+    soyot: tile
+- kok: kördöö
+  koken: türkçe
+  kaynak: savelyev-turkic; elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kördöö.yaml).
+  bicimler:
+    dlg: kördöö
+    sah: kördöö
+- kok: gözle
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gözle.yaml).
+  bicimler:
+    tuk: gözle
+- kok: bedre
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bedre.yaml).
+  bicimler:
+    alt: bedre
+    atv: pedre
+    soyot: bedire
+- kok: şıra
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şıra.yaml).
+  bicimler:
+    chv: şıra
+yok: []
+tarihi_yok: []

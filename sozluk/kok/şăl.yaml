@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şăl
+anlam: silmek, süpürmek
+koken: türkçe
+ana_turkce: '*sīl-'
+kavramlar:
+- supur
+etimoloji: Ana Türkçe *sīl- 'silmek' (Wiktionary, Çuvaşça шӑл maddesi).
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: şăl, yazi: шӑл, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''sweep'': шӑл, ''sweep'': шӑл; Elegant Lexicon, "sweep": шӑл; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

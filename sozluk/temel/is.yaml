@@ -1,0 +1,92 @@
+kavram: iş
+ingilizce: work
+anlam: Bir şey yapmak için harcanan emek; görev.
+dogrulandi: false
+kokler:
+- kok: iş
+  koken: türkçe
+  ana_turkce: '*īĺč'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/iş.yaml).
+  tarihi:
+    otk: iş
+    xqa: iş
+    qwm: iş
+  bicimler:
+    alt: iş
+    atv: iş
+    aze: iş
+    bak: eş
+    chv: ĕş
+    cjs: iş
+    clw: iş
+    crh: iş
+    gag: iş
+    ili: iş
+    kaa: is
+    kaz: is
+    kdr: iş
+    kerkuk: iş
+    kim: iş
+    kir: iş
+    klj: iş
+    krc: iş
+    kum: iş
+    nog: is
+    qxq: iş
+    soyot: iş
+    sty: eş
+    sty-baraba: äş
+    tat: eş
+    tuk: iş
+    tur: iş
+    uig: iş
+    uum: iş
+    uzb: iş
+    ybe: ıs
+- kok: yumuş
+  koken: türkçe
+  ana_turkce: '*yumuĺ'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yumuş.yaml).
+  bicimler:
+    kaa: jumıs
+    kaz: jumıs
+    kdr:
+      bicim: yumuş
+      tercih: 0.5
+    kir: jumuş
+    krc: cumuş
+- kok: ajıl
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ajıl.yaml).
+  bicimler:
+    duha: acäl
+    tyv: ajıl
+- kok: üle
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üle.yaml).
+  bicimler:
+    dlg: ülä
+    sah: üle
+- kok: zahmat
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zahmat.yaml).
+  bicimler:
+    aze:
+      bicim: zähmät
+      tercih: 0.5
+    tuk:
+      bicim: zähmet
+      tercih: 0.5
+- kok: toğıs
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/toğıs.yaml).
+  bicimler:
+    kjh: toğıs
+yok: []
+tarihi_yok: []

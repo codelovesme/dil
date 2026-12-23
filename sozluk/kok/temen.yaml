@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: temen
+anlam: iri iğne, çuvaldız; iğne
+koken: türkçe
+kavramlar:
+- igne
+etimoloji: Eski Türkçe temen 'büyük iğne, çuvaldız' (Clauson s. 507). Kazakça teben genel 'iğne'
+  için de verilir.
+kaynak: clauson; dankoff-kelly; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: temen, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 507; Dankoff & Kelly 1985, dizin, madde yignä (taman yignä) 459', anlam: çuvaldız, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: kaz, bicim: teben, yazi: тебен, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "needle": тебен', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

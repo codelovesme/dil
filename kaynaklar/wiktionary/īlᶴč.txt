@@ -1,0 +1,73 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[work]]
+#: {{syn|trk-pro|*yumuĺ}}
+
+====Reconstruction notes====
+Clauson notes that [[w:Karakhanid language|Karakhanid]] form is consistently spelled with an '''''ï''''', rather than '''''i''''' and its equivalents found in every Turkic language. This irregularity is attributed to it being ''"perhaps the original form"'' by the author.
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Alternative reconstructions====
+* {{l|trk-pro|*ï̄ĺč}} (per [[w:Gerard Clauson|Clauson]])
+
+====Descendants====
+* Oghur
+** {{desc|cv|ӗҫ}}
+* {{desc|trk-cmn-pro|*īš}}
+{{top3}}
+* Arghu
+** {{desc|klj|îş}}
+** {{desc|klj|şamaq|bor=1|unc=1|der=1}}
+* Oghuz
+** {{desc|trk-oat|ایش|tr=iš}}
+*** {{desc|az|iş}}
+*** {{desctree|ota|ایش|tr=iš}}
+** {{desc|slr|iş}}
+** {{desc|tk|īş}}
+* Karluk
+** {{desc|xqa|اٖیشْ|tr=ïš}}
+*** {{desc|chg|ایش|tr=iš}}
+**** {{desc|uz|ish}}
+**** {{desc|ug|ئىش}}
+* Kipchak
+** {{desc|qwm|is|tr=iš}} {{q|Codex Cumanicus}}
+** North Kipchak
+*** {{desc|ba|эш}}
+*** {{desc|tt|эш}}
+** West Kipchak
+*** {{desc|kum|иш}}
+*** {{desc|krc|иш}}
+*** {{desc|crh|iş}}
+** East Kipchak
+*** {{desc|alt|иш}}
+*** Teleut {{l|und|иш}}
+*** {{desc|ky|иш}}
+** South Kipchak
+*** {{desc|nog|ис}}
+*** {{desc|kaa|ис}}
+*** {{desc|kk|іс}}
+* Siberian
+** {{desc|otk|𐰃𐰾|tr=iš}}
+*** South Siberian
+**** Sayan Turkic
+***** {{desc|tyv|иш}}
+***** {{desc|kim|иш}}
+**** Yenisei Turkic
+**** {{desc|kjh|іс}}
+**** {{desc|cjs|иш}}
+**** {{desc|ybe|ïs}}
+**** {{desc|atv|иш}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=254|entry=i:ş (? ı:ş)}}
+* {{R:trk:VEWT|page=174}}
+* {{R:trk:ESTJa|vol=I|page=395-396}}
+
+{{top|trk-pro|Occupations}}

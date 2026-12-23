@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: üle
+anlam: iş, çalışma
+koken: alıntı:mn
+kavramlar:
+- is
+etimoloji: Moğolca *üile (bugünkü үйл) 'iş, eylem' sözünden (Wiktionary, Moğolca үйл maddesi). Eşleme
+  bizimdir; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: dlg, bicim: ülä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": ülä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: üle, yazi: үлэ, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "work": үлэ; apertium-sah.sah.lexc: anlamı "work;"; tatoeba sah_sentences: 4 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şoplak
+anlam: kaşık
+koken: belirsiz
+kavramlar:
+- kasik
+etimoloji: Soyotça şoplak, Tuvaca şopulak 'kaşık'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: soyot, bicim: şoplak, yazi: шоплақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spoon": шоплақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: şopulak, yazi: шопулак, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spoon": шопулак; apertium-tyv.tyv.lexc: anlamı "ложка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

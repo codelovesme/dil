@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: zengin
+anlam: zengin
+koken: alıntı:fa
+kavramlar:
+- zengin
+etimoloji: Farsça sangīn 'taştan; ağır, değerli' sözünden (Nişanyan). Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: zängin, yazi: zəngin, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''rich'': zəngin; Elegant Lexicon, "rich": zəngin; tatoeba aze_sentences: 4 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: crh, bicim: zengin, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "rich": zengin; apertium-crh.crh.lexc: anlamı "зажиточный"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: zengin, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "rich": zengin; apertium-gag.gag.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: zengin, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''rich'': zengin; Elegant Lexicon, "rich": zengin; TDK Güncel Türkçe Sözlük, madde zengin; Nişanyan Sözlük, madde zengin; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 964 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan]}}
+
+yok: {}
+tarihi_yok: {}

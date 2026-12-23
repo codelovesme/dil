@@ -1,0 +1,24 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: odeyal
+anlam: yorgan, battaniye
+koken: alıntı:ru
+kavramlar:
+- yorgan
+etimoloji: Rusça одеяло 'yorgan, battaniye' sözünden (Wiktionary, Kumukça адиял maddesi). Alıntı
+  olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: alt, bicim: odeyalo, yazi: одеяло, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blanket": одеяло', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: ädyal, yazi: ədyal, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''blanket'': ədyal/yorğan; Elegant Lexicon, "blanket": ədyal; tatoeba aze_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: bak, bicim: odeyal, yazi: одеял, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blanket": одеял; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: odeyal, yazi: одеял, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blanket": одеял; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: odeyal, yazi: одеял, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blanket": одеял', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: adiyal, yazi: адиял, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blanket": адиял', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: odeyal, yazi: одеял, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blanket": одеял; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: odeyal, yazi: odeýal, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blanket": odeýal; apertium-tuk.tuk.lexc: anlamı "blanket, coverage"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uzb, bicim: adyol, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blanket": adyol; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: ädiyal, yazi: ئەدىيلا, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blanket": ئەدىيلا; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
