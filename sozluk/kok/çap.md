@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *čap-
 - **Köken:** türkçe
 - **Kavramlar:** [kos](../temel/kos.yaml), [vur](../temel/vur.yaml)
-- **Etimoloji:** çap- 'dörtnala koşmak'; Kırım, Kafkas, Nogay ve Karluk dillerinde 'koşmak'. Çuvaşça çup-.
+- **Etimoloji:** Eski Uygurca çap- 'vurmak, dövmek' (Wilkens; Clauson s. 394). 'Dörtnala koşmak' anlamı Clauson'da ilk kez 15. yüzyıldan verilir; Kırım, Kafkas, Nogay ve Karluk dillerinde 'koşmak'. Çuvaşça şap- 'vurmak' ve çup- 'koşmak' iki ayrı biçimdir; aradaki ilişki denetlenmedi.
 - **En eski tanık:** günümüz
 
 ## Kapsam

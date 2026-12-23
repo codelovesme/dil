@@ -83,6 +83,8 @@ Kurallar:
   yaşı) sahte kanıtı önler. Özellikle **Çuvaşça** biçimlerine dikkat et: miras
   kelime Oğur ses kurallarını taşır (Ortak Türkçe *z* → *r*, *ş* → *l*).
   Mirası kesinse `miras: true` yaz.
+- Kökün **asıl anlamı bu kavram değilse** ve kavramın anlamı sonradan geliştiyse kavram
+  dosyasında o köke `kayma: "asıl anlam (kaynaklar)."` yaz. Şartları ILKELER.md §4'tedir.
 - Bir dilin o kavram için kullandığı kelime **alıntıysa**, o kelimeyi de ayrı bir
   kök olarak `koken: alıntı:<dil>` ile gir. Bu, "günlük kullanım" bilgisidir ve
   seçilmez.

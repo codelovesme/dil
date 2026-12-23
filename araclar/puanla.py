@@ -342,6 +342,8 @@ class Kok:
         self.kaynak: str = str(veri.get("kaynak", ""))
         self.not_: str = str(veri.get("not", ""))
         self.ana_turkce: str = str(veri.get("ana_turkce", ""))
+        # kökün asıl anlamı bu kavram değilse: asıl anlam ve dayanağı (ILKELER.md §4)
+        self.kayma: str = str(veri.get("kayma") or "")
         self.bicimler: dict[str, Bicim] = {d: Bicim(v) for d, v in (veri.get("bicimler") or {}).items()}
         self.tarihi: dict[str, str] = {d: (v["bicim"] if isinstance(v, dict) else str(v))
                                        for d, v in (veri.get("tarihi") or {}).items()}
@@ -658,6 +660,10 @@ def sec(dugum: Dugum, kv: Kavram, h: Hedef, ust: Secim | None = None) -> Secim:
         bicim_puanlari[k.kimlik] = bp
         puan[k.kimlik] = max(bp.values()) + h.beta * eskilik(dugum, k, kv, h)
 
+    # Anlamı sonradan bu kavrama kaymış kökler, asıl anlamı bu olan bir aday varken yarışmaz
+    if asil := {k: a for k, a in yas_anah.items() if not kv.kok(k).kayma}:
+        yas_anah = asil
+
     if not puan:
         if ust is None:
             raise ValueError(f"{kv.yol.name}: Türkçe kökenli hiçbir aday yok")
@@ -785,6 +791,8 @@ def kavram_raporu(kv, agac, hedefler, h, derinlik, agizlar):
         for L, veren in o["supheli"]:
             ad = h.dil[veren].ad if veren in h.dil else {t.kod: t.kisa for t in h.taniklar}[veren]
             print(f"  {'':<9}   ⚠ {L.ad}: ödünç olabilir (veren: {ad}); kök yaşında sayılmadı")
+        if k.kayma:
+            print(f"  {'':<9}   ⚠ anlamı kaymış: {k.kayma}")
         if k.ana_turkce:
             print(f"  {'':<9}   bilimsel Ana Türkçe kuruluşu: {k.ana_turkce}")
 

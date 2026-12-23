@@ -102,6 +102,7 @@ kokler:
 - kok: küdegü
   koken: türkçe
   ana_turkce: '*küdegü'
+  kayma: "asıl anlamı 'güveyi' (Clauson s. 703; Wiktionary *küdägü)."
   kaynak: clauson; elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/küdegü.yaml).
   bicimler:

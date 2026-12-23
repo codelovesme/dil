@@ -64,6 +64,7 @@ kokler:
 - kok: ini
   koken: türkçe
   ana_turkce: '*ini'
+  kayma: "asıl anlamı yalnız 'küçük erkek kardeş' (Clauson s. 170; Wilkens; Wiktionary *ini)."
   kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/ini.yaml).
   tarihi:

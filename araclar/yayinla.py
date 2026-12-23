@@ -101,6 +101,9 @@ def kavram_md(kv, agac, hedefler, b: S.Baglam, kok_dosyalari: set[str]) -> str:
         y.append(f"| {kok_bag(k.kimlik)} | {k.koken} | {o['p1']:.2f} (*{o['b1']}*) | {dusuk} | "
                  f"{o['yas']} | ~{o['kisi'] / 1e6:.0f} milyon ({_yuzde(oran)}, *{o['b3']}*) | "
                  f"{_h(k.ana_turkce)} |")
+        if k.kayma:
+            uyarilar.append(f"*{k.kimlik}* kökünün anlamı bu kavrama sonradan kaymış: {k.kayma} "
+                            "Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.")
         for L, veren in o["supheli"]:
             # veren, yaşayan bir dil ya da tarihî bir tanık (ör. Kumanca) olabilir
             ad = h2.dil[veren].ad if veren in h2.dil else {t.kod: t.kisa for t in h1.taniklar}[veren]

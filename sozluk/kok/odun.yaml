@@ -4,10 +4,13 @@ anlam: '"odun"'
 koken: türkçe
 kavramlar:
 - odun
-etimoloji: odun; Türkiye Türkçesinde 'yakacak ağaç'. Kökeni bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic
+etimoloji: Eski Türkçe otuñ 'yakacak odun' (Clauson s. 60; Wilkens; Dankoff ve Kelly, madde 79). Yapısı
+  bu çalışmada araştırılmadı.
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly
 
 taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: otuñ, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 60; Wilkens 2021, madde otuŋ', anlam: yakacak odun, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: otuñ, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 60; Dankoff & Kelly 1985, dizin, madde otuŋ 79', anlam: yakacak odun, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 83 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: odun, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
 
 yok:

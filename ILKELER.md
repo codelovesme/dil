@@ -307,6 +307,24 @@ kurallarını taşır (Ortak Türkçe *z* yerine *r*, *ş* yerine *l*: *taş* �
   uyarı verilmez, çünkü yakın akraba dillerin miras kelimeleri de birbirine
   benzer.
 
+### Anlamı kaymış kökler ayıklanır
+
+Bir kökün çok eski olması, **o kavram için** eski olduğunu göstermez. *Kelin*
+Ana Türkçeye kadar gider ama asıl anlamı 'gelin'dir; birkaç dilde 'karı'
+anlamına sonradan gelmiştir. Böyle bir kök, kavram dosyasında `kayma` alanıyla
+işaretlenir. İşaretin iki şartı vardır:
+
+1. En az iki kaynak kökün asıl anlamını bu kavramdan farklı verir, kavramın
+   anlamını asıl sayan bir kaynak da yoktur (ör. *keçe* 'akşam' için Wiktionary
+   'gece'yi de eski anlam sayar; bu yüzden işaretlenmez).
+2. En eski metinlerin sözlüklerinde (Eski Türkçe) kelimenin kendi maddesinde bu
+   kavramın anlamı yoktur.
+
+`kayma` alanına asıl anlam ve dayanağı yazılır. İşaretli kök, asıl anlamı bu
+kavram olan bir aday varken yarışmaz; böyle bir aday yoksa (ör. bir kolda herkes
+kaymış kelimeyi kullanıyorsa) yine seçilebilir. İşaret yalnız Hedef 2'yi
+etkiler: bugün kullanılan ve anlaşılan kelimeyi ölçen Hedef 1 ve 3 değişmez.
+
 ### Biçim
 
 Dalın kendi en eski tanığının biçimi seçilir: en tepe ve Ortak Türkçe için
@@ -349,6 +367,7 @@ Her kavram için birden çok **aday kök** (etimon) olabilir. Örneğin "büyük
 | `tarihi` | Tarihî tanık kodu → biçim (ör. `{ otk: tağ, xqa: tağ, qwm: taw }`) |
 | `bicimler` | Dil ya da ağız kodu → biçim. Ayrıntılı biçimde: `{ bicim, tercih, odunc, miras, kaynak }` |
 | `ana_turkce` | Bilim insanlarının yeniden kurduğu Ana Türkçe biçim (ör. `"*tāĺ"`) |
+| `kayma` | Kökün asıl anlamı bu kavram değilse asıl anlam ve dayanağı (§4). Yalnız Hedef 2'de kullanılır |
 | `kaynak`, `not` | Dayanak ve açıklama |
 
 Tercih değerleri (bir dil içindeki eş anlamlılar):
