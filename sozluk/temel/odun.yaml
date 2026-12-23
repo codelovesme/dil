@@ -5,12 +5,16 @@ dogrulandi: false
 kokler:
 - kok: odun
   koken: türkçe
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly
   not: Tanıklar sözlük maddesinde (sozluk/kok/odun.yaml).
+  tarihi:
+    otk: otuñ
+    xqa: otuñ
   bicimler:
     tur: odun
 - kok: ığaç
   koken: türkçe
+  kayma: "asıl anlamı 'ağaç', oradan genel olarak 'tahta'; yakacak odun için ayrı söz otuñ'dur (Clauson s. 60 ve 79; Wilkens; Wiktionary *ïgač)."
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/ığaç.yaml).
   tarihi:

@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *kẹlin
 - **Köken:** türkçe
 - **Kavramlar:** [kari](../temel/kari.yaml)
-- **Etimoloji:** Ana Türkçe *kẹlin 'gelin' (Wiktionary, келін ve gelin maddeleri), kel- 'gelmek' fiilinden. Halaçça, Sarı Uygurca ve İran'daki bir Oğuz ağzında 'karı' için de verilir. Bu anlam sonradan gelişmiştir: kaynak Ana Türkçe sözü yalnız 'gelin' anlamıyla kurar, bu yüzden 'karı' kavramındaki Ana Türkçe tahmini temkinle okunmalıdır.
+- **Etimoloji:** Ana Türkçe *kẹlin 'gelin' (Wiktionary, келін ve gelin maddeleri), kel- 'gelmek' fiilinden. Halaçça, Sarı Uygurca ve İran'daki bir Oğuz ağzında 'karı' için de verilir. Bu anlam sonradan gelişmiştir: kaynak Ana Türkçe sözü yalnız 'gelin' anlamıyla kurar.
 - **En eski tanık:** günümüz
 
 ## Kapsam

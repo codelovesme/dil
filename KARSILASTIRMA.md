@@ -226,9 +226,9 @@ Toplam 395 kavram, 65 tanesi ayrışıyor.
 | kapı | eşik *(eşik)* | eşik *(eşik)* | kapı *(kapığ)* | AYRIŞIYOR |
 | kar | kar *(kar)* | kar *(kar)* | kar *(kar)* | UYUŞUYOR |
 | kara | kara *(kara-ad)* | kara *(kara-ad)* | kara *(kara-ad)* | UYUŞUYOR |
-| kardeş | garındaş *(karındaş)* | ini *(ini)* | kardaş *(karındaş)* | AYRIŞIYOR |
+| kardeş | garındaş *(karındaş)* | karındaş *(karındaş)* | kardaş *(karındaş)* | UYUŞUYOR |
 | karga | karga *(karga)* | karga *(karga)* | karga *(karga)* | UYUŞUYOR |
-| karı | karı *(karı)* | gelin *(kelin)* | karı *(karı)* | AYRIŞIYOR |
+| karı | karı *(karı)* | eş *(eş)* | karı *(karı)* | AYRIŞIYOR |
 | karın | iç *(iç-ad)* | karın *(karın)* | karın *(karın)* | AYRIŞIYOR |
 | karınca | kumurska *(kumursga)* | kumursğa *(kumursga)* | kumurska *(kumursga)* | UYUŞUYOR |
 | kartal | bürküt *(bürküt)* | karakuş *(karakuş)* | kartal *(kartal)* | AYRIŞIYOR |
@@ -258,7 +258,7 @@ Toplam 395 kavram, 65 tanesi ayrışıyor.
 | köprü | köpür *(köprüg)* | köprüg *(köprüg)* | köprü *(köprüg)* | UYUŞUYOR |
 | kör | sokur *(sokur)* | sokur *(sokur)* | sokur *(sokur)* | UYUŞUYOR |
 | kork- | kork *(kork)* | kork *(kork)* | kork *(kork)* | UYUŞUYOR |
-| koş- | jügür *(yügür)* | çap *(çap)* | koş *(koş)* | AYRIŞIYOR |
+| koş- | jügür *(yügür)* | yügür *(yügür)* | koş *(koş)* | AYRIŞIYOR |
 | kötü | yaman *(yaman)* | yaman *(yaman)* | yaman *(yaman)* | UYUŞUYOR |
 | koy- | koy *(kod)* | kod *(kod)* | koy *(kod)* | UYUŞUYOR |
 | koyun | koy *(koyn)* | sarık *(sarık)* | koyun *(koyn)* | AYRIŞIYOR |
@@ -281,7 +281,7 @@ Toplam 395 kavram, 65 tanesi ayrışıyor.
 | nere | kayda *(kayda)* | kayuda *(kayda)* | kayda *(kayda)* | UYUŞUYOR |
 | niçin | nege *(nege)* | neke *(nege)* | niçin *(neçün)* | AYRIŞIYOR |
 | o | ol *(ol)* | ol *(ol)* | o *(ol)* | UYUŞUYOR |
-| odun | ağaç *(ığaç)* | ığaç *(ığaç)* | ağaç *(ığaç)* | UYUŞUYOR |
+| odun | ağaç *(ığaç)* | otuñ *(odun)* | ağaç *(ığaç)* | AYRIŞIYOR |
 | öğren- | ögren *(ögren)* | ögrän *(ögren)* | ögren *(ögren)* | UYUŞUYOR |
 | oğul | oğul *(oğul)* | oğul *(oğul)* | oğul *(oğul)* | UYUŞUYOR |
 | ok | ok *(ok)* | ok *(ok)* | ok *(ok)* | UYUŞUYOR |

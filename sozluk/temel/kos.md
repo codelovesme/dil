@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
 | 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **jügür** | [yügür](../kok/yügür.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **çap** | [çap](../kok/çap.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yügür** | [yügür](../kok/yügür.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **koş** | [koş](../kok/koş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yügür](../kok/yügür.md) (seviye 0), [çap](../kok/çap.md) (seviye 0), [kaç](../kok/kaç.md) (seviye 0), [koş](../kok/koş.md) (seviye 0), [ılga](../kok/ılga.md) (seviye 0), [sun](../kok/sun.md) (seviye 0), [mañna](../kok/mañna.md) (seviye 0) |
 
@@ -30,6 +30,8 @@
 | [sun](../kok/sun.md) | türkçe | -0.49 (*sun*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *sun*) |  |
 | [mañna](../kok/mañna.md) | türkçe | -0.42 (*mañna*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *mañna*) |  |
 
+- ⚠ *çap* kökünün anlamı bu kavrama sonradan kaymış: en eski anlamı 'vurmak'; 'dörtnala koşmak' ilk kez 15. yüzyılda görülür (Clauson s. 394; Wilkens). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
+
 **Büyük topluluklarda *jügür* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Özbekçe %0, Uygurca %0, Tuvaca %0, Türkiye Türkçesi %22, Karakalpakça %78, Sahaca %80, Tatarca %82, Sibirya Tatarcası %82, Başkurtça %88, Kazakça %93, Kırgızca %100.
 
 ## Ağaç üzerinde seçimler
@@ -38,11 +40,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | jügür | çap | koş |  |
-| &nbsp;&nbsp;**Oğur kolu** | *çup* (çap) | çup | *çup* (çap) |  |
+| **Türk dilleri** | jügür | yügür | koş |  |
+| &nbsp;&nbsp;**Oğur kolu** | *çup* (çap) | *çup* (çap) | *çup* (çap) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çup | çup | çup | çup |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çup | çup | çup | çup |
-| &nbsp;&nbsp;**Ortak Türkçe** | jügür | *yügür* (yügür) | koş |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | jügür | yügür | koş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yiiir | yiiir | *yiiir* (yügür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yiiir | yiiir | yiiir | yiiir |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yükür | yügür | koş |  |

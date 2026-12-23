@@ -224,9 +224,9 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [kapı](temel/kapi.md) | door | **eşik** | **eşik** | **kapı** | ayrişiyor |
 | [kar](temel/kar.md) | snow | **kar** | **kar** | **kar** | uyuşuyor |
 | [kara](temel/kara.md) | black | **kara** | **kara** | **kara** | uyuşuyor |
-| [kardeş](temel/kardes.md) | sibling, brother | **garındaş** | **ini** | **kardaş** | ayrişiyor |
+| [kardeş](temel/kardes.md) | sibling, brother | **garındaş** | **karındaş** | **kardaş** | uyuşuyor |
 | [karga](temel/karga.md) | crow | **karga** | **karga** | **karga** | uyuşuyor |
-| [karı](temel/kari.md) | wife | **karı** | **gelin** | **karı** | ayrişiyor |
+| [karı](temel/kari.md) | wife | **karı** | **eş** | **karı** | ayrişiyor |
 | [karın](temel/karin.md) | belly | **iç** | **karın** | **karın** | ayrişiyor |
 | [karınca](temel/karinca.md) | ant | **kumurska** | **kumursğa** | **kumurska** | uyuşuyor |
 | [kartal](temel/kartal.md) | eagle | **bürküt** | **karakuş** | **kartal** | ayrişiyor |
@@ -256,7 +256,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [köprü](temel/kopru.md) | bridge | **köpür** | **köprüg** | **köprü** | uyuşuyor |
 | [kör](temel/kor.md) | blind | **sokur** | **sokur** | **sokur** | uyuşuyor |
 | [kork-](temel/kork.md) | fear | **kork** | **kork** | **kork** | uyuşuyor |
-| [koş-](temel/kos.md) | run | **jügür** | **çap** | **koş** | ayrişiyor |
+| [koş-](temel/kos.md) | run | **jügür** | **yügür** | **koş** | ayrişiyor |
 | [kötü](temel/kotu.md) | bad | **yaman** | **yaman** | **yaman** | uyuşuyor |
 | [koy-](temel/koy.md) | put | **koy** | **kod** | **koy** | uyuşuyor |
 | [koyun](temel/koyun.md) | sheep | **koy** | **sarık** | **koyun** | ayrişiyor |
@@ -279,7 +279,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [nere](temel/nere.md) | where | **kayda** | **kayuda** | **kayda** | uyuşuyor |
 | [niçin](temel/nicin.md) | why | **nege** | **neke** | **niçin** | ayrişiyor |
 | [o](temel/o.md) | he / she / it | **ol** | **ol** | **o** | uyuşuyor |
-| [odun](temel/odun.md) | wood (firewood) | **ağaç** | **ığaç** | **ağaç** | uyuşuyor |
+| [odun](temel/odun.md) | wood (firewood) | **ağaç** | **otuñ** | **ağaç** | ayrişiyor |
 | [öğren-](temel/ogren.md) | learn | **ögren** | **ögrän** | **ögren** | uyuşuyor |
 | [oğul](temel/ogul.md) | son | **oğul** | **oğul** | **oğul** | uyuşuyor |
 | [ok](temel/ok.md) | arrow | **ok** | **ok** | **ok** | uyuşuyor |

@@ -6,6 +6,7 @@ kokler:
 - kok: karı
   koken: türkçe
   ana_turkce: '*karï'
+  kayma: "asıl anlamı 'yaşlı'; 'yaşlı kadın' ve 'karı' anlamı Oğuzcada gelişmiştir (Clauson s. 644; Nişanyan)."
   kaynak: savelyev-turkic; clauson; dankoff-kelly; elegant-lexicon; northeuralex; tdk-portal; nisanyan
   not: Tanıklar sözlük maddesinde (sozluk/kok/karı.yaml).
   bicimler:
@@ -127,6 +128,7 @@ kokler:
 - kok: kelin
   koken: türkçe
   ana_turkce: '*kẹlin'
+  kayma: "asıl anlamı 'gelin' (Clauson s. 719; Wiktionary *kelin)."
   kaynak: elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/kelin.yaml).
   bicimler:

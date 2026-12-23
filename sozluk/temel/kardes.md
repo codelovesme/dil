@@ -12,11 +12,11 @@
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
 | 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **garındaş** | [karındaş](../kok/karındaş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ini** | [ini](../kok/ini.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karındaş** | [karındaş](../kok/karındaş.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kardaş** | [karındaş](../kok/karındaş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [karındaş](../kok/karındaş.md) (seviye 0), [tuğan](../kok/tuğan.md) (seviye 0), [ini](../kok/ini.md) (seviye 0), [bağır](../kok/bağır.md) (seviye 0), [uka](../kok/uka.md) (seviye 0), [tuñma](../kok/tuñma.md) (seviye 0), [ubay](../kok/ubay.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
@@ -31,6 +31,7 @@
 | [ubay](../kok/ubay.md) | türkçe | -0.40 (*ubay*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *ubay*) |  |
 
 - ⚠ Çuvaşça'daki *tuğan* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
+- ⚠ *ini* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı yalnız 'küçük erkek kardeş' (Clauson s. 170; Wilkens; Wiktionary *ini). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
 **Büyük topluluklarda *garındaş* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %0, Kazakça %23, Karakalpakça %23, Kırgızca %24, Başkurtça %36, Özbekçe %45, Türkmence %50, Türkiye Türkçesi %81, Tatarca %81, Gagavuzca %84, Azerbaycan Türkçesi %84, Kırım Tatarcası %84, Kumukça %84, Uygurca %91, Karaçay-Malkarca %97.
 
@@ -40,14 +41,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | garındaş | ini | kardaş |  |
-| &nbsp;&nbsp;**Oğur kolu** | *tăvan* (tuğan) | ini ↑ | *tăvan* (tuğan) |  |
+| **Türk dilleri** | garındaş | karındaş | kardaş |  |
+| &nbsp;&nbsp;**Oğur kolu** | *tăvan* (tuğan) | karındaş ↑ | *tăvan* (tuğan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | tăvan | *tăvan* (tuğan) | tăvan | tăvan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tăvan | tăvan | tăvan | tăvan |
-| &nbsp;&nbsp;**Ortak Türkçe** | garındaş | ini | kardaş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *ini* (ini) | ini | *ini* (ini) |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | garındaş | karındaş | kardaş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *ini* (ini) | *ini* (ini) | *ini* (ini) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ini | ini | ini | ini |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | garındaş | *karındaş* (karındaş) | kardeş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | garındaş | karındaş | kardeş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | kardaş | kardaş | kardeş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | kardaş | kardaş | kardeş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | kardeş | kardeş | kardeş | kardeş |
@@ -61,14 +62,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | kardaş ↑ | kardaş ↑ | kardaş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | garındaş ↑ | karındaş ↑ | kardeş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | garındaş ↑ | karındaş ↑ | kardeş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *dogan* (tuğan) | *ini* (ini) | *dogan* (tuğan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *dogan* (tuğan) | garındaş | *dogan* (tuğan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | dogan | *dogan* (tuğan) | dogan | dogan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dogan | dogan | dogan | dogan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | dogan ↑ | ini ↑ | dogan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | dogan ↑ | garındaş ↑ | dogan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *ini* (ini) | *ini* (ini) | *ini* (ini) | ini |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | karındaş | *karındaş* (karındaş) | karındaş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | kärzäş | *ene* (ini) | kardäş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | kardäş | *kardäş* (karındaş) | kardäş | kardäş |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | karındaş | karındaş | karındaş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | kärzäş | kardäş | kardäş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | kardäş | kardäş | kardäş | kardäş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kardäş | kardäş | kardäş | kardäş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | *tuğan* (tuğan) | *tuğan* (tuğan) | *tuğan* (tuğan) | tuğan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tuğan | tuğan | tuğan | tuğan |
@@ -94,23 +95,23 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kardaş | kardaş | kardaş | kardaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | bawır ↑ | karındas ↑ | bawır ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bawır ↑ | karındas ↑ | bawır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *ini* (ini) | *ini* (ini) | *tuugan* (tuğan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *ini* (ini) | karındaş | *tuugan* (tuğan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | *tuugan* (tuğan) | *tuugan* (tuğan) | tuugan | tuugan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tuugan | tuugan | tuugan | tuugan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *karındaş* (karındaş) | *karındaş* (karındaş) | *karındaş* (karındaş) | karındaş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *karındaş* (karındaş) | karındaş | *karındaş* (karındaş) | karındaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | karındaş | karındaş | karındaş | karındaş |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | karindoş | ini | kerindaş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | karindoş | *karindoş* (karındaş) | karindoş | uka |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | karindoş | kardaş | kerindaş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | karindoş | karindoş | karindoş | uka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | karindoş | karindoş | karindoş | uka |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | kerindaş | ini | kerindaş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | kerindaş | *kerindaş* (karındaş) | kerindaş | kerindaş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | kerindaş | kerindaş | kerindaş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | kerindaş | kerindaş | kerindaş | kerindaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kerindaş | kerindaş | kerindaş | kerindaş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | kerindaş ↑ | ini ↑ | kerindaş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *ini* (ini) | ini | *ini* (ini) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *ubay* (ubay) | ini | *ubay* (ubay) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ubay | *ubay* (ubay) | ubay | ubay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | kerindaş ↑ | kerindaş ↑ | kerindaş ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *ini* (ini) | *ubay* (ubay) | *ini* (ini) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *ubay* (ubay) | ubay | *ubay* (ubay) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ubay | ubay | ubay | ubay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ubay | ubay | ubay | ubay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ubay ↑ | ini ↑ | ubay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ubay ↑ | ubay ↑ | ubay ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *duñma* (tuñma) | *xarındas* (karındaş) | *duñma* (tuñma) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | duñma ↑ | xarındas ↑ | duñma ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | duñma | *duñma* (tuñma) | duñma |  |

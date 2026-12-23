@@ -38,6 +38,8 @@
 | [kuziğı](../kok/kuziğı.md) | belirsiz | seçilemez | | | |  |
 | [xarsı](../kok/xarsı.md) | belirsiz | seçilemez | | | |  |
 
+- ⚠ *küdegü* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'güveyi' (Clauson s. 703; Wiktionary *küdägü). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
+
 **Büyük topluluklarda *er* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Tuvaca %0, Tatarca %81, Başkurtça %81, Sibirya Tatarcası %83, Azerbaycan Türkçesi %88, Kaşkayca %88, Türkmence %88, Irak Türkmencesi %100, Horasan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Sahaca %100.
 
 ## Ağaç üzerinde seçimler

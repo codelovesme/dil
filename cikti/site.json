@@ -4,7 +4,7 @@
  "sayilar": {
   "kavram": 395,
   "kok": 1348,
-  "tanik": 13284,
+  "tanik": 13286,
   "kaynak": 207,
   "dil": 40
  },
@@ -13751,7 +13751,7 @@
    "ad": "kardeş",
    "alt": "sibling, brother",
    "yol": "sozluk/temel/kardes.md",
-   "ozet": "Ortak dil: garındaş · Ana Türkçe tahmini: ini · En çok kişinin anladığı: kardaş",
+   "ozet": "Ortak dil: garındaş · Ana Türkçe tahmini: karındaş · En çok kişinin anladığı: kardaş",
    "anahtar": [
     "bawır",
     "dogan",
@@ -13811,7 +13811,7 @@
    "ad": "karı",
    "alt": "wife",
    "yol": "sozluk/temel/kari.md",
-   "ozet": "Ortak dil: karı · Ana Türkçe tahmini: gelin · En çok kişinin anladığı: karı",
+   "ozet": "Ortak dil: karı · Ana Türkçe tahmini: eş · En çok kişinin anladığı: karı",
    "anahtar": [
     "abakay",
     "abakayı",
@@ -14623,7 +14623,7 @@
    "ad": "koş-",
    "alt": "run",
    "yol": "sozluk/temel/kos.md",
-   "ozet": "Ortak dil: jügür · Ana Türkçe tahmini: çap · En çok kişinin anladığı: koş",
+   "ozet": "Ortak dil: jügür · Ana Türkçe tahmini: yügür · En çok kişinin anladığı: koş",
    "anahtar": [
     "dügür",
     "hüür",
@@ -15191,7 +15191,7 @@
    "ad": "odun",
    "alt": "wood (firewood)",
    "yol": "sozluk/temel/odun.md",
-   "ozet": "Ortak dil: ağaç · Ana Türkçe tahmini: ığaç · En çok kişinin anladığı: ağaç",
+   "ozet": "Ortak dil: ağaç · Ana Türkçe tahmini: otuñ · En çok kişinin anladığı: ağaç",
    "anahtar": [
     "aaç",
     "ağac",
@@ -15203,6 +15203,7 @@
     "mas",
     "neş",
     "odun",
+    "otuñ",
     "yağaç",
     "yoğoç",
     "yıvăş",
@@ -29442,9 +29443,10 @@
    "ad": "odun",
    "alt": "\"odun\"",
    "yol": "sozluk/kok/odun.md",
-   "ozet": "1 tanık, en eski günümüz",
+   "ozet": "3 tanık, en eski 9. yy",
    "anahtar": [
-    "odun"
+    "odun",
+    "otuñ"
    ]
   },
   {
