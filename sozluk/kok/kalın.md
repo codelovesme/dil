@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 6/7 · tanık 33 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓18 ◑1 ◐14**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 6/7 · tanık 33 (kaynaklı %100) · kaynak 13 · yabancı kayıt 1 · denetim ✓20 ◑1 ◐12**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (3 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -36,9 +36,9 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | 8.–14. yy | Eski Türkçe |  | **kalın** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — U III 53; USp. 16 (Clauson, kalın); Wilkens 2021, madde kalın | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Kâşgar | **kalın** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT I 404 (Clauson, kalın); Dankoff & Kelly 1985, dizin, madde qalïn 203 | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **kalın** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 491 (Clauson, kalın); DTS 1969, madde QALÏN (QB) | ✓ doğrulandı |
-| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **kalın** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 27, 9 (Clauson, kalın) | ◐ tek kaynak |
+| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **kalın** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Houtsma 27, 9 (Clauson, kalın); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde kalın (TA) | ✓ doğrulandı |
 | 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **kalıñ** |  | Kutb, Hüsrev ü Şirin |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 129 (Clauson, kalın) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **kalın** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Senglâh 276r (Clauson, kalın) | ◐ tek kaynak |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **kalın** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [seyh-suleyman-durgut](../../kaynaklar/KAYNAKLAR.md#seyh-suleyman-durgut) — Senglâh 276r (Clauson, kalın); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde kalın | ✓ doğrulandı |
 | 16.–19. yy | Türkiye Türkçesi |  | **kalın** | قالن | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/kalïŋ; sayfanın kaynakları: estja, rasanen | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -47,6 +47,7 @@ Notlar:
 
 - 8. yy, Eski Türkçe: yuyka kalın bolsar 'ince şey kalınlaşırsa'.
 - 13. yy, Kuman-Kıpçakça: Karşıtı yupka 'ince'.
+- 16.–18. yy, Harezm Türkçesi ve Çağatayca: Şeyh Süleyman'ın sözlüğü (1882) Senglâh'tan ayrı bir eserdir ve daha geçtir; kelimeyi Çağataycada doğrular, Senglâh'taki yeri değil.
 - 16.–19. yy, Türkiye Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
 
 ## Yaşayan diller ve ağızlar
@@ -95,3 +96,5 @@ Notlar:
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
+- [Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#seyh-suleyman-durgut) — 1 tanık

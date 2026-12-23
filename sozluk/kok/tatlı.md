@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 1/89 · duraklar 5/7 · tanık 29 (kaynaklı %100) · kaynak 11 · yabancı kayıt 3 · denetim ✓13 ◑1 ◐15**
+**seviye 0 · diller 26/40 · ağızlar 1/89 · duraklar 5/7 · tanık 29 (kaynaklı %100) · kaynak 14 · yabancı kayıt 3 · denetim ✓15 ◑2 ◐12**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -35,17 +35,18 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 8.–14. yy | Eski Türkçe |  | **tatığlığ** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — PP 46, 71; Suv. 647 (Clauson, tatığlığ); Wilkens 2021, madde tatıglıg | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Kâşgar | **tatlığ** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT I 45, 495, 529 (Clauson, tatığlığ); Dankoff & Kelly 1985, dizin, madde tatlïγ 248 | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **tatlığ** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 289 (Clauson, tatığlığ) | ◐ tek kaynak |
-| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **tatlu** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 27, 9 (Clauson, tatığlığ) | ◐ tek kaynak |
+| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **tatlu** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Houtsma 27, 9 (Clauson, tatığlığ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde tatlı (TA) | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **tatlı** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde tatlı | ✓ doğrulandı |
-| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **tatlığ** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 173; Nehcü'l-Feradis 163 (Clauson, tatığlığ) | ◐ tek kaynak |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **tatlığ** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Kutb 173; Nehcü'l-Feradis 163 (Clauson, tatığlığ); Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 62 | ✓ doğrulandı |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **tatlığ** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 54, 7; 66, 3 (Clauson, tatığlığ) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **tatlığ** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Abuşka 167, Senglâh 152 (Clauson, tatığlığ) | ◐ tek kaynak |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **tatlığ** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [abuska-guzeldir](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — Abuşka 167, Senglâh 152 (Clauson, tatığlığ); Abuşka (Güzeldir 2002), madde Tatlığ | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 Notlar:
 
 - 13. yy, Karahanlıca: tatluğ, tatlu da.
+- 13. yy, Kuman-Kıpçakça: Kısmen doğrulandı: kelime ve anlam Toparlı'da de var, ama okunuş tatlı'dır.
 - 14. yy, Kuman-Kıpçakça: Latin harfli yazım tatli.
 - 16.–18. yy, Harezm Türkçesi ve Çağatayca: Senglâh: Rumca (Osmanlıca) tatlu.
 
@@ -92,4 +93,7 @@ Notlar:
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
+- [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık

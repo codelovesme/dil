@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 4/7 · tanık 11 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓6 ◐5**
+**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 4/7 · tanık 11 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓7 ◑1 ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -33,9 +33,9 @@ Tanığı olmayan diller: Çuvaşça, Balkan Gagavuz Türkçesi, Irak Türkmence
 |---|---|---|---|---|---|---|---|---|
 | 11. yy | Karahanlıca | Kâşgar | **sa** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT III 247 (Clauson, sa:-); Dankoff & Kelly 1985, dizin, madde sā- 554 | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **sa** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 569, 875, 3474 (Clauson, sa:-); DTS 1969, madde SA- (QB) | ✓ doğrulandı |
-| 14. yy | Kuman-Kıpçakça | Kahire | **sa** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk 60 (Clauson, sa:-) | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Kahire | **sa** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — İdrâk 60 (Clauson, sa:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde sa- (Kİ) | ◑ kısmen |
 | 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **say** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 151 (Clauson, sa:-) | ◐ tek kaynak |
-| 15. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **say** |  | et-Tuhfetü'z-Zekiyye |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tuhfe 25b 13 (Clauson, sa:-) | ◐ tek kaynak |
+| 15. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **say** |  | et-Tuhfetü'z-Zekiyye |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Tuhfe 25b 13 (Clauson, sa:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde say- (TZ) | ✓ doğrulandı |
 | 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **say** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Abuşka 283, Senglâh 236v (Clauson, sa:-) | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -43,7 +43,7 @@ Tanığı olmayan diller: Çuvaşça, Balkan Gagavuz Türkçesi, Irak Türkmence
 Notlar:
 
 - 11. yy, Karahanlıca: Eski taban sa:- 'saymak'; say- buradan.
-- 14. yy, Kuman-Kıpçakça: Türkmence diye; Kıpçakçası sana-.
+- 14. yy, Kuman-Kıpçakça: Türkmence diye; Kıpçakçası sana-. Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu'nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -82,6 +82,7 @@ Notlar:
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 5 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık

@@ -7,7 +7,7 @@ kavramlar:
 - dokuz
 etimoloji: Ana Türkçe *tokuz. Bütün kollarda (dokuz, toğız, tuğız, tos; Saha toğus); Çuvaşça
   tăxxăr.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; abuska-atalay
 
 taniklar:
   - dil: tur
@@ -50,7 +50,7 @@ taniklar:
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: tokuz, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 437; III 127 (Clauson, tokku:z); Dankoff & Kelly 1985, dizin, madde toquz 220', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yuzyil: 13, bicim: tokuz, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 309 (Clauson, tokku:z)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: dokuz, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 81, 8 (Clauson, tokku:z)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: tokuz, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 181r (Clauson, tokku:z)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16-18, bicim: tokuz, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-atalay, atif: 'Senglâh 181r (Clauson, tokku:z); Abuşka (Atalay 1970), madde tokuz', denetim: {durum: dogrulandi, bicim: [clauson, abuska-atalay], anlam: [clauson, abuska-atalay]}}
 
 yok: {}
 tarihi_yok: {}

@@ -6,7 +6,7 @@ ana_turkce: '*küy-'
 kavramlar:
 - yan
 etimoloji: küy- 'yanmak'; Eski Türkçe, Kuman ve Sibirya dillerinde (köy-, koy-).
-kaynak: savelyev-turkic; wilkens-eski-uygurca; dts
+kaynak: savelyev-turkic; wilkens-eski-uygurca; dts; abuska-guzeldir; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -40,9 +40,9 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: küy, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 188, 384, 1024 (Clauson, kün-); DTS 1969, madde KÖJ- (QB)', not: 'Kısmen doğrulandı: DTS aynı fiili KÖJ-, yani köy- okur; Arap harfli yazı ö/ü ayırmaz.', denetim: {durum: kismen, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: küy, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 188 (Clauson, kün-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: küyün, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 21, 16 (Clauson, kün-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: küy, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 106; Nehcü''l-Feradis (Clauson, kün-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: küyün, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk (Clauson, kün-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: küy, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 375-6, Senglâh 310v (Clauson, kün-)', not: Abuşka yan- ile açıklar., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: küy, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 106; Nehcü''l-Feradis (Clauson, kün-); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 130', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: küyün, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk (Clauson, kün-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde köyün- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: kelime ve anlam Toparlı''da de var, ama okunuş köyün-''dür; ayrıca aynı 1931 yayınını kullanır.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: küy, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Abuşka 375-6, Senglâh 310v (Clauson, kün-); Abuşka (Güzeldir 2002), madde Köydi', not: 'Abuşka yan- ile açıklar. Kısmen doğrulandı: kelime ve anlam Güzeldir''in Abuşka okumasında de var, ama okunuş köy-''dür; Arap harfli yazı ö/ü ayırmaz.', denetim: {durum: kismen, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
 
 yok:
   sty-baraba: yerine yan (yan)

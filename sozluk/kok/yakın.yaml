@@ -7,7 +7,7 @@ kavramlar:
 - yakin
 etimoloji: Ana Türkçe *yakïn (*yak- 'yaklaşmak' fiilinden). Oğuz, Kıpçak, Karluk, Kırgız ve
   Altay dillerinde (yaxın, jakın, çağın, tağın).
-kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; dts
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; dts; bulut-idrak; nehcul-feradis-eckmann; senglah-heyet; toparli-kipcak
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 15 kez', bicim: yaxın, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
@@ -34,11 +34,11 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: yakın, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 254, 500, 4546 (Clauson, yakın); DTS 1969, madde JAQÏN (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: yakın, metin: Atebetü'l-Hakayık, kaynak: clauson; dts, atif: 'At. 174 (Clauson, yakın); DTS 1969, madde JAQÏN (Юг)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: yaxın, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 49, 2 (Clauson, yakın)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: yakın, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 69; Nehcü''l-Feradis 105 (Clauson, yakın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: yakın, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 69; Nehcü''l-Feradis 105 (Clauson, yakın); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 105', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yakın, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 25, 12 (Clauson, yakın)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: yakın, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 95 (Clauson, yakın)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: yakın, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 28b 6 (Clauson, yakın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: yakın, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 334v (Clauson, yakın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: yakın, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 95 (Clauson, yakın); Bulut 2019, İdrâk yazmaları, madde yakın, V 31a/11', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: yakın, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 28b 6 (Clauson, yakın); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde yakın (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: yakın, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Senglâh 334v (Clauson, yakın); Senglâh (Heyet 2021), madde yakın (gramer bölümü)', denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
 
 yok:
   sty-baraba: yerine yavık (yağuk)

@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 0/89 · duraklar 6/7 · tanık 36 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓17 ◑3 ◐16**
+**seviye 0 · diller 29/40 · ağızlar 0/89 · duraklar 6/7 · tanık 36 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓20 ◑3 ◐13**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -34,9 +34,9 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | 8. yy | Eski Türkçe | Orhon | **altı** |  | Orhon yazıtları |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 130 (altı:); Wilkens 2021, madde altı | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Kâşgar | **altı** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 130 (altı:) | ◐ tek kaynak |
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **altı** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 130 (altı:) | ◐ tek kaynak |
-| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **altı** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 130 (altı:) | ◐ tek kaynak |
-| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **altı** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb; Nehcü'l-Feradis (Clauson, altı:) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **altı** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 130 (altı:) | ◐ tek kaynak |
+| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **altı** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Clauson s. 130 (altı:); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde altı (TA) | ✓ doğrulandı |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **altı** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Kutb; Nehcü'l-Feradis (Clauson, altı:); Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 3 | ✓ doğrulandı |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **altı** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [senglah-heyet](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — Clauson s. 130 (altı:); Senglâh (Heyet 2021), madde altı | ✓ doğrulandı |
 | 16.–19. yy | Türkiye Türkçesi |  | **altı** | آلتی | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/altï; sayfanın kaynakları: clauson | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -90,4 +90,7 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 6 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık

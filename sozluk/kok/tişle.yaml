@@ -6,7 +6,7 @@ kavramlar:
 - isir
 etimoloji: tiş 'diş' + -le-. Kıpçak, Karluk, Kırgız, Altay ve Türkmen-Azerbaycan dillerinde
   asıl 'ısırmak' fiili.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; senglah-heyet; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -48,9 +48,9 @@ taniklar:
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: tişle, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 294 (Clauson, tişle-); Dankoff & Kelly 1985, dizin, madde tišlä- 573', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: tişle, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 4601 (Clauson, tişle-); DTS 1969, madde TIŠLÄ- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: tişle, metin: 'Kutb, Hüsrev ü Şirin', kaynak: clauson, atif: 'Kutb 180 (Clauson, tişle-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: tişle, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 42, 9 (Clauson, tişle-)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: tişle, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 39 (Clauson, tişle-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: tişle, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 194v (Clauson, tişle-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: tişle, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 42, 9 (Clauson, tişle-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde tişle- (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: tişle, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 39 (Clauson, tişle-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde tişle- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: tişle, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Senglâh 194v (Clauson, tişle-); Senglâh (Heyet 2021), madde tişlemek (gramer bölümü)', denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
 
 yok:
   dlg: yerine ıtır (ısır)

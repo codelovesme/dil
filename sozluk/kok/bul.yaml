@@ -9,7 +9,7 @@ etimoloji: >-
   Ana Türkçe *bul- 'bulmak'. Clauson'a göre eski dönemde (Göktürkçeden Çağataycaya) yaygın;
   bugün Türkiye, Gagauz, Halaç dillerinde ve Sahada asıl 'bulmak' fiili, öbür dillerde
   yerini tap- almış.
-kaynak: savelyev-turkic; dankoff-kelly; dts
+kaynak: savelyev-turkic; dankoff-kelly; dts; nehcul-feradis-eckmann
 
 taniklar:
   - {atif: 'aksenova1992, stachowski1993', bicim: bul, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
@@ -25,7 +25,7 @@ taniklar:
   - {dil: xqa, yuzyil: 13, bicim: bul, metin: Atebetü'l-Hakayık, kaynak: clauson; dts, atif: 'At. 8 (Clauson, bul-); DTS 1969, madde BUL- (Юг)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: bul, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 110 (Clauson, bul-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: bul, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 32, 1 (Clauson, bul-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: bul, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 37; Nehcü''l-Feradis 20 (Clauson, bul-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: bul, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 37; Nehcü''l-Feradis 20 (Clauson, bul-); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 20', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: bul, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 36 (Clauson, bul-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: Türkmence diye; Kıpçakçası tap-., denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
   - {dil: chg, yuzyil: 16-18, bicim: bul, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 138 (Clauson, bul-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 

@@ -7,12 +7,12 @@ kavramlar:
 - kardes
 etimoloji: Ana Türkçe *ini 'küçük erkek kardeş'. Yalnız küçük erkek kardeşi anlattığı için genel
   'kardeş' karşılığı olarak ikincil sayıldı.
-kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; yeni-tarama-sozlugu; dankoff-kelly
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; yeni-tarama-sozlugu; dankoff-kelly; abuska-guzeldir
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: ini, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 170 (Kül Tigin, Doğu); Wilkens 2021, madde ini', yazi: 𐰃𐰤𐰃, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: ini, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 170 (Kaş. I 93); Dankoff & Kelly 1985, dizin, madde ini 59', yazi: اِنٖی, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
-  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: ini, kaynak: clauson, atif: Clauson s. 170 (San. 118r), yazi: اینی, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: ini, kaynak: clauson; abuska-guzeldir, atif: 'Clauson s. 170 (San. 118r); Abuşka (Güzeldir 2002), madde İni', yazi: اینی, denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
   - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: ini, kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu, atif: 'Wiktionary Reconstruction:Proto-Turkic/ini; sayfanın kaynakları: clauson, estja, rasanen, tenishev; Yeni Tarama Sözlüğü (1983), madde ini', yazi: اینی, not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}}
   - {dil: klj, bicim: ini, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/ini; sayfanın kaynakları: clauson, estja, rasanen, tenishev', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: slr, bicim: ini, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/ini; sayfanın kaynakları: clauson, estja, rasanen, tenishev', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}

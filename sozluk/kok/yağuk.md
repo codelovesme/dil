@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 21 (kaynaklı %100) · kaynak 11 · yabancı kayıt 3 · denetim ✓11 ◐10**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 21 (kaynaklı %100) · kaynak 14 · yabancı kayıt 3 · denetim ✓14 ◐7**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (3 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (3 tanık)
@@ -36,11 +36,11 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 11. yy | Karahanlıca | Kâşgar | **yağuk** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT III 29 (Clauson, yağu:k); Dankoff & Kelly 1985, dizin, madde yaγuq 456 | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **yağuk** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 653 (Clauson, yağu:k); DTS 1969, madde JAΓUQ (QB) | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **yavuk** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 132-6 (Clauson, yağu:k) | ◐ tek kaynak |
-| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **yawuk** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 25, 12 (Clauson, yağu:k) | ◐ tek kaynak |
+| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **yawuk** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Houtsma 25, 12 (Clauson, yağu:k); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde yavuk (TA) | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **yavuk** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde yavuh | ✓ doğrulandı |
-| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **yavuk** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 75; Nehcü'l-Feradis 39 (Clauson, yağu:k) | ◐ tek kaynak |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **yavuk** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Kutb 75; Nehcü'l-Feradis 39 (Clauson, yağu:k); Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 39 | ✓ doğrulandı |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **yawuk** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 49, 2 (Clauson, yağu:k) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **yawuk** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Abuşka 402, Senglâh 340r (Clauson, yağu:k) | ◐ tek kaynak |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **yawuk** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [abuska-guzeldir](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — Abuşka 402, Senglâh 340r (Clauson, yağu:k); Abuşka (Güzeldir 2002), madde Yavuk | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -95,4 +95,7 @@ Notlar:
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
+- [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık

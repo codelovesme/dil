@@ -7,7 +7,7 @@ kavramlar:
 - derin
 etimoloji: Ana Türkçe *teriŋ. Eski Uygurcadan beri; bütün kollarda (tereñ, teren, derin, diriñ);
   Çuvaşça tarăn.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; seyh-suleyman-durgut; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -66,8 +66,8 @@ taniklar:
   - {dil: xqa, yuzyil: 13, bicim: teriñ, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 300 (Clauson, teriŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: deriñ, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Rifat 153 (Clauson, teriŋ)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 13, bicim: deren, metin: 'Ali, Kıssa-i Yusuf', kaynak: clauson, atif: '''Ali 37 (Clauson, teriŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: terin, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 7, 1 (Clauson, teriŋ)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: teriñ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 193v (Clauson, teriŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: terin, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 7, 1 (Clauson, teriŋ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde terin (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: teriñ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; seyh-suleyman-durgut, atif: 'Senglâh 193v (Clauson, teriŋ); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde tereng', not: 'Kısmen doğrulandı: kelime ve anlam Şeyh Süleyman''da de var, ama okunuş tereng''dir.', denetim: {durum: kismen, bicim: [clauson, seyh-suleyman-durgut], anlam: [clauson, seyh-suleyman-durgut]}}
 
 yok:
   tuk: yerine çuñ (çuñkur)

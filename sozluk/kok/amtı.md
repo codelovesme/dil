@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 5/7 · tanık 32 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓18 ◑3 ◐11**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 5/7 · tanık 32 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓18 ◑4 ◐10**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -35,13 +35,14 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 11. yy | Karahanlıca |  | **amdı** | امدی | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 157 (Kaş. I 125); Dankoff & Kelly 1985, dizin, madde ämdi 75 | ✓ doğrulandı |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **şimdi** | شمدی | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/äm-; sayfanın kaynakları: yok | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **emdi** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 157 (CCI, CCG) | ◐ tek kaynak |
-| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **emdi** | ایمدی | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 157 (San. 114v) | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **emdi** | ایمدی | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [senglah-heyet](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — Clauson s. 157 (San. 114v); Senglâh (Heyet 2021), madde imdi | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 Notlar:
 
 - 13.–15. yy, Eski Anadolu Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
+- 15.–18. yy, Harezm Türkçesi ve Çağatayca: Kısmen doğrulandı: kelime ve anlam Heyet'in Senglâh okumasında de var, ama okunuş imdi'dir; Arap harfli yazı e/i ayırmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -85,5 +86,6 @@ Notlar:
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık

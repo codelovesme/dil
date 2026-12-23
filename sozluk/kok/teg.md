@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 4/7 · tanık 6 (kaynaklı %100) · kaynak 4 · yabancı kayıt 1 · denetim ✓2 ◑1 ◐3**
+**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 4/7 · tanık 6 (kaynaklı %100) · kaynak 5 · yabancı kayıt 1 · denetim ✓2 ◑2 ◐2**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -34,9 +34,13 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 | 8.–14. yy | Eski Türkçe |  | **teg** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 475 (Kül Tigin, Güney 1, Kuzey 1); Wilkens 2021, madde täg | ✓ doğrulandı |
 | 11. yy | Karahanlıca |  | **teg** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 475 (Kaş. III 155; KB 48); Dankoff & Kelly 1985, dizin, madde täg 513 | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **dek** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 475 (CCG) | ◐ tek kaynak |
-| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **teg** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 475 (San. 198r) | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **teg** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [senglah-heyet](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — Clauson s. 475 (San. 198r); Senglâh (Heyet 2021), madde dik (gramer bölümü) | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
+
+Notlar:
+
+- 15.–18. yy, Harezm Türkçesi ve Çağatayca: Kısmen doğrulandı: kelime ve anlam Heyet'in Senglâh okumasında de var, ama okunuş dik'tir; Abuşka tek diye verir.
 
 ## Yaşayan diller ve ağızlar
 
@@ -51,3 +55,4 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık

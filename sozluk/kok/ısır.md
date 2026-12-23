@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 4/7 · tanık 12 (kaynaklı %100) · kaynak 11 · yabancı kayıt 2 · denetim ✓4 ◑1 ◐7**
+**seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 4/7 · tanık 12 (kaynaklı %100) · kaynak 13 · yabancı kayıt 2 · denetim ✓4 ◑3 ◐5**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -32,9 +32,9 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 11. yy | Karahanlıca | Kâşgar | **ısır** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT I 178 (Clauson, ısır-); Dankoff & Kelly 1985, dizin, madde ïsïr- 98 | ✓ doğrulandı |
-| 14. yy | Kuman-Kıpçakça | Kahire | **ısır** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk 15 (Clauson, ısır-) | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Kahire | **ısır** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — İdrâk 15 (Clauson, ısır-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde ısır- (Kİ) | ◑ kısmen |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **ısır** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 29, 3 (Clauson, ısır-) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **ısur** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Abuşka 59, Senglâh 102v (Clauson, ısır-) | ◐ tek kaynak |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **ısur** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [senglah-heyet](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — Abuşka 59, Senglâh 102v (Clauson, ısır-); Senglâh (Heyet 2021), madde ısırmak | ◑ kısmen |
 | 16.–19. yy | Türkiye Türkçesi |  | **ısır** | ایصرمق | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ïsïr-; sayfanın kaynakları: yok | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -42,8 +42,8 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 Notlar:
 
 - 11. yy, Karahanlıca: ısırğan it 'ısıran köpek' örneği de var.
-- 14. yy, Kuman-Kıpçakça: Türkmence diye; Kıpçakçası tişle-.
-- 16.–18. yy, Harezm Türkçesi ve Çağatayca: Çağataycada daha çok 'yemek' anlamında.
+- 14. yy, Kuman-Kıpçakça: Türkmence diye; Kıpçakçası tişle-. Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu'nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.
+- 16.–18. yy, Harezm Türkçesi ve Çağatayca: Çağataycada daha çok 'yemek' anlamında. Kısmen doğrulandı: kelime ve anlam Heyet'in Senglâh okumasında de var, ama okunuş ısır-'dır.
 - 16.–19. yy, Türkiye Türkçesi: Wiktionary'de mastar biçimiyle ısırmak. Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
 
 ## Yaşayan diller ve ağızlar
@@ -92,3 +92,5 @@ Notlar:
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık

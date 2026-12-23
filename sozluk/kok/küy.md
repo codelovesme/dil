@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 18 (kaynaklı %100) · kaynak 7 · yabancı kayıt 3 · denetim ✓1 ◑2 ◐15**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 18 (kaynaklı %100) · kaynak 10 · yabancı kayıt 3 · denetim ✓2 ◑4 ◐12**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (3 tanık)
@@ -37,10 +37,10 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **küy** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 188, 384, 1024 (Clauson, kün-); DTS 1969, madde KÖJ- (QB) | ◑ kısmen |
 | 13. yy | Karahanlıca |  | **küy** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 188 (Clauson, kün-) | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **küy** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — noauthor1880 | ◐ tek kaynak |
-| 14. yy | Kuman-Kıpçakça | Kahire | **küyün** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk (Clauson, kün-) | ◐ tek kaynak |
-| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **küy** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 106; Nehcü'l-Feradis (Clauson, kün-) | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Kahire | **küyün** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — İdrâk (Clauson, kün-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde köyün- (Kİ) | ◑ kısmen |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **küy** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Kutb 106; Nehcü'l-Feradis (Clauson, kün-); Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 130 | ✓ doğrulandı |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **küyün** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 21, 16 (Clauson, kün-) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **küy** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Abuşka 375-6, Senglâh 310v (Clauson, kün-) | ◐ tek kaynak |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **küy** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [abuska-guzeldir](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — Abuşka 375-6, Senglâh 310v (Clauson, kün-); Abuşka (Güzeldir 2002), madde Köydi | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -50,7 +50,8 @@ Notlar:
 - 8.–14. yy, Eski Türkçe: Wilkens'te biçim var, Türkçe açıklamada bu kavram geçmiyor.
 - 11. yy, Karahanlıca: Argu ağzında kün- (y > n).
 - 11. yy, Karahanlıca: Kısmen doğrulandı: DTS aynı fiili KÖJ-, yani köy- okur; Arap harfli yazı ö/ü ayırmaz.
-- 16.–18. yy, Harezm Türkçesi ve Çağatayca: Abuşka yan- ile açıklar.
+- 14. yy, Kuman-Kıpçakça: Kısmen doğrulandı: kelime ve anlam Toparlı'da de var, ama okunuş köyün-'dür; ayrıca aynı 1931 yayınını kullanır.
+- 16.–18. yy, Harezm Türkçesi ve Çağatayca: Abuşka yan- ile açıklar. Kısmen doğrulandı: kelime ve anlam Güzeldir'in Abuşka okumasında de var, ama okunuş köy-'dür; Arap harfli yazı ö/ü ayırmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -94,4 +95,7 @@ Notlar:
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
+- [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık

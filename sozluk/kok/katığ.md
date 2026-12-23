@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 39 (kaynaklı %100) · kaynak 13 · yabancı kayıt 4 · denetim ✓21 ◐18**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 39 (kaynaklı %100) · kaynak 17 · yabancı kayıt 4 · denetim ✓24 ◑1 ◐14**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (4 tanık)
@@ -37,12 +37,12 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **katığ** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 542, 689, 1139 (Clauson, katığ); DTS 1969, madde QATÏΓ (QB) | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **katığ** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — At. 169, 228 (Clauson, katığ); DTS 1969, madde QATÏΓ (Юг) | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **katığ** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 203-4 (Clauson, katığ) | ◐ tek kaynak |
-| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **katı** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 28, 1 (Clauson, katığ) | ◐ tek kaynak |
+| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **katı** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Houtsma 28, 1 (Clauson, katığ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde katı (TA) | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **katı** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde katı | ✓ doğrulandı |
-| 14. yy | Kuman-Kıpçakça | Kahire | **kattı** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk (Clauson, katığ) | ◐ tek kaynak |
-| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **katığ** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 135; Nehcü'l-Feradis 30 (Clauson, katığ) | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Kahire | **kattı** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [bulut-idrak](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — İdrâk (Clauson, katığ); Bulut 2019, İdrâk yazmaları, madde katı, V 23b/7 | ◑ kısmen |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **katığ** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Kutb 135; Nehcü'l-Feradis 30 (Clauson, katığ); Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 30 | ✓ doğrulandı |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **katı** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 30, 9; 52, 3 (Clauson, katığ) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **katığ** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Abuşka 315, Senglâh 267 (Clauson, katığ) | ◐ tek kaynak |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **katığ** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [abuska-guzeldir](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — Abuşka 315, Senglâh 267 (Clauson, katığ); Abuşka (Güzeldir 2002), madde Katığ | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -50,6 +50,7 @@ Notlar:
 
 - 13. yy, Karahanlıca: katı da.
 - 13. yy, Kuman-Kıpçakça: Karşıtı yumşak.
+- 14. yy, Kuman-Kıpçakça: Kısmen doğrulandı: kelime ve anlam Bulut'un yazma okumasında de var, ama okunuş tek t iledir (katı); Toparlı kattı biçimini de verir.
 
 ## Yaşayan diller ve ağızlar
 
@@ -98,5 +99,9 @@ Notlar:
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
+- [Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — 1 tanık
+- [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık

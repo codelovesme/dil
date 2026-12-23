@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 0/89 · duraklar 5/7 · tanık 36 (kaynaklı %100) · kaynak 9 · yabancı kayıt 0 · denetim ✓21 ◑3 ◐12**
+**seviye 0 · diller 30/40 · ağızlar 0/89 · duraklar 5/7 · tanık 36 (kaynaklı %100) · kaynak 10 · yabancı kayıt 0 · denetim ✓22 ◑3 ◐11**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -35,7 +35,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 11. yy | Karahanlıca |  | **üçün** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 28 (Kaş. I 76); Dankoff & Kelly 1985, dizin, madde üčün 50 | ✓ doğrulandı |
 | 13.–14. yy | Volga Bulgarcası |  | **weçin** | وجن | Volga Bulgar mezar taşları |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/üčün; sayfanın kaynakları: yok | ◑ kısmen |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **içün** | اِیچُونْ | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/üčün; sayfanın kaynakları: yok | ◑ kısmen |
-| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **üçün** | اوچون | Çağatay metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/üčün; sayfanın kaynakları: yok | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **üçün** | اوچون | Çağatay metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [abuska-guzeldir](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — Wiktionary Reconstruction:Proto-Turkic/üčün; sayfanın kaynakları: yok; Abuşka (Güzeldir 2002), madde Uçun | ✓ doğrulandı |
 | 16.–19. yy | Türkiye Türkçesi |  | **içün** | ایچون | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/üčün; sayfanın kaynakları: yok | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -91,4 +91,5 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık

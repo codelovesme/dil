@@ -10,7 +10,7 @@ etimoloji: Ana Türkçe *bu; eğik durumlar en eski metinlerden beri m-'li gövd
   burada gibi b-'li eğik biçimleri genelleştirmiştir; Özbekçe ve Uygurca munda ~ bunda ikiliğini
   korur. Kazakça, Karakalpakça ve Başkurtçada -l eklenmiş biçim (bul, bıl), Güney Sibirya'da
   başta p- (pu, po), Sayan'da o (bo).
-kaynak: savelyev-turkic; clauson; acar-2025; dinar-2015; efendioglu-2018; eryigit-2023; gulensoy-1979; kemik-jable-2025; okan-2024; ozden-2018; sulcevsi-2013; tor-2014; yilmaz-cal-2024; wilkens-eski-uygurca; dankoff-kelly
+kaynak: savelyev-turkic; clauson; acar-2025; dinar-2015; efendioglu-2018; eryigit-2023; gulensoy-1979; kemik-jable-2025; okan-2024; ozden-2018; sulcevsi-2013; tor-2014; yilmaz-cal-2024; wilkens-eski-uygurca; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -60,17 +60,19 @@ taniklar:
     yuzyil: 13
     bicim: bu
     metin: Harezm Türkçesi metinleri; Oğuz Kağan destanı
-    kaynak: clauson
-    not: Eğik durumlarda b- ve m- yan yana (bunlar ~ munlar, bunda ~ munda).
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; nehcul-feradis-eckmann
+    not: 'Eğik durumlarda b- ve m- yan yana (bunlar ~ munlar, bunda ~ munda).'
+    atif: 'Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 2'
+    denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}
   - dil: chg
     yer: Harezm ve Altın Orda
     yuzyil: 14
     bicim: bu
     metin: 'Kutb: Hüsrev ü Şirin; Nehcü''l-Feradis'
-    kaynak: clauson; najip-xiv
+    kaynak: clauson; najip-xiv; nehcul-feradis-eckmann
     not: Eğik durumlar m-'li.
-    denetim: {durum: tek-kaynak, bicim: [clauson, najip-xiv], anlam: [clauson, najip-xiv]}
+    atif: 'Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 2'
+    denetim: {durum: dogrulandi, bicim: [clauson, najip-xiv, nehcul-feradis-eckmann], anlam: [clauson, najip-xiv, nehcul-feradis-eckmann]}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
@@ -87,21 +89,22 @@ taniklar:
     yuzyil: 13
     bicim: bu
     metin: Leiden yazması Arapça-Türkçe sözlük (1245)
-    kaynak: houtsma-leiden; clauson
-    atif: Houtsma 50, 14
+    kaynak: houtsma-leiden; clauson; toparli-kipcak
+    atif: 'Houtsma 50, 14; Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde bu (TA)'
     kaydeden: Memlük sarayında Arapça yazan bir sözlükçü
     not: Çokluk munlar.
-    denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}
+    denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}
   - dil: qwm
     yer: Kahire
     yuzyil: 14
     bicim: bu
     metin: Kitâbü'l-İdrâk; Bulgatü'l-Müştâk
-    kaynak: kitab-idrak; clauson
+    kaynak: kitab-idrak; clauson; bulut-idrak
     kaydeden: Ebû Hayyân ve öteki Memlük sözlükçüleri (Arapça)
     yabanci: true
-    not: bular, bunda; Bulgat'ta munlar ve bunun yan yana.
-    denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}
+    not: 'bular, bunda; Bulgat''ta munlar ve bunun yan yana.'
+    atif: 'Bulut 2019, İdrâk yazmaları, madde bu, V 8a/3'
+    denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}
   - dil: chg
     yuzyil: 15-18
     bicim: bu

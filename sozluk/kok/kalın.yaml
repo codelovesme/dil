@@ -7,7 +7,7 @@ kavramlar:
 - kalin
 etimoloji: Ana Türkçe *kalïŋ. Göktürkçeden beri; bütün kollarda (kalıñ, xalın, kılın); Çuvaşça
   xulăn.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts; seyh-suleyman-durgut; toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -55,8 +55,8 @@ taniklar:
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: kalın, anlam: 'kalın, yoğun; kalabalık (ordu)', metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 404 (Clauson, kalın); Dankoff & Kelly 1985, dizin, madde qalïn 203', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: kalın, anlam: kalabalık, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 491 (Clauson, kalın); DTS 1969, madde QALÏN (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: kalıñ, anlam: yoğun, metin: 'Kutb, Hüsrev ü Şirin', kaynak: clauson, atif: 'Kutb 129 (Clauson, kalın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: kalın, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 27, 9 (Clauson, kalın)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: Karşıtı yupka 'ince'., denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: kalın, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 276r (Clauson, kalın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: kalın, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 27, 9 (Clauson, kalın); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde kalın (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: Karşıtı yupka 'ince'., denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: kalın, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; seyh-suleyman-durgut, atif: 'Senglâh 276r (Clauson, kalın); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde kalın', not: 'Şeyh Süleyman''ın sözlüğü (1882) Senglâh''tan ayrı bir eserdir ve daha geçtir; kelimeyi Çağataycada doğrular, Senglâh''taki yeri değil.', denetim: {durum: dogrulandi, bicim: [clauson, seyh-suleyman-durgut], anlam: [clauson, seyh-suleyman-durgut]}}
 
 yok:
   sty-baraba: yerine yuwan (yoğun)

@@ -6,7 +6,7 @@ ana_turkce: '*altï'
 kavramlar:
 - alti
 etimoloji: Ana Türkçe *altï. Bütün kollarda (altı, alta, aldı); Çuvaşça ulttă.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; nehcul-feradis-eckmann; senglah-heyet; toparli-kipcak
 
 taniklar:
   - dil: tur
@@ -50,9 +50,9 @@ taniklar:
   - {dil: otk, yer: Orhon, yuzyil: 8, bicim: altı, metin: Orhon yazıtları, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 130 (altı:); Wilkens 2021, madde altı', not: Göktürk yazıtlarında sık., denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: altı, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'Clauson s. 130 (altı:)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: altı, metin: Kutadgu Bilig, kaynak: clauson, atif: 'Clauson s. 130 (altı:)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: altı, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb; Nehcü''l-Feradis (Clauson, altı:)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: altı, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Clauson s. 130 (altı:)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: Kıpçak 13-15. yüzyıl kaynakları., denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: altı, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Clauson s. 130 (altı:)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: altı, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb; Nehcü''l-Feradis (Clauson, altı:); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 3', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: altı, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Clauson s. 130 (altı:); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde altı (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: Kıpçak 13-15. yüzyıl kaynakları., denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: altı, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Clauson s. 130 (altı:); Senglâh (Heyet 2021), madde altı', denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
 
 yok: {}
 tarihi_yok: {}

@@ -7,7 +7,7 @@ kavramlar:
 - doku
 etimoloji: tok- 'vurmak' + -ı-; 'dokumak' (tezgâhta atkıyı vurarak). Eski Uygurca tokı-; Oğuz,
   Karluk ve Kazak-Karakalpak dillerinde (toku-, toxu-, doku-).
-kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly
+kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly; nehcul-feradis-seker; seyh-suleyman-durgut; toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -32,11 +32,11 @@ taniklar:
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: tokı, anlam: vurmak; dövmek (kılıç); dokumak (bez), metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 268 (Clauson, tokı:-); Dankoff & Kelly 1985, dizin, madde toqï- 562', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: Kâşgarlı 'dövmek' anlamını Oğuzca diye verir., denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yuzyil: 13, bicim: tokı, anlam: 'vurmak, çakmak', metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 307 (Clauson, tokı:-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: doku, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 25, 3; 31, 13 (Clauson, tokı:-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: toku, metin: Nehcü'l-Feradis, kaynak: clauson, atif: 'Nehcü''l-Feradis 82 (Clauson, tokı:-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: dokı, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 35, 19 (Clauson, tokı:-)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: tokı, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 65 (Clauson, tokı:-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: toku, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 36b 13 (Clauson, tokı:-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: toku, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 180r (Clauson, tokı:-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: toku, metin: Nehcü'l-Feradis, kaynak: clauson; nehcul-feradis-seker, atif: 'Nehcü''l-Feradis 82 (Clauson, tokı:-); Nehcü''l-Ferâdîs, Kazan nüshası dizini (Şeker 2018), madde toku-', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-seker], anlam: [clauson, nehcul-feradis-seker]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: dokı, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 35, 19 (Clauson, tokı:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde dokı- (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: tokı, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 65 (Clauson, tokı:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde tokı- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: toku, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 36b 13 (Clauson, tokı:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde toku- (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: toku, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; seyh-suleyman-durgut, atif: 'Senglâh 180r (Clauson, tokı:-); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde tokumak', not: 'Şeyh Süleyman''ın sözlüğü (1882) Senglâh''tan ayrı bir eserdir ve daha geçtir; kelimeyi Çağataycada doğrular, Senglâh''taki yeri değil.', denetim: {durum: dogrulandi, bicim: [clauson, seyh-suleyman-durgut], anlam: [clauson, seyh-suleyman-durgut]}}
 
 yok:
   sty-baraba: yerine sok (sok)

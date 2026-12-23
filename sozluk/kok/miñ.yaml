@@ -7,7 +7,7 @@ kavramlar:
 - bin
 etimoloji: Ana Türkçe *bïŋ. Bütün kollarda; çoğunda baştaki b- > m- (miñ, meñ, mıñ, muñ);
   Türkiye ve Gagauz bin; Çuvaşça pin.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; dts
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; dts; nehcul-feradis-eckmann
 
 taniklar:
   - dil: tur
@@ -48,7 +48,7 @@ taniklar:
   - {dil: xqa, yuzyil: 13, bicim: miñ, metin: Atebetü'l-Hakayık, kaynak: clauson, atif: 'At. 8, 36 (Clauson, biŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: xqa, yuzyil: 13, bicim: miñ, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 224 (Clauson, biŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: biñ, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 8, 2 (Clauson, biŋ)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, not: 'İbn Mühennâ: Türkistan''da miñ, ''bizim ülkede'' biñ.', denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: miñ, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 111; Nehcü''l-Feradis 70 (Clauson, biŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: miñ, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 111; Nehcü''l-Feradis 70 (Clauson, biŋ); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 70', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
   - {dil: chg, yuzyil: 16-18, bicim: miñ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 384, Senglâh 321v (Clauson, biŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok: {}

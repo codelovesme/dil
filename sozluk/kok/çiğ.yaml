@@ -6,7 +6,7 @@ kavramlar:
 - cig
 etimoloji: çiğ/çığ 'çiğ, ham; nem'. Clauson'a göre orta dönemden önce görülmez ve ses yapısı
   karışıktır; daha eski kelime çı:. Bugün bütün kollarda (çiy, şiki, çig; Saha siikey).
-kaynak: savelyev-turkic; gronbech-kuman
+kaynak: savelyev-turkic; gronbech-kuman; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -44,7 +44,7 @@ taniklar:
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: çiig, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 56, 7 (Clauson, çiğ)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, not: Karşıtı pişmiş., denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: çık, anlam: 'çiy, nem', metin: 'Kutb, Hüsrev ü Şirin', kaynak: clauson, atif: 'Kutb 45 (Clauson, çiğ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: çiig, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 15, 19 (Clauson, çiğ)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: çiig et 'çiğ et'., denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: çik, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk (Clauson, çiğ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: çık 'nem' ile ayrılır., denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: çik, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk (Clauson, çiğ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde çik (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'çık ''nem'' ile ayrılır. Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
 
 yok:
   sty-baraba: yerine yäş (yäş-taze)

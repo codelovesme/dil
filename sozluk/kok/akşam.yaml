@@ -6,10 +6,10 @@ kavramlar:
 - aksam
 etimoloji: Soğdca χšām 'akşam, akşam yemeği' sözünden (Nişanyan). Kâşgarlı'dan (1073) beri tanıklıdır.
   Oğuz, Karluk ve Kafkas-Kırım Kıpçak dillerinde keçe'nin yerini almıştır. Alıntı olduğu için seçilmez.
-kaynak: clauson; northeuralex; tdk-portal; nisanyan
+kaynak: clauson; northeuralex; tdk-portal; nisanyan; senglah-heyet
 
 taniklar:
-  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: akşam, kaynak: clauson, atif: Clauson s. 96 (San. 45v), anlam: akşam, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: akşam, kaynak: clauson; senglah-heyet, atif: 'Clauson s. 96 (San. 45v); Senglâh (Heyet 2021), madde akşam', anlam: akşam, denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
   - {dil: tur, bicim: akşam, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''evening'': akşam; TDK Güncel Türkçe Sözlük, madde akşam; Nişanyan Sözlük, madde akşam; apertium-tur.tur.lexc: anlamı "evening"; tatoeba tur_sentences: 2573 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
   - {dil: aze, bicim: axşam, kaynak: northeuralex; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''evening'': axşam; tatoeba aze_sentences: 15 kez; UD_Azerbaijani-TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tatoeba, universal-dependencies], anlam: [northeuralex]}}
   - {dil: gag, bicim: avşam, kaynak: apertium; tatoeba, atif: 'apertium-gag.gag.lexc: sözlükte var; tatoeba gag_sentences: 2 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}

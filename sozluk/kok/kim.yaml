@@ -9,7 +9,7 @@ etimoloji: Ana Türkçe *kem, soru gövdesi *ka-'dan türemiştir (krş. kaç, k
   Türkçede ünlü daralmış (kim), Kıpçak-Bulgar, Altay ve Yenisey dillerinde e korunmuş (kem);
   Çuvaşça kam, Volga Bulgarcası kem. Eski Türkçeden beri "kim ki, ki" anlamında ilgi zamiri
   ve bağlaç olarak da kullanılır (ki'nin kaynağı); kimse, kimerse, kimesne türevleri.
-kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; dinar-2015; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; tor-2014; dankoff-kelly
+kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; dinar-2015; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; tor-2014; dankoff-kelly; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -60,9 +60,10 @@ taniklar:
     yuzyil: 13-14
     bicim: kim
     metin: Harezm Türkçesi metinleri; Nehcü'l-Feradis
-    kaynak: clauson
-    not: kimerse, kimse, kimesne.
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; nehcul-feradis-eckmann
+    not: 'kimerse, kimse, kimesne.'
+    atif: 'Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 10'
+    denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}
   - dil: ortak
     yuzyil: 14
     bicim: kīm
@@ -86,10 +87,11 @@ taniklar:
     yuzyil: 13-14
     bicim: kim
     metin: Memlük Kıpçakçası sözlükleri
-    kaynak: clauson
+    kaynak: clauson; toparli-kipcak
     kaydeden: Memlük sözlükçüleri (Arapça)
     yabanci: true
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    atif: 'Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde kim (TA)'
+    denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}
   - dil: chg
     yuzyil: 15-18
     bicim: kim

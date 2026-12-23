@@ -6,7 +6,7 @@ ana_turkce: '*yïmšak'
 kavramlar:
 - yumusak
 etimoloji: Ana Türkçe *yïmšak. Bütün kollarda (yumşak, jumsak, çımçak, nımzax).
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -51,7 +51,7 @@ taniklar:
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: çımçak, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: чымчак, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 1 kez; UD_Uyghur-UDT: baş biçim', bicim: yumşak, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: yumşok, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yumşak, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 28, 1 (Clauson, katığ)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: katı'nın karşıtı olarak., denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yumşak, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 28, 1 (Clauson, katığ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde yumşak (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: katı'nın karşıtı olarak., denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
 
 yok:
   sah: yerine sımnağas (sımnağas)

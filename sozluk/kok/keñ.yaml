@@ -7,7 +7,7 @@ kavramlar:
 - genis
 etimoloji: Ana Türkçe *käŋ 'geniş'. Eski Uygurcadan beri; Kıpçak, Karluk, Kırgız dillerinde
   keñ/kiñ; Oğuz'da keñ + -iş > geniş (ağızlarda gen).
-kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly; dts
+kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly; dts; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -44,10 +44,10 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: keñ, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 3649 (Clauson, keg); DTS 1969, madde KEŊ (QB)', not: bu keñ dünya., denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: keñ, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 172 (Clauson, keg)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: geñ, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 55, 3 (Clauson, keg)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: keñ, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 96; Nehcü''l-Feradis 24 (Clauson, keg)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: keñ, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 96; Nehcü''l-Feradis 24 (Clauson, keg); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 24', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: keñ, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 27, 15 (Clauson, keg)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: ken, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 85 (Clauson, keg)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: keñ, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 38a 13 (Clauson, keg)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: ken, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 85 (Clauson, keg); Bulut 2019, İdrâk yazmaları, madde ken, V 27a/21', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: keñ, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 38a 13 (Clauson, keg); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde keñ (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: keñ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 361, Senglâh 316v (Clauson, keg)', not: Senglâh keñiş biçimini de verir., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:

@@ -1307,6 +1307,156 @@ kaynaklar:
       ortamda izinli değil.
     yuzyil: 14
 
+  - kimlik: senglah-heyet
+    ad: >-
+      Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)
+    url: https://archive.org/details/mirza-mehdi-han-esterabadi-senglah-mebaniyul-lugat-ve-kitabul-elif-1v.-119r.
+    tur: tarihi
+    diller: [chg]
+    kullanim: [tarihi, bicim]
+    ne: >-
+      Senglâh'ın giriş grameri ile ünlüyle başlayan maddelerinin (yazma 1v-119r) çeviriyazısı ve
+      Türkçe çevirisi.
+    nasil: >-
+      Yalnız ünlüyle başlayan kelimeler için bak; ünsüzle başlayanlardan ancak gramer bölümünde
+      örnek verilenler vardır. Kapalı e'yi i ile yazar (im-, is-, imes).
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Clauson yazmayı kendi 1960
+      tıpkıbasımından okudu; bu, yazmanın ayrı bir okumasıdır, bağımsız sayılır.
+    yuzyil: 18
+
+  - kimlik: abuska-guzeldir
+    ad: >-
+      Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)
+    url: https://archive.org/details/AbukaLgati
+    tur: tarihi
+    diller: [chg]
+    kullanim: [tarihi, bicim]
+    ne: >-
+      Nevâyî'nin eserleri için yazılmış Çağatayca-Osmanlıca Abuşka sözlüğünün birkaç yazmadan
+      karşılaştırmalı metni ve dizini.
+    nasil: >-
+      Madde başları büyük harflidir ve Arap harfli yazımı verilir; anlam 'X dimekdür'
+      kalıbındadır. ñ/ng OCR'da bozulur.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Clauson Abuşka'yı Velyaminov-
+      Zernov yayınından kullanır; bu, yazmalardan yapılmış ayrı bir yayındır.
+    yuzyil: 16
+
+  - kimlik: abuska-atalay
+    ad: >-
+      Atalay 1970 — Abuşka Lügati veya Çağatay Sözlüğü
+    url: https://archive.org/details/AbukaLgatVeyaaataySzl
+    tur: tarihi
+    diller: [chg]
+    kullanim: [tarihi, bicim]
+    ne: >-
+      Abuşka'nın Besim Atalay yayını; beyitlerin Türkiye Türkçesine çevirisi de vardır.
+    nasil: >-
+      Güzeldir'de OCR yüzünden bulunamayan maddeler için kullan. Güzeldir ile aynı eserdir, ikisi
+      iki kaynak sayılmaz.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Atalay Petersburg basmasını başka
+      nüshalarla karşılaştırır.
+    yuzyil: 16
+
+  - kimlik: seyh-suleyman-durgut
+    ad: >-
+      Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)
+    url: https://archive.org/details/seyh-suleyman-efendi-i-buhari-lugat-i-cagatay-ve-turki-i-osmani-cild-i-evvel-adl
+    tur: tarihi
+    diller: [chg]
+    kullanim: [tarihi, bicim]
+    ne: >-
+      1882'de basılan Çağatayca-Osmanlıca sözlüğün çeviriyazısı.
+    nasil: >-
+      Geç bir sözlüktür; Özbekçe ve Osmanlıca kelimeler de içerir. Kelimenin Çağataycada
+      bulunduğunu doğrular, belli bir eserdeki yerini değil.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). OCR'da madde başı ile anlamı sık
+      sık birbirinden ayrı düşer.
+    yuzyil: 19
+
+  - kimlik: nehcul-feradis-eckmann
+    ad: >-
+      Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)
+    url: https://archive.org/details/Nehcl-Ferds
+    tur: tarihi
+    diller: [chg]
+    kullanim: [tarihi, bicim]
+    ne: >-
+      Harezm Türkçesinin büyük düzyazı metni; Yeni Cami yazmasının sayfa ve satır numaralı
+      çeviriyazısı.
+    nasil: >-
+      Metinde [sayfa] ve (satır) numaraları vardır. q, ğ, ng yazılır.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Tanıklardaki kelimeler sayfa
+      sayfa metinde arandı. Clauson aynı yazmanın tıpkıbasımını kendisi okudu; Eckmann'ınki ayrı
+      bir okumadır.
+    yuzyil: 14
+
+  - kimlik: nehcul-feradis-seker
+    ad: >-
+      Şeker 2018 — Nehcü'l-Ferâdîs, Kazan nüshası (inceleme, metin, dizin; doktora tezi)
+    url: https://archive.org/details/nehcul-feradis-kazan-devlet-universitesi-kutuphanesi-nushasi
+    tur: tarihi
+    diller: [chg]
+    kullanim: [tarihi, bicim]
+    ne: >-
+      Nehcü'l-Ferâdîs'in Kazan yazmasının metni ve anlamlı dizini.
+    nasil: >-
+      Dizin varak/satır verir; OCR'da kapalı e çoğu zaman & ya da ö çıkar.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Yeni Cami yazmasından ayrı bir
+      nüshadır.
+    yuzyil: 14
+
+  - kimlik: hacieminoglu-harezm
+    ad: >-
+      Hacıeminoğlu — Harezm Türkçesi ve Grameri
+    url: https://archive.org/details/harezm-turkcesi-ve-grameri
+    tur: tarihi
+    diller: [chg]
+    kullanim: [tarihi, dilbilgisi]
+    ne: >-
+      Harezm Türkçesinin grameri; örneklerin çoğu Kutb'un Hüsrev ü Şirin'inden (HŞ) beyit
+      numarasıyla verilir.
+    nasil: >-
+      HŞ ile işaretli örnekleri ara; bir sözlük değildir, her kelime bulunmaz.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). OCR zayıftır, numaraları sayfa
+      görüntüsünden denetle. Yazar adı dosyada okunmuyor, önsözdeki 'Kutb'un Hüsrev ü Şirin'i'
+      yayınından çıkarıldı.
+    yuzyil: 14
+
   - kimlik: akvius-cagatayca
     ad: Akvius — çevrim içi Çağatayca sözlük
     url: https://akvius-website.pages.dev/categories/languages/chaghatay/posts/chagatai-dictionary.html
@@ -2597,6 +2747,27 @@ kaynaklar:
       2026-11-12: archive.org kaydı açıldı (HTTP 200/206).
     yuzyil: 14
 
+  - kimlik: bulut-idrak
+    ad: >-
+      Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)
+    url: https://archive.org/details/kitabul-idrak-li-lisanil-etrakte-isimler-divanu-lugatit-turk-ve-kipcak-sozlukleriyle-karsilastirma
+    tur: tarihi
+    diller: [qwm]
+    kullanim: [tarihi, bicim]
+    ne: >-
+      İdrâk'in üç yazmasındaki (V Veliyüddin, D ve K) isim, sıfat, sayı ve zamirler; varak ve
+      satır, çeviriyazı, anlam ve DLT ile öteki Kıpçak sözlüklerindeki karşılıklar.
+    nasil: >-
+      Madde başının altındaki 'V nüshası' satırındaki varak ve satırı yaz. Fiiller yoktur.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Clauson ve Toparlı İdrâk'i
+      Caferoğlu'nun 1931 yayınından okur; Bulut yazmalara döndüğü için bağımsız sayılır.
+    yuzyil: 14
+
   - kimlik: tuhfe-zekiyye
     ad: >-
       et-Tuhfetü'z-Zekiyye fi'l-Lügati't-Türkiyye (14. yy; Atalay 1945, TDK)
@@ -2660,6 +2831,9 @@ kaynaklar:
     durum: denendi
     dogrulama: >-
       2026-11-12: altaica.ru PDF'i açıldı (HTTP 200/206).
+      2026-12-23: 338 sayfa OCR ile (tesseract) okundu; eser kısaltmaları kitabın başında (TA Leiden,
+      TZ Tuhfe, KK Kavânîn, Kİ İdrâk). Leiden ve Kavânîn'i yazarlar kendileri yeniden yayımladı.
+      Clauson da Toparlı da İdrâk'i Caferoğlu 1931'den okuduğu için Kİ'de ikisi bağımsız sayılmaz.
     yuzyil: 13-15
     not: >-
       Basılı TDK yayını; altaica kopyasının telif durumu belirsiz, atıfta TDK baskısını

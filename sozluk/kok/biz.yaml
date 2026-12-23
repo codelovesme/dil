@@ -12,7 +12,7 @@ etimoloji: >-
   dillerinde (pis, pız), -z > -s Sayan ve Altay'da (bis), Sahaca ve Dolgancada genişlemiş
   bir biçim (bihigi). Eski Türkçede hem özne hem de cümle sonunda bağ (koşaç) olarak
   kullanılır; bugünkü 1. çoğul kişi ekleri (-ız, -mız) buradan gelir.
-kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; efendioglu-2018; elegant-lexicon; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; okan-2024; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; dankoff-kelly
+kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; efendioglu-2018; elegant-lexicon; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; okan-2024; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -57,10 +57,10 @@ taniklar:
     yuzyil: 13
     bicim: biz
     metin: Leiden yazması Arapça-Türkçe sözlük (1245)
-    kaynak: houtsma-leiden; clauson
-    atif: Houtsma 50, 9
+    kaynak: houtsma-leiden; clauson; toparli-kipcak
+    atif: 'Houtsma 50, 9; Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde biz (TA)'
     kaydeden: Memlük sarayında Arapça yazan bir sözlükçü
-    denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}
+    denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}
   - dil: ortak
     yuzyil: 14
     bicim: bīz
@@ -74,9 +74,10 @@ taniklar:
     yer: Harezm ve Altın Orda
     yuzyil: 14
     bicim: biz
-    metin: Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis
-    kaynak: clauson; najip-xiv
-    denetim: {durum: tek-kaynak, bicim: [clauson, najip-xiv], anlam: [clauson, najip-xiv]}
+    metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis'
+    kaynak: clauson; najip-xiv; nehcul-feradis-eckmann
+    atif: 'Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 20'
+    denetim: {durum: dogrulandi, bicim: [clauson, najip-xiv, nehcul-feradis-eckmann], anlam: [clauson, najip-xiv, nehcul-feradis-eckmann]}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
@@ -90,19 +91,21 @@ taniklar:
     yer: Kahire
     yuzyil: 14
     bicim: biz
-    metin: Kitâbü'l-İdrâk, Bulgatü'l-Müştâk, et-Tuhfetü'z-Zekiyye
-    kaynak: kitab-idrak; clauson
+    metin: 'Kitâbü''l-İdrâk, Bulgatü''l-Müştâk, et-Tuhfetü''z-Zekiyye'
+    kaynak: kitab-idrak; clauson; bulut-idrak
     kaydeden: Ebû Hayyân ve öteki Memlük sözlükçüleri (Arapça)
     yabanci: true
     not: Ebû Hayyân m-'li bir söyleyişi (miz) de kaydeder.
-    denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}
+    atif: 'Bulut 2019, İdrâk yazmaları, madde biz, V 9a/2'
+    denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}
   - dil: qwm
     yer: Memlük Mısır'ı
     yuzyil: 15
     bicim: biz
     metin: el-Kavânînü'l-Külliye
-    kaynak: clauson
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; toparli-kipcak
+    atif: 'Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde biz (KK)'
+    denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}
   - dil: eski-anadolu
     atif: "Wiktionary Reconstruction:Proto-Turkic/bīz; sayfanın kaynakları: yok"
     yer: Anadolu

@@ -5,7 +5,7 @@
   "kavram": 302,
   "kok": 861,
   "tanik": 9242,
-  "kaynak": 199,
+  "kaynak": 207,
   "dil": 40
  },
  "sayfalar": [
@@ -26241,6 +26241,62 @@
   },
   {
    "t": "kaynak",
+   "ad": "Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)",
+   "alt": "senglah-heyet",
+   "yol": "kaynaklar/KAYNAKLAR.md#senglah-heyet",
+   "ozet": "Senglâh'ın giriş grameri ile ünlüyle başlayan maddelerinin (yazma 1v-119r) çeviriyazısı ve Türkçe çevirisi.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)",
+   "alt": "abuska-guzeldir",
+   "yol": "kaynaklar/KAYNAKLAR.md#abuska-guzeldir",
+   "ozet": "Nevâyî'nin eserleri için yazılmış Çağatayca-Osmanlıca Abuşka sözlüğünün birkaç yazmadan karşılaştırmalı metni ve dizini.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Atalay 1970 — Abuşka Lügati veya Çağatay Sözlüğü",
+   "alt": "abuska-atalay",
+   "yol": "kaynaklar/KAYNAKLAR.md#abuska-atalay",
+   "ozet": "Abuşka'nın Besim Atalay yayını; beyitlerin Türkiye Türkçesine çevirisi de vardır.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)",
+   "alt": "seyh-suleyman-durgut",
+   "yol": "kaynaklar/KAYNAKLAR.md#seyh-suleyman-durgut",
+   "ozet": "1882'de basılan Çağatayca-Osmanlıca sözlüğün çeviriyazısı.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)",
+   "alt": "nehcul-feradis-eckmann",
+   "yol": "kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann",
+   "ozet": "Harezm Türkçesinin büyük düzyazı metni; Yeni Cami yazmasının sayfa ve satır numaralı çeviriyazısı.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Şeker 2018 — Nehcü'l-Ferâdîs, Kazan nüshası (inceleme, metin, dizin; doktora tezi)",
+   "alt": "nehcul-feradis-seker",
+   "yol": "kaynaklar/KAYNAKLAR.md#nehcul-feradis-seker",
+   "ozet": "Nehcü'l-Ferâdîs'in Kazan yazmasının metni ve anlamlı dizini.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Hacıeminoğlu — Harezm Türkçesi ve Grameri",
+   "alt": "hacieminoglu-harezm",
+   "yol": "kaynaklar/KAYNAKLAR.md#hacieminoglu-harezm",
+   "ozet": "Harezm Türkçesinin grameri; örneklerin çoğu Kutb'un Hüsrev ü Şirin'inden (HŞ) beyit numarasıyla verilir.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
    "ad": "Akvius — çevrim içi Çağatayca sözlük",
    "alt": "akvius-cagatayca",
    "yol": "kaynaklar/KAYNAKLAR.md#akvius-cagatayca",
@@ -26853,6 +26909,14 @@
    "alt": "kitab-idrak",
    "yol": "kaynaklar/KAYNAKLAR.md#kitab-idrak",
    "ozet": "Kahire'de Arapça yazılmış Kıpçakça sözlük ve dilbilgisi; yer yer Türkmence (Oğuzca) farkları not eder.",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)",
+   "alt": "bulut-idrak",
+   "yol": "kaynaklar/KAYNAKLAR.md#bulut-idrak",
+   "ozet": "İdrâk'in üç yazmasındaki (V Veliyüddin, D ve K) isim, sıfat, sayı ve zamirler; varak ve satır, çeviriyazı, anlam ve DLT ile öteki Kıpçak sözlüklerindeki karşılı",
    "anahtar": []
   },
   {

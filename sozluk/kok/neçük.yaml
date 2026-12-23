@@ -8,7 +8,7 @@ kavramlar:
 etimoloji: ne soru zamirinin -çük ekli türevi. Eski Türkçeden beri "nasıl" ve "niçin" anlamında;
   Kâşgarlı'da Yabaku ağzında "niçin". Kıpçak-Bulgar (niçek, nisek), Kuman (neçik), Kumuk,
   Karay, Salar ve Uygurca biçimler bu kökten.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -40,17 +40,18 @@ taniklar:
     yuzyil: 13-14
     bicim: neçük
     metin: Harezm metinleri; Kutb; Nehcü'l-Feradis
-    kaynak: clauson; najip-xiv
-    denetim: {durum: tek-kaynak, bicim: [clauson, najip-xiv], anlam: [clauson, najip-xiv]}
+    kaynak: clauson; najip-xiv; nehcul-feradis-eckmann
+    atif: 'Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 275'
+    denetim: {durum: dogrulandi, bicim: [clauson, najip-xiv, nehcul-feradis-eckmann], anlam: [clauson, najip-xiv, nehcul-feradis-eckmann]}
   - dil: qwm
     yer: Memlük Mısır'ı
     yuzyil: 13
     bicim: neçük
     metin: Leiden yazması Arapça-Türkçe sözlük (1245)
-    kaynak: houtsma-leiden; clauson
-    atif: Houtsma 55, 16
+    kaynak: houtsma-leiden; clauson; toparli-kipcak
+    atif: 'Houtsma 55, 16; Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde neçük (TA)'
     kaydeden: Memlük sarayında Arapça yazan bir sözlükçü
-    denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}
+    denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14

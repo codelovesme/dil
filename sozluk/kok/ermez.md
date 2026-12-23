@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 14/40 · ağızlar 0/89 · duraklar 3/7 · tanık 17 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓9 ◑1 ◐7**
+**seviye 0 · diller 14/40 · ağızlar 0/89 · duraklar 3/7 · tanık 17 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓9 ◑2 ◐6**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -33,13 +33,14 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 |---|---|---|---|---|---|---|---|---|
 | 9.–14. yy | Eski Türkçe |  | **ermez** |  | Eski Uygurca metinler |  | [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Wilkens 2021, madde ärmäz | ◐ tek kaynak |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **imez** | imez | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ärmärᶻ; sayfanın kaynakları: yok | ◑ kısmen |
-| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **emes** | ایماس | Çağatay metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ärmärᶻ; sayfanın kaynakları: yok | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **emes** | ایماس | Çağatay metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [senglah-heyet](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — Wiktionary Reconstruction:Proto-Turkic/ärmärᶻ; sayfanın kaynakları: yok; Senglâh (Heyet 2021), madde imes | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 Notlar:
 
 - 13.–15. yy, Eski Anadolu Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
+- 15.–18. yy, Harezm Türkçesi ve Çağatayca: Kısmen doğrulandı: kelime ve anlam Heyet'in Senglâh okumasında de var, ama okunuş imes'tir; Arap harfli yazı e/i ayırmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -68,3 +69,4 @@ Notlar:
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 3 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 3 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık

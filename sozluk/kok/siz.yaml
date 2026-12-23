@@ -10,7 +10,7 @@ etimoloji: >-
   dillerinde çokluk eki -lAr eklenmiş türev yaygındır (siler, sler, sirer); Sahaca ve
   Dolgancada genişlemiş biçim (ehigi). Saygı tekili olarak kullanımı 11. yüzyılda
   Kâşgarlı'da kayıtlıdır.
-kaynak: wiktionary-ana-turkce; clauson; dinar-2015; elegant-lexicon; eryigit-2023; gulensoy-1979; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024; dankoff-kelly
+kaynak: wiktionary-ana-turkce; clauson; dinar-2015; elegant-lexicon; eryigit-2023; gulensoy-1979; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -62,10 +62,10 @@ taniklar:
     yuzyil: 13
     bicim: siz
     metin: Leiden yazması Arapça-Türkçe sözlük (1245)
-    kaynak: houtsma-leiden; clauson
-    atif: Houtsma 50, 8
+    kaynak: houtsma-leiden; clauson; toparli-kipcak
+    atif: 'Houtsma 50, 8; Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde siz (TA)'
     kaydeden: Memlük sarayında Arapça yazan bir sözlükçü
-    denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}
+    denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}
   - dil: ortak
     yuzyil: 14
     bicim: sīz
@@ -79,9 +79,10 @@ taniklar:
     yer: Harezm ve Altın Orda
     yuzyil: 14
     bicim: siz
-    metin: Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis
-    kaynak: clauson; najip-xiv
-    denetim: {durum: tek-kaynak, bicim: [clauson, najip-xiv], anlam: [clauson, najip-xiv]}
+    metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis'
+    kaynak: clauson; najip-xiv; nehcul-feradis-eckmann
+    atif: 'Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 10'
+    denetim: {durum: dogrulandi, bicim: [clauson, najip-xiv, nehcul-feradis-eckmann], anlam: [clauson, najip-xiv, nehcul-feradis-eckmann]}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
@@ -96,17 +97,19 @@ taniklar:
     yuzyil: 14
     bicim: siz
     metin: Kitâbü'l-İdrâk; Bulgatü'l-Müştâk
-    kaynak: kitab-idrak; clauson
+    kaynak: kitab-idrak; clauson; bulut-idrak
     kaydeden: Ebû Hayyân ve öteki Memlük sözlükçüleri (Arapça)
     yabanci: true
-    denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}
+    atif: 'Bulut 2019, İdrâk yazmaları, madde siz, V 16a/18-20'
+    denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}
   - dil: qwm
     yer: Memlük Mısır'ı
     yuzyil: 15
     bicim: siz
     metin: el-Kavânînü'l-Külliye; et-Tuhfetü'z-Zekiyye
-    kaynak: clauson
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; toparli-kipcak
+    atif: 'Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde siz (TZ)'
+    denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}
   - dil: eski-anadolu
     yer: Anadolu
     yuzyil: 13-15

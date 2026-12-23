@@ -7,7 +7,7 @@ kavramlar:
 - uzak
 etimoloji: Ana Türkçe *ïrak 'uzak'. Göktürkçeden beri; Kıpçak-Bulgar, Kırgız, Sibirya dillerinde
   ve Sahada (ırak, ıraak, ıraax); Türkiye Türkçesinde eskicil ırak.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann
 
 taniklar:
   - dil: qwm
@@ -49,11 +49,11 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: yırak, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 11, 527, 781 (Clauson, ırak); DTS 1969, madde JÏRAQ (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: yırak, metin: Atebetü'l-Hakayık, kaynak: clauson, atif: 'At. 153 (Clauson, ırak)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: ıraak, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 83, 9 (Clauson, ırak)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: yırak, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 91, 206; Nehcü''l-Feradis 100, 115 (Clauson, ırak)', not: ırak da., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: yırak, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 91, 206; Nehcü''l-Feradis 100, 115 (Clauson, ırak); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 100', not: ırak da., denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yırak, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 25, 12 (Clauson, ırak)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: yırak, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 93 (Clauson, ırak)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: yırak, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 93 (Clauson, ırak); Bulut 2019, İdrâk yazmaları, madde yırak, V 30a/17', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: yırak, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 8a 6 (Clauson, ırak)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: yırak, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 349 (Clauson, ırak)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16-18, bicim: yırak, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Senglâh 349 (Clauson, ırak); Abuşka (Güzeldir 2002), madde Yırak', denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
 
 yok:
   atv: yerine uzak (uzak)
