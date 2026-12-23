@@ -1,0 +1,80 @@
+kavram: altın
+ingilizce: gold
+anlam: Sarı, değerli maden.
+dogrulandi: false
+kokler:
+- kok: altun
+  koken: türkçe
+  ana_turkce: '*altūn'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/altun.yaml).
+  tarihi:
+    otk: altun
+    xqa: altun
+    qwm: altun
+    chg: altun
+  bicimler:
+    alt: altın
+    atv: altın
+    bak: altın
+    chv: ıltăn
+    cjs: altın
+    clw: altun
+    crh: altın
+    duha: altan
+    fuyu: altın
+    gag: altın
+    ili: altın
+    jct: altın
+    kaa: altın
+    kaz: altın
+    kdr: altın
+    kerkuk: altun
+    kim: altan
+    kir: altın
+    kjh: altın
+    krc: altın
+    kum: altın
+    nog: altın
+    slr: altun
+    soyot: altın
+    sty: altın
+    sty-baraba: altın
+    tat: altın
+    tuk: altın
+    tur: altın
+    tyv: aldın
+    uig: altun
+    uum: altın
+    uzb: oltin
+    ybe: altım
+    aze:
+      bicim: altun
+      tercih: 0.5
+- kok: kızıl
+  koken: türkçe
+  ana_turkce: '*kïŕïl'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kızıl.yaml).
+  bicimler:
+    aze: kızıl
+- kok: kömüş
+  koken: belirsiz
+  ana_turkce: '*kümüĺ'
+  kaynak: northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kömüş.yaml).
+  bicimler:
+    sah: kömüs
+- kok: tilla
+  koken: alıntı:fa
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tilla.yaml).
+  bicimler:
+    uzb:
+      bicim: tilla
+      tercih: 0.5
+    qxq: tela
+    klj: tälä
+yok: []
+tarihi_yok: []

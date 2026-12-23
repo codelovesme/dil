@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: mosta
+anlam: köprü
+koken: alıntı:ru
+kavramlar:
+- kopru
+etimoloji: Rusça мост 'köprü' sözünden (Wiktionary, Sahaca муоста maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: muosta, yazi: муоста, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "bridge": муоста; apertium-sah.sah.lexc: anlamı "мост"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: dlg, bicim: muosta, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bridge": muosta', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: mos, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bridge": mos', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

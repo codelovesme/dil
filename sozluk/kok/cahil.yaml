@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cahil
+anlam: genç
+koken: alıntı:ar
+kavramlar:
+- genc
+etimoloji: Arapça cāhil 'bilgisiz' sözünden, 'toy, genç' anlamıyla (biçim aynı; anlam kayması bizim
+  yorumumuz). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kerkuk, bicim: cahıl, yazi: ćāhıl, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "young": ćāhıl', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: cahil, yazi: ǰa̮hil, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "young": ǰa̮hil', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: cahal, yazi: ǰahal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "young": ǰahal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

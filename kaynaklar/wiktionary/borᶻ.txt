@@ -1,0 +1,65 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Adjective===
+{{head|trk-pro|adjective}}
+
+# [[grey]]
+
+====Synonyms====
+* {{l|trk-pro|*sūr|t=grey }}
+
+====Derived terms====
+* {{l|trk-pro|*borčïn||grey duck}}
+
+====Descendants====
+* {{desc|trk-cmn-pro|*boz}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-ogz-pro|*boz}}
+*** {{desc|trk-oat|tr=boz}}
+**** {{desc|az|boz}}
+**** {{desc|ota|بوز|tr=boz}}
+***** {{desc|gag|booz}}
+***** {{desc|tr|boz}}
+***** {{desc|axm|պօզ|bor=1}}
+****** {{desc|hy|բոզ}}
+***** {{desc|kmr|boz|bor=1}}
+*** {{desc|tk|boz}}
+**** {{desc|ka|ბოზი|bor=1}}
+* Kipchak:
+** {{desc|qwm|بوز|tr=boz}}
+*** North Kipchak:
+**** {{desc|ba|буҙ}}
+*** West Kipchak:
+**** {{desc|crh|boz}}
+**** {{desc|krc|боз}}
+**** {{desc|kum|боз}}
+*** South Kipchak:
+**** {{desc|kk|боз}}
+**** {{desc|kaa|boz}}
+**** {{desc|nog|боз}}
+*** East Kipchak:
+**** {{desc|ky|боз}}
+**** {{desc|alt|бос}}
+* Karluk:
+** {{desc|xqa|بُوزْ|tr=bo:z}}
+*** {{desc|zkh}}
+**** {{desc|chg|بوز|tr=boz}}
+***** {{desc|uz|boʻz}}
+* Siberian:
+** {{desc|otk|𐰉𐰆𐰔|tr=boz}}
+** South Siberian
+*** {{desc|atv|пус}}
+** North Siberian:
+*** {{desc|sah|бороҥ}}
+{{bottom}}
+
+====See also====
+{{table:colors/trk-pro}}
+
+{{C|trk-pro|Colors}}

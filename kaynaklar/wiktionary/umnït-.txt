@@ -1,0 +1,84 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Causative form of {{m|trk-pro|*umnï-|t=}}. Perhaps related to {{cog|trk-pro|*ubut<t:shame>}}.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[forget]]
+
+====Conjugation====
+{{trk-cmn-conj-c|umnït|ï|u|t}}
+
+====Alternative reconstructions====
+* {{l|trk-pro|*umŋït-}}
+
+=====Reconstruction notes=====
+Reflexes of '''*umnït-''' are only seen in the Nogai-Kipchak languages and '''*umun-''' in only Oghur and Yakut-Dolgan languages while the rest of the attestations reflect '''*unït-'''. 
+
+====Derived terms====
+{{col|trk-pro
+|*umnïttur-<t:to make someone forget>
+|*umnïtčaŋ<t:forgetful>
+}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ман}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* Arghu:
+** {{desc|klj}}
+* {{desc|trk-ogz-pro|*unït-|*unut-}}
+** {{desc|trk-oat}}
+*** {{desc|az|unutmaq}}
+*** {{desc|ota|اونوتمق|tr=unutmak}}
+**** {{desc|gag|unutmaa}}
+**** {{desc|tr|unutmak}}
+** {{desc|slr|unıtqusı}}
+** {{desc|tk|unutmak}}
+* Karluk:
+** {{desc|xqa|اُنِتْماقْ|tr=unıtmaq}}<ref>{{R:xqa:DLT|page=215}}</ref>
+*** {{desc|zkh|اونوتماق|t=unutmak}}
+**** {{desc|chg|}}
+***** {{desc|ug|ئۇنتۇش}}
+***** {{desc|uz|unutmoq}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|онотоу}}
+*** {{desc|tt|оныту|онытырга}}
+** West Kipchak:
+*** {{desc|crh|unutmaq}}
+*** {{desc|krc|tr=unut-}}
+*** {{desc|kdr|tr=unut-}}
+*** {{desc|kum|tr=unut-}}
+** South Kipchak:
+*** {{desc|kk|ұмыту}}
+*** {{desc|kaa|tr=umıt-}}
+*** {{desc|nog|tr=umıt-}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|унутуу}}
+*** {{desc|alt|ундыыр}}
+* Siberian:
+** {{desc|otk|tr=unıt-}}
+*** {{desc|oui|tr=unut-}}
+**** {{desc|ybe|tr=unut-}}
+** North Siberian:
+*** {{desc|dlg|умун|tr= umun}}
+*** {{desc|sah|умун}}
+** South Siberian
+*** Sayan:
+**** {{desc|tyv|уттур}}
+*** Yenisei:
+**** {{desc|cjs|ундударға|tr= unuturğa}}
+**** {{desc|kjh|ундирға}}
+*** {{desc|atv|унтуйарга}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=179}}
+* {{R:trk:VEWT|page=514}}
+* {{R:trk:ESTJa|vol=I|page=597-598}}

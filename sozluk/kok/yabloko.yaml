@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yabloko
+anlam: elma
+koken: alıntı:ru
+kavramlar:
+- elma
+etimoloji: Rusça яблоко 'elma' sözünden; biçim ve anlam Rusça sözle aynıdır. Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: yabloko, yazi: яблоко, kaynak: northeuralex; universal-dependencies, atif: 'NorthEuraLex ''apple'': яблоко; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, universal-dependencies], anlam: [northeuralex]}}
+  - {dil: dlg, bicim: yabloko, yazi: jabloko, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": jabloko', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: yabloko, yazi: яблоко, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": яблоко', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: yablaka, yazi: яблака, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": яблака', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: yabloga, yazi: яблога, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": яблога', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: yablok, yazi: яблок, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": яблок', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: yablaka, yazi: jablaka, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": jablaka', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,58 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[write]]
+#: {{syn|trk-pro|*biti-}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ҫыр}}
+** {{desc|urj-mdv-pro|*śorma|bor=1}}
+*** {{desc|mdf|сёрма}}
+*** {{desc|myv|сёрма}}
+** {{desc|hu|ír|bor=1}}
+* {{desc|trk-cmn-pro|*yaz-}}
+{{top2}}
+* Arghu:
+** {{desc|klj|yazmaq}}
+* Oghuz:
+** {{desc|trk-oat|یَازْمَقْ|tr=yazmaq}}
+*** {{desc|az|yazmaq}}
+*** {{desc|gag|yazmaa}}
+*** {{desctree|ota|یازمق}}
+** {{desc|tk|ýazmak}}
+* Karluk:
+** {{desc|xqa|یازماق}}
+*** {{desc|chg|یازماق}}
+**** {{desc|uz|yozmoq}}
+**** {{desc|ug|يازماق}}
+* Kipchak:
+**North Kipchak
+*** {{desc|tt|язу}}
+*** {{desc|ba|яҙыу}}
+** West Kipchak:
+*** {{desc|krc|джазыу}}
+*** {{desc|crh|yazmaq}}
+*** {{desc|kum|язмакъ}}
+**** {{desc|ce|яздан|bor=1}}
+*** {{desc|uum|йазмайа}}
+** South Kipchak:
+*** {{desc|kk|жазу}}
+*** {{desc|kaa|жазыў}}
+*** {{desc|nog|язув}}
+** East Kipchak:
+*** {{desc|ky|жазуу}}
+*** {{desc|alt|јазар|t=to hit chain, to heal}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=984}}
+* {{R:trk:WOT|page=459-464}}
+* {{R:trk:VEWT|page=193}}
+* {{R:trk:ESTJa|vol=4|page=70-71}}

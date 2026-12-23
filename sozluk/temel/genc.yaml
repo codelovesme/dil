@@ -1,0 +1,119 @@
+kavram: genç
+ingilizce: young
+anlam: Yaşı küçük olan.
+dogrulandi: false
+kokler:
+- kok: yaş
+  koken: türkçe
+  ana_turkce: '*yāĺ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yaş.yaml).
+  tarihi:
+    otk: yaş
+    xqa: yaş
+    qwm: yaş
+    chg: yaş
+  bicimler:
+    atv: yaş
+    bak: yäş
+    chv:
+      bicim: yaş
+      tercih: 0.5
+    cjs: çaş
+    clw: çaş
+    crh: yaş
+    ili: yaş
+    kaa: jas
+    kaz: jas
+    kdr: yaş
+    kir: jaş
+    kjh:
+      bicim: ças
+      tercih: 0.5
+    kum: yaş
+    nog: yas
+    slr: yaş
+    sty: yäş
+    sty-baraba: yäş
+    tat: yaş
+    tuk: yaş
+    tyv:
+      bicim: çaş
+      tercih: 0.5
+    uig: yaş
+    uum: yaş
+    uzb: yoş
+    alt: yaş
+    krc: caş
+    ybe:
+      bicim: yas
+      tercih: 0.5
+- kok: genç
+  koken: belirsiz
+  ana_turkce: '*kǟnč'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; wiktionary-ana-turkce; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/genç.yaml).
+  tarihi:
+    otk: känç
+  bicimler:
+    aze: gänc
+    crh:
+      bicim: genç
+      tercih: 0.5
+    gag: genç
+    tur: genç
+    uum:
+      bicim: genç
+      tercih: 0.5
+- kok: yigit
+  koken: türkçe
+  ana_turkce: '*yigit'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yigit.yaml).
+  tarihi:
+    otk: yigit
+    qwm: yigit
+  bicimler:
+    kim: niit
+    kjh: çiit
+    alt: yiit
+- kok: cavan
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cavan.yaml).
+  bicimler:
+    aze: cavan
+    klj: cuvan
+    kmz: cuwan
+    qxq: cävan
+- kok: cahil
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cahil.yaml).
+  bicimler:
+    kerkuk: cahıl
+    kmz: cahil
+    qxq: cahal
+- kok: eder
+  koken: belirsiz
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eder.yaml).
+  bicimler:
+    dlg: ädär
+    sah: eder
+- kok: şamrăk
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şamrăk.yaml).
+  bicimler:
+    chv: şamrăk
+- kok: anıyak
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/anıyak.yaml).
+  bicimler:
+    tyv: anıyak
+    duha: anhäyak
+yok: []
+tarihi_yok: []

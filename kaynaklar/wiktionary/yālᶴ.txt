@@ -1,0 +1,201 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology 1===
+Cognate to {{cog|xgn-pro|*nasun|*na-sun|t=age}} through a borrowing, itself perhaps from earlier {{m|xgn-pro||*nal-sun}}. {{rfv-etym|trk-pro}}
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# [[age]]; [[year]]
+
+=====Declension=====
+{{trk-pro-decl-noun|a}}
+
+=====Derived terms=====
+* {{l|trk-pro|*yālᶴa-|*yālᶴ-a-|t=to live}}
+* {{l|trk-pro|*yālᶴlïg|*yālᶴ-lïg|t=aged; old}}
+
+=====Descendants=====
+* {{desc|trk-ogr|}}
+** {{desc|xbo-vol|جال|tr=ǰāl}}
+*** {{desc|cv|ҫул}}
+**** {{desc|cv-ana|ҫул}}
+***** {{desc|cv-vir|ҫол}}
+* {{desc|trk-cmn-pro|*yāš}}
+{{top3}}
+* Arghu:
+** {{desc|klj|yâaş}}
+* {{desc|trk-ogz|}}
+** {{desc|az|yaş}}
+** {{desctree|ota|یاش|tr=yaş}}
+** {{desc|slr|yaş}}
+** {{desc|tk|ýaş|alt=ýāş}}
+* {{desc|trk-kar|}}
+** {{desc|xqa|يَشْ|tr=yaš}}
+*** {{desc|zkh|tr=yaš|یاش}}
+**** {{desc|chg|یاش|tr=yaš}}
+***** {{desc|ug|ياش|яш}}
+***** {{desc|uz|yosh|ёш|یاش}}
+* {{desc|trk-kip|}}
+** {{desc|trk-kcu|}}
+*** {{desc|qwm-mam|tr=yaš|یاش}}
+*** {{desc|crh|yaş|яш}}
+*** {{desc|krc|жаш}}
+*** {{desc|kum|яш}}
+** North Kipchak
+*** {{desc|ba|йәш}}
+*** {{desc|tt|яшь}}
+** South Kipchak
+*** Caspian
+**** {{desc|kk|жас}}
+**** {{desc|kaa|jas}}
+**** Nogai {{l|nog|яс}}
+***Kyrgyz-Kipchak
+**** {{desc|ky|жаш}}
+**** {{desc|alt|јаш}}
+* {{desc|trk-sib|}}
+** {{desc|otk|}}
+*** {{desc|otk-ork|𐰖𐱁|tr=yaš}}
+**** {{desc|otk-kir|𐰖𐱂|tr=yaš}}
+*** {{desc|oui|yʾš|tr=yaš}}
+**** {{desc|ybe|tr=yas}}
+** North Siberian:
+*** {{desc|sah|саас}}
+** South Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|час}}
+**** {{desc|cjs|чаш}}
+*** {{desc|atv|чаш}}
+{{bottom}}
+
+===Etymology 2===
+Relation to above etymology is unclear.
+
+Nugteren also mentions {{cog|xng|*nïlka|t=baby}} as a potential cognate.
+
+====Adjective====
+{{head|trk-pro|adjective}}
+
+# [[young]], [[fresh]], [[green]], [[raw]], [[moist]]
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# [[vegetable]]
+
+=====Derived terms=====
+* {{l|trk-pro|*yālᶴïl|*yālᶴ-ïl|t=green}}
+* {{l|trk-pro|*yālᶴar-|*yālᶴ-ar-|t=to become green}}
+* {{l|trk-pro|*yālᶴla-|*yālᶴ-la-|t=to graze}}
+
+=====Descendants=====
+* Oghur:
+** {{desc|cv|яш|t=young}}
+{{top3}}
+* Arghu
+** {{desc|klj|tr=yāš}}
+* Oghuz
+** {{desc|az|yaş}}
+** {{desctree|ota|یاش|tr=yaş}}
+** {{desc|tk|ýaş|alt=ýāş}}
+** {{desc|slr|tr=yaš}}
+* Karluk:
+** {{desc|xqa|ياشْ|tr=yāš}}
+*** {{desc|chg|tr=yaš}}
+**** {{desc|uz|yosh}}
+**** {{desc|ug|ياش}}
+* Kipchak
+** {{desc|zkh|tr=yaš}}
+** {{desc|qwm|tr=yaš}}
+** {{desc|qwm-mam|tr=yaš}}
+** West Kipchak
+*** {{desc|crh|yaş}}
+*** {{desc|krc|жаш}}
+*** {{desc|kum|яш}}
+** North Kipchak
+*** {{desc|ba|йәш}}
+*** {{desc|tt|яшь}}
+** South Kipchak
+*** Caspian
+**** {{desc|kk|жас}}
+**** {{desc|kaa|jas}}
+**** Nogai {{l|nog|яс}}
+***Kyrgyz-Kipchak
+**** {{desc|ky|жаш}}
+**** {{desc|alt|јаш}}
+* Siberian
+** {{desc|otk|𐰖𐰀𐰽|tr=yāš}} {{qualifier|Irk Bitig}}
+*** {{desc|oui|yʾš|tr=yaš}}
+** South Siberian
+*** {{desc|ybe|tr=yas}}
+*** Sayan Turkic
+**** {{desc|tyv|чаш}}
+*** Yenisei Turkic
+**** {{desc|kjh|час}}
+*** {{desc|atv|чаш}}
+{{bottom}}
+
+===Etymology 3===
+Very likely in some way related to {{cog|xgn-pro|*nïlbusun|*nïlbu-sun|t=tear}}, {{rfv-etym|trk-pro}}
+
+====Noun====
+{{head|trk-pro|noun|head=*yāĺ}}
+
+# [[tear]], [[teardrop]]
+
+=====Derived terms=====
+* {{l|trk-pro|*yālᶴlïg|*yālᶴ-lïg|t=tearful, filled with tears}}
+* {{l|trk-pro|*yālᶴar-|*yālᶴ-ar-|t=to become tearful}}
+
+=====Descendants=====
+* Oghur
+** {{desc|cv|куҫҫуль|alt=куҫ-ҫуль|lit=eye-tear}}
+* {{desc|trk-cmn-pro|*yāš}}
+{{top3}}
+* Arghu
+** {{desc|klj|yâaş}}
+* Oghuz
+** {{desc|az|yaş}}
+** {{desctree|ota|یاش|tr=yaş}}
+** {{desc|tk|ýaş|alt=ýāş}}
+* Karluk:
+** {{desc|xqa|ياشْ|tr=yāš}}
+*** {{desc|chg|ياش|tr=yaš}}
+**** {{desc|uz|yosh}}
+**** {{desc|ug|ياش}}
+* Kipchak
+* {{desc|zkh|tr=yaš}}
+** {{desc|qwm|tr=yaš}}
+** {{desc|qwm-mam|tr=yaš}}
+** North Kipchak
+*** {{desc|ba|йәш}}
+*** {{desc|tt|яшь}}
+** South Kipchak
+*** Caspian
+**** {{desc|kk|жас}}
+**** {{desc|kaa|jas}}
+**** Nogai {{l|nog|яс}}
+***Kyrgyz-Kipchak
+**** {{desc|ky|жаш}}
+**** {{desc|alt|јаш}}
+* Siberian
+** {{desc|otk|𐰖𐱁|tr=yaš}}
+*** {{desc|oui|yʾš|tr=yaš}}
+** South Siberian
+*** {{desc|ybe|tr=yas}}
+*** Sayan Turkic
+**** {{desc|tyv|чаш}}
+*** Yenisei Turkic
+**** {{desc|kjh|час}}
+*** {{desc|atv|чаш}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|page=975|entry=ya<nowiki>:</nowiki>ş}}
+* {{R:trk:ESTJa|vol=4|page=161}}
+* {{R:TMN|vol=4|page=97}}
+* {{R:trk:Rasanen|page=192}}
+* {{R:SIGTYA|vol=4|page=685}}
+
+{{top|trk-pro|Time|Vegetables|Bodily fluids|Eye}}

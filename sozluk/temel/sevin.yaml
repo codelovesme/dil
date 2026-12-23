@@ -1,0 +1,61 @@
+kavram: sevin-
+ingilizce: rejoice
+anlam: Mutlu olmak, sevinç duymak.
+dogrulandi: false
+kokler:
+- kok: sevin
+  koken: türkçe
+  ana_turkce: '*säbin-'
+  kaynak: clauson; wilkens-eski-uygurca; tdk-portal; nisanyan; wiktionary-ana-turkce; northeuralex;
+    cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sevin.yaml).
+  tarihi:
+    otk: sävin
+    xqa: sevin
+    qwm: sevin
+  bicimler:
+    tur: sevin
+    bak: höyön
+    kir: süyün
+    kaz: süyin
+    tat:
+      bicim: söyen
+      tercih: 0.5
+    kum: süyün
+    alt: süün
+    atv: sügün
+    slr: söyin
+    aze: sevin
+    uzb: sevin
+    uig: söyün
+    chv:
+      bicim: savăn
+      miras: true
+- kok: kuvan
+  koken: türkçe
+  ana_turkce: '*kuban-'
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuvan.yaml).
+  bicimler:
+    kaz: kuan
+    bak:
+      bicim: kuan
+      tercih: 0.5
+    tat: kuan
+    kir:
+      bicim: kuban
+      tercih: 0.5
+    krc: kuuan
+    uig:
+      bicim: kuvan
+      tercih: 0.5
+    crh: kuvan
+- kok: üör
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üör.yaml).
+  bicimler:
+    sah: üör
+    tyv: öörü
+yok: []
+tarihi_yok: []

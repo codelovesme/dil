@@ -1,0 +1,68 @@
+kavram: köprü
+ingilizce: bridge
+anlam: Suyun ya da çukurun üstünden geçiren yapı.
+dogrulandi: false
+kokler:
+- kok: köprüg
+  koken: türkçe
+  ana_turkce: '*köprüg'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/köprüg.yaml).
+  tarihi:
+    otk: köprüg
+    xqa: köprüg
+    qwm: köprüg
+    chg: köprük
+  bicimler:
+    alt: kür
+    atv: kör
+    aze: körpü
+    bak: küper
+    chv: kĕper
+    crh: köpür
+    gag: köprü
+    kaa: köpir
+    kaz: köpir
+    kim: kepriğ
+    kir: köpürö
+    nog: köpir
+    soyot: kepriğ
+    sty: küber
+    sty-baraba: küpri
+    tat: küper
+    tuk: köpri
+    tur: köprü
+    tyv: kövürüg
+    uig: kövrük
+    uum: köpür
+    uzb: köprik
+    kum: köpür
+    krc: köpür
+    kdr: köprü
+    ili: köbrük
+    slr: kumür
+- kok: kürge
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kürge.yaml).
+  bicimler:
+    sah: kürge
+- kok: mosta
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mosta.yaml).
+  bicimler:
+    sah:
+      bicim: muosta
+      tercih: 0.5
+    dlg: muosta
+    clw: mos
+- kok: pol-köprü
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pol-köprü.yaml).
+  bicimler:
+    klj: pol
+yok: []
+tarihi_yok: []

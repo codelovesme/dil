@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: aş
+anlam: aşmak, geçmek
+koken: türkçe
+ana_turkce: '*āĺ-'
+kavramlar:
+- gec
+etimoloji: Ana Türkçe *āĺ- 'dağ aşmak, geçmek' (Clauson s. 255; Wiktionary, Sahaca аас maddesi).
+kaynak: clauson; wiktionary-madde
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: aş, kaynak: clauson, atif: Clauson s. 255, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sah, bicim: aas, yazi: аас, kaynak: wiktionary-madde; universal-dependencies, atif: 'Wiktionary, аас: Ana Türkçe *āĺ-, "to pass"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [wiktionary-madde, universal-dependencies], anlam: [wiktionary-madde]}}
+  - {dil: kir, bicim: aş, yazi: аш, kaynak: apertium; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "pass/exceed"; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies], anlam: [apertium]}}
+  - {dil: tyv, bicim: aş, yazi: аш, kaynak: apertium; tatoeba, atif: 'apertium-tyv.tyv.lexc: anlamı "переваливать, переходить, переезжать"; tatoeba tyv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,95 @@
+kavram: kapı
+ingilizce: door
+anlam: Eve ya da odaya girilip çıkılan yer.
+dogrulandi: false
+kokler:
+- kok: kapığ
+  koken: türkçe
+  ana_turkce: '*kapïg'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kapığ.yaml).
+  tarihi:
+    otk: kapıg
+    xqa: kapuğ
+  bicimler:
+    aze: kapı
+    clw: kaabık
+    crh: kapı
+    gag: kapu
+    jct: kapu
+    kerkuk: kapı
+    qxq: kapı
+    tuk: gapı
+    tur: kapı
+    uum: kapu
+- kok: eşik
+  koken: türkçe
+  ana_turkce: '*ēĺik'
+  kaynak: clauson; elegant-lexicon; northeuralex; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eşik.yaml).
+  tarihi:
+    otk: eşik
+    xqa: eşik
+    qwm: eşik
+  bicimler:
+    alt: ejik
+    atv: ejik
+    bak: işek
+    cjs: ejik
+    clw: ejik
+    duha: ecäk
+    fuyu: icık
+    ili: eşik
+    kaa: esik
+    kdr: eşik
+    kim: ecik
+    kir: eşik
+    kjh: izik
+    klj: eşük
+    kmz: eşik
+    krc: eşik
+    kum: eşik
+    nog: esik
+    soyot: ecik
+    sty: işek
+    sty-baraba: eşik
+    tat: işek
+    tuk:
+      bicim: işik
+      tercih: 0.5
+    tyv: ejik
+    uig: işik
+    ybe: sık
+    kaz: esik
+    uzb: eşik
+    chv:
+      bicim: alăk
+      miras: true
+- kok: aan
+  koken: alıntı:tunguz
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aan.yaml).
+  bicimler:
+    dlg: aan
+    sah: aan
+- kok: kaalga
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaalga.yaml).
+  bicimler:
+    kir:
+      bicim: kaalga
+      tercih: 0.5
+    tyv:
+      bicim: xaalga
+      tercih: 0.5
+- kok: där
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/där.yaml).
+  bicimler:
+    qxq:
+      bicim: där
+      tercih: 0.5
+yok: []
+tarihi_yok: []

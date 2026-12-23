@@ -1,0 +1,88 @@
+kavram: yaz-
+ingilizce: write
+anlam: Sözü harflerle kâğıda geçirmek.
+dogrulandi: false
+kokler:
+- kok: yaz
+  koken: türkçe
+  ana_turkce: '*yaŕ-'
+  kaynak: clauson; elegant-lexicon; northeuralex; wiktionary-ana-turkce; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yaz.yaml).
+  tarihi:
+    xqa: yaz
+  bicimler:
+    aze: yaz
+    bak: yaz
+    chv:
+      bicim: şır
+      miras: true
+    crh: yaz
+    gag: yaz
+    ili: yaz
+    jct: yaz
+    kaa: jaz
+    kaz: jaz
+    kdr: yaz
+    kerkuk: yaz
+    kir: jaz
+    klj: yaz
+    krc: caz
+    kum: yaz
+    nog: yaz
+    qxq: yaz
+    sty: yas
+    sty-baraba: yaz
+    tat: yaz
+    tuk: yaz
+    tur: yaz
+    uig: yaz
+    uum: yaz
+    uzb: yoz
+    alt:
+      bicim: yaz
+      tercih: 0.25
+- kok: biti
+  koken: alıntı:zh
+  ana_turkce: '*biti-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/biti.yaml).
+  tarihi:
+    otk: biti
+    xqa: biti
+    qwm: biti
+  bicimler:
+    alt: biçi
+    fuyu: biçi
+    slr: pişde
+    soyot: biçi
+    tyv: biji
+    atv:
+      bicim: biti
+      tercih: 0.5
+- kok: sıy
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sıy.yaml).
+  bicimler:
+    alt: siy
+    atv:
+      bicim: çiy
+      tercih: 0.5
+    clw: şıy
+    kim: şıy
+- kok: suruy
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/suruy.yaml).
+  bicimler:
+    dlg: huruy
+    sah: suruy
+- kok: pas-yaz
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pas-yaz.yaml).
+  bicimler:
+    cjs: pas
+    kjh: pas
+yok: []
+tarihi_yok: []

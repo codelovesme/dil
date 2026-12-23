@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: küree
+anlam: kaçmak
+koken: alıntı:mn
+kavramlar:
+- kac-fiil
+etimoloji: Moğolca bir sözden (Wiktionary, Sahaca күрээ maddesi). Alıntı olduğu için seçilmez.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: küree, yazi: күрээ, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''flee'': күрээ, ''escape'': күрээ; apertium-sah.sah.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

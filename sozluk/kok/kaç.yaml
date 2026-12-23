@@ -5,39 +5,46 @@ koken: türkçe
 ana_turkce: '*kač-'
 kavramlar:
 - kos
-etimoloji: kaç- 'kaçmak'; Azerbaycan Türkçesi ve Gagavuzcada 'koşmak'.
-kaynak: savelyev-turkic
+- kac-fiil
+etimoloji: kaç- 'kaçmak'; Azerbaycan Türkçesi ve Gagavuzcada 'koşmak'. Asıl anlamı 'kaçmak'tır (Clauson
+  s. 589; Wilkens kač-).
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal;
+  nisanyan
 
 taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: kaç, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 589; Wilkens 2021, madde kač-', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: kaç, kaynak: clauson, atif: Clauson s. 589, anlam: kaçmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: kaç, kaynak: clauson, atif: Clauson s. 590, anlam: kaçmak, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 2 kez; UD_Azerbaijani-TueCL: baş biçim', bicim: kaç, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: kaç, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: kaç, yazi: қач, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-alt.alt.lexc: anlamı "run away"; tatoeba alt_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: kaç, yazi: qaçmaq, kaynak: northeuralex; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''flee'': qaçmaq, ''escape'': qaçmaq; apertium-aze.aze.lexc: anlamı "escape"; tatoeba aze_sentences: 2 kez; UD_Azerbaijani-TueCL: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: kas, yazi: ҡасыу, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''flee'': ҡасыу, ''escape'': ҡасыу; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: kaç, yazi: qaçmaq, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-crh.crh.lexc: anlamı "бігти"; tatoeba crh_sentences: 3 kez; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: kaç, yazi: качуу, kaynak: apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: kaç, yazi: къачаргъа, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: anlamı "бежать"; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: kaç, yazi: къачмакъ, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: kaş, yazi: кашув, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-nog.nog.lexc: anlamı "run, flee"; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: kaç, yazi: качу, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''flee'': арка бирү, ''escape'': качу; apertium-tat.tat.lexc: anlamı "flee"; tatoeba tat_sentences: 8 kez; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: gaç, yazi: gaçmak, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-tuk.tuk.lexc: anlamı "flee, retreat"; tatoeba tuk_sentences: 4 kez; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: kaç, yazi: kaçmak, kaynak: northeuralex; tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'NorthEuraLex ''flee'': kaçmak, ''escape'': kaçmak; TDK Güncel Türkçe Sözlük, madde kaçmak; Nişanyan Sözlük, madde kaç; apertium-tur.tur.lexc: anlamı "escape"; UD_Turkish-BOUN/IMST: baş biçim', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: uig, bicim: kaç, yazi: قاچماق, kaynak: apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: koç, yazi: qochmoq, kaynak: northeuralex; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''flee'': qochmoq, ''escape'': qochmoq; apertium-uzb.uzb.lexc: anlamı "to escape"; UD_Uzbek-UzUDT/UT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: kaş, yazi: қашыў, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: kaş, yazi: қашу, kaynak: northeuralex; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''flee'': қашу/қашып кету, ''escape'': қашу/қашып кету; apertium-kaz.kaz.lexc: anlamı "flee"; UD_Kazakh-KTB: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kač-; sayfanın kaynakları: yok', anlam: kaçmak, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
 
 yok:
   sty-baraba: yerine yögir (yügür)
   atv: yerine tügür (yügür)
-  alt: yerine dügür (yügür)
-  bak: yerine yüger (yügür)
   dlg: yerine hüür (yügür)
-  kaa: yerine juwır (yügür)
-  kaz: yerine jügir (yügür)
   kjh: yerine çügür (yügür)
   klj: yerine yiiir (yügür)
-  kir: yerine jügür (yügür)
   clw: yerine çügür (yügür)
   slr: yerine yükür (yügür)
   cjs: yerine çügür (yügür)
-  tat: yerine yöger (yügür)
   sah: yerine süür (yügür)
-  tur: yerine koş (koş)
   chv: yerine çup (çap)
-  crh: yerine çap (çap)
-  krc: yerine çap (çap)
   kdr: yerine çap (çap)
-  kum: yerine çap (çap)
-  nog: yerine şap (çap)
-  uig: yerine çap (çap)
-  uzb: yerine çop (çap)
-  tuk: yerine ılga (ılga)
   kim: yerine sun (sun)
   tyv: yerine mañna (mañna)
 tarihi_yok: {}

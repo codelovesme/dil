@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şamrăk
+anlam: genç
+koken: belirsiz
+kavramlar:
+- genc
+etimoloji: Çuvaşça şamrăk 'genç'. Kökeni kesin değil; Macarca gyermek 'çocuk' eski Oğurcadan alınmıştır
+  ve Moğolca bir koşutu gösterilir (Wiktionary, ҫамрӑк maddesi).
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: şamrăk, yazi: ҫамрӑк, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''young'': яш/ҫамрӑк; Elegant Lexicon, "young": ҫамрӑк; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 6 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

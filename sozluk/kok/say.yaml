@@ -5,8 +5,11 @@ koken: türkçe
 ana_turkce: '*sā-'
 kavramlar:
 - say
+- oku
 etimoloji: say- 'saymak' (*sā- tabanından); Oğuz dillerinde ve Kırım Tatarcasında, Uygur ağızlarında.
-kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak
+  Sahaca aax ve Dolganca aak 'okumak' (ve 'saymak') *sā-k- biçiminden gelir (Wiktionary, Sahaca аах
+  maddesi).
+kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; northeuralex; elegant-lexicon
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 1 kez', bicim: say, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
@@ -20,6 +23,8 @@ taniklar:
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: sa, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 60 (Clauson, sa:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde sa- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Türkmence diye; Kıpçakçası sana-. Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: say, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 25b 13 (Clauson, sa:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde say- (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: say, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 283, Senglâh 236v (Clauson, sa:-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sah, bicim: aax, yazi: аах, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''read'': аах; Elegant Lexicon, "read": аах; apertium-sah.sah.lexc: anlamı "read"; tatoeba sah_sentences: 2 kez; UD_Yakut-YKTDT: baş biçim', anlam: okumak, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: dlg, bicim: aak, yazi: āk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": āk', anlam: okumak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   atv: yerine sana (sana)
@@ -41,6 +46,4 @@ yok:
   tyv: yerine sana (sana)
   uig: yerine sana (sana)
   uzb: yerine sana (sana)
-  dlg: yerine ak (aağ)
-  sah: yerine aağ (aağ)
 tarihi_yok: {}

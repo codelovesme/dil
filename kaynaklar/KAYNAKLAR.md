@@ -990,12 +990,12 @@ Dünyanın dilleri için 40 kavramlık kararlı kelime listeleri (sürüm 21, 20
 
 ~30.000 kayıtlık karşılaştırmalı Türk sözlüğü; 575 çekirdek kavram (uzun Swadesh listesi, Doerfer'in listeleri). İran'daki küçük Oğuz çeşitleri (Sonkor vb.) dahil.
 
-**Nasıl kullanılır:** Biçim sayfaları ör. lxforms.php?lx=snq (dil kodu). Wiktionary'de kaynak olarak kullanılıyor.
+**Nasıl kullanılır:** Kavram sayfası results.php?form=<İngilizce anlam>; biçim sayfaları ör. lxforms.php?lx=snq (dil kodu). Wiktionary'de kaynak olarak kullanılıyor.
 
 - **Diller:** bütün diller, Kaşkayca, Azerbaycan Türkçesi, Horasan Türkçesi, Halaçça, Irak Türkmencesi (Kerkük), Kırımçakça, Sibirya Tatarcası, Güney Altayca, Hakasça, Karaçay-Malkarca, Kumukça, Nogayca, Başkurtça, Uygurca, Özbekçe
 - **İşe yaradığı yer:** Yaşayan dillerde biçim toplama, Toplu, makinece okunabilir veri
 - **Erişim:** açık · **Biçim:** web · **Güven:** orta · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
-- **Doğrulama:** 2026-11-12: açıldı (HTTP 200).
+- **Doğrulama:** 2026-11-12: açıldı (HTTP 200). 2026-12-23: 16 kavram sayfası (results.php?form=<anlam>) indirildi ve biçimler alındı. Dikkat: sitedeki krc kodu Kırım Karaycasıdır, Karaçay-Balkarca kcb'dir.
 - **Kimlik:** `elegant-lexicon`
 
 <a id="robbeets-2021"></a>

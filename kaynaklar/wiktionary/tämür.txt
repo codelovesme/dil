@@ -1,0 +1,83 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[iron]] (metal)
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Derived terms====
+* {{l|trk-pro|*tämürči|*tämür-či|t=blacksmith}}
+
+====Descendants====
+* Oghur:
+** ⇒ {{desc|xbo-vol|تمرج}}
+*** {{desc|cv|тимӗр}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|təmir}}
+* {{desc|trk-ogz-pro|*demir|*demür}}
+** West Oghuz:
+*** {{desc|trk-oat|}}
+**** {{desc|az|dəmir}}
+**** {{desc|ota|دمیر|tr=demir}}
+***** {{desc|tr|demir}}
+***** {{desc|gag|demir}}
+** East Oghuz:
+*** {{desc|tk|demir}}
+*** {{desc|slr|dimur|dimer}}
+* Karluk:
+** {{desc|xqa||tr=temür}}
+*** {{desc|chg|تیمور|tr=temür|تمور|tr2=tömür}}
+**** {{desc|uz|temir|Temur}}
+**** {{desc|ug|تۆمۈر}}
+**** {{desc|fa-cls|تَمُر|bor=1}}
+**** {{desc|ur|تیمور|tr=temūr|bor=1}}
+* {{desc|qwm|تمور|tr=tämür}}
+** North Kipchak:
+*** {{desc|ba|тимер}}
+*** {{desc|tt|тимер}}
+** West Kipchak:
+*** {{desc|crh|temir|demir}}
+*** {{desc|kum|темир}}
+*** {{desc|krc|темир}}
+*** {{desc|kdr|темир}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|temir}}
+**** {{desc|kk|темір}}
+**** {{desc|nog|темир}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|темир}}
+**** {{desc|alt|темир}}
+* Siberian:
+** {{desc|oui||tr=tämir}}
+*** {{desc|ybe|temïr}}
+** North Siberian:
+*** {{desc|sah|тимир}}
+*** {{desc|dlg|тимир}}
+** Sayan Turkic:
+*** {{desc|kim|дэмир|tr=demir}}
+*** {{desc|tyv|демир}}
+** Yenisei Turkic:
+*** {{desc|kjh|тимір}}
+*** {{desc|cjs|темир|tr1=temir|тебир|tr2=tebir}}
+*** {{desc|atv|темир|тебир}}
+* Serbi–Mongolic:
+** {{desc|xgn-pro|*temür|t=iron|bor=1}}
+*** {{desc|mn|төмөр|t=iron}}
+** {{desc|zkt|𘮾𘮒|t=iron|bor=1}}
+{{bottom}}
+
+===See also===
+{{table:mines/trk-pro}}
+
+===References===
+*[https://turkic.elegantlexicon.com/turkforms.php?form=iron]
+
+{{C|trk-pro|Metals|Chemical elements}}

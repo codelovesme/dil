@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çörek
+anlam: ekmek; yuvarlak ekmek
+koken: türkçe
+ana_turkce: '*čörek'
+kavramlar:
+- ekmek
+etimoloji: Ortak Türkçe *čörek 'yuvarlak ekmek' (Clauson s. 429; Wiktionary). Nişanyan çevür- 'çevirmek'
+  fiilinden türetir. Azerbaycanca ve Türkmencede genel 'ekmek' olmuştur.
+kaynak: clauson; northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: çörek, kaynak: clauson, atif: Clauson s. 429, anlam: yuvarlak ekmek, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: aze, bicim: çöräk, yazi: çörǝk, kaynak: northeuralex; elegant-lexicon; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''bread'': çörək; Elegant Lexicon, "bread": çörǝk; tatoeba aze_sentences: 13 kez; UD_Azerbaijani-TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tuk, bicim: çörek, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "bread": çörek; tatoeba tuk_sentences: 10 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: çörek, yazi: чёрек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "bread": чёрек; apertium-kum.kum.lexc: anlamı "хлеб"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: qxq, bicim: çöräk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bread": çöräk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

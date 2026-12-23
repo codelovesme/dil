@@ -1,0 +1,69 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Possibly borrowed from {{der|trk-pro|ira-pro|*mádu|t=honey, wine}}.<ref name="clauson">{{R:trk:Clauson|entry=ba:l, mır|pages=330, 771}}</ref><ref>{{R:trk:Rasanen|pages=59}}</ref><ref name="Witzel">{{R:Witzel:2003|13}}</ref> If so, [[doublet]] of {{w|Old Uyghur}} {{dbt|oui|𐽹𐽶𐽾|tr1=mir|nocat=1|notext=1}}<ref name="clauson"/><ref name="Witzel"/>.
+
+Sevortjan proposes that the original meaning could have been some sort of "viscous liquid", he further lists {{m|trk-pro|*balčïk|t=mud}} and {{m|trk-pro|*bālïk|t=fish}} as derivations.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[honey]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* {{desc|xgn-pro|*bal|bor=1}}
+** {{desc|mn|бал}}
+* Oghur:
+** {{desc|cv|пыл}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|bal}}
+*** {{desc|ota|بال|tr=bal}}
+**** {{desc|gag|bal}}
+**** {{desc|tr|bal}}
+** {{desc|slr|bal}}
+** {{desc|tk|bal}}
+* Karluk:
+** {{desc|xqa|بال|tr=bal}}
+*** {{desc|zkh|بال}}
+**** {{desc|ug|بال}}
+**** {{desc|uz|bol}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|бал}}
+*** {{desc|tt|бал}}
+** West Kipchak:
+*** {{desc|crh|bal}}
+*** {{desc|krc|бал}}
+*** {{desc|kdr|бал}}
+*** {{desc|kum|бал}}
+*** {{desc|uum|бал}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|pal}}
+**** {{desc|kk|бал}}
+**** {{desc|nog|бал}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|бал}}
+**** {{desc|alt|бал}}
+* Siberian:
+** South Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|бал}}
+**** {{desc|cjs|пал}}
+*** {{desc|atv|пал}}
+{{bottom}}
+
+===See also===
+{{table:foods/trk-pro}}
+
+===References===
+{{reflist}}
+
+{{top|trk-pro|Foods}}

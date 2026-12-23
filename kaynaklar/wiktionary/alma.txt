@@ -1,0 +1,71 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Several possibilities:
+* From {{der|trk-pro|sa|अम्ल|t=sour}}, but its plant name usage is for {{m|en|wood sorrel|wood-sorrel}}.
+* From {{der|trk-pro|sa|अमल|t=immaculate, white, shining; [[emblic]], [[amla]]}}, {{m|sa|आमलक}}, {{m|sa|आमलकी|t=emblic}}, widely passed into {{bor|trk-pro|ira}} and via {{cog|ar|أَمْلَج}} into European.
+* From {{der|trk-pro|sa|आम्र|t=mango}}, also widely passed, but reflects instead with ''-mb-'', exemplarily {{cog|ar|أَنْبَج}}.
+* Ultimately from {{der|trk-pro|ine-pro|*h₂ébōl}}, the same root whence also {{cog|en|apple}}, with the immediate source perhaps being Tocharian.<ref>{{R:trk:WOT|page=62}}</ref>
+* From {{m|trk-pro|*āl}} + {{cog|la|malum}}.<ref>https://www.nisanyansozluk.com/?k=elma</ref>
+* From {{m|trk-pro|[[*a(ː)lima]]}}, from {{m|trk-pro|[[*almïla]]}}, as attested in {{w|Karakhanid}}, in turn possibly cognate with {{cog|grc|μῆλον|t=apple}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic}} [[apple]]
+
+====Declension====
+{{trk-cmn-decl-noun|a}}
+
+====Descendants====
+* {{desc|sog|𐼰𐼹𐼺𐼹𐼴𐼸𐼿|bor=1|der=1}}
+* Common Turkic: {{top3}}
+** {{desc|trk-ogz-pro|*alma}}
+*** West Oghuz:
+**** {{desc|trk-oat|tr=alma|آلْمَا}}
+***** {{desc|az|alma}}
+***** {{desc|gag|alma}}
+***** {{desctree|ota|الما}}
+*** East Oghuz:
+**** {{desc|tk|alma}}
+** Karluk:
+*** {{desc|xqa|اَلْما|tr=alma}}
+**** {{desc|zkh|الما|tr=alma}}
+***** {{desc|chg|الما|tr=alma}}
+****** {{desc|uz|olma}}
+****** {{desc|ug|ئالما}}
+** Kipchak:
+*** Cuman-Kipchak:
+**** {{desc|hu|alma|bor=1}}
+**** {{desc|xsv|ałm|bor=1|unc=1}}
+*** {{desc|qwm-mam|الما|tr=alma}}
+**** North Kipchak:
+***** {{desc|ba|алма}}
+***** {{desc|tt|алма}}
+****** {{desc|cv|улма|bor=1}} {{q|likely}}
+****** {{desc|udm|улмо|bor=1}}
+****** {{desc|mrj|олма|bor=1}}
+****** {{desc|mhr|олма|bor=1}}
+**** West Kipchak:
+***** {{desc|crh|alma}}
+***** {{desc|krc|алма}}
+***** {{desc|kum|алма}}
+***** {{desc|uum|алма}}
+**** South Kipchak:
+***** {{desc|kk|алма}}
+***** {{desc|kaa|алма}}
+***** {{desc|nog|алма}}
+**** East Kipchak:
+***** {{desc|ky|алма}}
+***** {{desc|alt|алама|алма}}
+{{bottom}}
+
+====References====
+* {{R:trk:ESTJa|vol=I|page=138}}
+* Cheung, J., & Aydemir, H. (2015). Turco-Afghanica. On East Iranian ''*amarnā'' and Turkic ''alma, alïmla, almïla''‚ ‘apple‘. in ''{{xlit|ru|На пастбище мысли благой}}'', 73-94.
+* https://tdk.gov.tr/wp-content/uploads/2014/06/20140619.pdf
+{{reflist}}
+
+{{C|trk-pro|Fruits}}

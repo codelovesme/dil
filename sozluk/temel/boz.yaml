@@ -1,0 +1,116 @@
+kavram: boz
+ingilizce: grey
+anlam: Kül rengi, ak ile kara arası renk.
+dogrulandi: false
+kokler:
+- kok: boz
+  koken: türkçe
+  ana_turkce: '*bōŕ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/boz.yaml).
+  tarihi:
+    otk: boz
+    xqa: boz
+    eski-anadolu: boz
+  bicimler:
+    alt: bos
+    aze: boz
+    bak: buz
+    crh: boz
+    fuyu: bos
+    gag: boz
+    kaa: boz
+    kaz: boz
+    kerkuk: boz
+    kir: boz
+    krc: boz
+    kum:
+      bicim: boz
+      tercih: 0.5
+    nog:
+      bicim: boz
+      tercih: 0.5
+    sty-baraba: pos
+    tuk: boz
+    uzb: böz
+    tur:
+      bicim: boz
+      tercih: 0.5
+    atv:
+      bicim: pos
+      tercih: 0.5
+- kok: sur-renk
+  koken: türkçe
+  ana_turkce: '*sūr'
+  kaynak: elegant-lexicon; northeuralex; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sur-renk.yaml).
+  bicimler:
+    kaa: sur
+    kaz: sur
+    uum: sür
+    bak: horo
+    tat: sorı
+    chv:
+      bicim: sără
+      tercih: 0.5
+    uig: sur
+- kok: çal
+  koken: türkçe
+  ana_turkce: '*čāl'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çal.yaml).
+  bicimler:
+    jct: çal
+    kdr: çallı
+    kum: çal
+    nog: şal
+    tuk:
+      bicim: çal
+      tercih: 0.5
+    uum: çal
+- kok: kök
+  koken: türkçe
+  ana_turkce: '*kȫk'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; yeni-tarama-sozlugu;
+    elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kök.yaml).
+  bicimler:
+    krc:
+      bicim: kök
+      tercih: 0.5
+    uum:
+      bicim: gök
+      tercih: 0.5
+    chv: kăvak
+- kok: boro
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/boro.yaml).
+  bicimler:
+    alt: boro
+    clw: pora
+    dlg: boroñ
+    duha: pora
+    kim: bora
+    kjh: pora
+    soyot: bora
+    sah: boroñ
+    tyv: bora
+- kok: kuu
+  koken: belirsiz
+  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuu.yaml).
+  bicimler:
+    soyot: kuu
+    tyv:
+      bicim: kuu
+      tercih: 0.5
+- kok: gri
+  koken: alıntı:fr
+  kaynak: elegant-lexicon; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gri.yaml).
+  bicimler:
+    tur: gri
+yok: []
+tarihi_yok: []

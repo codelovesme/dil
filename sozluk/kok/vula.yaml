@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: vula
+anlam: okumak
+koken: belirsiz
+kavramlar:
+- oku
+etimoloji: Çuvaşça vula- 'okumak'. Yegorov ula- 'ulumak' fiilinden, Fedotov olasılıkla ula- 'bağlamak'
+  fiilinden getirir (Fedotov, вула- maddesi).
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: vula, yazi: вула, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''read'': вула; Elegant Lexicon, "read": вула; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

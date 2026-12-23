@@ -1,0 +1,61 @@
+kavram: süt
+ingilizce: milk
+anlam: Memelilerin yavrusunu beslediği ak sıvı.
+dogrulandi: false
+kokler:
+- kok: süt
+  koken: türkçe
+  ana_turkce: '*sǖt'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/süt.yaml).
+  tarihi:
+    otk: süt
+    xqa: süt
+    qwm: süt
+  bicimler:
+    alt: süt
+    atv: süt
+    aze: süd
+    bak: höt
+    chv: sĕt
+    cjs: süt
+    clw: süt
+    crh: süt
+    dlg:
+      bicim: üüt
+      miras: true
+    duha: süt
+    fuyu: süt
+    gag: süt
+    jct: süt
+    kaa: süt
+    kaz: süt
+    kdr: sut
+    kerkuk: süt
+    kim: süt
+    kir: süt
+    kjh: süt
+    klj: süt
+    kmz: süt
+    nog: süt
+    qxq: sid
+    sah:
+      bicim: üüt
+      miras: true
+    slr: süd
+    soyot: süt
+    sty: söt
+    sty-baraba: süt
+    tat: söt
+    tuk: süyt
+    tur: süt
+    tyv: süt
+    uig: süt
+    uum: süt
+    uzb: sut
+    ybe: sut
+    kum: süt
+    krc: süt
+yok: []
+tarihi_yok: []

@@ -1,0 +1,66 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[pass]], [[wade]]
+
+====Derived terms====
+* {{l|trk-pro|*käčür-|*käč-ür-|t=to pass someone}}
+* {{l|trk-pro|*käčig|*käč-ig|t=ford}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|каҫ}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|kəçmək}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|keçmək|geçmək|q2=South Azerbaijani}}
+*** {{desc|ota|گچمك|tr=geçmek}}
+**** {{desc|tr|geçmek}}
+**** {{desc|gag|geçmää}}
+** {{desc|slr|göşgüsi}}
+** {{desc|tk|geçmek}}
+* Karluk:
+** {{desc|xqa||tr=keç-}}
+*** {{desc|chg|}}
+**** {{desc|ug|كەچـ}}
+**** {{desc|uz|kechmoq}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|кисеү}}
+*** {{desc|tt|}}
+** West Kipchak:
+*** {{desc|crh|}}
+*** {{desc|krc|}}
+*** {{desc|kdr|}}
+*** {{desc|kum|}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|}}
+**** {{desc|kk|кешу}}
+**** {{desc|nog|}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|кечүү}}
+**** {{desc|alt|кечер}}
+* Siberian:
+** {{desc|otk|𐰚𐰲}}
+*** {{desc|oui||tr=keç-}}
+**** {{desc|ybe||tr=keş-}}
+** North Siberian:
+*** {{desc|dlg|}}
+*** {{desc|sah|кэс}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim|}}
+**** {{desc|tyv|кежер}}
+*** Yenisei:
+**** {{desc|kjh||tr=kiç-}}
+**** {{desc|cjs|}}
+*** {{desc|atv|кежерге}}
+{{bottom}}

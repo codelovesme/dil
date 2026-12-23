@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: där
+anlam: kapı
+koken: alıntı:fa
+kavramlar:
+- kapi
+etimoloji: Farsça dar 'kapı' sözünden (biçim ve anlam aynı). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: qxq, bicim: där, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "door": där', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

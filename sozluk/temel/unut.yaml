@@ -1,0 +1,46 @@
+kavram: unut-
+ingilizce: forget
+anlam: Aklında tutamamak.
+dogrulandi: false
+kokler:
+- kok: unut
+  koken: türkçe
+  ana_turkce: '*umnït-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan;
+    cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/unut.yaml).
+  tarihi:
+    otk: unıt
+    xqa: unıt
+    qwm: unut
+  bicimler:
+    alt: undı
+    aze: unut
+    bak: onot
+    crh: unut
+    dlg: umun
+    gag: unut
+    kaa: umıt
+    kaz: umıt
+    kdr: unut
+    kir: unut
+    krc: unut
+    kum: unut
+    nog: umıt
+    sah: umun
+    tat: onıt
+    tuk: unut
+    tur: unut
+    uzb: unut
+    ybe: unut
+    tyv: ut
+    uig: untu
+    slr: unıt
+    atv: untu
+    cjs: undut
+    kjh: undı
+    chv:
+      bicim: man
+      miras: true
+yok: []
+tarihi_yok: []

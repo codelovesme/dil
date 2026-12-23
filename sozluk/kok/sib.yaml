@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sib
+anlam: elma
+koken: alıntı:fa
+kavramlar:
+- elma
+etimoloji: Farsça sīb 'elma' sözünden (biçim ve anlam aynı). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: sib, yazi: sīb, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": sīb', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: sib, yazi: sịʙ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": sịʙ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

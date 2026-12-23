@@ -1,0 +1,82 @@
+kavram: oku-
+ingilizce: read
+anlam: Yazılı sözü gözle izleyip anlamak ya da seslendirmek.
+dogrulandi: false
+kokler:
+- kok: okı
+  koken: türkçe
+  ana_turkce: '*okï-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; wiktionary-ana-turkce; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/okı.yaml).
+  tarihi:
+    otk: okı
+    xqa: okı
+  bicimler:
+    aze: oxu
+    bak: ukı
+    crh: oku
+    gag: oku
+    jct: oxı
+    kaa: okı
+    kaz: oku
+    kdr: oxu
+    kir: oku
+    klj: hoku
+    kmz: oxı
+    krc: oku
+    kum: oxu
+    nog: oku
+    qxq: oxu
+    slr: oxu
+    sty: uğı
+    sty-baraba: oğı
+    tat: ukı
+    tuk: oka
+    tur: oku
+    uig: oku
+    uum: oxu
+    kerkuk: oxu
+    ili: oku
+    uzb: öki
+- kok: kıçkır
+  koken: türkçe
+  ana_turkce: '*kïčkïr-'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kıçkır.yaml).
+  bicimler:
+    alt: kıçır
+    atv: kıcır
+    cjs: kıır
+    kjh: xığır
+- kok: say
+  koken: türkçe
+  ana_turkce: '*sā-'
+  kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/say.yaml).
+  bicimler:
+    sah: aax
+    dlg: aak
+- kok: sana
+  koken: türkçe
+  ana_turkce: '*sana-'
+  kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sana.yaml).
+  bicimler:
+    clw: sana
+    kim: sana
+- kok: vula
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/vula.yaml).
+  bicimler:
+    chv: vula
+- kok: nomçu
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nomçu.yaml).
+  bicimler:
+    soyot: nomcı
+    tyv: nomçu
+yok: []
+tarihi_yok: []

@@ -7,10 +7,13 @@ kavramlar:
 - gok
 - yesil
 - gok-mavi
+- boz
 etimoloji: Ana Türkçe *kȫk 'gök; mavi, yeşilimsi'. Oğuz'da gök, göy; Kıpçak-Bulgar'da kük. Renk adı
   olarak mavi ile yeşili birlikte karşılar; Saha ve Hakas gibi dillerde bugün de 'yeşil' anlamı vardır.
-  Çuvaşça kăvak. Macarca kék 'mavi' eski bir Oğur alıntısıdır.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; yeni-tarama-sozlugu
+  Çuvaşça kăvak. Macarca kék 'mavi' eski bir Oğur alıntısıdır. Karaçay-Balkarca, Urumca ve Çuvaşçada
+  'gri' için de kullanılır.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; yeni-tarama-sozlugu;
+  elegant-lexicon
 
 taniklar:
   - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde kök', bicim: kök, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}
@@ -47,6 +50,9 @@ taniklar:
   - {dil: tyv, bicim: kök, yazi: көк, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-tyv.tyv.lexc: anlamı "синий"; tatoeba tyv_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/kȫk; sayfanın kaynakları: clauson, estja, rasanen, tenishev', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
   - {dil: cjs, bicim: kök, yazi: кӧк, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kȫk; sayfanın kaynakları: clauson, estja, rasanen, tenishev', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: chv, bicim: kăvak, yazi: кӑвак, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''blue'': кӑвак; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez; Wiktionary Reconstruction:Proto-Turkic/kȫk; sayfanın kaynakları: clauson, estja, rasanen, tenishev', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: kök, yazi: кёк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": кёк', anlam: 'boz, gri', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: gök, yazi: гӧк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": гӧк', anlam: 'boz, gri', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: kăvak, yazi: кӑвак, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''grey'': кӑвак; Elegant Lexicon, "gray": кӑвак; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez', anlam: 'boz, gri', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
 
 yok:
   ybe: yerine teñir (teñri)

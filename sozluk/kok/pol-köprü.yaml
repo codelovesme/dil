@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: pol-köprü
+anlam: köprü
+koken: alıntı:fa
+kavramlar:
+- kopru
+etimoloji: Farsça pol 'köprü' sözünden (biçim ve anlam aynı). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: pol, yazi: po̮l, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bridge": po̮l', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

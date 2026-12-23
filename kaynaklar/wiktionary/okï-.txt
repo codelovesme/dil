@@ -1,0 +1,71 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[call]]
+# {{lb|trk-pro|transitive}} to [[read]]
+
+====Alternative reconstructions====
+* {{alter|trk-pro|*hokï-, *hoku-, *oku-}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|xbo}}
+*** {{desc|xbo-vol|وخ|tr=wahï-}}<ref>{{R:xbo:Erdal1993|page=69, 163-164}}</ref>
+**  {{desc|zkz|*ח𐰂𐰵𐰆|tr=haq¹u-}}
+*** {{desc|der=1|zkz|ח𐰂𐰵𐰆𐰺𐰇𐰢|tr=haq¹ur¹üm|ts=(h)oqurüm|qq=hapax legomenon}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|hoqımaq}}
+* Oghuz:
+** {{desc|trk-oat|اُوقِیمَقْ|tr=oqımaq|اُوخِیمَقْ|tr2=oḫımaq}}
+*** {{desc|az|oxumaq}}
+*** {{desc|gag|okumaa}}
+*** {{desctree|ota|اوقومق}}
+** {{desc|slr|oqa|oqu}}
+** {{desc|tk|okamak}}
+* Karluk:
+** {{desc|xqa|اُقیٖدیٖ|tr=okıdı}} {{q|3sg.pst}}
+*** {{desc|chg|اوقومق|tr=oqumaq}}
+**** {{desc|uz|oʻqimoq}}
+**** {{desc|ug|ئوقۇماق}}
+* Kipchak:
+** {{desc|zkh|اوقوماق|tr=oqumaq}}, {{desc|zkh|اوقیماق|tr=oqımaq|nolang=1}}
+** North Kipchak:
+*** {{desc|ba|уҡыу}}
+*** {{desc|tt|уку}}
+** West Kipchak:
+*** {{desc|crh|oqumaq}}
+*** {{desc|kum|охумакъ}}
+*** {{desc|krc|окъургъа}}
+*** {{desc|kdr|}}
+** East Kipchak:
+*** {{desc|ky|окуу}}
+*** {{desc|alt|окур}}
+** South Kipchak:
+*** {{desc|kaa|оқу}}
+*** {{desc|kk|оқу}}
+*** {{desc|nog|окув}}
+* Siberian:
+** {{desc|oui|tr=okï-}}
+** North Siberian:
+*** {{desc|sah|угуй}}
+*** {{desc|dlg|}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|}}
+**** {{desc|kim|}}
+*** Yenisei:
+**** {{desc|ybe|}}
+**** {{desc|kjh|}}
+**** {{desc|cjs|}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=79}}
+* {{R:trk:ESTJa|vol=I|page=439-441}}
+* {{R:trk:VEWT|page=359}}

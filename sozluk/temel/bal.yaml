@@ -1,0 +1,72 @@
+kavram: bal
+ingilizce: honey
+anlam: Arıların yaptığı tatlı besin.
+dogrulandi: false
+kokler:
+- kok: bal
+  koken: türkçe
+  ana_turkce: '*bal'
+  kaynak: clauson; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bal.yaml).
+  tarihi:
+    xqa: bal
+    qwm: bal
+  bicimler:
+    alt: bal
+    atv:
+      bicim: pal
+      tercih: 0.5
+    aze: bal
+    bak: bal
+    chv: pıl
+    cjs: pal
+    crh: bal
+    gag: bal
+    jct: bal
+    kaa: pal
+    kaz: bal
+    kdr: bal
+    kerkuk: bal
+    kir: bal
+    kjh:
+      bicim: bal
+      tercih: 0.25
+    krc: bal
+    kum: bal
+    nog: bal
+    qxq: bal
+    slr: bal
+    sty: pal
+    sty-baraba: pal
+    tat: bal
+    tuk: bal
+    tur: bal
+    uig:
+      bicim: bal
+      tercih: 0.5
+    uum: bal
+    uzb:
+      bicim: bol
+      tercih: 0.5
+- kok: möt
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/möt.yaml).
+  bicimler:
+    alt: möt
+    atv: möt
+    clw: möt
+    kjh: mööt
+    sah: müöt
+    kim: möt
+- kok: asal
+  koken: alıntı:ar
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/asal.yaml).
+  bicimler:
+    ili: äsäl
+    klj: äsäl
+    uig: häsäl
+    uzb: asal
+yok: []
+tarihi_yok: []

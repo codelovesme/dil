@@ -1,0 +1,23 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sur-renk
+anlam: gri; açık kahverengi
+koken: türkçe
+ana_turkce: '*sūr'
+kavramlar:
+- boz
+etimoloji: 'Ana Türkçe *sūr ''gri, boz'' (Wiktionary: Kazakça сұр, Tatarca соры). Fedotov Çuvaşça
+  sără''yı Radloff''taki sur, Tatarca sorı ve Başkurtça horo ile bir sayar. Çuvaşça sur- ''tükürmek''
+  başka köktür.'
+kaynak: elegant-lexicon; northeuralex; cuvasca-etimoloji
+
+taniklar:
+  - {dil: kaa, bicim: sur, yazi: сур, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "gray": сур; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: sur, yazi: сұр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "gray": сұр; apertium-kaz.kaz.lexc: anlamı "grey"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: sür, yazi: сӱр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": сӱр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: horo, yazi: һоро, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "gray": һоро; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: sorı, yazi: соры, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''grey'': соры; Elegant Lexicon, "gray": соры; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 26 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: chv, bicim: sără, yazi: сӑрӑ, kaynak: elegant-lexicon; cuvasca-etimoloji, atif: 'Elegant Lexicon, "gray": сӑрӑ; Fedotov, madde сӑр/сӑрӑ', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+  - {dil: uig, bicim: sur, yazi: سۇر, kaynak: apertium, atif: 'apertium-uig.uig.lexc: anlamı "grey"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

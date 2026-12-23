@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: boz
+anlam: boz, gri
+koken: türkçe
+ana_turkce: '*bōŕ'
+kavramlar:
+- boz
+etimoloji: Ana Türkçe *bōŕ 'gri, bulanık renkli' (Nişanyan; Wiktionary; Clauson s. 389). Moğolca
+  boro 'gri' ile eş kökenlidir; Sibirya dillerindeki bora, boro biçimleri Moğolcadan geri alınmıştır
+  (Tatarintsev).
+kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+  nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: boz, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 389; Wilkens 2021, madde boz (II); Elegant Lexicon, "gray": boz', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: boz, kaynak: clauson; elegant-lexicon, atif: 'Clauson s. 389; Elegant Lexicon, "gray": bōz', denetim: {durum: dogrulandi, bicim: [clauson, elegant-lexicon], anlam: [clauson, elegant-lexicon]}}
+  - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: boz, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: bos, yazi: бос, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: boz, kaynak: northeuralex; elegant-lexicon; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''grey'': boz; Elegant Lexicon, "gray": boz; tatoeba aze_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: buz, yazi: буҙ, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''grey'': буҙ; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: boz, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "gray": boz; apertium-crh.crh.lexc: anlamı "серый"; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: fuyu, bicim: bos, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": bos', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: boz, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": boz', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: boz, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaa.kaa.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: boz, yazi: боз, kaynak: apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'apertium-kaz.kaz.lexc: anlamı "light grey"; UD_Kazakh-KTB: baş biçim; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kerkuk, bicim: boz, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": boz', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: boz, yazi: боз, kaynak: elegant-lexicon; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "gray": боз; apertium-kir.kir.lexc: anlamı "grey"; UD_Kyrgyz-KTMU/TueCL: baş biçim; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: boz, yazi: боз, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "gray": боз; apertium-krc.krc.lexc: anlamı "серый"; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: boz, yazi: боз, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: boz, yazi: боз, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: sty-baraba, bicim: pos, yazi: пос, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": пос', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: boz, kaynak: apertium; tatoeba; wiktionary-ana-turkce, atif: 'apertium-tuk.tuk.lexc: anlamı "grey"; tatoeba tuk_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: böz, yazi: boʻz, kaynak: northeuralex; elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''grey'': bo''z; Elegant Lexicon, "gray": boʻz; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: boz, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''grey'': boz; Elegant Lexicon, "gray": boz; TDK Güncel Türkçe Sözlük, madde boz; Nişanyan Sözlük, madde boz; tatoeba tur_sentences: 9 kez; UD_Turkish-BOUN/IMST: baş biçim; Wiktionary Reconstruction:Proto-Turkic/borᶻ; sayfanın kaynakları: yok', not: Bugün günlük kelime daha çok gri; boz ve kır da kullanılır., denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: pos, yazi: пос, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": пос', not: Kaynakta ak pos/ak poro biçimleri de var., denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

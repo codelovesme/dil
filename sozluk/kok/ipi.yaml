@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ipi
+anlam: ekmek
+koken: belirsiz
+kavramlar:
+- ekmek
+etimoloji: Tatarca ipi 'ekmek'. Köken bilgisi baktığımız kaynaklarda bulunamadı.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: tat, bicim: ipi, yazi: ипи, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''bread'': ипи/икмәк; Elegant Lexicon, "bread": ипи; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 56 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

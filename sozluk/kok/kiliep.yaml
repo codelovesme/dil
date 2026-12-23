@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kiliep
+anlam: ekmek
+koken: alıntı:ru
+kavramlar:
+- ekmek
+etimoloji: Rusça хлеб 'ekmek' sözünden (Wiktionary, Sahaca килиэп maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: kiliäp, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bread": kiliäp', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: hilääme, yazi: һіләәмэ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bread": һіләәмэ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: kiliep, yazi: килиэп, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''bread'': килиэп; Elegant Lexicon, "bread": килиэп; apertium-sah.sah.lexc: anlamı "хлеб"; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: hilääp, yazi: һиләәп, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bread": һиләәп', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

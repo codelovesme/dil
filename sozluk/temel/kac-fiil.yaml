@@ -1,0 +1,51 @@
+kavram: kaç-
+ingilizce: flee, run away
+anlam: Tehlikeden ya da tutulduğu yerden hızla uzaklaşmak.
+dogrulandi: false
+kokler:
+- kok: kaç
+  koken: türkçe
+  ana_turkce: '*kač-'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaç.yaml).
+  tarihi:
+    otk: kaç
+    xqa: kaç
+    qwm: kaç
+  bicimler:
+    alt: kaç
+    aze: kaç
+    bak: kas
+    crh: kaç
+    kir: kaç
+    krc: kaç
+    kum: kaç
+    nog: kaş
+    tat: kaç
+    tuk: gaç
+    tur: kaç
+    uig: kaç
+    uzb: koç
+    kaa: kaş
+    kaz: kaş
+- kok: tez
+  koken: türkçe
+  ana_turkce: '*täŕ-'
+  kaynak: clauson; wilkens-eski-uygurca; tatarintsev-tuvaca; northeuralex; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tez.yaml).
+  tarihi:
+    otk: täz
+  bicimler:
+    tyv: des
+    chv:
+      bicim: tar
+      miras: true
+- kok: küree
+  koken: alıntı:mn
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küree.yaml).
+  bicimler:
+    sah: küree
+yok: []
+tarihi_yok: []

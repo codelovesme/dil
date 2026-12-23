@@ -334,13 +334,14 @@ kaynaklar:
       ~30.000 kayıtlık karşılaştırmalı Türk sözlüğü; 575 çekirdek kavram (uzun
       Swadesh listesi, Doerfer'in listeleri). İran'daki küçük Oğuz çeşitleri
       (Sonkor vb.) dahil.
-    nasil: Biçim sayfaları ör. lxforms.php?lx=snq (dil kodu). Wiktionary'de kaynak olarak kullanılıyor.
+    nasil: Kavram sayfası results.php?form=<İngilizce anlam>; biçim sayfaları ör. lxforms.php?lx=snq (dil kodu). Wiktionary'de kaynak olarak kullanılıyor.
     erisim: acik
     bicim: web
     guven: orta
     durum: denendi
     dogrulama: >-
-      2026-11-12: açıldı (HTTP 200).
+      2026-11-12: açıldı (HTTP 200). 2026-12-23: 16 kavram sayfası (results.php?form=<anlam>)
+      indirildi ve biçimler alındı. Dikkat: sitedeki krc kodu Kırım Karaycasıdır, Karaçay-Balkarca kcb'dir.
 
   - kimlik: savelyev-turkic
     ad: Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)

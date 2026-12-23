@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: möt
+anlam: bal
+koken: alıntı:ru
+kavramlar:
+- bal
+etimoloji: Rusça мёд 'bal' sözünden (Wiktionary, Sahaca мүөт maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: alt, bicim: möt, yazi: мöт, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "honey": мöт', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: möt, yazi: мӧт, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "honey": мӧт', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: möt, yazi: мӧт, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "honey": мӧт', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: mööt, yazi: мӧӧт, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "honey": мӧӧт; apertium-kjh.kjh.lexc: anlamı "мёд"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: sah, bicim: müöt, yazi: мүөт, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''honey'': мүөт; Elegant Lexicon, "honey": мүөт; apertium-sah.sah.lexc: anlamı "мёд"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kim, bicim: möt, yazi: мёот, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "honey": мёот', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
