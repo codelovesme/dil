@@ -7,7 +7,7 @@ kavramlar:
 - eksi
 etimoloji: Ana Türkçe *ekšig 'ekşi' (ekşi- 'ekşimek' fiilinden). Clauson'a göre DLT'den beri;
   bugün Oğuz dillerinde ve Kırım Tatarcasında, öbür dillerde yerini açığ almış.
-kaynak: savelyev-turkic; dankoff-kelly
+kaynak: savelyev-turkic; dankoff-kelly; senglah-heyet; toparli-kipcak
 
 taniklar:
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: ekşi, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -15,9 +15,9 @@ taniklar:
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 47 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: ekşi, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: ekşig, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 105 (Clauson, ekşig); Dankoff & Kelly 1985, dizin, madde äkšig 65', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: ekşi nar örneği., denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: ekşi, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 54, 8 (Clauson, ekşig)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, not: Yazmaların çoğunda acığ., denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: ekşi, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 27, 12 (Clauson, ekşig)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: Türkmence diye., denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: ekşi, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 13a 11 (Clauson, ekşig)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: ekşi, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 45v (Clauson, ekşig)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: ekşi, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 27, 12 (Clauson, ekşig); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde ekşi (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: Türkmence diye., denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: ekşi, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 13a 11 (Clauson, ekşig); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde ekşi (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: ekşi, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Senglâh 45v (Clauson, ekşig); Senglâh (Heyet 2021), madde ekşi', denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
 
 yok:
   atv: yerine acığ (açığ)

@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 21/40 · ağızlar 0/89 · duraklar 5/7 · tanık 26 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓13 ◑8 ◐5**
+**seviye 0 · diller 21/40 · ağızlar 0/89 · duraklar 5/7 · tanık 26 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓14 ◑8 ◐4**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -35,7 +35,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 11. yy | Karahanlıca |  | **takı** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 466 (Kaş. III 226); Dankoff & Kelly 1985, dizin, madde taqï 545 | ✓ doğrulandı |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **dağı** | دخی | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/takï; sayfanın kaynakları: clauson, nisanyan, rasanen | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **dağı** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 466 | ◐ tek kaynak |
-| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **dağı** | تاقی | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 466 (Vel. 257) | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **dağı** | تاقی | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [abuska-guzeldir](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — Clauson s. 466 (Vel. 257); Abuşka (Güzeldir 2002), madde Dağı | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -79,5 +79,6 @@ Notlar:
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 3 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık

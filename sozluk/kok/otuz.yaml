@@ -7,7 +7,7 @@ kavramlar:
 - otuz
 etimoloji: Ana Türkçe *otuz (Clauson'a göre aslı ottuz). Bütün kollarda (otuz, otız, utız,
   odus; Saha otut); Çuvaşça vătăr.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; bulut-idrak; senglah-heyet; toparli-kipcak
 
 taniklar:
   - dil: tur
@@ -53,10 +53,10 @@ taniklar:
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: ottuz, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 142 (Clauson, ottuz); Dankoff & Kelly 1985, dizin, madde ottuz 83', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: Yağma'da 'üç' anlamında kullanıldığını da yazar., denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yuzyil: 13, bicim: otuz, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 240 (Clauson, ottuz)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: otuz, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 82, 4 (Clauson, ottuz); Tatoeba''da 9 kez', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: otuz, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 22, 10 (Clauson, ottuz)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: otuz, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 15 (Clauson, ottuz)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: otuz, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 60b 9 (Clauson, ottuz)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: otuz, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 62v (Clauson, ottuz)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: otuz, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 22, 10 (Clauson, ottuz); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde otuz (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: otuz, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 15 (Clauson, ottuz); Bulut 2019, İdrâk yazmaları, madde otuz, V 4a/18', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: otuz, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 60b 9 (Clauson, ottuz); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde otuz (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: otuz, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Senglâh 62v (Clauson, ottuz); Senglâh (Heyet 2021), madde otuz/ottuz', denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
 
 yok: {}
 tarihi_yok: {}

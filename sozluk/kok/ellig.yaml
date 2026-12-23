@@ -6,7 +6,7 @@ ana_turkce: '*ällig'
 kavramlar:
 - elli
 etimoloji: Ana Türkçe *ällig. Bütün kollarda (elli, ellik, ille, elüü, elig); Çuvaşça allă.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; senglah-heyet; toparli-kipcak
 
 taniklar:
   - dil: tur
@@ -48,10 +48,10 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: ellig, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 365 (Clauson, 1 ellig)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: xqa, yuzyil: 13, bicim: ellig, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 74-5 (Clauson, 1 ellig)', not: elli de., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: elli, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 81, 14 (Clauson, 1 ellig)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: ellig, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 49; Nehcü''l-Feradis 96 (Clauson, 1 ellig)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: elli, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 22, 12 (Clauson, 1 ellig)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: elli, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 21 (Clauson, 1 ellig)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: ellig, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 71, Senglâh 113r (Clauson, 1 ellig)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: ellig, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 49; Nehcü''l-Feradis 96 (Clauson, 1 ellig); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 58', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: elli, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 22, 12 (Clauson, 1 ellig); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde elli (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: elli, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 21 (Clauson, 1 ellig); Bulut 2019, İdrâk yazmaları, madde elli, V 5b/20', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: ellig, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Abuşka 71, Senglâh 113r (Clauson, 1 ellig); Senglâh (Heyet 2021), madde illik', not: 'Kısmen doğrulandı: kelime ve anlam Heyet''in Senglâh okumasında de var, ama okunuş illik''tir; Arap harfli yazı e/i ayırmaz.', denetim: {durum: kismen, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
 
 yok: {}
 tarihi_yok: {}

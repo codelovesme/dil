@@ -6,11 +6,11 @@ kavramlar:
 - nicin
 etimoloji: ne + üçün 'için' birleşmesi. Ayrı yazılmış biçimi ne üçün Eski Türkçeden beri var (Clauson
   s. 774).
-kaynak: clauson; tdk-portal; nisanyan; wilkens-eski-uygurca
+kaynak: clauson; tdk-portal; nisanyan; wilkens-eski-uygurca; seyh-suleyman-durgut
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Manici ve Budacı metinler, bicim: ne üçün, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 774 (M III 6, 7; PP 4, 5); Wilkens 2021, madde nä üčün', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: ne üçün, kaynak: clauson, atif: Clauson s. 774 (San. 322r), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: ne üçün, kaynak: clauson; seyh-suleyman-durgut, atif: 'Clauson s. 774 (San. 322r); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde niçün', not: 'Kısmen doğrulandı: kelime ve anlam Şeyh Süleyman''da de var, ama okunuş niçün''dür.', denetim: {durum: kismen, bicim: [clauson, seyh-suleyman-durgut], anlam: [clauson, seyh-suleyman-durgut]}}
   - {dil: tur, bicim: niçin, kaynak: tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde niçin; Nişanyan Sözlük, madde niçin; apertium-tur.tur.lexc: anlamı "why"; tatoeba tur_sentences: 1068 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal, nisanyan, apertium]}}
   - {dil: gag, bicim: neçin, kaynak: tatoeba, atif: 'tatoeba gag_sentences: 2 kez', denetim: {durum: kismen, bicim: [tatoeba]}}
   - {dil: crh, bicim: niçün, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}

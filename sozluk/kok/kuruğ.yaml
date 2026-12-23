@@ -7,7 +7,7 @@ kavramlar:
 - kuru
 etimoloji: Ana Türkçe kur- 'kurumak' + -ïg. Bütün kollarda (kuru, koro, xuruğ, kuruk); Kıpçak
   ve Sayan dillerinde kur- + -gak > kurğak; Saha kuraanax.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -60,11 +60,11 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: kuruğ, anlam: boş yere, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 467 (Clauson, 1 kuruğ); DTS 1969, madde QURUΓ (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: kuruğ, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 219 (Clauson, 1 kuruğ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: kurı, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 54, 13 (Clauson, 1 kuruğ)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, not: kuru da., denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: kuru, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 145; Nehcü''l-Feradis 8 (Clauson, 1 kuruğ)', not: 'kurı, kuruğ da.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: kuru, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 6, 1; 27, 1 (Clauson, 1 kuruğ)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: kuru, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 69 (Clauson, 1 kuruğ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: kuru, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 12a 3 (Clauson, 1 kuruğ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: kuruğ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 339, Senglâh 286r (Clauson, 1 kuruğ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: kuru, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 145; Nehcü''l-Feradis 8 (Clauson, 1 kuruğ); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 90', not: 'kurı, kuruğ da. Kısmen doğrulandı: kelime ve anlam Eckmann''ın okumasında de var, ama okunuş quruğ''dur; Clauson da kuruğ biçimini not eder.', denetim: {durum: kismen, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: kuru, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 6, 1; 27, 1 (Clauson, 1 kuruğ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde kuru (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: kuru, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 69 (Clauson, 1 kuruğ); Bulut 2019, İdrâk yazmaları, madde kuru, V 22a/21', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: kuru, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 12a 3 (Clauson, 1 kuruğ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde körü (TZ)', not: 'Kısmen doğrulandı: kelime ve anlam Toparlı''da de var, ama okunuş körü''dür.', denetim: {durum: kismen, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: kuruğ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Abuşka 339, Senglâh 286r (Clauson, 1 kuruğ); Abuşka (Güzeldir 2002), madde Kuruğ', denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
 
 yok:
   sty-baraba: yerine kak (kak-kuru)

@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 10 (kaynaklı %100) · kaynak 9 · yabancı kayıt 2 · denetim ✓4 ◐6**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 10 (kaynaklı %100) · kaynak 11 · yabancı kayıt 2 · denetim ✓5 ◑2 ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -33,16 +33,18 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 |---|---|---|---|---|---|---|---|---|
 | 11. yy | Karahanlıca | Kâşgar | **çek** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT II 21 (Clauson, çek-); Dankoff & Kelly 1985, dizin, madde čäk- 274 | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **çek** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. (Clauson, çek-) | ◐ tek kaynak |
-| 14. yy | Kuman-Kıpçakça | Kahire | **çek** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk 44 (Clauson, çek-) | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Kahire | **çek** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — İdrâk 44 (Clauson, çek-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde çek- (Kİ) | ◑ kısmen |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **çek** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Rifat 121 (Clauson, çek-) | ◐ tek kaynak |
-| 15. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **çek** |  | et-Tuhfetü'z-Zekiyye |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tuhfe 12a 4 (Clauson, çek-) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **çek** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Abuşka 241, Senglâh 219v (Clauson, çek-) | ◐ tek kaynak |
+| 15. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **çek** |  | et-Tuhfetü'z-Zekiyye |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Tuhfe 12a 4 (Clauson, çek-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde çek- (TZ) | ✓ doğrulandı |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **çek** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [senglah-heyet](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — Abuşka 241, Senglâh 219v (Clauson, çek-); Senglâh (Heyet 2021), madde çiker (gramer bölümü) | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 Notlar:
 
 - 11. yy, Karahanlıca: Clauson'a göre asıl anlamı belirsiz; 'çekmek' sonradan yaygınlaşır.
+- 14. yy, Kuman-Kıpçakça: Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu'nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.
+- 16.–18. yy, Harezm Türkçesi ve Çağatayca: Kısmen doğrulandı: kelime ve anlam Heyet'in Senglâh okumasında de var, ama okunuş çik-'tir; Arap harfli yazı e/i ayırmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -85,8 +87,10 @@ Notlar:
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 4 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 3 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık

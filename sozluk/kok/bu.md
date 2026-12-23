@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 11/89 · duraklar 5/7 · tanık 50 (kaynaklı %100) · kaynak 25 · yabancı kayıt 2 · denetim ✓24 ◑1 ◐25**
+**seviye 0 · diller 30/40 · ağızlar 11/89 · duraklar 5/7 · tanık 50 (kaynaklı %100) · kaynak 28 · yabancı kayıt 2 · denetim ✓28 ◑1 ◐21**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -35,11 +35,11 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | 9.–14. yy | Eski Türkçe | Turfan | **bu** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Wilkens 2021, madde bo | ◑ kısmen |
 | 11. yy | Karahanlıca | Kâşgar | **bu** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Dankoff & Kelly 1985, dizin, madde bu 535 | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **bu** |  | Atebetü'l-Hakayık; Karahanlıca Kur'an tefsiri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
-| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **bu** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 50, 14 | ◐ tek kaynak |
-| 13. yy | Harezm Türkçesi ve Çağatayca | Harezm | **bu** |  | Harezm Türkçesi metinleri; Oğuz Kağan destanı |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
+| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **bu** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Houtsma 50, 14; Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde bu (TA) | ✓ doğrulandı |
+| 13. yy | Harezm Türkçesi ve Çağatayca | Harezm | **bu** |  | Harezm Türkçesi metinleri; Oğuz Kağan destanı |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 2 | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **bu** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Grønbech s. 67 | ◐ tek kaynak |
-| 14. yy | Kuman-Kıpçakça | Kahire | **bu** |  | Kitâbü'l-İdrâk; Bulgatü'l-Müştâk | Ebû Hayyân ve öteki Memlük sözlükçüleri (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
-| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **bu** |  | Kutb: Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [najip-xiv](../../kaynaklar/KAYNAKLAR.md#najip-xiv) | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Kahire | **bu** |  | Kitâbü'l-İdrâk; Bulgatü'l-Müştâk | Ebû Hayyân ve öteki Memlük sözlükçüleri (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [bulut-idrak](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — Bulut 2019, İdrâk yazmaları, madde bu, V 8a/3 | ✓ doğrulandı |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **bu** |  | Kutb: Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [najip-xiv](../../kaynaklar/KAYNAKLAR.md#najip-xiv), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 2 | ✓ doğrulandı |
 | 14. yy | Ortak Türkçe |  | **bu** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
 | 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **bu** |  | Çağatay edebî dili; Senglâh |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [senglah](../../kaynaklar/KAYNAKLAR.md#senglah) | ✓ doğrulandı |
 
@@ -111,6 +111,7 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 11 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 8 tanık
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 6 tanık
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 2 tanık
 - [Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)](../../kaynaklar/KAYNAKLAR.md#dinar-2015) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
@@ -118,7 +119,9 @@ Notlar:
 - [Nadjip 1979 — XIV. yüzyıl Türk dillerinin tarihî-karşılaştırmalı sözlüğü (Rusça)](../../kaynaklar/KAYNAKLAR.md#najip-xiv) — 1 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
+- [Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — 1 tanık
 - [Mirza Mehdi Han — Senglâh (1759-60; Clauson 1960 tıpkıbasım)](../../kaynaklar/KAYNAKLAR.md#senglah) — 1 tanık
 - [Efendioğlu, S. 2018 — Ağrı ili ağızlarından derlemeler (Atatürk Üniv. SBED 22/3)](../../kaynaklar/KAYNAKLAR.md#efendioglu-2018) — 1 tanık
 - [Acar, E. 2025 — Sinop ili ağızlarında zarf-fiil ekleri (SUTAD 66)](../../kaynaklar/KAYNAKLAR.md#acar-2025) — 1 tanık

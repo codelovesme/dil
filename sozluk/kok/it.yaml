@@ -7,7 +7,7 @@ kavramlar:
 - it-fiil
 etimoloji: Ana Türkçe *it- 'itmek'. DLT'den beri; bütün kollarda (it-, et-, iter-, iştär-).
   Clauson'a göre Kırgız, Kazak, Özbek iter- yeni bir türev.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; bulut-idrak
 
 taniklar:
   - dil: eski-anadolu
@@ -53,7 +53,7 @@ taniklar:
   - {atif: nadzip1968, bicim: iştär, dil: uig, kaynak: savelyev-turkic, not: iştir de., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; UD_Uzbek-UzUDT/UT: baş biçim', bicim: itar, dil: uzb, kaynak: savelyev-turkic; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, universal-dependencies], anlam: [savelyev-turkic]}}
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: it, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 171; III 137 (Clauson, 1 it-); Dankoff & Kelly 1985, dizin, madde it- 95', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: it, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 8 (Clauson, 1 it-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: it, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 8 (Clauson, 1 it-); Bulut 2019, İdrâk yazmaları, madde it, V 2b/2-3', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: it, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 16a 2 (Clauson, 1 it-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 16-18, bicim: it, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 42-3, Senglâh 93 (Clauson, 1 it-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 

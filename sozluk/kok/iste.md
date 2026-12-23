@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 5/7 · tanık 12 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓4 ◑4 ◐4**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 5/7 · tanık 12 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓5 ◑4 ◐3**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -34,7 +34,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 11. yy | Karahanlıca |  | **iste** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 243 (Kaş. I 272); Dankoff & Kelly 1985, dizin, madde istä- 139 | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **izde** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 243 (CCI, CCG) | ◐ tek kaynak |
 | 14.–16. yy | Eski Anadolu Türkçesi |  | **iste** |  | Osmanlı metinleri (Tarama Sözlüğü) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 243 (TTS I 391) | ◐ tek kaynak |
-| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **iste** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 243 (Vel. 59; San. 101r) | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **iste** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [senglah-heyet](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — Clauson s. 243 (Vel. 59; San. 101r); Senglâh (Heyet 2021), madde istemek | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -85,6 +85,7 @@ Notlar:
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık

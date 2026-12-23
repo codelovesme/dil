@@ -6,7 +6,7 @@ ana_turkce: '*āk-'
 kavramlar:
 - ak-fiil
 etimoloji: Ana Türkçe *ak- 'akmak'. Bütün kollarda (ak-, ax-, ok-).
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; nehcul-feradis-eckmann; senglah-heyet; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -66,11 +66,11 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: ak, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 669, 943 (Clauson, ak-); DTS 1969, madde AQ- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: ak, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 47 (Clauson, ak-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: ak, anlam: akmak; akın etmek, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 34, 7-11 (Clauson, ak-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: ak, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 9; Nehcü''l-Feradis 57, 161 (Clauson, ak-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: ak, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 9; Nehcü''l-Feradis 57, 161 (Clauson, ak-); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 57', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: ak, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 7, 3 (Clauson, ak-)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: ak, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 17-18 (Clauson, ak-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: ak, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 20a 8 (Clauson, ak-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: ak, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 44 (Clauson, ak-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: ak, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 17-18 (Clauson, ak-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde ak- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: ak, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 20a 8 (Clauson, ak-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde ak- (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: ak, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Senglâh 44 (Clauson, ak-); Senglâh (Heyet 2021), madde aktı', denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
 
 yok:
   sah: yerine süür (süür)

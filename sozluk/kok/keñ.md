@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 1/89 · duraklar 5/7 · tanık 33 (kaynaklı %100) · kaynak 12 · yabancı kayıt 3 · denetim ✓20 ◐13**
+**seviye 0 · diller 27/40 · ağızlar 1/89 · duraklar 5/7 · tanık 33 (kaynaklı %100) · kaynak 15 · yabancı kayıt 3 · denetim ✓23 ◐10**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (3 tanık)
@@ -37,10 +37,10 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **keñ** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 3649 (Clauson, keg); DTS 1969, madde KEŊ (QB) | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **keñ** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 172 (Clauson, keg) | ◐ tek kaynak |
 | 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **keñ** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 27, 15 (Clauson, keg) | ◐ tek kaynak |
-| 14. yy | Kuman-Kıpçakça | Kahire | **ken** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk 85 (Clauson, keg) | ◐ tek kaynak |
-| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **keñ** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 96; Nehcü'l-Feradis 24 (Clauson, keg) | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Kahire | **ken** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [bulut-idrak](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — İdrâk 85 (Clauson, keg); Bulut 2019, İdrâk yazmaları, madde ken, V 27a/21 | ✓ doğrulandı |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **keñ** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Kutb 96; Nehcü'l-Feradis 24 (Clauson, keg); Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 24 | ✓ doğrulandı |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **geñ** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 55, 3 (Clauson, keg) | ◐ tek kaynak |
-| 15. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **keñ** |  | et-Tuhfetü'z-Zekiyye |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tuhfe 38a 13 (Clauson, keg) | ◐ tek kaynak |
+| 15. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **keñ** |  | et-Tuhfetü'z-Zekiyye |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Tuhfe 38a 13 (Clauson, keg); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde keñ (TZ) | ✓ doğrulandı |
 | 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **keñ** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Abuşka 361, Senglâh 316v (Clauson, keg) | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -95,5 +95,8 @@ Notlar:
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
+- [Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık

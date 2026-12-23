@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 17/40 · ağızlar 0/89 · duraklar 5/7 · tanık 22 (kaynaklı %95) · kaynak 9 · yabancı kayıt 1 · denetim ✓5 ◑8 ◐8 ⚠1**
+**seviye 0 · diller 17/40 · ağızlar 0/89 · duraklar 5/7 · tanık 22 (kaynaklı %95) · kaynak 10 · yabancı kayıt 1 · denetim ✓6 ◑8 ◐7 ⚠1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -35,13 +35,14 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 | 11. yy | Karahanlıca |  | **karındaş** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 662 (Kaş. I 407); Dankoff & Kelly 1985, dizin, madde qarïndaš 205 | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **karındaş** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 662 (CCI, CCG) | ◐ tek kaynak |
 | 14.–16. yy | Eski Anadolu Türkçesi |  | **karındaş** |  | Osmanlı metinleri (Tarama Sözlüğü) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 662 (TTS I 424) | ◐ tek kaynak |
-| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **kardaş** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 662 (San. 271v) | ◐ tek kaynak |
+| 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **kardaş** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [seyh-suleyman-durgut](../../kaynaklar/KAYNAKLAR.md#seyh-suleyman-durgut) — Clauson s. 662 (San. 271v); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde kardaş | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 Notlar:
 
 - 8.–14. yy, Eski Türkçe: Kısmen doğrulandı: kelime ve anlam Wilkens'te de var, ama okunuş karıntaš.
+- 15.–18. yy, Harezm Türkçesi ve Çağatayca: Şeyh Süleyman'ın sözlüğü (1882) Senglâh'tan ayrı bir eserdir ve daha geçtir; kelimeyi Çağataycada doğrular, Senglâh'taki yeri değil.
 
 ## Yaşayan diller ve ağızlar
 
@@ -74,5 +75,6 @@ Notlar:
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#seyh-suleyman-durgut) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık

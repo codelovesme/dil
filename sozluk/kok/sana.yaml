@@ -6,7 +6,7 @@ ana_turkce: '*sana-'
 kavramlar: [say, dusun]
 etimoloji: sana- 'saymak' (*sā- 'saymak' tabanından). Kıpçak, Karluk, Kırgız, Sibirya dillerinde;
   Eski Türkçe sana-; Başkurtça hana-.
-kaynak: savelyev-turkic; dankoff-kelly; dts
+kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak
 
 taniklar:
   - {atif: clauson1972, bicim: sana, dil: otk, kaynak: savelyev-turkic, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), yuzyil: 8-14, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
@@ -33,8 +33,8 @@ taniklar:
   - {atif: 'DLT III 274 (Clauson, sa:na:-); Dankoff & Kelly 1985, dizin, madde sana- 565', bicim: sana, dil: xqa, kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), kaynak: dlt; clauson; dankoff-kelly, metin: Dîvânu Lugâti't-Türk, yer: Kâşgar, yuzyil: 11, denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {atif: 'At. 60 (Clauson, sa:na:-); DTS 1969, madde SANA- (Юг)', bicim: sana, dil: xqa, kaynak: clauson; dts, metin: Atebetü'l-Hakayık, yuzyil: 13, denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {atif: 'Melioranskiy 29, 1 (Clauson, sa:na:-)', bicim: sana, dil: aze, kaydeden: İbn Mühennâ (Arapça sözlük), kaynak: ibn-muhenna; clauson, metin: İbn Mühennâ Lügati, yabanci: true, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {atif: 'Houtsma 22, 2; 42, 5 (Clauson, sa:na:-)', bicim: sana, dil: qwm, kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, kaynak: houtsma-leiden; clauson, metin: Leiden yazması Arapça-Türkçe sözlük (1245), yabanci: true, yer: Memlük Mısır'ı, yuzyil: 13, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {atif: 'İdrâk 60 (Clauson, sa:na:-)', bicim: sana, dil: qwm, kaydeden: Ebû Hayyân (Arapça), kaynak: kitab-idrak; clauson, metin: Kitâbü'l-İdrâk, yabanci: true, yer: Kahire, yuzyil: 14, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
+  - {atif: 'Houtsma 22, 2; 42, 5 (Clauson, sa:na:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde sana- (TA)', bicim: sana, dil: qwm, kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, kaynak: houtsma-leiden; clauson; toparli-kipcak, metin: Leiden yazması Arapça-Türkçe sözlük (1245), yabanci: true, yer: Memlük Mısır'ı, yuzyil: 13, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {atif: 'İdrâk 60 (Clauson, sa:na:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde sana- (Kİ)', bicim: sana, dil: qwm, kaydeden: Ebû Hayyân (Arapça), kaynak: kitab-idrak; clauson; toparli-kipcak, metin: Kitâbü'l-İdrâk, yabanci: true, yer: Kahire, yuzyil: 14, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
   - {atif: 'Abuşka 279-80, Senglâh 234v (Clauson, sa:na:-)', bicim: sana, dil: chg, kaynak: clauson, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', yuzyil: 16-18, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {anlam: düşünmek, atif: baskakov1985, bicim: sana, dil: atv, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {anlam: düşünmek, atif: baskakov1947, bicim: sana, dil: alt, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

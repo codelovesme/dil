@@ -7,7 +7,7 @@ kavramlar:
 - kork
 etimoloji: Ana Türkçe *kork-. Neredeyse bütün dillerde; Sibirya'da koruk-, xorıx-, Sayan'da
   kort-.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; nehcul-feradis-eckmann; seyh-suleyman-durgut; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -60,11 +60,11 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: kork, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 656, 983 (Clauson, kork-); DTS 1969, madde QORQ- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: kork, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 214 (Clauson, kork-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: kork, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 25, 11 (Clauson, kork-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: kork, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 141; Nehcü''l-Feradis 11 (Clauson, kork-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: kork, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 39, 18 (Clauson, kork-)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: kork, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 141; Nehcü''l-Feradis 11 (Clauson, kork-); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 10', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: kork, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 39, 18 (Clauson, kork-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde kork- (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: kork, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 70 (Clauson, kork-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: koruk, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 6a 1 (Clauson, kork-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: kork, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 285r (Clauson, kork-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16-18, bicim: kork, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; seyh-suleyman-durgut, atif: 'Senglâh 285r (Clauson, kork-); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde korkmak', not: 'Şeyh Süleyman''ın sözlüğü (1882) Senglâh''tan ayrı bir eserdir ve daha geçtir; kelimeyi Çağataycada doğrular, Senglâh''taki yeri değil.', denetim: {durum: dogrulandi, bicim: [clauson, seyh-suleyman-durgut], anlam: [clauson, seyh-suleyman-durgut]}}
 
 yok:
   dlg: yerine kuttan (kuttan)

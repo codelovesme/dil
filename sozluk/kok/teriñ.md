@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 6/7 · tanık 35 (kaynaklı %100) · kaynak 12 · yabancı kayıt 3 · denetim ✓19 ◑1 ◐15**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 6/7 · tanık 35 (kaynaklı %100) · kaynak 14 · yabancı kayıt 3 · denetim ✓20 ◑2 ◐13**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -35,11 +35,11 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 8.–14. yy | Eski Türkçe |  | **teriñ** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — TT VI 360; Suv. 202; TT VII 42 (Clauson, teriŋ); Wilkens 2021, madde täriŋ (yazım değişkeni: e > ä) | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Kâşgar | **teriñ** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT III 370 (Clauson, teriŋ); Dankoff & Kelly 1985, dizin, madde täriŋ 606 | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **teriñ** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 300 (Clauson, teriŋ) | ◐ tek kaynak |
-| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **terin** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 7, 1 (Clauson, teriŋ) | ◐ tek kaynak |
+| 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **terin** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Houtsma 7, 1 (Clauson, teriŋ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde terin (TA) | ✓ doğrulandı |
 | 13. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **deren** |  | Ali, Kıssa-i Yusuf |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — 'Ali 37 (Clauson, teriŋ) | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **tereñ** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde tereng | ✓ doğrulandı |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **deriñ** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Rifat 153 (Clauson, teriŋ) | ◐ tek kaynak |
-| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **teriñ** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Senglâh 193v (Clauson, teriŋ) | ◐ tek kaynak |
+| 16.–18. yy | Harezm Türkçesi ve Çağatayca |  | **teriñ** |  | Çağatayca sözlükler (Abuşka, Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [seyh-suleyman-durgut](../../kaynaklar/KAYNAKLAR.md#seyh-suleyman-durgut) — Senglâh 193v (Clauson, teriŋ); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde tereng | ◑ kısmen |
 | 16.–19. yy | Türkiye Türkçesi |  | **deriñ** | دریڭ | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/täriŋ; sayfanın kaynakları: clauson, estja, rasanen | ◑ kısmen |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -48,6 +48,7 @@ Notlar:
 
 - 8.–14. yy, Eski Türkçe: teriñ kuduğ 'derin kuyu'.
 - 11. yy, Karahanlıca: Kâşgarlı Oğuzların da teriñ dediğini, 'derin bilge' deyimini kaydeder.
+- 16.–18. yy, Harezm Türkçesi ve Çağatayca: Kısmen doğrulandı: kelime ve anlam Şeyh Süleyman'da de var, ama okunuş tereng'dir.
 - 16.–19. yy, Türkiye Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
 
 ## Yaşayan diller ve ağızlar
@@ -97,3 +98,5 @@ Notlar:
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
+- [Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#seyh-suleyman-durgut) — 1 tanık

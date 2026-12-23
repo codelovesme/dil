@@ -11,7 +11,7 @@ etimoloji: >-
   dönemde kalın ünlülüdür (baŋa, maŋa). Başta b- > m- değişimi (genizsil ünsüzden önce)
   çok erken başlamıştır; Oğuz dışındaki dillerde men/min olmuştur. Çuvaşça epĕ
   b-'nin düştüğü ayrı bir gelişmedir.
-kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar; wilkens-eski-uygurca; dankoff-kelly
+kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar; wilkens-eski-uygurca; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -118,27 +118,27 @@ taniklar:
     yuzyil: 13
     bicim: bän / män
     metin: Harezm Türkçesi metinleri
-    kaynak: clauson
-    atif: s. 346
-    not: İki biçim yan yana kullanılır.
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; nehcul-feradis-eckmann
+    atif: 's. 346; Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 6'
+    not: 'İki biçim yan yana kullanılır. Kısmen doğrulandı: kelime ve anlam Eckmann''ın okumasında de var, ama yalnız men biçimi görüldü, bän görülmedi.'
+    denetim: {durum: kismen, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}
   - dil: chg
     yer: Harezm ve Altın Orda
     yuzyil: 14
     bicim: män
-    metin: Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis
-    kaynak: clauson; najip-xiv
-    atif: s. 346
-    denetim: {durum: tek-kaynak, bicim: [clauson, najip-xiv], anlam: [clauson, najip-xiv]}
+    metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis'
+    kaynak: clauson; najip-xiv; nehcul-feradis-eckmann
+    atif: 's. 346; Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 6'
+    denetim: {durum: dogrulandi, bicim: [clauson, najip-xiv, nehcul-feradis-eckmann], anlam: [clauson, najip-xiv, nehcul-feradis-eckmann]}
   - dil: qwm
     yer: Memlük Mısır'ı
     yuzyil: 13
     bicim: män
     metin: Leiden yazması Arapça-Türkçe sözlük (1245)
-    kaynak: houtsma-leiden; clauson
-    atif: Houtsma 50, 9
+    kaynak: houtsma-leiden; clauson; toparli-kipcak
+    atif: 'Houtsma 50, 9; Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde men (TA)'
     kaydeden: Memlük sarayında Arapça yazan bir sözlükçü
-    denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}
+    denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
@@ -153,13 +153,13 @@ taniklar:
     yer: Kahire
     yuzyil: 14
     bicim: män
-    metin: Kitâbü'l-İdrâk, Bulgatü'l-Müştâk, et-Tuhfetü'z-Zekiyye
-    kaynak: clauson
-    atif: s. 346
+    metin: 'Kitâbü''l-İdrâk, Bulgatü''l-Müştâk, et-Tuhfetü''z-Zekiyye'
+    kaynak: clauson; bulut-idrak
+    atif: 's. 346; Bulut 2019, İdrâk yazmaları, madde men, V 28b/18'
     kaydeden: Ebû Hayyân ve öteki Memlük sözlükçüleri (Arapça)
     yabanci: true
     not: Kıpçak kaynaklarında b-/m- yer yer değişir; Bulgat'ta benim de geçer.
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    denetim: {durum: dogrulandi, bicim: [clauson, bulut-idrak], anlam: [clauson, bulut-idrak]}
   - dil: oguz
     boy: Türkmen
     yer: Kahire (Memlük kaynağında)
@@ -176,9 +176,9 @@ taniklar:
     yuzyil: 15
     bicim: män
     metin: el-Kavânînü'l-Külliye
-    kaynak: clauson
-    atif: s. 346
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; toparli-kipcak
+    atif: 's. 346; Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde men (KK)'
+    denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}
   - dil: aze
     yer: Azerbaycan (İlhanlı dönemi)
     yuzyil: 14

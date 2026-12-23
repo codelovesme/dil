@@ -9,13 +9,13 @@ kavramlar:
 etimoloji: 'Ana Türkçe *tile- ''dilemek, istemek''; Eski Türkçe, Kafkas Kıpçak, Azerbaycan ve Sayan
   dillerinde ''sormak, istemek''. Clauson: asıl anlamı ''aramak'', sonra ''istemek'' ve ''birinden
   bir şey istemek'' (s. 492); bütün büyük öbeklerde yaşar.'
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; dankoff-kelly
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; dankoff-kelly; abuska-guzeldir
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: tile, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 492 (Tonyukuk 23; M I 23, 30); Wilkens 2021, madde tilä-', anlam: istemek, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: tile, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 492 (Kaş. III 271); Dankoff & Kelly 1985, dizin, madde tilä- 563', anlam: istemek, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: tile, kaynak: clauson, atif: 'Clauson s. 492 (CCI, CCG)', anlam: istemek, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: tile, kaynak: clauson, atif: Clauson s. 492 (San. 199r), anlam: istemek, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: tile, kaynak: clauson; abuska-guzeldir, atif: 'Clauson s. 492 (San. 199r); Abuşka (Güzeldir 2002), madde Tilemek', anlam: istemek, denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)

@@ -483,7 +483,10 @@ Kurallar:
 
   Bağımsızlık sayılırken aynı kaynaktan aktarılan eserler bir sayılır (ör. DLT'yi
   Clauson'dan okuduysak `dlt; clauson` tek kaynaktır; Clauson Codex Cumanicus'u
-  Grønbech'ten aldığı için `gronbech-kuman; clauson` da tek kaynaktır). **Wiktionary bir aracıdır:**
+  Grønbech'ten aldığı için `gronbech-kuman; clauson` da tek kaynaktır;
+  Kitâbü'l-İdrâk'te Toparlı ile Clauson aynı 1931 yayınını kullanır, bu tanıklar `kismen`
+  sayılır, yazmaları okuyan `bulut-idrak` ise bağımsızdır). Aynı yazmanın iki ayrı
+  araştırmacı tarafından yapılmış iki okuması bağımsız sayılır. **Wiktionary bir aracıdır:**
   tanığın atfına okunan sayfa ve o sayfanın gösterdiği kaynaklar yazılır
   ("Wiktionary <sayfa>; sayfanın kaynakları: clauson, estja"); bu kaynaklardan biri
   tanıkta zaten varsa Wiktionary ayrıca sayılmaz. Arap harfli Eski Anadolu ve

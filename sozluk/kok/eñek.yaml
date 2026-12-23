@@ -7,7 +7,7 @@ kavramlar:
 - cene
 etimoloji: Ana Türkçe *eŋek 'çene'. Eski Uygurca eñek; Kıpçak, Karluk, Kırgız, Sibirya dillerinde
   (iyek, eyäk, eek); Saha señiye, Dolgan häñiyä.
-kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly
+kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   - dil: qwm
@@ -47,10 +47,10 @@ taniklar:
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: señiye, dil: sah, kaynak: savelyev-turkic; apertium, yazi: сэҥийэ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: inäk, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: eñek, anlam: çene kemikleri, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 135 (Clauson, eŋek); Dankoff & Kelly 1985, dizin, madde äŋäk 80', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: eñek, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 51; Nehcü''l-Feradis 382 (Clauson, eŋek)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: eñek, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 23, 25 (Clauson, eŋek)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: eñek, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 12b 5 (Clauson, eŋek)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: eñek, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 31, 83; Senglâh 118r (Clauson, eŋek)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: eñek, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 51; Nehcü''l-Feradis 382 (Clauson, eŋek); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 382', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: eñek, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 23, 25 (Clauson, eŋek); Bulut 2019, İdrâk yazmaları, madde enek, V 6b/8-9', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: eñek, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 12b 5 (Clauson, eŋek); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde eñeg (TZ)', not: 'Kısmen doğrulandı: kelime ve anlam Toparlı''da de var, ama okunuş sonda g iledir (eñeg).', denetim: {durum: kismen, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: eñek, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Abuşka 31, 83; Senglâh 118r (Clauson, eŋek); Abuşka (Güzeldir 2002), madde Engek', denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
 
 yok:
   aze: yerine çänä (çene)

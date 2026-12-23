@@ -7,7 +7,7 @@ kavramlar:
 - ufle
 etimoloji: Ana Türkçe *ēs- 'esmek'. Oğuz, Kıpçak ve Karluk dillerinde (es-, is-, äs-, ös-);
   Halaçça häs-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; dts
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; dts; senglah-heyet; toparli-kipcak
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var', bicim: äs, dil: aze, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -28,9 +28,9 @@ taniklar:
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: es, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 63 (Clauson, 1 es-); DTS 1969, madde ES- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: es, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 61, 84 (Clauson, 1 es-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: es, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 52; Nehcü''l-Feradis 343 (Clauson, 1 es-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: es, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 44, 8 (Clauson, 1 es-)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: es, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 13 (Clauson, 1 es-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
-  - {dil: chg, yuzyil: 16-18, bicim: es, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 58, Senglâh 101r (Clauson, 1 es-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: es, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 44, 8 (Clauson, 1 es-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde es- (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: es, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 13 (Clauson, 1 es-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde es- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
+  - {dil: chg, yuzyil: 16-18, bicim: es, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Abuşka 58, Senglâh 101r (Clauson, 1 es-); Senglâh (Heyet 2021), madde ismek', not: 'Kısmen doğrulandı: kelime ve anlam Heyet''in Senglâh okumasında de var, ama okunuş is-''tir; Arap harfli yazı e/i ayırmaz.', denetim: {durum: kismen, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
 
 yok:
   alt: yerine ür (ür)

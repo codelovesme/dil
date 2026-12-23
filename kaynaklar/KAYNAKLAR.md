@@ -2,11 +2,11 @@
 
 > Bu dosya `python3 araclar/kaynaklar.py > kaynaklar/KAYNAKLAR.md` komutuyla [`kaynaklar.yaml`](kaynaklar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-Toplam **199 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
+Toplam **207 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
 
 - **Güven:** yüksek = hakemli ya da uzman eseri; orta = derlenmiş ya da topluluk ürünü; düşük = küçük liste ya da kaba tahmin.
 - **Ortam:** ✓ bu oturumun ağ izni olan adres; ✗ izin listesine eklenmesi gerekir (bkz. [Erişim](#bu-ortamdan-erisim)).
-- **Durum:** 115 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
+- **Durum:** 123 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
 - **Hızlı arama:** `python3 araclar/kaynaklar.py --ara <dil kodu ya da ihtiyaç>` (ör. `--ara chv`, `--ara odunc`).
 
 ## İhtiyaca göre
@@ -52,19 +52,25 @@ Toplam **199 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 ### Yaşayan dillerde biçim toplama
 
 - [Alişina 1994 — Tobol-İrtış ağzı (Sibirya Tatarcası) ve Tümen Üniversitesi e-kitaplığı](#sibirya-tatar-agiz) — açık, güven: yüksek, ortam: ✗
+- [Atalay 1970 — Abuşka Lügati veya Çağatay Sözlüğü](#abuska-atalay) — açık, güven: yüksek, ortam: ✓
 - [Azerbaycanca kaynaklar (Azərbaycan dilinin izahlı lüğəti, dilcilik.az)](#azerbaycan-kaynaklari) — kısmen, güven: yüksek, ortam: ✗
 - [Aşmarin — Thesaurus Linguae Tschuvaschorum (17 cilt)](#cuvasca-asmarin) — basılı, güven: yüksek
+- [Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)](#bulut-idrak) — açık, güven: yüksek, ortam: ✓
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](#dankoff-kelly) — açık, güven: yüksek, ortam: ✓
+- [Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)](#seyh-suleyman-durgut) — açık, güven: yüksek, ortam: ✓
 - [Dybo — Этимологический словарь базисной лексики тюркских языков (2013, ЭСТЯ ek cilt 9)](#dybo-2013) — açık, güven: yüksek, ortam: ✓
 - [ELAR — Endangered Languages Archive](#elar) — kısmen, güven: yüksek, ortam: ✗
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](#gronbech-kuman) — açık, güven: yüksek, ortam: ✓
+- [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](#abuska-guzeldir) — açık, güven: yüksek, ortam: ✓
 - [Halaçça — Doerfer, Khalaj Materials (1971) ve Doerfer & Tezcan, Wörterbuch des Chaladsch (1980)](#halacca) — basılı, güven: yüksek
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](#senglah-heyet) — açık, güven: yüksek, ortam: ✓
 - [ILCAA Turkic Basic Vocabulary (Tokyo Yabancı Diller Üniversitesi)](#turkbv) — açık, güven: yüksek, ortam: ✗
 - [ILCAA çevrim içi kaynak portalı (Tokyo)](#ilcaa-kaynaklari) — açık, güven: yüksek, ortam: ✗
 - [Karayca — Karaim Multi Dictionary (Csató & Nathan) ve KRPS 1974](#karay-sozluk) — kısmen, güven: yüksek, ortam: ✗
 - [Kazak Dili Ulusal Derlemi](#qazcorpus) — kısmen, güven: yüksek, ortam: ✗
 - [Kaşkayca — Dolatkhah 2019, Qashqai Turkic (derlem tabanlı dilbilgisi)](#kaskayca) — basılı, güven: yüksek
 - [Lexical copies in Khalaj — World Loanword Database (WOLD) katkısı](#wold-halac) — açık, güven: yüksek, ortam: ✗
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](#nehcul-feradis-eckmann) — açık, güven: yüksek, ortam: ✓
 - [NorthEuraLex](#northeuralex) — açık, güven: yüksek, ortam: ✓
 - [O'zbek tilining izohli lug'ati — Özbekçe açıklamalı sözlük (yeni baskı)](#ozbek-izohli) — kısmen, güven: yüksek, ortam: ✗
 - [Qazaq ädebï tiliniñ sözdigi — Kazak yazı dilinin 15 ciltlik sözlüğü (2011)](#kazak-15-cilt) — kısmen, güven: yüksek, ortam: ✗
@@ -82,6 +88,7 @@ Toplam **199 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [el-sozduk.kg — Kırgızca sözlükler (Yudahin dahil)](#el-sozduk) — açık, güven: yüksek, ortam: ✗
 - [Çin'deki küçük Türk dillerinin sözlükleri (Batı Yugurca, Salarca)](#cin-turk-dilleri) — basılı, güven: yüksek
 - [Özbekçe kaynaklar (CTILD Indiana, Chicago CEERES)](#ozbek-kaynaklari) — açık, güven: yüksek, ortam: ✗
+- [Şeker 2018 — Nehcü'l-Ferâdîs, Kazan nüshası (inceleme, metin, dizin; doktora tezi)](#nehcul-feradis-seker) — açık, güven: yüksek, ortam: ✓
 - [Этимологический словарь тюркских языков (ЭСТЯ, Sevortyan ve devamı)](#estja) — kısmen, güven: yüksek, ortam: ✓
 - [Ağıralioğlu & Akçan 2025 — Türkçe kişi zamirlerinin bazı dil ve lehçelerdeki kişi zamirleriyle karşılaştırılması](#agiralioglu-akcan-2025) — açık, güven: orta, ortam: ✓
 - [Babatürk, S. 2020 — Şor Türklerinin bilmeceleri (MANAS Sosyal Araştırmalar Dergisi 9/3)](#babaturk-2020) — açık, güven: orta, ortam: ✓
@@ -173,28 +180,35 @@ Toplam **199 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 ### Tarihî tanık biçimleri
 
 - [19. yy Osmanlıca sözlükleri (Kieffer & Bianchi 1835, Zenker 1866-76, Redhouse 1890)](#osmanlica-batili-sozlukler) — açık, güven: yüksek, ortam: ✓
+- [Atalay 1970 — Abuşka Lügati veya Çağatay Sözlüğü](#abuska-atalay) — açık, güven: yüksek, ortam: ✓
 - [BBAW Turfan Araştırmaları — Eski Uygurca metinler ve sayısal arşiv](#turfan-bbaw) — açık, güven: yüksek, ortam: ✗
 - [Bizans kaynaklarında Türkçe (Moravcsik, Byzantinoturcica II; Macartney 1944)](#bizans-kaynaklari) — kısmen, güven: yüksek, ortam: ✓
 - [Boeschoten — A Dictionary of Early Middle Turkic (Brill 2022)](#boeschoten) — ücretli, güven: yüksek, ortam: ✗
 - [Brahmi, Tibet, Soğd ve Phags-pa harfli Eski Türkçe](#yabanci-yazili-eski-turkce) — kısmen, güven: yüksek, ortam: ✓
+- [Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)](#bulut-idrak) — açık, güven: yüksek, ortam: ✓
 - [Bulġatü'l-Müştâk ve ed-Dürretü'l-Mudiyye (Zajączkowski 1958-1969, Fransızca)](#bulgat-durre) — açık, güven: yüksek, ortam: ✓
 - [Castrén 1857 (Koybal ve Karagas) ve Böhtlingk 1851 (Sahaca) — ilk bilimsel tanımlar](#castren-bohtlingk) — açık, güven: yüksek, ortam: ✓
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](#clauson) — kısmen, güven: yüksek, ortam: ✓
 - [Codex Cumanicus (çevrim içi baskılar)](#codex-cumanicus) — açık, güven: yüksek, ortam: ✗
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](#dankoff-kelly) — açık, güven: yüksek, ortam: ✓
 - [Doerfer — Türkische und mongolische Elemente im Neupersischen (TMEN, 1963-75)](#doerfer-tmen) — kısmen, güven: yüksek, ortam: ✓
+- [Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)](#seyh-suleyman-durgut) — açık, güven: yüksek, ortam: ✓
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](#kitab-idrak) — açık, güven: yüksek, ortam: ✓
 - [Erdal 1993 — Die Sprache der wolgabolgarischen Inschriften](#erdal-volga-bulgar) — basılı, güven: yüksek
 - [Ermeni harfli Kıpçakça (Garkavets 2010; Tryjarski 1968-72)](#ermeni-kipcak) — açık, güven: yüksek, ortam: ✓
 - [Gaochang Guan Yiyu / Zazi — Ming dönemi Uygurca-Çince sözlük (15.-16. yy)](#gaochang-yiyu) — açık, güven: yüksek, ortam: ✓
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](#gronbech-kuman) — açık, güven: yüksek, ortam: ✓
 - [Göttingen Bilimler Akademisi — Altuigurisches Wörterbuch projesi](#gottingen-altuygur) — açık, güven: yüksek, ortam: ✗
+- [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](#abuska-guzeldir) — açık, güven: yüksek, ortam: ✓
+- [Hacıeminoğlu — Harezm Türkçesi ve Grameri](#hacieminoglu-harezm) — açık, güven: yüksek, ortam: ✓
 - [Hazarca kalıntıları (Golden 1980 Khazar Studies; İbranice yazışma)](#hazarca) — basılı, güven: yüksek
+- [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](#senglah-heyet) — açık, güven: yüksek, ortam: ✓
 - [Hotanca kaynaklarda Türkçe (Bailey 1939-55, Emmerick & Róna-Tas 1992, Hovdhaugen 1971)](#hotanca-turkce) — açık, güven: yüksek, ortam: ✓
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](#houtsma-leiden) — açık, güven: yüksek, ortam: ✓
 - [KOHD — Almanya'daki Eski Uygurca el yazmaları kataloğu](#kohd-eski-uygurca) — açık, güven: yüksek, ortam: ✗
 - [Karayca eski kayıtlar (Kowalski 1929 Trakay metinleri; KRPS 1974)](#karayca-eski-kayitlar) — açık, güven: yüksek, ortam: ✓
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](#dlt) — açık, güven: yüksek, ortam: ✓
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](#nehcul-feradis-eckmann) — açık, güven: yüksek, ortam: ✓
 - [Meninski 1680 ve Latin harfli Osmanlıca (Megiser 1612, Molino 1641)](#meninski-transkripsiyon) — açık, güven: yüksek, ortam: ✓
 - [Mirza Mehdi Han — Senglâh (1759-60; Clauson 1960 tıpkıbasım)](#senglah) — basılı, güven: yüksek
 - [Moğolistan'daki Türk yazıtları (Battulga 2005; Moriyasu & Ochir 1999, Japonca-Moğolca)](#mogolistan-yazitlari) — açık, güven: yüksek, ortam: ✓
@@ -219,6 +233,7 @@ Toplam **199 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Çin kaynaklarındaki Eski Türkçe kelimeler (Ligeti 1950, Kasai, Vovin & McCraw)](#cin-transkripsiyonlari) — açık, güven: yüksek, ortam: ✓
 - [Çuvaşça etimoloji sözlükleri (Yegorov 1964, Fedotov 1996, Zolotnitski 1875, Paasonen)](#cuvasca-etimoloji) — açık, güven: yüksek, ortam: ✓
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](#ibn-muhenna) — açık, güven: yüksek, ortam: ✓
+- [Şeker 2018 — Nehcü'l-Ferâdîs, Kazan nüshası (inceleme, metin, dizin; doktora tezi)](#nehcul-feradis-seker) — açık, güven: yüksek, ortam: ✓
 - [Древнетюркский словарь (1969)](#dts) — kısmen, güven: yüksek, ortam: ✓
 - [Abuşka — Çağatayca-Osmanlıca sözlük (16. yy; Vámbéry 1862, Atalay 1970)](#abuska) — açık, güven: orta, ortam: ✓
 - [Akvius — çevrim içi Çağatayca sözlük](#akvius-cagatayca) — açık, güven: orta, ortam: ✗
@@ -357,6 +372,7 @@ Toplam **199 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](#kitab-idrak) — açık, güven: yüksek, ortam: ✓
 - [Grambank](#grambank) — açık, güven: yüksek, ortam: ✗
+- [Hacıeminoğlu — Harezm Türkçesi ve Grameri](#hacieminoglu-harezm) — açık, güven: yüksek, ortam: ✓
 - [Johanson & Csató (ed.) — The Turkic Languages (2. baskı, 2021)](#johanson-csato) — ücretli, güven: yüksek, ortam: ✗
 - [Kaşkayca — Dolatkhah 2019, Qashqai Turkic (derlem tabanlı dilbilgisi)](#kaskayca) — basılı, güven: yüksek
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](#universal-dependencies) — açık, güven: yüksek, ortam: ✗
@@ -461,9 +477,9 @@ Yalnızca o dili **özellikle** kapsayan kaynaklar. Bütün diller için geçerl
 | Eski Türkçe (Göktürk ve Uygur metinleri) (`otk`) | [turfan-bbaw](#turfan-bbaw), [bizans-kaynaklari](#bizans-kaynaklari), [yabanci-yazili-eski-turkce](#yabanci-yazili-eski-turkce), [clauson](#clauson), [eski-turkce-odunc-katmanlari](#eski-turkce-odunc-katmanlari), [gaochang-yiyu](#gaochang-yiyu), [gottingen-altuygur](#gottingen-altuygur), [hotanca-turkce](#hotanca-turkce), [kohd-eski-uygurca](#kohd-eski-uygurca), [mogolistan-yazitlari](#mogolistan-yazitlari), [sogdca](#sogdca), [turfan-ilk-yayinlar](#turfan-ilk-yayinlar), [universal-dependencies](#universal-dependencies), [vatec](#vatec), [wilkens-eski-uygurca](#wilkens-eski-uygurca), [cin-transkripsiyonlari](#cin-transkripsiyonlari), [dts](#dts), [arap-fars-cografyacilar](#arap-fars-cografyacilar), [iran-turk-temasi](#iran-turk-temasi), [tibet-kaynaklari](#tibet-kaynaklari), [toharca](#toharca), [turik-bitig](#turik-bitig), [eski-turkce-yerel-sozlukler](#eski-turkce-yerel-sozlukler) |
 | Volga Bulgarcası (`xbo`) | [bizans-kaynaklari](#bizans-kaynaklari), [erdal-volga-bulgar](#erdal-volga-bulgar), [hazarca](#hazarca), [ronatas-bati-eski-turkce](#ronatas-bati-eski-turkce), [cuvasca-etimoloji](#cuvasca-etimoloji), [arap-fars-cografyacilar](#arap-fars-cografyacilar) |
 | Karahanlıca (Dîvânu Lugâti't-Türk, Kutadgu Bilig) (`xqa`) | [boeschoten](#boeschoten), [clauson](#clauson), [dankoff-kelly](#dankoff-kelly), [dlt](#dlt), [dts](#dts), [suryani-yazitlar](#suryani-yazitlar) |
-| Kuman-Kıpçakça (Codex Cumanicus, Memlük Kıpçakçası) (`qwm`) | [bizans-kaynaklari](#bizans-kaynaklari), [boeschoten](#boeschoten), [bulgat-durre](#bulgat-durre), [codex-cumanicus](#codex-cumanicus), [kitab-idrak](#kitab-idrak), [ermeni-kipcak](#ermeni-kipcak), [gronbech-kuman](#gronbech-kuman), [houtsma-leiden](#houtsma-leiden), [najip-xiv](#najip-xiv), [rasulid-hexaglot](#rasulid-hexaglot), [toparli-kipcak](#toparli-kipcak), [tuhfe-zekiyye](#tuhfe-zekiyye), [ibn-muhenna](#ibn-muhenna), [komsu-dillerde-turkce](#komsu-dillerde-turkce) |
+| Kuman-Kıpçakça (Codex Cumanicus, Memlük Kıpçakçası) (`qwm`) | [bizans-kaynaklari](#bizans-kaynaklari), [boeschoten](#boeschoten), [bulut-idrak](#bulut-idrak), [bulgat-durre](#bulgat-durre), [codex-cumanicus](#codex-cumanicus), [kitab-idrak](#kitab-idrak), [ermeni-kipcak](#ermeni-kipcak), [gronbech-kuman](#gronbech-kuman), [houtsma-leiden](#houtsma-leiden), [najip-xiv](#najip-xiv), [rasulid-hexaglot](#rasulid-hexaglot), [toparli-kipcak](#toparli-kipcak), [tuhfe-zekiyye](#tuhfe-zekiyye), [ibn-muhenna](#ibn-muhenna), [komsu-dillerde-turkce](#komsu-dillerde-turkce) |
 | Eski Anadolu Türkçesi (`eski-anadolu`) | [meninski-transkripsiyon](#meninski-transkripsiyon), [rasulid-hexaglot](#rasulid-hexaglot), [tdk-portal](#tdk-portal), [tietze](#tietze), [yeni-tarama-sozlugu](#yeni-tarama-sozlugu), [bahsayis](#bahsayis), [karamanlica](#karamanlica) |
-| Harezm Türkçesi ve Çağatayca (`chg`) | [boeschoten](#boeschoten), [gaochang-yiyu](#gaochang-yiyu), [senglah](#senglah), [najip-xiv](#najip-xiv), [bedayi-lugat](#bedayi-lugat), [bes-dilli-ayna](#bes-dilli-ayna), [mukaddimet-edeb](#mukaddimet-edeb), [ibn-muhenna](#ibn-muhenna), [abuska](#abuska), [akvius-cagatayca](#akvius-cagatayca), [cagatay-batili-sozlukler](#cagatay-batili-sozlukler), [cagatay-izahli](#cagatay-izahli) |
+| Harezm Türkçesi ve Çağatayca (`chg`) | [abuska-atalay](#abuska-atalay), [boeschoten](#boeschoten), [seyh-suleyman-durgut](#seyh-suleyman-durgut), [gaochang-yiyu](#gaochang-yiyu), [abuska-guzeldir](#abuska-guzeldir), [hacieminoglu-harezm](#hacieminoglu-harezm), [senglah-heyet](#senglah-heyet), [nehcul-feradis-eckmann](#nehcul-feradis-eckmann), [senglah](#senglah), [najip-xiv](#najip-xiv), [bedayi-lugat](#bedayi-lugat), [bes-dilli-ayna](#bes-dilli-ayna), [mukaddimet-edeb](#mukaddimet-edeb), [ibn-muhenna](#ibn-muhenna), [nehcul-feradis-seker](#nehcul-feradis-seker), [abuska](#abuska), [akvius-cagatayca](#akvius-cagatayca), [cagatay-batili-sozlukler](#cagatay-batili-sozlukler), [cagatay-izahli](#cagatay-izahli) |
 
 ## Bütün kaynaklar
 
@@ -1126,6 +1142,22 @@ Ana Türkçe ve 25 dil için (Türkiye, Azerbaycan, Türkmen, Kumuk, Karaçay-Ma
 
 ### Tarihî metinler ve sözlükler
 
+<a id="abuska-atalay"></a>
+#### Atalay 1970 — Abuşka Lügati veya Çağatay Sözlüğü
+
+<https://archive.org/details/AbukaLgatVeyaaataySzl>
+
+Abuşka'nın Besim Atalay yayını; beyitlerin Türkiye Türkçesine çevirisi de vardır.
+
+**Nasıl kullanılır:** Güzeldir'de OCR yüzünden bulunamayan maddeler için kullan. Güzeldir ile aynı eserdir, ikisi iki kaynak sayılmaz.
+
+- **Diller:** Harezm Türkçesi ve Çağatayca
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Atalay Petersburg basmasını başka nüshalarla karşılaştırır.
+- **Tanıkların yüzyılı:** 16. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `abuska-atalay`
+
 <a id="turfan-bbaw"></a>
 #### BBAW Turfan Araştırmaları — Eski Uygurca metinler ve sayısal arşiv
 
@@ -1187,6 +1219,22 @@ Uygur harfinin göstermediği ünlü ayrımlarını (o/u, ö/ü, e/ä, uzun ünl
 - **Doğrulama:** 2026-11-12: üç altaica PDF'i açıldı (HTTP 200/206).
 - **Not:** Maue ciltleri basılı (Steiner).
 - **Kimlik:** `yabanci-yazili-eski-turkce`
+
+<a id="bulut-idrak"></a>
+#### Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)
+
+<https://archive.org/details/kitabul-idrak-li-lisanil-etrakte-isimler-divanu-lugatit-turk-ve-kipcak-sozlukleriyle-karsilastirma>
+
+İdrâk'in üç yazmasındaki (V Veliyüddin, D ve K) isim, sıfat, sayı ve zamirler; varak ve satır, çeviriyazı, anlam ve DLT ile öteki Kıpçak sözlüklerindeki karşılıklar.
+
+**Nasıl kullanılır:** Madde başının altındaki 'V nüshası' satırındaki varak ve satırı yaz. Fiiller yoktur.
+
+- **Diller:** Kuman-Kıpçakça (Codex Cumanicus, Memlük Kıpçakçası)
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Clauson ve Toparlı İdrâk'i Caferoğlu'nun 1931 yayınından okur; Bulut yazmalara döndüğü için bağımsız sayılır.
+- **Tanıkların yüzyılı:** 14. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `bulut-idrak`
 
 <a id="bulgat-durre"></a>
 #### Bulġatü'l-Müştâk ve ed-Dürretü'l-Mudiyye (Zajączkowski 1958-1969, Fransızca)
@@ -1252,6 +1300,22 @@ DLT'nin yazmadan yeniden okunmuş İngilizce yayını. 3. cilt bütün Türkçe 
 - **Doğrulama:** 2026-12-23: üç cildin tam metni açıldı (HTTP 200); 3. cilt dizini Clauson'un DLT biçimleriyle karşılaştırıldı. Clauson'dan sonra yazmadan yapılmış ayrı bir okuma olduğu için bağımsız sayılır. Atıf biçimleri OCR'dan düzeltilerek yazıldı.
 - **Tanıkların yüzyılı:** 11. yy (sözlük tanıklarında varsayılan)
 - **Kimlik:** `dankoff-kelly`
+
+<a id="seyh-suleyman-durgut"></a>
+#### Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)
+
+<https://archive.org/details/seyh-suleyman-efendi-i-buhari-lugat-i-cagatay-ve-turki-i-osmani-cild-i-evvel-adl>
+
+1882'de basılan Çağatayca-Osmanlıca sözlüğün çeviriyazısı.
+
+**Nasıl kullanılır:** Geç bir sözlüktür; Özbekçe ve Osmanlıca kelimeler de içerir. Kelimenin Çağataycada bulunduğunu doğrular, belli bir eserdeki yerini değil.
+
+- **Diller:** Harezm Türkçesi ve Çağatayca
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). OCR'da madde başı ile anlamı sık sık birbirinden ayrı düşer.
+- **Tanıkların yüzyılı:** 19. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `seyh-suleyman-durgut`
 
 <a id="kitab-idrak"></a>
 #### Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)
@@ -1349,6 +1413,38 @@ Büyük Eski Uygurca sözlük projesi (Wilkens, Ünal vd.). Bağlantı projenin 
 - **Not:** Röhrborn'un Uigurisches Wörterbuch I-VI (1977-98) cildi altaica'da: https://altaica.ru/LIBRARY/turks/R%D3%A7hrborn_Uigurisches%20W%D3%A7rterbuch_I-VI%201977-1998.pdf (HTTP 206, 2026-11-12).
 - **Kimlik:** `gottingen-altuygur`
 
+<a id="abuska-guzeldir"></a>
+#### Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)
+
+<https://archive.org/details/AbukaLgati>
+
+Nevâyî'nin eserleri için yazılmış Çağatayca-Osmanlıca Abuşka sözlüğünün birkaç yazmadan karşılaştırmalı metni ve dizini.
+
+**Nasıl kullanılır:** Madde başları büyük harflidir ve Arap harfli yazımı verilir; anlam 'X dimekdür' kalıbındadır. ñ/ng OCR'da bozulur.
+
+- **Diller:** Harezm Türkçesi ve Çağatayca
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Clauson Abuşka'yı Velyaminov- Zernov yayınından kullanır; bu, yazmalardan yapılmış ayrı bir yayındır.
+- **Tanıkların yüzyılı:** 16. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `abuska-guzeldir`
+
+<a id="hacieminoglu-harezm"></a>
+#### Hacıeminoğlu — Harezm Türkçesi ve Grameri
+
+<https://archive.org/details/harezm-turkcesi-ve-grameri>
+
+Harezm Türkçesinin grameri; örneklerin çoğu Kutb'un Hüsrev ü Şirin'inden (HŞ) beyit numarasıyla verilir.
+
+**Nasıl kullanılır:** HŞ ile işaretli örnekleri ara; bir sözlük değildir, her kelime bulunmaz.
+
+- **Diller:** Harezm Türkçesi ve Çağatayca
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Dilbilgisi (Aşama 3)
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). OCR zayıftır, numaraları sayfa görüntüsünden denetle. Yazar adı dosyada okunmuyor, önsözdeki 'Kutb'un Hüsrev ü Şirin'i' yayınından çıkarıldı.
+- **Tanıkların yüzyılı:** 14. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `hacieminoglu-harezm`
+
 <a id="hazarca"></a>
 #### Hazarca kalıntıları (Golden 1980 Khazar Studies; İbranice yazışma)
 
@@ -1362,6 +1458,22 @@ Büyük Eski Uygurca sözlük projesi (Wilkens, Ünal vd.). Bağlantı projenin 
 - **İşe yaradığı yer:** Tarihî tanık biçimleri
 - **Erişim:** basılı · **Biçim:** basili · **Güven:** yüksek · **Durum:** basılı · **Ortam:** —
 - **Kimlik:** `hazarca`
+
+<a id="senglah-heyet"></a>
+#### Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)
+
+<https://archive.org/details/mirza-mehdi-han-esterabadi-senglah-mebaniyul-lugat-ve-kitabul-elif-1v.-119r.>
+
+Senglâh'ın giriş grameri ile ünlüyle başlayan maddelerinin (yazma 1v-119r) çeviriyazısı ve Türkçe çevirisi.
+
+**Nasıl kullanılır:** Yalnız ünlüyle başlayan kelimeler için bak; ünsüzle başlayanlardan ancak gramer bölümünde örnek verilenler vardır. Kapalı e'yi i ile yazar (im-, is-, imes).
+
+- **Diller:** Harezm Türkçesi ve Çağatayca
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Clauson yazmayı kendi 1960 tıpkıbasımından okudu; bu, yazmanın ayrı bir okumasıdır, bağımsız sayılır.
+- **Tanıkların yüzyılı:** 18. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `senglah-heyet`
 
 <a id="hotanca-turkce"></a>
 #### Hotanca kaynaklarda Türkçe (Bailey 1939-55, Emmerick & Róna-Tas 1992, Hovdhaugen 1971)
@@ -1440,6 +1552,22 @@ Trakay ağzı metinleri ve Karayca-Lehçe sözlükçe; Karayca-Rusça-Lehçe sö
 - **Doğrulama:** 2026-11-12: Atalay archive.org kaydı; altaica'daki dizin, tıpkıbasım, İngilizce, Rusça, Kazakça ve Türkçe dizin PDF'leri açıldı (HTTP 200/206).
 - **Tanıkların yüzyılı:** 11. yy (sözlük tanıklarında varsayılan)
 - **Kimlik:** `dlt`
+
+<a id="nehcul-feradis-eckmann"></a>
+#### Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)
+
+<https://archive.org/details/Nehcl-Ferds>
+
+Harezm Türkçesinin büyük düzyazı metni; Yeni Cami yazmasının sayfa ve satır numaralı çeviriyazısı.
+
+**Nasıl kullanılır:** Metinde [sayfa] ve (satır) numaraları vardır. q, ğ, ng yazılır.
+
+- **Diller:** Harezm Türkçesi ve Çağatayca
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Tanıklardaki kelimeler sayfa sayfa metinde arandı. Clauson aynı yazmanın tıpkıbasımını kendisi okudu; Eckmann'ınki ayrı bir okumadır.
+- **Tanıkların yüzyılı:** 14. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `nehcul-feradis-eckmann`
 
 <a id="meninski-transkripsiyon"></a>
 #### Meninski 1680 ve Latin harfli Osmanlıca (Megiser 1612, Molino 1641)
@@ -1566,7 +1694,7 @@ Memlük Kıpçakçası kaynaklarının (İdrâk, Tuhfe, Bulgat, Kavânîn, Houts
 - **Diller:** Kuman-Kıpçakça (Codex Cumanicus, Memlük Kıpçakçası)
 - **İşe yaradığı yer:** Tarihî tanık biçimleri
 - **Erişim:** kısmen · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
-- **Doğrulama:** 2026-11-12: altaica.ru PDF'i açıldı (HTTP 200/206).
+- **Doğrulama:** 2026-11-12: altaica.ru PDF'i açıldı (HTTP 200/206). 2026-12-23: 338 sayfa OCR ile (tesseract) okundu; eser kısaltmaları kitabın başında (TA Leiden, TZ Tuhfe, KK Kavânîn, Kİ İdrâk). Leiden ve Kavânîn'i yazarlar kendileri yeniden yayımladı. Clauson da Toparlı da İdrâk'i Caferoğlu 1931'den okuduğu için Kİ'de ikisi bağımsız sayılmaz.
 - **Tanıkların yüzyılı:** 13-15. yy (sözlük tanıklarında varsayılan)
 - **Not:** Basılı TDK yayını; altaica kopyasının telif durumu belirsiz, atıfta TDK baskısını gösterin.
 - **Kimlik:** `toparli-kipcak`
@@ -1717,6 +1845,22 @@ https://altaica.ru/LIBRARY/runic/Battal_%C4%B0bn%C3%BC-M%C3%BChenn%C3%A2%20L%C3%
 - **Doğrulama:** 2026-11-12: altaica.ru PDF'i; archive.org kaydı açıldı (HTTP 200/206).
 - **Tanıkların yüzyılı:** 13-14. yy (sözlük tanıklarında varsayılan)
 - **Kimlik:** `ibn-muhenna`
+
+<a id="nehcul-feradis-seker"></a>
+#### Şeker 2018 — Nehcü'l-Ferâdîs, Kazan nüshası (inceleme, metin, dizin; doktora tezi)
+
+<https://archive.org/details/nehcul-feradis-kazan-devlet-universitesi-kutuphanesi-nushasi>
+
+Nehcü'l-Ferâdîs'in Kazan yazmasının metni ve anlamlı dizini.
+
+**Nasıl kullanılır:** Dizin varak/satır verir; OCR'da kapalı e çoğu zaman & ya da ö çıkar.
+
+- **Diller:** Harezm Türkçesi ve Çağatayca
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: tam metin /stream/ yolundan okundu (HTTP 200). Yeni Cami yazmasından ayrı bir nüshadır.
+- **Tanıkların yüzyılı:** 14. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `nehcul-feradis-seker`
 
 <a id="dts"></a>
 #### Древнетюркский словарь (1969)

@@ -7,7 +7,7 @@ kavramlar:
 - keskin
 etimoloji: Ana Türkçe *yitig (yiti- 'keskin olmak'). Oğuz'da iti/yiti, Sibirya'da çidig, Saha
   sıtıı; Clauson'a göre Eski Türkçede yiti, Harezm'de yitig.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; bulut-idrak; nehcul-feradis-eckmann
 
 taniklar:
   - dil: qwm
@@ -43,8 +43,8 @@ taniklar:
   - {atif: 'baskakov1968, khamzajev1968', bicim: yiti, dil: tuk, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: çidig, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: чидиг, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: sıtıı, dil: sah, kaynak: savelyev-turkic; apertium, yazi: сытыы, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
-  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: yitig, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 78; Nehcü''l-Feradis 239 (Clauson, yitig)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: yiti, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 91 (Clauson, yitig)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: yitig, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 78; Nehcü''l-Feradis 239 (Clauson, yitig); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 239', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
+  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: yiti, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 91 (Clauson, yitig); Bulut 2019, İdrâk yazmaları, madde yiti, V 29b/13', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
 
 yok:
   atv: yerine ötkür (ötkür)

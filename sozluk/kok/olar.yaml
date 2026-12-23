@@ -10,7 +10,7 @@ etimoloji: 'Ol zamirinin çokluğu. İki gövdeden kurulur: yalın gövde ol- (o
   ve Çağatayca anlar; Türkiye Türkçesi ve Azerbaycan Türkçesi onlar (eğik gövde ve -n-), Kırgız,
   Tatar, Karay ve Kuman alar. Çuvaşçada ol kökü vĕl''e, çoğulu Çuvaşçaya özgü -sem ekiyle
   vĕsem''e dönüşür.'
-kaynak: savelyev-turkic; clauson; gronbech-kuman
+kaynak: savelyev-turkic; clauson; gronbech-kuman; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -48,8 +48,9 @@ taniklar:
     yuzyil: 13-14
     bicim: anlar
     metin: Harezm Türkçesi metinleri; Nehcü'l-Feradis
-    kaynak: clauson
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; nehcul-feradis-eckmann
+    atif: 'Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 10'
+    denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
@@ -65,17 +66,20 @@ taniklar:
     yuzyil: 14
     bicim: anlar
     metin: Kitâbü'l-İdrâk; Bulgatü'l-Müştâk
-    kaynak: kitab-idrak; clauson
+    kaynak: kitab-idrak; clauson; bulut-idrak
     kaydeden: Ebû Hayyân ve öteki Memlük sözlükçüleri (Arapça)
     yabanci: true
-    denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}
+    atif: 'Bulut 2019, İdrâk yazmaları, madde anlar, V 6b/18'
+    denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}
   - dil: qwm
     yer: Memlük Mısır'ı
     yuzyil: 15
     bicim: onlar
     metin: el-Kavânînü'l-Külliye
-    kaynak: clauson
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    kaynak: clauson; toparli-kipcak
+    atif: 'Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde anlar (KK)'
+    not: 'Kısmen doğrulandı: kelime ve anlam Toparlı''da de var, ama okunuş anlar''dır.'
+    denetim: {durum: kismen, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}
   - dil: chg
     yuzyil: 15-18
     bicim: anlar

@@ -7,7 +7,7 @@ kavramlar:
 - ince
 etimoloji: Ana Türkçe *yuka 'ince (kâğıt, kumaş gibi)'; bazı dillerde yupka. Kıpçak, Karluk,
   Kırgız, Sibirya dillerinde; Çuvaşça şuğa.
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wilkens-eski-uygurca; toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -38,7 +38,7 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var', bicim: yupka, dil: uig, kaynak: savelyev-turkic; apertium, not: 'yukka, juka de.', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var', bicim: yupka, dil: uzb, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {dil: otk, yer: Orhon, yuzyil: 8, bicim: yuyka, metin: Tonyukuk yazıtı, kaynak: clauson, atif: 'T 13 (Clauson, kalın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yupka, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 27, 9 (Clauson, kalın)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
+  - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yupka, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 27, 9 (Clauson, kalın); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde yupka (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
 
 yok:
   atv: yerine çiçke (ince)

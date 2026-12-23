@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 11/89 · duraklar 6/7 · tanık 51 (kaynaklı %92) · kaynak 19 · yabancı kayıt 2 · denetim ✓26 ◑1 ◐20 ⚠4**
+**seviye 0 · diller 30/40 · ağızlar 11/89 · duraklar 6/7 · tanık 51 (kaynaklı %92) · kaynak 21 · yabancı kayıt 2 · denetim ✓28 ◑1 ◐18 ⚠4**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (3 tanık)
@@ -36,8 +36,8 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | 11. yy | Oğuz kolu (Oğuz) |  | **kim** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT I 338 | ◐ tek kaynak |
 | 11.–13. yy | Karahanlıca |  | **kim** |  | Kutadgu Bilig; Atebetü'l-Hakayık; Karahanlıca Kur'an tefsiri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
 | 13.–14. yy | Volga Bulgarcası |  | **kem** | كم | Volga Bulgar mezar taşları |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Erdal 1993 s. 69-70; Wiktionary Reconstruction:Proto-Turkic/käm; sayfanın kaynakları: clauson, estja, rasanen | ◐ tek kaynak |
-| 13.–14. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **kim** |  | Memlük Kıpçakçası sözlükleri | Memlük sözlükçüleri (Arapça) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
-| 13.–14. yy | Harezm Türkçesi ve Çağatayca | Harezm | **kim** |  | Harezm Türkçesi metinleri; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
+| 13.–14. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **kim** |  | Memlük Kıpçakçası sözlükleri | Memlük sözlükçüleri (Arapça) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde kim (TA) | ✓ doğrulandı |
+| 13.–14. yy | Harezm Türkçesi ve Çağatayca | Harezm | **kim** |  | Harezm Türkçesi metinleri; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 10 | ✓ doğrulandı |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **kim** | كم | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/käm; sayfanın kaynakları: clauson, estja, rasanen | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **kim** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ✓ doğrulandı |
 | 14. yy | Ortak Türkçe |  | **kīm** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
@@ -111,8 +111,10 @@ Notlar:
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 2 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 2 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
+- [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
 - [Mirza Mehdi Han — Senglâh (1759-60; Clauson 1960 tıpkıbasım)](../../kaynaklar/KAYNAKLAR.md#senglah) — 1 tanık
 - [Kemik, F. & Jable, E. 2025 — Prizren Türk ağzında Eski Anadolu Türkçesi yansıması: hem/em (Türkiyat Mecmuası 35)](../../kaynaklar/KAYNAKLAR.md#kemik-jable-2025) — 1 tanık
 - [Koç, R. 2023 — Kuzey Makedonya Kalkandelen ağzının ses özellikleri (Temel Eğitim Dergisi 18)](../../kaynaklar/KAYNAKLAR.md#koc-2023) — 1 tanık

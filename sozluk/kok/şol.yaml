@@ -7,11 +7,11 @@ kavramlar:
 - su-isaret
 etimoloji: 'Dikkat çeken oş/uş (''işte'') + ol birleşmesinden: oşol > şol > şu (Clauson s. 254-255;
   Nişanyan ''şu''). Clauson Eski Türkçede bu birleşmeyi göstermez, tanıklar 13. yüzyılda başlar.'
-kaynak: clauson; northeuralex; tdk-portal; nisanyan
+kaynak: clauson; northeuralex; tdk-portal; nisanyan; senglah-heyet
 
 taniklar:
   - {dil: eski-anadolu, yuzyil: 14-17, metin: Osmanlı metinleri (Tarama Sözlüğü), bicim: şol, kaynak: clauson, atif: Clauson s. 255 (TTS I 665; II 866), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: oşol, kaynak: clauson, atif: Clauson s. 255 (Vel. 107-108; San. 76r), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: oşol, kaynak: clauson; senglah-heyet, atif: 'Clauson s. 255 (Vel. 107-108; San. 76r); Senglâh (Heyet 2021), madde oşol', denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
   - {dil: tur, bicim: şu, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''that'': o/şu; TDK Güncel Türkçe Sözlük, madde şu; Nişanyan Sözlük, madde şu; apertium-tur.tur.lexc: anlamı "this"; tatoeba tur_sentences: 3267 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
   - {dil: crh, bicim: şu, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 3 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
   - {dil: gag, bicim: şu, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
