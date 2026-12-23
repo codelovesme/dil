@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ümä
+anlam: konuk
+koken: türkçe
+kavramlar:
+- konuk
+etimoloji: Karahanlıca ümä 'eve gelen konuk' (Clauson s. 156). Bugün yaşayan biçimi elimizdeki kaynaklarda
+  bulunamadı.
+kaynak: clauson; dankoff-kelly; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: ümä, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 156; Dankoff & Kelly 1985, dizin, madde ümä 59; Elegant Lexicon, "guest": ümä', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

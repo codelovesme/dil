@@ -1,0 +1,23 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ayılçı
+anlam: konuk, misafir
+koken: türkçe
+kavramlar:
+- konuk
+etimoloji: '''Obaya gelen'': Altayca ayılçı, ayıl ''çadır, oba'' ile -çı ekinden (Wiktionary, айылчы
+  maddesi). Hakasça, Tuvaca ve Tofaca aalcı ile Sahaca ıalcıt (ıal ''komşu'', Wiktionary) aynı yapıdadır.
+  Şorca aymakçı, aymak ''oba'' sözünden ayrı bir türevdir.'
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: alt, bicim: ayılçı, yazi: айылчы, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": айылчы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: ıalcıt, yazi: yalǧyt, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": yalǧyt', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: duha, bicim: aalşä, yazi: aalšǝ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": aalšǝ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: aalcı, yazi: аальҷы, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": аальҷы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: aalcı, yazi: аалӌы, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "guest": аалӌы; apertium-kjh.kjh.lexc: sözlükte var; tatoeba kjh_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: ıalcıt, yazi: ыалдьыт, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''guest'': ыалдьыт; Elegant Lexicon, "guest": ыалдьыт; apertium-sah.sah.lexc: anlamı "гость"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: aalcı, yazi: аальҷы, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": аальҷы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: aalçı, yazi: аалчы, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "guest": аалчы; apertium-tyv.tyv.lexc: anlamı "гость"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

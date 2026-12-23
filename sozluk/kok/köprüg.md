@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *köprüg
 - **Köken:** türkçe
 - **Kavramlar:** [kopru](../temel/kopru.yaml)
-- **Etimoloji:** Ana Türkçe *köprüg 'köprü' (Clauson s. 690; Räsänen s. 299; Wiktionary). Altayca kür ve Kuzey Altayca kör kısalmış biçimlerdir.
+- **Etimoloji:** Ana Türkçe *köprüg 'köprü' (Clauson s. 690; Räsänen s. 285; Wiktionary). Altayca kür ve Kuzey Altayca kör kısalmış biçimlerdir.
 - **En eski tanık:** 8. yy
 
 ## Kapsam

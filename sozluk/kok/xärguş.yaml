@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xärguş
+anlam: tavşan
+koken: alıntı:fa
+kavramlar:
+- tavsan
+etimoloji: Farsça xargūš 'tavşan' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kmz, bicim: xärguş, yazi: xärguš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": xärguš', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

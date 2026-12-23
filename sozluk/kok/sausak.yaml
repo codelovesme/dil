@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sausak
+anlam: parmak
+koken: alıntı:mn
+kavramlar:
+- parmak
+etimoloji: Moğolcadan alıntı (Wiktionary, Kazakça саусақ maddesi); aynı madde Moğolca sözü Türkçe
+  *sačak 'saçak' ile birleştirir. Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: kaz, bicim: sausak, yazi: саусақ, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''finger'': саусақ; Elegant Lexicon, "finger": саусақ; apertium-kaz.kaz.lexc: anlamı "finger"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

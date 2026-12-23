@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: koza-keçi
+anlam: keçi
+koken: alıntı:ru
+kavramlar:
+- keci
+etimoloji: Rusça коза 'keçi' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: koza, yazi: коза, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "goat": коза', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şutur
+anlam: deve
+koken: alıntı:fa
+kavramlar:
+- deve
+etimoloji: Farsça šotor 'deve' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: şutur, yazi: šutur, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "camel": šutur', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

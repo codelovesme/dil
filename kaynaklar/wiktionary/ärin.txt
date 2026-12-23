@@ -1,0 +1,56 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{unc|trk-pro}}. Sevortyan suggests a derivation from {{m|trk-pro|*är-}}<ref>{{R:trk:ESTJa|page=292-293}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[lip]]
+#: {{syn|trk-pro|*tōtak}}
+# [[lower lip]]
+
+====Descendants====
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|ərin}}
+* {{desc|trk-ogz}}
+** {{desc|tk|erin}}
+* Karluk:
+** {{desc|xqa|اِرِنْ|tr=érin}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|ирен}}
+*** {{desc|tt|ирен}}
+** {{desc|trk-kcu}}
+*** {{desc|crh}}
+**** {{desc|krc|эрин}}
+**** {{desc|kdr|эрин}}
+*** {{desc|kum|эрин}}
+** {{desc|trk-kno}}
+*** {{desc|kaa|ерин}}
+*** {{desc|kk|ерін}}
+*** {{desc|nog|эрин}}
+*** {{desc|sty|ирен}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|эрин}}
+*** {{desc|alt|эрин }}
+* {{desc|trk-sib}}
+** {{desc|oui||tr=erin}}
+** Sayan:
+*** {{desc|tyv|эрин}}
+** Yenisei:
+*** {{desc|kjh||tr=irĭn}}
+*** {{desc|cjs|эрни}}
+** {{desc|atv|эрин}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:TMN|page=952}}
+* {{R:trk:Räsänen|page=148}}
+* {{R:trk:Clauson|page=232-233|érin}}

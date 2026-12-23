@@ -1,0 +1,107 @@
+kavram: tavşan
+ingilizce: rabbit, hare
+anlam: Uzun kulaklı, hızlı koşan küçük hayvan.
+dogrulandi: false
+kokler:
+- kok: koyan
+  koken: türkçe
+  ana_turkce: '*kodan'
+  kaynak: clauson; gronbech-kuman; elegant-lexicon; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koyan.yaml).
+  tarihi:
+    qwm: koyan
+    chg: koyan
+  bicimler:
+    alt: koyon
+    bak: kuyan
+    chv:
+      bicim: kuyan
+      tercih: 0.5
+      odunc: tat
+    cjs: kozan
+    clw: kozan
+    duha: hodan
+    fuyu: kozın
+    ili: ku̇yan
+    jct: koyan
+    kaa: koyan
+    kaz: koyan
+    kdr: koyan
+    kim: hodan
+    kir: koyon
+    kjh: xozan
+    krc: koyan
+    kum: koyan
+    nog: koyan
+    soyot: hodan
+    sty: kuyan
+    sty-baraba: koyan
+    tat: kuyan
+    tyv: kodan
+    uum: xoyan
+    uzb: kuyon
+    atv: koyon
+- kok: tavışgan
+  koken: türkçe
+  ana_turkce: '*tabïĺgan'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; northeuralex; wiktionary-ana-turkce;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tavışgan.yaml).
+  tarihi:
+    otk: tavışgan
+    xqa: tavışğan
+  bicimler:
+    aze: dovşan
+    crh: tavşan
+    dlg: uskaan
+    gag: tavşam
+    jct: tavşan
+    kaz:
+      bicim: tauşan
+      tercih: 0.25
+    kjh:
+      bicim: tabısxan
+      tercih: 0.25
+    klj: tovuşğan
+    kmz: touşan
+    kum:
+      bicim: tavşan
+      tercih: 0.25
+    nog: tavşan
+    qxq: dowşan
+    sah:
+      bicim: tabısxaan
+      tercih: 0.25
+    slr: toşen
+    tuk: towşan
+    tur: tavşan
+    uig: toşkan
+    uum: tavşan
+    uzb:
+      bicim: tovuşkon
+      tercih: 0.25
+    ybe: tuskan
+- kok: kuobax
+  koken: belirsiz
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuobax.yaml).
+  bicimler:
+    dlg: kuobak
+    sah: kuobax
+- kok: mulkaç
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mulkaç.yaml).
+  bicimler:
+    chv: mulkaç
+- kok: xärguş
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xärguş.yaml).
+  bicimler:
+    kmz:
+      bicim: xärguş
+      tercih: 0.5
+yok: []
+tarihi_yok: []

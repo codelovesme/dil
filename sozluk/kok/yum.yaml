@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yum
+anlam: yummak, (göz, ağız) kapamak
+koken: türkçe
+ana_turkce: '*yum-'
+kavramlar:
+- kapa
+etimoloji: Ana Türkçe *yum- 'gözünü, ağzını kapamak' (Clauson s. 934; Wiktionary, Türkçe yummak maddesi).
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: yum, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": yum', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: yom, yazi: йомоу, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''close'': йомоу; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

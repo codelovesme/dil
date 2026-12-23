@@ -1,0 +1,58 @@
+{{reconstructed}}
+==Proto-Turkic==
+[[Image:European_Hare_2012-07-30_4.jpg|thumb|300px|{{m|trk-pro|*tur-|*turgān}} {{m|trk-pro|*boŕ|*boŕ}} '''''*tabïĺgān''''']]
+
+===Etymology===
+According to Ramstedt, from {{suf|trk-pro|*tabïlᶴ-<t:to run>|*-gān}}. For semantic development, compare {{noncog|tuw-pro|*tuksakī}} ~ {{m|tuw-pro|*tuksan}}. (From {{m|tuw-pro|*tuksa-|t=to run}}.)
+
+However, according to Clauson from {{suf|trk-pro|*tabïlᶴ<t:rabbit>|*gan<t:animal and plant forming suffix>}}. Erdal (1991), states that {{cog|chg|tr=tawuşmaq}} is absent in Old Turkic and may be a back formation.<ref>{{R:otk:Erdal:1991|vol=I|page=88}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[hare]]
+#: {{syn|trk-pro|*kodan}}
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* {{desc|unc=1|bor=1|zkt|匋裏|tr=taul}}
+** {{desc|unc=1|bor=1|xgn-pro|*taxulai}}
+*** {{desc|mn|туулай}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|tavuşğân}}
+* {{desc|trk-ogz}}
+** {{desc|qwm-mam|tr=ṭawšan|sc=Arab|bor=1}}
+** {{desc|az|dovşan}}
+*** {{desc|kum|тавшан|bor=1}}
+*** {{desc|nog|тавшан|bor=1}}
+*** {{desc|kk|таушан|bor=1}}
+** {{desc|ota|طاوشان|tr=tavşan}}
+*** {{desc|gag|tavşam}}
+*** {{desc|tr|tavşan}}
+** {{desc|slr|dovşan}}
+** {{desc|tk|towşan}}
+* {{desc|trk-kar}}
+** {{desc|xqa|تَڤِشْغانْ|tr=tavïšɣān}}
+*** {{desc|chg|تاووشقان|tr=tawušqan}}
+**** {{desc|uz|tovushqon}}
+**** {{desc|ug|توشقان}}
+* {{desc|trk-sib}}
+** {{desc|otk|𐱃𐰉𐰽𐰍𐰣|ts=tabïšɣan}}
+** {{desc|oui|𐾀𐽰𐽱𐽶𐽿𐽲𐽰𐽺}}
+*** {{desc|ybe|tr=tusqan}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|табысхаан}}
+** {{desc|trk-ssb}}
+*** Yenisei Turkic:
+**** {{desc|kjh|табысхан}}
+{{bottom}}
+
+===Further reading===
+{{reflist}}
+* {{R:trk:Clauson|page=447|entry=tavışğa:n}}
+
+{{top|trk-pro|Lagomorphs}}

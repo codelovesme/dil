@@ -1,0 +1,55 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{bor+|trk-pro|ltc|窩|tr=ʔwa|t=nest}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[nest]]
+
+====Descendants====
+* Oghur:
+** {{desc|cv|йӑва}}
+* {{desc|trk-cmn|}}
+{{top3}}
+* {{desc|trk-ogz|}}
+** {{desc|trk-oat|}}
+*** {{desc|az|yuva}}
+*** {{desctree|ota|یوا}}
+* {{desc|trk-kar|}}
+** {{desc|xqa|اُيا|ts=uyā}}<ref>{{R:xqa:DLT|vol=I|page=85}}</ref>
+*** {{desc|chg|}}
+**** {{desc|ug|ئۇۋا}}
+**** {{desc|uz|uya}}
+* {{desc|trk-kip|}}
+** {{desc|trk-kbu|}}
+*** {{desc|ba|оя}}
+*** {{desc|tt|оя}}
+** {{desc|trk-kcu|}}
+*** {{desc|crh|yuva}}
+*** {{desc|kum|уя}}
+** South Kipchak:
+*** {{desc|kk|ұя}}
+*** {{desc|nog|уя}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|уя}}
+*** {{desc|alt|уйа}}
+* Siberian:
+** {{desc|oui|𐽰𐽳𐽶𐽰}}
+** North Siberian:
+*** {{desc|dlg|уйа}}
+*** {{desc|sah|уйа}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim|tr=uya}}
+**** {{desc|tyv|tr=uya}}
+*** Yenisei:
+**** {{desc|cjs|tr=uya}}
+**** {{desc|kjh|tr=uya}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:tr:Nishanyan|yuva}}

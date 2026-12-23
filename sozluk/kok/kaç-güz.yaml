@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kaç-güz
+anlam: güz, sonbahar
+koken: belirsiz
+kavramlar:
+- guz
+etimoloji: Karaçay-Balkarca kaç 'güz'. Kökeni baktığımız kaynaklarda bulunamadı; kaç- fiiliyle ve
+  Ermeniceden alınan kaç 'haç' ile ilgisi gösterilemedi.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: krc, bicim: kaç, yazi: къач, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "autumn": къач', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

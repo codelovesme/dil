@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: teke
+anlam: erkek keçi, teke; keçi
+koken: türkçe
+ana_turkce: '*teke'
+kavramlar:
+- keci
+etimoloji: Eski Türkçe teke 'erkek keçi, dağ tekesi' (Clauson s. 477; Wiktionary, teke maddesi).
+  Kumukçada genel 'keçi' için de verilir.
+kaynak: clauson; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: teke, kaynak: clauson, atif: Clauson s. 477, anlam: erkek keçi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kum, bicim: teke, yazi: теке, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "goat": теке; apertium-kum.kum.lexc: anlamı "козёл"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

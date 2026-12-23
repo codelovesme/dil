@@ -1,0 +1,75 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}} Usually retained in the derivative {{m|trk-pro||*yāyla-|t=to spend a summer}} in contemporary languages. See {{m|trk-pro|*yār₂|t=summer}} for more.
+
+Compared to {{noncog|xgn-pro|*naǰïr<t:summer>}} ({{m+|bua|нажар}}, {{m+|mjg-mgr|naƺər|tr=naǰïr}}) and {{noncog|okm|낮〮<t:daytime, noon>}} ({{m+|oko||捻宰|tr=*nacay}}, {{m+|ko|낮}}) by ''Ünal'' (2026:209) as borrowings from his reconstructed {{m+|trk-pro||*ńa:ʣı [~ *ńāðï]}}.
+
+Not attested in [[Khalaj|Arghu languages]].
+
+===Noun===
+{{head|trk-pro|n|adverbial|*yāyïn}}
+
+# [[spring]] (''season'')
+#: {{cot|trk-pro|*yār₂<t:summer>|*kǖr₂<t:autumn>|*kïl₂<t:winter>}}
+
+====Derived terms====
+{{col|trk-pro
+|*yāyla-<t:to spend a summer, settle in a summer-camp>
+}}
+
+====Descendants====
+* {{desc|trk-ogr|<alt:*ǰa>}}
+** {{desc|cv}}
+*** {{desc|cv-ana|ҫăв}}
+*** {{desc|cv-vir|ҫу}}
+* {{desc|trk-cmn|<alt:*yāy>}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|یای<tr:yʾy><ts:yay>}}
+*** {{desc|az|yay}}
+*** {{desc|ota|یای<tr:yʾy><ts:yay>}}
+** {{desc|slr|yiy}}
+* {{desc|trk-kar}}
+** {{desc|chg|ياي<tr:yʾy><ts:yay>}}
+* {{desc|trk-kip}}
+** {{desc|qwm|iaý<tr:yay>}}
+** {{desc|qwm-mam|يآي<tr:yʾay><ts:yāy>}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|йәй}}
+*** {{desc|tt|җәй}}
+** {{desc|trk-kcu}}
+*** {{desc|krc|джай}}
+*** {{desc|kdr|йай<tr:yay>}}
+*** {{desc|kum|яй}}
+*** {{desc|sty|йай<tr:yay>}}
+** {{desc|trk-kno}}
+*** {{desc|kk|жай}}
+*** {{desc|kaa|жай}}
+*** {{desc|nog|яй}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|жай}}
+*** {{desc|alt|жай}}
+* {{desc|trk-sib}}
+** {{desc|otk}}
+*** {{desc|otk-ork|𐰖𐰖<ts:yay>|𐰗𐰗<ts:yay><pos:[[w:tr:Şine-usu yazıtı|ŠU]]>}}
+*** {{desc|oui|𐽶𐽰𐽶<ts:yay>}}
+**** {{desc|ybe|jaj<tr:yay>|jej<tr:yäy>}}
+*** {{desc|xqa|يَايْ<tr:yaʾy·><ts:yāy>}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|сай}}
+** {{desc|trk-ssb}}
+*** {{desc|atv|дьай}}
+*** {{desc|kjh|чай}}
+*** {{desc|cjs|чай<tr:čay>}}
+*** {{desc|tyv|чай}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* Agyagási, K. (2019). Chuvash Historical Phonetics. Harrassowitz Verlag. (pp. 47, 101, 117, 224)
+* Clauson, G. (1972). An Etymological Dictionary of Pre-Thirteenth-Century Turkish. Oxford University Press. (p. 980)
+* Räsänen, M. (1969). Versuch eines etymologischen Wörterbuchs der Türksprachen. Suomalais-Ugrilainen Seura. (p. 179)
+* Sevortjan, E. V. (1989). Etimologičeskij Slovarʹ Tjurkskix Jazykov. Akademija Nauk. Vol. 4 (pp. 74–75)
+* Ünal, O. (2026). A Compendium of Common Turkic–Chuvash Lexical Correspondences with Proto-Turkic Reconstructions. Universitätsverlag Göttingen. (pp. 180, 209)

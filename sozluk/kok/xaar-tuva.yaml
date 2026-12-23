@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xaar-tuva
+anlam: kapamak
+koken: belirsiz
+kavramlar:
+- kapa
+etimoloji: Tuvaca xaa- (xaar) 'kapamak'. Moğolca xaax 'kapamak' ile aynı görünür; bunu söyleyen bir
+  kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tyv, bicim: xaar, yazi: хаар, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": хаар', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

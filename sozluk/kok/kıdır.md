@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *kıdır-
 - **Köken:** türkçe
 - **Kavramlar:** [ara](../temel/ara.yaml)
-- **Etimoloji:** Kıpçak ve Karluk dillerinde kıdır- 'gezmek; aramak'. Räsänen (s. 275) Kırım, Kazak, Kırgız ve başka dillerden toplar, yabancı kaynak göstermez.
+- **Etimoloji:** Kıpçak ve Karluk dillerinde kıdır- 'gezmek; aramak'. Räsänen (s. 261) Kırım, Kazak, Kırgız ve başka dillerden toplar, yabancı kaynak göstermez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

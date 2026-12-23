@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: apa-ayı
+anlam: ayı
+koken: türkçe
+ana_turkce: '*apa'
+kavramlar:
+- ayi
+etimoloji: Çuvaşça upa, Hakasça aba ve Karahanlıca apa 'ayı' aynı sözdür (Wiktionary, упа maddesi;
+  Fedotov, УПА maddesi; Räsänen s. 1). Asıl anlamı 'ata, baba' olan sözün örtmece kullanımı sayılır.
+kaynak: elegant-lexicon; northeuralex; cuvasca-etimoloji
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: apa, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bear": apa', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: aba, yazi: аба, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bear": аба', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: upa, yazi: упа, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'NorthEuraLex ''bear'': упа; Elegant Lexicon, "bear": упа; Fedotov, madde УПА; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

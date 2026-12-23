@@ -1,0 +1,74 @@
+kavram: deve
+ingilizce: camel
+anlam: Sırtı hörgüçlü yük ve binek hayvanı.
+dogrulandi: false
+kokler:
+- kok: teve
+  koken: türkçe
+  ana_turkce: '*tebe'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/teve.yaml).
+  tarihi:
+    otk: tävä
+    xqa: tevey
+    qwm: töve
+    chg: tive
+  bicimler:
+    alt: töö
+    atv: töö
+    aze: dävä
+    bak: döyä
+    chv:
+      bicim: tĕve
+      miras: true
+    cjs: töö
+    crh: deve
+    duha: teβe
+    fuyu: dömö
+    gag: devä
+    ili: tu̇yä
+    jct: devä
+    kaa: tüye
+    kaz: tüye
+    kdr: teva
+    kerkuk: deve
+    kim: tebe
+    kir: töö
+    kjh: tibe
+    klj: tävä
+    kmz: döwä
+    krc: tüe
+    kum: tüe
+    qxq: dävä
+    sah: tebien
+    slr: döye
+    soyot: tebä
+    sty: töyä
+    sty-baraba: tüö
+    tat: döya
+    tuk: düye
+    tur: deve
+    tyv: teve
+    uig: tögä
+    uum: deve
+    uzb: tuya
+    nog: tüye
+- kok: şutur
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şutur.yaml).
+  bicimler:
+    klj:
+      bicim: şutur
+      tercih: 0.5
+- kok: podoğo
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/podoğo.yaml).
+  bicimler:
+    atv:
+      bicim: podoğo
+      tercih: 0.5
+yok: []
+tarihi_yok: []

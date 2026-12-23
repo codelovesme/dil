@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*bā-'
 kavramlar:
 - bagla
+- kapa
 etimoloji: Ana Türkçe *bā- 'bağlamak' ve ondan *bāg 'bağ' + -la-. Eski Türkçe ba-; 13. yüzyıldan
-  sonra bağla- yayılır. Saha baay-, Halaç vaa- eski fiilin devamı.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts
+  sonra bağla- yayılır. Saha baay-, Halaç vaa- eski fiilin devamı. Azerbaycancada ve Horasan Türkçesinde
+  'kapamak' için de kullanılır.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts; elegant-lexicon
 
 taniklar:
   - dil: otk
@@ -50,6 +52,8 @@ taniklar:
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: ba, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 247 (Clauson, ba:-); Dankoff & Kelly 1985, dizin, madde bā- 553', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: ba, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 964 (Clauson, ba:-); DTS 1969, madde BA- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: ba, metin: Atebetü'l-Hakayık, kaynak: clauson, atif: 'At. 183, 220 (Clauson, ba:-)', not: Yazmalarda bağla- değişkeni de var., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: aze, bicim: bağla, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": bağla', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: bağla, yazi: baɣla, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": baɣla', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   chv: yerine şıx (şıx)

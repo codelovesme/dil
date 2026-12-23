@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: salaa
+anlam: parmak; dal
+koken: alıntı:mn
+kavramlar:
+- parmak
+etimoloji: Moğolcadan (Wiktionary, Kuzey Altayca ve Sahaca
+  салаа maddeleri Moğolcadan alıntı sayar). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: atv, bicim: salaa, yazi: салаа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "finger": салаа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: sala, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "finger": sala', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: salaa, yazi: салаа, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "finger": салаа; apertium-kjh.kjh.lexc: anlamı "палец"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tyv, bicim: salaa, yazi: салаа, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "finger": салаа; apertium-tyv.tyv.lexc: anlamı "палец"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

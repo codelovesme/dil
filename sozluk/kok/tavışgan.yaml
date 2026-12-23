@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tavışgan
+anlam: tavşan
+koken: türkçe
+ana_turkce: '*tabïĺgan'
+kavramlar:
+- tavsan
+etimoloji: Ana Türkçe *tabïĺgan 'tavşan' (Clauson s. 447; Wiktionary). Ramstedt ve Nişanyan 'seğirtmek,
+  koşmak' anlamlı bir fiilden -gan ekiyle türetir; Clauson *tabïĺ 'tavşan' ile hayvan adlarındaki
+  -gan ekini ayırır.
+kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; northeuralex; wiktionary-ana-turkce;
+  tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: tavışgan, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 447; Wilkens 2021, madde tavıšgan; Elegant Lexicon, "rabbit": tavıšgan', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: tavışğan, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 447; Dankoff & Kelly 1985, dizin, madde tawišγan 256', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: aze, bicim: dovşan, kaynak: northeuralex; elegant-lexicon; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''hare'': dovşan; Elegant Lexicon, "rabbit": dovşan; tatoeba aze_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: tavşan, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "rabbit": tavşan; apertium-crh.crh.lexc: anlamı "заєць"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: dlg, bicim: uskaan, yazi: uskān, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": uskān', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: tavşam, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "rabbit": tavşam; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: jct, bicim: tavşan, yazi: tavšan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": tavšan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: tauşan, yazi: таушан, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: tabısxan, yazi: табысхан, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: klj, bicim: tovuşğan, yazi: to̧vušɣa·n, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": to̧vušɣa·n', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: touşan, yazi: tou̯šan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": tou̯šan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: tavşan, yazi: тавшан, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "rabbit": тавшан; apertium-kum.kum.lexc: anlamı "заяц"; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: tavşan, yazi: тавшан, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-nog.nog.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: qxq, bicim: dowşan, yazi: dowšan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": dowšan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: tabısxaan, yazi: табысхаан, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-sah.sah.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: slr, bicim: toşen, yazi: toɕen, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": toɕen', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: towşan, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "rabbit": towşan; apertium-tuk.tuk.lexc: anlamı "rabbit"; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: tavşan, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''hare'': tavşan; Elegant Lexicon, "rabbit": tavşan; TDK Güncel Türkçe Sözlük, madde tavşan; Nişanyan Sözlük, madde tavşan; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 99 kez; UD_Turkish-BOUN/IMST: baş biçim; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: toşkan, yazi: توشقان, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "rabbit": توشقان; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: uum, bicim: tavşan, yazi: тавшан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": тавшан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: tovuşkon, yazi: tovushqon, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tabïlᶴgān; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: ybe, bicim: tuskan, yazi: tusqan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": tusqan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

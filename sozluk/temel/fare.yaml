@@ -1,0 +1,90 @@
+kavram: fare
+ingilizce: mouse
+anlam: Uzun kuyruklu, küçük kemirgen hayvan.
+dogrulandi: false
+kokler:
+- kok: sıçgan
+  koken: türkçe
+  ana_turkce: '*sïčgan'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sıçgan.yaml).
+  tarihi:
+    otk: sıçgan
+    xqa: sıçğan
+    qwm: sıçkan
+    chg: sıçğan
+  bicimler:
+    alt: çıçkan
+    aze: siçan
+    bak: sıskan
+    chv:
+      bicim: şăşi
+      miras: true
+    cjs: şışkan
+    crh: sıçan
+    gag: sıçan
+    jct: sıçan
+    kaa: tışkan
+    kaz: tışkan
+    kdr: şıçan
+    kir: çıçkan
+    klj: siçğan
+    kmz: sçan
+    kum: çıçkan
+    nog: şışkan
+    sty: tsıtskan
+    tat: tıçkan
+    tuk: sıçan
+    tur:
+      bicim: sıçan
+      tercih: 0.5
+    uig: çaşkan
+    uum: sıçan
+    uzb: siçkon
+    ybe: ʂığan
+    krc: çıçxan
+    sty-baraba:
+      bicim: tsıtskan
+      tercih: 0.5
+- kok: küsgü
+  koken: türkçe
+  ana_turkce: '*küskü'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küsgü.yaml).
+  tarihi:
+    otk: küskü
+  bicimler:
+    clw: küskӓ
+    duha: güske
+    fuyu: güskı
+    kjh: küske
+    soyot: küskä
+    tyv: küske
+- kok: fare
+  koken: alıntı:ar
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/fare.yaml).
+  bicimler:
+    tur: fare
+- kok: kutuyax
+  koken: belirsiz
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kutuyax.yaml).
+  bicimler:
+    dlg: kutuyak
+    sah: kutuyax
+- kok: geme
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/geme.yaml).
+  bicimler:
+    slr: geme
+- kok: çörçä
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çörçä.yaml).
+  bicimler:
+    sty-baraba: çörçä
+yok: []
+tarihi_yok: []

@@ -7,12 +7,16 @@ kavramlar:
 - et
 - ort
 - yap
+- kapa
 etimoloji: yap- 'yapmak, örtmek'; Kırım Tatarcasında ve Türkiye Türkçesinde 'yapmak'. Asıl anlamı
   'kapamak, örtmek, inşa etmek'; 'yapmak, etmek' anlamına genişlemesi 13. yüzyıldan sonradır ve Oğuzcaya
-  özgüdür (Nişanyan). Öbür dillerde hâlâ 'örtmek'tir.
-kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan; gronbech-kuman; yeni-tarama-sozlugu
+  özgüdür (Nişanyan). Öbür dillerde hâlâ 'örtmek'tir. Türkçe ve Azerbaycanca dışındaki dillerin çoğunda
+  'kapamak' için bugün de asıl fiildir.
+kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan; gronbech-kuman; yeni-tarama-sozlugu;
+  clauson; dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce
 
 taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: yap, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 871; Dankoff & Kelly 1985, dizin, madde yap- 469; Elegant Lexicon, "close": yap', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: yap, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {anlam: örtmek, atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde yap-', bicim: yap, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}
   - {anlam: örtmek, atif: 'clauson1972; Wilkens 2021, madde yap-', bicim: yap, dil: otk, kaynak: savelyev-turkic; wilkens-eski-uygurca, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), yuzyil: 8-14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}}
@@ -41,11 +45,34 @@ taniklar:
   - {dil: tur, bicim: yap, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''make'': yapmak, ''do'': etmek/yapmak; TDK Güncel Türkçe Sözlük, madde yapmak; Nişanyan Sözlük, madde yap; apertium-tur.tur.lexc: anlamı "make, do"; tatoeba tur_sentences: 577 kez; UD_Turkish-BOUN/IMST: baş biçim', anlam: yapmak, denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
   - {dil: gag, bicim: yap, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', anlam: yapmak, denetim: {durum: kismen, bicim: [apertium]}}
   - {dil: tuk, bicim: yap, yazi: ýap, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "do"; tatoeba tuk_sentences: 2 kez', anlam: yapmak, denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: alt, bicim: jap, yazi: jап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": jап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: yap, yazi: јап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": јап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: yap, yazi: яп, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "close": яп; apertium-bak.bak.lexc: sözlükte var', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: çap, yazi: чап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": чап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: çap, yazi: чап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": чап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: yap, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": yap', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: hap, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": hap', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: yap, yazi: jap, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": jap', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: jab, yazi: жаб, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": жаб', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: jab, yazi: жаб, kaynak: northeuralex; elegant-lexicon; wiktionary-ana-turkce, atif: 'NorthEuraLex ''close'': жабу; Elegant Lexicon, "close": жаб; Wiktionary Reconstruction:Proto-Turkic/yap-; sayfanın kaynakları: yok', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kdr, bicim: yap, yazi: jap, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": jap', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: jap, yazi: жап, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "close": жап; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: çap, yazi: чап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": чап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: cap, yazi: джап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": джап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: yap, yazi: яп, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "close": яп; Wiktionary Reconstruction:Proto-Turkic/yap-; sayfanın kaynakları: yok', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: sap, yazi: сап, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''close'': сап/хатаа; Elegant Lexicon, "close": сап; apertium-sah.sah.lexc: anlamı "закрывать; to close"; UD_Yakut-YKTDT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/yap-; sayfanın kaynakları: yok', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: sty, bicim: yap, yazi: йап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": йап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: yap, yazi: йап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": йап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: yab, yazi: ябу, kaynak: northeuralex; wiktionary-ana-turkce, atif: 'NorthEuraLex ''close'': ябу; Wiktionary Reconstruction:Proto-Turkic/yap-; sayfanın kaynakları: yok', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: yap, yazi: ýap, kaynak: elegant-lexicon; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "close": ýap; tatoeba tuk_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/yap-; sayfanın kaynakları: yok', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: yap, yazi: ياپماق, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "close": ياپماق; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: yap, yazi: йап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": йап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: yop, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''close'': yopmoq; Elegant Lexicon, "close": yop; apertium-uzb.uzb.lexc: anlamı "to close"; UD_Uzbek-UzUDT/UT: baş biçim', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: yab, yazi: яб, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": яб', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   aze: yerine et (et)
   ybe: yerine et (et)
-  uig: yerine ät (et)
   slr: yerine yasa (yasa)
   chv: yerine tu (tu)
   klj: yerine şa (şa)

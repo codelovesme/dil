@@ -1,0 +1,74 @@
+kavram: tilki
+ingilizce: fox
+anlam: Uzun kuyruklu, kurnazlığıyla bilinen yırtıcı hayvan.
+dogrulandi: false
+kokler:
+- kok: tilkü
+  koken: türkçe
+  ana_turkce: '*tilkü'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tilkü.yaml).
+  tarihi:
+    otk: tilkü
+    xqa: tilkü
+    qwm: tülkü
+    chg: tilkü
+  bicimler:
+    alt: tülkü
+    atv: tüli
+    aze: tülkü
+    bak: tölkö
+    chv: tilĕ
+    cjs: tülgü
+    clw: tülkü
+    crh: tilki
+    duha: tilgä
+    fuyu: dülgü
+    gag: tilki
+    jct: tilki
+    kaa: tülki
+    kaz: tülki
+    kdr: tulku
+    kerkuk: tülkü
+    kim: dilgi
+    kir: tülkü
+    kjh: tülgü
+    klj: tulki
+    kmz: tülki
+    krc: tülkü
+    kum: tülkü
+    nog: tülki
+    qxq: tilki
+    slr: tiuluğu
+    soyot: dilgi
+    sty: tölgö
+    tat: tölke
+    tuk: tilki
+    tur: tilki
+    tyv: dilgi
+    uig: tülkä
+    uum: tilki
+    uzb: tulki
+    ybe: tulkı
+- kok: sahıl
+  koken: türkçe
+  ana_turkce: '*yāĺïl'
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sahıl.yaml).
+  bicimler:
+    dlg: hahıl
+    sah: sahıl
+- kok: rūbā
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/rūbā.yaml).
+  bicimler:
+    klj:
+      bicim: ruba
+      tercih: 0.5
+    kmz:
+      bicim: rubou
+      tercih: 0.5
+yok: []
+tarihi_yok: []

@@ -1,0 +1,72 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Fedotov, ESTJa suggest a derivation from {{m|trk-pro|*bār}} (probably via an intermediary ''*bārï-'') {{suf|trk-pro||*-mek|alt2=*-mak}}, if so the word may have had a vowel shortening as a result of length in the suffix.
+
+Räsänen and Nişanyan suggests a derivation from {{suf|trk-pro|*bar-|t1=to go to|*-mek|alt2=*-mak}} with semantic expansion.
+
+===Noun===
+{{head|trk-pro|noun}} 
+
+# {{lb|trk-pro|Common Turkic|anatomy}} [[finger]]
+#: {{syn|trk-pro|*tarmak|*erŋek}}
+# {{lb|trk-pro|Siberian}} [[branch]]
+#: {{syn|trk-pro|*tarmak|*tāl|*būtïk}}
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* {{desc|trk-cmn-pro|*barmak}}
+{{top3}}
+* Arghu:
+** {{desc|klj|barmaq}}
+* Oghuz:
+** {{desc|trk-oat|بارمق|tr=barmak}}
+*** Ajem-Turkic:
+**** {{desc|az|barmaq}}
+**** {{desc|qxq|بارماق}}
+*** {{desctree|ota|پرمق|tr=parmak}}
+** Uyghur-Oghuz:
+*** {{desc|slr|burmaq|bırmaq}}
+** East Oghuz:
+*** {{desc|tk|barmak}}
+** {{desc|klj|bırmaq|bor=1}}
+* Karluk:
+** {{desc|xqa||tr=barmaq}}
+*** {{desc|ug|بارماق|tr=barmaq}}
+*** {{desc|uz|barmoq}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|бармаҡ}}
+*** {{desc|tt|бармак|барнак}}
+*** {{desc|xbo|*parna|bor=1}}
+**** {{desc|cv|пӳрне}}
+**** {{desc|mhr|парня|bor=1}}
+** Cuman: barmac
+*** {{desc|crh|parmaq}}
+*** {{desc|jct|parmaq}}
+*** {{desc|krc|бармакъ}}
+*** {{desc|kdr|пармакъ|бармах|barmak}}
+*** {{desc|kum|бармакъ}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|barmaq}}
+**** {{desc|kk|бармақ}}
+**** {{desc|nog|бармак}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|бармак}}
+**** {{desc|alt|бармак}}
+* Siberian:
+** South Siberian:
+*** {{desc|kjh|парбах|t=branched}}
+{{bottom}}
+
+===References===
+* {{R:tr:Nishanyan|parmak}}
+* {{R:trk:VEWT|pages=182}}
+* {{R:trk:ESTJa|page=66|vol=II}}
+
+{{C|trk-pro|Body parts}}

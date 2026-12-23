@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sonbahar
+anlam: güz, sonbahar
+koken: alıntı:fa
+kavramlar:
+- guz
+etimoloji: Türkçe son ile Farsça bahār 'ilkbahar' sözünden bileşik (Wiktionary, sonbahar maddesi;
+  Räsänen s. 56). Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: tur, bicim: sonbahar, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''autumn'': güz/sonbahar; Elegant Lexicon, "autumn": sonbahar; apertium-tur.tur.lexc: anlamı "autumn"; tatoeba tur_sentences: 77 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

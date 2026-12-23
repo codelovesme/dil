@@ -1,0 +1,89 @@
+kavram: konuk
+ingilizce: guest
+anlam: Bir eve kısa süre için gelen kimse.
+dogrulandi: false
+kokler:
+- kok: konuk
+  koken: türkçe
+  ana_turkce: '*konuk'
+  kaynak: clauson; dankoff-kelly; elegant-lexicon; northeuralex; tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/konuk.yaml).
+  tarihi:
+    xqa: konuk
+    qwm: konuk
+  bicimler:
+    aze: konak
+    bak: kunak
+    gag: konak
+    kaa: konak
+    kaz: konak
+    kdr: konax
+    kerkuk: konağ
+    kir: konok
+    krc: konak
+    kum: konak
+    nog: konak
+    qxq: konağ
+    sah:
+      bicim: xonoho
+      tercih: 0.25
+    sty: kunak
+    sty-baraba: konak
+    tat: kunak
+    tur: konuk
+    uum: xonax
+    uzb: könok
+    chv: xăna
+- kok: mehman
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mehman.yaml).
+  bicimler:
+    aze:
+      bicim: mehman
+      tercih: 0.5
+    ili: mexman
+    kaa:
+      bicim: miyman
+      tercih: 0.5
+    kaz:
+      bicim: meyman
+      tercih: 0.5
+    kir: meyman
+    klj: mihman
+    kmz: mehman
+    tuk: mıhman
+    uig: mehman
+    uzb: mehmon
+- kok: misafir
+  koken: alıntı:ar
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/misafir.yaml).
+  bicimler:
+    aze: müsafir
+    crh: musafir
+    gag: musaafir
+    tur: misafir
+    uum: misafir
+- kok: ayılçı
+  koken: türkçe
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayılçı.yaml).
+  bicimler:
+    alt: ayılçı
+    dlg: ıalcıt
+    duha: aalşä
+    kim: aalcı
+    kjh: aalcı
+    sah: ıalcıt
+    soyot: aalcı
+    tyv: aalçı
+- kok: ümä
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ümä.yaml).
+  tarihi:
+    xqa: ümä
+  bicimler: {}
+yok: []
+tarihi_yok: []

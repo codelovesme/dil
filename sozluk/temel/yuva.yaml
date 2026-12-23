@@ -1,0 +1,85 @@
+kavram: yuva
+ingilizce: nest
+anlam: Kuşların yumurtlayıp yavrularını büyüttüğü yer.
+dogrulandi: false
+kokler:
+- kok: uya
+  koken: türkçe
+  ana_turkce: '*uya'
+  kaynak: elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce; northeuralex;
+    tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uya.yaml).
+  tarihi:
+    otk: uya
+    xqa: uya
+    chg: yuva
+  bicimler:
+    alt: uya
+    atv: uya
+    aze: yuva
+    bak: oya
+    cjs: uya
+    clw: uya
+    crh: yuva
+    dlg: uya
+    duha: uya
+    gag: yuva
+    ili: u̇ya
+    kaa: uya
+    kaz: uya
+    kdr: ğuya
+    kerkuk: yva
+    kim: uya
+    kir: uya
+    kjh: uya
+    krc: uya
+    kum: uya
+    nog: uya
+    sah: uya
+    soyot: uya
+    sty: oya
+    sty-baraba: uya
+    tat: oya
+    tur: yuva
+    tyv: uya
+    uig: uva
+    uum: uya
+    uzb: uya
+    chv: yăva
+- kok: höwürtge
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/höwürtge.yaml).
+  bicimler:
+    tuk: höwürtge
+- kok: in-yuva
+  koken: türkçe
+  ana_turkce: '*īn'
+  kaynak: clauson; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/in-yuva.yaml).
+  bicimler:
+    crh:
+      bicim: in
+      tercih: 0.5
+- kok: oşyon
+  koken: alıntı:fa
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oşyon.yaml).
+  bicimler:
+    uzb: oşyon
+- kok: filla
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/filla.yaml).
+  bicimler:
+    uum:
+      bicim: filla
+      tercih: 0.5
+- kok: kufa
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kufa.yaml).
+  bicimler:
+    klj: kufa
+yok: []
+tarihi_yok: []

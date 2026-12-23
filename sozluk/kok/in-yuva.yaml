@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: in-yuva
+anlam: in; yuva
+koken: türkçe
+ana_turkce: '*īn'
+kavramlar:
+- yuva
+etimoloji: Eski Türkçe in 'hayvan ini' (Clauson s. 166). Kırım Tatarcasında 'yuva' için de verilir.
+kaynak: clauson; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: in, kaynak: clauson, atif: Clauson s. 166, anlam: hayvan ini, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: crh, bicim: in, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "nest": in; apertium-crh.crh.lexc: anlamı "гнездо"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

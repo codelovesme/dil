@@ -1,0 +1,88 @@
+kavram: yün
+ingilizce: wool
+anlam: Koyunun kırkılan tüyü.
+dogrulandi: false
+kokler:
+- kok: yuñ
+  koken: türkçe
+  ana_turkce: '*yuŋ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yuñ.yaml).
+  tarihi:
+    otk: yuñ
+    xqa: yuñ
+    qwm: yung
+  bicimler:
+    alt:
+      bicim: yum
+      tercih: 0.5
+    aze: yun
+    bak: yön
+    chv:
+      bicim: şăm
+      miras: true
+    cjs: nüg
+    crh: yün
+    jct: yun
+    kaa: jün
+    kaz: jün
+    kdr: yun
+    kerkuk: yünç
+    kir: jün
+    kjh:
+      bicim: nüñ
+      tercih: 0.5
+    klj: yuñ
+    kmz: yüñk
+    krc: cün
+    kum: yun
+    nog: yun
+    slr: yuñ
+    sty: yön
+    sty-baraba: yön
+    tat: yon
+    tuk: yüñ
+    tur: yün
+    uig: yuñ
+    uum: yün
+    ybe: yüñ
+    uzb: jun
+    gag: üün
+- kok: tük
+  koken: türkçe
+  ana_turkce: '*tüŕ'
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; elegant-lexicon; northeuralex; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tük.yaml).
+  bicimler:
+    alt: tük
+    atv: tük
+    clw: tük
+    crh:
+      bicim: tük
+      tercih: 0.5
+    dlg: tüü
+    kdr:
+      bicim: tuk
+      tercih: 0.5
+    kim: tük
+    kjh: tük
+    krc:
+      bicim: tük
+      tercih: 0.5
+    sah: tüü
+    tyv: dük
+    soyot: tük
+    kaa:
+      bicim: tük
+      tercih: 0.5
+- kok: paşm
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/paşm.yaml).
+  bicimler:
+    kmz:
+      bicim: paşm
+      tercih: 0.5
+yok: []
+tarihi_yok: []

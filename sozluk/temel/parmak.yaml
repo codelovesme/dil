@@ -1,0 +1,88 @@
+kavram: parmak
+ingilizce: finger
+anlam: Elin uç bölümlerinden her biri.
+dogrulandi: false
+kokler:
+- kok: barmak
+  koken: türkçe
+  ana_turkce: '*barmak'
+  kaynak: gronbech-kuman; elegant-lexicon; seyh-suleyman-durgut; wiktionary-ana-turkce; northeuralex;
+    tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/barmak.yaml).
+  tarihi:
+    qwm: barmak
+    xqa: barmak
+    chg: barmak
+  bicimler:
+    alt: barmak
+    aze: barmak
+    bak: barmak
+    crh: parmak
+    gag: parmak
+    jct: parmak
+    kaa: barmak
+    kaz: barmak
+    kdr: barmax
+    kerkuk: barmağ
+    kir: barmak
+    klj: barmak
+    kmz: burmağ
+    krc: barmak
+    kum: barmak
+    nog: barmak
+    qxq: burmak
+    slr: birmax
+    sty: parmak
+    sty-baraba: barmak
+    tat: barmak
+    tur: parmak
+    uig: barmak
+    uum: barmax
+    uzb: barmok
+    chv:
+      bicim: pürne
+      miras: true
+    tuk: barmak
+- kok: ernek
+  koken: türkçe
+  ana_turkce: '*erŋek'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ernek.yaml).
+  tarihi:
+    otk: erñek
+    xqa: ernek
+  bicimler:
+    duha: erhek
+    kim: ergek
+    soyot: ergek
+- kok: salaa
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/salaa.yaml).
+  bicimler:
+    atv: salaa
+    fuyu: sala
+    kjh: salaa
+    tyv: salaa
+- kok: tarmak
+  koken: türkçe
+  ana_turkce: '*tarmak'
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tarmak.yaml).
+  bicimler:
+    sah: tarbax
+    ybe: tarmak
+- kok: sabar
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sabar.yaml).
+  bicimler:
+    alt: sabar
+- kok: sausak
+  koken: alıntı:mn
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sausak.yaml).
+  bicimler:
+    kaz: sausak
+yok: []
+tarihi_yok: []

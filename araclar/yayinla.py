@@ -102,7 +102,9 @@ def kavram_md(kv, agac, hedefler, b: S.Baglam, kok_dosyalari: set[str]) -> str:
                  f"{o['yas']} | ~{o['kisi'] / 1e6:.0f} milyon ({_yuzde(oran)}, *{o['b3']}*) | "
                  f"{_h(k.ana_turkce)} |")
         for L, veren in o["supheli"]:
-            uyarilar.append(f"{L.ad}'daki *{k.kimlik}* biçimi {h2.dil[veren].ad}'dan ödünç olabilir; "
+            # veren, yaşayan bir dil ya da tarihî bir tanık (ör. Kumanca) olabilir
+            ad = h2.dil[veren].ad if veren in h2.dil else {t.kod: t.kisa for t in h1.taniklar}[veren]
+            uyarilar.append(f"{L.ad}'daki *{k.kimlik}* biçimi {ad}'dan ödünç olabilir; "
                             "kök yaşında sayılmadı.")
     secim = secimler[h1.kod]
     if h1.esik is not None and (P.yayilim(agac, secim.kok, kv, h1) or 0) < h1.esik:

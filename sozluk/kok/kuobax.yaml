@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kuobax
+anlam: tavşan
+koken: belirsiz
+kavramlar:
+- tavsan
+etimoloji: Sahaca kuobax 'tavşan'. Wiktionary kökenini bilinmiyor sayar; 'ürkmek' anlamlı kuoy- ile
+  bağı yalnız olasılık olarak anar.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: kuobak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rabbit": kuobak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: kuobax, yazi: куобах, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''hare'': куобах; Elegant Lexicon, "rabbit": куобах; apertium-sah.sah.lexc: anlamı "hare, rabbit"; tatoeba sah_sentences: 5 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

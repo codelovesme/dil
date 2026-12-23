@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cücä
+anlam: civciv; tavuk
+koken: alıntı:fa
+kavramlar:
+- tavuk
+etimoloji: Farsça cūce 'civciv' sözünden (Wiktionary, Azerbaycanca cücə ve Kırgızca жөжө maddeleri).
+  Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: cücä, yazi: cücǝ, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "chicken": cücǝ; tatoeba aze_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: şöje, yazi: шөже, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": шөже', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: jöjö, yazi: жөжө, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": жөжө', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: cücä, yazi: ǰüǰä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": ǰüǰä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: çücä, yazi: چۈجە, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "chicken": چۈجە; apertium-uig.uig.lexc: anlamı "chick"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

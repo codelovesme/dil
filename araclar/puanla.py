@@ -783,7 +783,8 @@ def kavram_raporu(kv, agac, hedefler, h, derinlik, agizlar):
         p3 = f"~{o['kisi'] / 1e6:.0f} milyon (%{100 * oran:.0f}) '{o['b3']}'"
         print(f"  {k.kimlik:<9} {p1:<30} {o['yas']:<26} {p3}")
         for L, veren in o["supheli"]:
-            print(f"  {'':<9}   ⚠ {L.ad}: ödünç olabilir (veren: {h.dil[veren].ad}); kök yaşında sayılmadı")
+            ad = h.dil[veren].ad if veren in h.dil else {t.kod: t.kisa for t in h.taniklar}[veren]
+            print(f"  {'':<9}   ⚠ {L.ad}: ödünç olabilir (veren: {ad}); kök yaşında sayılmadı")
         if k.ana_turkce:
             print(f"  {'':<9}   bilimsel Ana Türkçe kuruluşu: {k.ana_turkce}")
 

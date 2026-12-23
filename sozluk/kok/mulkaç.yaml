@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: mulkaç
+anlam: tavşan
+koken: belirsiz
+kavramlar:
+- tavsan
+etimoloji: Çuvaşça mulkaç başka Türk dillerinde yoktur (Yegorov). Fedotov Udmurtçadan alıntı ('kır
+  tavşanı') sayar; Munkácsi Kafkas dillerini düşünür. Kaynaklar kök dilinde ayrılıyor.
+kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: mulkaç, yazi: мулкач, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'NorthEuraLex ''hare'': куян/мулкач; Elegant Lexicon, "rabbit": мулкач; Fedotov, madde МУЛКАЧ; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

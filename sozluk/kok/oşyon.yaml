@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: oşyon
+anlam: yuva
+koken: alıntı:fa
+kavramlar:
+- yuva
+etimoloji: Farsça āšyān 'yuva' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: uzb, bicim: oşyon, yazi: oshyon, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''nest'': oshyon; Elegant Lexicon, "nest": oshyon', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

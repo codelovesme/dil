@@ -1,0 +1,22 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: aral
+anlam: ada
+koken: alıntı:mn
+kavramlar:
+- ada
+etimoloji: Moğolca aral 'ada' sözünden (Räsänen s. 23; Wiktionary, Kazakça, Kırgızca ve Altayca арал,
+  Sahaca арыы maddeleri). Kazakçada yerli atau sözünün yerini almıştır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: arı, yazi: arȳ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "island": arȳ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: aral, yazi: арал, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''island'': арал; Elegant Lexicon, "island": арал; apertium-kaz.kaz.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: kir, bicim: aral, yazi: арал, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "island": арал; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: aral, yazi: арал, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "island": арал; apertium-nog.nog.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: arıı, yazi: арыы, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''island'': арыы; Elegant Lexicon, "island": арыы; apertium-sah.sah.lexc: anlamı "остров"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: aral, yazi: арал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "island": арал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: aral, yazi: ئارال, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "island": ئارال; apertium-uig.uig.lexc: anlamı "island"; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uzb, bicim: orol, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''island'': orol; Elegant Lexicon, "island": orol; apertium-uzb.uzb.lexc: anlamı "island"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

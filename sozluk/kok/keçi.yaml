@@ -1,0 +1,28 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: keçi
+anlam: keçi
+koken: türkçe
+ana_turkce: '*käči'
+kavramlar:
+- keci
+etimoloji: Ana Türkçe *käči ~ *äčkü 'keçi' (Wiktionary; Räsänen s. 246). Kaşgarlı keçi biçimini Oğuzca
+  sayar (Dankoff ve Kelly, dizin; Nişanyan). Macarca kecske eski Çuvaşçadan alıntıdır (Fedotov).
+kaynak: dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce; tdk-portal; nisanyan; cuvasca-etimoloji
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: käçi, kaynak: dankoff-kelly; elegant-lexicon, atif: 'Dankoff & Kelly 1985, dizin, madde käči 541; Elegant Lexicon, "goat": käči', anlam: keçi (Oğuzca), denetim: {durum: dogrulandi, bicim: [dankoff-kelly, elegant-lexicon], anlam: [dankoff-kelly, elegant-lexicon]}}
+  - {dil: aze, bicim: keçi, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "goat": keçi; apertium-aze.aze.lexc: anlamı "goat"; tatoeba aze_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/äčkü; sayfanın kaynakları: dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: käzä, yazi: кәзә, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "goat": кәзә; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/äčkü; sayfanın kaynakları: dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: keçi, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "goat": keçi; Wiktionary Reconstruction:Proto-Turkic/äčkü; sayfanın kaynakları: dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kerkuk, bicim: geç, yazi: gė̄çi̭, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "goat": gė̄çi̭', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: gäçü, yazi: gäčü, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "goat": gäčü', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: geçi, yazi: geči, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "goat": geči', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: gӓççi, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "goat": gӓççi', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: kätsä, yazi: кәцә, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "goat": кәцә', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: käcä, yazi: кәҗә, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "goat": кәҗә; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 20 kez; Wiktionary Reconstruction:Proto-Turkic/äčkü; sayfanın kaynakları: dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: geçi, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "goat": geçi; apertium-tuk.tuk.lexc: anlamı "goat"; tatoeba tuk_sentences: 4 kez; Wiktionary Reconstruction:Proto-Turkic/äčkü; sayfanın kaynakları: dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: keçi, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "goat": keçi; TDK Güncel Türkçe Sözlük, madde keçi; Nişanyan Sözlük, madde keçi; apertium-tur.tur.lexc: anlamı "goat"; tatoeba tur_sentences: 46 kez; UD_Turkish-BOUN/IMST: baş biçim; Wiktionary Reconstruction:Proto-Turkic/äčkü; sayfanın kaynakları: dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium, wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: kaçaka, yazi: качака, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "goat": качака; Fedotov, madde КАЧАКА; apertium-chv.chv.lexc: anlamı "коза"; Wiktionary Reconstruction:Proto-Turkic/äčkü; sayfanın kaynakları: dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, cuvasca-etimoloji, apertium, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: rūbā
+anlam: tilki
+koken: alıntı:fa
+kavramlar:
+- tilki
+etimoloji: Farsça rūbāh 'tilki' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: ruba, yazi: rūbā, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "fox": rūbā', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: rubou, yazi: rụbou̯, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "fox": rụbou̯', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

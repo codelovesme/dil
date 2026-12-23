@@ -1,0 +1,88 @@
+kavram: gölge
+ingilizce: shadow
+anlam: Işığın önü kesilince oluşan karanlık yer.
+dogrulandi: false
+kokler:
+- kok: kölige
+  koken: türkçe
+  ana_turkce: '*köli-ge'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kölige.yaml).
+  tarihi:
+    otk: köligä
+    xqa: kölige
+    qwm: kölege
+    chg: kölge
+  bicimler:
+    alt: kölötkö
+    atv: köletke
+    aze: kölgä
+    bak: külägä
+    cjs: kölek
+    crh: kölge
+    dlg: külük
+    gag: gölgä
+    kaa: köleñke
+    kaz: köleñke
+    kdr: kolaga
+    kerkuk: kölge
+    kim: hölege
+    kir: kölökö
+    kjh: kölek
+    kmz: kölgä
+    krc: kölekke
+    kum: gölentgi
+    nog: köletki
+    qxq: kelgä
+    sah: külük
+    sty: külägä
+    tat: külägä
+    tuk: kölege
+    tur: gölge
+    tyv: xölege
+    uum: gölete
+    uzb: kölanka
+    ybe: keleke
+    clw: kēli
+- kok: saya
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/saya.yaml).
+  bicimler:
+    crh:
+      bicim: saye
+      tercih: 0.5
+    kaa:
+      bicim: saya
+      tercih: 0.5
+    klj:
+      bicim: saya
+      tercih: 0.5
+    uig: sayä
+    uzb: soya
+    kmz: saya
+- kok: sulxăn
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sulxăn.yaml).
+  bicimler:
+    chv: sulxăn
+- kok: talda
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/talda.yaml).
+  bicimler:
+    crh:
+      bicim: talda
+      tercih: 0.5
+- kok: xaraltı
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xaraltı.yaml).
+  bicimler:
+    uum:
+      bicim: xaraltı
+      tercih: 0.5
+yok: []
+tarihi_yok: []
