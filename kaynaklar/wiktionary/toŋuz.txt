@@ -1,0 +1,64 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Possibly from earlier {{m|trk-pro|*tonkuz}},<ref name=ESTJa>{{R:trk:ESTJa|vol=III|page=267}}</ref> a derivation of {{m|trk-pro|*tonk-}} with unclear meaning and a suffix<ref name=ESTJa />
+If the word was present in Proto-Bulgaric (Oghuric), the form {{m|trk-pro|*toŋuŕ}} could be reconstructed. However, no form that can be traced back to Proto-Bulgaric (via cognates in e.g. Chuvash or Hungarian) is attested.
+
+Vovin (2011:260-263) speculates on a link among Common Turkic *''toŋuz'', {{cog|och|-}} {{och-l|豚|piglet}}, and {{cog|okm|돝|tr=twòth|t=pig}}.<ref>{{cite-journal|authorlink=Alexander Vovin|last=Vovin|first=Alexander|year=2011|title=First and second person singular pronouns: a pillar or a pillory of the ‘Altaic’ hypothesis?|journal=Türk Dilleri Araştırmaları|volume=21|issue=2|url=https://www.academia.edu/4195140/First_and_second_person_singular_pronouns_a_pillar_or_a_pillory_of_the_Altaic_hypothesis|pages=251-278|archiveurl=https://web.archive.org/web/20260216044701/https://www.academia.edu/4195140/First_and_second_person_singular_pronouns_a_pillar_or_a_pillory_of_the_Altaic_hypothesis|archivedate=16 February 2026}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic}} [[pig]]
+#: {{syn|trk-pro|*yasnag}}
+
+====Declension====
+{{trk-cmn-decl-noun|u}}
+
+====Alternative reconstructions====
+* {{alter|trk-pro|*toŋaz||per Doerfer}}<ref>{{R:TMN|vol=III|page=585-586}}</ref>
+
+====Descendants====
+{{top2}}
+* Arghu:
+** {{desc|klj|tongquz}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|donuz}}
+*** {{desctree|ota|طوڭوز|tr=doñuz}}
+** {{desc|slr|doñıs}}
+** {{desc|tk|doňuz}}
+** {{desc|xpc|Tonuzaba|der=1}}<ref>{{R:trk:WOT|vol=II|page=824}}</ref>(''a personal name'')
+* Karluk:
+** {{desc|xqa|توڭُوز|tr=toŋuz}}
+*** {{desc|chg|توڭوُز|tr=toŋuz}}
+**** {{desc|uz|toʻngʻiz}}
+**** {{desc|ug|توڭگۇز|توقگۇز}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|дуңғыҙ}}
+*** {{desc|tt|дуңгыз}}
+** West Kipchak:
+*** {{desc|crh|domuz}}
+*** {{desc|krc|тонгуз}}
+*** {{desc|kdr|домуз|тонгъуз|tonguz}}.
+*** {{desc|kum|донгуз}}
+** South Kipchak:
+*** {{desc|kaa|доңыз}}
+*** {{desc|kk|доңыз}}
+*** {{desc|nog|донъыз}}
+** East Kipchak:
+*** {{desc|ky|доңуз}}
+*** {{desc|alt|тонус|тоҥус|тоҥыс}}.
+* Siberian:
+** {{desc|otk|𐰑𐰭𐰔|tr=toŋuz|𐱃𐰆𐰭𐰆𐰕}}
+** {{desc|oui||tr=toŋuz|t=pig}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=527|entry=toŋuz}}
+
+{{C|trk-pro|Even-toed ungulates}}
+{{top|trk-pro|Even-toed ungulates|Livestock}}

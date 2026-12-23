@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: baglan
+anlam: körpe kuzu; kuzu
+koken: türkçe
+kavramlar:
+- kuzu
+etimoloji: Karahanlıca baklan 'genç ve semiz (kuzu)' (Dankoff ve Kelly, madde 223); Uygurca paklan
+  'kuzu'. Eşleme bizimdir.
+kaynak: dankoff-kelly; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: baklan, kaynak: dankoff-kelly, atif: 'Dankoff & Kelly 1985, dizin, madde baqlan 223', anlam: genç ve semiz (kuzu), denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: uig, bicim: paklan, yazi: پاقلان, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": پاقلان', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

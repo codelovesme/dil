@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bäti
+anlam: kuzu
+koken: belirsiz
+kavramlar:
+- kuzu
+etimoloji: Çuvaşça putek 'kuzu'; Fedotov (ПУТЕК maddesi) Tatarca bäti 'kuzu' ile birlikte Kırgızca
+  boydak ve Çağatayca boydav 'genç koç' sözleriyle karşılaştırır. Kesin köken verilmez.
+kaynak: elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: putek, yazi: путек, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'Elegant Lexicon, "lamb": путек; Fedotov, madde ПУТЕК; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+  - {dil: tat, bicim: bäti, yazi: бәти, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "lamb": бәти; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

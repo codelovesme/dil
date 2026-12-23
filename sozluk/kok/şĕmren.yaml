@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şĕmren
+anlam: ok
+koken: türkçe
+kavramlar:
+- ok
+etimoloji: Çuvaşça şĕmren 'yaydan atılan ok'. Fedotov (СЕМЕРЕН maddesi) şĕmĕr- 'kırmak' fiilinden
+  -en sıfat-fiil ekiyle açıklar.
+kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: şĕmren, yazi: ҫӗмрен, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji, atif: 'NorthEuraLex ''arrow'': ҫӗмрен/ухӑ йӗппи; Elegant Lexicon, "arrow": ҫӗмрен; Fedotov, madde СЕМЕРЕН', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

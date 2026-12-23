@@ -1,0 +1,113 @@
+kavram: domuz
+ingilizce: pig
+anlam: Eti ve yağı için beslenen hayvan.
+dogrulandi: false
+kokler:
+- kok: toñuz
+  koken: türkçe
+  ana_turkce: '*toŋuŕ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/toñuz.yaml).
+  tarihi:
+    otk: toñuz
+    xqa: toñuz
+    qwm: tonguz
+  bicimler:
+    alt:
+      bicim: tonus
+      tercih: 0.5
+    aze: donuz
+    bak:
+      bicim: duñğız
+      tercih: 0.5
+    crh: domuz
+    gag: domuz
+    ili: tȯññu̇z
+    jct: dombuz
+    kaa:
+      bicim: doñız
+      tercih: 0.5
+    kaz:
+      bicim: doñız
+      tercih: 0.5
+    kdr: donğuz
+    kerkuk: döngüz
+    kir:
+      bicim: doñuz
+      tercih: 0.5
+    klj: toñğuz
+    kmz: donğuz
+    krc: toñuz
+    kum: doñuz
+    nog: doñız
+    slr: doñus
+    tat: duñgız
+    tuk: doñuz
+    tur: domuz
+    uig:
+      bicim: toñguz
+      tercih: 0.5
+    uum: domuz
+    uzb: tönğiz
+- kok: çoçka
+  koken: türkçe
+  ana_turkce: '*čōčka'
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çoçka.yaml).
+  bicimler:
+    alt: çoçko
+    atv: cocko
+    cjs: şoşka
+    clw: çoçka
+    crh:
+      bicim: çoçka
+      tercih: 0.5
+    kaa: şoşka
+    kaz: şoşka
+    kim: şoşka
+    kir: çoçko
+    soyot: şoşka
+    sty: tsutska
+    uig: çoşka
+    uzb: çöçka
+- kok: sısna
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sısna.yaml).
+  bicimler:
+    chv:
+      bicim: sısna
+      miras: true
+- kok: haban
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/haban.yaml).
+  bicimler:
+    duha: haban
+    soyot: havan
+    tyv: xavan
+    ybe: kawan
+- kok: gakay
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gakay.yaml).
+  bicimler:
+    fuyu: kaxa
+- kok: svinya
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/svinya.yaml).
+  bicimler:
+    dlg: hibinnä
+    sah: sibiinnye
+- kok: xūk
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xūk.yaml).
+  bicimler:
+    klj:
+      bicim: xuk
+      tercih: 0.5
+yok: []
+tarihi_yok: []

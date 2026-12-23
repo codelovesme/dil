@@ -1,0 +1,67 @@
+kavram: sakal
+ingilizce: beard
+anlam: Erkeklerin yanaklarında ve çenesinde çıkan kıllar.
+dogrulandi: false
+kokler:
+- kok: sakal
+  koken: türkçe
+  ana_turkce: '*sakal'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sakal.yaml).
+  tarihi:
+    otk: sakal
+    xqa: sakal
+    qwm: sakal
+    chg: sakal
+  bicimler:
+    alt: sagal
+    atv: saal
+    aze: sakkal
+    bak: hakal
+    chv:
+      bicim: suxal
+      miras: true
+    chv-viryal: soxal
+    cjs: sağalı
+    clw: sağal
+    crh: sakal
+    duha: saxal
+    fuyu: sagal
+    gag: sakal
+    ili: sakal
+    jct: sakal
+    kaa: sakal
+    kaz: sakal
+    kdr: sağal
+    kerkuk: sekkel
+    kim: sahal
+    kir: sakal
+    kjh: sağal
+    klj: sakkal
+    kmz: sakkal
+    krc: sakal
+    kum: sakal
+    nog: sakal
+    qxq: säkkäl
+    sah: señiye bıtıga
+    slr: saxal
+    soyot: sal
+    sty: sağal
+    sty-baraba: sağal
+    tat: sakal
+    tuk: sakgal
+    tur: sakal
+    uig: sakal
+    uum: saxal
+    uzb: sokol
+    ybe: sakal
+    tyv: sal
+- kok: señiye
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/señiye.yaml).
+  bicimler:
+    sah: señiye bıtıga
+yok: []
+tarihi_yok: []

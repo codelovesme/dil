@@ -1,0 +1,22 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kuşak
+anlam: kuşak
+koken: türkçe
+ana_turkce: '*kuršak'
+kavramlar:
+- kusak
+etimoloji: kur 'kuşak' sözünden kurşa- 'kuşatmak' fiili, ondan kurşak (Nişanyan; Fedotov, КАШКАР-
+  maddesi; Wiktionary).
+kaynak: wiktionary-ana-turkce; elegant-lexicon; northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: kurşak, yazi: qurşaq, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kur; sayfanın kaynakları: clauson, dlt', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: kuşak, yazi: quşaq, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "belt": quşaq; apertium-crh.crh.lexc: anlamı "пояс, ремень"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: kuşak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": kuşak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: kurşağ, yazi: ḳurşaġ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": ḳurşaġ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: guşak, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "belt": guşak; Wiktionary Reconstruction:Proto-Turkic/kur; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: kuşak, kaynak: northeuralex; tdk-portal; nisanyan; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''belt'': kuşak; TDK Güncel Türkçe Sözlük, madde kuşak; Nişanyan Sözlük, madde kuşak; tatoeba tur_sentences: 9 kez; UD_Turkish-BOUN/IMST: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kur; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, tdk-portal, nisanyan, wiktionary-ana-turkce]}}
+  - {dil: uum, bicim: xuşax, yazi: хушах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": хушах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

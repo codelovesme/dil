@@ -1,0 +1,92 @@
+kavram: kartal
+ingilizce: eagle
+anlam: İri, güçlü yırtıcı kuş.
+dogrulandi: false
+kokler:
+- kok: karakuş
+  koken: türkçe
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karakuş.yaml).
+  tarihi:
+    otk: karakuş
+    xqa: karakuş
+    qwm: karakuş
+    chg: karakuş
+  bicimler:
+    aze:
+      bicim: karakuş
+      tercih: 0.5
+    bak: karağoş
+    cjs: kara kuş
+    kaa: kara kus
+    kdr: karakuş
+    kjh: xara xus
+    kum: karakuş
+    nog: karagus
+    sty-baraba: kara kuş
+    tat: karakoş
+    tur:
+      bicim: karakuş
+      tercih: 0.25
+- kok: kartal
+  koken: türkçe
+  ana_turkce: '*kartal'
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kartal.yaml).
+  bicimler:
+    aze: kartal
+    crh: kartal
+    gag: kartal
+    tur: kartal
+    uum: xartalxuş
+- kok: bürküt
+  koken: türkçe
+  ana_turkce: '*bürküt'
+  kaynak: seyh-suleyman-durgut; elegant-lexicon; wiktionary-ana-turkce; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bürküt.yaml).
+  tarihi:
+    chg: bürküt
+  bicimler:
+    alt: mürküt
+    atv: bürgüt
+    bak: börköt
+    kaa: bürkit
+    kaz: bürkit
+    kir: bürküt
+    slr: bürgüt
+    tat: börket
+    tuk: bürgüt
+    tyv: bürgüt
+    uig: bürküt
+    uzb: burgut
+- kok: ezir
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ezir.yaml).
+  bicimler:
+    kim: esir
+    soyot: esir
+    tyv: ezir
+- kok: kıran
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kıran.yaml).
+  bicimler:
+    kaz:
+      bicim: kıran
+      tercih: 0.5
+- kok: xotoy
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xotoy.yaml).
+  bicimler:
+    sah: xotoy
+- kok: ămărt
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ămărt.yaml).
+  bicimler:
+    chv: ămărt kayăk
+yok: []
+tarihi_yok: []

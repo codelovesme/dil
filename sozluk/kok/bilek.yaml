@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bilek
+anlam: bilek; dirsek
+koken: türkçe
+kavramlar:
+- dirsek
+etimoloji: Eski Türkçe bilek 'el bileği' (Clauson s. 338). Altayca ve Urumcada kaynağımız 'dirsek'
+  için de verir.
+kaynak: clauson; dankoff-kelly; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: bilek, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 338; Dankoff & Kelly 1985, dizin, madde biläk 194', anlam: bilek, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: alt, bicim: bilek, yazi: билек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": билек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: bilek, yazi: билек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": билек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

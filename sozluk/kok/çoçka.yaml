@@ -1,0 +1,28 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çoçka
+anlam: domuz; domuz yavrusu
+koken: türkçe
+ana_turkce: '*čōčka'
+kavramlar:
+- domuz
+etimoloji: Wiktionary Ana Türkçe *čōčka 'domuz' kurar (Kazakça шошқа, Kırgızca чочко, Hakasça сосха
+  maddeleri). Fedotov Çağatayca çoçuk 'domuz yavrusu' ile birlikte anar.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: alt, bicim: çoçko, yazi: чочко, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": чочко', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: cocko, yazi: ҷоҷқо, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": ҷоҷқо', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: şoşka, yazi: шошқа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": шошқа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: çoçka, yazi: čočqa, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": čočqa', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: çoçka, yazi: çoçqa, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "pig": çoçqa; apertium-crh.crh.lexc: anlamı "свиня"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kaa, bicim: şoşka, yazi: шошқа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": шошқа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: şoşka, yazi: шошқа, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''pig'': шошқа; Elegant Lexicon, "pig": шошқа; apertium-kaz.kaz.lexc: anlamı "pig"; tatoeba kaz_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kim, bicim: şoşka, yazi: шошқа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": шошқа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: çoçko, yazi: чочко, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "pig": чочко; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: şoşka, yazi: шошқа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": шошқа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: tsutska, yazi: цуцҡа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": цуцҡа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: çoşka, yazi: چوشقا, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "pig": چوشقا; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: çöçka, yazi: choʻchqa, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''pig'': cho''chqa; Elegant Lexicon, "pig": choʻchqa; apertium-uzb.uzb.lexc: anlamı "pig"; tatoeba uzb_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

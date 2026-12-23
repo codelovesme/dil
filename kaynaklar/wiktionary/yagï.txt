@@ -1,0 +1,76 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# [[enemy]]
+
+=====Declension=====
+{{trk-pro-decl-noun|ï}}
+
+=====Descendants=====
+* Oghur:
+** {{desc|cv|ҫу|t=heathen}}
+* {{desc|xgn-pro|*dayïn|bor=1}}<ref>{{R:xgn:ESMJa|vol=I|page=176}}</ref><ref>{{R:Nugteren 2011|page=311}}</ref>
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|yağı}}
+*** {{desc|ota|یاغی|tr=yağı}}
+**** {{desc|gag|yaa}}
+**** {{desc|tr|yağı}}
+** {{desc|tk|ýagy|ýow}} 
+** {{desc|slr|yağı}}
+* Karluk:
+** {{desc|xqa|يَغىٖ|tr=yaɣï̄}}
+*** Khorezmian: {{l|zkh|tr=yağı}}
+**** {{desc|chg|یاغی|ts1=yağı|یاو|ts2=yaw}}
+***** {{desc|uz|yov|yogʻiy}}
+***** {{desc|ug|ياۋ|يېغا}}
+* Kipchak:
+** {{desc|qwm|tr=yağı}}
+** {{desc|qwm-mam|tr=yağï|sc=Arab}}
+** West Kipchak:
+*** {{desc|crh|yağı}}
+*** {{desc|krc|джау|жау}}
+*** {{desc|kum|яв}}
+** North Kipchak:
+*** {{desc|ba|яу}}
+*** {{desc|tt|яу}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|жау}}
+**** {{desc|kaa|jaw}}
+**** {{desc|nog|яв}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|жоо}}
+**** {{desc|alt|јуу}}
+* Siberian:
+** {{desc|otk|𐰖𐰍𐰃|tr=yaɣï}}
+*** {{desc|oui|y'g|tr=yaɣï}}
+** North Siberian:
+*** {{desc|sah|сыа хаар}}, {{m|sah|сыа каар}} 
+** South Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|чаа}}
+**** {{desc|cjs|чаа}}
+*** Sayan Turkic:
+**** {{desc|kim|чаа|tr=čaa}}
+**** {{desc|tyv|чаа}}
+*** {{desc|atv|чаг}}
+*** {{desc|ybe|yaɣï}}
+* {{desc|fa|یاغی|tr=yāġī|bor=1}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=898|entry=yağı:}}
+* {{R:tr:Nishanyan|yağı}}
+* {{R:trk:Rasanen|page=178}}
+* {{R:trk:ESTJa|pages=55-57|vol=IV}}
+
+{{c|trk-pro|Military}}

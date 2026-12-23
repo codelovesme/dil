@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: lĕpĕş
+anlam: kelebek
+koken: belirsiz
+kavramlar:
+- kelebek
+etimoloji: Çuvaşça lĕpĕ ~ lĕpĕş 'kelebek' Mari dilindeki lıve ~ lıpı 'kelebek' sözünden alıntıdır;
+  Fince ve Macarcada da yakınları vardır (Fedotov, ЛЁПЁ maddesi). Veren dil şemamızda bulunmadığı
+  için belirsiz bırakıldı; Türkçe değildir.
+kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: lĕpĕş, yazi: лӗпӗш, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium; tatoeba, atif: 'NorthEuraLex ''butterfly'': лӗпӗш; Elegant Lexicon, "butterfly": лӗпӗш; Fedotov, madde ЛЁПЁ; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

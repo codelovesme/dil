@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yörgemiş
+anlam: örümcek
+koken: türkçe
+kavramlar:
+- orumcek
+etimoloji: yörge- 'sarmak, dolamak' fiilinden (Räsänen s. 208, Altayca biçimi bu fiilin altında verir).
+  Wiktionary (Kırgızca жөргөмүш maddesi) ör- 'örmek' fiilini gösterir. İki açıklamada da söz Türkçedir.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: yörgömöş, yazi: јöргöмöш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": јöргöмöш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: jörgömüş, yazi: жөргөмүш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spider": жөргөмүш; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: yörın𝼝ı, yazi: yörïn𝼝ï, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": yörïn𝼝ï', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

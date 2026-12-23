@@ -1,0 +1,51 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+From {{m+|trk-pro|*tīrᶻ}}. {{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun}}<ref>{{R:trk:Clauson|entry=tirsge:k|page=553}}</ref>
+
+# {{lb|trk-pro|anatomy}} [[elbow]]
+
+====Declension====
+{{trk-pro-decl-noun|ī}}
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|tîrsək}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|dirsək}}
+*** {{desc|gag|dirsek}}
+*** {{desc|ota|دیرسك}}
+**** {{desc|tr|dirsek}}
+** {{desc|slr|düssek}}
+** {{desc|tk|tirsek}}
+* Karluk:
+** {{desc|xqa|تِرْسْكاكْ|tr=tirsgêk}}<ref>{{R:xqa:DLT|vol=III|page=424}}</ref>
+*** {{desc|uz|tirsak}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|терһәк}}
+*** {{desc|tt|терсәк}}
+** West Kipchak:
+*** {{desc|crh|tirsek}}
+*** {{desc|kum|тирсек}}
+*** {{desc|uum|тирсек}}
+** South Kipchak:
+*** Kipchak-Nogai:
+**** {{desc|kk|тірсек}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|тирсек}}
+**** {{desc|alt|тирсек}}
+* Siberian:
+** Sayan:
+*** {{desc|tyv|дискек}}
+{{bottom}}
+
+===References===
+{{reflist}}

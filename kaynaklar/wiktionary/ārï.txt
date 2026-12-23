@@ -1,0 +1,71 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Possibly {{bor+|trk-pro|sa|अलि|t=bumblebee|nocap=1}}.<ref>{{R:trk:ESTJa|page=187|vol=1}}</ref>
+
+Chuvash and Kipchak languages at large seem to have adopted the compound {{m|trk-pro|[[*bal]]-[[*kūrt|kūrtï]]|lit=honey maggot}} instead of {{m|trk-pro|*ārï}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[bee]], [[wasp]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Alternative reconstructions====
+* {{l|trk-pro|*(h)ārgï}} (per [[w:en:Martti Räsänen|Räsänen]])
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|xbo|*årï|unc=1}}
+*** {{desc|cv|тӗкӗлтура|t=humble bee|der=1|qq=tĕk̬ĕlt̬ĕ + '''*ura'''|unc=1}}
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|hârı}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|}}
+*** {{desc|az|arı}}
+*** {{desc|gag|aarı}}
+*** {{desc|ota|آری|tr=arı}}
+**** {{desc|tr|arı}}
+**** {{desc|crh|arı|bor=1}}
+** {{desc|tk|ary}}
+* {{desc|trk-kar}}
+** {{desc|xqa|اَرِی|tr=arı}}<ref>{{R:xqa:DLT|page=87|vol=1}}</ref>
+*** {{desc|chg|اری|tr=arı}}
+**** {{desc|uz|ari}}
+***** {{desc|tg|ору|bor=1}}
+**** {{desc|ug|ھەرە}}
+* {{desc|trk-kip}}
+** {{desc|qwm-mam|ارو|tr=aru}}
+** {{desc|trk-kno}}
+*** {{desc|kk|ара}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|аары}} 
+*** {{desc|alt|адару|аару|ары}}
+* {{desc|trk-sib}}
+** {{desc|oui|𐽰𐽰𐽾𐽶|ts=arï|t=insect, bee}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|ыҥырыа|unc=1}}
+** {{desc|trk-ssb}}
+*** Yenisei:
+**** {{desc|kjh|аар}}
+**** {{desc|cjs|аары|tr=ārı}}
+*** {{desc|kim|ары|tr=arı}}
+*** {{desc|tyv|ары}}
+**** Kuu-Kizhi: {{m|atv|ару}}, {{m|atv|ары}}
+**** Kumandy-Kizhi: {{m|atv|аары}}
+{{bottom}}
+
+====See also====
+{{table:animals/trk-pro}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|entry=arı:|page=196, 197}}
+* {{R:trk:Rasanen|page=25, 26}}
+* {{R:trk-pro:SDM|2=288}}
+
+{{top|trk-pro|Insects}}

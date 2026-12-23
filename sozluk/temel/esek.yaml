@@ -1,0 +1,71 @@
+kavram: eşek
+ingilizce: donkey
+anlam: Uzun kulaklı yük ve binek hayvanı.
+dogrulandi: false
+kokler:
+- kok: eşgek
+  koken: türkçe
+  ana_turkce: '*eĺčgek'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eşgek.yaml).
+  tarihi:
+    otk: eşgek
+    xqa: eşgek
+    qwm: eşek
+  bicimler:
+    alt: eştek
+    atv: eştek
+    aze: eşşäk
+    bak: işäk
+    crh: eşek
+    gag: eşek
+    ili: eşäk
+    jct: eşäk
+    kaa: eşek
+    kaz: esek
+    kdr: eşak
+    kerkuk: eşşeç
+    kir: eşek
+    klj: äşgä
+    kmz: eşäk
+    krc: eşek
+    kum: eşek
+    nog: eşek
+    qxq: ӓşşӓğ
+    slr: eşek
+    sty: işäk
+    tat: işäk
+    tuk: eşek
+    tur: eşek
+    uig: eşäk
+    uum: eşek
+    uzb: eşak
+    chv: aşak
+- kok: elcigen
+  koken: alıntı:mn
+  kaynak: seyh-suleyman-durgut; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/elcigen.yaml).
+  tarihi:
+    chg: ilçigen
+  bicimler:
+    atv: elyigen
+    fuyu: ılcıgın
+    soyot: elcigän
+    tyv: elçigen
+- kok: osyol
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/osyol.yaml).
+  bicimler:
+    kjh: osyol
+    sah: osyol
+- kok: merkep
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/merkep.yaml).
+  bicimler:
+    kerkuk:
+      bicim: merkeb
+      tercih: 0.5
+yok: []
+tarihi_yok: []

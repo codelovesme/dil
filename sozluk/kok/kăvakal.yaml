@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kăvakal
+anlam: ördek
+koken: türkçe
+kavramlar:
+- ordek
+etimoloji: Çuvaşça kăvak 'mavi, boz' (Türkçe gök) sözünden -al ekiyle (Fedotov, КАВАКАЛ maddesi;
+  Wiktionary). Başkurtça kügäl 'erkek ördek' aynı yapıdadır. Yegorov'un ses taklidi açıklamasını
+  Fedotov şüpheli bulur.
+kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: kăvakal, yazi: кӑвакал, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'NorthEuraLex ''duck'': кӑвакал; Elegant Lexicon, "duck": кӑвакал; Fedotov, madde КАВАКАЛ; apertium-chv.chv.lexc: anlamı "утка"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xudāy
+anlam: Tanrı
+koken: alıntı:fa
+kavramlar:
+- tanri
+etimoloji: Farsça xudā(y) 'Tanrı' sözünden (Räsänen s. 162; Tatarintsev, кудай maddesi; Wiktionary,
+  Kırgızca кудай maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: alt, bicim: kuday, yazi: кудай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "god": кудай; apertium-alt.alt.lexc: anlamı "God"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: atv, bicim: kuday, yazi: қудай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": қудай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: xozay, yazi: хоҙай, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''god'': алла/хоҙай; Elegant Lexicon, "god": хоҙай; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: cjs, bicim: kuday, yazi: қудай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": қудай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: kuday, yazi: quday, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": quday', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: huda, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": huda', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: kuday, yazi: қудай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "god": қудай; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: kuday, yazi: құдай, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''god'': алла/құдай/тәңірі/пәруардігер/жаратқан тәңірі; Elegant Lexicon, "god": құдай; apertium-kaz.kaz.lexc: anlamı "God"; tatoeba kaz_sentences: 5 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kerkuk, bicim: xuda, yazi: ḫuda, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": ḫuda', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: kuday, yazi: кудай, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "god": кудай; apertium-kir.kir.lexc: anlamı "God"; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kjh, bicim: xuday, yazi: худай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "god": худай; apertium-kjh.kjh.lexc: anlamı "бог"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: klj, bicim: xuda, yazi: xudā, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": xudā', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: xuda, yazi: xuda̮, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": xuda̮', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: xuday, yazi: худай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "god": худай; apertium-kum.kum.lexc: anlamı "бог"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: qxq, bicim: xoda, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": xoda', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: slr, bicim: huda, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": huda', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: kotay, yazi: ҡотай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": ҡотай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: xoday, yazi: ходай, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''god'': алла/ходай; Elegant Lexicon, "god": ходай; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 95 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tuk, bicim: huday, yazi: hudaý, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "god": hudaý; apertium-tuk.tuk.lexc: anlamı "god"; tatoeba tuk_sentences: 5 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: xuda, yazi: خۇدا, kaynak: elegant-lexicon; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "god": خۇدا; tatoeba uig_sentences: 6 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: xudo, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "god": xudo; apertium-uzb.uzb.lexc: anlamı "god"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

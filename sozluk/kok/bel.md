@@ -4,13 +4,13 @@
 
 - **Anlam:** "bel"
 - **Köken:** türkçe
-- **Kavramlar:** [sirt](../temel/sirt.yaml)
-- **Etimoloji:** bel 'bel'; Güney Altaycada 'sırt'.
+- **Kavramlar:** [sirt](../temel/sirt.yaml), [kusak](../temel/kusak.yaml)
+- **Etimoloji:** bel 'bel'; Güney Altaycada 'sırt'. Karayca ve Urumcada kaynağımız 'kemer' için de verir.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 0/7 · tanık 1 (kaynaklı %100) · kaynak 1 · yabancı kayıt 0 · denetim ◐1**
+**seviye 0 · diller 31/40 · ağızlar 1/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -22,7 +22,7 @@
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
-Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Kırımçakça, Urumca, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Fuyu Kırgızcası.
+Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Kırımçakça, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -30,6 +30,8 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Kıpçak kolu | Karayca |  | **bel** | бель | kuşak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Kıpçak kolu | Urumca |  | **bel** | бель | kuşak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Güney Altayca |  | **bel** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine arğa (arka) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine arka (arka) |
@@ -38,7 +40,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine arka (arka) |
 | | Gagavuzca | | — | | | | | kök yok: yerine arka (arka) |
 | | Karakalpakça | | — | | | | | kök yok: yerine arka (arka) |
-| | Karayca | | — | | | | | kök yok: yerine arka (arka) |
 | | Kazakça | | — | | | | | kök yok: yerine arka (arka) |
 | | Hakasça | | — | | | | | kök yok: yerine arğa (arka) |
 | | Halaçça | | — | | | | | kök yok: yerine arka (arka) |
@@ -63,4 +64,5 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 ## Kaynakça
 
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık

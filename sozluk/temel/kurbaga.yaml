@@ -1,0 +1,64 @@
+kavram: kurbağa
+ingilizce: frog
+anlam: Suda ve karada yaşayan, zıplayan hayvan.
+dogrulandi: false
+kokler:
+- kok: baka
+  koken: türkçe
+  ana_turkce: '*bāka'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; wiktionary-ana-turkce; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baka.yaml).
+  tarihi:
+    otk: baka
+    xqa: baka
+  bicimler:
+    alt: baka
+    atv: pağa
+    aze: kurbağa
+    bak: baka
+    cjs: pağa
+    clw: mağa
+    crh: baka
+    dlg: baga
+    fuyu: pağa
+    gag: kurbaa
+    jct: baka
+    kaa: baka
+    kaz: baka
+    kdr: bağa
+    kerkuk: kolbaka
+    kim: bağa
+    kir: baka
+    kjh: pağa
+    klj: çurrubaka
+    kmz: ğurbakka
+    krc: maka
+    kum: baka
+    nog: baka
+    sah: bağa
+    slr: bağa
+    soyot: bağa
+    sty: pağa
+    tat: baka
+    tuk: gurbaga
+    tur: kurbağa
+    tyv: paga
+    uig: paka
+    uum: baxa
+    uzb: kurbaka
+    ybe: paka
+- kok: şapa
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şapa.yaml).
+  bicimler:
+    chv: şapa
+- kok: tälmäryen
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tälmäryen.yaml).
+  bicimler:
+    bak: tälmäryen
+yok: []
+tarihi_yok: []

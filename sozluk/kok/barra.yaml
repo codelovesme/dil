@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: barra
+anlam: kuzu
+koken: alıntı:fa
+kavramlar:
+- kuzu
+etimoloji: Farsça barra 'kuzu' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kmz, bicim: bärra, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": bärra', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

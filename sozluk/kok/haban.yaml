@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: haban
+anlam: domuz; yaban domuzu
+koken: belirsiz
+kavramlar:
+- domuz
+etimoloji: Tuvaca xavan, Soyotça havan, Sarı Uygurca kawan 'domuz'. Tatarintsev (кагай maddesi) xavan
+  biçimini kaban 'yaban domuzu' ile Moğolca gakai 'domuz' sözünün karışması olarak açıklar.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: duha, bicim: haban, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": haban', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: havan, yazi: һаван, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": һаван', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: xavan, yazi: хаван, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "pig": хаван; apertium-tyv.tyv.lexc: anlamı "свинья"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: ybe, bicim: kawan, yazi: qʰawan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": qʰawan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

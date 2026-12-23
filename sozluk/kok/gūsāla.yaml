@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gūsāla
+anlam: buzağı
+koken: alıntı:fa
+kavramlar:
+- buzagi
+etimoloji: Farsça gūsāla 'buzağı' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: guᵒsala, yazi: 'guᵒsa:la', kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "calf": guᵒsa:la', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: gusalȧ, yazi: gụsa̮lȧ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "calf": gụsa̮lȧ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

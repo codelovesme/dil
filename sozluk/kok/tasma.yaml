@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tasma
+anlam: tasma; kemer
+koken: belirsiz
+kavramlar:
+- kusak
+etimoloji: Özbekçe tasma 'kayış, kemer'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: uzb, bicim: tasma, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''belt'': tasma; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

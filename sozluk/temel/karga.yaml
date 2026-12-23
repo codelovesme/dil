@@ -1,0 +1,93 @@
+kavram: karga
+ingilizce: crow
+anlam: Kara tüylü, iri gagalı kuş.
+dogrulandi: false
+kokler:
+- kok: karga
+  koken: türkçe
+  ana_turkce: '*karga'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karga.yaml).
+  tarihi:
+    otk: karga
+    xqa: karğa
+    chg: karga
+  bicimler:
+    alt: kargaa
+    atv: karaa
+    aze: karğa
+    bak: karğa
+    cjs: karğa
+    clw: karğa
+    crh: karğa
+    fuyu: karga
+    gag: garga
+    jct: karğa
+    kaa: ğarğa
+    kaz: karğa
+    kdr: karğa
+    kerkuk: karğa
+    kim: karğan
+    kir: karga
+    kjh: xarğa
+    klj: ğarğa
+    kmz: ğarğa
+    krc: karğa
+    kum: karğa
+    nog: karga
+    qxq: ğarga
+    sty-baraba: karğa
+    tat: karga
+    tuk: garga
+    tur: karga
+    tyv:
+      bicim: kaargan
+      tercih: 0.5
+    uig: kağa
+    uum: ğarğa
+    uzb: karğa
+    ybe: karğa
+- kok: kuzgun
+  koken: türkçe
+  ana_turkce: '*kuzgun'
+  kaynak: dankoff-kelly; elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuzgun.yaml).
+  bicimler:
+    jct:
+      bicim: kuzğun
+      tercih: 0.5
+    soyot: kuskın
+    sty: koskon
+    tyv: kuskun
+- kok: korak
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/korak.yaml).
+  bicimler:
+    chv: ula kurak
+- kok: turaax
+  koken: alıntı:tunguz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/turaax.yaml).
+  bicimler:
+    sah: turaax
+- kok: kalāğ
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kalāğ.yaml).
+  bicimler:
+    klj:
+      bicim: ğak
+      tercih: 0.5
+    kmz:
+      bicim: kälağ
+      tercih: 0.5
+- kok: huor
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/huor.yaml).
+  bicimler:
+    dlg: huor
+yok: []
+tarihi_yok: []

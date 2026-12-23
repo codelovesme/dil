@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: karakuş
+anlam: kartal
+koken: türkçe
+kavramlar:
+- kartal
+etimoloji: kara ile kuş sözlerinden bileşik (Clauson s. 644, 670; Wiktionary). Türkçede 17. yüzyıla
+  kadar kartal için asıl söz budur (Nişanyan).
+kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+  northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: karakuş, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde karakuš; Elegant Lexicon, "eagle": karakuš', anlam: akbaba; kartal, denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: karakuş, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 644; Dankoff & Kelly 1985, dizin, madde qara quš 542', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: karakuş, kaynak: clauson; gronbech-kuman, atif: 'Clauson s. 670; Grønbech, Kuman sözlüğü, madde kara-kuş', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson, gronbech-kuman], anlam: [clauson, gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: karakuş, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde karakuş', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: aze, bicim: karakuş, yazi: qaraquş, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''eagle'': qartal/qaraquş; Elegant Lexicon, "eagle": qaraquş; apertium-aze.aze.lexc: anlamı "eagle"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: bak, bicim: karağoş, yazi: ҡарағош, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "eagle": ҡарағош; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: kara kuş, yazi: қара-қуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eagle": қара-қуш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: kara kus, yazi: қара қус, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eagle": қара қус', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: karakuş, yazi: каракуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eagle": каракуш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: xara xus, yazi: хара хус, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eagle": хара хус', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: karakuş, yazi: къаракъуш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "eagle": къаракъуш; apertium-kum.kum.lexc: anlamı "зоол. орёл"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: karagus, yazi: карагус, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "eagle": карагус; apertium-nog.nog.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: kara kuş, yazi: қара қуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eagle": қара қуш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: karakoş, yazi: каракош, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''eagle'': каракош; Elegant Lexicon, "eagle": каракош; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tur, bicim: karakuş, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''eagle'': kartal/karakuş; apertium-tur.tur.lexc: anlamı "eagle"', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

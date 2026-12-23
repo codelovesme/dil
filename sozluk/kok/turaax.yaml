@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: turaax
+anlam: karga
+koken: alıntı:tunguz
+kavramlar:
+- karga
+etimoloji: Tunguzca *turākī 'karga' sözünden (Wiktionary, Sahaca тураах maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: turaax, yazi: тураах, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''crow'': тураах; Elegant Lexicon, "crow": тураах; apertium-sah.sah.lexc: anlamı "ворона"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

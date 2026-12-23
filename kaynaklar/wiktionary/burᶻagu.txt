@@ -1,0 +1,74 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{topics|trk-pro|Cattle}} [[calf]] (baby cow)
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Derived terms====
+* {{l|trk-pro|*burᶻagula-|*burᶻagu-la-}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|пӑру}}
+** {{desc|hu|borjú|bor=1}}
+** {{desc|xgn-pro|*biraxu|bor=1}}
+*** {{desc|mn|бяруу}}
+*** {{desc|evn|боро|bor=1}}
+* {{desc|trk-cmn-pro|*buzagu}}
+{{top3}}
+* {{desc|trk-ogz-pro|*buzaɣu}}
+** West Oghuz:
+*** {{desc|trk-oat|}}
+**** {{desc|az|buzov}}
+**** {{desctree|ota|بوزاغو|tr=buzağu}}
+** {{desc|slr|buzı}}
+** {{desc|tk|buzaw}}
+* Karluk:
+** {{desc|xqa|بُزاغُو|tr=buzāɣū}}
+*** {{desc|chg|بوزاغو|tr=buzaɣu|3=بوزاغ|tr2=buzaɣ}}
+**** {{desc|uz|buzoq}}
+**** {{desc|ug|موزاي}}
+* Kipchak:
+** {{desc|qwm|بوزاو|tr=buzaw}}
+*** {{desc|qwm-mam|بوزاغو|tr=buzaɣu|3=بوزاو|tr2=buzawu|sc2=Arab}}
+*** North Kipchak:
+**** {{desc|ba|быҙау}}
+**** {{desc|tt|бозау}}
+*** West Kipchak:
+**** {{desc|krc|бузоу}}
+**** {{desc|jct|бузов}}
+**** {{desc|kum|бузав}}
+*** South Kipchak:
+**** Caspian:
+***** {{desc|kk|бұзау}}
+***** {{desc|kaa|бузаў|buzaw}}
+***** {{desc|nog|бузав}}
+**** Kyrgyz-Kipchak:
+***** {{desc|ky|музоо}}
+***** {{desc|alt|бозу}}
+*** {{desc|hy|բուզօվ|բըզօվ|ll=ննխ|bor=1}}
+* Siberian:
+** {{desc|otk|𐰉𐰆𐰕𐰍𐰆|ts=buzaɣu}}
+*** {{desc|oui|𐽼𐽳𐽴𐽰𐽲𐽳}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|бызаа}}
+*** Yenisei Turkic:
+**** {{desc|kjh|пызо}}
+**** {{desc|cjs|пыза|tr=pïza}}
+*** {{desc|atv|позу|пуза}}
+{{bottom}}
+
+====See also====
+{{table:animals/trk-pro}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=391|entry=buza:ğu:}}
+
+{{top|trk-pro|Cattle|Baby animals}}

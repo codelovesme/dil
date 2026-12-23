@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: svinya
+anlam: domuz
+koken: alıntı:ru
+kavramlar:
+- domuz
+etimoloji: Rusça свинья 'domuz' sözünden (Wiktionary, Sahaca сибиинньэ maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: hibinnä, yazi: hibinńä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": hibinńä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: sibiinnye, yazi: сибиинньэ, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''pig'': сибиинньэ; Elegant Lexicon, "pig": сибиинньэ; apertium-sah.sah.lexc: anlamı "свинья"; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

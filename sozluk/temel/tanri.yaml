@@ -1,0 +1,145 @@
+kavram: Tanrı
+ingilizce: god
+anlam: Evreni yarattığına inanılan yüce varlık.
+dogrulandi: false
+kokler:
+- kok: teñri
+  koken: türkçe
+  ana_turkce: '*teŋri'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman;
+    northeuralex; wiktionary-ana-turkce; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/teñri.yaml).
+  tarihi:
+    otk: teñri
+    xqa: teñri
+    qwm: tengri
+  bicimler:
+    aze: tanrı
+    bak:
+      bicim: täñre
+      tercih: 0.25
+    chv:
+      bicim: tură
+      miras: true
+    crh: tañrı
+    dlg: tañara
+    duha: teer
+    jct: tañrı
+    kaa:
+      bicim: täñir
+      tercih: 0.25
+    kaz:
+      bicim: täñiri
+      tercih: 0.5
+    kdr: tenri
+    kerkuk: tanrı
+    kir:
+      bicim: teñir
+      tercih: 0.5
+    krc: teyri
+    kum:
+      bicim: teñiri
+      tercih: 0.5
+    nog:
+      bicim: tañir
+      tercih: 0.25
+    qxq: tarı
+    sah: tañara
+    tat:
+      bicim: täñre
+      tercih: 0.5
+    tuk:
+      bicim: tañrı
+      tercih: 0.5
+    tur: tanrı
+    uig:
+      bicim: täñri
+      tercih: 0.5
+    uzb:
+      bicim: tañri
+      tercih: 0.25
+- kok: allāh
+  koken: alıntı:ar
+  kaynak: elegant-lexicon; northeuralex; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/allāh.yaml).
+  bicimler:
+    aze: allah
+    bak: alla
+    crh: alla
+    gag: allah
+    jct: alla
+    kaz: alla
+    kir: alda
+    klj: älla
+    krc: allax
+    kum: allag
+    nog: alla
+    qxq: allah
+    sty: alla
+    sty-baraba: alla
+    tat: alla
+    tur: allah
+    uum: alla
+    uzb: olloh
+- kok: xudāy
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xudāy.yaml).
+  bicimler:
+    alt: kuday
+    atv: kuday
+    bak: xozay
+    cjs: kuday
+    clw: kuday
+    crh:
+      bicim: huda
+      tercih: 0.5
+    kaa: kuday
+    kaz: kuday
+    kerkuk: xuda
+    kir: kuday
+    kjh: xuday
+    klj: xuda
+    kmz: xuda
+    kum:
+      bicim: xuday
+      tercih: 0.5
+    qxq: xoda
+    slr: huda
+    sty: kotay
+    tat: xoday
+    tuk: huday
+    uig: xuda
+    uzb: xudo
+- kok: burkan
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/burkan.yaml).
+  bicimler:
+    kim: burhan
+    soyot: burhan
+    tyv: burgan
+- kok: rab
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/rab.yaml).
+  bicimler:
+    crh:
+      bicim: rabbi
+      tercih: 0.5
+    uum:
+      bicim: rabbi
+      tercih: 0.5
+- kok: hak
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hak.yaml).
+  bicimler:
+    kerkuk:
+      bicim: hak
+      tercih: 0.5
+    tat:
+      bicim: xak
+      tercih: 0.25
+yok: []
+tarihi_yok: []

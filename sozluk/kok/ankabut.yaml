@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ankabut
+anlam: örümcek
+koken: alıntı:ar
+kavramlar:
+- orumcek
+etimoloji: Arapça ʿankabūt 'örümcek' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kum, bicim: ankabut, yazi: анкабут, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": анкабут', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: leñkewut, yazi: leňkewut, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": leňkewut', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

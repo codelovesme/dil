@@ -1,0 +1,77 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Compared to or perhaps related to {{cog|zko|kûra|t=belt, rope}} and {{cog|xss|kura|t=rope}} as argued for by Helimski (1997)<ref>{{cite-book|last=Helimski|first=Eugene|year=1997|title=Die Matorische Sprache: Wörterbuch - Grundzüge der Grammatik - Sprachgeschichte unter Mitarbeit von Beáta Nagy|publisher=Szeged|series=Studia Uralo-Altaica|seriesvolume=41|page=295}}</ref> and partially by Khabtagaeva (2019)<ref>{{R:yen:Khabtagaeva:2019|page=132}}</ref>. However, Kottic words most likely come from {{noncog|qfa-yen-pro|*tɬuwdʳ|*tɬuwdʳ-a|t=rope}}, see there for more.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[belt]], [[girdle]], [[strap]]
+
+====Descendants====
+* Common Turkic:
+{{top2}}
+* Oghuz:
+** {{desc|trk-oat|قور قوشق|tr=kur kuşak|قور قورمه قوشق|tr2=kur kurma kuşak|der=1}}
+*** {{desc|ota|قور قوشق|tr=kur kuşak}}
+**** {{desc|tr|uçkur|der=1}}
+* Karluk:
+** {{desc|xqa|قُرْ|tr=kur}}
+* Kipchak:
+** East Kipchak:
+*** {{desc|ky|кур}}
+*** {{desc|alt|кур}}
+* Siberian:
+** {{desc|atv|кур}}
+** {{desc|cjs|қур|tr=qur}}
+** 
+{{bottom}}
+* {{desc|trk-pro|*kurša-|der=1|t=to belt}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|qurşamaq}}
+*** {{desc|ota|}}
+**** {{desc|tr|kuşanmak|kuşatmak}}
+** {{desc|tk|gurşamak|guşamak|gurşatmak|guşatmak|gurşalmak|guşalmak|guşanmak}}
+* Karluk:
+** {{desc|xqa|قُرْشاماقْ|tr=kurşāmāk|قُرْشَتْماقْ|tr2=kurşatmāk|قُرْشَنْماقْ|tr3=kurşanmāk}}
+*Kipchak:
+** North Kipchak:
+*** {{desc|ba|ҡоршау}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|tr=kursav}}
+**** {{desc|kk|құрсау}}
+**** {{desc|nog|tr=kursav}}
+*** {{desc|trk-kkp}}
+**** {{desc|ky|курчоо}}
+**** {{desc|alt|курчаар}}
+{{bottom}}
+** {{desc|trk-cmn-pro|*kuršag|der=1}}
+{{top2}}
+* Oghuz:
+** {{desc|trk-oat|tr=kuşak}}
+*** {{desc|az|qurşaq}}
+*** {{desc|ota|tr=kuşak}}
+**** {{desc|tr|kuşak}}
+** {{desc|tk|guşak}}
+* Kipchak:
+** {{desc|trk-kno}}
+*** {{desc|kk|құрсау}}
+** {{desc|trk-kkp}}
+*** {{desc|alt|курчу}}
+* Karluk:
+** {{desc|xqa|قُرْشاغْ|tr=kurşāg}}
+* Siberian:
+** {{desc|oui|𐽲𐽳𐽾𐽿𐽰𐽲|ts=ḳuršaġ}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=642, 664, 665}}
+* {{R:ota:TS}}
+* {{R:xqa:DLT|vol=I|page=324, 464}}
+* {{R:xqa:DLT|vol=II|pages=249, 337}}
+* {{R:xqa:DLT|vol=III|page=287}}

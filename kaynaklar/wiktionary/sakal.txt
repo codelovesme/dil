@@ -1,0 +1,76 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[beard]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* {{desc|hu|szakáll|bor=1}}
+* {{desc|xgn-pro|*sakal|bor=1}}<ref>{{R:tr:Eren|sakal}}</ref>
+{{top2}}
+* {{desc|xgn-cen}}
+** {{desc|cmg}}
+*** {{desc|mn|сахал}}
+*** {{desc|bua|һахал}}
+** {{desc|xwo}}
+*** {{desc|xal|сахл}}
+* {{desc|xgn-sou}}
+** {{desc|sce|sagvan}}
+{{bottom}}
+* Oghur:
+** {{desc|cv|сухал}}
+*** {{desc|cv-ana|сухал}}
+**** {{desc|cv-vir|сохал}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* Arghu:
+** {{desc|klj|saqqal}}
+* Oghuz:
+** {{desc|trk-oat|صقال|tr=saqal}}
+*** {{desc|az|saqqal}}
+*** {{desc|gag|sakal}}
+*** {{desc|ota|صقال}}
+**** {{desc|tr|sakal}}
+** {{desc|slr|sağal}}
+** {{desc|tk|sakgal}}
+* Kipchak:
+** West Kipchak
+*** {{desc|kum|сакъал}}
+*** {{desc|krc|sakal}}
+*** {{desc|crh|saqal}}
+** East Kipchak
+*** {{desc|ky|сакал}}
+*** {{desc|alt|сагал}}
+** North Kipchak
+*** {{desc|ba|һаҡал}}
+*** {{desc|tt|сакал}}
+** South Kipchak 
+*** {{desc|kk|сақал}}
+*** {{desc|nog|сакал}}
+** {{desc|mdf|сакал|bor=1}}
+* Karluk
+** West Karluk
+*** {{desc|uz|soqol}}
+** East Karluk
+*** {{desc|ug|ساقال}}
+* Siberian:
+** South Siberian:
+*** {{desc|tyv|сал}}
+*** {{desc|atv|сагал|саал}}
+*** {{desc|cjs|сағалы}}.
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:tr:Nişanyan|sakal}}
+* {{R:trk:Clauson|entry=saka:l|pages=808&ndash;809}}
+
+{{top|trk-pro|Hair}}

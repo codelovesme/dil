@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gakay
+anlam: domuz
+koken: alıntı:mn
+kavramlar:
+- domuz
+etimoloji: Moğolca gakai 'domuz' sözünden (Tatarintsev, кагай maddesi; Wiktionary, гахай maddesi);
+  Fuyu Kırgızcası kaxa için eşleme bizimdir. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: fuyu, bicim: kaxa, yazi: Gaha, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": Gaha', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

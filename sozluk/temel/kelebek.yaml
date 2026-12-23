@@ -1,0 +1,91 @@
+kavram: kelebek
+ingilizce: butterfly
+anlam: Geniş, renkli kanatlı böcek.
+dogrulandi: false
+kokler:
+- kok: kepelek
+  koken: türkçe
+  ana_turkce: '*käpäläk'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; northeuralex;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kepelek.yaml).
+  tarihi:
+    otk: käläpi
+    xqa: kepeli
+    chg: köbelek
+  bicimler:
+    alt: köbölök
+    atv: kövelek
+    aze: käpänäk
+    bak: kübäläk
+    crh: köbelek
+    duha: hoβägana
+    gag: kelebek
+    kaa: gübelek
+    kaz: köbelek
+    kim: hebegen
+    kir: köpölök
+    krc: göbelekke
+    kum: gümelek
+    nog: küpelek
+    soyot: hovağan
+    sty: küväläk
+    tat: kübäläk
+    tuk: kebelek
+    tur: kelebek
+    tyv: xovagan
+    uig: kepinäk
+    uum: gomalak
+    uzb: kapalak
+- kok: lıax
+  koken: belirsiz
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/lıax.yaml).
+  bicimler:
+    dlg: lax
+    sah: lıax
+- kok: ürümeççi
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ürümeççi.yaml).
+  bicimler:
+    sah:
+      bicim: ürümeççi
+      tercih: 0.5
+- kok: örbekey
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/örbekey.yaml).
+  bicimler:
+    kjh: örbekey
+- kok: lörüö
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/lörüö.yaml).
+  bicimler:
+    dlg:
+      bicim: lörüö
+      tercih: 0.5
+- kok: lĕpĕş
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/lĕpĕş.yaml).
+  bicimler:
+    chv: lĕpĕş
+- kok: konat
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/konat.yaml).
+  bicimler:
+    cjs: konak
+    soyot:
+      bicim: konat
+      tercih: 0.5
+- kok: şāparak
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şāparak.yaml).
+  bicimler:
+    klj: şapäräk
+yok: []
+tarihi_yok: []

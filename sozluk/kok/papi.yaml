@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: papi
+anlam: ördek
+koken: belirsiz
+kavramlar:
+- ordek
+etimoloji: Kırım Tatarcası papiy, Nogayca bapiy, Karaçay-Balkarca babuş 'ördek'. Ses taklidi ya da
+  çocuk dili sözü gibi görünür; bunu söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: papiy, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "duck": papiy; tatoeba crh_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: babuş, yazi: бабуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "duck": бабуш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: babiş, yazi: бабиш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "duck": бабиш; apertium-kum.kum.lexc: anlamı "утка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: bapiy, yazi: баьпий, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "duck": баьпий', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: papi, yazi: папи, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "duck": папи', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

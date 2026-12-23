@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tälmäryen
+anlam: kurbağa
+koken: belirsiz
+kavramlar:
+- kurbaga
+etimoloji: Başkurtça tälmäryen 'kurbağa'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: bak, bicim: tälmäryen, yazi: тәлмәрйен, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "frog": тәлмәрйен; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,21 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kuzgun
+anlam: kuzgun; karga
+koken: türkçe
+ana_turkce: '*kuzgun'
+kavramlar:
+- karga
+etimoloji: Ortak Türkçe *kuzgun 'kuzgun' (Wiktionary, kuzgun maddesi; Dankoff ve Kelly, madde 221).
+  Tatarintsev (кускун maddesi) doyurucu bir köken açıklaması olmadığını yazar. Güney Sibirya'da 'karga'
+  için de kullanılır.
+kaynak: dankoff-kelly; elegant-lexicon; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kuzğun, kaynak: dankoff-kelly, atif: 'Dankoff & Kelly 1985, dizin, madde quzγun 221', anlam: kuzgun, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: jct, bicim: kuzğun, yazi: quzɣun, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "crow": quzɣun', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: kuskın, yazi: қусқын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "crow": қусқын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: koskon, yazi: ҡосҡон, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "crow": ҡосҡон', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: kuskun, yazi: кускун, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "crow": кускун; Tatarintsev, madde кускун; apertium-tyv.tyv.lexc: anlamı "ворон"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,61 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+{{etymon|trk-pro|id=lion}}
+{{surf|trk-pro|*ōr<alt:*arsïl-><t:piebald, sorrel>|*-lan<pos:denominal suffix, denoting wild animals>}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[lion]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|der=1|услан кайӑк}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|ارسلان|tr=arslan}}
+*** {{desc|az|aslan}}
+*** {{desc|gag|aslan}}
+*** {{desc|ota|آرسلان|tr=arslan}}
+**** {{desc|tr|aslan}}
+** {{desc|slr|aslan}}
+** {{desc|tk|arslan}}
+* Karluk:
+*** {{desc|ug|ئارسلان|tr=arslan}}
+*** {{desc|uz|arslon}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|арыҫлан}}
+*** {{desc|tt|арыслан}}
+**** {{desc|cv|bor=1|арӑслан}}
+** West Kipchak:
+*** {{desc|qwm|ասլան|tr=aslan}}
+*** {{desc|crh|arslan}}
+*** {{desc|krc|аслан}}
+*** {{desc|kdr|арыслан|аслан|арслан}}
+*** {{desc|kum|арслан}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|arıslan}}
+**** {{desc|kk|арыстан}}
+**** {{desc|nog|арслан}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|арстан}}
+**** {{desc|alt|арслан}}
+* Siberian:
+** {{desc|otk|}}
+*** {{desctree|oui|𐽰𐽾𐽻𐾁𐽰𐽺|ts=arslan}}
+*** {{desc|xqa|اَرْسْلَانْ|tr=ʾar·s·laʾn·|ts=⁠arslān}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|арзылаң}}
+**** {{desc|cmg|ᠠᠷᠰᠯᠠᠩ|bor=1}}
+{{bottom}}
+
+{{C|trk-pro|Felids}}

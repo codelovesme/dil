@@ -1,0 +1,56 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+The original stem may have been {{m|trk-pro|*bür-}}, which preserved in {{cog|kk|бүру|t=to grasp prey (of an eagle)}}. Or a back formation hypothesis ''*bürküt'' > ''*bür-''.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[eagle]]
+
+====Declension====
+{{trk-pro-decl-noun|ü}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|пӗркӗт}}
+* {{desc|trk-cmn-pro}}
+** {{desc|xgn-pro|*bürgüd|bor=1}}
+*** {{desc|mn|бүргэд}}
+{{top3}}
+* {{desc|trk-ogz-pro}}
+** East Oghuz:
+*** {{desc|slr|bürgüt}}
+*** {{desc|tk|bürgüt}}
+* Karluk:
+** {{desc|chg|tr=börküt}}
+*** {{desc|uz|burgut}}
+*** {{desc|ug|بۈركۈت}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|бөркөт}}
+*** {{desc|tt|бөркет}}
+** South Kipchak:
+*** {{desc|kaa|бүркит|tr=бürkit}}
+*** {{desc|kk|бүркіт}}
+** East Kipchak:
+*** {{desc|ky|бүркүт}}
+*** {{desc|alt|мӱркӱт}}
+** {{desc|ru|беркут|bor=1}}
+** {{desc|ce|биркъа|bor=1}}
+* Siberian:
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|бүргүт}}
+*** {{desc|atv|бӱргӱт}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:TMN|page=331-333|vol=2}}
+* {{R:trk:ESTJa|page=300|vol=2}}
+* {{R:trk:SIGTJa|page=169}}
+
+{{C|trk-pro|Eagles|Birds of prey}}

@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kepelek
+anlam: kelebek
+koken: türkçe
+ana_turkce: '*käpäläk'
+kavramlar:
+- kelebek
+etimoloji: Eski Türkçe kepeli 'kelebek' (Clauson s. 689) sözünden -ek ekiyle (Nişanyan); Wiktionary
+  Ana Türkçe *käpäläk kurar. Türkçe kelebek ve Eski Uygurca käläpi ses yer değiştirmesiyle oluşmuştur.
+  Wiktionary Tuvaca xovagan biçimini de buraya bağlar.
+kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; northeuralex;
+  tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: käläpi, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde käläpi; Elegant Lexicon, "butterfly": käläpi', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kepeli, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 689; Dankoff & Kelly 1985, dizin, madde käpäli 225; Elegant Lexicon, "butterfly": käpǟli', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: köbelek, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde göbelek', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: alt, bicim: köbölök, yazi: кöбöлöк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": кöбöлöк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: kövelek, yazi: кöвелек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": кöвелек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: käpänäk, yazi: kǝpǝnǝk, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''butterfly'': kəpənək; Elegant Lexicon, "butterfly": kǝpǝnǝk; tatoeba aze_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: bak, bicim: kübäläk, yazi: күбәләк, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''butterfly'': күбәләк; Elegant Lexicon, "butterfly": күбәләк; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: crh, bicim: köbelek, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": köbelek', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: duha, bicim: hoβägana, yazi: hoβǝgana, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": hoβǝgana', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: kelebek, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": kelebek', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: gübelek, yazi: гүбелек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "butterfly": гүбелек; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: köbelek, yazi: көбелек, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''butterfly'': көбелек; Elegant Lexicon, "butterfly": көбелек; apertium-kaz.kaz.lexc: anlamı "butterfly"; tatoeba kaz_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kim, bicim: hebegen, yazi: һебеген, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": һебеген', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: köpölök, yazi: көпөлөк, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "butterfly": көпөлөк; apertium-kir.kir.lexc: anlamı "butterfly"; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: krc, bicim: göbelekke, yazi: гёбелекке, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": гёбелекке', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: gümelek, yazi: гюмелек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": гюмелек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: küpelek, yazi: куьпелек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "butterfly": куьпелек; apertium-nog.nog.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: hovağan, yazi: һоваған, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": һоваған', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: küväläk, yazi: күвәләк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": күвәләк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: kübäläk, yazi: күбәләк, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''butterfly'': күбәләк; Elegant Lexicon, "butterfly": күбәләк; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 7 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tuk, bicim: kebelek, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "butterfly": kebelek; apertium-tuk.tuk.lexc: anlamı "butterfly"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: kelebek, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''butterfly'': kelebek; Elegant Lexicon, "butterfly": kelebek; TDK Güncel Türkçe Sözlük, madde kelebek; Nişanyan Sözlük, madde kelebek; apertium-tur.tur.lexc: anlamı "butterfly"; tatoeba tur_sentences: 50 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: tyv, bicim: xovagan, yazi: ховаган, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "butterfly": ховаган; apertium-tyv.tyv.lexc: anlamı "бабочка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: kepinäk, yazi: كېپىنەك, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "butterfly": كېپىنەك; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: gomalak, yazi: гомалак, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": гомалак', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: kapalak, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''butterfly'': kapalak; Elegant Lexicon, "butterfly": kapalak; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

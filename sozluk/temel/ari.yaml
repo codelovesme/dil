@@ -1,0 +1,67 @@
+kavram: arı
+ingilizce: bee
+anlam: Bal yapan, iğneli böcek.
+dogrulandi: false
+kokler:
+- kok: arı
+  koken: türkçe
+  ana_turkce: '*ārï'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; tdk-portal; nisanyan;
+    tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/arı.yaml).
+  tarihi:
+    otk: arı
+    xqa: arı
+  bicimler:
+    alt: adaru
+    atv: aarı
+    aze: arı
+    cjs: aarı
+    crh: arı
+    dlg: ıñırıa
+    duha: harä
+    fuyu: ara
+    gag: arı
+    kaa: pal härre
+    kaz: ara
+    kim: arı
+    kir: aarı
+    kjh: aar
+    sah: müötteex ıñırıa
+    soyot: arı
+    sty-baraba: arı
+    tuk: arı
+    tur: arı
+    uig: härä
+    uzb: ari
+    clw: ar
+    tyv: arı
+- kok: bal-kurt
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bal-kurt.yaml).
+  bicimler:
+    crh: balkurt
+    jct: balkurt
+    tat: bal kortı
+    uum: balxurt
+    bak: bal korto
+- kok: pıl-xurt
+  koken: türkçe
+  kaynak: elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pıl-xurt.yaml).
+  bicimler:
+    chv: pıl xurçĕ
+- kok: bal-çıbın
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bal-çıbın.yaml).
+  bicimler:
+    kdr: bal çibin
+    krc: bal çibin
+    kum: baljibin
+    nog: bal şıbın
+    slr: palᴅjiin
+    uum: balçibin
+yok: []
+tarihi_yok: []

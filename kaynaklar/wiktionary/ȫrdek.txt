@@ -1,0 +1,60 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+A metathesized form, ''*ȫdrek'', appears to have risen at an early date.
+
+While usually considered simplex, there have been several proposals regarding its etymology:
+* Nişanyan considers the possibility ''*ȫdrek'' might be the original form and puts forth a derivation from {{m|trk-pro|*öt-|t=to chirp}}, however he does elaborate on its morphology or phonology.
+* Clauson suggests a derivation from {{m|trk-pro|*ȫr-|t=to rise}} in reference to ducks rising out of the water, however there does not exist a suffix ''*-dek''.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic|ornithology}} [[duck]]
+#: {{syn|trk-pro|*kuš<qq:Siberian Turkic>}}
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Descendants====
+{{top3}}
+* Arghu:
+** {{desc|klj|irdək}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|trk-oat}}
+**** {{desc|az|ördək}}
+**** {{desc|ota|اوردك|tr=ördek}}
+***** {{desc|gag|ördek}}
+***** {{desc|tr|ördek}}
+** East Oghuz:
+*** {{desc|tk|ördek}}
+* Karluk:
+** {{desc|xqa|اردك|alt=اُرْدَكْ|tr=ördek|t=duck, goose}}
+*** {{desc|ug|ئۆردەك|tr=ördek}}
+*** {{desc|uz|oʻrdak}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|өйрәк|үрҙәк}}
+*** {{desc|tt|үрдәк}}
+** South Kipchak:
+*** {{desc|kk|үйрек}}
+** East Kipchak:
+*** {{desc|ky|өрдөк}}
+*** {{desc|alt|ӧртӧк}}
+* Siberian:
+** {{desc|otk}}
+*** {{desc|oui|tr=ödrek|tr2=ödirek|tr3=ördek}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|өдүрек}}
+*** {{desc|atv|ӧртек}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|entry=ördek|page=205}}
+* {{R:tr:Nishanyan|ördek}}
+* {{R:trk-pro:SDM|2=1204}}
+
+{{c|trk-pro|Ducks|Poultry}}

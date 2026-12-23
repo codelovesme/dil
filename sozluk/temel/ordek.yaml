@@ -1,0 +1,77 @@
+kavram: ördek
+ingilizce: duck
+anlam: Yassı gagalı su kuşu.
+dogrulandi: false
+kokler:
+- kok: ördek
+  koken: türkçe
+  ana_turkce: '*ȫrdek'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; wiktionary-ana-turkce; northeuralex;
+    tdk-portal; nisanyan; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ördek.yaml).
+  tarihi:
+    otk: ördek
+    xqa: ördek
+  bicimler:
+    alt: örtök
+    atv: örtek
+    aze: ördäk
+    bak: öyräk
+    cjs: örtek
+    clw: örtӓk
+    gag: ördek
+    kaa: üyrek
+    kaz: üyrek
+    kdr: ördak
+    kim: ödürek
+    kir: ördök
+    kjh: örtek
+    klj: irdäk
+    kum: ördek
+    soyot: ödiräk
+    sty: ürtäk
+    sty-baraba: ördäk
+    tat: ürdäk
+    tuk: ördek
+    tur: ördek
+    uig: ördäk
+    uum: ördegi
+    uzb: ördak
+    tyv: ödürek
+- kok: papi
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/papi.yaml).
+  bicimler:
+    crh: papiy
+    krc: babuş
+    kum:
+      bicim: babiş
+      tercih: 0.5
+    nog: bapiy
+    uum:
+      bicim: papi
+      tercih: 0.5
+- kok: kăvakal
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kăvakal.yaml).
+  bicimler:
+    chv: kăvakal
+- kok: kuş
+  koken: türkçe
+  ana_turkce: '*kuĺ'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuş.yaml).
+  bicimler:
+    dlg: kus
+    sah: kus
+- kok: añıt
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/añıt.yaml).
+  bicimler:
+    ybe: añıt
+yok: []
+tarihi_yok: []

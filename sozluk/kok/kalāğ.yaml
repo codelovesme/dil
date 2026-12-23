@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kalāğ
+anlam: karga
+koken: alıntı:fa
+kavramlar:
+- karga
+etimoloji: Farsça kalāġ 'karga' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: ğak, yazi: g͔āq, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "crow": g͔āq', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: kälağ, yazi: käla̮ɣ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "crow": käla̮ɣ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

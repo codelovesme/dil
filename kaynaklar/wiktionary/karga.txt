@@ -1,0 +1,59 @@
+{{also|Reconstruction:Proto-Turkic/karga-}}
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Gagauz and Tuvan point to a long vowel.<ref>{{R:gag:trBaskakov|page=99}}</ref> Therefore {{w|Talât Tekin}} (1995) reconstructs it as {{m|trk-pro|*kārga}}.<ref>{{R:trk:Tekin1995|page=173}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[crow]]
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desctree|trk-oat|قَارْغَه|tr=qarġa}}
+** {{desc|slr|qarğa}}
+** {{desc|tk|garga}}
+* Karluk:
+** {{desc|xqa|tr=qarğa}}
+*** {{desc|chg|}}
+**** {{desc|ug|قاغا|tr=qağa}}
+**** {{desc|uz|qargʻa}}
+***** {{desc|ps|کارغه|tr=kārǧə|bor=1}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|ҡарға}}
+*** {{desc|tt|карга}}
+** West Kipchak:
+*** {{desc|krc|tr=qarğa}}
+*** {{desc|kum|tr=qarğa}}
+*** {{desc|uum|харга}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|tr=qarğa}}
+**** {{desc|kk|қарға}}
+**** {{desc|nog|карга}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|карга}}
+**** {{desc|alt|карга}}
+** {{desc|bbl|ჰʼაღარ|bor=1}}
+** {{desc|ce|хьаргӏа|bor=1}}
+** {{desc|inh|хьаргӏа|bor=1}}
+* Siberian:
+** {{desc|otk|}}
+*** {{desc|otk-kir|}}
+**** {{desc|kjh|tr=xarğa}}
+**** {{desc|cjs|tr=qarğa}}
+*** {{desc|oui|tr=qarğa}}
+**** {{desc|ybe|tr=qər'ɣɑ}}
+*** Sayan:
+**** {{desc|kim|tr=kargan}}
+**** {{desc|tyv|каарган}}
+*** {{desc|atv|караа}}
+{{bottom}}
+
+===References===
+{{reflist}}

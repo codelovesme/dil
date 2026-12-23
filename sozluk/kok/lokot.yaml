@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: lokot
+anlam: dirsek
+koken: alıntı:ru
+kavramlar:
+- dirsek
+etimoloji: Rusça локоть 'dirsek' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kdr, bicim: lokot, yazi: локот, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": локот', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

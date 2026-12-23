@@ -1,0 +1,21 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kurağan
+anlam: kuzu
+koken: alıntı:mn
+kavramlar:
+- kuzu
+etimoloji: 'Moğolca kurigan ''kuzu'' sözünden (Tatarintsev, козага maddesi: Tuvaca хураган alıntıdır;
+  Räsänen s. 285 Moğolca biçimi verir). Moğolca söz Türkçe kuzı ile ortaktır. Alıntı olduğu için
+  seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: kuraan, yazi: кураан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": кураан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: kuraan, yazi: қураан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": қураан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: hurağan, yazi: һураған, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": һураған', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: xurağan, yazi: хураған, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": хураған', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: hurağan, yazi: һураған, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": һураған', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: xuragan, yazi: хураган, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lamb": хураган; apertium-tyv.tyv.lexc: anlamı "ягнёнок"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}
