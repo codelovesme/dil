@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`äye.yaml`](äye.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** evet
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [evet](../temel/evet.yaml)
-- **Etimoloji:** Ünlem kökenli görünen 'evet' sözleri. Tatarca, Başkurtça, Kazakça, Altayca ve Tuvaca biçimlerin aynı kökten geldiği denetlenmedi.
+- **Etimoloji:** Tatarca, Başkurtça äye, Kazakça iä, Altayca eye, Tuvaca iye 'evet'. Aynı kökten sayılırlar; Hakasça ize, Şorca eze ile düzenli y ~ z denkliği gösterirler. ESTJa I (s. 335) ve Wiktionary *edgü 'iyi' ile bağlar, ESTJa bunu 'olasılıkla' diye yazar. Tatarintsev (II, madde ийе) bir fiil kökü önerir. Kökün Türkçe olduğunda birleşirler, hangi kök olduğu kesin değildir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

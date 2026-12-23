@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kezik.yaml`](kezik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bazı
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [bazi](../temel/bazi.yaml)
-- **Etimoloji:** Altayca kezik 'bazı'. kes- 'kesmek' ile ilişkisi denetlenmedi.
+- **Etimoloji:** Altayca kezik 'bazı'. İki açıklama var, ikisi de Türkçe köktendir: kes- 'kesmek'ten 'parça, bölüm' (Tatarintsev III, madde кезек, Tuvaca kezik 'parça' için) ya da kez- 'gezmek, dolaşmak'tan eski kezig 'sıra' (Räsänen s. 260). Tatarintsev anlamda Moğolca keseg'in etkisini olası görür.
 - **En eski tanık:** günümüz
 
 ## Kapsam

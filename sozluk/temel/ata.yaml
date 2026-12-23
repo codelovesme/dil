@@ -37,9 +37,9 @@ kokler:
     uzb: ota
     sty-baraba: ata
 - kok: baba
-  koken: belirsiz
-  kaynak: savelyev-turkic
-  not: baba; çocuk dilinden ve Farsça bābā ile ortak. Kökeni belirsiz olduğu için seçilmez.
+  koken: türkçe
+  kaynak: savelyev-turkic; estja; nisanyan
+  not: 'Farsçada da bābā vardır. Ortak Türkçe *bāba ''baba, dede''; bütün dillerde benzeri olan bir çocuk dili sözü (ESTJa II s. 10; Nişanyan).'
   bicimler:
     crh: baba
     gag: boba

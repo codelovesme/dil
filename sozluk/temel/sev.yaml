@@ -52,8 +52,8 @@ kokler:
       bicim: yurat
       odunc: tat
 - kok: tapta
-  koken: belirsiz
-  kaynak: northeuralex
+  koken: türkçe
+  kaynak: northeuralex; sibirya-eski-sozlukler; wiktionary-madde; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/tapta.yaml).
   bicimler:
     sah: taptaa

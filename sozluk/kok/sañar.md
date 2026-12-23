@@ -5,7 +5,7 @@
 - **Anlam:** konuşmak
 - **Köken:** belirsiz
 - **Kavramlar:** [soyle](../temel/soyle.yaml)
-- **Etimoloji:** Sahaca sañar- 'konuşmak', saña 'söz, dil'. Kökeni denetlenmedi.
+- **Etimoloji:** Sahaca sañar- 'konuşmak', saña 'ses, söz' adından. Pekarski (sütun 2083) Türkçe yañğır- 'ses çıkarmak' ve Moğolca ǰaŋγura- 'bağırmak' ile karşılaştırır; Wiktionary de kararsızdır. Türkçe mi Moğolca mı olduğu çözülmedi.
 - **En eski tanık:** günümüz
 
 ## Kapsam

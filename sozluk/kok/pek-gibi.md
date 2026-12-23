@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pek-gibi.yaml`](pek-gibi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gibi
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [gibi](../temel/gibi.yaml)
-- **Etimoloji:** Çuvaşça pek 'gibi'. Kökeni denetlenmedi.
+- **Etimoloji:** Çuvaşça pek 'gibi' (ağızda kap). kep 'biçim, kalıp' kökünden; Türkçe kibi / gibi ile aynı kaynaktandır, sesler yer değiştirmiştir (Yegorov s. 153; Fedotov I, madde ПЕК). kibi köküyle birleştirilmedi, çünkü ses yer değişimi düzenli bir denklik değildir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

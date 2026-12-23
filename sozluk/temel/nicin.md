@@ -29,7 +29,7 @@
 | [çop](../kok/çop.md) | belirsiz | seçilemez | | | |  |
 | [nimişka](../kok/nimişka.md) | belirsiz | seçilemez | | | |  |
 | [toğo](../kok/toğo.md) | belirsiz | seçilemez | | | |  |
-| [mĕnşĕn](../kok/mĕnşĕn.md) | belirsiz | seçilemez | | | |  |
+| [mĕnşĕn](../kok/mĕnşĕn.md) | türkçe | -0.33 (*mĕnşĕn*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *mĕnşĕn*) |  |
 
 **Büyük topluluklarda *nege* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Uygurca %0, Sahaca %0, Tuvaca %0, Azerbaycan Türkçesi %72, Başkurtça %72, Tatarca %84, Özbekçe %94, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100.
 
@@ -40,9 +40,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | nege | neke | niçin |  |
-| &nbsp;&nbsp;**Oğur kolu** | nege ↑ | neke ↑ | niçin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | nege ↑ | neke ↑ | niçin ↑ | mĕnşĕn |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | nege ↑ | neke ↑ | niçin ↑ | mĕnşĕn |
+| &nbsp;&nbsp;**Oğur kolu** | *mĕnşĕn* (mĕnşĕn) | *mĕnşĕn* (mĕnşĕn) | *mĕnşĕn* (mĕnşĕn) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | mĕnşĕn | mĕnşĕn | mĕnşĕn | mĕnşĕn |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | mĕnşĕn | mĕnşĕn | mĕnşĕn | mĕnşĕn |
 | &nbsp;&nbsp;**Ortak Türkçe** | nege | neke | niçin |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | nege ↑ | neke ↑ | niçin ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | nege ↑ | neke ↑ | niçin ↑ |  |
@@ -133,7 +133,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | neçün | nege | nelük | nek (belirsiz) | çop (belirsiz) | nimişka (belirsiz) | toğo (belirsiz) | mĕnşĕn (belirsiz) |
+| Kol | Dil | Ağız | neçün | nege | nelük | nek (belirsiz) | çop (belirsiz) | nimişka (belirsiz) | toğo (belirsiz) | mĕnşĕn |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  |  |  |  |  |  | mĕnşĕn |
 | Oğuz kolu | Türkiye Türkçesi |  | niçin |  |  |  |  |  |  |  |

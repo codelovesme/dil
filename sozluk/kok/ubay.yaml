@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: ubay
 anlam: ağabey
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - kardes
-etimoloji: Sahaca ubay 'ağabey'. Kökeni denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Sahaca ubay ''ağabey''. aba ''baba, büyük erkek akraba'' + seslenme eki -y (Räsänen s. 1; Pekarski sütun 2966). Kök bir aile seslenme sözüdür; Moğolca aba, abaγai de aynı kümededir, bu yüzden alışverişin yönü kesin değildir.'
+kaynak: northeuralex; rasanen; sibirya-eski-sozlukler
 
 taniklar:
   - {dil: sah, bicim: ubay, yazi: убай, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''brother'': убай/быраат; apertium-sah.sah.lexc: anlamı "brother ;"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}

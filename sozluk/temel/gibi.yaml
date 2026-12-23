@@ -71,20 +71,20 @@ kokler:
       bicim: tärizdi
       tercih: 0.5
 - kok: yalı
-  koken: belirsiz
-  kaynak: ''
+  koken: alıntı:zh
+  kaynak: estja; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/yalı.yaml).
   bicimler:
     tuk: yalı
 - kok: kurduk
   koken: belirsiz
-  kaynak: ''
+  kaynak: sibirya-eski-sozlukler; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/kurduk.yaml).
   bicimler:
     sah: kurduk
 - kok: pek-gibi
-  koken: belirsiz
-  kaynak: ''
+  koken: türkçe
+  kaynak: cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/pek-gibi.yaml).
   bicimler:
     chv: pek

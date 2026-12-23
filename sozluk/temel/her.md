@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [her](../kok/her.md) | alıntı:fa | seçilemez | | | |  |
 | [sayın](../kok/sayın.md) | türkçe | 0.32 (*sayın*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~67 milyon (%34, *sayın*) | *sāyïn |
-| [kaşni](../kok/kaşni.md) | belirsiz | seçilemez | | | |  |
+| [kaşni](../kok/kaşni.md) | alıntı:ru | seçilemez | | | |  |
 
 - ⚠ **Canlandırma:** *sayın* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -130,7 +130,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | her (alıntı:fa) | sayın | kaşni (belirsiz) |
+| Kol | Dil | Ağız | her (alıntı:fa) | sayın | kaşni (alıntı:ru) |
 |---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  | kaşni |
 | Oğuz kolu | Türkiye Türkçesi |  | her |  |  |

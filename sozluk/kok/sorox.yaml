@@ -4,8 +4,8 @@ anlam: bazı
 koken: belirsiz
 kavramlar:
 - bazi
-etimoloji: Sahaca sorox 'bazı'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Sahaca sorox ''bazı, öteki''. Pekarski (sütun 2286) köken vermez; bakılan öteki kaynaklarda da bulunamadı.'
+kaynak: sibirya-eski-sozlukler
 
 taniklar:
   - {dil: sah, bicim: sorox, yazi: сорох, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-sah.sah.lexc: anlamı "некоторый"; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}

@@ -5,7 +5,7 @@
 - **Anlam:** Çuvaşçada "o, şu"
 - **Köken:** belirsiz
 - **Kavramlar:** [su-isaret](../temel/su-isaret.yaml)
-- **Etimoloji:** Çuvaşça şav (ҫав) 'o, şu'. Kökeni denetlenmedi.
+- **Etimoloji:** Çuvaşça şav (ҫав) 'o, şu'. Fedotov (II, madde ҪАВ) birbiriyle bağdaşmayan üç açıklama aktarır: Altay dilleri ortak kökü (Ramstedt), Çuvaşça şa + av (Yegorov), Volga Fincesi (Adamović). Çözülmediği için belirsiz bırakıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

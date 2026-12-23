@@ -4,8 +4,8 @@ anlam: kadar
 koken: belirsiz
 kavramlar:
 - kadar
-etimoloji: Çuvaşça taran 'kadar'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Çuvaşça taran ''kadar'', taran ''sınır'' adından. Fedotov (II, madde ТАРАН) yalnızca Kreşin Tatarcasındaki tärän ''kadar'' ile karşılaştırır, köken vermez.'
+kaynak: cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: taran, yazi: таран, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}

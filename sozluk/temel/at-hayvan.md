@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [at-hayvan](../kok/at-hayvan.md) | türkçe | 1.07 (*at*) | Çuvaşça %41 | Ana Türkçe (2 hat) | ~186 milyon (%96, *at*) | *at |
 | [yılkı](../kok/yılkı.md) | türkçe | -0.35 (*sılgı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~85 milyon (%44, *jılkı*) |  |
-| [laşa](../kok/laşa.md) | belirsiz | seçilemez | | | |  |
+| [laşa](../kok/laşa.md) | türkçe | -0.37 (*laşa*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *laşa*) |  |
 
 **Büyük topluluklarda *at* biçiminin anlaşılırlığı:** Çuvaşça %41, Özbekçe %81, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100, Sahaca %100, Tuvaca %100.
 
@@ -35,9 +35,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | at | at | at |  |
-| &nbsp;&nbsp;**Oğur kolu** | ut | ut | ut |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ut | ut | ut | laşa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ut | ut | ut | laşa |
+| &nbsp;&nbsp;**Oğur kolu** | *laşa* (laşa) | ut | *laşa* (laşa) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | laşa | *laşa* (laşa) | laşa | laşa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | laşa | laşa | laşa | laşa |
 | &nbsp;&nbsp;**Ortak Türkçe** | at | at | at |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | hat | hat | hat |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | hat | hat | hat | hat |
@@ -128,7 +128,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | at-hayvan | yılkı | laşa (belirsiz) |
+| Kol | Dil | Ağız | at-hayvan | yılkı | laşa |
 |---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | ut (tercih 0.5) |  | laşa |
 | Halaç kolu | Halaçça |  | hat |  |  |

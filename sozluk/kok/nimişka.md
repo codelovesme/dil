@@ -5,7 +5,7 @@
 - **Anlam:** niçin
 - **Köken:** belirsiz
 - **Kavramlar:** [nicin](../temel/nicin.yaml)
-- **Etimoloji:** Uygurca nemişka 'niçin'. 'Ne iş için' (neme + iş + -ka) çözümlemesi bizim tahminimizdir, denetlenmedi.
+- **Etimoloji:** Uygurca nemişka 'niçin'. 'Ne iş için' (neme + iş + -ka) çözümlemesi bizim tahminimizdir, kaynak bulunamadı. Wiktionary'de köken bilgisi bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

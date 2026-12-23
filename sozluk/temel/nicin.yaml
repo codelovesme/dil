@@ -43,31 +43,31 @@ kokler:
     tat: nik
 - kok: nek
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/nek.yaml).
   bicimler:
     krc: nek
 - kok: çop
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/çop.yaml).
   bicimler:
     tyv: çop
 - kok: nimişka
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/nimişka.yaml).
   bicimler:
     uig: nemişka
 - kok: toğo
   koken: belirsiz
-  kaynak: northeuralex
+  kaynak: northeuralex; sibirya-eski-sozlukler
   not: Tanıklar sözlük maddesinde (sozluk/kok/toğo.yaml).
   bicimler:
     sah: toğo
 - kok: mĕnşĕn
-  koken: belirsiz
-  kaynak: northeuralex
+  koken: türkçe
+  kaynak: northeuralex; cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/mĕnşĕn.yaml).
   bicimler:
     chv: mĕnşĕn

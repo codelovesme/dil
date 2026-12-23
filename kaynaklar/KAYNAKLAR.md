@@ -742,7 +742,7 @@ Türk dillerinin en kapsamlı etimoloji sözlüğü. Cilt 1 (ünlüyle başlayan
 - **Diller:** bütün diller
 - **İşe yaradığı yer:** Ana Türkçe kuruluşu ve etimoloji, Yaşayan dillerde biçim toplama, Ses denklikleri
 - **Erişim:** kısmen · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
-- **Doğrulama:** 2026-11-12: dizin sayfası açıldı (HTTP 200). Ciltler PDF olarak altaica.ru/LIBRARY/ESTJA/ altında (estja1.pdf … Estja7.pdf).
+- **Doğrulama:** 2026-11-12: dizin sayfası açıldı (HTTP 200). Ciltler PDF olarak altaica.ru/LIBRARY/ESTJA/ altında (estja1.pdf … Estja7.pdf). 2026-12-23: bütün ciltler indirildi: estja1, estja2b, estja3, estja4zhj, estja5k, Estja6, Estja7 (.pdf). İlk beşi taramadır (OCR gerekir); 6 ve 7 metin içerir, 7'nin kodlaması cp1251'e çevrilmelidir. Belirsiz köklerin kökeni için kullanıldı.
 - **Not:** Taramaların telif durumu belirsiz.
 - **Kimlik:** `estja`
 

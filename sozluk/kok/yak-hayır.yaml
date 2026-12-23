@@ -1,12 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: yak-hayır
 anlam: hayır
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - hayir
-etimoloji: Uygurca yak, Karakalpakça yak 'hayır'. yok ile ilişkisi olası ama ünlüsü düzensizdir;
-  denetlenmedi.
-kaynak: ''
+etimoloji: 'Uygurca yak, Karakalpakça yak ''hayır''. yok sözünün a''lı biçimidir: ESTJa IV (s. 211) Uygur, Özbek ve Türkmen ağızlarındaki yak ile Karakalpakça jak''ı yok maddesinde verir ve o > a değişmesini açıklar; Räsänen de (s. 205) Sarı Uygurca yak''ı aynı maddede verir. Bu dillerde yok ''bulunmayan'', yak ''hayır'' diye ayrılmıştır.'
+kaynak: estja; rasanen
 
 taniklar:
   - {dil: uig, bicim: yak, yazi: ياق, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: anlamı "no"; tatoeba uig_sentences: 11 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}

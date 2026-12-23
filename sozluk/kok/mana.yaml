@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: mana
 anlam: Tuvacada "beklemek"
-koken: belirsiz
+koken: alıntı:mn
 kavramlar:
 - bekle
-etimoloji: Tuvaca mana- 'beklemek'. Kökeni araştırılmadı; Moğolca olabilir.
-kaynak: ''
+etimoloji: 'Tuvaca mana- ''beklemek; nöbet tutmak''. Moğolca mana- ''nöbet tutmak'' sözünden (Räsänen s. 325; Tatarintsev IV, madde мана-). Tatarintsev, Moğolca kökün de çok eski bir Türkçe *ban ''çit'' sözüne dayanabileceğini ekler; bu yalnızca bir olasılıktır. Alıntı olduğu için seçilmez.'
+kaynak: rasanen; tatarintsev-tuvaca
 
 taniklar:
   - {dil: tyv, bicim: mana, yazi: манаар, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "ждать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`laşa.yaml`](laşa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "at"
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [at-hayvan](../temel/at-hayvan.yaml)
-- **Etimoloji:** Çuvaşça laşa 'at'. Tatarca alaşa ve Rusça лошадь ile ilişkisi bu çalışmada araştırılmadı.
+- **Etimoloji:** Çuvaşça laşa 'at', Tatarca ve Osmanlıca alaşa 'iğdiş at' ile aynı sözdür; baştaki ünlü düşmüştür (Yegorov s. 126; Fedotov I, L harfinin girişi; Räsänen s. 16). Räsänen anlamda al, alçak 'alçak' sözlerinin etkisini görür. Rusça лошадь da Türkçeden alınmadır.
 - **En eski tanık:** günümüz
 
 ## Kapsam

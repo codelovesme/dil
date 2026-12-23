@@ -38,15 +38,15 @@ kokler:
     tur: hayır
     aze: xeyr
 - kok: yak-hayır
-  koken: belirsiz
-  kaynak: ''
+  koken: türkçe
+  kaynak: estja; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/yak-hayır.yaml).
   bicimler:
     uig: yak
     kaa: yak
 - kok: uğay
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/uğay.yaml).
   bicimler:
     krc: oğay

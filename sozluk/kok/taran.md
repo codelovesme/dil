@@ -5,7 +5,7 @@
 - **Anlam:** kadar
 - **Köken:** belirsiz
 - **Kavramlar:** [kadar](../temel/kadar.yaml)
-- **Etimoloji:** Çuvaşça taran 'kadar'. Kökeni denetlenmedi.
+- **Etimoloji:** Çuvaşça taran 'kadar', taran 'sınır' adından. Fedotov (II, madde ТАРАН) yalnızca Kreşin Tatarcasındaki tärän 'kadar' ile karşılaştırır, köken vermez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

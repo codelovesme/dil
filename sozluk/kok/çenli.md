@@ -5,7 +5,7 @@
 - **Anlam:** kadar
 - **Köken:** belirsiz
 - **Kavramlar:** [kadar](../temel/kadar.yaml)
-- **Etimoloji:** Türkmence çenli 'kadar'. Kökeni denetlenmedi.
+- **Etimoloji:** Türkmence çenli 'kadar'. çen + -li görünür. Räsänen (s. 104) Çağatayca çen 'ölçü' sözünü Moğolca üzerinden Çinceye bağlar, ama Türkmence biçimi anmaz; bağlantı bizim tahminimizdir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

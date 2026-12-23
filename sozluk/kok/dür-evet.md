@@ -5,7 +5,7 @@
 - **Anlam:** evet
 - **Köken:** belirsiz
 - **Kavramlar:** [evet](../temel/evet.yaml)
-- **Etimoloji:** Kumukça dür 'evet'; bildirme eki -dür ile aynı kelime görünür, denetlenmedi.
+- **Etimoloji:** Kumukça dür 'evet'; bildirme eki -dür ile aynı kelime görünür, ama bunu söyleyen bir kaynak bulunamadı. Wiktionary'de köken bilgisi bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

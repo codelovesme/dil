@@ -109,13 +109,13 @@ kokler:
       tercih: 0.5
 - kok: şav
   koken: belirsiz
-  kaynak: northeuralex
+  kaynak: northeuralex; cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/şav.yaml).
   bicimler:
     chv: şav
 - kok: bili
   koken: belirsiz
-  kaynak: northeuralex
+  kaynak: northeuralex; sibirya-eski-sozlukler; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/bili.yaml).
   bicimler:
     sah: bili

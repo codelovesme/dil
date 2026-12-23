@@ -4,8 +4,8 @@ anlam: kadar
 koken: belirsiz
 kavramlar:
 - kadar
-etimoloji: Kırgızca çeyin 'kadar'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Kırgızca çeyin ''kadar''. Kazakça deyin ile benzer, ama ESTJa III deyin maddesinde Kırgızca çeyin''i anmaz. Wiktionary''de köken bilgisi bulunamadı.'
+kaynak: estja
 
 taniklar:
   - {dil: kir, bicim: çeyin, yazi: чейин, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "up to, until"; tatoeba kir_sentences: 2 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}

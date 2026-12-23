@@ -4,8 +4,8 @@ anlam: evet
 koken: belirsiz
 kavramlar:
 - evet
-etimoloji: Nogayca aşe 'evet'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Nogayca aşe ''evet''. Wiktionary''de köken bilgisi bulunamadı.'
+kaynak: wiktionary-madde
 
 taniklar:
   - {dil: nog, bicim: aşe, yazi: аше, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "да"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

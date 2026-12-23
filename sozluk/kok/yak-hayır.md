@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yak-hayır.yaml`](yak-hayır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** hayır
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [hayir](../temel/hayir.yaml)
-- **Etimoloji:** Uygurca yak, Karakalpakça yak 'hayır'. yok ile ilişkisi olası ama ünlüsü düzensizdir; denetlenmedi.
+- **Etimoloji:** Uygurca yak, Karakalpakça yak 'hayır'. yok sözünün a'lı biçimidir: ESTJa IV (s. 211) Uygur, Özbek ve Türkmen ağızlarındaki yak ile Karakalpakça jak'ı yok maddesinde verir ve o > a değişmesini açıklar; Räsänen de (s. 205) Sarı Uygurca yak'ı aynı maddede verir. Bu dillerde yok 'bulunmayan', yak 'hayır' diye ayrılmıştır.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mişe.yaml`](mişe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "kaç"
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [kac](../temel/kac.yaml)
-- **Etimoloji:** Çuvaşça mişe (миҫе) 'kaç'; soru kökü mĕn 'ne' ile ilişkili görünür. Denetlenmedi.
+- **Etimoloji:** Çuvaşça mişe (миҫе, ağızda minse) 'kaç'. Soru kökü min / mĕn 'ne' + -şe. Kök, Ortak Türkçe ne ile birleştirilir (Hakasça ninçe, Karaçayca nença 'kaç' ile aynı kuruluş). Ek için Fedotov (I, madde МӖН) Türkçe eşitlik eki -çe'yi, Yegorov (s. 134) Farsça çand'ı önerir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

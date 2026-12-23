@@ -27,7 +27,7 @@
 | [izle](../kok/izle.md) | türkçe | -0.33 (*izle*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *isle*) |  |
 | [kala-iste](../kok/kala-iste.md) | belirsiz | seçilemez | | | |  |
 | [küse](../kok/küse.md) | türkçe | -0.26 (*küze*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~58 milyon (%30, *küze*) | *küse- |
-| [bağar](../kok/bağar.md) | belirsiz | seçilemez | | | |  |
+| [bağar](../kok/bağar.md) | alıntı:mn | seçilemez | | | |  |
 | [xohla](../kok/xohla.md) | alıntı:fa | seçilemez | | | |  |
 
 - ⚠ **Canlandırma:** *iste* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
@@ -134,7 +134,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | iste | tile | izle | kala-iste (belirsiz) | küse | bağar (belirsiz) | xohla (alıntı:fa) |
+| Kol | Dil | Ağız | iste | tile | izle | kala-iste (belirsiz) | küse | bağar (alıntı:mn) | xohla (alıntı:fa) |
 |---|---|---|---|---|---|---|---|---|---|
 | Oğuz kolu | Türkiye Türkçesi |  | iste | dile (tercih 0.25) |  |  |  |  |  |
 | Oğuz kolu | Gagavuzca |  | iste |  |  |  |  |  |  |

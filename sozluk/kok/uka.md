@@ -5,7 +5,7 @@
 - **Anlam:** küçük kardeş
 - **Köken:** belirsiz
 - **Kavramlar:** [kardes](../temel/kardes.yaml)
-- **Etimoloji:** Özbekçe uka, Uygurca uka 'küçük erkek kardeş'. Kökeni denetlenmedi.
+- **Etimoloji:** Özbekçe uka, Uygurca uka 'küçük erkek kardeş'. Räsänen (s. 370) Çağatayca ve Doğu Türkçesi ökä 'küçük kardeş' biçimini verir, köken göstermez. Wiktionary'de de köken yoktur.
 - **En eski tanık:** günümüz
 
 ## Kapsam

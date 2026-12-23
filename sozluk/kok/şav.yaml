@@ -4,8 +4,8 @@ anlam: Çuvaşçada "o, şu"
 koken: belirsiz
 kavramlar:
 - su-isaret
-etimoloji: Çuvaşça şav (ҫав) 'o, şu'. Kökeni denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Çuvaşça şav (ҫав) ''o, şu''. Fedotov (II, madde ҪАВ) birbiriyle bağdaşmayan üç açıklama aktarır: Altay dilleri ortak kökü (Ramstedt), Çuvaşça şa + av (Yegorov), Volga Fincesi (Adamović). Çözülmediği için belirsiz bırakıldı.'
+kaynak: northeuralex; cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: şav, yazi: ҫав, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''that'': ҫав; apertium-chv.chv.lexc: anlamı "тот^"; tatoeba chv_sentences: 11 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}

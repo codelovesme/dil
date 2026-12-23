@@ -4,8 +4,8 @@ anlam: bazı
 koken: belirsiz
 kavramlar:
 - bazi
-etimoloji: Tuvaca çamdık 'bazı'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Tuvaca çamdık ''bazı''. Wiktionary''de köken bilgisi bulunamadı.'
+kaynak: wiktionary-madde
 
 taniklar:
   - {dil: tyv, bicim: çamdık, yazi: чамдык, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "некоторые"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

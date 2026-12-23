@@ -57,32 +57,31 @@ kokler:
     ybe: pezik
     tur: büyük
 - kok: ülken
-  koken: belirsiz
-  kaynak: savelyev-turkic
-  not: Kazakça, Karakalpakça ve Nogayca ülken; uluğ ile ilişkisi tartışmalı, bu çalışmada
-    araştırılmadı.
+  koken: türkçe
+  kaynak: savelyev-turkic; estja; rasanen
+  not: 'Kazakça, Karakalpakça ve Nogayca ülken; uluğ ile ilişkisi tartışmalı. Kökün Türkçe olduğunda kaynaklar birleşir, yapısı tartışmalıdır: ESTJa I (s. 629) *ülük + -e- + -n, Räsänen (s. 520) ülä + -ken.'
   bicimler:
     kaa: ülken
     kaz: ülken
     nog: üyken
 - kok: çoñ
-  koken: belirsiz
-  kaynak: savelyev-turkic
-  not: Kırgızca ve Uygurca çoñ; kökeni bu çalışmada araştırılmadı.
+  koken: alıntı:zh
+  kaynak: savelyev-turkic; rasanen; wiktionary-madde
+  not: 'Kırgızca ve Uygurca çoñ. Çince çoŋ (重) sözünden (Räsänen s. 116; Wiktionary). Alıntı olduğu için seçilmez.'
   bicimler:
     kir: çoñ
     uig: çoñ
 - kok: zur
-  koken: belirsiz
-  kaynak: savelyev-turkic
-  not: Tatarca ve Başkurtça zur; kökeni tartışmalı (Farsça zūr 'güç' ile ilişkilendirilir).
+  koken: alıntı:fa
+  kaynak: savelyev-turkic; rasanen; wiktionary-madde
+  not: 'Tatarca ve Başkurtça zur. Farsça zūr ''güç'' sözünden (Räsänen s. 532; Wiktionary). Alıntı olduğu için seçilmez.'
   bicimler:
     bak: zur
     tat: zur
 - kok: katta
   koken: belirsiz
-  kaynak: savelyev-turkic
-  not: Özbekçe katta; kökeni bu çalışmada araştırılmadı.
+  kaynak: savelyev-turkic; wiktionary-madde
+  not: 'Özbekçe katta. Wiktionary Çağatayca kättä''yi verir ve İranca olabileceğini yazar; ikinci bir kaynak bulunamadı.'
   bicimler:
     uzb: katta
 yok: []

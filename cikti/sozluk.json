@@ -3335,7 +3335,7 @@
     },
     {
      "kok": "laşa",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "chv": [
        {
@@ -3757,8 +3757,8 @@
     },
     {
      "kok": "baba",
-     "koken": "belirsiz",
-     "kaynak": "savelyev-turkic",
+     "koken": "türkçe",
+     "kaynak": "savelyev-turkic; estja; nisanyan",
      "bicimler": {
       "crh": [
        {
@@ -5905,7 +5905,7 @@
     },
     {
      "kok": "kezik",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "alt": [
        {
@@ -5944,7 +5944,7 @@
     },
     {
      "kok": "xăş",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "chv": [
        {
@@ -6110,7 +6110,7 @@
     },
     {
      "kok": "mana",
-     "koken": "belirsiz",
+     "koken": "alıntı:mn",
      "bicimler": {
       "tyv": [
        {
@@ -9047,7 +9047,7 @@
     },
     {
      "kok": "payan",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "chv": [
        {
@@ -10677,8 +10677,8 @@
     },
     {
      "kok": "ülken",
-     "koken": "belirsiz",
-     "kaynak": "savelyev-turkic",
+     "koken": "türkçe",
+     "kaynak": "savelyev-turkic; estja; rasanen",
      "bicimler": {
       "kaa": [
        {
@@ -10702,8 +10702,8 @@
     },
     {
      "kok": "çoñ",
-     "koken": "belirsiz",
-     "kaynak": "savelyev-turkic",
+     "koken": "alıntı:zh",
+     "kaynak": "savelyev-turkic; rasanen; wiktionary-madde",
      "bicimler": {
       "kir": [
        {
@@ -10721,8 +10721,8 @@
     },
     {
      "kok": "zur",
-     "koken": "belirsiz",
-     "kaynak": "savelyev-turkic",
+     "koken": "alıntı:fa",
+     "kaynak": "savelyev-turkic; rasanen; wiktionary-madde",
      "bicimler": {
       "bak": [
        {
@@ -10741,7 +10741,7 @@
     {
      "kok": "katta",
      "koken": "belirsiz",
-     "kaynak": "savelyev-turkic",
+     "kaynak": "savelyev-turkic; wiktionary-madde",
      "bicimler": {
       "uzb": [
        {
@@ -20390,8 +20390,8 @@
    "tur": "isim",
    "ortak": {
     "ortak": {
-     "kok": "evet",
-     "bicim": "evet"
+     "kok": "äye",
+     "bicim": "äye"
     },
     "ana": {
      "kok": "evet",
@@ -20423,7 +20423,7 @@
     },
     {
      "kok": "äye",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "alt": [
        {
@@ -20561,7 +20561,7 @@
     },
     {
      "kok": "söp",
-     "koken": "belirsiz",
+     "koken": "alıntı:mn",
      "bicimler": {
       "sah": [
        {
@@ -21422,7 +21422,7 @@
     },
     {
      "kok": "yalı",
-     "koken": "belirsiz",
+     "koken": "alıntı:zh",
      "bicimler": {
       "tuk": [
        {
@@ -21448,7 +21448,7 @@
     },
     {
      "kok": "pek-gibi",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "chv": [
        {
@@ -24449,7 +24449,7 @@
     },
     {
      "kok": "yak-hayır",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "kaa": [
        {
@@ -24716,7 +24716,7 @@
     },
     {
      "kok": "kaşni",
-     "koken": "belirsiz",
+     "koken": "alıntı:ru",
      "bicimler": {
       "chv": [
        {
@@ -27384,7 +27384,7 @@
     },
     {
      "kok": "bağar",
-     "koken": "belirsiz",
+     "koken": "alıntı:mn",
      "bicimler": {
       "sah": [
        {
@@ -28539,7 +28539,7 @@
     },
     {
      "kok": "mişe",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "chv": [
        {
@@ -28769,7 +28769,7 @@
     },
     {
      "kok": "tiklem",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "bak": [
        {
@@ -30635,7 +30635,7 @@
     },
     {
      "kok": "tuñma",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "tyv": [
        {
@@ -30648,7 +30648,7 @@
     },
     {
      "kok": "ubay",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "sah": [
        {
@@ -38231,7 +38231,7 @@
     {
      "kok": "nähili",
      "koken": "belirsiz",
-     "kaynak": "savelyev-turkic",
+     "kaynak": "savelyev-turkic; wiktionary-madde",
      "bicimler": {
       "tuk": [
        {
@@ -39235,7 +39235,7 @@
     },
     {
      "kok": "mĕnşĕn",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "chv": [
        {
@@ -39463,7 +39463,7 @@
     },
     {
      "kok": "kini",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "sah": [
        {
@@ -41217,7 +41217,7 @@
     },
     {
      "kok": "murnay",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "tyv": [
        {
@@ -41230,7 +41230,7 @@
     },
     {
      "kok": "urut",
-     "koken": "belirsiz",
+     "koken": "alıntı:mn",
      "bicimler": {
       "sah": [
        {
@@ -41243,7 +41243,7 @@
     },
     {
      "kok": "malta",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "chv": [
        {
@@ -45026,7 +45026,7 @@
     },
     {
      "kok": "tapta",
-     "koken": "belirsiz",
+     "koken": "türkçe",
      "bicimler": {
       "sah": [
        {

@@ -4,8 +4,8 @@ anlam: hayır
 koken: belirsiz
 kavramlar:
 - hayir
-etimoloji: Karaçay-Balkarca ogay / ugay 'hayır'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Karaçay-Balkarca ogay / ugay ''hayır''. Wiktionary''de köken bilgisi bulunamadı.'
+kaynak: wiktionary-madde
 
 taniklar:
   - {dil: krc, bicim: oğay, yazi: огъай, kaynak: apertium; tatoeba, atif: 'apertium-krc.krc.lexc: anlamı "нет"; tatoeba krc_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}

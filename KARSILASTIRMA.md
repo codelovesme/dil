@@ -4,7 +4,7 @@
 
 Üç hedef aynı kökü seçiyorsa **UYUŞUYOR**, farklı kök seçiyorsa **AYRIŞIYOR**. Ayrışan kavramlar tartışmaya açıktır. Hücrelerde biçim ve *(kök)* yazılıdır.
 
-Toplam 302 kavram, 46 tanesi ayrışıyor.
+Toplam 302 kavram, 47 tanesi ayrışıyor.
 
 | Kavram | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Durum |
 |---|---|---|---|---|
@@ -136,7 +136,7 @@ Toplam 302 kavram, 46 tanesi ayrışıyor.
 | et | et *(et-ad)* | et *(et-ad)* | et *(et-ad)* | UYUŞUYOR |
 | et-/kıl- | et *(et)* | et *(et)* | et *(et)* | UYUŞUYOR |
 | ev | ev *(eb)* | ev *(eb)* | ev *(eb)* | UYUŞUYOR |
-| evet | evet *(evet)* | evet *(evet)* | evet *(evet)* | UYUŞUYOR |
+| evet | äye *(äye)* | evet *(evet)* | evet *(evet)* | AYRIŞIYOR |
 | gece | tün *(tün)* | gece *(keçe)* | gece *(keçe)* | AYRIŞIYOR |
 | gel- | kel *(kel)* | kel *(kel)* | kel *(kel)* | UYUŞUYOR |
 | geniş | keñ *(keñ)* | keñ *(keñ)* | keñ *(keñ)* | UYUŞUYOR |

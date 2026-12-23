@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tiklem.yaml`](tiklem.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kadar
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [kadar](../temel/kadar.yaml)
-- **Etimoloji:** Başkurtça tiklem 'kadar'. teg- ile ilişkisi denetlenmedi.
+- **Etimoloji:** Başkurtça tiklem 'kadar'. teg- 'değmek, ulaşmak' kökünden; Tatar ağzındaki tiklĕ, tiki + -li diye çözülür (ESTJa III s. 183). Wiktionary de tiklem'i *teg- köküne bağlar. tegi ile aynı köktendir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

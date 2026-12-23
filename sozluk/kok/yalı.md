@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yalı.yaml`](yalı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gibi
-- **Köken:** belirsiz
+- **Köken:** alıntı:zh
 - **Kavramlar:** [gibi](../temel/gibi.yaml)
-- **Etimoloji:** Türkmence yalı 'gibi'. Kökeni denetlenmedi.
+- **Etimoloji:** Türkmence yalı (ya:lı) 'gibi'. yaŋ 'biçim, tarz' + -lı ekinden; eski biçimi yaŋlığ (ESTJa IV s. 121). yaŋ sözü Çince yang 'biçim, tarz'dan gelir (ESTJa IV s. 121; Räsänen s. 186). Türetme Türkçedir, ama kök alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

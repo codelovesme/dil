@@ -5,7 +5,7 @@
 - **Anlam:** niçin
 - **Köken:** belirsiz
 - **Kavramlar:** [nicin](../temel/nicin.yaml)
-- **Etimoloji:** Karaçay-Balkarca nek 'niçin'. ne ile başladığı açık, sondaki -k denetlenmedi.
+- **Etimoloji:** Karaçay-Balkarca nek 'niçin'. ne ile başladığı açıktır, sondaki -k için kaynak bulunamadı. Wiktionary'de köken bilgisi bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

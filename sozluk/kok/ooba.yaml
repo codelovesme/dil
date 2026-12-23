@@ -4,8 +4,8 @@ anlam: evet
 koken: belirsiz
 kavramlar:
 - evet
-etimoloji: Kırgızca ooba 'evet'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Kırgızca ooba ''evet''. Yalnızca Wiktionary köken verir (*ebe ''iyi'', EDAL''a dayanarak; Kazakça aua, Karakalpakça awa, Türkçe evet ile birlikte). İkinci bir kaynak bulunamadı; EDAL''ın Altay karşılaştırmaları tartışmalıdır.'
+kaynak: wiktionary-madde
 
 taniklar:
   - {dil: kir, bicim: ooba, yazi: ооба, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "yes"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

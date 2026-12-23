@@ -5,7 +5,7 @@
 - **Anlam:** hayır
 - **Köken:** belirsiz
 - **Kavramlar:** [hayir](../temel/hayir.yaml)
-- **Etimoloji:** Karaçay-Balkarca ogay / ugay 'hayır'. Kökeni denetlenmedi.
+- **Etimoloji:** Karaçay-Balkarca ogay / ugay 'hayır'. Wiktionary'de köken bilgisi bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

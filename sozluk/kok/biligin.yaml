@@ -4,8 +4,8 @@ anlam: şimdi
 koken: belirsiz
 kavramlar:
 - simdi
-etimoloji: Sahaca biligin 'şimdi'. Sonundaki -gin'in kün 'gün' olması olası; denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Sahaca biligin ''şimdi''. Pekarski (sütun 466) bili ''o, şu'' + kün ''gün'' ya da bu + ilki diye çözer, ama ikisini de soru işaretiyle verir. İkinci bir kaynak bulunamadı.'
+kaynak: northeuralex; sibirya-eski-sozlukler
 
 taniklar:
   - {dil: sah, bicim: biligin, yazi: билигин, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''now'': билигин; apertium-sah.sah.lexc: anlamı "now, presently"; tatoeba sah_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}

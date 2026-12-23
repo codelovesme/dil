@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`murnay.yaml`](murnay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** önce
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [once](../temel/once.yaml)
-- **Etimoloji:** Tuvaca murnay 'önce', murnu 'ön' ile ilişkilidir; burun köküne bağlanması olası ama denetlenmedi.
+- **Etimoloji:** Tuvaca murnay 'önce', murnu 'ön'. *burun 'ön; önce' kökünden (Tatarintsev IV, madde мурна-; o da ESTJa II'ye dayanır). burun maddesiyle aynı köktür; Tuvacada baştaki b- m- olmuştur.
 - **En eski tanık:** günümüz
 
 ## Kapsam

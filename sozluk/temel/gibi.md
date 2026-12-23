@@ -27,9 +27,9 @@
 | [okşaş](../kok/okşaş.md) | türkçe | -0.32 (*osxas*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~99 milyon (%51, *oxşaş*) |  |
 | [sıyaktı](../kok/sıyaktı.md) | alıntı:ar | seçilemez | | | |  |
 | [tärizdi](../kok/tärizdi.md) | alıntı:ar | seçilemez | | | |  |
-| [yalı](../kok/yalı.md) | belirsiz | seçilemez | | | |  |
+| [yalı](../kok/yalı.md) | alıntı:zh | seçilemez | | | |  |
 | [kurduk](../kok/kurduk.md) | belirsiz | seçilemez | | | |  |
-| [pek-gibi](../kok/pek-gibi.md) | belirsiz | seçilemez | | | |  |
+| [pek-gibi](../kok/pek-gibi.md) | türkçe | -0.34 (*pek*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pek*) |  |
 
 **Büyük topluluklarda *kibi* biçiminin anlaşılırlığı:** Çuvaşça %0, Kazakça %0, Kırgızca %0, Sahaca %0, Tuvaca %0, Türkmence %40, Uygurca %45, Başkurtça %65, Kumukça %70, Tatarca %75, Azerbaycan Türkçesi %88, Karaçay-Malkarca %90, Özbekçe %91, Türkiye Türkçesi %94, Gagavuzca %94, Kırım Tatarcası %100.
 
@@ -40,9 +40,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kibi | teg | kibi |  |
-| &nbsp;&nbsp;**Oğur kolu** | kibi ↑ | teg ↑ | kibi ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kibi ↑ | teg ↑ | kibi ↑ | pek |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kibi ↑ | teg ↑ | kibi ↑ | pek |
+| &nbsp;&nbsp;**Oğur kolu** | *pek* (pek-gibi) | *pek* (pek-gibi) | *pek* (pek-gibi) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pek | pek | pek | pek |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pek | pek | pek | pek |
 | &nbsp;&nbsp;**Ortak Türkçe** | kibi | teg | kibi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kibi ↑ | teg ↑ | kibi ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kibi ↑ | teg ↑ | kibi ↑ |  |
@@ -133,7 +133,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | kibi | teg | okşaş | sıyaktı (alıntı:ar) | tärizdi (alıntı:ar) | yalı (belirsiz) | kurduk (belirsiz) | pek-gibi (belirsiz) |
+| Kol | Dil | Ağız | kibi | teg | okşaş | sıyaktı (alıntı:ar) | tärizdi (alıntı:ar) | yalı (alıntı:zh) | kurduk (belirsiz) | pek-gibi |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  |  |  |  |  |  | pek |
 | Oğuz kolu | Türkiye Türkçesi |  | gibi |  |  |  |  |  |  |  |

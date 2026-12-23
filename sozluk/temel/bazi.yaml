@@ -29,26 +29,26 @@ kokler:
     bak: kayhıber
     tat: kayber
 - kok: kezik
-  koken: belirsiz
-  kaynak: ''
+  koken: türkçe
+  kaynak: tatarintsev-tuvaca; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/kezik.yaml).
   bicimler:
     alt: kezik
 - kok: çamdık
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/çamdık.yaml).
   bicimler:
     tyv: çamdık
 - kok: sorox
   koken: belirsiz
-  kaynak: ''
+  kaynak: sibirya-eski-sozlukler
   not: Tanıklar sözlük maddesinde (sozluk/kok/sorox.yaml).
   bicimler:
     sah: sorox
 - kok: xăş
-  koken: belirsiz
-  kaynak: ''
+  koken: türkçe
+  kaynak: cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/xăş.yaml).
   bicimler:
     chv: xăş

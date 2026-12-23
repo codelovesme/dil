@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: malta
 anlam: önce
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - once
-etimoloji: Çuvaşça malta / maltan 'önce', mal 'ön' + bulunma ve çıkma eki. Kökeni denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Çuvaşça malta / maltan ''önce'', mal ''ön'' + bulunma ya da çıkma eki. mal, um ''ön'' + al ''ön'' birleşmesinden açıklanır (Yegorov s. 128; Fedotov I, madde МАЛ). al ''ön'' Türkçedir (Kazakça alda, Özbekçe olga ile karşılaştırılır).'
+kaynak: northeuralex; cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: maltan, yazi: малтан, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''before'': малтан; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}

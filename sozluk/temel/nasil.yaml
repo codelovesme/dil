@@ -67,7 +67,8 @@ kokler:
     tur: nasıl
 - kok: nähili
   koken: belirsiz
-  kaynak: savelyev-turkic
+  not: 'Wiktionary nä ''ne'' + hil ''tür'' diye çözer; ikinci bir kaynak bulunamadı.'
+  kaynak: savelyev-turkic; wiktionary-madde
   bicimler:
     tuk: nähili
 - kok: netäg

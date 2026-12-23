@@ -5,7 +5,7 @@
 - **Anlam:** evet
 - **Köken:** belirsiz
 - **Kavramlar:** [evet](../temel/evet.yaml)
-- **Etimoloji:** Kırgızca ooba 'evet'. Kökeni denetlenmedi.
+- **Etimoloji:** Kırgızca ooba 'evet'. Yalnızca Wiktionary köken verir (*ebe 'iyi', EDAL'a dayanarak; Kazakça aua, Karakalpakça awa, Türkçe evet ile birlikte). İkinci bir kaynak bulunamadı; EDAL'ın Altay karşılaştırmaları tartışmalıdır.
 - **En eski tanık:** günümüz
 
 ## Kapsam

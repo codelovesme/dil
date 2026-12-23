@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`söp.yaml`](söp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** evet
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [evet](../temel/evet.yaml)
-- **Etimoloji:** Sahaca söp 'doğru, evet'. Kökeni denetlenmedi.
+- **Etimoloji:** Sahaca söp 'uygun, doğru; evet'. Moğolca ǰöb 'doğru' sözünden (Räsänen s. 128). Pekarski (sütun 2304) hem Moğolca ǰöb hem Türk dillerindeki yöp, cöp, çöp biçimleriyle karşılaştırır; Räsänen bunları da Moğolcadan sayar. Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

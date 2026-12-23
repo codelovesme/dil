@@ -4,8 +4,8 @@ anlam: evet
 koken: belirsiz
 kavramlar:
 - evet
-etimoloji: Kumukça dür 'evet'; bildirme eki -dür ile aynı kelime görünür, denetlenmedi.
-kaynak: ''
+etimoloji: 'Kumukça dür ''evet''; bildirme eki -dür ile aynı kelime görünür, ama bunu söyleyen bir kaynak bulunamadı. Wiktionary''de köken bilgisi bulunamadı.'
+kaynak: wiktionary-madde
 
 taniklar:
   - {dil: kum, bicim: dür, yazi: дюр, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "да"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

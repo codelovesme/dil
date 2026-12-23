@@ -5,7 +5,7 @@
 - **Anlam:** bazı
 - **Köken:** belirsiz
 - **Kavramlar:** [bazi](../temel/bazi.yaml)
-- **Etimoloji:** Tuvaca çamdık 'bazı'. Kökeni denetlenmedi.
+- **Etimoloji:** Tuvaca çamdık 'bazı'. Wiktionary'de köken bilgisi bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

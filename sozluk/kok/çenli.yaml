@@ -4,8 +4,8 @@ anlam: kadar
 koken: belirsiz
 kavramlar:
 - kadar
-etimoloji: Türkmence çenli 'kadar'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Türkmence çenli ''kadar''. çen + -li görünür. Räsänen (s. 104) Çağatayca çen ''ölçü'' sözünü Moğolca üzerinden Çinceye bağlar, ama Türkmence biçimi anmaz; bağlantı bizim tahminimizdir.'
+kaynak: rasanen
 
 taniklar:
   - {dil: tuk, bicim: çenli, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "until"; tatoeba tuk_sentences: 22 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}

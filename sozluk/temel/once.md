@@ -28,9 +28,9 @@
 | [avval](../kok/avval.md) | alıntı:ar | seçilemez | | | |  |
 | [ozal](../kok/ozal.md) | türkçe | -0.37 (*ozal*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%34, *ozo*) |  |
 | [oldin](../kok/oldin.md) | türkçe | -0.41 (*oldin*) | Çuvaşça %0 | Özbekçe (1 hat) | ~49 milyon (%25, *oldin*) |  |
-| [murnay](../kok/murnay.md) | belirsiz | seçilemez | | | |  |
-| [urut](../kok/urut.md) | belirsiz | seçilemez | | | |  |
-| [malta](../kok/malta.md) | belirsiz | seçilemez | | | |  |
+| [murnay](../kok/murnay.md) | türkçe | -0.39 (*murnay*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *murnay*) |  |
+| [urut](../kok/urut.md) | alıntı:mn | seçilemez | | | |  |
+| [malta](../kok/malta.md) | türkçe | -0.32 (*maltan*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *maltan*) |  |
 
 - ⚠ Çuvaşça'daki *ilk* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ **Canlandırma:** *burun* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
@@ -44,9 +44,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | burun | burun | önce |  |
-| &nbsp;&nbsp;**Oğur kolu** | *ĕlĕk* (ilk) | burun ↑ | *ĕlĕk* (ilk) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ĕlĕk | *ĕlĕk* (ilk) | ĕlĕk | maltan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ĕlĕk | ĕlĕk | ĕlĕk | maltan |
+| &nbsp;&nbsp;**Oğur kolu** | *maltan* (malta) | *maltan* (malta) | *maltan* (malta) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | maltan | maltan | maltan | maltan |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | maltan | maltan | maltan | maltan |
 | &nbsp;&nbsp;**Ortak Türkçe** | burun | burun | önce |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | burun ↑ | burun ↑ | önce ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | burun ↑ | burun ↑ | önce ↑ |  |
@@ -109,35 +109,35 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | burun | burun | burun | burun |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | burun | burun | burun | burun |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | burun ↑ | burun ↑ | burun ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | burun ↑ | burun ↑ | önce ↑ | urut |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | burun ↑ | burun ↑ | önce ↑ | urut |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | burun ↑ | burun ↑ | önce ↑ | murnay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | burun ↑ | burun ↑ | önce ↑ | murnay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | burun ↑ | burun ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | burun ↑ | burun ↑ | önce ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *murnay* (murnay) | *murnay* (murnay) | *murnay* (murnay) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | murnay ↑ | murnay ↑ | murnay ↑ | urut |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | murnay ↑ | murnay ↑ | murnay ↑ | urut |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | murnay | murnay | murnay |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | murnay | murnay | murnay |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | murnay | murnay | murnay |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | murnay | murnay | murnay | murnay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | murnay | murnay | murnay | murnay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | murnay ↑ | murnay ↑ | murnay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | murnay ↑ | murnay ↑ | murnay ↑ |  |
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | öñ | burun | ilk | avval (alıntı:ar) | ozal | oldin | murnay (belirsiz) | urut (belirsiz) | malta (belirsiz) |
+| Kol | Dil | Ağız | öñ | burun | ilk | avval (alıntı:ar) | ozal | oldin | murnay | urut (alıntı:mn) | malta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  | ĕlĕk (tercih 0.5) |  |  |  |  |  | maltan |
 | Oğuz kolu | Türkiye Türkçesi |  | önce |  |  |  |  |  |  |  |  |

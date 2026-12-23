@@ -60,8 +60,8 @@ kokler:
       cjs: ol
       atv: ol                            # ayrıca ul
   - kok: kini
-    koken: belirsiz
-    kaynak: Sahaca kişi zamiri кини (genel Türkoloji bilgisi; doğrulanmadı)
-    not: Sahacada kişiler için kullanılan 3. tekil şahıs zamiri. Kökeni araştırılmalı.
+    koken: türkçe
+    kaynak: rasanen; wiktionary-madde
+    not: Sahacada kişiler için kullanılan 3. tekil şahıs zamiri. kentü 'kendi' sözünden (Räsänen s. 252; Wiktionary); bkz. sozluk/kok/kini.yaml.
     bicimler:
       sah: kini

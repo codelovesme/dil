@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: kaşni
 anlam: her
-koken: belirsiz
+koken: alıntı:ru
 kavramlar:
 - her
-etimoloji: Çuvaşça kaşni 'her'. Rusça каждый'dan alıntı olabilir; denetlenmedi.
-kaynak: ''
+etimoloji: 'Çuvaşça kaşni ''her''. Rusça каждый (ağızlarda кажный, кажинный) sözünden (Fedotov I, madde КАШНИ). Ses ve anlam açıktır, ama elimizdeki tek kaynak budur. Alıntı olduğu için seçilmez.'
+kaynak: cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: kaşni, yazi: кашни, kaynak: apertium; tatoeba, atif: 'apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 12 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}

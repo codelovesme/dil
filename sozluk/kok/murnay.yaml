@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: murnay
 anlam: önce
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - once
-etimoloji: Tuvaca murnay 'önce', murnu 'ön' ile ilişkilidir; burun köküne bağlanması olası ama denetlenmedi.
-kaynak: ''
+etimoloji: 'Tuvaca murnay ''önce'', murnu ''ön''. *burun ''ön; önce'' kökünden (Tatarintsev IV, madde мурна-; o da ESTJa II''ye dayanır). burun maddesiyle aynı köktür; Tuvacada baştaki b- m- olmuştur.'
+kaynak: tatarintsev-tuvaca
 
 taniklar:
   - {dil: tyv, bicim: murnay, yazi: мурнай, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "сначала"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

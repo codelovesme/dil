@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: tiklem
 anlam: kadar
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - kadar
-etimoloji: Başkurtça tiklem 'kadar'. teg- ile ilişkisi denetlenmedi.
-kaynak: ''
+etimoloji: 'Başkurtça tiklem ''kadar''. teg- ''değmek, ulaşmak'' kökünden; Tatar ağzındaki tiklĕ, tiki + -li diye çözülür (ESTJa III s. 183). Wiktionary de tiklem''i *teg- köküne bağlar. tegi ile aynı köktendir.'
+kaynak: estja; wiktionary-madde
 
 taniklar:
   - {dil: bak, bicim: tiklem, yazi: тиклем, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}

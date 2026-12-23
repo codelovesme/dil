@@ -4,8 +4,8 @@ anlam: istemek
 koken: belirsiz
 kavramlar:
 - iste
-etimoloji: Kazakça qala-, Kırgızca kaala-, Karakalpakça qa'le- 'istemek'. Kökeni denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Kazakça qala-, Kırgızca kaala-, Karakalpakça qále- ''istemek''. Kaynaklar anlaşamaz: Räsänen (s. 224) Moğolca qala- sözünden, Wiktionary Farsça xâh ''istek'' + -la- ekinden getirir. İkisi de alıntı sayar, ama kaynak dil çözülmediği için belirsiz bırakıldı.'
+kaynak: northeuralex; rasanen; wiktionary-madde
 
 taniklar:
   - {dil: kaz, bicim: kala, yazi: қала, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''want'': қалау; apertium-kaz.kaz.lexc: anlamı "desire"; tatoeba kaz_sentences: 17 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}

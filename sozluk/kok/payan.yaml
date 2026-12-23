@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: payan
 anlam: Çuvaşçada "bugün"
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - bugun
-etimoloji: Çuvaşça payan 'bugün'. pu 'bu' + kun 'gün' olup olmadığı denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Çuvaşça payan ''bugün''. Kaynaklar yapıda anlaşamaz: Räsänen (s. 85) bugün ile birleştirir (bu + kün). Yegorov (s. 145) buna karşı çıkar ve Tatarca bayağınak ''az önce'' (baya + ğınak) sözünden alındığını savunur; Fedotov I onun görüşünü aktarır. İki açıklamada da kök Türkçedir, ama Çuvaşçaya Tatarcadan geçmiş olabilir.'
+kaynak: northeuralex; rasanen; cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: payan, yazi: паян, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''today'': паян; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 25 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}

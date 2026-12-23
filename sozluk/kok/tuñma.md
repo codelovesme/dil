@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuñma.yaml`](tuñma.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** küçük kardeş
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [kardes](../temel/kardes.yaml)
-- **Etimoloji:** Tuvaca duñma 'küçük kardeş (erkek ya da kız)'. Kökeni denetlenmedi.
+- **Etimoloji:** Tuvaca duñma 'küçük kardeş'. *tuğ- 'doğmak' fiilinden tuğ-ma 'doğmuş olan'; Güney Sibirya'da -ğ- m önünde -ñ- olur (Tatarintsev II, madde дуңма, Pokrovskaya ve Rassadin'e dayanarak). Räsänen (s. 500) Lebed tuñma, Kumandı tumya biçimlerini aynı maddede verir. tuğan ile aynı fiilden gelir.
 - **En eski tanık:** günümüz
 
 ## Kapsam
