@@ -1,0 +1,74 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Uncertain, multiple theories exist.
+
+Comparisons in the 'Altaic' family include Ramstedt's proposal of a connection with {{noncog|ko|보리}} based on the Chuvash reflex,<ref>Ramstedt, G. J., Studies in Korean Etymology. 1949. page 206</ref> which Eren (1999) dismisses as ''[an etymology] without a trustworthy foundation''.<ref>{{R:tr:Eren|page=62|buğday}}</ref> {{noncog|xgn-pro|*buudaï}} is borrowed from Turkic<ref>{{R:Nugteren 2011|page=292-293}}</ref>.<ref>{{R:trk:Rasanen|page=86|entry=buγday}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[wheat]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* Oghur:
+** {{desc|hu|búza|bor=1}}<ref>{{R:trk:WOT|entry=búza|page=186-188}}</ref>
+** {{desc|cv-old|*buɣzai̯|unc=1}} <ref name="Agyagasi">{{R:cv:Agyagasi:2019|page=240}}</ref>
+*** {{desc|cv-mid|*pŭrai̯}} <ref name="Agyagasi" />
+**** {{desc|ba|борай|bor=1}}
+**** {{desc|xal|байр|bor=1}}
+**** {{desc|tt|борай|bor=1}}
+**** {{desc|cv-mid|*pŭri}} <ref name="Agyagasi" />
+***** {{desc|cv|пӑри}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|tr=buġday, boġday|بغدای}}
+*** {{desctree|az|buğda}}
+*** {{desc|gag|booday}}
+*** {{desc|ota|بوغدای|tr=buğday}}
+**** {{desc|tr|buğday}}
+** East Oghuz:
+*** {{desc|tk|bugdaý}}
+*** {{desc|slr|boğdı}}
+* Karluk:
+** {{desc|xqa||tr=buɣday}}
+*** {{desc|uz|bugʻdoy}}
+*** {{desc|ug|بۇغداي}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|бойҙай}}
+*** {{desc|tt|бодай}}
+** West Kipchak:
+*** {{desc|crh|boğday}}
+*** {{desc|krc|богъдай}}
+*** {{desc|kum|будай}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|бидай}}
+**** {{desc|nog|бийдай}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|буудай}}
+**** {{desc|alt|буудай}}
+* Siberian:
+** {{desc|oui|tr=bugday}}
+** South Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|пуғдай}}
+**** {{desc|cjs|пуғдай}}
+*** {{desc|atv|бугдай}}
+* {{desc|xgn-pro|*buudaï|bor=1}}
+** {{desc|mn|буудай}}
+{{bottom}}
+
+====See also====
+{{table:foods/trk-pro}}
+
+===References===
+{{reflist}}
+
+{{top|trk-pro|Grains}}

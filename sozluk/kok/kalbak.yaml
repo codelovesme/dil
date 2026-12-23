@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kalbak
+anlam: kaşık
+koken: belirsiz
+kavramlar:
+- kasik
+etimoloji: 'Altayca kalbak ''kaşık''. Wiktionary''nin iki maddesi ayrılıyor: Kuzey Altayca калбак
+  Moğolca *kalbuga''dan alıntı sayılır, Tatarca калак maddesinde ise aynı söz Türkçe *kalgak altında
+  anılır.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: kalbak, yazi: калбак, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spoon": калбак', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: kalbak, yazi: қалбақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spoon": қалбақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ärzän
+anlam: darı
+koken: alıntı:fa
+kavramlar:
+- dari
+etimoloji: Farsça arzan 'darı' sözünden; biçim ve anlam aynıdır. Abuşka sözlüğü de Çağatayca tarığ'ı
+  'erzen' ile açıklar. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: ärzän, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": ärzän', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

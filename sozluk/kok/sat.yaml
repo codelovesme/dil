@@ -1,0 +1,57 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sat
+anlam: satmak
+koken: türkçe
+ana_turkce: '*sat-'
+kavramlar:
+- sat
+etimoloji: Eski Türkçe sat- 'satmak' (Clauson s. 798); Clauson ve Nişanyan sa- 'saymak' fiilinin
+  ettirgeni sayar. Sahaca atıılaa- atıı 'ticaret' (< *satıg) adından yeniden türemiştir (Wiktionary,
+  атыылаа maddesi).
+kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+  northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: sat, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 798; Wilkens 2021, madde sat-; Elegant Lexicon, "sell": sat', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: sat, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 798; Dankoff & Kelly 1985, dizin, madde sat- 413; Elegant Lexicon, "sell": sat', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: sat, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde sat-', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: sat, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde satmak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: alt, bicim: sat, yazi: сат, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sell": сат; apertium-alt.alt.lexc: anlamı "sell"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: atv, bicim: sat, yazi: сат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": сат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: sat, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''sell'': satmaq; Elegant Lexicon, "sell": sat; apertium-aze.aze.lexc: anlamı "sell"; tatoeba aze_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: bak, bicim: hat, yazi: һат, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''sell'': һатыу; Elegant Lexicon, "sell": һат; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: chv, bicim: sut, yazi: сут, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''sell'': сут; Elegant Lexicon, "sell": сут; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: cjs, bicim: sat, yazi: сат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": сат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: sat, yazi: сат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": сат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: sat, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sell": sat; apertium-crh.crh.lexc: anlamı "sell/"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: dlg, bicim: atılaa, yazi: atȳlā, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": atȳlā', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: sat, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": sat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: sat, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": sat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: sat, yazi: сат, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sell": сат; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: sat, yazi: сат, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''sell'': сату; Elegant Lexicon, "sell": сат; apertium-kaz.kaz.lexc: anlamı "sell"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kdr, bicim: sat, yazi: сат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": сат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: sat, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": sat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: sat, yazi: саът, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": саът', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: sat, yazi: сат, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "sell": сат; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: sat, yazi: сат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": сат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: sat, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": sat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: sat, yazi: sa̮t, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": sa̮t', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: sat, yazi: сат, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sell": сат; apertium-krc.krc.lexc: anlamı "продавать"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kum, bicim: sat, yazi: сат, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sell": сат; apertium-kum.kum.lexc: anlamı "продавать"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: sat, yazi: сат, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sell": сат; apertium-nog.nog.lexc: anlamı "sell"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: qxq, bicim: sat, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": sat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: atıılaa, yazi: атыылаа, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''sell'': атыылаа; Elegant Lexicon, "sell": атыылаа; apertium-sah.sah.lexc: anlamı "sell"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: sat, yazi: саът, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": саът', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: sat, yazi: сат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": сат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: sat, yazi: сат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": сат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: sat, yazi: сат, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''sell'': сату; Elegant Lexicon, "sell": сат; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tuk, bicim: sat, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "sell": sat; apertium-tuk.tuk.lexc: anlamı "sell, betray"; tatoeba tuk_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: sat, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''sell'': satmak; Elegant Lexicon, "sell": sat; TDK Güncel Türkçe Sözlük, madde satmak; Nişanyan Sözlük, madde sat; apertium-tur.tur.lexc: anlamı "sell"; tatoeba tur_sentences: 12 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: tyv, bicim: sat, yazi: сат, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "sell": сат; apertium-tyv.tyv.lexc: anlamı "продавать"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: sat, yazi: ساتماق, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "sell": ساتماق; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: sat, yazi: сат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": сат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: sot, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''sell'': sotmoq; Elegant Lexicon, "sell": sot; apertium-uzb.uzb.lexc: anlamı "to sell"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: ybe, bicim: sat, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sell": sat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

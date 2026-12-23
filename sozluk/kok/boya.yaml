@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: boya
+anlam: boya; renk
+koken: türkçe
+ana_turkce: '*bodog'
+kavramlar:
+- renk
+etimoloji: Ana Türkçe *bodu- 'boyamak' fiilinden 'boya' (Wiktionary, Türkçe boya ve Kazakça бояу
+  maddeleri). Bazı dillerde genel 'renk' anlamını da taşır.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: boya, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": boya; apertium-aze.aze.lexc: anlamı "colour"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: duha, bicim: budäk, yazi: budǝk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": budǝk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: boyau, yazi: бояу, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": бояу', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: boduğ, yazi: бодуғ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": бодуғ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: boyau, yazi: бояу, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": бояу', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

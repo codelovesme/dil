@@ -4,7 +4,7 @@
 
 Üç hedef aynı kökü seçiyorsa **UYUŞUYOR**, farklı kök seçiyorsa **AYRIŞIYOR**. Ayrışan kavramlar tartışmaya açıktır. Hücrelerde biçim ve *(kök)* yazılıdır.
 
-Toplam 320 kavram, 50 tanesi ayrışıyor.
+Toplam 340 kavram, 52 tanesi ayrışıyor.
 
 | Kavram | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Durum |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | altı | altı *(altı)* | altı *(altı)* | altı *(altı)* | UYUŞUYOR |
 | altın | altun *(altun)* | altun *(altun)* | altın *(altun)* | UYUŞUYOR |
 | ana | ana *(ana)* | ana *(ana)* | ana *(ana)* | UYUŞUYOR |
+| ara- | izle *(izle)* | iste *(iste)* | ara *(ara)* | AYRIŞIYOR |
 | at | at *(at-hayvan)* | at *(at-hayvan)* | at *(at-hayvan)* | UYUŞUYOR |
 | at- | taşla *(taşla)* | părax *(bırak)* | at *(at-fiil)* | AYRIŞIYOR |
 | ata | ata *(ata)* | ata *(ata)* | ata *(ata)* | UYUŞUYOR |
@@ -69,6 +70,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | bak- | kara *(kara)* | bak *(bak)* | bak *(bak)* | AYRIŞIYOR |
 | bal | bal *(bal)* | bal *(bal)* | bal *(bal)* | UYUŞUYOR |
 | balık | balık *(balık)* | balık *(balık)* | balık *(balık)* | UYUŞUYOR |
+| balta | balta *(baltu)* | baltu *(baltu)* | balta *(baltu)* | UYUŞUYOR |
 | baş | baş *(baş)* | baş *(baş)* | baş *(baş)* | UYUŞUYOR |
 | başka | başka *(başka)* | başka *(başka)* | başka *(başka)* | UYUŞUYOR |
 | bazı | kaybir *(kaybir)* | keybir *(kaybir)* | käbir *(kaybir)* | UYUŞUYOR |
@@ -83,10 +85,12 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | biz | biz *(biz)* | biz *(biz)* | biz *(biz)* | UYUŞUYOR |
 | boğaz | tamak *(tamak)* | boğuz *(boğaz)* | boğaz *(boğaz)* | AYRIŞIYOR |
 | ol- | bol *(bol)* | bol *(bol)* | bol *(bol)* | UYUŞUYOR |
+| boş | boş *(boş)* | boş *(boş)* | boş *(boş)* | UYUŞUYOR |
 | boynuz | müyüz *(müñüz)* | müyüz *(müñüz)* | müyüz *(müñüz)* | UYUŞUYOR |
 | boyun | boyun *(boyun)* | boyın *(boyun)* | boyun *(boyun)* | UYUŞUYOR |
 | boz | boz *(boz)* | sur *(sur-renk)* | boz *(boz)* | AYRIŞIYOR |
 | bu | bu *(bu)* | bu *(bu)* | bu *(bu)* | UYUŞUYOR |
+| buğday | buğday *(bugday)* | bugday *(bugday)* | buğday *(bugday)* | UYUŞUYOR |
 | bugün | bögün *(bugün)* | bökün *(bugün)* | bugün *(bugün)* | UYUŞUYOR |
 | bul- | tap *(tap)* | tap *(tap)* | tap *(tap)* | UYUŞUYOR |
 | bulut | bulut *(bulıt)* | bulıt *(bulıt)* | bulut *(bulıt)* | UYUŞUYOR |
@@ -110,6 +114,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | da / de (dahi) | da *(takı)* | takı *(takı)* | da *(takı)* | UYUŞUYOR |
 | dal | butak *(butık)* | butık *(butık)* | butak *(butık)* | UYUŞUYOR |
 | dar | tar *(tar)* | tar *(tar)* | tar *(tar)* | UYUŞUYOR |
+| darı | tarı *(tarı)* | üyür *(üyür)* | tarı *(tarı)* | AYRIŞIYOR |
 | de-/ayt- | ayt *(ayt)* | te *(te)* | de *(te)* | AYRIŞIYOR |
 | değil | emes *(ermez)* | ermez *(ermez)* | degil *(degül)* | AYRIŞIYOR |
 | değnek | tayak *(tayak)* | tayak *(tayak)* | sopa *(sopa)* | AYRIŞIYOR |
@@ -122,6 +127,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | dil | til *(tıl)* | tıl *(tıl)* | til *(tıl)* | UYUŞUYOR |
 | diş | tiş *(tiş)* | tiş *(tiş)* | tiş *(tiş)* | UYUŞUYOR |
 | diz | tiz *(tiz)* | tiz *(tiz)* | tiz *(tiz)* | UYUŞUYOR |
+| doğ- | tug *(tog)* | tug *(tog)* | tuğ *(tog)* | UYUŞUYOR |
 | doku- | tokı *(toku)* | tokı *(toku)* | toku *(toku)* | UYUŞUYOR |
 | dokuz | toğuz *(tokuz)* | tokuz *(tokuz)* | dokuz *(tokuz)* | UYUŞUYOR |
 | dolu | tolu *(tolu)* | tolu *(tolu)* | tolu *(tolu)* | UYUŞUYOR |
@@ -157,9 +163,11 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | mavi (gök) | kök *(kök)* | kök *(kök)* | kök *(kök)* | UYUŞUYOR |
 | gök | kök *(kök)* | kök *(kök)* | kök *(kök)* | UYUŞUYOR |
 | göl | köl *(köl)* | köl *(köl)* | köl *(köl)* | UYUŞUYOR |
+| gömlek | köylek *(köñlek)* | köñlek *(köñlek)* | gömlek *(köñlek)* | UYUŞUYOR |
 | gör- | kör *(kör)* | kör *(kör)* | kör *(kör)* | UYUŞUYOR |
 | göz | köz *(köz)* | köz *(köz)* | köz *(köz)* | UYUŞUYOR |
 | gül- | kül *(kül)* | kül *(kül)* | kül *(kül)* | UYUŞUYOR |
+| gümüş | kümüş *(kömüş)* | kümüş *(kömüş)* | kümüş *(kömüş)* | UYUŞUYOR |
 | gün | kün *(kün)* | kün *(kün)* | kün *(kün)* | UYUŞUYOR |
 | güneş | kün *(kün)* | koyaş *(koyaş)* | kün *(kün)* | AYRIŞIYOR |
 | hangi | kaysı *(kayu)* | kayım *(kayu)* | hangi *(kañı)* | AYRIŞIYOR |
@@ -168,12 +176,14 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | hiç | nim *(neñ)* | neñ *(neñ)* | nañ *(neñ)* | UYUŞUYOR |
 | iç- | iç *(iç)* | iç *(iç)* | iç *(iç)* | UYUŞUYOR |
 | için | üçün *(üçün)* | üçün *(üçün)* | üçün *(üçün)* | UYUŞUYOR |
+| iğne | ignä *(yigne)* | yignä *(yigne)* | igne *(yigne)* | UYUŞUYOR |
 | iki | iki *(iki)* | iki *(iki)* | iki *(iki)* | UYUŞUYOR |
 | ile | bile *(birle)* | birle *(birle)* | bile *(birle)* | UYUŞUYOR |
 | ince | yuka *(yuka)* | yuka *(yuka)* | yuka *(yuka)* | UYUŞUYOR |
 | inek | inek *(ingek)* | ingek *(ingek)* | inek *(ingek)* | UYUŞUYOR |
 | ip | bağ *(bağ)* | pağ *(bağ)* | ip *(yip)* | AYRIŞIYOR |
 | ırmak | suw *(sub)* | su *(sub)* | ırmak *(ırmak)* | AYRIŞIYOR |
+| iş | iş *(iş)* | iş *(iş)* | iş *(iş)* | UYUŞUYOR |
 | ısır- | tişle *(tişle)* | tişle *(tişle)* | tişle *(tişle)* | UYUŞUYOR |
 | işit-/duy- | eşit *(eşit)* | eşit *(eşit)* | eşit *(eşit)* | UYUŞUYOR |
 | iste- | istä *(iste)* | tile *(tile)* | iste *(iste)* | AYRIŞIYOR |
@@ -196,6 +206,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | karın | iç *(iç-ad)* | karın *(karın)* | karın *(karın)* | AYRIŞIYOR |
 | karınca | kumurska *(kumursga)* | kumursğa *(kumursga)* | kumurska *(kumursga)* | UYUŞUYOR |
 | kaşı- | kaşı *(kaşı)* | kaşı *(kaşı)* | kaşı *(kaşı)* | UYUŞUYOR |
+| kaşık | kaşuk *(kaşuk)* | kaşuk *(kaşuk)* | kaşık *(kaşuk)* | UYUŞUYOR |
 | katı | katığ *(katığ)* | katığ *(katığ)* | katı *(katığ)* | UYUŞUYOR |
 | kaz- | kaz *(kaz)* | kaz *(kaz)* | kaz *(kaz)* | UYUŞUYOR |
 | kemik | sümük *(süñük)* | süñük *(süñük)* | sümük *(süñük)* | UYUŞUYOR |
@@ -244,6 +255,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | on | on *(on)* | on *(on)* | on *(on)* | UYUŞUYOR |
 | önce | burun *(burun)* | burun *(burun)* | önce *(öñ)* | AYRIŞIYOR |
 | onlar | olar *(olar)* | olar *(olar)* | olar *(olar)* | UYUŞUYOR |
+| öp- | öp *(öp)* | öp *(öp)* | öp *(öp)* | UYUŞUYOR |
 | orada | anta *(anda)* | anta *(anda)* | anda *(anda)* | UYUŞUYOR |
 | orman | orman *(orman)* | orman *(orman)* | orman *(orman)* | UYUŞUYOR |
 | ört- | yap *(yap)* | yap *(yap)* | yap *(yap)* | UYUŞUYOR |
@@ -251,11 +263,13 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | otur- | olur *(olur)* | olur *(olur)* | otur *(olur)* | UYUŞUYOR |
 | otuz | otuz *(otuz)* | otuz *(otuz)* | otuz *(otuz)* | UYUŞUYOR |
 | oyna- | oyna *(oyna)* | oyna *(oyna)* | oyna *(oyna)* | UYUŞUYOR |
+| renk | öñ *(öñ-renk)* | öñ *(öñ-renk)* | öñ *(öñ-renk)* | UYUŞUYOR |
 | sabah | erten *(erte)* | erte *(erte)* | erten *(erte)* | UYUŞUYOR |
 | saç | saç *(saç)* | saç *(saç)* | saç *(saç)* | UYUŞUYOR |
 | sağ (yön) | oñ *(oñ)* | oñ *(oñ)* | oñ *(oñ)* | UYUŞUYOR |
 | sakla- | yaşır *(yaşır)* | yaşur *(yaşır)* | yaşır *(yaşır)* | UYUŞUYOR |
 | sarı | sarığ *(sarığ)* | sarığ *(sarığ)* | sarı *(sarığ)* | UYUŞUYOR |
+| sat- | sat *(sat)* | sat *(sat)* | sat *(sat)* | UYUŞUYOR |
 | say- | sana *(sana)* | sana *(sana)* | say *(say)* | AYRIŞIYOR |
 | sekiz | sekiz *(sekiz)* | sekiz *(sekiz)* | sekiz *(sekiz)* | UYUŞUYOR |
 | sen | sen *(sen)* | sän *(sen)* | sen *(sen)* | UYUŞUYOR |
@@ -268,6 +282,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | sırt | arka *(arka)* | arka *(arka)* | arka *(arka)* | UYUŞUYOR |
 | şiş- | şış *(şiş)* | sış *(şiş)* | şiş *(şiş)* | UYUŞUYOR |
 | siz | siz *(siz)* | siz *(siz)* | siz *(siz)* | UYUŞUYOR |
+| soğan | sogan *(sogan)* | sogun *(sogan)* | soğan *(sogan)* | UYUŞUYOR |
 | soğuk | soğuk *(soğık)* | soğık *(soğık)* | soğuk *(soğık)* | UYUŞUYOR |
 | sol | sol *(sol)* | sol *(sol)* | sol *(sol)* | UYUŞUYOR |
 | sonra | soñ *(soñ)* | soñ *(soñ)* | soñra *(soñ)* | UYUŞUYOR |
@@ -275,6 +290,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | söyle-, konuş- | sözle *(sözle)* | kele *(kele)* | söyle *(sözle)* | AYRIŞIYOR |
 | şu, o (işaret) | ol *(ol)* | ol *(ol)* | o *(ol)* | UYUŞUYOR |
 | su | suw *(sub)* | sub *(sub)* | su *(sub)* | UYUŞUYOR |
+| süpür- | sipir *(süpür)* | sipir *(süpür)* | süpür *(süpür)* | UYUŞUYOR |
 | süt | süt *(süt)* | süt *(süt)* | süt *(süt)* | UYUŞUYOR |
 | taş | taş *(taş)* | taş *(taş)* | taş *(taş)* | UYUŞUYOR |
 | tatlı | tatlı *(tatlı)* | tatığlığ *(tatlı)* | tatlı *(tatlı)* | UYUŞUYOR |
@@ -292,6 +308,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | unut- | unıt *(unut)* | unıt *(unut)* | unut *(unut)* | UYUŞUYOR |
 | uyu- | udu *(udı)* | udı *(udı)* | uyu *(udı)* | UYUŞUYOR |
 | uzak | ırak *(ırak)* | ırak *(ırak)* | uzak *(uzak)* | AYRIŞIYOR |
+| üzüm | üzüm *(üzüm)* | üzüm *(üzüm)* | üzüm *(üzüm)* | UYUŞUYOR |
 | uzun | uzun *(uzun)* | uzun *(uzun)* | uzun *(uzun)* | UYUŞUYOR |
 | var | bar *(bar-var)* | bar *(bar-var)* | bar *(bar-var)* | UYUŞUYOR |
 | ver- | ber *(ber)* | ber *(ber)* | ber *(ber)* | UYUŞUYOR |
@@ -306,6 +323,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | yaprak | yapırak *(yaprak)* | yapırğak *(yaprak)* | yaprak *(yaprak)* | UYUŞUYOR |
 | yarın | erten *(erte)* | yarın *(yarın)* | yarın *(yarın)* | AYRIŞIYOR |
 | yaşa- | yaşa *(yaşa)* | yaşa *(yaşa)* | yaşa *(yaşa)* | UYUŞUYOR |
+| yastık | yastık *(yastuk)* | yastuk *(yastuk)* | yastık *(yastuk)* | UYUŞUYOR |
 | yat- | yat *(yat)* | yat *(yat)* | yat *(yat)* | UYUŞUYOR |
 | yaz- | yaz *(yaz)* | yaz *(yaz)* | yaz *(yaz)* | UYUŞUYOR |
 | ye- | ye *(ye)* | ye *(ye)* | ye *(ye)* | UYUŞUYOR |
@@ -321,6 +339,7 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | yirmi | yigirmi *(yegirmi)* | yegirmi *(yegirmi)* | yigirmi *(yegirmi)* | UYUŞUYOR |
 | yok | yok *(yok)* | yok *(yok)* | yok *(yok)* | UYUŞUYOR |
 | yol | yol *(yol)* | yol *(yol)* | yol *(yol)* | UYUŞUYOR |
+| yorgan | yorğan *(yogurgan)* | yogurkan *(yogurgan)* | yorgan *(yogurgan)* | UYUŞUYOR |
 | yumurta | yumurtğa *(yumurtga)* | yumurtğa *(yumurtga)* | yumurta *(yumurtga)* | UYUŞUYOR |
 | yumuşak | yumşak *(yımşak)* | yumşak *(yımşak)* | yumşak *(yımşak)* | UYUŞUYOR |
 | yürek | yürek *(yürek)* | yürek *(yürek)* | yürek *(yürek)* | UYUŞUYOR |
@@ -328,3 +347,4 @@ Toplam 320 kavram, 50 tanesi ayrışıyor.
 | yut- | yut *(yut)* | yut *(yut)* | yut *(yut)* | UYUŞUYOR |
 | yüz- | yüz *(yüz)* | yüz *(yüz)* | yüz *(yüz)* | UYUŞUYOR |
 | yüz (sayı) | yüz *(yüz-sayı)* | yüz *(yüz-sayı)* | yüz *(yüz-sayı)* | UYUŞUYOR |
+| zengin | bay *(bay)* | bay *(bay)* | bay *(bay)* | UYUŞUYOR |

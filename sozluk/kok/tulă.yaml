@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tulă
+anlam: buğday
+koken: belirsiz
+kavramlar:
+- bugday
+etimoloji: Çuvaşça tulă 'buğday'. Fedotov (тулӑ maddesi) Türk dillerinde karşılığı olmadığını yazar;
+  Yegorov Gürcüce doli ile, Räsänen talkan 'kavrulmuş un' ile karşılaştırır.
+kaynak: elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: tulă, yazi: тулӑ, kaynak: elegant-lexicon; cuvasca-etimoloji, atif: 'Elegant Lexicon, "wheat": тулӑ; Fedotov, madde тул II / тулӑ', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,87 @@
+kavram: yastık
+ingilizce: pillow
+anlam: Yatarken başın altına konan yumuşak eşya.
+dogrulandi: false
+kokler:
+- kok: yastuk
+  koken: türkçe
+  ana_turkce: '*yaŕtuk'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yastuk.yaml).
+  tarihi:
+    otk: yastuk
+    xqa: yastuk
+    qwm: yastuk
+    chg: yastuk
+  bicimler:
+    alt: yastık
+    atv: yastık
+    aze: yastık
+    bak: yastık
+    chv:
+      bicim: şıtar
+      miras: true
+    cjs: çastık
+    clw: çastuk
+    crh: yastık
+    fuyu: castıx
+    gag: yastık
+    kaa: dastık
+    kaz: jastık
+    kdr: yastıx
+    kim: sıstık
+    kir: jazdık
+    kjh: çastıx
+    klj: yastuk
+    kmz: yastux
+    krc: castık
+    kum: yastık
+    nog: yastık
+    sah: sıttık
+    soyot: sıstık
+    sty: yastık
+    sty-baraba: yastık
+    tuk: yassık
+    tur: yastık
+    uig: yastuk
+    uum: yastıx
+    uzb: yostik
+    ybe: yastancık
+    tyv: sırtık
+- kok: mendär
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mendär.yaml).
+  bicimler:
+    bak: mendär
+    chv: minter
+    tat: mendär
+- kok: balış
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/balış.yaml).
+  bicimler:
+    aze:
+      bicim: balış
+      tercih: 0.5
+    ili: balıs
+    kir:
+      bicim: balış
+      tercih: 0.5
+    uzb:
+      bicim: boliş
+      tercih: 0.5
+- kok: poduşka
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/poduşka.yaml).
+  bicimler:
+    kjh:
+      bicim: poduşka
+      tercih: 0.5
+    uum:
+      bicim: poduşka
+      tercih: 0.5
+yok: []
+tarihi_yok: []

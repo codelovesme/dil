@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çemçe
+anlam: kaşık
+koken: alıntı:fa
+kavramlar:
+- kasik
+etimoloji: Farsça čamče 'kaşık, kepçe' sözünden (Wiktionary, Türkmence çemçe maddesi). Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tuk, bicim: çemçe, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spoon": çemçe', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

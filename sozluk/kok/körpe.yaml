@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: körpe
+anlam: yorgan; (kuzu derisinden) örtü
+koken: türkçe
+ana_turkce: '*körpe'
+kavramlar:
+- yorgan
+etimoloji: Eski Türkçe körpe 'geç doğan; körpe'; buradan 'kuzu derisi' anlamı çıkmıştır (Clauson
+  s. 737). 'Yorgan' anlamı deri örtüden gelmiş olmalı; bu son adım bizim yorumumuzdur.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: kaa, bicim: körpe, yazi: көрпе, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "blanket": көрпе; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: körpe, yazi: көрпе, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''blanket'': көрпе; Elegant Lexicon, "blanket": көрпе; apertium-kaz.kaz.lexc: anlamı "blanket"; tatoeba kaz_sentences: 4 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: tuk, bicim: körpeçe, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "blanket": körpeçe', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

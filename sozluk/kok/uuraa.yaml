@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uuraa
+anlam: öpmek
+koken: belirsiz
+kavramlar:
+- op
+etimoloji: Sahaca uuraa- ~ uburaa- 'öpmek'. Wiktionary (уураа maddesi) Türkçe *sugur- ile karşılaştırır,
+  ama kesin bir kök vermez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: uguraa, yazi: ugurā, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kiss": ugurā', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: uuraa, yazi: уураа, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''kiss'': уураа; apertium-sah.sah.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

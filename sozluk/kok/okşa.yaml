@@ -1,0 +1,23 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: okşa
+anlam: öpmek; okşamak
+koken: türkçe
+ana_turkce: '*ogša-'
+kavramlar:
+- op
+etimoloji: Eski Türkçe oxşa- 'okşamak, sevmek' (Clauson s. 97; Wiktionary, Türkçe okşamak maddesi).
+  Sibirya dillerinde 'öpmek' olmuştur.
+kaynak: clauson; dankoff-kelly; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: oxşa, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 97; Dankoff & Kelly 1985, dizin, madde oxša- 144', anlam: okşamak, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: alt, bicim: okşo, yazi: окшо, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kiss": окшо', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: okço, yazi: окчо, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kiss": окчо', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: okşan, yazi: okšan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kiss": okšan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: okşa, yazi: оъӄша, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kiss": оъӄша', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: oxsan, yazi: охсан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kiss": охсан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: okşa, yazi: оъҡша, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "kiss": оъҡша', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: oşka, yazi: ошка, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "kiss": ошка; apertium-tyv.tyv.lexc: anlamı "целовать"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

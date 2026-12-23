@@ -1,0 +1,110 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Adjective===
+{{head|trk-pro|adj}}
+
+# [[rich]]
+
+====Derived terms====
+* {{l|trk-pro|*bāykuš}}
+
+====Derived terms====
+* {{l|trk-pro|*bāyu-|t=to become rich}}
+** {{desc|trk-ogr}}
+*** {{desc|cv|пуй}}
+** {{desc|trk-cmn-pro}}
+{{top2}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|بایمق|tr=bayımaq}}
+*** {{desc|az|bayınmaq|q=dialectal}}
+*** {{desc|ota|بایرمق|باییمق}}
+**** {{desc|tr|q=dialectal|bayımak|bayırmak}}
+** {{desc|tk|baýamak}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|байыу}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam|tr=bayu-}}
+*** {{desc|crh|bayımaq}}
+** {{desc|kum|байымакъ}}
+** {{desc|trk-kno}}
+*** {{desc|kk|баю}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|баюу}}
+*** {{desc|alt|байыыр}}
+* Karluk:
+** {{desc|xqa|بَیُوماقْ|tr=bayūmʾq|ts=bayumaq|𐽼𐽰𐽶𐽳𐽹𐽰𐽲𐾄|tr2=pʾywmʾq̈|ts2=bayumaq}}
+*** {{desc|chg|بایماق|tr=bayimaq}}
+**** {{desc|ug|بېيىماق}}
+**** {{desc|uz|boyimoq}}
+* {{desc|trk-sib}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|бай}}
+** {{desc|trk-ssb}}
+*** Yenisei:
+**** {{desc|kjh|пайирға}}
+{{bottom}}
+
+====Descendants====
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|بای|tr=bay}}
+*** {{desc|az|bay|q=archaic}}
+*** {{desc|ota|بای|tr=bay}}
+**** {{desc|tr|bay}}
+** {{desc|slr|biyaguş|der=1}}
+** {{desc|tk|baý}}
+* {{desc|trk-kip}}
+** North Kipchak
+*** {{desc|ba|бай}}
+*** {{desc|tt|бай}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam||tr=bāy}}
+*** {{desc|qwm|bay}} {{q|Codex Cumanicus}}
+**** {{desc|crh|bay}}
+**** {{desc|kum|бай}}
+** {{desc|trk-kno}}
+*** {{desc|kk|бай}}
+*** {{desc|nog|бай}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|бай}}
+*** {{desc|alt|бай}}
+* Karluk:
+** {{desc|xqa|بای|ts=bāy|𐽼𐽰𐽶|ts2=bāy|tr1=bʾy|tr2=pʾy}}
+*** {{desc|zkh||tr=bay}}
+**** {{desc|chg|بای|tr=bay}}
+***** {{desc|ug|باي}}
+****** → Ili {{desc|slr|bay}}
+***** {{desc|uz|boy}}
+****** {{desc|tg|бой|bor=1}}
+* {{desc|trk-sib}}
+** {{desc|otk|𐰉𐰖}}
+*** {{desc|tr|lbor=1|bay|t=mister, sir}}
+** {{desc|oui|ts=bay}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|баай}}
+** {{desc|trk-ssb}}
+*** Sayan:
+**** {{desc|tyv|бай}}
+*** {{desc|atv|пай}}
+{{bottom}} 
+* {{desc|xgn-pro|bor=1|*bayan}}
+** {{desc|xng|ᠪᠠᠶ᠋ᠠᠨ}}
+*** {{desc|cmg|ᠪᠠᠶ᠋ᠠᠨ}}
+**** {{desc|mn|баян}}
+**** {{desc|bua|баян}}
+** {{desc|trk-ogr|bor=1}}
+*** {{desc|cv|пуян}}
+** {{desc|tuw-pro|bor=1}}
+*** {{desc|mnc|ᠪᠠᠶᠠᠨ}}
+*** {{desc|evn|баян}}
+*** {{desc|tuw-bal|巴彥}}
+*** {{desc|gld|баян}}
+** {{desc|sla-pro|*banъ|bor=1}} {{see desc}}
+* {{desc|ru|bor=1|бай}}
+
+===Further reading===
+* {{R:trk:Clauson|b:ay|page=384}}
+* {{R:TMN|vol=II|page=259}}

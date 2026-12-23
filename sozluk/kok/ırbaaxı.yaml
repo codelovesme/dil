@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ırbaaxı
+anlam: gömlek
+koken: alıntı:ru
+kavramlar:
+- gomlek
+etimoloji: Rusça рубаха / рубашка 'gömlek' sözünden (Wiktionary, Sahaca ырбаахы maddesi). Alıntı
+  olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: ırbaakı, yazi: yrbāky, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shirt": yrbāky', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: ırmaakı, yazi: ырмааӄы, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shirt": ырмааӄы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: ırbaaxı, yazi: ырбаахы, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''shirt'': ырбаахы; Elegant Lexicon, "shirt": ырбаахы; apertium-sah.sah.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: uum, bicim: urbaxa, yazi: урбаха, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shirt": урбаха', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

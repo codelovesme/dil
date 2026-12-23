@@ -1,0 +1,79 @@
+kavram: öp-
+ingilizce: kiss
+anlam: Sevgiyle dudaklarını değdirmek.
+dogrulandi: false
+kokler:
+- kok: öp
+  koken: türkçe
+  ana_turkce: '*öp-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    northeuralex; wiktionary-ana-turkce; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öp.yaml).
+  tarihi:
+    otk: öp
+    xqa: öp
+    qwm: öp
+    chg: öp
+  bicimler:
+    aze: öp
+    crh: öp
+    gag: öp
+    kaa: öp
+    kaz: öp
+    kerkuk: öp
+    kir: öp
+    klj: ep
+    kum: öp
+    nog: öp
+    qxq: ep
+    sty: üp
+    tat: üb
+    tuk: öp
+    tur: öp
+    uig: öp
+    uum: öp
+    uzb: öp
+    kdr: öp
+    bak: üp
+- kok: okşa
+  koken: türkçe
+  ana_turkce: '*ogša-'
+  kaynak: clauson; dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/okşa.yaml).
+  bicimler:
+    alt: okşo
+    atv: okço
+    clw: okşan
+    kim: okşa
+    kjh: oxsan
+    soyot: okşa
+    tyv: oşka
+- kok: sev
+  koken: türkçe
+  ana_turkce: '*säb-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; dankoff-kelly;
+    senglah-heyet; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sev.yaml).
+  tarihi:
+    chg: söy
+  bicimler:
+    kaa:
+      bicim: süy
+      tercih: 0.5
+    kaz: süy
+    uig: söy
+- kok: uuraa
+  koken: belirsiz
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uuraa.yaml).
+  bicimler:
+    dlg: uguraa
+    sah: uuraa
+- kok: çuptu
+  koken: belirsiz
+  kaynak: elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çuptu.yaml).
+  bicimler:
+    chv: çuptu
+yok: []
+tarihi_yok: []

@@ -1,0 +1,103 @@
+kavram: kaşık
+ingilizce: spoon
+anlam: Sulu yemek yemeye yarayan saplı araç.
+dogrulandi: false
+kokler:
+- kok: kaşuk
+  koken: türkçe
+  ana_turkce: '*kaĺuk'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; northeuralex;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaşuk.yaml).
+  tarihi:
+    otk: kaşuk
+    xqa: kaşuk
+    qwm: kaşuk
+  bicimler:
+    atv: koojık
+    aze: kaşık
+    chv: kaşăk
+    cjs: kajık
+    clw: kajuk
+    crh: kaşık
+    gag: kaşık
+    kaa: kasık
+    kaz: kasık
+    kdr: kaşıx
+    kim: kahık
+    kir: kaşık
+    klj: kaşuk
+    krc: kaşık
+    kum: kaşık
+    nog: kasık
+    qxq: kaşşık
+    sty: kaşık
+    sty-baraba: kaşık
+    tat: kaşık
+    tur: kaşık
+    uig: koşuk
+    uum: xaşux
+    uzb: koşik
+- kok: kalak
+  koken: türkçe
+  ana_turkce: '*kalgak'
+  kaynak: northeuralex; elegant-lexicon; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kalak.yaml).
+  bicimler:
+    bak: kalak
+    alt:
+      bicim: kalak
+      tercih: 0.25
+- kok: kalbak
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kalbak.yaml).
+  bicimler:
+    alt: kalbak
+    atv: kalbak
+- kok: omaaş
+  koken: türkçe
+  ana_turkce: '*omač'
+  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/omaaş.yaml).
+  bicimler:
+    soyot: humaaş
+    tyv: omaaş
+- kok: luoska
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/luoska.yaml).
+  bicimler:
+    dlg: luosku
+    sah: luoska
+- kok: çömüç
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çömüç.yaml).
+  bicimler:
+    kir:
+      bicim: çömüç
+      tercih: 0.5
+- kok: çemçe
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çemçe.yaml).
+  bicimler:
+    tuk: çemçe
+- kok: şabala
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şabala.yaml).
+  bicimler:
+    cjs: şabla
+    sty: şabala
+    sty-baraba: şäbälä
+- kok: şoplak
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şoplak.yaml).
+  bicimler:
+    soyot: şoplak
+    tyv: şopulak
+yok: []
+tarihi_yok: []

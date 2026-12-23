@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: poduşka
+anlam: yastık
+koken: alıntı:ru
+kavramlar:
+- yastik
+etimoloji: Rusça подушка 'yastık' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kjh, bicim: poduşka, yazi: подушка, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pillow": подушка', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: poduşka, yazi: подушка, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pillow": подушка', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

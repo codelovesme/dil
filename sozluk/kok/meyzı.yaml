@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: meyzı
+anlam: buğday
+koken: alıntı:zh
+kavramlar:
+- bugday
+etimoloji: Çince màizi 麦子 'buğday' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: fuyu, bicim: meyzı, yazi: meyzĭ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wheat": meyzĭ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

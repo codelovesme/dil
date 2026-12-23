@@ -1,0 +1,55 @@
+kavram: sat-
+ingilizce: sell
+anlam: Bir malı para karşılığında vermek.
+dogrulandi: false
+kokler:
+- kok: sat
+  koken: türkçe
+  ana_turkce: '*sat-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sat.yaml).
+  tarihi:
+    otk: sat
+    xqa: sat
+    qwm: sat
+    chg: sat
+  bicimler:
+    alt: sat
+    atv: sat
+    aze: sat
+    bak: hat
+    chv: sut
+    cjs: sat
+    clw: sat
+    crh: sat
+    dlg: atılaa
+    fuyu: sat
+    gag: sat
+    kaa: sat
+    kaz: sat
+    kdr: sat
+    kerkuk: sat
+    kim: sat
+    kir: sat
+    kjh: sat
+    klj: sat
+    kmz: sat
+    krc: sat
+    kum: sat
+    nog: sat
+    qxq: sat
+    sah: atıılaa
+    soyot: sat
+    sty: sat
+    sty-baraba: sat
+    tat: sat
+    tuk: sat
+    tur: sat
+    tyv: sat
+    uig: sat
+    uum: sat
+    uzb: sot
+    ybe: sat
+yok: []
+tarihi_yok: []

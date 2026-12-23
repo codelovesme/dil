@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: içtex
+anlam: boş, ıssız
+koken: türkçe
+kavramlar:
+- bos
+etimoloji: 'Sahaca iççi ''iye, sahip'' + suox ''yok'': ''iyesiz'' (Wiktionary, иччитэх maddesi).'
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: iççitäk, yazi: iččitäk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": iččitäk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: iççitex, yazi: иччитэх, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''empty'': иччитэх; Elegant Lexicon, "empty": иччитэх; apertium-sah.sah.lexc: anlamı "abandoned"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

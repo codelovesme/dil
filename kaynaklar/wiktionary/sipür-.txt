@@ -1,0 +1,71 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{cog|xgn-pro|*sixür-|t=to sweep}}, {{m|xgn-pro|*sixür|t=broom, besom}} are early loanwords from Turkic.<ref>{{R:trk:Clauson:1962|page=240}}</ref> Compared also {{cog|evn|чипмӣ|t=to sweep; to scrape}} by EDAL. (See also {{m|trk-pro|*topïk}})
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[sweep]]
+
+===Noun===
+{{head|trk-pro|noun|head=*sipür}}
+
+# [[broom]]
+
+====Related terms====
+* {{l|trk-pro|*sipürge|*sipür-ge|t=broom}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|шӑпӑр|t=broom}}
+** {{desc|bor=1|hu|seper|t=to sweep, to broom|söpör}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|sipürmək}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|süpürmək}}
+*** {{desc|ota|سوپورمك|tr=süpürmek}}
+**** {{desc|tr|süpürmek}}
+**** {{desc|gag|süpürmää}}
+** {{desc|slr|sürgüsi|süfse|süpse|sipse|t=to sweep|t2=broom|t3=broom|t4=broom}}
+** {{desc|tk|süpürmek}}, {{l|tk|sübse|t=broom}}
+* Karluk:
+** {{desc|xqa||tr=süpür-}}
+*** {{desc|uz|supurmoq}}
+*** {{desc|ug||tr=süpürmek}} ({{l|ug|سۈپۈرگە|t=broom}})
+* Kipchak:
+** West Kipchak:
+*** {{desc|crh|sipirmek|sıpırmaq}}
+*** {{desc|kum||tr=sibir-}}
+*** {{desc|krc||tr=sibir-}}
+*** {{desc|kdr||tr=sibir-}}
+** North Kipchak:
+*** {{desc|ba|һепереү|һепертке|t2=broom}}
+*** {{desc|tt|себерергә}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|sıpırw}}
+**** {{desc|kk|сыпыру}}
+**** {{desc|nog|сыпыру}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|шыпыруу}}
+**** {{desc|alt|сибирер}}
+* Siberian:
+** North Siberian:
+*** {{desc|sah|сиппий|t=to sweep}}, {{desc|sah|сиппиир|t=broom|nolang=1}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv||tr=sivir-}}
+*** Yenisei:
+**** {{desc|kjh||tr=sıbır-}}
+*** {{desc|atv|сыбырарга}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+{{top|trk-pro|Hygiene}}

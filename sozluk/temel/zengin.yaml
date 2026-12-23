@@ -1,0 +1,101 @@
+kavram: zengin
+ingilizce: rich
+anlam: Malı, parası çok olan.
+dogrulandi: false
+kokler:
+- kok: bay
+  koken: türkçe
+  ana_turkce: '*bāy'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bay.yaml).
+  tarihi:
+    otk: bay
+    xqa: bay
+    qwm: bay
+    chg: bay
+  bicimler:
+    alt: bay
+    atv: pay
+    aze:
+      bicim: bay
+      tercih: 0.25
+    bak: bay
+    chv: puyan
+    cjs: pay
+    clw: pay
+    crh:
+      bicim: bay
+      tercih: 0.5
+    dlg: baay
+    duha: bay
+    fuyu: bay
+    kaa: bay
+    kaz: bay
+    kim: bay
+    kir: bay
+    kjh: pay
+    krc: bay
+    kum: bay
+    nog: bay
+    sah: baay
+    slr: bay
+    soyot: bay
+    sty: pay
+    sty-baraba: bay
+    tat: bay
+    tuk: bay
+    tur:
+      bicim: bay
+      tercih: 0.25
+    uig: bay
+    uum: bay
+    uzb: boy
+    ybe: pay
+    tyv: bay
+- kok: zengin
+  koken: alıntı:fa
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zengin.yaml).
+  bicimler:
+    aze: zängin
+    crh: zengin
+    gag: zengin
+    tur: zengin
+- kok: varlı
+  koken: türkçe
+  kaynak: elegant-lexicon; tdk-portal
+  not: Tanıklar sözlük maddesinde (sozluk/kok/varlı.yaml).
+  bicimler:
+    aze:
+      bicim: varlı
+      tercih: 0.5
+    crh:
+      bicim: barlıklı
+      tercih: 0.5
+    tur:
+      bicim: varlıklı
+      tercih: 0.5
+- kok: davlatlı
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/davlatlı.yaml).
+  bicimler:
+    aze:
+      bicim: dövlätli
+      tercih: 0.5
+    crh:
+      bicim: devletli
+      tercih: 0.5
+    uzb:
+      bicim: badavlat
+      tercih: 0.5
+- kok: dara
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dara.yaml).
+  bicimler:
+    klj: dara
+    qxq: dara
+yok: []
+tarihi_yok: []

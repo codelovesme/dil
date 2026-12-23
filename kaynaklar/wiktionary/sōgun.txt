@@ -1,0 +1,80 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Nishanyan suggets that its ultimate origin is uncertain and that Middle {{noncog|fa|سوخ|tr=sôx}} probably comes from the same source, (whence also {{noncog|xcl|սոխ}}).
+
+Brockelmann instead suggets a derivation {{suf|trk-pro|*soy-|t1=to peel|*-gun}}. {{rfv-etym|trk-pro|Add the source in which Brockelmann supposes this.}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[onion]]
+
+====Declension====
+{{trk-pro-decl-noun|u}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv}}
+*** {{desc|cv-ana|сухан}}
+**** {{desc|cv-vir|сохан}}
+** {{desc|mhr|шоган|bor=1}}
+** {{desc|udm|сугон|bor=1}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|soğan}}
+*** {{desctree|ota|صوغان|tr=soğan}}
+**** {{desc|gag|suan}}
+** {{desc|slr|soğan}}
+** {{desc|tk|sogan}}
+* Karluk:
+** {{desc|xqa|سُوغُنْ|tr=sōğun|سُوغَنْ|tr2=sōğan}}<ref>{{R:xqa:DLT|page=409}}</ref>
+*** {{desc|chg|}}
+**** {{desc|ug|tr=soɣan}}
+**** {{desc|uz|soʻgʻon}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|tt|суган}}
+*** {{desc|ba|һуған}}
+** West Kipchak:
+*** {{desc|crh|soğan}}
+*** {{desc|krc|сохан}}
+*** {{desc|kum|согъан}}
+*** {{desc|lt|svogūnas|bor=1}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|соған}} {{q|dialectal}}
+**** {{desc|nog|соган}}
+** East Kipchak:
+*** {{desc|ky|согон}}
+* Siberian:
+** {{desc|otk}}
+*** {{desc|oui|𐽻𐽳𐽲𐽰𐽺|ts=soġan}}
+** South Siberian:
+*** {{desc|atv|согон}}
+*** {{desc|ybe|soχan}}
+* {{desc|xgn-pro||bor=1}}
+** {{desc|xng|ᠰᠣᠭᠣᠩᠭᠢᠨ ᠠ}}
+** {{desctree|mn|сонгино}}
+*** {{desc|alt|согоно|unc=1|bor=1}}
+*** {{desc|tyv|согуна|unc=1|bor=1}}
+*** {{desc|atv|сокына}}
+{{bottom}}
+
+====See also====
+{{table:foods/trk-pro}}
+
+===References===
+{{reflist}}
+* {{R:xqa:DLT|vol=I|page=409}}
+* {{R:trk:Tekin:1995|page=178}}
+* {{R:trk:Clauson|page=812|entry=so:ğun}}
+* {{R:trk:ESTJa|vol=VII|page=296}}
+* {{R:trk:SIGTJa|page=141}}
+* {{R:trk:Rasanen|page=425}}
+* {{R:tr:Nishanyan|soğan}}
+
+{{c|trk-pro|Asparagales order plants|Vegetables}}

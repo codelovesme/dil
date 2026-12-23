@@ -4,13 +4,13 @@
 
 - **Anlam:** "aramak, istemek" (Sahaca)
 - **Köken:** türkçe
-- **Kavramlar:** [sor](../temel/sor.yaml)
-- **Etimoloji:** Sahaca ve Dolganca kördöö-; kör- 'görmek' ile ilişkisi bu çalışmada araştırılmadı.
+- **Kavramlar:** [sor](../temel/sor.yaml), [ara](../temel/ara.yaml)
+- **Etimoloji:** Sahaca ve Dolganca kördöö-; kör- 'görmek' ile ilişkisi bu çalışmada araştırılmadı. Sahacada 'aramak' için günlük kelimedir (Wiktionary, көрдөө maddesi: көр 'bakmak' fiilinden).
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓1 ◐1**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓2**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -30,8 +30,8 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Sibirya kolu | Sahaca (Yakutça) |  | **kördöö** | көрдөө- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
-| Sibirya kolu | Dolganca |  | **kördöö** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Sahaca (Yakutça) |  | **kördöö** | көрдөө- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ✓ doğrulandı |  |
+| Sibirya kolu | Dolganca |  | **kördöö** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ✓ doğrulandı |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine sora (sora) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine sura (sora) |
 | | Güney Altayca | | — | | | | | kök yok: yerine sura (sora) |
@@ -62,4 +62,6 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 2 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık

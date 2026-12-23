@@ -1,0 +1,84 @@
+kavram: buğday
+ingilizce: wheat
+anlam: Unundan ekmek yapılan tahıl.
+dogrulandi: false
+kokler:
+- kok: bugday
+  koken: türkçe
+  ana_turkce: '*bugday'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bugday.yaml).
+  tarihi:
+    otk: bugday
+    xqa: bugday
+    qwm: bugday
+    chg: buğday
+  bicimler:
+    alt: buuday
+    atv: puuday
+    aze: buğda
+    bak: boyzay
+    cjs: puğday
+    clw: puday
+    crh: boğday
+    gag: booday
+    ili: bu̇ğday
+    jct: boğday
+    kaa: biyday
+    kaz: biday
+    kdr: buday
+    kerkuk: buğda
+    kir: buuday
+    kjh: puğday
+    klj: buğda
+    kmz: buğdey
+    krc: buday
+    kum: buday
+    nog: biyday
+    qxq: buğdä
+    slr: buğday
+    sty: potay
+    sty-baraba: buday
+    tat: bodan
+    tuk: bugday
+    tur: buğday
+    uig: buğday
+    uum: boğday
+    uzb: buğdoy
+- kok: tarı
+  koken: türkçe
+  ana_turkce: '*tarïg'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tarı.yaml).
+  bicimler:
+    tyv: taraa
+    ybe: tarığ
+- kok: tulă
+  koken: belirsiz
+  kaynak: elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tulă.yaml).
+  bicimler:
+    chv: tulă
+- kok: seliehiney
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/seliehiney.yaml).
+  bicimler:
+    sah: seliehiney
+- kok: şeniise
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şeniise.yaml).
+  bicimler:
+    soyot: şeniise
+    kim: şiise
+- kok: meyzı
+  koken: alıntı:zh
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/meyzı.yaml).
+  bicimler:
+    fuyu: meyzı
+yok: []
+tarihi_yok: []

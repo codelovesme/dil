@@ -1,0 +1,72 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+According to Nişanyan, a derivation from {{cog|trk-pro|*yīg}}.<ref>{{R:tr:Nişanyan|iğne}}</ref> However, he does not elaborate on the morphology. Räsänen compares {{noncog|fi|äimä}}, however, this is discredited by Eren.<ref>{{R:trk:Räsänen|page=169|ignä}}</ref>
+
+Khabtagaeva (2019)<ref>{{R:yen:Khabtagaeva:2019|page=125-126}}</ref> and Vajda-Werner (2022)<ref>{{R:qfa-yen:Vajda-Werner:2022|page=347|entry=*iˀn|volume=1}}</ref> suppose a relation with {{cog|ket|иʼнь|tr=iˀnʲ|t=needle}}, which is usually explained as an inheritance from {{cog|qfa-yen-pro|*jenja|*jen-ja|t=needle}}, nominalized form of {{m|qfa-yen-pro|*jen|t=spine-like sharp object}}. Khabtagaeva purports that both '''Yeniseian > Turkic''' and '''Turkic > Yeniseian''' loaning directions are plausible, though she favors the latter. Despite that, the words listed as borrowings are most likely native to Yeniseian<ref>{{R:qfa-yen:Fortescue-Vajda:2022|page=272|entry=}}</ref><ref>{{R:qfa-yen:Vajda:2024|page=401|entry=}}</ref><ref>{{R:yen:Werner:2002|page=390|entry=²iˀn/²iˀn' (n., Pl. ɛ́n'aŋ)|vol=1}}</ref>, which may suggest the former loaning direction instead. On that note, also compare {{m+|qfa-yen-pro|*jet|t=edged and thick sharp object; tooth}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|sewing}} [[needle]]
+
+====Reconstruction notes====
+The inital ''y-'' sound, appearing in some descendants, is a secondary development. <ref>{{R:tr:Eren|iğne}}</ref><ref>{{R:lugatim|iğne}}</ref><ref>{{R:trk:Clauson|page=110|igne:}}</ref>
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*iŋe|qq=per Khabtagaeva 2019}}
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* {{desc|trk-ogz|}}
+** {{desc|trk-oat|ایكنه|tr=igne}}
+*** {{desc|az|iynə}}
+*** {{desc|gag|iinä}}
+*** {{desc|ota|ایكنه}} {{see desc}}
+**** {{desc|tr|iğne}}
+** {{desc|slr|yigine}}
+** {{desc|tk|iňňe}}
+* Karluk:
+** {{desc|xqa|یِكْنا|tr=yiknʾ|ts=yigne}}
+*** {{desc|chg|ایكنه|tr=ignä}}
+**** {{desc|ug|يىڭنە}}
+**** {{desc|uz|igna|yigna|q2=colloquial}}
+* {{desc|trk-kip|}}
+** North Kipchak:
+*** {{desc|ba|энә}}
+*** {{desc|tt|энә}}
+** West Kipchak:
+*** {{desc|qwm-cum|ygina}}<ref>{{R:qwm:CC}}</ref>
+**** {{desc|qwm-mam|يِيْنَا|tr=yiynē}}<ref>{{cite-book|en|author=Гаркавец А. Н.|title=Kitāb‑i Macmū‛‑i Tarcumān‑i Türkī va ‛Acamī va Muġalī va Fārsī|location=Almaty|publisher=Ministry of Culture and Sport of the Republic of Kazakhstan 
+Kazakh Scientifc Research Institute of Culture|page=399|year=2019|isbn=978-9965-854-51-4|url=https://www.academia.edu/40831877/%D0%93%D0%B0%D1%80%D0%BA%D0%B0%D0%B2%D0%B5%D1%86_%D0%90_%D0%9D_%D0%9A%D0%B8%D1%82%D0%B0%D0%B1_%D0%B8_%D0%9C%D0%B0%D0%B4%D0%B6%D0%BC%D1%83_%D0%B8_%D0%A2%D0%B0%D1%80%D0%B4%D0%B6%D1%83%D0%BC%D0%B0%D0%BD_%D0%B8_%D0%A2%D1%83%D1%80%D0%BA%D0%B8_%D0%B2%D0%B0_%D0%90%D0%B4%D0%B6%D0%B0%D0%BC%D0%B8_%D0%B2%D0%B0_%D0%9C%D1%83%D0%B3%D0%B0%D0%BB%D0%B8_%D0%B2%D0%B0_%D0%A4%D0%B0%D1%80%D1%81%D0%B8_%D0%A1%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA%D0%B0_%D0%A5%D0%B0%D0%BB%D0%B8%D0%BB%D0%B0_%D0%B1%D0%B8%D0%BD_%D0%9C%D1%83%D1%85%D0%B0%D0%BC%D0%BC%D0%B0%D0%B4%D0%B0_%D0%B1%D0%B8%D0%BD_%D0%99%D1%83%D1%81%D1%83%D1%84%D0%B0_%D0%B0%D0%BB_%D0%9A%D1%83%D0%BD%D0%B0%D0%B2%D0%B8_%D0%9F%D1%80%D0%B8_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B8_%D0%9E_%D0%9E_%D0%A2%D1%83%D1%8F%D0%BA%D0%B1%D0%B0%D0%B5%D0%B2%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B_%D0%91%D0%B0%D1%83%D1%80_2019_600_%D1%81%D1%82%D1%80_%D0%B2_%D1%82_%D1%87_192_%D0%B8%D0%BB%D0%BB_ISBN_978_9965_854_51_4?source=swp_share}}</ref>
+**** {{desc|crh|iyne}}
+**** {{desc|ky|ийне}}
+**** {{desc|kum|ине}}
+** South Kipchak:
+*** {{desc|kk|ине}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|ийне}}
+*** {{desc|alt|ийне}}
+* Siberian:
+** {{desctree|oui|𐽶𐽶𐽷𐽺𐽰|ts=yignä}}
+** North Siberian:
+*** {{desc|dlg|иннэ}}
+*** {{desc|sah|иннэ}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|ине}}
+**** {{desc|kim|ийнэ|иннэ|tr=iyne|tr2=inne}}
+*** Yenisei Turkic:
+**** {{desc|atv|ине|tr=ine}}
+**** {{desc|cjs|инге|tr=inge}}
+**** {{desc|kjh|іңе}}
+**** {{desc|clw|иңғӓ|tr=iñɣä}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:tr:Tietze|page=576|vol=III|iğne}}

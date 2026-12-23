@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tarı
+anlam: darı; tahıl, ekin
+koken: türkçe
+ana_turkce: '*tarïg'
+kavramlar:
+- dari
+etimoloji: Ana Türkçe *tarï- 'ekin ekmek' fiilinden *tarïg 'ekin, tahıl' (Clauson s. 537-538; Nişanyan;
+  Wiktionary). Çoğu dilde 'darı', Tuvaca ve Sarı Uygurcada 'buğday' olmuştur.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut;
+  wiktionary-ana-turkce; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: tarıg, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 538; Wilkens 2021, madde tarıg', anlam: 'ekin, tahıl', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: tarığ, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 538; Dankoff & Kelly 1985, dizin, madde tarıγ 187; Elegant Lexicon, "millet": tariɣ', anlam: ekin; buğday; darı, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: tarı, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde tarı', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: tarığ, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde tarığ', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: alt, bicim: taraan, yazi: тараан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": тараан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: taran, yazi: таран, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": таран', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: darı, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": darı; apertium-aze.aze.lexc: anlamı "corn"; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: tarı, yazi: тары, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": тары; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: taraa, yazi: тараа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": тараа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: tarı, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": tarı; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: darı, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": darı', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: tarı, yazi: тары, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": тары; apertium-kaa.kaa.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: tarı, yazi: тары, kaynak: elegant-lexicon; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": тары; tatoeba kaz_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kdr, bicim: tarı, yazi: тары, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: taruu, yazi: таруу, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": таруу; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: taraan, yazi: тараан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": тараан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: tarı, yazi: тары, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": тары; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: tari, yazi: тари, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": тари; apertium-kum.kum.lexc: anlamı "просо"; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: tarı, yazi: тары, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": тары', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: slr, bicim: tarı, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: sty, bicim: tarı, yazi: тары, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": тары', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: tarı, yazi: тары, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": тары', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: tarı, yazi: тары, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": тары; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 13 kez; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: darı, yazi: dary, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": dary; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: darı, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "millet": darı; TDK Güncel Türkçe Sözlük, madde darı; Nişanyan Sözlük, madde darı; apertium-tur.tur.lexc: anlamı "corn"; tatoeba tur_sentences: 4 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: tarı, yazi: тары, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "millet": тары', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: tarik, yazi: tariq, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "millet": tariq; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: taraa, yazi: тараа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wheat": тараа', not: Kaynakta anlamı 'buğday'; 'darı' için çiñge-taraa denir., denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: tarığ, yazi: tarïɣ, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "wheat": tarïɣ; Wiktionary Reconstruction:Proto-Turkic/tarïg; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

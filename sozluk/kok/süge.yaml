@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: süge
+anlam: balta
+koken: alıntı:mn
+kavramlar:
+- balta
+etimoloji: Moğolca *süke (bugünkü сүх) 'balta' sözünden (Wiktionary, Sahaca сүгэ ve Moğolca сүх maddeleri).
+  Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: dlg, bicim: hügä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "axe": hügä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: suxun, yazi: suhun, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "axe": suhun', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: süge, yazi: сүге, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "axe": сүге', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: süge, yazi: сүгэ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "axe": сүгэ; apertium-sah.sah.lexc: anlamı "топор"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: sügä, yazi: сүгә, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "axe": сүгә', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

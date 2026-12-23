@@ -1,0 +1,78 @@
+kavram: soğan
+ingilizce: onion
+anlam: Acı kokulu, katman katman yumrusu yenen bitki.
+dogrulandi: false
+kokler:
+- kok: sogan
+  koken: türkçe
+  ana_turkce: '*sōgun'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sogan.yaml).
+  tarihi:
+    otk: sogun
+    xqa: sogun
+    qwm: sogan
+    chg: soğan
+  bicimler:
+    alt: sogono
+    atv: sogono
+    aze: soğan
+    bak: huğan
+    chv:
+      bicim: suxan
+      miras: true
+    chv-viryal: soxan
+    crh: soğan
+    duha: soona
+    gag: suvan
+    kaz: soğan
+    kdr: soğan
+    kerkuk: soğan
+    kim: soğuna
+    kir: sogon
+    klj: soğan
+    krc: soxan
+    kum: soğan
+    nog: sogan
+    qxq: soğan
+    slr: soğan
+    soyot: soğına
+    tat: sugan
+    tuk: sogan
+    tur: soğan
+    tyv: soguna
+    uig: soɣan
+    uum: soğan
+    ybe: soχan
+- kok: piyaz
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/piyaz.yaml).
+  bicimler:
+    kaa: piyaz
+    kaz: piyaz
+    kir: piyaz
+    klj: piyaz
+    sty: pıyas
+    sty-baraba: pıyas
+    uig: piyaz
+    uzb: piyoz
+- kok: luk
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/luk.yaml).
+  bicimler:
+    clw: luk
+    sah: luuk
+- kok: oksum
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oksum.yaml).
+  bicimler:
+    alt: uskum
+    cjs: oksum
+    clw: uksum
+    kjh: muksun
+yok: []
+tarihi_yok: []

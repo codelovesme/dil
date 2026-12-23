@@ -1,0 +1,86 @@
+kavram: darı
+ingilizce: millet
+anlam: Küçük taneli tahıl.
+dogrulandi: false
+kokler:
+- kok: tarı
+  koken: türkçe
+  ana_turkce: '*tarïg'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tarı.yaml).
+  tarihi:
+    otk: tarıg
+    xqa: tarığ
+    qwm: tarı
+    chg: tarığ
+  bicimler:
+    alt: taraan
+    atv: taran
+    aze: darı
+    bak: tarı
+    cjs: taraa
+    crh: tarı
+    gag: darı
+    kaa: tarı
+    kaz: tarı
+    kdr: tarı
+    kir: taruu
+    kjh: taraan
+    krc: tarı
+    kum: tari
+    nog: tarı
+    slr: tarı
+    sty: tarı
+    sty-baraba: tarı
+    tat: tarı
+    tuk: darı
+    tur: darı
+    uum: tarı
+    uzb: tarik
+    tyv: taraa
+    ybe: tarığ
+- kok: üyür
+  koken: türkçe
+  ana_turkce: '*ügür'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üyür.yaml).
+  tarihi:
+    otk: üyür
+    xqa: ügür
+  bicimler:
+    chv:
+      bicim: vir
+      miras: true
+- kok: konak
+  koken: türkçe
+  ana_turkce: '*konak'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/konak.yaml).
+  tarihi:
+    otk: konak
+    xqa: konak
+  bicimler: {}
+- kok: sök
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sök.yaml).
+  bicimler:
+    uig: sök
+    uzb:
+      bicim: sök
+      tercih: 0.5
+- kok: proso
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/proso.yaml).
+  bicimler:
+    sah: proso
+- kok: ärzän
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ärzän.yaml).
+  bicimler:
+    klj: ärzän
+yok: []
+tarihi_yok: []

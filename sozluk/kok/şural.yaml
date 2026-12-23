@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şural
+anlam: doğmak
+koken: belirsiz
+kavramlar:
+- dog
+etimoloji: Çuvaşça şural- 'doğmak'. şur- 'yarmak' (< *yār-, Wiktionary ҫур maddesi) fiilinin edilgeni
+  gibi görünür; bunu açıkça söyleyen bir kaynağa ulaşılamadı.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: şural, yazi: ҫурал, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''be born'': ҫурал; Elegant Lexicon, "born": ҫурал; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

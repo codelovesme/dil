@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yĕp
+anlam: iğne
+koken: belirsiz
+kavramlar:
+- igne
+etimoloji: Çuvaşça yĕp 'iğne'. Wiktionary'nin *ignä sayfası bu biçimi vermez; kökeni baktığımız kaynaklarda
+  bulunamadı.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: yĕp, yazi: йӗп, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''needle'': йӗп; Elegant Lexicon, "needle": йӗп; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

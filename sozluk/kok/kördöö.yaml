@@ -4,12 +4,14 @@ anlam: '"aramak, istemek" (Sahaca)'
 koken: türkçe
 kavramlar:
 - sor
-etimoloji: Sahaca ve Dolganca kördöö-; kör- 'görmek' ile ilişkisi bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic
+- ara
+etimoloji: 'Sahaca ve Dolganca kördöö-; kör- ''görmek'' ile ilişkisi bu çalışmada araştırılmadı.
+  Sahacada ''aramak'' için günlük kelimedir (Wiktionary, көрдөө maddesi: көр ''bakmak'' fiilinden).'
+kaynak: savelyev-turkic; elegant-lexicon; northeuralex
 
 taniklar:
-  - {atif: 'aksenova1992, stachowski1993', bicim: kördöö, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: kördöö, dil: sah, kaynak: savelyev-turkic; apertium, yazi: көрдөө-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {atif: 'aksenova1992, stachowski1993; Elegant Lexicon, "seek": kördȫ', bicim: kördöö, dil: dlg, kaynak: savelyev-turkic; elegant-lexicon, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, elegant-lexicon], anlam: [savelyev-turkic, elegant-lexicon]}}
+  - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; NorthEuraLex ''look for'': ирдээ/көрдөө; Elegant Lexicon, "seek": көрдөө', bicim: kördöö, dil: sah, kaynak: savelyev-turkic; apertium; northeuralex; elegant-lexicon, yazi: көрдөө-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, northeuralex, elegant-lexicon], anlam: [savelyev-turkic, northeuralex, elegant-lexicon]}}
 
 yok:
   sty-baraba: yerine sora (sora)

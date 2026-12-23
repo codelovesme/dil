@@ -175,6 +175,21 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/bāla
     sha256: 8f53b733a1fa8e96fed8c1a056202905a3cccfb7e3fd3e82b6e0e6bc00fc2028
+  baltu:
+    ham:
+    - TMN
+    - lugatim
+    - tr:Eren
+    - tr:Nişanyan
+    - trk:Clauson
+    - trk:Räsänen
+    - yen:Khabtagaeva:2019
+    kaynaklar:
+    - clauson
+    - nisanyan
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/baltu
+    sha256: c89c51914c1e5522f61f81ac26925a21f82b1e608b3b428a11d934afeeec1e1f
   balık:
     ham:
     - xqa:DLT
@@ -198,6 +213,14 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/bār
     sha256: 7a7ae3c74bc60a701aa53dbd212b59b358047c71ccabdfa9b24265b3c6ec499b
+  bay:
+    ham:
+    - TMN
+    - trk:Clauson
+    kaynaklar:
+    - clauson
+    sayfa: Reconstruction:Proto-Turkic/bāy
+    sha256: bb0b97a8c86ad7f25a19ce3e5ddb292c774f8e24b3fe134ec62aad50d3929fb7
   bağla:
     ham:
     - trk:Tekin1995
@@ -268,6 +291,19 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/borᶻ
     sha256: 822363f8e70bce4a6e0ac75910e9c1e5100aad4c53161c0b99e2c5e94d1a2e00
+  boş:
+    ham:
+    - trk:Clauson
+    - trk:ESTJa
+    - trk:VEWT
+    - xqa:DLT
+    kaynaklar:
+    - clauson
+    - dlt
+    - estja
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/bolᶴ
+    sha256: 5fe853f105a1011ec4aeae135bd86d3cdf3542d28fc2a4b1ef8f8b552bed34fb
   bu:
     ham:
     - tr:Nishanyan
@@ -284,6 +320,17 @@ sayfalar:
     - rasanen
     sayfa: Reconstruction:Proto-Turkic/bū
     sha256: addf8419102831b283db6b05831f1d9fe939c85ed16d144fda982fda4ef309e7
+  bugday:
+    ham:
+    - Nugteren 2011
+    - cv:Agyagasi:2019
+    - tr:Eren
+    - trk:Rasanen
+    - trk:WOT
+    kaynaklar:
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/bugday
+    sha256: cc049be50197e3c6829e9a99988ab44cf3c945fc89c46ca5fd700fe0b3b810d0
   bulıt:
     ham:
     - SIGTYA
@@ -452,6 +499,17 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/ič-
     sha256: 07adb7a2246d6ed3bad124fd5bb385440c3eeb839123e76247f83da8b44d18ff
+  iş:
+    ham:
+    - trk:Clauson
+    - trk:ESTJa
+    - trk:VEWT
+    kaynaklar:
+    - clauson
+    - estja
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/īlᶴč
+    sha256: 7072e2b43a7e61dd519c1d2b38241811fa0ad1013cf9a616d99e3f35e93ab783
   kalın:
     ham:
     - trk:ESTJa
@@ -773,6 +831,11 @@ sayfalar:
     - tenishev
     sayfa: Reconstruction:Proto-Turkic/körᶻ
     sha256: 8730c9ccd4e3da231ab5a76e1ca21433792b95b61e6664b4335b7764a50cd379
+  köñlek:
+    ham: []
+    kaynaklar: []
+    sayfa: Reconstruction:Proto-Turkic/köŋläk
+    sha256: 619efc2eac24c9332c3a5344d4222787aa68cec5d314e426b610b07eb7058bfb
   kül:
     ham:
     - tr:Nishanyan
@@ -996,6 +1059,24 @@ sayfalar:
     - clauson
     sayfa: Reconstruction:Proto-Turkic/säbin-
     sha256: bf3785716f2dbf3bbc1e76995c5e8efbd4ed9fb188fe57e583b3243f7bdfb5e8
+  sogan:
+    ham:
+    - tr:Nishanyan
+    - trk:Clauson
+    - trk:ESTJa
+    - trk:Rasanen
+    - trk:SIGTJa
+    - trk:Tekin:1995
+    - xqa:DLT
+    kaynaklar:
+    - clauson
+    - dlt
+    - estja
+    - nisanyan
+    - rasanen
+    - tenishev
+    sayfa: Reconstruction:Proto-Turkic/sōgun
+    sha256: 7fb6f000df48165b6447988d234c5270195a00a96f6a9edb6eef6a17cab98c94
   soğık:
     ham: []
     kaynaklar: []
@@ -1013,6 +1094,13 @@ sayfalar:
     - tenishev
     sayfa: Reconstruction:Proto-Turkic/sub
     sha256: 0261932f106046bdb336e52b60530aeba5f791fbbc03d3084b3677d68a1ae4c8
+  süpür:
+    ham:
+    - trk:Clauson:1962
+    kaynaklar:
+    - clauson
+    sayfa: Reconstruction:Proto-Turkic/sipür-
+    sha256: 98a041184e7050508c43861a2969d0ac2a2afdcc2e50338f3f880eec3dc68b76
   süt:
     ham: []
     kaynaklar: []
@@ -1063,6 +1151,12 @@ sayfalar:
     - rasanen
     sayfa: Reconstruction:Proto-Turkic/tap-
     sha256: 17fa5e1f4b3099238da5f6577c995ade7b31a80f811f8834aa01febfedcbd152
+  tarı:
+    ham:
+    - trk:WOT
+    kaynaklar: []
+    sayfa: Reconstruction:Proto-Turkic/tarïg
+    sha256: 1385ba427b109f57ff5748fc8b15d57f73bd54afc1639f52fc6457ac31dffb81
   tañ:
     ham:
     - trk:Clauson
@@ -1161,6 +1255,23 @@ sayfalar:
     - clauson
     sayfa: Reconstruction:Proto-Turkic/tīlᶴ
     sha256: 17bbd9552e60bb9d896f1169725af3dac5bc62a7933aacfb06ae034c79c8af18
+  tog:
+    ham:
+    - cv:Fedotov
+    - cv:Yegorov
+    - tr:Nishanyan
+    - trk:Clauson
+    - trk:ESTJa
+    - trk:Rasanen
+    - xqa:DLT
+    kaynaklar:
+    - clauson
+    - dlt
+    - estja
+    - nisanyan
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/tog-
+    sha256: e1ea43498119ed6882b37bae3295d89512ad76d73791f9bc7f762a65f4a67532
   tokuz:
     ham: []
     kaynaklar: []
@@ -1207,6 +1318,13 @@ sayfalar:
     - nisanyan
     sayfa: Reconstruction:Proto-Turkic/tūrᶻ
     sha256: 1229be2a0d11cfc22c46f00280581d7081f6ea2185ee2513f0833d24686682c7
+  tüs:
+    ham:
+    - trk:VEWT
+    kaynaklar:
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/tǖs
+    sha256: d6c019532aea92bf38b1b1ba33f11657c5f689bc1c98174dc91285d1474ab594
   tütün:
     ham: []
     kaynaklar: []
@@ -1444,6 +1562,38 @@ sayfalar:
     - clauson
     sayfa: Reconstruction:Proto-Turkic/yẹt(t)i
     sha256: 30d40de2f8fec4c82fe9337c378ab03840933fbb35f160a5cc358fcf9eace2ae
+  yigne:
+    ham:
+    - lugatim
+    - qfa-yen:Fortescue-Vajda:2022
+    - qfa-yen:Vajda-Werner:2022
+    - qfa-yen:Vajda:2024
+    - qwm:CC
+    - tr:Eren
+    - tr:Nişanyan
+    - tr:Tietze
+    - trk:Clauson
+    - trk:Räsänen
+    - yen:Khabtagaeva:2019
+    - yen:Werner:2002
+    kaynaklar:
+    - clauson
+    - nisanyan
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/ignä
+    sha256: c540a4e56c31703bc5d1ad1eeea8f7aeb54436a1959356279b0e21660357aab1
+  yogurgan:
+    ham:
+    - otk:Erdal:1991
+    - trk:Clauson
+    - trk:ESTJa
+    - trk:VEWT
+    kaynaklar:
+    - clauson
+    - estja
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/yogurgan
+    sha256: 65bf106acde6f9c764356933106ad24df6edec1186d29b5fa89a00c154f5e646
   yok:
     ham:
     - cv:Agyagasi:2019
@@ -1566,6 +1716,14 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/öl-
     sha256: 76106685f18c83ee14d193f4dadafec8cbcf83b9e8adfe06d81023dd5cfba557
+  öp:
+    ham:
+    - trk:Clauson
+    - trk:WOT
+    kaynaklar:
+    - clauson
+    sayfa: Reconstruction:Proto-Turkic/öp-
+    sha256: 4247d46c8dddc2eae11fee59bc5f3f19453f88506fd386239f940758f9c30941
   öt:
     ham:
     - oui:Wilkens
@@ -1605,6 +1763,18 @@ sayfalar:
     - rasanen
     sayfa: Reconstruction:Proto-Turkic/ür-
     sha256: ab84fd7ca32cc7eb5fbf86be7ebc6fbb9d1f526761acca70bef8fc59c793a14a
+  üzüm:
+    ham:
+    - klj:Materials
+    - tr:Eren
+    - tr:Nishanyan
+    - trk:Clauson
+    - xgn:ESMJa
+    kaynaklar:
+    - clauson
+    - nisanyan
+    sayfa: Reconstruction:Proto-Turkic/ürᶻüm
+    sha256: df065de41bd63b34d5c2d9f393bf6d931bbb6e024397f0aa62afb36e76994192
   üçün:
     ham: []
     kaynaklar: []

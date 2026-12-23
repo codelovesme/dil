@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: varlı
+anlam: zengin, varlıklı
+koken: türkçe
+kavramlar:
+- zengin
+etimoloji: var 'var olan; mal' sözünden -lı ekiyle; Türkçe varlıklı varlık 'servet' sözündendir (Wiktionary,
+  Azerbaycanca varlı ve Türkçe varlık maddeleri).
+kaynak: elegant-lexicon; tdk-portal
+
+taniklar:
+  - {dil: aze, bicim: varlı, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "rich": varlı; tatoeba aze_sentences: 9 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: barlıklı, yazi: barlıqlı, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "rich": barlıqlı', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: varlıklı, kaynak: elegant-lexicon; tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "rich": varlıklı; TDK Güncel Türkçe Sözlük, madde varlıklı; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 58 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal]}}
+
+yok: {}
+tarihi_yok: {}

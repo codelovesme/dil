@@ -1,0 +1,26 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tüs
+anlam: renk
+koken: türkçe
+ana_turkce: '*tǖs'
+kavramlar:
+- renk
+etimoloji: Ana Türkçe *tǖs 'renk' (Räsänen s. 507; Wiktionary). Tatarca, Başkurtça ve Çuvaşça biçimler
+  düzenlidir. 'Düş, rüya' anlamındaki tüş ile ilgisi yoktur.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: bak, bicim: tös, yazi: төҫ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": төҫ; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: tĕs, yazi: тӗс, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": тӗс', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: tüs, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": tüs; apertium-crh.crh.lexc: anlamı "краска, масть, цвет"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kaa, bicim: tüs, yazi: түс, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": түс; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: tüs, yazi: түс, kaynak: elegant-lexicon; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "color": түс; tatoeba kaz_sentences: 3 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: tüs, yazi: түс, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "color": түс; apertium-kir.kir.lexc: anlamı "colour"; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kum, bicim: tüs, yazi: тюс, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": тюс', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: tüs, yazi: туьс, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": туьс; apertium-nog.nog.lexc: anlamı "цвет"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: sty, bicim: tös, yazi: төс, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": төс', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: tös, yazi: төс, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "color": төс; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 41 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: tüs, yazi: тӱс, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": тӱс', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

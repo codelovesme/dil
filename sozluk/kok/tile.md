@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tile.yaml`](tile.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** dilemek, istemek, sormak
+- **Anlam:** dilemek, istemek, sormak; aramak
 - **Ana Türkçe:** *tile-
 - **Köken:** türkçe
-- **Kavramlar:** [sor](../temel/sor.yaml), [iste](../temel/iste.yaml)
-- **Etimoloji:** Ana Türkçe *tile- 'dilemek, istemek'; Eski Türkçe, Kafkas Kıpçak, Azerbaycan ve Sayan dillerinde 'sormak, istemek'. Clauson: asıl anlamı 'aramak', sonra 'istemek' ve 'birinden bir şey istemek' (s. 492); bütün büyük öbeklerde yaşar.
+- **Kavramlar:** [sor](../temel/sor.yaml), [iste](../temel/iste.yaml), [ara](../temel/ara.yaml)
+- **Etimoloji:** Ana Türkçe *tile- 'dilemek, istemek'; Eski Türkçe, Kafkas Kıpçak, Azerbaycan ve Sayan dillerinde 'sormak, istemek'. Clauson: asıl anlamı 'aramak', sonra 'istemek' ve 'birinden bir şey istemek' (s. 492); bütün büyük öbeklerde yaşar. Sibirya dillerinde ve Eski Türkçede 'aramak' anlamı da vardır (Clauson s. 492).
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 4/7 · tanık 18 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓12 ◑1 ◐5**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 4/7 · tanık 25 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓13 ◑1 ◐11**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -23,7 +23,7 @@
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
-Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Salarca, Kırımçakça, Urumca, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Fuyu Kırgızcası.
+Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Salarca, Kırımçakça, Urumca, İli Türkçesi, Duhaca (Tsaatan), Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -54,17 +54,21 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | Karluk kolu | Özbekçe |  | **tila** |  | istemek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
 | Karluk kolu | Uygurca |  | **tilä** | تىلە | istemek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
 | Sibirya kolu | Sarı Uygurca |  | **tele** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Sarı Uygurca |  | **tıli** | tïli | aramak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **dile** | диле- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Sibirya kolu | Tuvaca |  | **dile** | диле | aramak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Tofaca |  | **tile** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tofaca |  | **dilä** | ділә | aramak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Soyotça |  | **tile** | тіле | aramak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Hakasça |  | **tile** | тіле | aramak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Şorca |  | **tile** | тиле | aramak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Çulımca |  | **tilӓ** | тилӓ | aramak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine sora (sora) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine sura (sora) |
 | | Güney Altayca | | — | | | | | kök yok: yerine sura (sora) |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine sora (sora) |
 | | Karakalpakça | | — | | | | | kök yok: yerine sora (sora) |
-| | Hakasça | | — | | | | | kök yok: yerine sur (sora) |
-| | Çulımca | | — | | | | | kök yok: yerine sur (sora) |
 | | Nogayca | | — | | | | | kök yok: yerine sora (sora) |
-| | Şorca | | — | | | | | kök yok: yerine sura (sora) |
 | | Türkmence | | — | | | | | kök yok: yerine sora (sora) |
 | | Gagavuzca | | — | | | | | kök yok: yerine iste (iste) |
 | | Karayca | | — | | | | | kök yok: yerine kol (kol) |
@@ -74,8 +78,9 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 ## Kaynakça
 
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 9 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 10 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 7 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 7 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 5 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 4 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 3 tanık

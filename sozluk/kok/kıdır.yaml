@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kıdır
+anlam: aramak; gezmek
+koken: türkçe
+ana_turkce: '*kıdır-'
+kavramlar:
+- ara
+etimoloji: Kıpçak ve Karluk dillerinde kıdır- 'gezmek; aramak'. Räsänen (s. 275) Kırım, Kazak, Kırgız
+  ve başka dillerden toplar, yabancı kaynak göstermez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: kıdır, yazi: qıdır, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "seek": qıdır; apertium-crh.crh.lexc: anlamı "seek/искать"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kaa, bicim: kıdır, yazi: қыдыр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "seek": қыдыр; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: kidir, yazi: قىدىر, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "seek": قىدىر; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: xıdır, yazi: хыдыр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": хыдыр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: kidir, yazi: qidir, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "seek": qidir; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

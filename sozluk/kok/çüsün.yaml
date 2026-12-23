@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çüsün
+anlam: renk
+koken: alıntı:mn
+kavramlar:
+- renk
+etimoloji: Moğolca *jisün (bugünkü зүс 'yüz rengi; hayvan donu') sözünden (Wiktionary, Moğolca зүс
+  maddesi). Eşleme bizimdir; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: fuyu, bicim: cüzın, yazi: jüzĭn, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": jüzĭn', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: çüsün, yazi: чүъсүн, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": чүъсүн', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: çüsin, yazi: чүъсін, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": чүъсін', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

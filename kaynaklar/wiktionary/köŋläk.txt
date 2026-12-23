@@ -1,0 +1,56 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Likely from {{suf|trk-pro|*köŋül|*k|alt2=*äk|gloss1=heart; mood}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[shirt]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Descendants====
+{{top3}}
+* {{desc|trk-ogz|}}
+** {{desc|trk-oat|}}
+*** {{desc|az|köynək|kömlək}}
+*** {{desc|gag|gölmek}}
+*** {{desc|ota|گوملك|tr=gömlek}}
+**** {{desc|tr|gömlek|köynek<q:provincial>|göynek<q:provincial>}}
+** {{desc|slr|göñelük|göñelik}}
+** {{desc|tk|köýnek}}
+* {{desc|trk-kip|}}
+** Kipchak–Cuman:
+*** {{desc|crh|кольмек|kölmek|kölekse<q:Northern>}}
+*** {{desc|krc|кёлек}}
+*** {{desc|kdr|кӧльмак|кӧльмэк}}
+*** {{desc|kum|гёлек}}
+*** {{desc|uum|гӧльмек|кӧльмек}}
+** Kipchak–Bulgar:
+*** {{desc|ba|күлдәк}}
+*** {{desc|tt|күлмәк}}
+** Kipchak–Nogai:
+*** {{desc|kaa|көйлек}}
+*** {{desc|kk|көйлек}}
+*** {{desc|nog|коьйлек}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|көйнөк}}
+*** {{desc|alt|кӱнек}}
+* {{desc|trk-kar|}}
+** {{desc|xqa|کُنکْلَکْ|tr=köŋlek}}
+*** {{desc|chg|كونگلاك<tr:köŋlek>|كویناك<tr:köynek>}}
+**** {{desc|ug|كۆينەك}}
+**** {{desc|uz|koʻylak|koʻynak}}
+* {{desc|trk-sib|}}
+** South Siberian:
+*** Yenisei:
+**** {{desc|kjh|кӧгенек}}
+**** {{desc|cjs|кӱнек}}
+*** Sayan:
+**** {{desc|tyv|хөйлең}}
+{{bottom}}
+
+{{top|trk-pro|Clothing}}

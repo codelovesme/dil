@@ -1,0 +1,48 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: iş
+anlam: iş, çalışma
+koken: türkçe
+ana_turkce: '*īĺč'
+kavramlar:
+- is
+etimoloji: Ana Türkçe *īĺč (> *īš) 'iş' (Clauson s. 254; Wiktionary).
+kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; tdk-portal
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: iş, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 254; Wilkens 2021, madde iş; Elegant Lexicon, "work": iš', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: iş, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 254; Dankoff & Kelly 1985, dizin, madde iš 35; Elegant Lexicon, "work": īš', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: iş, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde iş', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: alt, bicim: iş, yazi: иш, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "work": иш; apertium-alt.alt.lexc: anlamı "work, business"; tatoeba alt_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: atv, bicim: iş, yazi: иш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": иш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: iş, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "work": iş; apertium-aze.aze.lexc: anlamı "business, job, occupation, work"; tatoeba aze_sentences: 29 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: bak, bicim: eş, yazi: эш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": эш; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: ĕş, yazi: ӗҫ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": ӗҫ; apertium-chv.chv.lexc: anlamı "работа"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: cjs, bicim: iş, yazi: иш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": иш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: iş, yazi: иш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": иш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: iş, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "work": iş; apertium-crh.crh.lexc: anlamı "работа"; tatoeba crh_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: iş, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": iş; apertium-gag.gag.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: ili, bicim: iş, yazi: iš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": iš', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: is, yazi: ис, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": ис; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: is, yazi: іс, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "work": іс; apertium-kaz.kaz.lexc: anlamı "work"; tatoeba kaz_sentences: 20 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kdr, bicim: iş, yazi: иш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": иш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: iş, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": iş', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: iş, yazi: иш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": иш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: iş, yazi: иш, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "work": иш; apertium-kir.kir.lexc: sözlükte var; tatoeba kir_sentences: 2 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: iş, yazi: ị̄ⁱš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": ị̄ⁱš', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: iş, yazi: иш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": иш; apertium-krc.krc.lexc: anlamı "работа"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kum, bicim: iş, yazi: иш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": иш; apertium-kum.kum.lexc: anlamı "работа"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: is, yazi: ис, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "work": ис; apertium-nog.nog.lexc: anlamı "работа"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: qxq, bicim: iş, yazi: iš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": iš', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: iş, yazi: иш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": иш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: eş, yazi: эш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": эш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: äş, yazi: ӓш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": ӓш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: eş, yazi: эш, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "work": эш; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 516 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: iş, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "work": iş; apertium-tuk.tuk.lexc: anlamı "matter, affair, work"; tatoeba tuk_sentences: 31 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: iş, kaynak: elegant-lexicon; tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "work": iş; TDK Güncel Türkçe Sözlük, madde iş; apertium-tur.tur.lexc: anlamı "business, job, occupation, work"; tatoeba tur_sentences: 3019 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, apertium]}}
+  - {dil: uig, bicim: iş, yazi: ئىش, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "work": ئىش; apertium-uig.uig.lexc: anlamı "job/work"; tatoeba uig_sentences: 80 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: iş, yazi: иш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": иш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: iş, yazi: ish, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "work": ish; apertium-uzb.uzb.lexc: anlamı "work/business"; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: ybe, bicim: ıs, yazi: ïs, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "work": ïs', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

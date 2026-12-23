@@ -5,9 +5,12 @@ koken: türkçe
 ana_turkce: '*kurïg'
 kavramlar:
 - kuru
-etimoloji: Ana Türkçe kur- 'kurumak' + -ïg. Bütün kollarda (kuru, koro, xuruğ, kuruk); Kıpçak
-  ve Sayan dillerinde kur- + -gak > kurğak; Saha kuraanax.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
+- bos
+etimoloji: Ana Türkçe kur- 'kurumak' + -ïg. Bütün kollarda (kuru, koro, xuruğ, kuruk); Kıpçak ve
+  Sayan dillerinde kur- + -gak > kurğak; Saha kuraanax. Birçok dilde 'boş' anlamı da vardır; Karahanlıcada
+  da böyledir.
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir;
+  bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak; elegant-lexicon
 
 taniklar:
   - dil: qwm
@@ -65,6 +68,18 @@ taniklar:
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: kuru, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 69 (Clauson, 1 kuruğ); Bulut 2019, İdrâk yazmaları, madde kuru, V 22a/21', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: kuru, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 12a 3 (Clauson, 1 kuruğ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde körü (TZ)', not: 'Kısmen doğrulandı: kelime ve anlam Toparlı''da de var, ama okunuş körü''dür.', denetim: {durum: kismen, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: kuruğ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Abuşka 339, Senglâh 286r (Clauson, 1 kuruğ); Abuşka (Güzeldir 2002), madde Kuruğ', denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
+  - {dil: alt, bicim: kuru, yazi: куру, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": куру', anlam: boş, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: kuru, yazi: қуру, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": қуру', anlam: boş, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: kurı, yazi: қуры, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "empty": қуры; apertium-kaa.kaa.lexc: sözlükte var', anlam: boş, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: kur, yazi: құр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "empty": құр; apertium-kaz.kaz.lexc: anlamı "dry, empty; fattened; just/only"', anlam: boş, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kim, bicim: kuruğ, yazi: ӄуруғ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": ӄуруғ', anlam: boş, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: kuru, yazi: куру, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "empty": куру; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', anlam: boş, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: xuruğ, yazi: хуруғ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": хуруғ', anlam: boş, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: kuru, yazi: къуру, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "empty": къуру; tatoeba krc_sentences: 3 kez', anlam: boş, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: kuraanax, yazi: кураанах, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "empty": кураанах; apertium-sah.sah.lexc: anlamı "dry, empty"; tatoeba sah_sentences: 2 kez', anlam: boş, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: kurığ, yazi: қурығ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": қурығ', anlam: boş, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: kuruk, yazi: قۇرۇق, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "empty": قۇرۇق; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 7 kez; UD_Uyghur-UDT: baş biçim', anlam: boş, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: kurığ, yazi: qʰurïɣ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": qʰurïɣ', anlam: boş, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   sty-baraba: yerine kak (kak-kuru)

@@ -1,0 +1,100 @@
+kavram: yorgan
+ingilizce: blanket, quilt
+anlam: Yatarken üste örtülen kalın örtü.
+dogrulandi: false
+kokler:
+- kok: yogurgan
+  koken: türkçe
+  ana_turkce: '*yogurgan'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; elegant-lexicon; northeuralex;
+    wiktionary-ana-turkce; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yogurgan.yaml).
+  tarihi:
+    otk: yogurkan
+    xqa: yogurkan
+    qwm: yovurgan
+  bicimler:
+    alt: jyypkan
+    atv: yuurğan
+    aze: yorğan
+    bak: yurğan
+    cjs: çorğan
+    clw: yorğan
+    crh: yorğan
+    dlg: huorgan
+    duha: coorhan
+    fuyu: coorgon
+    gag: yorgan
+    kdr: yuvurğan
+    kim: çoorhan
+    kir: juurkan
+    kjh: çorğan
+    kmz: yorğan
+    krc: cuuurğan
+    kum: yuvurğan
+    nog: yuvırkan
+    sah: suorğan
+    soyot: çoorhan
+    sty: yurğan
+    tat: yurgan
+    tuk: yorgan
+    tur: yorgan
+    tyv: çoorgan
+    uum: yorğan
+    sty-baraba: yavrğan
+- kok: yotkan
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yotkan.yaml).
+  bicimler:
+    uig: yotkan
+- kok: körpe
+  koken: türkçe
+  ana_turkce: '*körpe'
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/körpe.yaml).
+  bicimler:
+    kaa:
+      bicim: körpe
+      tercih: 0.5
+    kaz: körpe
+    tuk:
+      bicim: körpeçe
+      tercih: 0.5
+- kok: odeyal
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/odeyal.yaml).
+  bicimler:
+    alt:
+      bicim: odeyalo
+      tercih: 0.5
+    aze:
+      bicim: ädyal
+      tercih: 0.5
+    bak:
+      bicim: odeyal
+      tercih: 0.5
+    kaa:
+      bicim: odeyal
+      tercih: 0.5
+    kir:
+      bicim: odeyal
+      tercih: 0.5
+    kum:
+      bicim: adiyal
+      tercih: 0.5
+    tat:
+      bicim: odeyal
+      tercih: 0.5
+    tuk:
+      bicim: odeyal
+      tercih: 0.5
+    uzb:
+      bicim: adyol
+      tercih: 0.5
+    uig:
+      bicim: ädiyal
+      tercih: 0.5
+yok: []
+tarihi_yok: []

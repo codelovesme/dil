@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bedre
+anlam: aramak
+koken: belirsiz
+kavramlar:
+- ara
+etimoloji: Altayca ve Soyotça bedre- 'aramak'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: bedre, yazi: бедре, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": бедре', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: pedre, yazi: педре, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": педре', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: bedire, yazi: бедірә, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": бедірә', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

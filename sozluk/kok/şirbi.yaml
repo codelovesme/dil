@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şirbi
+anlam: süpürmek
+koken: alıntı:mn
+kavramlar:
+- supur
+etimoloji: Moğolca sirbe- 'süpürmek' fiilinden. Moğolca biçim Nişanyan'da (süpür- maddesi) verilir;
+  eşleme bizimdir. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tyv, bicim: şirbi, yazi: ширби, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sweep": ширби', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: şirvü, yazi: ширвү, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sweep": ширвү', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

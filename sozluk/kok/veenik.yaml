@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: veenik
+anlam: süpürmek
+koken: alıntı:ru
+kavramlar:
+- supur
+etimoloji: Rusça веник 'süpürge' sözünden türemiş fiil; biçim ve anlam uyuyor. Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kim, bicim: veenikte, yazi: веэникте, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sweep": веэникте', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: mäniktää, yazi: mäniktǟ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "sweep": mäniktǟ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
