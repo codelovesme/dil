@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 11/40 · ağızlar 0/89 · duraklar 3/7 · tanık 14 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓9 ◐5**
+**seviye 0 · diller 11/40 · ağızlar 0/89 · duraklar 3/7 · tanık 14 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓10 ◐4**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -32,7 +32,7 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **küd** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 701 (Şine Usu, Doğu 5); Wilkens 2021, madde küd- | ✓ doğrulandı |
-| 11. yy | Karahanlıca |  | **küḏ** | كوُذْماكْ | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 701 (Kaş. III 441) | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **küḏ** | كوُذْماكْ | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 701 (Kaş. III 441); Dankoff & Kelly 1985, dizin, madde küδ- 634 | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **küy** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 701 (CCI, CCG) | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -61,4 +61,5 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 6 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

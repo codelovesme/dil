@@ -6,7 +6,7 @@ ana_turkce: '*sā-'
 kavramlar:
 - say
 etimoloji: say- 'saymak' (*sā- tabanından); Oğuz dillerinde ve Kırım Tatarcasında, Uygur ağızlarında.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; dankoff-kelly; dts
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 1 kez', bicim: say, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
@@ -14,8 +14,8 @@ taniklar:
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: say, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: baskakov1974, bicim: say, dil: kdr, kaynak: savelyev-turkic, not: san- de., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 22 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: say, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: sa, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT III 247 (Clauson, sa:-)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: 'Eski taban sa:- ''saymak''; say- buradan.', denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
-  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: sa, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 569, 875, 3474 (Clauson, sa:-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: sa, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 247 (Clauson, sa:-); Dankoff & Kelly 1985, dizin, madde sā- 554', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: 'Eski taban sa:- ''saymak''; say- buradan.', denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
+  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: sa, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 569, 875, 3474 (Clauson, sa:-); DTS 1969, madde SA- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: say, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 151 (Clauson, sa:-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: sa, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 60 (Clauson, sa:-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: Türkmence diye; Kıpçakçası sana-., denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: say, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 25b 13 (Clauson, sa:-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

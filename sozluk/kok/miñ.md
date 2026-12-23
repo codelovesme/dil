@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 23/40 · ağızlar 0/89 · duraklar 5/7 · tanık 32 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓17 ◑1 ◐14**
+**seviye 0 · diller 23/40 · ağızlar 0/89 · duraklar 5/7 · tanık 32 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓19 ◑1 ◐12**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (4 tanık)
@@ -32,8 +32,8 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **biñ** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Şine Usu E 9, 11 (Clauson, biŋ); Wilkens 2021, madde biŋ | ✓ doğrulandı |
-| 11. yy | Karahanlıca | Kâşgar | **miñ** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT III 360 (Clauson, biŋ) | ◐ tek kaynak |
-| 11. yy | Karahanlıca | Balasagun / Kâşgar | **miñ** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — KB 111, 284 (Clauson, biŋ) | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Kâşgar | **miñ** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT III 360 (Clauson, biŋ); Dankoff & Kelly 1985, dizin, madde miŋ 602 | ✓ doğrulandı |
+| 11. yy | Karahanlıca | Balasagun / Kâşgar | **miñ** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 111, 284 (Clauson, biŋ); DTS 1969, madde MIŊ (QB) | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **miñ** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — At. 8, 36 (Clauson, biŋ) | ◐ tek kaynak |
 | 13. yy | Karahanlıca |  | **miñ** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 224 (Clauson, biŋ) | ◐ tek kaynak |
 | 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **miñ** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 111; Nehcü'l-Feradis 70 (Clauson, biŋ) | ◐ tek kaynak |
@@ -86,4 +86,6 @@ Notlar:
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık

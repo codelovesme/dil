@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 5/7 · tanık 32 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓17 ◑3 ◐12**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 5/7 · tanık 32 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓18 ◑3 ◐11**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -32,7 +32,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **amtı** | 𐰢𐱃𐰃 | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 156 (Kül Tigin, Doğu 9); Wilkens 2021, madde amtı | ✓ doğrulandı |
-| 11. yy | Karahanlıca |  | **amdı** | امدی | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 157 (Kaş. I 125) | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **amdı** | امدی | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 157 (Kaş. I 125); Dankoff & Kelly 1985, dizin, madde ämdi 75 | ✓ doğrulandı |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **şimdi** | شمدی | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/äm-; sayfanın kaynakları: yok | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **emdi** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 157 (CCI, CCG) | ◐ tek kaynak |
 | 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **emdi** | ایمدی | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 157 (San. 114v) | ◐ tek kaynak |
@@ -84,5 +84,6 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 4 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık

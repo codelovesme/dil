@@ -6,7 +6,7 @@ ana_turkce: '*uč-'
 kavramlar:
 - uc-fiil
 etimoloji: Ana Türkçe *uč-. Bütün kollarda (uç-, uş-, oç-, os-); Çuvaşça vĕş- (ön ses v- ile).
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts
 
 taniklar:
   - dil: qwm
@@ -65,9 +65,9 @@ taniklar:
   - {atif: dmitrijeva1981, bicim: oç, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: otk, yer: Orhon, yuzyil: 8, bicim: uç, anlam: ölmek (hükümdar için), metin: Kül Tigin yazıtı, kaynak: clauson; wilkens-eski-uygurca, atif: 'Kül Tigin K 1 (Clauson, uç-); Wilkens 2021, madde uč', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: otk, yuzyil: 8-14, bicim: uç, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'TT I 23, 215 (Clauson, uç-); Wilkens 2021, madde uč', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: uç, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT I 163 (Clauson, uç-)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
-  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: uç, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 23, 74, 231 (Clauson, uç-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: xqa, yuzyil: 13, bicim: uç, metin: Atebetü'l-Hakayık, kaynak: clauson, atif: 'At. 6 (Clauson, uç-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: uç, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 163 (Clauson, uç-); Dankoff & Kelly 1985, dizin, madde uč- 92', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
+  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: uç, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 23, 74, 231 (Clauson, uç-); DTS 1969, madde UČ- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
+  - {dil: xqa, yuzyil: 13, bicim: uç, metin: Atebetü'l-Hakayık, kaynak: clauson; dts, atif: 'At. 6 (Clauson, uç-); DTS 1969, madde UČ- (Юг)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: uç, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 28, 12 (Clauson, uç-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: uç, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 194; Nehcü''l-Feradis 351 (Clauson, uç-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: uç, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 41, 20 (Clauson, uç-)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}

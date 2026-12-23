@@ -5,7 +5,7 @@ koken: türkçe
 kavramlar:
 - tukur
 etimoloji: Eski Türkçe so:d- 'tükürmek' (Uygurca, DLT); bugün kullanılmıyor (Clauson).
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; dankoff-kelly
 
 taniklar:
   - dil: otk
@@ -16,7 +16,7 @@ taniklar:
     atif: clauson1972
     denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
   - {dil: otk, yuzyil: 8-14, bicim: sod, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'TT III 112 (Clauson, so:d-); Wilkens 2021, madde sod- (anlam eşleşmedi)', not: 'Wilkens''te biçim var, Türkçe açıklamada bu kavram geçmiyor.', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: sod, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT II 295; III 439 (Clauson, so:d-)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: sod, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT II 295; III 439 (Clauson, so:d-); Dankoff & Kelly 1985, dizin, madde suδ- 633', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: 'Kısmen doğrulandı: kelime Dankoff ve Kelly''de de var, ama okunuş u iledir (sud-); Arap harfli yazı o/u ayırmaz.', denetim: {durum: kismen, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
 
 yok:
   sty-baraba: yerine tökür (tükür)

@@ -2,11 +2,11 @@
 
 > Bu dosya `python3 araclar/kaynaklar.py > kaynaklar/KAYNAKLAR.md` komutuyla [`kaynaklar.yaml`](kaynaklar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-Toplam **198 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
+Toplam **199 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı diller, nasıl kullanılacağı, erişim türü, güvenilirlik ve bu ortamdan erişilip erişilemediği.
 
 - **Güven:** yüksek = hakemli ya da uzman eseri; orta = derlenmiş ya da topluluk ürünü; düşük = küçük liste ya da kaba tahmin.
 - **Ortam:** ✓ bu oturumun ağ izni olan adres; ✗ izin listesine eklenmesi gerekir (bkz. [Erişim](#bu-ortamdan-erisim)).
-- **Durum:** 114 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
+- **Durum:** 115 kaynak bu ortamdan açılıp denetlendi, 70 kaynak aramada görüldü, 14 kaynak basılı. Son denetimin sonucu her kaydın **Doğrulama** satırında.
 - **Hızlı arama:** `python3 araclar/kaynaklar.py --ara <dil kodu ya da ihtiyaç>` (ör. `--ara chv`, `--ara odunc`).
 
 ## İhtiyaca göre
@@ -54,6 +54,7 @@ Toplam **198 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Alişina 1994 — Tobol-İrtış ağzı (Sibirya Tatarcası) ve Tümen Üniversitesi e-kitaplığı](#sibirya-tatar-agiz) — açık, güven: yüksek, ortam: ✗
 - [Azerbaycanca kaynaklar (Azərbaycan dilinin izahlı lüğəti, dilcilik.az)](#azerbaycan-kaynaklari) — kısmen, güven: yüksek, ortam: ✗
 - [Aşmarin — Thesaurus Linguae Tschuvaschorum (17 cilt)](#cuvasca-asmarin) — basılı, güven: yüksek
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](#dankoff-kelly) — açık, güven: yüksek, ortam: ✓
 - [Dybo — Этимологический словарь базисной лексики тюркских языков (2013, ЭСТЯ ek cilt 9)](#dybo-2013) — açık, güven: yüksek, ortam: ✓
 - [ELAR — Endangered Languages Archive](#elar) — kısmen, güven: yüksek, ortam: ✗
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](#gronbech-kuman) — açık, güven: yüksek, ortam: ✓
@@ -125,6 +126,7 @@ Toplam **198 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Azərbaycan dilinin dialektoloji lüğəti (1999, 2003)](#azerbaycan-diyalekt) — açık, güven: yüksek, ortam: ✓
 - [Aşmarin — Thesaurus Linguae Tschuvaschorum (17 cilt)](#cuvasca-asmarin) — basılı, güven: yüksek
 - [Castrén 1857 (Koybal ve Karagas) ve Böhtlingk 1851 (Sahaca) — ilk bilimsel tanımlar](#castren-bohtlingk) — açık, güven: yüksek, ortam: ✓
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](#dankoff-kelly) — açık, güven: yüksek, ortam: ✓
 - [ELAR — Endangered Languages Archive](#elar) — kısmen, güven: yüksek, ortam: ✗
 - [Gemalmaz, E. — Erzurum İli Ağızları (özet makale)](#gemalmaz-erzurum) — açık, güven: yüksek, ortam: ✓
 - [Halaçça — Doerfer, Khalaj Materials (1971) ve Doerfer & Tezcan, Wörterbuch des Chaladsch (1980)](#halacca) — basılı, güven: yüksek
@@ -179,6 +181,7 @@ Toplam **198 kaynak**. Her kayıtta: ne işe yaradığı, adresi, kapsadığı d
 - [Castrén 1857 (Koybal ve Karagas) ve Böhtlingk 1851 (Sahaca) — ilk bilimsel tanımlar](#castren-bohtlingk) — açık, güven: yüksek, ortam: ✓
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](#clauson) — kısmen, güven: yüksek, ortam: ✓
 - [Codex Cumanicus (çevrim içi baskılar)](#codex-cumanicus) — açık, güven: yüksek, ortam: ✗
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](#dankoff-kelly) — açık, güven: yüksek, ortam: ✓
 - [Doerfer — Türkische und mongolische Elemente im Neupersischen (TMEN, 1963-75)](#doerfer-tmen) — kısmen, güven: yüksek, ortam: ✓
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](#kitab-idrak) — açık, güven: yüksek, ortam: ✓
 - [Erdal 1993 — Die Sprache der wolgabolgarischen Inschriften](#erdal-volga-bulgar) — basılı, güven: yüksek
@@ -457,7 +460,7 @@ Yalnızca o dili **özellikle** kapsayan kaynaklar. Bütün diller için geçerl
 | Kuzey Altayca (`atv`) | [nsc-filoloji](#nsc-filoloji), [rf-turk-agiz-atlasi](#rf-turk-agiz-atlasi), [sibirya-eski-sozlukler](#sibirya-eski-sozlukler), [rosstat-2021](#rosstat-2021) |
 | Eski Türkçe (Göktürk ve Uygur metinleri) (`otk`) | [turfan-bbaw](#turfan-bbaw), [bizans-kaynaklari](#bizans-kaynaklari), [yabanci-yazili-eski-turkce](#yabanci-yazili-eski-turkce), [clauson](#clauson), [eski-turkce-odunc-katmanlari](#eski-turkce-odunc-katmanlari), [gaochang-yiyu](#gaochang-yiyu), [gottingen-altuygur](#gottingen-altuygur), [hotanca-turkce](#hotanca-turkce), [kohd-eski-uygurca](#kohd-eski-uygurca), [mogolistan-yazitlari](#mogolistan-yazitlari), [sogdca](#sogdca), [turfan-ilk-yayinlar](#turfan-ilk-yayinlar), [universal-dependencies](#universal-dependencies), [vatec](#vatec), [wilkens-eski-uygurca](#wilkens-eski-uygurca), [cin-transkripsiyonlari](#cin-transkripsiyonlari), [dts](#dts), [arap-fars-cografyacilar](#arap-fars-cografyacilar), [iran-turk-temasi](#iran-turk-temasi), [tibet-kaynaklari](#tibet-kaynaklari), [toharca](#toharca), [turik-bitig](#turik-bitig), [eski-turkce-yerel-sozlukler](#eski-turkce-yerel-sozlukler) |
 | Volga Bulgarcası (`xbo`) | [bizans-kaynaklari](#bizans-kaynaklari), [erdal-volga-bulgar](#erdal-volga-bulgar), [hazarca](#hazarca), [ronatas-bati-eski-turkce](#ronatas-bati-eski-turkce), [cuvasca-etimoloji](#cuvasca-etimoloji), [arap-fars-cografyacilar](#arap-fars-cografyacilar) |
-| Karahanlıca (Dîvânu Lugâti't-Türk, Kutadgu Bilig) (`xqa`) | [boeschoten](#boeschoten), [clauson](#clauson), [dlt](#dlt), [dts](#dts), [suryani-yazitlar](#suryani-yazitlar) |
+| Karahanlıca (Dîvânu Lugâti't-Türk, Kutadgu Bilig) (`xqa`) | [boeschoten](#boeschoten), [clauson](#clauson), [dankoff-kelly](#dankoff-kelly), [dlt](#dlt), [dts](#dts), [suryani-yazitlar](#suryani-yazitlar) |
 | Kuman-Kıpçakça (Codex Cumanicus, Memlük Kıpçakçası) (`qwm`) | [bizans-kaynaklari](#bizans-kaynaklari), [boeschoten](#boeschoten), [bulgat-durre](#bulgat-durre), [codex-cumanicus](#codex-cumanicus), [kitab-idrak](#kitab-idrak), [ermeni-kipcak](#ermeni-kipcak), [gronbech-kuman](#gronbech-kuman), [houtsma-leiden](#houtsma-leiden), [najip-xiv](#najip-xiv), [rasulid-hexaglot](#rasulid-hexaglot), [toparli-kipcak](#toparli-kipcak), [tuhfe-zekiyye](#tuhfe-zekiyye), [ibn-muhenna](#ibn-muhenna), [komsu-dillerde-turkce](#komsu-dillerde-turkce) |
 | Eski Anadolu Türkçesi (`eski-anadolu`) | [meninski-transkripsiyon](#meninski-transkripsiyon), [rasulid-hexaglot](#rasulid-hexaglot), [tdk-portal](#tdk-portal), [tietze](#tietze), [yeni-tarama-sozlugu](#yeni-tarama-sozlugu), [bahsayis](#bahsayis), [karamanlica](#karamanlica) |
 | Harezm Türkçesi ve Çağatayca (`chg`) | [boeschoten](#boeschoten), [gaochang-yiyu](#gaochang-yiyu), [senglah](#senglah), [najip-xiv](#najip-xiv), [bedayi-lugat](#bedayi-lugat), [bes-dilli-ayna](#bes-dilli-ayna), [mukaddimet-edeb](#mukaddimet-edeb), [ibn-muhenna](#ibn-muhenna), [abuska](#abuska), [akvius-cagatayca](#akvius-cagatayca), [cagatay-batili-sozlukler](#cagatay-batili-sozlukler), [cagatay-izahli](#cagatay-izahli) |
@@ -1234,6 +1237,22 @@ Kuman-Kıpçakça tanığı. Halle baskısı (kamu malı, PDF); Kuun 1880 baskı
 - **Tanıkların yüzyılı:** 14. yy (sözlük tanıklarında varsayılan)
 - **Kimlik:** `codex-cumanicus`
 
+<a id="dankoff-kelly"></a>
+#### Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)
+
+<https://archive.org/details/CompendiumOfTheTurkicDialectsPartIII-MahmudAl-Kashghari>
+
+DLT'nin yazmadan yeniden okunmuş İngilizce yayını. 3. cilt bütün Türkçe kelimelerin dizinidir: okunuş, yazma sayfası, İngilizce anlam ve Arapça karşılık; ayrıca boy ve ağız dizini.
+
+**Nasıl kullanılır:** 3. cildin tam metninde ara (1. ve 2. cilt: ...Part1-..., ...PartII-...). Atıflardaki sayı DLT yazmasının sayfasıdır. OCR'da ä çoğu zaman a, ü ii, γ 7 ya da y, ŋ q çıkar.
+
+- **Diller:** Karahanlıca (Dîvânu Lugâti't-Türk, Kutadgu Bilig)
+- **İşe yaradığı yer:** Tarihî tanık biçimleri, Yaşayan dillerde biçim toplama, Ağız verisi
+- **Erişim:** açık · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
+- **Doğrulama:** 2026-12-23: üç cildin tam metni açıldı (HTTP 200); 3. cilt dizini Clauson'un DLT biçimleriyle karşılaştırıldı. Clauson'dan sonra yazmadan yapılmış ayrı bir okuma olduğu için bağımsız sayılır. Atıf biçimleri OCR'dan düzeltilerek yazıldı.
+- **Tanıkların yüzyılı:** 11. yy (sözlük tanıklarında varsayılan)
+- **Kimlik:** `dankoff-kelly`
+
 <a id="kitab-idrak"></a>
 #### Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)
 
@@ -1711,7 +1730,7 @@ Eski Türkçe ve Eski Uygurca sözlüğü (Nadelyaev vd., 676 s.).
 - **Diller:** Eski Türkçe (Göktürk ve Uygur metinleri), Karahanlıca (Dîvânu Lugâti't-Türk, Kutadgu Bilig)
 - **İşe yaradığı yer:** Tarihî tanık biçimleri
 - **Erişim:** kısmen · **Biçim:** pdf · **Güven:** yüksek · **Durum:** bu ortamdan açıldı · **Ortam:** izinli
-- **Doğrulama:** 2026-11-12: altaica PDF'i açıldı (HTTP 200/206).
+- **Doğrulama:** 2026-11-12: altaica PDF'i açıldı (HTTP 200/206). 2026-12-23: metin katmanı https://archive.org/details/dtslovar ve /details/2-.-2016 üzerinden okundu; Latin harfli madde başları OCR'da Kirile bozulur, Rusça anlam ve alfabetik yerle bulundu. Kutadgu Bilig atıfları QBN/QBK/QBH, Atebetü'l-Hakayık atıfları Юг. Beyit numarası değil yazma sayfası verdiği için Clauson'un gösterdiği beyitle birebir eşlenmez, eserdeki kelimeyi doğrular.
 - **Kimlik:** `dts`
 
 <a id="abuska"></a>

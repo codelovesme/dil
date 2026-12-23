@@ -9,7 +9,7 @@ etimoloji: Ana Türkçe *kem, soru gövdesi *ka-'dan türemiştir (krş. kaç, k
   Türkçede ünlü daralmış (kim), Kıpçak-Bulgar, Altay ve Yenisey dillerinde e korunmuş (kem);
   Çuvaşça kam, Volga Bulgarcası kem. Eski Türkçeden beri "kim ki, ki" anlamında ilgi zamiri
   ve bağlaç olarak da kullanılır (ki'nin kaynağı); kimse, kimerse, kimesne türevleri.
-kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; dinar-2015; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; tor-2014
+kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; dinar-2015; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; tor-2014; dankoff-kelly
 
 taniklar:
   - dil: otk
@@ -26,11 +26,11 @@ taniklar:
     yuzyil: 11
     bicim: kim
     metin: Dîvânu Lugâti't-Türk
-    kaynak: dlt; clauson
-    atif: DLT I 338
+    kaynak: dlt; clauson; dankoff-kelly
+    atif: 'DLT I 338; Dankoff & Kelly 1985, dizin, madde kim 170'
     kaydeden: Kâşgarlı Mahmud
     not: Yazmada aşağı yukarı yarı yarıya kim ve uzun ünlüyle kīm; tekil ve çoğul için.
-    denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}
+    denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}
   - dil: oguz
     boy: Oğuz
     yuzyil: 11

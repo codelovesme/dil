@@ -8,11 +8,11 @@ kavramlar:
 etimoloji: 'Clauson *am + -tı olarak çözümler; yalın am bugün Tuvaca, Hakasça ve Şorcada yaşar (s.
   156). Kâşgarlı Oğuzların émdi dediğini yazar. Baştaki ş- ''işte'' anlamlı uş''tan gelir: uş imdi
   > şimdi (Nişanyan).'
-kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: amtı, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 156 (Kül Tigin, Doğu 9); Wilkens 2021, madde amtı', yazi: 𐰢𐱃𐰃, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: amdı, kaynak: clauson, atif: Clauson s. 157 (Kaş. I 125), yazi: امدی, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: amdı, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 157 (Kaş. I 125); Dankoff & Kelly 1985, dizin, madde ämdi 75', yazi: امدی, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: emdi, kaynak: clauson, atif: 'Clauson s. 157 (CCI, CCG)', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: emdi, kaynak: clauson, atif: Clauson s. 157 (San. 114v), yazi: ایمدی, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: şimdi, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/äm-; sayfanın kaynakları: yok', yazi: شمدی, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}

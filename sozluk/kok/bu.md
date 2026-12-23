@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 11/89 · duraklar 5/7 · tanık 50 (kaynaklı %100) · kaynak 24 · yabancı kayıt 2 · denetim ✓23 ◑1 ◐26**
+**seviye 0 · diller 30/40 · ağızlar 11/89 · duraklar 5/7 · tanık 50 (kaynaklı %100) · kaynak 25 · yabancı kayıt 2 · denetim ✓24 ◑1 ◐25**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -33,7 +33,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 |---|---|---|---|---|---|---|---|---|
 | 8. yy | Eski Türkçe | Orhon, Moğolistan | **bu** |  | Göktürk yazıtları |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972 | ✓ doğrulandı |
 | 9.–14. yy | Eski Türkçe | Turfan | **bu** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Wilkens 2021, madde bo | ◑ kısmen |
-| 11. yy | Karahanlıca | Kâşgar | **bu** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Kâşgar | **bu** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Dankoff & Kelly 1985, dizin, madde bu 535 | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **bu** |  | Atebetü'l-Hakayık; Karahanlıca Kur'an tefsiri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
 | 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **bu** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 50, 14 | ◐ tek kaynak |
 | 13. yy | Harezm Türkçesi ve Çağatayca | Harezm | **bu** |  | Harezm Türkçesi metinleri; Oğuz Kağan destanı |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
@@ -113,6 +113,7 @@ Notlar:
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 6 tanık
 - [Dinar, T. 2015 — Anadolu ağızlarında görülen geçmiş zaman ve dilek-şart kipi 3. teklik şahıs çekimlerinde görülen /n/ sesi (TAED 53)](../../kaynaklar/KAYNAKLAR.md#dinar-2015) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Nadjip 1979 — XIV. yüzyıl Türk dillerinin tarihî-karşılaştırmalı sözlüğü (Rusça)](../../kaynaklar/KAYNAKLAR.md#najip-xiv) — 1 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık

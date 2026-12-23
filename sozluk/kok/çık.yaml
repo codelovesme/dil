@@ -8,10 +8,10 @@ kavramlar:
 etimoloji: Ortak Türkçe *čïk- 'çıkmak'. 11. yüzyıldan önce tanıklanmamıştır; Eski Türkçede yerine
   tašık- (taş 'dış') kullanılır. čïk-'ın tašık-'tan kısaldığı öne sürülmüştür, Clauson (s. 405) bunu
   rastlantı sayar. Kazak, Karakalpak ve Nogaycada şık-, Başkurtçada sık-.
-kaynak: clauson; wiktionary-ana-turkce; tdk-portal
+kaynak: clauson; wiktionary-ana-turkce; tdk-portal; dankoff-kelly
 
 taniklar:
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: çık, kaynak: clauson, atif: Clauson s. 405 (Kaş. II 17), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: çık, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 405 (Kaş. II 17); Dankoff & Kelly 1985, dizin, madde čïq- 273', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: çık, kaynak: clauson, atif: 'Clauson s. 405 (CCI, CCG)', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: çık, kaynak: clauson, atif: Clauson s. 405 (San. 218v), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: çık, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/čïk-; sayfanın kaynakları: clauson, nisanyan, rasanen', yazi: چِیقْمَقْ, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}

@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 12/40 · ağızlar 0/89 · duraklar 4/7 · tanık 16 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓10 ◐6**
+**seviye 0 · diller 12/40 · ağızlar 0/89 · duraklar 4/7 · tanık 16 (kaynaklı %100) · kaynak 8 · yabancı kayıt 0 · denetim ✓11 ◐5**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -32,7 +32,7 @@ Tanığı olmayan diller: Çuvaşça, Türkiye Türkçesi, Gagavuzca, Balkan Gag
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **ini** | 𐰃𐰤𐰃 | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 170 (Kül Tigin, Doğu); Wilkens 2021, madde ini | ✓ doğrulandı |
-| 11. yy | Karahanlıca |  | **ini** | اِنٖی | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 170 (Kaş. I 93) | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **ini** | اِنٖی | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 170 (Kaş. I 93); Dankoff & Kelly 1985, dizin, madde ini 59 | ✓ doğrulandı |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **ini** | اینی | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/ini; sayfanın kaynakları: clauson, estja, rasanen, tenishev; Yeni Tarama Sözlüğü (1983), madde ini | ✓ doğrulandı |
 | 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **ini** | اینی | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 170 (San. 118r) | ◐ tek kaynak |
 
@@ -67,4 +67,5 @@ Notlar:
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık

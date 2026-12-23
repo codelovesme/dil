@@ -7,10 +7,10 @@ kavramlar:
 etimoloji: Kâşgarlı'ya göre Oğuzca tegül, Argu dilindeki dāġ ol 'değil o' sözünden alınmıştır (Kaş.
   III 153). Clauson bunu halk etimolojisine benzetir ama doğru olabileceğini söyler; kelimeyi 'Batılı'
   sayar (s. 480).
-kaynak: clauson; northeuralex; tdk-portal; nisanyan; elegant-lexicon; tatoeba
+kaynak: clauson; northeuralex; tdk-portal; nisanyan; elegant-lexicon; tatoeba; dankoff-kelly
 
 taniklar:
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk (Oğuzca diye), bicim: tegül, kaynak: clauson, atif: Clauson s. 480 (Kaş. I 393; III 153), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk (Oğuzca diye), bicim: tegül, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 480 (Kaş. I 393; III 153); Dankoff & Kelly 1985, dizin, madde tägül 198', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: dewül, kaynak: clauson, atif: Clauson s. 480 (CCG), yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: eski-anadolu, yuzyil: 14-16, metin: Osmanlı metinleri (Tarama Sözlüğü), bicim: degül, kaynak: clauson, atif: Clauson s. 480 (TTS I 188), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: tur, bicim: değil, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''not'': -mi-/değil; TDK Güncel Türkçe Sözlük, madde değil; Nişanyan Sözlük, madde değil; apertium-tur.tur.lexc: anlamı "not"; tatoeba tur_sentences: 18381 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}

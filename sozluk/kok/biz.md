@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 34/40 · ağızlar 10/89 · duraklar 7/7 · tanık 57 (kaynaklı %98) · kaynak 30 · yabancı kayıt 2 · denetim ✓33 ◑2 ◐20 ✗1 ⚠1**
+**seviye 0 · diller 34/40 · ağızlar 10/89 · duraklar 7/7 · tanık 57 (kaynaklı %98) · kaynak 31 · yabancı kayıt 2 · denetim ✓34 ◑2 ◐19 ✗1 ⚠1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -33,7 +33,7 @@ Tanığı olmayan diller: Sibirya Tatarcası, İli Türkçesi, Duhaca (Tsaatan),
 |---|---|---|---|---|---|---|---|---|
 | 8. yy | Eski Türkçe | Orhon, Moğolistan | **biz** | 𐰋𐰃𐰕 | Kül Tigin, Bilge Kağan ve Tonyukuk yazıtları |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/bīz; sayfanın kaynakları: yok | ✓ doğrulandı |
 | 8.–14. yy | Eski Türkçe | Turfan ve Dunhuang | **biz** |  | Maniheist, Budist ve hukuk belgeleri (Eski Uygurca) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/bīz; sayfanın kaynakları: yok | ✓ doğrulandı |
-| 11. yy | Karahanlıca | Kâşgar | **biz** | بِزْ | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT I 325 | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Kâşgar | **biz** | بِزْ | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT I 325; Dankoff & Kelly 1985, dizin, madde biz 163 | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **biz** |  | Karahanlıca Kur'an tefsiri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
 | 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **biz** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 50, 9 | ◐ tek kaynak |
 | 13.–15. yy | Eski Anadolu Türkçesi | Anadolu | **biz** | بز | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/bīz; sayfanın kaynakları: yok | ◑ kısmen |
@@ -118,6 +118,7 @@ Notlar:
 - [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Ağıralioğlu & Akçan 2025 — Türkçe kişi zamirlerinin bazı dil ve lehçelerdeki kişi zamirleriyle karşılaştırılması](../../kaynaklar/KAYNAKLAR.md#agiralioglu-akcan-2025) — 2 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Nadjip 1979 — XIV. yüzyıl Türk dillerinin tarihî-karşılaştırmalı sözlüğü (Rusça)](../../kaynaklar/KAYNAKLAR.md#najip-xiv) — 1 tanık

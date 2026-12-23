@@ -8,7 +8,7 @@ kavramlar:
 etimoloji: ne soru zamirinin -çük ekli türevi. Eski Türkçeden beri "nasıl" ve "niçin" anlamında;
   Kâşgarlı'da Yabaku ağzında "niçin". Kıpçak-Bulgar (niçek, nisek), Kuman (neçik), Kumuk,
   Karay, Salar ve Uygurca biçimler bu kökten.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly
 
 taniklar:
   - dil: otk
@@ -24,11 +24,11 @@ taniklar:
     yuzyil: 11
     bicim: neçük
     metin: Dîvânu Lugâti't-Türk
-    kaynak: dlt; clauson
-    atif: DLT I 392
+    kaynak: dlt; clauson; dankoff-kelly
+    atif: 'DLT I 392; Dankoff & Kelly 1985, dizin, madde näčük 197'
     kaydeden: Kâşgarlı Mahmud
     anlam: '"niçin" (Yabaku ağzında)'
-    denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}
+    denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}
   - dil: xqa
     yuzyil: 13
     bicim: neçük

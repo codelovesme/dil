@@ -7,11 +7,11 @@ kavramlar:
 - butun
 etimoloji: büt- 'bitmek, tamamlanmak' + -ün (Wiktionary; Nişanyan). Asıl anlam 'tam, eksiksiz'dir
   (Clauson s. 306); 'hepsi' anlamı sonradan gelişmiştir.
-kaynak: clauson; wilkens-eski-uygurca; tdk-portal; nisanyan; wiktionary-ana-turkce
+kaynak: clauson; wilkens-eski-uygurca; tdk-portal; nisanyan; wiktionary-ana-turkce; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: bütün, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 306; Wilkens 2021, madde bütün', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: bütün, kaynak: clauson, atif: Clauson s. 306, anlam: 'tam, sağlam, güvenilir', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: bütün, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 306; Dankoff & Kelly 1985, dizin, madde bütün 201', anlam: 'tam, sağlam, güvenilir', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: bütün, kaynak: clauson, atif: 'Clauson s. 306 (CCI, CCG)', anlam: 'tam, bütün', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: bütün, kaynak: clauson, atif: Clauson s. 306 (San. 130v), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: tur, bicim: bütün, kaynak: tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'TDK Güncel Türkçe Sözlük, madde bütün; Nişanyan Sözlük, madde bütün; apertium-tur.tur.lexc: anlamı "the whole"; tatoeba tur_sentences: 4704 kez; UD_Turkish-BOUN/IMST: baş biçim; Wiktionary Reconstruction:Proto-Turkic/bütün; sayfanın kaynakları: yok', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [tdk-portal, nisanyan, apertium, wiktionary-ana-turkce]}}

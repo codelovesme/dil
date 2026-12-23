@@ -7,7 +7,7 @@ kavramlar:
 - ufle
 etimoloji: Ana Türkçe *ēs- 'esmek'. Oğuz, Kıpçak ve Karluk dillerinde (es-, is-, äs-, ös-);
   Halaçça häs-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; dts
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var', bicim: äs, dil: aze, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -24,8 +24,8 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', bicim: äs, dil: uig, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: es, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: ĕs, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: es, anlam: esmek (rüzgâr); savurmak (tahıl), metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT I 165 (Clauson, 1 es-)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
-  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: es, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 63 (Clauson, 1 es-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: es, anlam: esmek (rüzgâr); savurmak (tahıl), metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 165 (Clauson, 1 es-); Dankoff & Kelly 1985, dizin, madde äs- 93', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
+  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: es, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 63 (Clauson, 1 es-); DTS 1969, madde ES- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: es, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 61, 84 (Clauson, 1 es-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: es, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 52; Nehcü''l-Feradis 343 (Clauson, 1 es-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: es, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 44, 8 (Clauson, 1 es-)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}

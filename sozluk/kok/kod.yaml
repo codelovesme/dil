@@ -8,11 +8,11 @@ kavramlar:
 etimoloji: Eski Türkçe kod- 'aşağı koymak, bırakmak, vazgeçmek' (Clauson s. 595; Wiktionary *ko-
   + -d diye çözümler). Bugün hemen her yerde koy-; Çuvaşça xur- (d > r), Sarı Uygurca kuz- eski -d-'yi
   gösterir.
-kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; wiktionary-ana-turkce
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; wiktionary-ana-turkce; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: kod, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 595 (Eski Uygurca); Wilkens 2021, madde kod-', anlam: 'koymak, bırakmak', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: koḏ, kaynak: clauson, atif: Clauson s. 595 (Kaş. III 440), yazi: قُذْماقْ, anlam: bırakmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: koḏ, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 595 (Kaş. III 440); Dankoff & Kelly 1985, dizin, madde qoδ- 634', yazi: قُذْماقْ, anlam: bırakmak, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: koy, kaynak: clauson, atif: 'Clauson s. 596 (CCI, CCG)', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: tur, bicim: koy, yazi: koymak, kaynak: northeuralex; tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''put'': koymak, ''lay'': koymak/yatırmak; TDK Güncel Türkçe Sözlük, madde koymak; apertium-tur.tur.lexc: anlamı "put"; tatoeba tur_sentences: 275 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, apertium]}}
   - {dil: aze, bicim: koy, yazi: qoymaq, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''put'': qoymaq, ''lay'': qoymaq; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 11 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}

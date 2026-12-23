@@ -5,7 +5,7 @@
   "kavram": 302,
   "kok": 861,
   "tanik": 9242,
-  "kaynak": 198,
+  "kaynak": 199,
   "dil": 40
  },
  "sayfalar": [
@@ -26205,6 +26205,14 @@
    "alt": "dts",
    "yol": "kaynaklar/KAYNAKLAR.md#dts",
    "ozet": "Eski Türkçe ve Eski Uygurca sözlüğü (Nadelyaev vd., 676 s.).",
+   "anahtar": []
+  },
+  {
+   "t": "kaynak",
+   "ad": "Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)",
+   "alt": "dankoff-kelly",
+   "yol": "kaynaklar/KAYNAKLAR.md#dankoff-kelly",
+   "ozet": "DLT'nin yazmadan yeniden okunmuş İngilizce yayını. 3. cilt bütün Türkçe kelimelerin dizinidir: okunuş, yazma sayfası, İngilizce anlam ve Arapça karşılık; ayrıca",
    "anahtar": []
   },
   {

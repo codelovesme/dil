@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 11/40 · ağızlar 0/89 · duraklar 3/7 · tanık 14 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓7 ◑4 ◐3**
+**seviye 0 · diller 11/40 · ağızlar 0/89 · duraklar 3/7 · tanık 14 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓8 ◑4 ◐2**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -30,7 +30,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
-| 11. yy | Karahanlıca |  | **tegül** |  | Dîvânu Lugâti't-Türk (Oğuzca diye) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 480 (Kaş. I 393; III 153) | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **tegül** |  | Dîvânu Lugâti't-Türk (Oğuzca diye) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 480 (Kaş. I 393; III 153); Dankoff & Kelly 1985, dizin, madde tägül 198 | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **dewül** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 480 (CCG) | ◐ tek kaynak |
 | 14.–16. yy | Eski Anadolu Türkçesi |  | **degül** |  | Osmanlı metinleri (Tarama Sözlüğü) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 480 (TTS I 188) | ◐ tek kaynak |
 
@@ -59,6 +59,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 7 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 3 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık
 - [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık

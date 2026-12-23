@@ -9,11 +9,11 @@ etimoloji: Ana Türkçe *ȫŕ 'öz, kendi; iç'. Clauson'a göre asıl anlam ins
   'ruh'tur; buradan 'kendi' gelişmiştir. Oğuz (doğu), Kıpçak ve Karluk dillerinde iyelik ekiyle dönüşlülük
   zamiridir (özüm, özi). Sahaca ve Dolganca üös, Çuvaşça var 'iç, orta' anlamında kaldığı için bu
   kavrama yazılmadı.
-kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; yeni-tarama-sozlugu
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; yeni-tarama-sozlugu; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: öz, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 278 (Göktürk yazıtları; Irk Bitig 8, 46, 47, 55); Wilkens 2021, madde öz', yazi: 𐰇𐰔, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: öz, kaynak: clauson, atif: Clauson s. 278 (Kaş. I 46), yazi: اُوزْ, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: öz, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 278 (Kaş. I 46); Dankoff & Kelly 1985, dizin, madde öz 34', yazi: اُوزْ, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: öz, kaynak: clauson, atif: Clauson s. 278 (CCG), yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: öz, kaynak: clauson, atif: Clauson s. 278 (San. 73v), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: öz, kaynak: clauson; wiktionary-ana-turkce, atif: 'Clauson s. 278 (TTS I 572-574); Wiktionary Reconstruction:Proto-Turkic/ȫrᶻ; sayfanın kaynakları: clauson, nisanyan, rasanen', yazi: اوز, denetim: {durum: tek-kaynak, bicim: [clauson, wiktionary-ana-turkce], anlam: [clauson, wiktionary-ana-turkce]}}

@@ -6,11 +6,11 @@ kavramlar:
 - nicin
 etimoloji: Clauson'a göre negülük (negü 'ne' + -lük) kısalması (s. 777). Bugün kuzeybatı Kazakçada
   ve Kırgızcada nelikten olarak kalmıştır (Clauson). Tatarca nik'in bu köke bağlanması bizim tahminimizdir.
-kaynak: clauson; wilkens-eski-uygurca
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: nelük, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 777 (Irk Bitig 57; M I 33, 20); Wilkens 2021, madde nägülük', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: nelük, kaynak: clauson, atif: Clauson s. 777 (Kaş. I 392; KB 241), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: nelük, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 777 (Kaş. I 392; KB 241); Dankoff & Kelly 1985, dizin, madde nälük 197', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: tat, bicim: nik, yazi: ник, kaynak: apertium; tatoeba, atif: 'apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 42 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
 
 yok: {}

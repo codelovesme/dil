@@ -7,7 +7,7 @@ kavramlar:
 - var
 etimoloji: Ana Türkçe *bār 'var'. Bütün kollarda (bar, var, bor, par; Saha baar); Oğuz'da
   v- ile var; Çuvaşça pur.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu
+kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu; dankoff-kelly; dts
 
 taniklar:
   - dil: eski-anadolu
@@ -48,9 +48,9 @@ taniklar:
   - {atif: 'apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 35 kez; UD_Yakut-YKTDT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/bār; sayfanın kaynakları: yok', bicim: baar, dil: sah, kaynak: wiktionary-ana-turkce; apertium; tatoeba; universal-dependencies, yazi: баар, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, tatoeba, universal-dependencies], anlam: [wiktionary-ana-turkce]}}
   - {dil: otk, yer: Orhon, yuzyil: 8, bicim: bar, metin: Orhon yazıtları, kaynak: clauson; wilkens-eski-uygurca, atif: 'I S 9; II N 7; T 10 (Clauson, ba:r); Wilkens 2021, madde bar', not: özüm kutım bar üçün 'kendimde kut olduğu için'., denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: otk, yuzyil: 8-14, bicim: bar, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'Suci 5; PP 6; USp. 1 (Clauson, ba:r); Wilkens 2021, madde bar', not: bar yok 'zengin ve yoksul'; 'ölürsem' anlamında bar yok bol-., denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: baar, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT III 147 (Clauson, ba:r)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: Kâşgarlı Arapça laysa'nın ve Türkçe yook'un karşıtı diye tanımlar., denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: baar, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 147 (Clauson, ba:r); Dankoff & Kelly 1985, dizin, madde bār 508', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: Kâşgarlı Arapça laysa'nın ve Türkçe yook'un karşıtı diye tanımlar., denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: bar, anlam: var; varlık, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 15, 56, 195 (Clauson, ba:r)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: xqa, yuzyil: 13, bicim: bar, metin: Atebetü'l-Hakayık, kaynak: clauson, atif: 'At. 10 (Clauson, ba:r)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 13, bicim: bar, metin: Atebetü'l-Hakayık, kaynak: clauson; dts, atif: 'At. 10 (Clauson, ba:r); DTS 1969, madde BAR (Юг)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: bar, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 90 (Clauson, ba:r)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: baar, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 18, 2; 56, 9 (Clauson, ba:r)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, not: '''evet'' karşılığı olarak da baar.', denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yuzyil: 16-18, bicim: bar, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 126 (Clauson, ba:r)', not: Abuşka var ile açıklar., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

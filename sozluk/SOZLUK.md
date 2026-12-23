@@ -14,7 +14,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [aday](kok/aday.md) | Güney Sibirya dillerinde "köpek" | 0 | 30/40 | 1/89 | 0/7 | 3 | %100 | ✓3 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [adın](kok/adın.md) | "başka" | 0 | 29/40 | 1/89 | 1/7 | 3 | %100 | ✓2 ◐1 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [aga](kok/aga.md) | "ağabey; baba" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ◐2 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ak-fiil](kok/ak-fiil.md) | "akmak" | 0 | 27/40 | 1/89 | 6/7 | 38 | %100 | ✓20 ◑1 ◐17 | 12 | 8. yy | Eski Anadolu Türkçesi |
+| [ak-fiil](kok/ak-fiil.md) | "akmak" | 0 | 27/40 | 1/89 | 6/7 | 38 | %100 | ✓22 ◑1 ◐15 | 14 | 8. yy | Eski Anadolu Türkçesi |
 | [ak](kok/ak.md) | "ak, beyaz" | 0 | 29/40 | 1/89 | 2/7 | 28 | %100 | ✓19 ◑1 ◐8 | 7 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [akkaş](kok/akkaş.md) | Tofacada "çiçek" | 0 | 19/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [akşam](kok/akşam.md) | akşam | 0 | 9/40 | 0/89 | 1/7 | 10 | %100 | ✓5 ◑2 ◐3 | 7 | 15. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Osmanlıca |
@@ -22,13 +22,13 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [alama](kok/alama.md) | Başkurtçada "kötü" | 0 | 26/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [altı](kok/altı.md) | "altı (sayı)" | 0 | 29/40 | 0/89 | 6/7 | 36 | %100 | ✓17 ◑3 ◐16 | 8 | 8. yy | Eski Anadolu Türkçesi |
 | [alın](kok/alın.md) | "alın" | 0 | 17/40 | 0/89 | 2/7 | 8 | %100 | ✓4 ◐4 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [amtı](kok/amtı.md) | şimdi | 0 | 27/40 | 0/89 | 5/7 | 32 | %100 | ✓17 ◑3 ◐12 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
+| [amtı](kok/amtı.md) | şimdi | 0 | 27/40 | 0/89 | 5/7 | 32 | %100 | ✓18 ◑3 ◐11 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
 | [ana](kok/ana.md) | "anne" | 0 | 29/40 | 1/89 | 1/7 | 23 | %100 | ✓18 ◐5 | 5 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [anda](kok/anda.md) | "orada" | 0 | 30/40 | 1/89 | 1/7 | 24 | %100 | ✓11 ◐13 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [anzĕr](kok/anzĕr.md) | Çuvaşçada "dar" | 0 | 27/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [apa](kok/apa.md) | Salarcada "baba" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [arağas](kok/arağas.md) | Sahacada "sarı" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [arka](kok/arka.md) | "sırt, arka" | 0 | 30/40 | 1/89 | 6/7 | 36 | %100 | ✓17 ◑1 ◐18 | 12 | 8. yy | Eski Anadolu Türkçesi |
+| [arka](kok/arka.md) | "sırt, arka" | 0 | 30/40 | 1/89 | 6/7 | 36 | %100 | ✓19 ◑1 ◐16 | 14 | 8. yy | Eski Anadolu Türkçesi |
 | [arkan](kok/arkan.md) | "urgan, kalın ip" | 0 | 26/40 | 1/89 | 0/7 | 4 | %100 | ✓3 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [art](kok/art.md) | "artmak, artakalmak" | 0 | 30/40 | 1/89 | 1/7 | 4 | %100 | ✓1 ◐3 | 2 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [arğı](kok/arğı.md) | Tuvacada "dokumak, örmek" | 0 | 24/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -36,21 +36,21 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [arığ](kok/arığ.md) | "orman, koru" | 0 | 24/40 | 1/89 | 1/7 | 2 | %100 | ✓1 ◐1 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [as-it](kok/as-it.md) | Sahacada "itmek" | 0 | 28/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [at-fiil](kok/at-fiil.md) | "atmak" | 0 | 29/40 | 1/89 | 0/7 | 7 | %100 | ✓5 ◐2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [at-hayvan](kok/at-hayvan.md) | at (hayvan) | 0 | 26/40 | 0/89 | 6/7 | 32 | %100 | ✓19 ◐13 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [at-hayvan](kok/at-hayvan.md) | at (hayvan) | 0 | 26/40 | 0/89 | 6/7 | 32 | %100 | ✓20 ◐12 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi |
 | [at](kok/at.md) | "ad" | 0 | 29/40 | 1/89 | 4/7 | 33 | %100 | ✓32 ◐1 | 9 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [ata](kok/ata.md) | "baba" | 0 | 30/40 | 1/89 | 2/7 | 23 | %100 | ✓16 ◑1 ◐6 | 7 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [atla](kok/atla.md) | "atlamak" | 0 | 26/40 | 1/89 | 0/7 | 5 | %100 | ✓4 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [avval](kok/avval.md) | önce, ilk | 0 | 4/40 | 0/89 | 0/7 | 4 | %100 | ✓2 ◑2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ay](kok/ay.md) | "ay" | 0 | 30/40 | 1/89 | 3/7 | 33 | %100 | ✓23 ◑1 ◐9 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
 | [ayt](kok/ayt.md) | "söylemek" | 0 | 28/40 | 1/89 | 1/7 | 18 | %100 | ✓13 ◐5 | 6 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [az](kok/az.md) | az | 0 | 26/40 | 0/89 | 6/7 | 30 | %100 | ✓19 ◐11 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [az](kok/az.md) | az | 0 | 26/40 | 0/89 | 6/7 | 30 | %100 | ✓20 ◐10 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi |
 | [azır](kok/azır.md) | "yutmak" | 0 | 29/40 | 1/89 | 0/7 | 3 | %100 | ✓1 ◐2 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [aç](kok/aç.md) | "açmak" | 0 | 29/40 | 1/89 | 2/7 | 30 | %100 | ✓20 ◐10 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [aça](kok/aça.md) | Çuvaşçada "çocuk" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [açığ](kok/açığ.md) | "acı" | 0 | 29/40 | 0/89 | 5/7 | 56 | %100 | ✓23 ◐33 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [açığ](kok/açığ.md) | "acı" | 0 | 29/40 | 0/89 | 5/7 | 56 | %100 | ✓26 ◐30 | 13 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [añnal](kok/añnal.md) | Çulımcada "düşmek" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ača](kok/ača.md) | Sarı Uygurcada "baba" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ağır](kok/ağır.md) | "ağır" | 0 | 30/40 | 1/89 | 6/7 | 43 | %100 | ✓14 ◑1 ◐28 | 12 | 8. yy | Eski Anadolu Türkçesi |
+| [ağır](kok/ağır.md) | "ağır" | 0 | 30/40 | 1/89 | 6/7 | 43 | %100 | ✓16 ◑1 ◐26 | 14 | 8. yy | Eski Anadolu Türkçesi |
 | [ağız](kok/ağız.md) | "ağız" | 0 | 30/40 | 1/89 | 3/7 | 33 | %100 | ✓14 ◑1 ◐18 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
 | [aşa](kok/aşa.md) | "yemek (yemek yemek)" | 0 | 30/40 | 1/89 | 2/7 | 13 | %100 | ✓8 ◐5 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [aşe](kok/aşe.md) | evet | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -58,7 +58,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [bak](kok/bak.md) | "bakmak" | 0 | 30/40 | 1/89 | 2/7 | 11 | %100 | ✓7 ◑1 ◐3 | 6 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [bala](kok/bala.md) | "çocuk, yavru" | 0 | 28/40 | 1/89 | 1/7 | 20 | %100 | ✓13 ◐7 | 6 | 16. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca |
 | [balık](kok/balık.md) | "balık" | 0 | 28/40 | 1/89 | 2/7 | 29 | %100 | ✓27 ◑1 ◐1 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [bar-var](kok/bar-var.md) | "var (bulunan)" | 0 | 27/40 | 0/89 | 4/7 | 36 | %100 | ✓18 ◑4 ◐14 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Osmanlıca |
+| [bar-var](kok/bar-var.md) | "var (bulunan)" | 0 | 27/40 | 0/89 | 4/7 | 36 | %100 | ✓20 ◑4 ◐12 | 11 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Osmanlıca |
 | [bar](kok/bar.md) | "gitmek, varmak" | 0 | 30/40 | 1/89 | 3/7 | 30 | %100 | ✓20 ◐10 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [barça](kok/barça.md) | hep, hepsi | 0 | 9/40 | 0/89 | 1/7 | 10 | %100 | ✓5 ◑3 ◐2 | 4 | 9. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bas](kok/bas.md) | "basmak, adım atmak" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -67,15 +67,15 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [bazı](kok/bazı.md) | bazı | 0 | 7/40 | 0/89 | 0/7 | 7 | %100 | ✓2 ◑4 ◐1 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bağ](kok/bağ.md) | "bağ, ip" | 0 | 26/40 | 1/89 | 0/7 | 15 | %100 | ✓3 ◐12 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bağar](kok/bağar.md) | istemek | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [bağla](kok/bağla.md) | "bağlamak" | 0 | 30/40 | 1/89 | 2/7 | 34 | %100 | ✓16 ◐18 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [bağır](kok/bağır.md) | karaciğer; (Kazakça) kardeş | 0 | 27/40 | 1/89 | 6/7 | 38 | %100 | ✓24 ◑1 ◐13 | 14 | 8. yy | Eski Anadolu Türkçesi |
+| [bağla](kok/bağla.md) | "bağlamak" | 0 | 30/40 | 1/89 | 2/7 | 34 | %100 | ✓18 ◐16 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [bağır](kok/bağır.md) | karaciğer; (Kazakça) kardeş | 0 | 27/40 | 1/89 | 6/7 | 38 | %100 | ✓26 ◑1 ◐11 | 16 | 8. yy | Eski Anadolu Türkçesi |
 | [baş](kok/baş.md) | "baş" | 0 | 28/40 | 1/89 | 2/7 | 30 | %100 | ✓21 ◐9 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [başka](kok/başka.md) | "başka" | 0 | 29/40 | 1/89 | 0/7 | 21 | %100 | ✓14 ◐7 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bedük](kok/bedük.md) | "büyük" | 0 | 29/40 | 1/89 | 0/7 | 7 | %100 | ✓5 ◐2 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [begehee](kok/begehee.md) | Sahacada "dün" | 0 | 29/40 | 0/89 | 0/7 | 2 | %100 | ◐2 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bekle](kok/bekle.md) | beklemek | 0 | 4/40 | 0/89 | 0/7 | 4 | %100 | ✓1 ◑2 ◐1 | 6 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bel](kok/bel.md) | "bel" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ben](kok/ben.md) | birinci tekil şahıs zamiri ("ben") | 0 | 35/40 | 10/89 | 7/7 | 66 | %98 | ✓38 ◑2 ◐25 ⚠1 | 33 | 8. yy | — |
+| [ben](kok/ben.md) | birinci tekil şahıs zamiri ("ben") | 0 | 35/40 | 10/89 | 7/7 | 66 | %98 | ✓39 ◑2 ◐24 ⚠1 | 34 | 8. yy | — |
 | [ber](kok/ber.md) | "vermek" | 0 | 30/40 | 1/89 | 4/7 | 34 | %100 | ✓22 ◑2 ◐10 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [berk](kok/berk.md) | "sağlam, sert" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bet](kok/bet.md) | "yüz, yanak" | 0 | 26/40 | 1/89 | 0/7 | 3 | %100 | ✓3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -86,41 +86,41 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [bir](kok/bir.md) | bir sayısı (bir) | 0 | 30/40 | 1/89 | 2/7 | 32 | %100 | ✓31 ◐1 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [birle](kok/birle.md) | "ile, birlikte" | 0 | 29/40 | 1/89 | 2/7 | 26 | %100 | ✓18 ◐8 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bit](kok/bit.md) | "bit" | 0 | 27/40 | 0/89 | 2/7 | 29 | %100 | ✓26 ◐3 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [biz](kok/biz.md) | birinci çoğul şahıs zamiri ("biz") | 0 | 34/40 | 10/89 | 7/7 | 57 | %98 | ✓33 ◑2 ◐20 ✗1 ⚠1 | 30 | 8. yy | — |
+| [biz](kok/biz.md) | birinci çoğul şahıs zamiri ("biz") | 0 | 34/40 | 10/89 | 7/7 | 57 | %98 | ✓34 ◑2 ◐19 ✗1 ⚠1 | 31 | 8. yy | — |
 | [bod-boy](kok/bod-boy.md) | kendi (asıl anlamı: boy, beden) | 0 | 3/40 | 0/89 | 2/7 | 5 | %100 | ✓2 ◑1 ◐2 | 4 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bod](kok/bod.md) | Halaççada "sağ (yön)" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [boda](kok/boda.md) | Tuvacada "düşünmek" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [bol](kok/bol.md) | olmak | 0 | 29/40 | 0/89 | 6/7 | 36 | %100 | ✓21 ◑3 ◐12 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [bol](kok/bol.md) | olmak | 0 | 29/40 | 0/89 | 6/7 | 36 | %100 | ✓22 ◑3 ◐11 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi |
 | [boyun](kok/boyun.md) | "boyun" | 0 | 30/40 | 1/89 | 2/7 | 32 | %100 | ✓12 ◑1 ◐19 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [boğaz](kok/boğaz.md) | "boğaz" | 0 | 27/40 | 0/89 | 2/7 | 14 | %100 | ✓6 ◐8 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [boğaz](kok/boğaz.md) | "boğaz" | 0 | 27/40 | 0/89 | 2/7 | 14 | %100 | ✓8 ◐6 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bu yerde](kok/bu yerde.md) | "bu yerde" | 0 | 30/40 | 1/89 | 0/7 | 3 | %100 | ◐3 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [bu](kok/bu.md) | yakındakini gösteren işaret zamiri ("bu") | 0 | 30/40 | 11/89 | 5/7 | 50 | %100 | ✓23 ◑1 ◐26 | 24 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [bu](kok/bu.md) | yakındakini gösteren işaret zamiri ("bu") | 0 | 30/40 | 11/89 | 5/7 | 50 | %100 | ✓24 ◑1 ◐25 | 25 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [bugün](kok/bugün.md) | bugün | 0 | 19/40 | 0/89 | 1/7 | 20 | %100 | ✓13 ◑3 ◐4 | 7 | 9. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [buku](kok/buku.md) | Karaçay-Malkarcada "toz" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [bul](kok/bul.md) | "bulmak" | 0 | 30/40 | 1/89 | 5/7 | 16 | %100 | ✓6 ◐10 | 9 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [bul](kok/bul.md) | "bulmak" | 0 | 30/40 | 1/89 | 5/7 | 16 | %100 | ✓9 ◐7 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [bulıt](kok/bulıt.md) | "bulut" | 0 | 30/40 | 1/89 | 3/7 | 33 | %100 | ✓22 ◑1 ◐10 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
 | [bunda](kok/bunda.md) | "burada" | 0 | 30/40 | 1/89 | 2/7 | 26 | %100 | ✓14 ◑1 ◐11 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [buolbatax](kok/buolbatax.md) | Sahacada "değil" | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [burada](kok/burada.md) | "burada" | 0 | 30/40 | 1/89 | 0/7 | 3 | %100 | ✓2 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [burun](kok/burun.md) | burun; ön; önce | 0 | 30/40 | 1/89 | 5/7 | 41 | %100 | ✓28 ◑6 ◐7 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
+| [burun](kok/burun.md) | burun; ön; önce | 0 | 30/40 | 1/89 | 5/7 | 41 | %100 | ✓29 ◑6 ◐6 | 11 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
 | [buruo](kok/buruo.md) | Sahacada "duman" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [but](kok/but.md) | "but, bacak" | 0 | 30/40 | 1/89 | 0/7 | 4 | %100 | ✓1 ◐3 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [butık](kok/butık.md) | "dal" | 0 | 23/40 | 1/89 | 5/7 | 32 | %100 | ✓15 ◐17 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [butık](kok/butık.md) | "dal" | 0 | 23/40 | 1/89 | 5/7 | 32 | %100 | ✓16 ◐16 | 12 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [buz](kok/buz.md) | "buz" | 0 | 30/40 | 1/89 | 1/7 | 27 | %100 | ✓18 ◐9 | 5 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [buzla](kok/buzla.md) | "buzlanmak, donmak" | 0 | 28/40 | 1/89 | 0/7 | 9 | %100 | ✓3 ◐6 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bäli](kok/bäli.md) | evet | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◑1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bäläkäy](kok/bäläkäy.md) | Başkurtçada "küçük" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bök](kok/bök.md) | Türkmencede "sıçramak" | 0 | 26/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [börü](kok/börü.md) | kurt (hayvan) | 0 | 22/40 | 0/89 | 4/7 | 26 | %100 | ✓14 ◐12 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [börü](kok/börü.md) | kurt (hayvan) | 0 | 22/40 | 0/89 | 4/7 | 26 | %100 | ✓15 ◐11 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [bötä](kok/bötä.md) | Başkurt ve Tatarcada "hep" | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bür](kok/bür.md) | "tomurcuk; yaprak" | 0 | 27/40 | 1/89 | 0/7 | 5 | %100 | ✓4 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [bütün](kok/bütün.md) | bütün, tam; hep | 0 | 17/40 | 0/89 | 4/7 | 21 | %100 | ✓16 ◐5 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [bütün](kok/bütün.md) | bütün, tam; hep | 0 | 17/40 | 0/89 | 4/7 | 21 | %100 | ✓17 ◐4 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [büyü](kok/büyü.md) | "büyümek" | 0 | 29/40 | 1/89 | 0/7 | 4 | %100 | ✓3 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bırak](kok/bırak.md) | "bırakmak; atmak" | 0 | 29/40 | 1/89 | 0/7 | 3 | %100 | ✓2 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [bıs](kok/bıs.md) | Sahacada "kesmek" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [daara](kok/daara.md) | Tuva ve Tofacada "dikmek" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [daarta](kok/daarta.md) | Tuvacada "yarın" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [degül](kok/degül.md) | değil | 0 | 11/40 | 0/89 | 3/7 | 14 | %100 | ✓7 ◑4 ◐3 | 8 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
+| [degül](kok/degül.md) | değil | 0 | 11/40 | 0/89 | 3/7 | 14 | %100 | ✓8 ◑4 ◐2 | 9 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
 | [delik](kok/delik.md) | "delik" | 0 | 28/40 | 1/89 | 0/7 | 3 | %100 | ✓1 ◐2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [dombay](kok/dombay.md) | Nogaycada "kalın" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [dostak](kok/dostak.md) | Tofacada "alın" | 0 | 17/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -134,7 +134,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [eb](kok/eb.md) | "ev" | 0 | 27/40 | 1/89 | 3/7 | 27 | %100 | ✓16 ◑2 ◐9 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [ebe](kok/ebe.md) | Dolgancada "ırmak" | 0 | 26/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [edgü](kok/edgü.md) | "iyi" | 0 | 28/40 | 1/89 | 1/7 | 6 | %100 | ✓4 ◐2 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [egin](kok/egin.md) | "omuz" | 0 | 28/40 | 1/89 | 7/7 | 21 | %100 | ✓5 ◑3 ◐13 | 10 | 8. yy | — |
+| [egin](kok/egin.md) | "omuz" | 0 | 28/40 | 1/89 | 7/7 | 21 | %100 | ✓7 ◑3 ◐11 | 12 | 8. yy | — |
 | [ek-a-simdi](kok/ek-a-simdi.md) | "şimdiki-geniş zaman eki -A" | 0 | 17/40 | 0/89 | 0/7 | 12 | %100 | ✓12 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ek-a-zarf](kok/ek-a-zarf.md) | "zarf-fiil eki -A, -y" | 0 | 13/40 | 0/89 | 0/7 | 13 | %100 | ✓12 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ek-acak](kok/ek-acak.md) | "gelecek zaman eki -AcAk" | 0 | 7/40 | 0/89 | 0/7 | 6 | %100 | ✓3 ◐3 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -208,22 +208,22 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [ek-ıñ](kok/ek-ıñ.md) | "2. tekil iyelik eki -(I)ñ" | 0 | 24/40 | 0/89 | 0/7 | 23 | %100 | ✓12 ◐11 | 8 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ek-ıñlar](kok/ek-ıñlar.md) | "2. çoğul iyelik eki -(I)ñlAr (senli çoğul)" | 0 | 19/40 | 0/89 | 0/7 | 6 | %100 | ✓3 ◐3 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ek-ıñız](kok/ek-ıñız.md) | "2. çoğul iyelik eki -(I)ñIz" | 0 | 19/40 | 0/89 | 0/7 | 12 | %100 | ✓10 ◐2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ekşi](kok/ekşi.md) | "ekşi" | 0 | 23/40 | 0/89 | 3/7 | 8 | %100 | ✓2 ◐6 | 8 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [ekşi](kok/ekşi.md) | "ekşi" | 0 | 23/40 | 0/89 | 3/7 | 8 | %100 | ✓3 ◐5 | 9 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [elig](kok/elig.md) | "el" | 0 | 30/40 | 1/89 | 1/7 | 8 | %100 | ✓7 ◑1 | 6 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ellig](kok/ellig.md) | "elli (sayı)" | 0 | 24/40 | 0/89 | 6/7 | 35 | %100 | ✓15 ◑1 ◐19 | 10 | 8. yy | Eski Anadolu Türkçesi |
-| [em](kok/em.md) | "emmek (meme)" | 0 | 28/40 | 0/89 | 4/7 | 16 | %100 | ✓5 ◐11 | 9 | 11. yy | Eski Türkçe, Eski Anadolu Türkçesi, Osmanlıca |
+| [ellig](kok/ellig.md) | "elli (sayı)" | 0 | 24/40 | 0/89 | 6/7 | 35 | %100 | ✓16 ◑1 ◐18 | 11 | 8. yy | Eski Anadolu Türkçesi |
+| [em](kok/em.md) | "emmek (meme)" | 0 | 28/40 | 0/89 | 4/7 | 16 | %100 | ✓6 ◐10 | 10 | 11. yy | Eski Türkçe, Eski Anadolu Türkçesi, Osmanlıca |
 | [en-gir](kok/en-gir.md) | Başkurt, Tatar ve Kazak Türkçesinde "girmek" | 0 | 3/40 | 0/89 | 0/7 | 3 | %100 | ✓2 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [er](kok/er.md) | "er, erkek" | 0 | 28/40 | 1/89 | 2/7 | 29 | %100 | ✓16 ◐13 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ergi](kok/ergi.md) | "eski" | 0 | 27/40 | 1/89 | 0/7 | 7 | %100 | ✓2 ◐5 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [erin](kok/erin.md) | "dudak" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ermez](kok/ermez.md) | değil | 0 | 14/40 | 0/89 | 3/7 | 17 | %100 | ✓9 ◑1 ◐7 | 6 | 9. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Osmanlıca |
-| [erte](kok/erte.md) | erken, sabah; yarın | 0 | 28/40 | 1/89 | 2/7 | 25 | %100 | ✓15 ◑2 ◐8 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [es](kok/es.md) | "esmek, üflemek" | 0 | 29/40 | 1/89 | 4/7 | 21 | %100 | ✓10 ◐11 | 8 | 11. yy | Eski Türkçe, Eski Anadolu Türkçesi, Osmanlıca |
+| [erte](kok/erte.md) | erken, sabah; yarın | 0 | 28/40 | 1/89 | 2/7 | 25 | %100 | ✓16 ◑2 ◐7 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [es](kok/es.md) | "esmek, üflemek" | 0 | 29/40 | 1/89 | 4/7 | 21 | %100 | ✓12 ◐9 | 10 | 11. yy | Eski Türkçe, Eski Anadolu Türkçesi, Osmanlıca |
 | [eski](kok/eski.md) | "eski" | 0 | 27/40 | 1/89 | 2/7 | 21 | %100 | ✓15 ◐6 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [et-ad](kok/et-ad.md) | "et" | 0 | 29/40 | 1/89 | 2/7 | 32 | %100 | ✓20 ◑2 ◐10 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [et](kok/et.md) | etmek, yapmak | 0 | 30/40 | 1/89 | 1/7 | 15 | %100 | ✓9 ◑1 ◐5 | 6 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [evet](kok/evet.md) | evet | 0 | 2/40 | 0/89 | 1/7 | 3 | %100 | ✓1 ◑1 ◐1 | 6 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [eñek](kok/eñek.md) | "çene" | 0 | 23/40 | 1/89 | 5/7 | 25 | %100 | ✓6 ◐19 | 7 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [evet](kok/evet.md) | evet | 0 | 2/40 | 0/89 | 1/7 | 3 | %100 | ✓2 ◑1 | 7 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [eñek](kok/eñek.md) | "çene" | 0 | 23/40 | 1/89 | 5/7 | 25 | %100 | ✓7 ◐18 | 8 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [eşit](kok/eşit.md) | "işitmek" | 0 | 30/40 | 1/89 | 2/7 | 25 | %100 | ✓20 ◑1 ◐4 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [eşt](kok/eşt.md) | Tuva ve Tofacada "yüzmek" | 0 | 26/40 | 1/89 | 0/7 | 2 | %100 | ◐2 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [für](kok/für.md) | Salarcada "üflemek" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -250,17 +250,17 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [iedes](kok/iedes.md) | Sahacada "yanak" | 0 | 26/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [iieza](kok/iieza.md) | Halaççada "başka" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [iki](kok/iki.md) | i̇ki sayısı (iki) | 0 | 30/40 | 1/89 | 2/7 | 32 | %100 | ✓30 ◐2 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ilk](kok/ilk.md) | ilk; önce | 0 | 4/40 | 0/89 | 2/7 | 6 | %100 | ✓3 ◑2 ◐1 | 6 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [ilk](kok/ilk.md) | ilk; önce | 0 | 4/40 | 0/89 | 2/7 | 6 | %100 | ✓4 ◑2 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [imiges](kok/imiges.md) | Dolgancada "yumuşak" | 0 | 27/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ince](kok/ince.md) | "ince (uzun şey)" | 0 | 27/40 | 0/89 | 0/7 | 5 | %100 | ✓3 ◐2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ingek](kok/ingek.md) | inek | 0 | 20/40 | 0/89 | 6/7 | 26 | %100 | ✓10 ◑2 ◐14 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi |
-| [ini](kok/ini.md) | küçük erkek kardeş | 0 | 12/40 | 0/89 | 4/7 | 16 | %100 | ✓10 ◐6 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Osmanlıca |
+| [ingek](kok/ingek.md) | inek | 0 | 20/40 | 0/89 | 6/7 | 26 | %100 | ✓11 ◑2 ◐13 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [ini](kok/ini.md) | küçük erkek kardeş | 0 | 12/40 | 0/89 | 4/7 | 16 | %100 | ✓11 ◐5 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Osmanlıca |
 | [inşe](kok/inşe.md) | Çuvaşçada "uzak" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ipçi](kok/ipçi.md) | "eş, kadın" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [iri](kok/iri.md) | "çürümek" | 0 | 28/40 | 0/89 | 1/7 | 5 | %100 | ✓1 ◐4 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [isig](kok/isig.md) | "sıcak" | 0 | 29/40 | 1/89 | 3/7 | 25 | %100 | ✓15 ◑1 ◐9 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
-| [iste](kok/iste.md) | istemek; aramak; sormak | 0 | 28/40 | 1/89 | 5/7 | 12 | %100 | ✓4 ◑3 ◐5 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
-| [it](kok/it.md) | "itmek" | 0 | 28/40 | 0/89 | 5/7 | 30 | %100 | ✓11 ◑2 ◐17 | 8 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi |
+| [iste](kok/iste.md) | istemek; aramak; sormak | 0 | 28/40 | 1/89 | 5/7 | 12 | %100 | ✓4 ◑4 ◐4 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
+| [it](kok/it.md) | "itmek" | 0 | 28/40 | 0/89 | 5/7 | 30 | %100 | ✓12 ◑2 ◐16 | 9 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi |
 | [itii](kok/itii.md) | Sahacada "sıcak" | 0 | 29/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [izle](kok/izle.md) | izlemek, aramak; istemek | 0 | 2/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [iç-ad](kok/iç-ad.md) | "iç; karın" | 0 | 30/40 | 1/89 | 0/7 | 16 | %100 | ✓8 ◐8 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -280,8 +280,8 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [kal](kok/kal.md) | "kalmak" | 0 | 30/40 | 1/89 | 1/7 | 29 | %100 | ✓17 ◐12 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kala-iste](kok/kala-iste.md) | istemek | 0 | 3/40 | 0/89 | 0/7 | 3 | %100 | ✓2 ◑1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kalay](kok/kalay.md) | "nasıl?"; *ka- soru gövdesinden | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kalın](kok/kalın.md) | "kalın" | 0 | 28/40 | 1/89 | 6/7 | 33 | %100 | ✓16 ◑1 ◐16 | 9 | 8. yy | Eski Anadolu Türkçesi |
-| [kamug](kok/kamug.md) | hep, bütün | 0 | 1/40 | 0/89 | 3/7 | 4 | %100 | ✓3 ◐1 | 5 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca, Osmanlıca |
+| [kalın](kok/kalın.md) | "kalın" | 0 | 28/40 | 1/89 | 6/7 | 33 | %100 | ✓18 ◑1 ◐14 | 11 | 8. yy | Eski Anadolu Türkçesi |
+| [kamug](kok/kamug.md) | hep, bütün | 0 | 1/40 | 0/89 | 3/7 | 4 | %100 | ✓4 | 6 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca, Osmanlıca |
 | [kan](kok/kan.md) | "kan" | 0 | 30/40 | 1/89 | 4/7 | 33 | %100 | ✓29 ◑2 ◐2 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [kanat](kok/kanat.md) | "kanat; kanatlı" | 0 | 29/40 | 1/89 | 2/7 | 34 | %100 | ✓20 ◐14 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kanda](kok/kanda.md) | "nerede?"; kanı "hani, nerede" gövdesinden | 0 | 30/40 | 3/89 | 1/7 | 5 | %100 | ✓2 ◐3 | 3 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -297,18 +297,18 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [karı](kok/karı.md) | "yaşlı; karı, eş" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [karın](kok/karın.md) | "karın" | 0 | 30/40 | 1/89 | 3/7 | 11 | %100 | ✓6 ◑1 ◐4 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [karınca](kok/karınca.md) | "karınca" | 0 | 26/40 | 0/89 | 0/7 | 4 | %100 | ✓1 ◐3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [karındaş](kok/karındaş.md) | kardeş | 0 | 17/40 | 0/89 | 5/7 | 22 | %95 | ✓4 ◑8 ◐9 ⚠1 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
+| [karındaş](kok/karındaş.md) | kardeş | 0 | 17/40 | 0/89 | 5/7 | 22 | %95 | ✓5 ◑8 ◐8 ⚠1 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
 | [karışkır](kok/karışkır.md) | kurt (hayvan) | 0 | 8/40 | 0/89 | 0/7 | 8 | %100 | ✓6 ◐2 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kat](kok/kat.md) | Sayan dillerinde "rüzgâr" | 0 | 23/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [katkır](kok/katkır.md) | "kahkahayla gülmek" | 0 | 30/40 | 1/89 | 0/7 | 4 | %100 | ✓1 ◐3 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [katığ](kok/katığ.md) | "katı, sert" | 0 | 29/40 | 1/89 | 5/7 | 39 | %100 | ✓18 ◐21 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [katığ](kok/katığ.md) | "katı, sert" | 0 | 29/40 | 1/89 | 5/7 | 39 | %100 | ✓21 ◐18 | 13 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [kaya](kok/kaya.md) | "kaya; dağ" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kaybir](kok/kaybir.md) | bazı, kimi | 0 | 6/40 | 0/89 | 0/7 | 6 | %100 | ✓3 ◐3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kayda](kok/kayda.md) | "nerede?"; kayu "hangi" gövdesine bulunma eki | 0 | 30/40 | 3/89 | 2/7 | 23 | %100 | ✓14 ◐9 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kaydı](kok/kaydı.md) | "nasıl?"; kay- soru gövdesinden | 0 | 29/40 | 1/89 | 0/7 | 5 | %100 | ◐5 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kayu](kok/kayu.md) | "hangi" | 0 | 28/40 | 1/89 | 1/7 | 27 | %100 | ✓16 ◑1 ◐10 | 5 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kayăk](kok/kayăk.md) | Çuvaşçada "kuş" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kaz](kok/kaz.md) | "kazmak" | 0 | 30/40 | 1/89 | 5/7 | 40 | %100 | ✓16 ◐24 | 10 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [kaz](kok/kaz.md) | "kazmak" | 0 | 30/40 | 1/89 | 5/7 | 40 | %100 | ✓18 ◐22 | 12 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [kaç-soru](kok/kaç-soru.md) | kaç, ne kadar | 0 | 5/40 | 0/89 | 1/7 | 6 | %100 | ✓2 ◑1 ◐3 | 6 | 9. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kaç](kok/kaç.md) | "kaçmak, koşmak" | 0 | 29/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kaçan](kok/kaçan.md) | "ne zaman" | 0 | 30/40 | 1/89 | 2/7 | 31 | %100 | ✓17 ◑1 ◐13 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -325,38 +325,38 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [kem](kok/kem.md) | "ırmak" (Sayan) | 0 | 26/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kemik](kok/kemik.md) | "kemik" | 0 | 29/40 | 1/89 | 0/7 | 3 | %100 | ✓3 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kemiş](kok/kemiş.md) | "atmak" (Eski Türkçe) | 0 | 29/40 | 1/89 | 1/7 | 1 | %100 | ✓1 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kentü](kok/kentü.md) | kendi | 0 | 2/40 | 0/89 | 5/7 | 7 | %100 | ✓4 ◑1 ◐2 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Çağatayca |
+| [kentü](kok/kentü.md) | kendi | 0 | 2/40 | 0/89 | 5/7 | 7 | %100 | ✓5 ◑1 ◐1 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [kes](kok/kes.md) | "kesmek" | 0 | 30/40 | 1/89 | 2/7 | 30 | %100 | ✓19 ◐11 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [keskin](kok/keskin.md) | "keskin" | 0 | 28/40 | 0/89 | 0/7 | 3 | %100 | ✓3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ket](kok/ket.md) | "gitmek, ayrılmak" | 0 | 30/40 | 1/89 | 0/7 | 3 | %100 | ✓2 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [keyin](kok/keyin.md) | sonra, arkadan | 0 | 5/40 | 0/89 | 0/7 | 5 | %100 | ✓3 ◑1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kez](kok/kez.md) | "gezmek, dolaşmak" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kezik](kok/kezik.md) | bazı | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◑1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [keçe](kok/keçe.md) | akşam, gece; dün | 0 | 30/40 | 1/89 | 3/7 | 37 | %100 | ✓28 ◐9 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [keñ](kok/keñ.md) | "geniş" | 0 | 27/40 | 1/89 | 5/7 | 33 | %100 | ✓18 ◐15 | 10 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [keçe](kok/keçe.md) | akşam, gece; dün | 0 | 30/40 | 1/89 | 3/7 | 37 | %100 | ✓29 ◐8 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [keñ](kok/keñ.md) | "geniş" | 0 | 27/40 | 1/89 | 5/7 | 33 | %100 | ✓20 ◐13 | 12 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [keş](kok/keş.md) | "deri, post" | 0 | 29/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kibi](kok/kibi.md) | gibi | 0 | 13/40 | 0/89 | 3/7 | 16 | %100 | ✓11 ◑2 ◐3 | 7 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Osmanlıca |
-| [kim](kok/kim.md) | kişiyi soran soru zamiri ("kim"); eski dilde ilgi zamiri ve bağlaç da | 0 | 30/40 | 11/89 | 6/7 | 51 | %92 | ✓25 ◑1 ◐21 ⚠4 | 18 | 8. yy | Osmanlıca |
+| [kibi](kok/kibi.md) | gibi | 0 | 13/40 | 0/89 | 3/7 | 16 | %100 | ✓11 ◑3 ◐2 | 8 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Osmanlıca |
+| [kim](kok/kim.md) | kişiyi soran soru zamiri ("kim"); eski dilde ilgi zamiri ve bağlaç da | 0 | 30/40 | 11/89 | 6/7 | 51 | %92 | ✓26 ◑1 ◐20 ⚠4 | 19 | 8. yy | Osmanlıca |
 | [kin](kok/kin.md) | "göbek" | 0 | 29/40 | 1/89 | 0/7 | 4 | %100 | ✓2 ◐2 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kindik](kok/kindik.md) | "göbek" | 0 | 29/40 | 1/89 | 1/7 | 20 | %100 | ✓7 ◐13 | 4 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kini](kok/kini.md) | Sahaca ve Dolgancada "o" kişi zamiri; çoğulu kiniler | 0 | 29/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kir-üfle](kok/kir-üfle.md) | Kuzey Altaycada "üflemek" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kir](kok/kir.md) | girmek | 0 | 27/40 | 0/89 | 6/7 | 33 | %100 | ✓19 ◑2 ◐12 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [kir](kok/kir.md) | girmek | 0 | 27/40 | 0/89 | 6/7 | 33 | %100 | ✓20 ◑2 ◐11 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi |
 | [kirun](kok/kirun.md) | Halaççada "yüzmek" | 0 | 26/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kistee](kok/kistee.md) | Saha ve Dolgancada "saklamak" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kivĕ](kok/kivĕ.md) | Çuvaşçada "eski" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kiçig](kok/kiçig.md) | "küçük" | 0 | 27/40 | 1/89 | 2/7 | 27 | %100 | ✓15 ◐12 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kişi](kok/kişi.md) | "kişi, insan" | 0 | 24/40 | 1/89 | 2/7 | 25 | %100 | ✓23 ◐2 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kod](kok/kod.md) | koymak, bırakmak | 0 | 19/40 | 0/89 | 3/7 | 22 | %100 | ✓13 ◑4 ◐5 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [kod](kok/kod.md) | koymak, bırakmak | 0 | 19/40 | 0/89 | 3/7 | 22 | %100 | ✓14 ◑4 ◐4 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kodğu](kok/kodğu.md) | "sinek" (Eski Türkçe) | 0 | 26/40 | 1/89 | 1/7 | 2 | %100 | ◐2 | 1 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kohrhınak](kok/kohrhınak.md) | Tofacada "kadın" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kol-ad](kok/kol-ad.md) | "kol; el" | 0 | 30/40 | 1/89 | 1/7 | 29 | %100 | ✓26 ◐3 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kol](kok/kol.md) | "dilemek, istemek" | 0 | 28/40 | 1/89 | 1/7 | 2 | %100 | ◐2 | 1 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [konuş](kok/konuş.md) | konuşmak | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kork](kok/kork.md) | "korkmak" | 0 | 29/40 | 1/89 | 5/7 | 40 | %100 | ✓18 ◐22 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [kork](kok/kork.md) | "korkmak" | 0 | 29/40 | 1/89 | 5/7 | 40 | %100 | ✓20 ◐20 | 13 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [kovzak](kok/kovzak.md) | Uygurcada "ağaç kabuğu" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [koyaş](kok/koyaş.md) | "güneş" | 0 | 29/40 | 1/89 | 0/7 | 6 | %100 | ✓4 ◐2 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [koyn](kok/koyn.md) | koyun | 0 | 29/40 | 0/89 | 6/7 | 34 | %100 | ✓17 ◑2 ◐15 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [koyn](kok/koyn.md) | koyun | 0 | 29/40 | 0/89 | 6/7 | 34 | %100 | ✓18 ◑2 ◐14 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi |
 | [koş](kok/koş.md) | "koşmak" | 0 | 29/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◑1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ku](kok/ku.md) | Çuvaşçada "bu" | 0 | 30/40 | 11/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kucur](kok/kucur.md) | Karaycada "ekşi" | 0 | 23/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -368,9 +368,9 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [kurduk](kok/kurduk.md) | gibi | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kursak](kok/kursak.md) | "mide, karın" | 0 | 30/40 | 1/89 | 0/7 | 6 | %100 | ✓1 ◐5 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kurt](kok/kurt.md) | kurt, böcek; (Oğuz) kurt (hayvan) | 0 | 27/40 | 1/89 | 2/7 | 29 | %100 | ✓17 ◐12 | 10 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kuruğ](kok/kuruğ.md) | "kuru" | 0 | 30/40 | 1/89 | 5/7 | 39 | %100 | ✓18 ◐21 | 12 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [kuruğ](kok/kuruğ.md) | "kuru" | 0 | 30/40 | 1/89 | 5/7 | 39 | %100 | ✓20 ◐19 | 14 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [kurăk](kok/kurăk.md) | Çuvaşçada "ot" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kus](kok/kus.md) | "kusmak" | 0 | 26/40 | 0/89 | 5/7 | 35 | %100 | ✓16 ◐19 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [kus](kok/kus.md) | "kusmak" | 0 | 26/40 | 0/89 | 5/7 | 35 | %100 | ✓17 ◐18 | 12 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [kuttan](kok/kuttan.md) | Saha ve Dolgancada "korkmak" | 0 | 29/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kuş](kok/kuş.md) | "kuş" | 0 | 29/40 | 1/89 | 3/7 | 27 | %100 | ✓19 ◑1 ◐7 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
 | [käç](kok/käç.md) | Çulımcada "çocuk" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -396,8 +396,8 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [kün](kok/kün.md) | "gün; güneş" | 0 | 30/40 | 1/89 | 4/7 | 55 | %100 | ✓51 ◐4 | 9 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [küneş](kok/küneş.md) | "güneş" | 0 | 29/40 | 1/89 | 0/7 | 4 | %100 | ✓4 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [küse](kok/küse.md) | istemek, arzulamak | 0 | 2/40 | 0/89 | 1/7 | 3 | %100 | ✓2 ◐1 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [küt](kok/küt.md) | beklemek | 0 | 11/40 | 0/89 | 3/7 | 14 | %100 | ✓9 ◐5 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [küy](kok/küy.md) | "yanmak, kavrulmak" | 0 | 29/40 | 1/89 | 5/7 | 18 | %100 | ✓1 ◑1 ◐16 | 6 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [küt](kok/küt.md) | beklemek | 0 | 11/40 | 0/89 | 3/7 | 14 | %100 | ✓10 ◐4 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [küy](kok/küy.md) | "yanmak, kavrulmak" | 0 | 29/40 | 1/89 | 5/7 | 18 | %100 | ✓1 ◑2 ◐15 | 7 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [küöşü](kok/küöşü.md) | Halaççada "saklamak" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kăvapa](kok/kăvapa.md) | Çuvaşçada "göbek" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kıarağas](kok/kıarağas.md) | Saha ve Dolgancada "dar" | 0 | 27/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -408,9 +408,9 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [kır-fiil](kok/kır-fiil.md) | "kırmak" | 0 | 29/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kır](kok/kır.md) | "kır, sırt" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kırağ](kok/kırağ.md) | "kenar" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kırk](kok/kırk.md) | "kırk (sayı)" | 0 | 22/40 | 0/89 | 6/7 | 33 | %100 | ✓16 ◑2 ◐15 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [kırk](kok/kırk.md) | "kırk (sayı)" | 0 | 22/40 | 0/89 | 6/7 | 33 | %100 | ✓18 ◑2 ◐13 | 12 | 8. yy | Harezm ve Altın Orda Türkçesi |
 | [kısga](kok/kısga.md) | "kısa" | 0 | 28/40 | 1/89 | 2/7 | 27 | %100 | ✓15 ◐12 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [kız](kok/kız.md) | kız; kız evlat | 0 | 29/40 | 0/89 | 5/7 | 35 | %100 | ✓23 ◑1 ◐11 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Çağatayca |
+| [kız](kok/kız.md) | kız; kız evlat | 0 | 29/40 | 0/89 | 5/7 | 35 | %100 | ✓24 ◑1 ◐10 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [kızgın](kok/kızgın.md) | "kızgın, sıcak" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [kızıl](kok/kızıl.md) | "kızıl, kırmızı" | 0 | 30/40 | 1/89 | 3/7 | 31 | %100 | ✓20 ◑1 ◐10 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [kıçkıl](kok/kıçkıl.md) | Kazak ve Kırgızcada "ekşi" | 0 | 23/40 | 0/89 | 0/7 | 2 | %100 | ✓2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -426,7 +426,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [mimilux](kok/mimilux.md) | Salarcada "tüy" | 0 | 19/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [minnyiges](kok/minnyiges.md) | Saha ve Dolgancada "tatlı" | 0 | 26/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [miçex](kok/miçex.md) | Salarcada "yumuşak" | 0 | 27/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [miñ](kok/miñ.md) | "bin (sayı)" | 0 | 23/40 | 0/89 | 5/7 | 32 | %100 | ✓17 ◑1 ◐14 | 8 | 8. yy | Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi |
+| [miñ](kok/miñ.md) | "bin (sayı)" | 0 | 23/40 | 0/89 | 5/7 | 32 | %100 | ✓19 ◑1 ◐12 | 10 | 8. yy | Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi |
 | [mişe](kok/mişe.md) | Çuvaşçada "kaç" | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [mu-da](kok/mu-da.md) | de | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◑1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [mula](kok/mula.md) | Sarı Uygurcada "çocuk" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -439,27 +439,27 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [mĕnşĕn](kok/mĕnşĕn.md) | niçin | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [mıstı](kok/mıstı.md) | Karaçay-Malkarcada "ekşi" | 0 | 23/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [nan](kok/nan.md) | "ile" (ek) | 0 | 29/40 | 1/89 | 0/7 | 5 | %100 | ◐5 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ne](kok/ne.md) | nesneyi soran soru zamiri ("ne"); eski dilde "nasıl, niçin" anlamlarında da | 0 | 29/40 | 11/89 | 4/7 | 40 | %98 | ✓26 ◐13 ⚠1 | 19 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [ne](kok/ne.md) | nesneyi soran soru zamiri ("ne"); eski dilde "nasıl, niçin" anlamlarında da | 0 | 29/40 | 11/89 | 4/7 | 40 | %98 | ✓27 ◐12 ⚠1 | 20 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [nege](kok/nege.md) | niçin (neye) | 0 | 10/40 | 0/89 | 2/7 | 12 | %100 | ✓4 ◑4 ◐4 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [nek](kok/nek.md) | niçin | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [nelük](kok/nelük.md) | niçin | 0 | 1/40 | 0/89 | 2/7 | 3 | %100 | ✓1 ◑1 ◐1 | 4 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [nelük](kok/nelük.md) | niçin | 0 | 1/40 | 0/89 | 2/7 | 3 | %100 | ✓2 ◑1 | 5 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [nerede](kok/nerede.md) | "nerede?"; ne + yer + bulunma eki | 0 | 30/40 | 3/89 | 0/7 | 7 | %71 | ✓2 ◐3 ⚠2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [netäg](kok/netäg.md) | Halaççada "nasıl" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [neçe](kok/neçe.md) | kaç, ne kadar | 0 | 14/40 | 0/89 | 3/7 | 17 | %100 | ✓11 ◑1 ◐5 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [neçük](kok/neçük.md) | "nasıl?"; ne + küçültme/benzerlik eki | 0 | 29/40 | 1/89 | 5/7 | 20 | %100 | ✓12 ◐8 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [neçe](kok/neçe.md) | kaç, ne kadar | 0 | 14/40 | 0/89 | 3/7 | 17 | %100 | ✓12 ◑1 ◐4 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [neçük](kok/neçük.md) | "nasıl?"; ne + küçültme/benzerlik eki | 0 | 29/40 | 1/89 | 5/7 | 20 | %100 | ✓13 ◐7 | 12 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [neçün](kok/neçün.md) | niçin, neden | 0 | 3/40 | 0/89 | 2/7 | 5 | %100 | ✓2 ◑2 ◐1 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Osmanlıca |
-| [neñ](kok/neñ.md) | şey; (olumsuzla) hiç | 0 | 2/40 | 0/89 | 2/7 | 4 | %100 | ✓1 ◐3 | 3 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [neñ](kok/neñ.md) | şey; (olumsuzla) hiç | 0 | 2/40 | 0/89 | 2/7 | 4 | %100 | ✓2 ◐2 | 4 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [neş](kok/neş.md) | Tofacada "ağaç" | 0 | 29/40 | 1/89 | 0/7 | 3 | %100 | ◐3 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [nimişka](kok/nimişka.md) | niçin | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◑1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [o yerde](kok/o yerde.md) | "o yerde" | 0 | 30/40 | 1/89 | 0/7 | 3 | %100 | ◐3 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [odun](kok/odun.md) | "odun" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [okşaş](kok/okşaş.md) | benzer, gibi | 0 | 3/40 | 0/89 | 0/7 | 3 | %100 | ◑1 ◐2 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ol](kok/ol.md) | o; şu (uzaktaki) | 0 | 28/40 | 0/89 | 5/7 | 34 | %97 | ✓22 ◑1 ◐10 ⚠1 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
+| [ol](kok/ol.md) | o; şu (uzaktaki) | 0 | 28/40 | 0/89 | 5/7 | 34 | %97 | ✓23 ◑1 ◐9 ⚠1 | 11 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
 | [olar](kok/olar.md) | üçüncü çoğul şahıs zamiri ("onlar"); ol + çokluk eki | 0 | 29/40 | 0/89 | 6/7 | 38 | %100 | ✓21 ◐17 | 9 | 8. yy | Osmanlıca |
 | [oldin](kok/oldin.md) | önce | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [olur](kok/olur.md) | "oturmak" | 0 | 30/40 | 1/89 | 2/7 | 34 | %100 | ✓23 ◐11 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [omuz](kok/omuz.md) | "omuz" | 0 | 28/40 | 1/89 | 0/7 | 3 | %100 | ✓3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [on](kok/on.md) | "on (sayı)" | 0 | 28/40 | 0/89 | 3/7 | 35 | %100 | ✓22 ◑1 ◐12 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca |
+| [on](kok/on.md) | "on (sayı)" | 0 | 28/40 | 0/89 | 3/7 | 35 | %100 | ✓24 ◑1 ◐10 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca |
 | [ooba](kok/ooba.md) | evet | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [oorta](kok/oorta.md) | Şorcada "yutmak" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [orada](kok/orada.md) | "orada" | 0 | 30/40 | 1/89 | 0/7 | 4 | %100 | ✓3 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -467,15 +467,15 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [oruk](kok/oruk.md) | yol, patika | 0 | 3/40 | 0/89 | 1/7 | 4 | %100 | ✓2 ◐2 | 4 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ot-bitki](kok/ot-bitki.md) | "ot, çimen" | 0 | 28/40 | 1/89 | 1/7 | 16 | %100 | ✓10 ◑1 ◐5 | 5 | 16. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca |
 | [ot](kok/ot.md) | "ateş" | 0 | 29/40 | 1/89 | 3/7 | 30 | %100 | ✓29 ◐1 | 9 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
-| [otuz](kok/otuz.md) | "otuz (sayı)" | 0 | 29/40 | 0/89 | 5/7 | 39 | %100 | ✓19 ◑2 ◐18 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
+| [otuz](kok/otuz.md) | "otuz (sayı)" | 0 | 29/40 | 0/89 | 5/7 | 39 | %100 | ✓20 ◑2 ◐17 | 11 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
 | [oy-sıçra](kok/oy-sıçra.md) | Saha ve Dolgancada "sıçramak" | 0 | 26/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [oyla](kok/oyla.md) | "düşünmek" | 0 | 27/40 | 1/89 | 0/7 | 12 | %100 | ✓9 ◐3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [oyna](kok/oyna.md) | "oynamak" | 0 | 30/40 | 1/89 | 6/7 | 42 | %100 | ✓17 ◑1 ◐24 | 12 | 8. yy | Eski Anadolu Türkçesi |
+| [oyna](kok/oyna.md) | "oynamak" | 0 | 30/40 | 1/89 | 6/7 | 42 | %100 | ✓19 ◑1 ◐22 | 14 | 8. yy | Eski Anadolu Türkçesi |
 | [ozal](kok/ozal.md) | önce | 0 | 2/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◑1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [oñ](kok/oñ.md) | "sağ (yön)" | 0 | 30/40 | 1/89 | 2/7 | 25 | %100 | ✓14 ◐11 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [oñna](kok/oñna.md) | "anlamak, bilmek" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [oñor](kok/oñor.md) | "yapmak" (Sahaca) | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [oğul](kok/oğul.md) | oğul, çocuk | 0 | 30/40 | 1/89 | 5/7 | 36 | %100 | ✓17 ◑3 ◐16 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
+| [oğul](kok/oğul.md) | oğul, çocuk | 0 | 30/40 | 1/89 | 5/7 | 36 | %100 | ✓18 ◑3 ◐15 | 11 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
 | [oğus](kok/oğus.md) | Sahacada "vurmak" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [patak](kok/patak.md) | Çuvaşçada "değnek" | 0 | 25/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [payan](kok/payan.md) | Çuvaşçada "bugün" | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -491,14 +491,14 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [sakla](kok/sakla.md) | "saklamak, korumak" | 0 | 30/40 | 1/89 | 0/7 | 3 | %100 | ✓3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sakın](kok/sakın.md) | "düşünmek; sakınmak" | 0 | 27/40 | 1/89 | 2/7 | 7 | %100 | ✓3 ◐4 | 4 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sal](kok/sal.md) | salmak, atmak; koymak | 0 | 14/40 | 0/89 | 1/7 | 15 | %100 | ✓11 ◐4 | 5 | 9. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [sana](kok/sana.md) | "saymak" | 0 | 27/40 | 0/89 | 4/7 | 30 | %100 | ✓14 ◐16 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [sana](kok/sana.md) | "saymak" | 0 | 27/40 | 0/89 | 4/7 | 30 | %100 | ✓16 ◐14 | 11 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [sarlaga](kok/sarlaga.md) | Çuvaşçada "geniş" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sarsın](kok/sarsın.md) | Sahacada "yarın; sabah" | 0 | 28/40 | 1/89 | 0/7 | 3 | %100 | ✓2 ◐1 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sarık](kok/sarık.md) | koyun | 0 | 3/40 | 0/89 | 0/7 | 3 | %100 | ✓3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sarığ](kok/sarığ.md) | "sarı" | 0 | 29/40 | 1/89 | 3/7 | 30 | %100 | ✓18 ◑1 ◐11 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [sas](kok/sas.md) | "kokmak, çürümek" | 0 | 28/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [saxsırga](kok/saxsırga.md) | Sahacada "sinek" | 0 | 26/40 | 1/89 | 0/7 | 2 | %100 | ◐2 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [say](kok/say.md) | "saymak" | 0 | 26/40 | 0/89 | 4/7 | 11 | %100 | ✓4 ◐7 | 7 | 11. yy | Eski Türkçe, Eski Anadolu Türkçesi, Osmanlıca |
+| [say](kok/say.md) | "saymak" | 0 | 26/40 | 0/89 | 4/7 | 11 | %100 | ✓6 ◐5 | 9 | 11. yy | Eski Türkçe, Eski Anadolu Türkçesi, Osmanlıca |
 | [sayın](kok/sayın.md) | her (isimden sonra) | 0 | 13/40 | 0/89 | 1/7 | 14 | %100 | ✓10 ◐4 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [saç](kok/saç.md) | "saç" | 0 | 30/40 | 1/89 | 2/7 | 31 | %100 | ✓19 ◐12 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sañar](kok/sañar.md) | konuşmak | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -506,25 +506,25 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [sebirdek](kok/sebirdek.md) | Sahacada "yaprak" | 0 | 27/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [segel](kok/segel.md) | Tuvacada "çene" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sekir](kok/sekir.md) | "sıçramak" | 0 | 26/40 | 1/89 | 2/7 | 17 | %100 | ✓10 ◐7 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [sekiz](kok/sekiz.md) | "sekiz (sayı)" | 0 | 29/40 | 0/89 | 5/7 | 38 | %100 | ✓21 ◑1 ◐16 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
+| [sekiz](kok/sekiz.md) | "sekiz (sayı)" | 0 | 29/40 | 0/89 | 5/7 | 38 | %100 | ✓22 ◑1 ◐15 | 11 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
 | [seläwsen](kok/seläwsen.md) | Başkurtçada "solucan" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [sev](kok/sev.md) | sevmek | 0 | 20/40 | 0/89 | 6/7 | 27 | %100 | ✓16 ◑4 ◐7 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [sev](kok/sev.md) | sevmek | 0 | 20/40 | 0/89 | 6/7 | 27 | %100 | ✓17 ◑4 ◐6 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi |
 | [sez](kok/sez.md) | sezmek, hissetmek | 0 | 14/40 | 0/89 | 2/7 | 16 | %94 | ✓6 ◑4 ◐5 ⚠1 | 5 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [sillee](kok/sillee.md) | Sahacada "tükürmek" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [simĕs](kok/simĕs.md) | Çuvaşçada "yeşil" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sinnyiges](kok/sinnyiges.md) | Saha ve Dolgancada "ince" | 0 | 27/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sivĕ](kok/sivĕ.md) | Çuvaşçada "soğuk" | 0 | 28/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [siz](kok/siz.md) | ikinci çoğul şahıs zamiri ("siz"); birçok dilde saygı için tekil de | 0 | 32/40 | 10/89 | 7/7 | 56 | %93 | ✓24 ◑2 ◐26 ⚠4 | 23 | 8. yy | — |
+| [siz](kok/siz.md) | ikinci çoğul şahıs zamiri ("siz"); birçok dilde saygı için tekil de | 0 | 32/40 | 10/89 | 7/7 | 56 | %93 | ✓25 ◑2 ◐25 ⚠4 | 24 | 8. yy | — |
 | [siñek](kok/siñek.md) | "sinek" | 0 | 26/40 | 1/89 | 0/7 | 6 | %100 | ✓2 ◐4 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [siñir](kok/siñir.md) | "sindirmek, yutmak" | 0 | 29/40 | 1/89 | 1/7 | 1 | %100 | ✓1 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [sod](kok/sod.md) | "tükürmek" (Eski Türkçe) | 0 | 27/40 | 1/89 | 2/7 | 3 | %100 | ✓1 ◐2 | 4 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [sod](kok/sod.md) | "tükürmek" (Eski Türkçe) | 0 | 27/40 | 1/89 | 2/7 | 3 | %100 | ✓1 ◑1 ◐1 | 5 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sok](kok/sok.md) | "vurmak, çarpmak" | 0 | 30/40 | 1/89 | 1/7 | 24 | %100 | ✓13 ◐11 | 4 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sol](kok/sol.md) | "sol (yön)" | 0 | 22/40 | 1/89 | 2/7 | 22 | %100 | ✓14 ◐8 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sopa](kok/sopa.md) | "sopa" | 0 | 25/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sor](kok/sor.md) | "emmek, sormak (dudakla)" | 0 | 28/40 | 0/89 | 1/7 | 20 | %100 | ✓9 ◐11 | 4 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sora](kok/sora.md) | "sormak" | 0 | 28/40 | 1/89 | 0/7 | 18 | %100 | ✓11 ◑1 ◐6 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sorox](kok/sorox.md) | bazı | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [soñ](kok/soñ.md) | son; sonra | 0 | 15/40 | 0/89 | 3/7 | 18 | %100 | ✓11 ◑3 ◐4 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [soñ](kok/soñ.md) | son; sonra | 0 | 15/40 | 0/89 | 3/7 | 18 | %100 | ✓12 ◑3 ◐3 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [soğık](kok/soğık.md) | "soğuk" | 0 | 28/40 | 0/89 | 2/7 | 27 | %100 | ✓13 ◑1 ◐13 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sub](kok/sub.md) | "su" | 0 | 30/40 | 1/89 | 4/7 | 45 | %100 | ✓39 ◑2 ◐4 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [sugulcıñ](kok/sugulcıñ.md) | Salarcada "solucan" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -532,7 +532,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [sur](kok/sur.md) | Çuvaşçada "tükürmek" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [säjdığ](kok/säjdığ.md) | Sarı Uygurcada "kadın" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [söp](kok/söp.md) | evet | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [sözle](kok/sözle.md) | söylemek, konuşmak | 0 | 16/40 | 0/89 | 4/7 | 20 | %100 | ✓10 ◑4 ◐6 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [sözle](kok/sözle.md) | söylemek, konuşmak | 0 | 16/40 | 0/89 | 4/7 | 20 | %100 | ✓11 ◑4 ◐5 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [süçig](kok/süçig.md) | "tatlı" | 0 | 26/40 | 1/89 | 0/7 | 2 | %100 | ◐2 | 3 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [süñük](kok/süñük.md) | "kemik" | 0 | 29/40 | 1/89 | 3/7 | 29 | %100 | ✓26 ◑2 ◐1 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca |
 | [süür](kok/süür.md) | "koşmak; akmak" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -546,36 +546,36 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [sırt](kok/sırt.md) | "sırt" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sıtıy](kok/sıtıy.md) | "çürümek, kokmak" | 0 | 28/40 | 0/89 | 0/7 | 3 | %100 | ✓1 ◐2 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [sıyaktı](kok/sıyaktı.md) | gibi | 0 | 2/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◑1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [sığır](kok/sığır.md) | inek, sığır | 0 | 17/40 | 0/89 | 3/7 | 20 | %100 | ✓10 ◑2 ◐8 | 6 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca |
+| [sığır](kok/sığır.md) | inek, sığır | 0 | 17/40 | 0/89 | 3/7 | 20 | %100 | ✓11 ◑2 ◐7 | 7 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca |
 | [taarıx](kok/taarıx.md) | Salarcada "toz" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [takı](kok/takı.md) | da, dahi, ve | 0 | 21/40 | 0/89 | 5/7 | 26 | %100 | ✓12 ◑8 ◐6 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
+| [takı](kok/takı.md) | da, dahi, ve | 0 | 21/40 | 0/89 | 5/7 | 26 | %100 | ✓13 ◑8 ◐5 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Osmanlıca |
 | [tala](kok/tala.md) | "dalamak, ısırmak" | 0 | 28/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [talak](kok/talak.md) | Dolgancada "dal" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tamak](kok/tamak.md) | "boğaz, gırtlak" | 0 | 27/40 | 0/89 | 2/7 | 18 | %100 | ✓13 ◐5 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tamır](kok/tamır.md) | "damar; kök" | 0 | 27/40 | 1/89 | 0/7 | 13 | %100 | ✓11 ◐2 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tap](kok/tap.md) | "bulmak" | 0 | 30/40 | 1/89 | 3/7 | 28 | %100 | ✓17 ◑1 ◐10 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [tapta](kok/tapta.md) | Sahacada "sevmek" | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [tar](kok/tar.md) | "dar" | 0 | 27/40 | 0/89 | 5/7 | 33 | %100 | ✓16 ◐17 | 10 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [tar](kok/tar.md) | "dar" | 0 | 27/40 | 0/89 | 5/7 | 33 | %100 | ✓18 ◐15 | 12 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [taran](kok/taran.md) | kadar | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◑1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tarda](kok/tarda.md) | Sarı Uygurcada "atmak" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [tart](kok/tart.md) | "çekmek" | 0 | 30/40 | 1/89 | 5/7 | 36 | %100 | ✓15 ◐21 | 10 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
-| [tatlı](kok/tatlı.md) | "tatlı" | 0 | 26/40 | 1/89 | 5/7 | 29 | %100 | ✓12 ◑1 ◐16 | 10 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [tart](kok/tart.md) | "çekmek" | 0 | 30/40 | 1/89 | 5/7 | 36 | %100 | ✓16 ◐20 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [tatlı](kok/tatlı.md) | "tatlı" | 0 | 26/40 | 1/89 | 5/7 | 29 | %100 | ✓13 ◑1 ◐15 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [tayak](kok/tayak.md) | "değnek, asa" | 0 | 25/40 | 1/89 | 0/7 | 20 | %100 | ✓9 ◐11 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tazıl](kok/tazıl.md) | "kök" (Altay-Sayan) | 0 | 27/40 | 1/89 | 0/7 | 3 | %100 | ✓1 ◐2 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [tañ](kok/tañ.md) | tan, şafak; sabah; yarın | 0 | 28/40 | 1/89 | 3/7 | 16 | %100 | ✓8 ◐8 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [tañ](kok/tañ.md) | tan, şafak; sabah; yarın | 0 | 28/40 | 1/89 | 3/7 | 16 | %100 | ✓9 ◐7 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tağ](kok/tağ.md) | "dağ" | 0 | 30/40 | 1/89 | 3/7 | 30 | %100 | ✓26 ◐4 | 9 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [taş](kok/taş.md) | "taş" | 0 | 30/40 | 1/89 | 3/7 | 33 | %100 | ✓31 ◐2 | 9 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [taşla](kok/taşla.md) | "atmak, bırakmak" | 0 | 29/40 | 1/89 | 0/7 | 13 | %100 | ✓9 ◐4 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [taşık](kok/taşık.md) | çıkmak | 0 | 2/40 | 0/89 | 2/7 | 4 | %100 | ✓2 ◑1 ◐1 | 5 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [taşık](kok/taşık.md) | çıkmak | 0 | 2/40 | 0/89 | 2/7 | 4 | %100 | ✓3 ◑1 | 6 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [te](kok/te.md) | "demek" | 0 | 28/40 | 1/89 | 1/7 | 9 | %100 | ✓7 ◐2 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [teber](kok/teber.md) | "itmek" | 0 | 28/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [teg](kok/teg.md) | gibi | 0 | 2/40 | 0/89 | 4/7 | 6 | %100 | ✓1 ◑1 ◐4 | 3 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [teg](kok/teg.md) | gibi | 0 | 2/40 | 0/89 | 4/7 | 6 | %100 | ✓2 ◑1 ◐3 | 4 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [tegi](kok/tegi.md) | kadar, değin (yer ve zaman) | 0 | 4/40 | 0/89 | 1/7 | 5 | %100 | ✓3 ◑2 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tegrü](kok/tegrü.md) | kadar | 0 | 3/40 | 0/89 | 0/7 | 3 | %100 | ✓1 ◑1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [teplük](kok/teplük.md) | Halaççada "delik" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [terek](kok/terek.md) | "kavak; ağaç" | 0 | 29/40 | 1/89 | 1/7 | 7 | %100 | ✓6 ◐1 | 5 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [teri](kok/teri.md) | "deri" | 0 | 29/40 | 1/89 | 3/7 | 30 | %100 | ✓28 ◐2 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca |
-| [teriñ](kok/teriñ.md) | "derin" | 0 | 28/40 | 1/89 | 6/7 | 35 | %100 | ✓18 ◑1 ◐16 | 11 | 8. yy | Eski Anadolu Türkçesi |
+| [teriñ](kok/teriñ.md) | "derin" | 0 | 28/40 | 1/89 | 6/7 | 35 | %100 | ✓19 ◑1 ◐15 | 12 | 8. yy | Eski Anadolu Türkçesi |
 | [teñiz](kok/teñiz.md) | "deniz" | 0 | 19/40 | 1/89 | 3/7 | 22 | %100 | ✓19 ◐3 | 7 | 13. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [teñri](kok/teñri.md) | "gök; Tanrı" | 0 | 22/40 | 1/89 | 0/7 | 6 | %100 | ✓2 ◐4 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [teşik](kok/teşik.md) | "delik" | 0 | 28/40 | 1/89 | 0/7 | 19 | %100 | ✓15 ◐4 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -583,17 +583,17 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [tiji](kok/tiji.md) | Altaycada "şişmek" | 0 | 27/40 | 0/89 | 0/7 | 2 | %100 | ◐2 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tik](kok/tik.md) | "dikmek" | 0 | 30/40 | 1/89 | 1/7 | 27 | %100 | ✓15 ◐12 | 5 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tiklem](kok/tiklem.md) | kadar | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◑1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [tile](kok/tile.md) | dilemek, istemek, sormak | 0 | 28/40 | 1/89 | 4/7 | 18 | %100 | ✓10 ◑1 ◐7 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [tile](kok/tile.md) | dilemek, istemek, sormak | 0 | 28/40 | 1/89 | 4/7 | 18 | %100 | ✓11 ◑1 ◐6 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [tipĕ](kok/tipĕ.md) | Çuvaşçada "kuru" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tiril](kok/tiril.md) | "dirilmek, yaşamak" | 0 | 28/40 | 1/89 | 1/7 | 2 | %100 | ✓1 ◐1 | 2 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tiz](kok/tiz.md) | "diz" | 0 | 30/40 | 1/89 | 2/7 | 27 | %100 | ✓24 ◐3 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tiş](kok/tiş.md) | "diş" | 0 | 28/40 | 0/89 | 2/7 | 30 | %100 | ✓28 ◑1 ◐1 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tişi](kok/tişi.md) | "dişi, kadın" | 0 | 23/40 | 1/89 | 1/7 | 3 | %100 | ✓1 ◐2 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [tişle](kok/tişle.md) | "dişlemek" | 0 | 28/40 | 0/89 | 5/7 | 25 | %100 | ✓7 ◑3 ◐15 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [tişle](kok/tişle.md) | "dişlemek" | 0 | 28/40 | 0/89 | 5/7 | 25 | %100 | ✓9 ◑3 ◐13 | 13 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [tobık](kok/tobık.md) | "aşık kemiği; diz" | 0 | 30/40 | 1/89 | 0/7 | 5 | %100 | ✓4 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tohut](kok/tohut.md) | Sahacada "kırmak" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [toku](kok/toku.md) | "dokumak" | 0 | 24/40 | 1/89 | 5/7 | 21 | %100 | ✓8 ◐13 | 10 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
-| [tokuz](kok/tokuz.md) | "dokuz (sayı)" | 0 | 26/40 | 0/89 | 4/7 | 33 | %100 | ✓20 ◑1 ◐12 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi |
+| [toku](kok/toku.md) | "dokumak" | 0 | 24/40 | 1/89 | 5/7 | 21 | %100 | ✓9 ◐12 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [tokuz](kok/tokuz.md) | "dokuz (sayı)" | 0 | 26/40 | 0/89 | 4/7 | 33 | %100 | ✓21 ◑1 ◐11 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi |
 | [tokı](kok/tokı.md) | "vurmak, dövmek" | 0 | 30/40 | 1/89 | 1/7 | 1 | %100 | ✓1 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tolu](kok/tolu.md) | "dolu" | 0 | 30/40 | 1/89 | 2/7 | 32 | %100 | ✓28 ◐4 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [toprak](kok/toprak.md) | "toprak; toz" | 0 | 28/40 | 1/89 | 0/7 | 3 | %100 | ◐3 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -609,7 +609,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [turat](kok/turat.md) | Çuvaşçada "dal" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [turay](kok/turay.md) | Tofacada "yarın" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tut](kok/tut.md) | "tutmak" | 0 | 30/40 | 1/89 | 3/7 | 33 | %100 | ✓19 ◑2 ◐12 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
-| [tuy](kok/tuy.md) | duymak, hissetmek, fark etmek | 0 | 11/40 | 0/89 | 4/7 | 15 | %100 | ✓6 ◑4 ◐5 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [tuy](kok/tuy.md) | duymak, hissetmek, fark etmek | 0 | 11/40 | 0/89 | 4/7 | 15 | %100 | ✓7 ◑4 ◐4 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [tuz](kok/tuz.md) | "tuz" | 0 | 29/40 | 0/89 | 2/7 | 31 | %100 | ✓22 ◐9 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tuñma](kok/tuñma.md) | küçük kardeş | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tuğan](kok/tuğan.md) | kardeş, akraba; doğan | 0 | 6/40 | 0/89 | 0/7 | 6 | %100 | ✓1 ◑4 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -635,7 +635,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [tırnak](kok/tırnak.md) | "tırnak" | 0 | 29/40 | 0/89 | 2/7 | 31 | %100 | ✓15 ◑1 ◐15 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [tıñla](kok/tıñla.md) | "dinlemek, işitmek" | 0 | 30/40 | 1/89 | 0/7 | 3 | %100 | ✓3 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ubay](kok/ubay.md) | ağabey | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ud](kok/ud.md) | sığır; inek | 0 | 3/40 | 0/89 | 2/7 | 5 | %100 | ✓3 ◐2 | 5 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [ud](kok/ud.md) | sığır; inek | 0 | 3/40 | 0/89 | 2/7 | 5 | %100 | ✓4 ◐1 | 6 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [udı](kok/udı.md) | "uyumak" | 0 | 29/40 | 1/89 | 2/7 | 30 | %100 | ✓18 ◐12 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ufak](kok/ufak.md) | "ufak" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [uk](kok/uk.md) | "işitmek, anlamak" | 0 | 30/40 | 1/89 | 0/7 | 4 | %100 | ✓4 | 5 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -655,7 +655,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [uzak](kok/uzak.md) | "uzak" | 0 | 30/40 | 1/89 | 1/7 | 14 | %100 | ✓11 ◐3 | 6 | 13. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca, Osmanlıca |
 | [uzan](kok/uzan.md) | "uzanmak" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [uzun](kok/uzun.md) | "uzun" | 0 | 30/40 | 1/89 | 2/7 | 32 | %100 | ✓22 ◐10 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [uç](kok/uç.md) | "uçmak" | 0 | 30/40 | 1/89 | 6/7 | 41 | %100 | ✓21 ◑1 ◐19 | 13 | 8. yy | Osmanlıca |
+| [uç](kok/uç.md) | "uçmak" | 0 | 30/40 | 1/89 | 6/7 | 41 | %100 | ✓24 ◑1 ◐16 | 15 | 8. yy | Osmanlıca |
 | [uğay](kok/uğay.md) | hayır | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [uşak](kok/uşak.md) | "küçük; çocuk" | 0 | 28/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [vit](kok/vit.md) | Çuvaşçada "örtmek" | 0 | 27/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -678,7 +678,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [xăş](kok/xăş.md) | bazı | 0 | 1/40 | 0/89 | 0/7 | 1 | %100 | ◑1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [xĕrarăm](kok/xĕrarăm.md) | Çuvaşçada "kadın" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yak-hayır](kok/yak-hayır.md) | hayır | 0 | 2/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [yakın](kok/yakın.md) | "yakın" | 0 | 29/40 | 1/89 | 5/7 | 29 | %100 | ✓11 ◐18 | 10 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [yakın](kok/yakın.md) | "yakın" | 0 | 29/40 | 1/89 | 5/7 | 29 | %100 | ✓14 ◐15 | 12 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [yakşı](kok/yakşı.md) | "iyi, güzel" | 0 | 28/40 | 1/89 | 2/7 | 25 | %100 | ✓13 ◑1 ◐11 | 8 | 13. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
 | [yalda](kok/yalda.md) | Kırım Tatarcası ve Nogaycada "yüzmek" | 0 | 26/40 | 1/89 | 0/7 | 2 | %100 | ◐2 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yalğa](kok/yalğa.md) | "yalamak" | 0 | 29/40 | 0/89 | 3/7 | 32 | %100 | ✓13 ◑1 ◐18 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
@@ -699,7 +699,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [yağ](kok/yağ.md) | "yağ" | 0 | 29/40 | 1/89 | 3/7 | 22 | %100 | ✓9 ◑1 ◐12 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [yağmur](kok/yağmur.md) | "yağmur" | 0 | 28/40 | 1/89 | 3/7 | 27 | %100 | ✓15 ◐12 | 9 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [yağrın](kok/yağrın.md) | "kürek kemiği, omuz" | 0 | 28/40 | 1/89 | 0/7 | 5 | %100 | ✓1 ◐4 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [yağuk](kok/yağuk.md) | "yakın" | 0 | 29/40 | 1/89 | 5/7 | 21 | %100 | ✓9 ◐12 | 9 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [yağuk](kok/yağuk.md) | "yakın" | 0 | 29/40 | 1/89 | 5/7 | 21 | %100 | ✓11 ◐10 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [yağış](kok/yağış.md) | "yağış; yağmur" | 0 | 28/40 | 1/89 | 0/7 | 4 | %100 | ✓1 ◐3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yaşa](kok/yaşa.md) | "yaşamak" | 0 | 28/40 | 1/89 | 1/7 | 18 | %100 | ✓14 ◐4 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yaşıl](kok/yaşıl.md) | "yeşil" | 0 | 29/40 | 1/89 | 3/7 | 24 | %100 | ✓13 ◑1 ◐10 | 9 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
@@ -711,13 +711,13 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [yelka](kok/yelka.md) | Özbekçede "omuz" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yer](kok/yer.md) | "yer, toprak" | 0 | 29/40 | 1/89 | 2/7 | 31 | %100 | ✓20 ◑1 ◐10 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yerle](kok/yerle.md) | Tofacada "yaşamak" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [yeti](kok/yeti.md) | "yedi (sayı)" | 0 | 34/40 | 0/89 | 3/7 | 37 | %100 | ✓17 ◑3 ◐17 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca, Osmanlıca |
+| [yeti](kok/yeti.md) | "yedi (sayı)" | 0 | 34/40 | 0/89 | 3/7 | 37 | %100 | ✓17 ◑4 ◐16 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca, Osmanlıca |
 | [yetire](kok/yetire.md) | kadar | 0 | 2/40 | 0/89 | 0/7 | 2 | %100 | ◑1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yig](kok/yig.md) | "çiğ" (Eski Türkçe) | 0 | 24/40 | 1/89 | 1/7 | 1 | %100 | ✓1 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yip](kok/yip.md) | "ip" | 0 | 26/40 | 1/89 | 0/7 | 6 | %100 | ✓3 ◐3 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yitig](kok/yitig.md) | "keskin" | 0 | 28/40 | 0/89 | 3/7 | 19 | %100 | ✓6 ◐13 | 7 | 8. yy | Karahanlıca, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yok](kok/yok.md) | yok (bulunmayan); hayır | 0 | 28/40 | 0/89 | 1/7 | 29 | %100 | ✓17 ◑4 ◐8 | 4 | 16. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca |
-| [yol](kok/yol.md) | yol | 0 | 26/40 | 0/89 | 5/7 | 31 | %100 | ✓19 ◑2 ◐10 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
+| [yol](kok/yol.md) | yol | 0 | 26/40 | 0/89 | 5/7 | 31 | %100 | ✓20 ◑2 ◐9 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
 | [yorı](kok/yorı.md) | "yürümek" | 0 | 28/40 | 1/89 | 2/7 | 28 | %96 | ✓14 ◐13 ⚠1 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yoğun](kok/yoğun.md) | "kalın, iri" | 0 | 28/40 | 1/89 | 0/7 | 3 | %100 | ◐3 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yu](kok/yu.md) | "yıkamak" | 0 | 30/40 | 1/89 | 3/7 | 30 | %100 | ✓11 ◑1 ◐18 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca, Osmanlıca |
@@ -738,14 +738,14 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [yürek](kok/yürek.md) | "yürek" | 0 | 30/40 | 1/89 | 3/7 | 33 | %100 | ✓16 ◑2 ◐15 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca |
 | [yüz-ad](kok/yüz-ad.md) | "yüz, surat" | 0 | 26/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yüz-sayı](kok/yüz-sayı.md) | "yüz (sayı)" | 0 | 28/40 | 0/89 | 1/7 | 29 | %100 | ✓15 ◑1 ◐13 | 4 | 16. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca |
-| [yüz](kok/yüz.md) | "yüzmek" | 0 | 26/40 | 1/89 | 4/7 | 28 | %100 | ✓12 ◐16 | 12 | 8. yy | Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [yüz](kok/yüz.md) | "yüzmek" | 0 | 26/40 | 1/89 | 4/7 | 28 | %100 | ✓13 ◐15 | 13 | 8. yy | Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yüñ](kok/yüñ.md) | "yün, ince tüy" | 0 | 19/40 | 0/89 | 1/7 | 4 | %100 | ✓3 ◐1 | 3 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yüşĕ](kok/yüşĕ.md) | Çuvaşçada "acı, ekşi" | 0 | 29/40 | 0/89 | 0/7 | 2 | %100 | ✓2 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yıka](kok/yıka.md) | "yıkamak" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yıkıl](kok/yıkıl.md) | "yıkılmak, düşmek" | 0 | 29/40 | 1/89 | 0/7 | 16 | %100 | ✓5 ◐11 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yıl](kok/yıl.md) | "yıl" | 0 | 27/40 | 1/89 | 4/7 | 31 | %100 | ✓18 ◑2 ◐11 | 7 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Çağatayca |
 | [yılan](kok/yılan.md) | "yılan" | 0 | 26/40 | 1/89 | 2/7 | 28 | %100 | ✓16 ◐12 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [yılkı](kok/yılkı.md) | at; at sürüsü | 0 | 2/40 | 0/89 | 2/7 | 4 | %100 | ✓3 ◐1 | 6 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [yılkı](kok/yılkı.md) | at; at sürüsü | 0 | 2/40 | 0/89 | 2/7 | 4 | %100 | ✓4 | 7 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yıltız](kok/yıltız.md) | "kök" | 0 | 27/40 | 1/89 | 1/7 | 8 | %100 | ✓3 ◐5 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yılğa](kok/yılğa.md) | "ırmak" | 0 | 26/40 | 1/89 | 0/7 | 2 | %100 | ✓2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [yımşak](kok/yımşak.md) | "yumuşak" | 0 | 27/40 | 0/89 | 2/7 | 27 | %100 | ✓16 ◐11 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -769,7 +769,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [çay](kok/çay.md) | "çay, dere" | 0 | 26/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [çayna](kok/çayna.md) | "çiğnemek" | 0 | 28/40 | 0/89 | 0/7 | 25 | %100 | ✓8 ◐17 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [çañ](kok/çañ.md) | "toz" | 0 | 28/40 | 1/89 | 0/7 | 8 | %100 | ✓6 ◐2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [çek](kok/çek.md) | "çekmek" | 0 | 30/40 | 1/89 | 3/7 | 10 | %100 | ✓3 ◐7 | 8 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
+| [çek](kok/çek.md) | "çekmek" | 0 | 30/40 | 1/89 | 3/7 | 10 | %100 | ✓4 ◐6 | 9 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Osmanlıca |
 | [çeke](kok/çeke.md) | "şakak; alın" | 0 | 17/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [çel](kok/çel.md) | Kuzey Altaycada "atmak" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [çene](kok/çene.md) | "çene" | 0 | 23/40 | 1/89 | 0/7 | 3 | %100 | ✓2 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -804,7 +804,7 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [çıbık](kok/çıbık.md) | "çubuk" | 0 | 25/40 | 1/89 | 1/7 | 1 | %100 | ◑1 | 2 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [çıbın](kok/çıbın.md) | "sinek" | 0 | 26/40 | 1/89 | 1/7 | 15 | %100 | ✓9 ◐6 | 5 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [çıdığ](kok/çıdığ.md) | Tofacada "köpek" | 0 | 30/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [çık](kok/çık.md) | çıkmak | 0 | 20/40 | 0/89 | 6/7 | 25 | %100 | ✓12 ◑4 ◐9 | 6 | 11. yy | Harezm ve Altın Orda Türkçesi |
+| [çık](kok/çık.md) | çıkmak | 0 | 20/40 | 0/89 | 6/7 | 25 | %100 | ✓13 ◑4 ◐8 | 7 | 11. yy | Harezm ve Altın Orda Türkçesi |
 | [ög](kok/ög.md) | "anne" (Eski Türkçe) | 0 | 29/40 | 1/89 | 1/7 | 1 | %100 | ✓1 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ögüz](kok/ögüz.md) | "ırmak" (Eski Türkçe) | 0 | 26/40 | 1/89 | 2/7 | 2 | %100 | ✓1 ◑1 | 3 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [öksür](kok/öksür.md) | "öksürmek" | 0 | 26/40 | 0/89 | 1/7 | 8 | %100 | ✓2 ◐6 | 3 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
@@ -818,32 +818,32 @@ Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · �
 | [ös](kok/ös.md) | "büyümek" | 0 | 29/40 | 1/89 | 1/7 | 23 | %100 | ✓15 ◐8 | 5 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [öskin](kok/öskin.md) | Tofacada "yağmur" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ötkür](kok/ötkür.md) | "keskin" | 0 | 28/40 | 0/89 | 0/7 | 10 | %100 | ✓9 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [öz](kok/öz.md) | kendi; öz | 0 | 20/40 | 0/89 | 6/7 | 26 | %100 | ✓17 ◐9 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi |
+| [öz](kok/öz.md) | kendi; öz | 0 | 20/40 | 0/89 | 6/7 | 26 | %100 | ✓18 ◐8 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi |
 | [özen](kok/özen.md) | "ırmak, dere" | 0 | 26/40 | 1/89 | 0/7 | 6 | %100 | ✓4 ◐2 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [özge](kok/özge.md) | "başka" | 0 | 29/40 | 1/89 | 1/7 | 3 | %100 | ✓3 | 4 | 14. yy | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [öñ](kok/öñ.md) | ön; önce | 0 | 3/40 | 0/89 | 1/7 | 4 | %100 | ✓3 ◑1 | 9 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [öştü](kok/öştü.md) | Şor ve Tofacada "omuz" | 0 | 28/40 | 1/89 | 1/7 | 3 | %100 | ◐3 | 3 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
+| [öştü](kok/öştü.md) | Şor ve Tofacada "omuz" | 0 | 28/40 | 1/89 | 1/7 | 3 | %100 | ✓1 ◐2 | 4 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [übür](kok/übür.md) | Şorcada "üflemek" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ük](kok/ük.md) | Çuvaşçada "düşmek" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [üküş](kok/üküş.md) | "çok" | 0 | 28/40 | 1/89 | 1/7 | 3 | %100 | ✓1 ◑1 ◐1 | 5 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ün-fiil](kok/ün-fiil.md) | çıkmak, yetişmek | 0 | 29/40 | 1/89 | 0/7 | 4 | %100 | ✓1 ◐3 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ür](kok/ür.md) | "üflemek" | 0 | 29/40 | 1/89 | 4/7 | 18 | %100 | ✓7 ◑1 ◐10 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca |
+| [ür](kok/ür.md) | "üflemek" | 0 | 29/40 | 1/89 | 4/7 | 18 | %100 | ✓8 ◑1 ◐9 | 10 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Çağatayca |
 | [ürüñ](kok/ürüñ.md) | "beyaz" | 0 | 29/40 | 1/89 | 1/7 | 3 | %100 | ✓2 ◐1 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [üs](kok/üs.md) | Tuvacada "yağ" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [üt](kok/üt.md) | "delik" | 0 | 28/40 | 1/89 | 1/7 | 4 | %100 | ✓1 ◐3 | 2 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [üy](kok/üy.md) | "eş" | 0 | 23/40 | 1/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [üç](kok/üç.md) | üç sayısı (üç) | 0 | 30/40 | 1/89 | 2/7 | 32 | %100 | ✓20 ◐12 | 6 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [üçügey](kok/üçügey.md) | Sahacada "iyi" | 0 | 28/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 4 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [üçün](kok/üçün.md) | için | 0 | 30/40 | 0/89 | 5/7 | 36 | %100 | ✓20 ◑3 ◐13 | 8 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus |
+| [üçün](kok/üçün.md) | için | 0 | 30/40 | 0/89 | 5/7 | 36 | %100 | ✓21 ◑3 ◐12 | 9 | 8. yy | Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus |
 | [ăşta](kok/ăşta.md) | Çuvaşçada "nerede" | 0 | 30/40 | 3/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ĕner](kok/ĕner.md) | Çuvaşçada "dün" | 0 | 29/40 | 0/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ıkçam](kok/ıkçam.md) | Kuzey Altaycada "dar" | 0 | 27/40 | 0/89 | 0/7 | 1 | %100 | ◐1 | 1 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ılga](kok/ılga.md) | Türkmencede "koşmak" | 0 | 29/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ırak](kok/ırak.md) | "uzak" | 0 | 30/40 | 1/89 | 5/7 | 28 | %100 | ✓7 ◐21 | 11 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
+| [ırak](kok/ırak.md) | "uzak" | 0 | 30/40 | 1/89 | 5/7 | 28 | %100 | ✓9 ◐19 | 13 | 8. yy | Eski Anadolu Türkçesi, Osmanlıca |
 | [ırmak](kok/ırmak.md) | "ırmak" | 0 | 26/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ıs](kok/ıs.md) | "is, duman" | 0 | 30/40 | 1/89 | 0/7 | 5 | %100 | ✓3 ◐2 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ıstaa](kok/ıstaa.md) | Saha ve Dolgancada "çiğnemek" | 0 | 28/40 | 0/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
-| [ısır](kok/ısır.md) | "ısırmak" | 0 | 28/40 | 0/89 | 4/7 | 12 | %100 | ✓3 ◑1 ◐8 | 10 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
+| [ısır](kok/ısır.md) | "ısırmak" | 0 | 28/40 | 0/89 | 4/7 | 12 | %100 | ✓4 ◑1 ◐7 | 11 | 11. yy | Eski Türkçe, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi |
 | [ıt](kok/ıt.md) | "it, köpek" | 0 | 30/40 | 1/89 | 3/7 | 27 | %100 | ✓25 ◑1 ◐1 | 8 | 8. yy | Karahanlıca, Harezm ve Altın Orda Türkçesi, Eski Anadolu Türkçesi, Çağatayca |
 | [ıtaa](kok/ıtaa.md) | Sahacada "ağlamak" | 0 | 30/40 | 1/89 | 0/7 | 2 | %100 | ✓1 ◐1 | 2 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |
 | [ıyt](kok/ıyt.md) | Çuvaşçada "sormak" | 0 | 28/40 | 1/89 | 0/7 | 1 | %100 | ✓1 | 3 | günümüz | Eski Türkçe, Karahanlıca, Harezm ve Altın Orda Türkçesi, Memlük Kıpçakçası ve Codex Cumanicus, Eski Anadolu Türkçesi, Çağatayca, Osmanlıca |

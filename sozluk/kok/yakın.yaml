@@ -7,7 +7,7 @@ kavramlar:
 - yakin
 etimoloji: Ana Türkçe *yakïn (*yak- 'yaklaşmak' fiilinden). Oğuz, Kıpçak, Karluk, Kırgız ve
   Altay dillerinde (yaxın, jakın, çağın, tağın).
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; dts
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 15 kez', bicim: yaxın, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
@@ -30,9 +30,9 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 19 kez; UD_Uyghur-UDT: baş biçim', bicim: yekin, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: yakin, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {dil: otk, yuzyil: 8-14, bicim: yakın, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'U II 24; U III 64 (Clauson, yakın); Wilkens 2021, madde yakın', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: yakın, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT III 22 (Clauson, yakın)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
-  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: yakın, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 254, 500, 4546 (Clauson, yakın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
-  - {dil: xqa, yuzyil: 13, bicim: yakın, metin: Atebetü'l-Hakayık, kaynak: clauson, atif: 'At. 174 (Clauson, yakın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: yakın, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 22 (Clauson, yakın); Dankoff & Kelly 1985, dizin, madde yaqïn 454', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
+  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: yakın, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 254, 500, 4546 (Clauson, yakın); DTS 1969, madde JAQÏN (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
+  - {dil: xqa, yuzyil: 13, bicim: yakın, metin: Atebetü'l-Hakayık, kaynak: clauson; dts, atif: 'At. 174 (Clauson, yakın); DTS 1969, madde JAQÏN (Юг)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: yaxın, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 49, 2 (Clauson, yakın)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: yakın, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 69; Nehcü''l-Feradis 105 (Clauson, yakın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yakın, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 25, 12 (Clauson, yakın)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}

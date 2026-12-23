@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 4/7 · tanık 36 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓18 ◑4 ◐14**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 4/7 · tanık 36 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓20 ◑4 ◐12**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (4 tanık)
@@ -33,9 +33,9 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 |---|---|---|---|---|---|---|---|---|
 | 8. yy | Eski Türkçe | Orhon | **bar** |  | Orhon yazıtları |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — I S 9; II N 7; T 10 (Clauson, ba:r); Wilkens 2021, madde bar | ✓ doğrulandı |
 | 8.–14. yy | Eski Türkçe |  | **bar** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Suci 5; PP 6; USp. 1 (Clauson, ba:r); Wilkens 2021, madde bar | ✓ doğrulandı |
-| 11. yy | Karahanlıca | Kâşgar | **baar** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT III 147 (Clauson, ba:r) | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Kâşgar | **baar** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT III 147 (Clauson, ba:r); Dankoff & Kelly 1985, dizin, madde bār 508 | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **bar** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — KB 15, 56, 195 (Clauson, ba:r) | ◐ tek kaynak |
-| 13. yy | Karahanlıca |  | **bar** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — At. 10 (Clauson, ba:r) | ◐ tek kaynak |
+| 13. yy | Karahanlıca |  | **bar** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — At. 10 (Clauson, ba:r); DTS 1969, madde BAR (Юг) | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **bar** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 90 (Clauson, ba:r) | ◐ tek kaynak |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **var, var** | وار | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/bār; sayfanın kaynakları: yok; Yeni Tarama Sözlüğü (1983), madde var (I) | ✓ doğrulandı |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **baar** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 18, 2; 56, 9 (Clauson, ba:r) | ◐ tek kaynak |
@@ -94,4 +94,6 @@ Notlar:
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 2 tanık
 - [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık

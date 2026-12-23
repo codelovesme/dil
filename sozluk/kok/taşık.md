@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 2/7 · tanık 4 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓2 ◑1 ◐1**
+**seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 2/7 · tanık 4 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓3 ◑1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -31,7 +31,7 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **taşık** | 𐱃𐱁𐰶 | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 563 (Kül Tigin, Doğu 11; Kuzey 8); Wilkens 2021, madde tašık- | ✓ doğrulandı |
-| 11. yy | Karahanlıca |  | **taşık** |  | Dîvânu Lugâti't-Türk |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 563 (Kaş. II 116) | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **taşık** |  | Dîvânu Lugâti't-Türk |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 563 (Kaş. II 116); Dankoff & Kelly 1985, dizin, madde tašïq- 326 | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -46,6 +46,7 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 1 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

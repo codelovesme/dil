@@ -7,10 +7,10 @@ kavramlar:
 - inek
 etimoloji: Ana Türkçe *sïgïr. Kıpçak, Karluk ve Türkmen dillerinde 'inek' için günlük kelimedir (sıyır,
   sigir); Türkiye ve Azerbaycan Türkçesinde türün adıdır ('sığır').
-kaynak: wiktionary-ana-turkce; tdk-portal; northeuralex
+kaynak: wiktionary-ana-turkce; tdk-portal; northeuralex; dankoff-kelly
 
 taniklar:
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: sığır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', yazi: سِغِرْ, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: sığır, kaynak: wiktionary-ana-turkce; dankoff-kelly, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok; Dankoff & Kelly 1985, dizin, madde sïγïr 183', yazi: سِغِرْ, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, dankoff-kelly], anlam: [wiktionary-ana-turkce, dankoff-kelly]}}
   - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: sığır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', yazi: صغر, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: tur, yuzyil: 16-19, metin: Osmanlı Türkçesi, bicim: sığır, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok', yazi: صیغیر, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: tur, bicim: sığır, kaynak: tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde sığır; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 83 kez; UD_Turkish-BOUN/IMST: baş biçim', not: Anlamı 'sığır (tür)'; 'inek' için inek kullanılır., denetim: {durum: dogrulandi, bicim: [tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal]}}

@@ -6,11 +6,11 @@ kavramlar:
 - at-hayvan
 etimoloji: Eski Türkçe yılkı 'sürü hayvanı, yılkı'. Kazakça ve Sahacada cins adı olarak 'at' (binek
   atı at'tır).
-kaynak: clauson; wilkens-eski-uygurca; northeuralex
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: yılkı, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 925-926; Wilkens 2021, madde yılkı', anlam: 'hayvan sürüsü, yük hayvanı', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: yılkı, kaynak: clauson, atif: Clauson s. 926, anlam: 'hayvan, davar', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: yılkı, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 926; Dankoff & Kelly 1985, dizin, madde yïlqï 459', anlam: 'hayvan, davar', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: kaz, bicim: jılkı, yazi: жылқы, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''horse'': жылқы; apertium-kaz.kaz.lexc: anlamı "horse"; tatoeba kaz_sentences: 3 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
   - {dil: sah, bicim: sılgı, yazi: сылгы, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''horse'': сылгы; apertium-sah.sah.lexc: anlamı "лошадь, конь"; tatoeba sah_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
 

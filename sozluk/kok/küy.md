@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 18 (kaynaklı %100) · kaynak 6 · yabancı kayıt 3 · denetim ✓1 ◑1 ◐16**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 18 (kaynaklı %100) · kaynak 7 · yabancı kayıt 3 · denetim ✓1 ◑2 ◐15**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (3 tanık)
@@ -34,7 +34,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | 8.–14. yy | Eski Türkçe |  | **küy** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — clauson1972; Wilkens 2021, madde köy- | ◑ kısmen |
 | 8.–14. yy | Eski Türkçe |  | **küy** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Suv. 603 (Clauson, kün-); Wilkens 2021, madde küy- (anlam eşleşmedi) | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Kâşgar | **küy** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT III 246 (Clauson, kün-) | ◐ tek kaynak |
-| 11. yy | Karahanlıca | Balasagun / Kâşgar | **küy** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — KB 188, 384, 1024 (Clauson, kün-) | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Balasagun / Kâşgar | **küy** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 188, 384, 1024 (Clauson, kün-); DTS 1969, madde KÖJ- (QB) | ◑ kısmen |
 | 13. yy | Karahanlıca |  | **küy** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 188 (Clauson, kün-) | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **küy** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — noauthor1880 | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kahire | **küyün** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk (Clauson, kün-) | ◐ tek kaynak |
@@ -49,6 +49,7 @@ Notlar:
 - 8.–14. yy, Eski Türkçe: kün- de. Kısmen doğrulandı: kelime ve anlam Wilkens'te de var, ama okunuş köy-.
 - 8.–14. yy, Eski Türkçe: Wilkens'te biçim var, Türkçe açıklamada bu kavram geçmiyor.
 - 11. yy, Karahanlıca: Argu ağzında kün- (y > n).
+- 11. yy, Karahanlıca: Kısmen doğrulandı: DTS aynı fiili KÖJ-, yani köy- okur; Arap harfli yazı ö/ü ayırmaz.
 - 16.–18. yy, Harezm Türkçesi ve Çağatayca: Abuşka yan- ile açıklar.
 
 ## Yaşayan diller ve ağızlar
@@ -91,5 +92,6 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 8 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 2 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
+- [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık

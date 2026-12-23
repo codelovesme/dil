@@ -10,11 +10,11 @@ etimoloji: ẹrte 'erken, sabah'; Kıpçak ve Karluk dillerinde ve Türkmencede 
   ertir, ätä). Wiktionary *ēr 'erken' sözünden türetir. Asıl anlam 'sabahın erken vakti'dir (Clauson
   s. 202); 'yarın' ve 'eskiden' anlamları sonradan gelişmiştir. Çuvaşça ir 'sabah, erken' türemiş
   biçimin değil kökün (*ēr) devamı olabilir.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: erte, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 202 (TT VIII I 24); Wilkens 2021, madde ertä', anlam: sabahın erken vakti, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: erte, kaynak: clauson, atif: Clauson s. 202 (Kaş. I 124), anlam: sabahın erken vakti, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: erte, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 202 (Kaş. I 124); Dankoff & Kelly 1985, dizin, madde ärtä 74', anlam: sabahın erken vakti, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: irtägä, dil: bak, kaynak: savelyev-turkic; apertium, yazi: иртәгә, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1958, baskakov1967; apertium-kaa.kaa.lexc: sözlükte var', bicim: erteñ, dil: kaa, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'bektaev1995, bekturov2001, sauranbaev1954', bicim: erteñ, dil: kaz, kaynak: savelyev-turkic, yazi: ертең, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
