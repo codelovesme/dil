@@ -8,11 +8,11 @@ kavramlar:
 etimoloji: iste- 'istemek, aramak'; Gagavuzcada 'sormak'. Eski anlamı 'aramak, izlemek'; 'istemek'
   anlamı Oğuz ve Karluk dillerinde gelişmiştir (Clauson s. 243). iz 'iz' ile bağı (izde-) Clauson'a
   göre çekici ama kanıtlanmış değildir.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: iste, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 243 (U I 6, 1; Hüen-ts. 1961); Wilkens 2021, madde istä-', anlam: aramak, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: iste, kaynak: clauson, atif: Clauson s. 243 (Kaş. I 272), anlam: aramak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: iste, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 243 (Kaş. I 272); Dankoff & Kelly 1985, dizin, madde istä- 139', anlam: aramak, not: 'Kısmen doğrulandı: kelime Dankoff ve Kelly''de de var, ama dizin anlamı ayrıca vermez, irtä- ile eş tutar.', denetim: {durum: kismen, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: izde, kaynak: clauson, atif: 'Clauson s. 243 (CCI, CCG)', anlam: aramak, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: iste, kaynak: clauson, atif: Clauson s. 243 (Vel. 59; San. 101r), anlam: istemek, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: eski-anadolu, yuzyil: 14-16, metin: Osmanlı metinleri (Tarama Sözlüğü), bicim: iste, kaynak: clauson, atif: Clauson s. 243 (TTS I 391), anlam: aramak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

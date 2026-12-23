@@ -6,7 +6,7 @@ ana_turkce: '*küy-'
 kavramlar:
 - yan
 etimoloji: küy- 'yanmak'; Eski Türkçe, Kuman ve Sibirya dillerinde (köy-, koy-).
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wilkens-eski-uygurca; dts
 
 taniklar:
   - dil: qwm
@@ -37,7 +37,7 @@ taniklar:
   - {atif: baskakov1947, bicim: küy, dil: alt, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: otk, yuzyil: 8-14, bicim: küy, anlam: yanmak (güneşte), metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'Suv. 603 (Clauson, kün-); Wilkens 2021, madde küy- (anlam eşleşmedi)', not: 'Wilkens''te biçim var, Türkçe açıklamada bu kavram geçmiyor.', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson]}}
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: küy, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT III 246 (Clauson, kün-)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: Argu ağzında kün- (y > n)., denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
-  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: küy, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 188, 384, 1024 (Clauson, kün-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: küy, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 188, 384, 1024 (Clauson, kün-); DTS 1969, madde KÖJ- (QB)', not: 'Kısmen doğrulandı: DTS aynı fiili KÖJ-, yani köy- okur; Arap harfli yazı ö/ü ayırmaz.', denetim: {durum: kismen, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: küy, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 188 (Clauson, kün-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: küyün, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 21, 16 (Clauson, kün-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: küy, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 106; Nehcü''l-Feradis (Clauson, kün-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

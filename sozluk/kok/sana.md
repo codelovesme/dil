@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 4/7 · tanık 30 (kaynaklı %100) · kaynak 9 · yabancı kayıt 3 · denetim ✓14 ◐16**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 4/7 · tanık 30 (kaynaklı %100) · kaynak 11 · yabancı kayıt 3 · denetim ✓16 ◐14**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -33,8 +33,8 @@ Tanığı olmayan diller: Çuvaşça, Balkan Gagavuz Türkçesi, Irak Türkmence
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **sana** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — clauson1972 | ◐ tek kaynak |
 | 8.–14. yy | Eski Türkçe |  | **sana** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — USp. 16, 51, 56; TT VII 12 (Clauson, sa:na:-) | ◐ tek kaynak |
-| 11. yy | Karahanlıca | Kâşgar | **sana** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT III 274 (Clauson, sa:na:-) | ◐ tek kaynak |
-| 13. yy | Karahanlıca |  | **sana** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — At. 60 (Clauson, sa:na:-) | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Kâşgar | **sana** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT III 274 (Clauson, sa:na:-); Dankoff & Kelly 1985, dizin, madde sana- 565 | ✓ doğrulandı |
+| 13. yy | Karahanlıca |  | **sana** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — At. 60 (Clauson, sa:na:-); DTS 1969, madde SANA- (Юг) | ✓ doğrulandı |
 | 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **sana** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 22, 2; 42, 5 (Clauson, sa:na:-) | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kahire | **sana** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk 60 (Clauson, sa:na:-) | ◐ tek kaynak |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **sana** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 29, 1 (Clauson, sa:na:-) | ◐ tek kaynak |
@@ -88,6 +88,8 @@ Notlar:
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
+- [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık

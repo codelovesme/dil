@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 5/7 · tanık 16 (kaynaklı %100) · kaynak 9 · yabancı kayıt 2 · denetim ✓6 ◐10**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 5/7 · tanık 16 (kaynaklı %100) · kaynak 11 · yabancı kayıt 2 · denetim ✓9 ◐7**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (3 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (4 tanık)
@@ -34,9 +34,9 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | 8. yy | Eski Türkçe | Orhon | **bul** |  | Tonyukuk yazıtı |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — T 23 (Clauson, bul-); Wilkens 2021, madde bul- | ✓ doğrulandı |
 | 8. yy | Eski Türkçe | Orhon | **bul** |  | Kül Tigin yazıtı |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — I E 30-31 (Clauson, bul-); Wilkens 2021, madde bul- | ✓ doğrulandı |
 | 8.–14. yy | Eski Türkçe |  | **bul** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — U II 36; PP 10 (Clauson, bul-); Wilkens 2021, madde bul- | ✓ doğrulandı |
-| 11. yy | Karahanlıca | Kâşgar | **bul** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT II 22 (Clauson, bul-) | ◐ tek kaynak |
-| 11. yy | Karahanlıca | Balasagun / Kâşgar | **bul** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — KB 940, 942 (Clauson, bul-) | ◐ tek kaynak |
-| 13. yy | Karahanlıca |  | **bul** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — At. 8 (Clauson, bul-) | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Kâşgar | **bul** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT II 22 (Clauson, bul-); Dankoff & Kelly 1985, dizin, madde bul- 275 | ✓ doğrulandı |
+| 11. yy | Karahanlıca | Balasagun / Kâşgar | **bul** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 940, 942 (Clauson, bul-); DTS 1969, madde BUL- (QB) | ✓ doğrulandı |
+| 13. yy | Karahanlıca |  | **bul** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — At. 8 (Clauson, bul-); DTS 1969, madde BUL- (Юг) | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **bul** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 110 (Clauson, bul-) | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kahire | **bul** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — İdrâk 36 (Clauson, bul-) | ◐ tek kaynak |
 | 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **bul** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Kutb 37; Nehcü'l-Feradis 20 (Clauson, bul-) | ◐ tek kaynak |
@@ -92,7 +92,9 @@ Notlar:
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 3 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 3 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
+- [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 2 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık

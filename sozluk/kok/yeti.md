@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 34/40 · ağızlar 0/89 · duraklar 3/7 · tanık 37 (kaynaklı %100) · kaynak 8 · yabancı kayıt 0 · denetim ✓17 ◑3 ◐17**
+**seviye 0 · diller 34/40 · ağızlar 0/89 · duraklar 3/7 · tanık 37 (kaynaklı %100) · kaynak 9 · yabancı kayıt 0 · denetim ✓17 ◑4 ◐16**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -32,7 +32,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8. yy | Eski Türkçe | Orhon | **yeti** |  | Orhon yazıtları |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Orhon yazıtlarında 12'den çok geçiş (Clauson, yetti:); Wilkens 2021, madde yeti | ✓ doğrulandı |
-| 11. yy | Karahanlıca | Kâşgar | **yeti** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT (Clauson, yetti:) | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Kâşgar | **yeti** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT (Clauson, yetti:); Dankoff & Kelly 1985, dizin, madde yetti 455 | ◑ kısmen |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **yedi** | یدی | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/yẹt(t)i; sayfanın kaynakları: clauson; Yeni Tarama Sözlüğü (1983), madde yedi | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -40,7 +40,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 Notlar:
 
 - 8. yy, Eski Türkçe: yiti de; Clauson'a göre aslı yetti.
-- 11. yy, Karahanlıca: yeti kat kök 'yedi kat gök'.
+- 11. yy, Karahanlıca: yeti kat kök 'yedi kat gök'. Kısmen doğrulandı: kelime Dankoff ve Kelly'de de var, ama t ikizdir (yetti).
 - 13.–15. yy, Eski Anadolu Türkçesi: Wiktionary'nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü'nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.
 
 ## Yaşayan diller ve ağızlar
@@ -92,3 +92,4 @@ Notlar:
 - [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık

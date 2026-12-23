@@ -7,10 +7,10 @@ kavramlar:
 - gibi
 etimoloji: 'kib ''kalıp, örnek'' + iyelik eki: ''onun kalıbında'' (Clauson s. 686). Aynı yerde Azerbaycanca
   kimi ve Tatarca kebek de verilir.'
-kaynak: wiktionary-ana-turkce; clauson; tdk-portal; nisanyan
+kaynak: wiktionary-ana-turkce; clauson; tdk-portal; nisanyan; dankoff-kelly
 
 taniklar:
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kibi, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', yazi: كِبٖی, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kibi, kaynak: wiktionary-ana-turkce; dankoff-kelly, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok; Dankoff & Kelly 1985, dizin, madde käp, käpi 494', yazi: كِبٖی, not: 'Kısmen doğrulandı: kelime Dankoff ve Kelly''de de var, ama Oğuzca ''gibi'' käp, käpi biçimindedir.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce, dankoff-kelly], anlam: [wiktionary-ana-turkce, dankoff-kelly]}}
   - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: kibi, kaynak: clauson, atif: Clauson s. 686, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: kibi, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok', yazi: كِبٖی, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: tur, bicim: gibi, kaynak: tdk-portal; nisanyan; clauson; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde gibi; Nişanyan Sözlük, madde gibi; Clauson s. 686; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 8954 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, clauson, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal, nisanyan, clauson]}}

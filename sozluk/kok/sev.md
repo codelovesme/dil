@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 27 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓16 ◑4 ◐7**
+**seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 27 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓17 ◑4 ◐6**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -32,7 +32,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **sev** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 784 (Irk Bitig); Wilkens 2021, madde säv- | ✓ doğrulandı |
-| 11. yy | Karahanlıca |  | **sev** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 784 (Kaş. II 15) | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **sev** |  | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 784 (Kaş. II 15); Dankoff & Kelly 1985, dizin, madde säv- 271 | ✓ doğrulandı |
 | 13.–14. yy | Volga Bulgarcası |  | **sev** | سَو | Volga Bulgar mezar taşları |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/säb-; sayfanın kaynakları: clauson | ◑ kısmen |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **sev** | سومك | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/säb-; sayfanın kaynakları: clauson | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **söw** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 784 (CCI söw-; CCG sev-, söv-, söy-) | ◐ tek kaynak |
@@ -81,4 +81,5 @@ Notlar:
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık

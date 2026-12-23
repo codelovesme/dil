@@ -5,12 +5,12 @@ koken: türkçe
 kavramlar:
 - omuz
 etimoloji: Clauson'a göre DLT öşün 'omuz başı'; Şorca öştü onun iyelikli biçimi. Tofaca öhün de buradan olabilir.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; dankoff-kelly
 
 taniklar:
   - {atif: kurpesko-tannagaseva1993, bicim: öştü, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'rassadin1971, rassadin2005', bicim: öhün, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: öşün, anlam: omuz başı, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT I 99 (Clauson, üşün)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: Clauson'a göre Şorca öştü bu kelimenin iyelikli biçimi., denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: öşün, anlam: omuz başı, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 99 (Clauson, üşün); Dankoff & Kelly 1985, dizin, madde öšün 51', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: Clauson'a göre Şorca öştü bu kelimenin iyelikli biçimi., denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
 
 yok:
   alt: yerine iyin (egin)

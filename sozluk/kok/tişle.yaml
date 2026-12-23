@@ -6,7 +6,7 @@ kavramlar:
 - isir
 etimoloji: tiş 'diş' + -le-. Kıpçak, Karluk, Kırgız, Altay ve Türkmen-Azerbaycan dillerinde
   asıl 'ısırmak' fiili.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts
 
 taniklar:
   - dil: qwm
@@ -45,8 +45,8 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var', bicim: çişlä, dil: uig, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: tişla, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {dil: otk, yuzyil: 8-14, bicim: tişle, anlam: dişle kesmek, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'H I 152 (Clauson, tişle-); Wilkens 2021, madde tıšla-', not: 'Hekimlik metni. Kısmen doğrulandı: kelime ve anlam Wilkens''te de var, ama okunuş tıšla-.', denetim: {durum: kismen, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: tişle, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT III 294 (Clauson, tişle-)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
-  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: tişle, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 4601 (Clauson, tişle-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: tişle, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 294 (Clauson, tişle-); Dankoff & Kelly 1985, dizin, madde tišlä- 573', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
+  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: tişle, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 4601 (Clauson, tişle-); DTS 1969, madde TIŠLÄ- (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: tişle, metin: 'Kutb, Hüsrev ü Şirin', kaynak: clauson, atif: 'Kutb 180 (Clauson, tişle-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: tişle, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson, atif: 'Houtsma 42, 9 (Clauson, tişle-)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: tek-kaynak, bicim: [houtsma-leiden, clauson], anlam: [houtsma-leiden, clauson]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: tişle, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 39 (Clauson, tişle-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}

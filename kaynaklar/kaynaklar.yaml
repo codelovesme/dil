@@ -1218,6 +1218,32 @@ kaynaklar:
     durum: denendi
     dogrulama: >-
       2026-11-12: altaica PDF'i açıldı (HTTP 200/206).
+      2026-12-23: metin katmanı https://archive.org/details/dtslovar ve /details/2-.-2016 üzerinden
+      okundu; Latin harfli madde başları OCR'da Kirile bozulur, Rusça anlam ve alfabetik yerle bulundu.
+      Kutadgu Bilig atıfları QBN/QBK/QBH, Atebetü'l-Hakayık atıfları Юг. Beyit numarası değil yazma
+      sayfası verdiği için Clauson'un gösterdiği beyitle birebir eşlenmez, eserdeki kelimeyi doğrular.
+
+  - kimlik: dankoff-kelly
+    ad: Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)
+    url: https://archive.org/details/CompendiumOfTheTurkicDialectsPartIII-MahmudAl-Kashghari
+    tur: tarihi
+    diller: [xqa]
+    kullanim: [tarihi, bicim, agiz]
+    ne: >-
+      DLT'nin yazmadan yeniden okunmuş İngilizce yayını. 3. cilt bütün Türkçe kelimelerin dizinidir:
+      okunuş, yazma sayfası, İngilizce anlam ve Arapça karşılık; ayrıca boy ve ağız dizini.
+    nasil: >-
+      3. cildin tam metninde ara (1. ve 2. cilt: ...Part1-..., ...PartII-...). Atıflardaki sayı DLT
+      yazmasının sayfasıdır. OCR'da ä çoğu zaman a, ü ii, γ 7 ya da y, ŋ q çıkar.
+    erisim: acik
+    bicim: pdf
+    guven: yuksek
+    durum: denendi
+    dogrulama: >-
+      2026-12-23: üç cildin tam metni açıldı (HTTP 200); 3. cilt dizini Clauson'un DLT biçimleriyle
+      karşılaştırıldı. Clauson'dan sonra yazmadan yapılmış ayrı bir okuma olduğu için bağımsız sayılır.
+      Atıf biçimleri OCR'dan düzeltilerek yazıldı.
+    yuzyil: 11
 
   - kimlik: dlt
     ad: Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)

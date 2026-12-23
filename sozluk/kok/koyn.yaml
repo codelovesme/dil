@@ -8,12 +8,12 @@ kavramlar:
 etimoloji: Ana Türkçe *koń (Wiktionary *kōnʸ). Göktürkçe koń; sondaki ń Oğuz'da -yun, öbür kollarda
   -y olmuştur (koy); Kâşgarlı Arguların kōn dediğini yazar, Halaçça kôn bunun devamıdır. Ermenice
   xoy 'koç' ile ilişkisi tartışmalıdır. Moğolca *konin alıntıdır.
-kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8, metin: Bilge Kağan yazıtı, bicim: koñ, kaynak: clauson, atif: 'Clauson s. 631 (Kül Tigin, Doğu 12)', yazi: 𐰸𐰆𐰪, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: koyn, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 631; Wilkens 2021, madde koyn', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: koy, kaynak: clauson, atif: 'Clauson s. 631 (Kaş. III 142; Argu ağzında kon, III 140)', yazi: قُوىْ, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: koy, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 631 (Kaş. III 142; Argu ağzında kon, III 140); Dankoff & Kelly 1985, dizin, madde qoy 504', yazi: قُوىْ, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: koy, kaynak: clauson, atif: 'Clauson s. 631 (CCI, CCG)', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri (Senglâh), bicim: koy, kaynak: clauson, atif: Clauson s. 631 (San. 292), yazi: قوی, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: eski-anadolu, yuzyil: 13-15, metin: Eski Anadolu Türkçesi metinleri, bicim: koyun, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kōnʸ; sayfanın kaynakları: clauson, dlt', yazi: قویون, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}

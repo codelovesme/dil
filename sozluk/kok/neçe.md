@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 14/40 · ağızlar 0/89 · duraklar 3/7 · tanık 17 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓11 ◑1 ◐5**
+**seviye 0 · diller 14/40 · ağızlar 0/89 · duraklar 3/7 · tanık 17 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓12 ◑1 ◐4**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -32,7 +32,7 @@ Tanığı olmayan diller: Çuvaşça, Türkiye Türkçesi, Gagavuzca, Balkan Gag
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **neçe** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 775; Wilkens 2021, madde näčä | ✓ doğrulandı |
-| 11. yy | Karahanlıca |  | **neçe** | ناجا | Dîvânu Lugâti't-Türk |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/nǟčä; sayfanın kaynakları: clauson, nisanyan | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **neçe** | ناجا | Dîvânu Lugâti't-Türk |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Wiktionary Reconstruction:Proto-Turkic/nǟčä; sayfanın kaynakları: clauson, nisanyan; Dankoff & Kelly 1985, dizin, madde näčä 542 | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **neçe** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 775 (CCI) | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
@@ -65,3 +65,4 @@ Tanığı olmayan diller: Çuvaşça, Türkiye Türkçesi, Gagavuzca, Balkan Gag
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 3 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık

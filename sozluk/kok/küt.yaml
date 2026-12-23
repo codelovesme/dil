@@ -10,11 +10,11 @@ etimoloji: Eski Türkçe küd- 'beklemek; gözetmek; (hayvan) gütmek' (Clauson 
   gütmek' anlamında kalmış, güy- 'beklemek' 16. yüzyıldan sonra yerini bekle-'ye bırakmıştır (Nişanyan).
   Azerbaycan, Gagavuz, Altay ve Hakas biçimleri 'gütmek' anlamında olduğu, Karay ve Karaçay-Malkar
   biçimlerinin ise anlamı doğrulanamadığı için yazılmadı.
-kaynak: clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: küd, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 701 (Şine Usu, Doğu 5); Wilkens 2021, madde küd-', anlam: beklemek, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: küḏ, kaynak: clauson, atif: Clauson s. 701 (Kaş. III 441), yazi: كوُذْماكْ, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: küḏ, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 701 (Kaş. III 441); Dankoff & Kelly 1985, dizin, madde küδ- 634', yazi: كوُذْماكْ, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: küy, kaynak: clauson, atif: 'Clauson s. 701 (CCI, CCG)', anlam: beklemek, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: uzb, bicim: kut, yazi: kutmoq, kaynak: northeuralex; clauson; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''await'': kutmoq, ''wait'': poylamoq; Clauson s. 701; apertium-uzb.uzb.lexc: anlamı "to wait"; UD_Uzbek-UzUDT/UT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, clauson, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, clauson, apertium, wiktionary-ana-turkce]}}
   - {dil: uig, bicim: küt, yazi: كۈتمەك, kaynak: clauson; apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'Clauson s. 701; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/kǖd-; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [clauson, apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [clauson, wiktionary-ana-turkce]}}

@@ -11,7 +11,7 @@ etimoloji: >-
   dönemde kalın ünlülüdür (baŋa, maŋa). Başta b- > m- değişimi (genizsil ünsüzden önce)
   çok erken başlamıştır; Oğuz dışındaki dillerde men/min olmuştur. Çuvaşça epĕ
   b-'nin düştüğü ayrı bir gelişmedir.
-kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar; wilkens-eski-uygurca
+kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar; wilkens-eski-uygurca; dankoff-kelly
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -68,11 +68,11 @@ taniklar:
     bicim: män
     yazi: مَنْ
     metin: Dîvânu Lugâti't-Türk
-    kaynak: dlt; clauson
-    atif: DLT I 340 (Clauson s. 346)
+    kaynak: dlt; clauson; dankoff-kelly
+    atif: 'DLT I 340 (Clauson s. 346); Dankoff & Kelly 1985, dizin, madde män 171'
     kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı)
     not: Kâşgarlı'nın "Türkler" dediği Karahanlı çevresinin biçimi.
-    denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}
+    denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}
   - dil: oguz
     boy: Oğuz
     yer: Sır Derya boyları

@@ -7,7 +7,7 @@ kavramlar:
 - derin
 etimoloji: Ana Türkçe *teriŋ. Eski Uygurcadan beri; bütün kollarda (tereñ, teren, derin, diriñ);
   Çuvaşça tarăn.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly
 
 taniklar:
   - dil: qwm
@@ -62,7 +62,7 @@ taniklar:
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 2 kez', bicim: diriñ, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba, yazi: дириҥ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: täräñ, dil: sty-baraba, kaynak: savelyev-turkic, not: tiräñ de., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: otk, yuzyil: 8-14, bicim: teriñ, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'TT VI 360; Suv. 202; TT VII 42 (Clauson, teriŋ); Wilkens 2021, madde täriŋ (yazım değişkeni: e > ä)', not: teriñ kuduğ 'derin kuyu'., denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: teriñ, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT III 370 (Clauson, teriŋ)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: 'Kâşgarlı Oğuzların da teriñ dediğini, ''derin bilge'' deyimini kaydeder.', denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: teriñ, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 370 (Clauson, teriŋ); Dankoff & Kelly 1985, dizin, madde täriŋ 606', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: 'Kâşgarlı Oğuzların da teriñ dediğini, ''derin bilge'' deyimini kaydeder.', denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yuzyil: 13, bicim: teriñ, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 300 (Clauson, teriŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: deriñ, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Rifat 153 (Clauson, teriŋ)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 13, bicim: deren, metin: 'Ali, Kıssa-i Yusuf', kaynak: clauson, atif: '''Ali 37 (Clauson, teriŋ)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

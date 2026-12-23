@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 11/89 · duraklar 6/7 · tanık 51 (kaynaklı %92) · kaynak 18 · yabancı kayıt 2 · denetim ✓25 ◑1 ◐21 ⚠4**
+**seviye 0 · diller 30/40 · ağızlar 11/89 · duraklar 6/7 · tanık 51 (kaynaklı %92) · kaynak 19 · yabancı kayıt 2 · denetim ✓26 ◑1 ◐20 ⚠4**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (3 tanık)
@@ -32,7 +32,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **kim** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — Clauson s. 720-721 | ✓ doğrulandı |
-| 11. yy | Karahanlıca | Kâşgar | **kim** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT I 338 | ◐ tek kaynak |
+| 11. yy | Karahanlıca | Kâşgar | **kim** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT I 338; Dankoff & Kelly 1985, dizin, madde kim 170 | ✓ doğrulandı |
 | 11. yy | Oğuz kolu (Oğuz) |  | **kim** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — DLT I 338 | ◐ tek kaynak |
 | 11.–13. yy | Karahanlıca |  | **kim** |  | Kutadgu Bilig; Atebetü'l-Hakayık; Karahanlıca Kur'an tefsiri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) | ◐ tek kaynak |
 | 13.–14. yy | Volga Bulgarcası |  | **kem** | كم | Volga Bulgar mezar taşları |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Erdal 1993 s. 69-70; Wiktionary Reconstruction:Proto-Turkic/käm; sayfanın kaynakları: clauson, estja, rasanen | ◐ tek kaynak |
@@ -110,6 +110,7 @@ Notlar:
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 7 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 2 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 2 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Mirza Mehdi Han — Senglâh (1759-60; Clauson 1960 tıpkıbasım)](../../kaynaklar/KAYNAKLAR.md#senglah) — 1 tanık

@@ -7,7 +7,7 @@ kavramlar:
 - isir
 etimoloji: Ana Türkçe *ïsïr-. Türkiye Türkçesinde ve Sibirya dillerinde (Tuva, Hakas ızır-,
   Saha ıtır-).
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly
 
 taniklar:
   - dil: tur
@@ -26,7 +26,7 @@ taniklar:
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 3 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP TURKISH: ısırma', bicim: ısır, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: ızır, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: ызыр-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; ASJP SAKHA_2: utur', bicim: ıtır, dil: sah, kaynak: savelyev-turkic; apertium; asjp, yazi: ытыр-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: ısır, anlam: ısırmak (köpek), metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT I 178 (Clauson, ısır-)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: ısırğan it 'ısıran köpek' örneği de var., denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: ısır, anlam: ısırmak (köpek), metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 178 (Clauson, ısır-); Dankoff & Kelly 1985, dizin, madde ïsïr- 98', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), not: ısırğan it 'ısıran köpek' örneği de var., denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: ısır, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 29, 3 (Clauson, ısır-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: ısır, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 15 (Clauson, ısır-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: Türkmence diye; Kıpçakçası tişle-., denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
   - {dil: chg, yuzyil: 16-18, bicim: ısur, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Abuşka 59, Senglâh 102v (Clauson, ısır-)', not: Çağataycada daha çok 'yemek' anlamında., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

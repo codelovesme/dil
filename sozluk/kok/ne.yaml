@@ -9,7 +9,7 @@ etimoloji: 'Ana Türkçe *nē. Eski Türkçeden beri "ne?" sorusunun yanında ü
   zamiri olarak da kullanılır. Birçok dilde -mA ile genişlemiş biçim asıl kelime olmuştur:
   nemä, nime, näme, nima, emne (Kırgızca, ön ses n- düşerek). Kıpçak-Bulgar dillerinde ünlü
   daralmış (ni). Bu çalışmada genişlemiş biçimler aynı kökte toplandı.'
-kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; acar-2025; dinar-2015; efendioglu-2018; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024; wilkens-eski-uygurca
+kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; acar-2025; dinar-2015; efendioglu-2018; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024; wilkens-eski-uygurca; dankoff-kelly
 
 taniklar:
   - dil: otk
@@ -35,9 +35,10 @@ taniklar:
     yuzyil: 11
     bicim: ne
     metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig
-    kaynak: clauson
+    kaynak: clauson; dankoff-kelly
     kaydeden: Kâşgarlı Mahmud
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    atif: 'Dankoff & Kelly 1985, dizin, madde nä 539'
+    denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14

@@ -7,7 +7,7 @@ kavramlar:
 - omuz
 etimoloji: Ana Türkçe *egin 'omuz'. Eski Uygurca egin; Kıpçak ve Kırgız iyin, Tuva ve Türkmen
   egin.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts
 
 taniklar:
   - dil: otk
@@ -46,8 +46,8 @@ taniklar:
   - {atif: 'baskakov1968, khamzajev1968; Tatoeba''da 3 kez', bicim: egin, dil: tuk, kaynak: savelyev-turkic; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968', bicim: egin, dil: tyv, kaynak: savelyev-turkic, yazi: эгин, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: otk, yuzyil: 8-14, bicim: egin, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'TT V 4, 24; U IV 8 (Clauson, egin); Wilkens 2021, madde ägin (yazım değişkeni: e > ä) (anlam eşleşmedi)', not: 'Wilkens''te biçim var, Türkçe açıklamada bu kavram geçmiyor.', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: egin, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT I 78, 110 (Clauson, egin)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
-  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: egin, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 1738 (Clauson, egin)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: egin, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 78, 110 (Clauson, egin); Dankoff & Kelly 1985, dizin, madde ägin 51', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
+  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: egin, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 1738 (Clauson, egin); DTS 1969, madde EGIN (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: egin, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 69 (Clauson, egin)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: ögin, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 47, 8 (Clauson, egin)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: egin, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 19, 49; Nehcü''l-Feradis 65 (Clauson, egin)', not: ögin de., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

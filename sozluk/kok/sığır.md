@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 17/40 · ağızlar 0/89 · duraklar 3/7 · tanık 20 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓10 ◑2 ◐8**
+**seviye 0 · diller 17/40 · ağızlar 0/89 · duraklar 3/7 · tanık 20 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓11 ◑2 ◐7**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -31,7 +31,7 @@ Tanığı olmayan diller: Çuvaşça, Balkan Gagavuz Türkçesi, Irak Türkmence
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
-| 11. yy | Karahanlıca |  | **sığır** | سِغِرْ | Dîvânu Lugâti't-Türk |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **sığır** | سِغِرْ | Dîvânu Lugâti't-Türk |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok; Dankoff & Kelly 1985, dizin, madde sïγïr 183 | ✓ doğrulandı |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **sığır** | صغر | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok | ◑ kısmen |
 | 16.–19. yy | Türkiye Türkçesi |  | **sığır** | صیغیر | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/sïgïr; sayfanın kaynakları: yok | ◑ kısmen |
 
@@ -70,5 +70,6 @@ Notlar:
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 8 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 5 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 3 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

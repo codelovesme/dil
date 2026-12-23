@@ -10,7 +10,7 @@ etimoloji: >-
   dillerinde çokluk eki -lAr eklenmiş türev yaygındır (siler, sler, sirer); Sahaca ve
   Dolgancada genişlemiş biçim (ehigi). Saygı tekili olarak kullanımı 11. yüzyılda
   Kâşgarlı'da kayıtlıdır.
-kaynak: wiktionary-ana-turkce; clauson; dinar-2015; elegant-lexicon; eryigit-2023; gulensoy-1979; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024
+kaynak: wiktionary-ana-turkce; clauson; dinar-2015; elegant-lexicon; eryigit-2023; gulensoy-1979; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024; dankoff-kelly
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -44,12 +44,12 @@ taniklar:
     yuzyil: 11
     bicim: siz
     metin: Dîvânu Lugâti't-Türk
-    kaynak: dlt; clauson
-    atif: DLT III 124; I 339
+    kaynak: dlt; clauson; dankoff-kelly
+    atif: 'DLT III 124; I 339; Dankoff & Kelly 1985, dizin, madde siz 497'
     kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı)
     anlam: Çiğiller'de büyüğe saygıyla "sen"; asıl anlamı "siz"
-    not: Kâşgarlı'ya göre Çiğiller büyüğe siz, küçüğe sen der; Oğuzlar bunun tersini yapar.
-    denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}
+    not: 'Kâşgarlı''ya göre Çiğiller büyüğe siz, küçüğe sen der; Oğuzlar bunun tersini yapar.'
+    denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}
   - dil: xqa
     yuzyil: 13
     bicim: siz

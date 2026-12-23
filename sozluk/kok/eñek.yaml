@@ -7,7 +7,7 @@ kavramlar:
 - cene
 etimoloji: Ana Türkçe *eŋek 'çene'. Eski Uygurca eñek; Kıpçak, Karluk, Kırgız, Sibirya dillerinde
   (iyek, eyäk, eek); Saha señiye, Dolgan häñiyä.
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly
 
 taniklar:
   - dil: qwm
@@ -46,7 +46,7 @@ taniklar:
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983', bicim: iyak, dil: uzb, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: señiye, dil: sah, kaynak: savelyev-turkic; apertium, yazi: сэҥийэ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: inäk, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: eñek, anlam: çene kemikleri, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT I 135 (Clauson, eŋek)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: eñek, anlam: çene kemikleri, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 135 (Clauson, eŋek); Dankoff & Kelly 1985, dizin, madde äŋäk 80', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: eñek, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 51; Nehcü''l-Feradis 382 (Clauson, eŋek)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: eñek, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 23, 25 (Clauson, eŋek)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: eñek, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 12b 5 (Clauson, eŋek)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

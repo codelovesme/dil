@@ -7,10 +7,10 @@ kavramlar:
 etimoloji: 'Kâşgarlı üç biçim verir: Yağma, Tuhsı, Kıpçak ve Oğuzlarda evet; öbür Türklerde emet
   ve yemet (Kaş. I 51; Clauson s. 935). Clauson''a göre bugün yalnız Türkiye Türkçesinde ve belki
   Türkmencede yaşar. Yapısı açık değildir (Nişanyan).'
-kaynak: clauson; tdk-portal; nisanyan
+kaynak: clauson; tdk-portal; nisanyan; dankoff-kelly
 
 taniklar:
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: evet, kaynak: clauson, atif: Clauson s. 935 (Kaş. I 51; III 8), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: evet, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 935 (Kaş. I 51; III 8); Dankoff & Kelly 1985, dizin, madde ävät 37', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: tur, bicim: evet, kaynak: tdk-portal; nisanyan; clauson; apertium; tatoeba; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde evet; Nişanyan Sözlük, madde evet; Clauson s. 935; apertium-tur.tur.lexc: anlamı "yes"; tatoeba tur_sentences: 872 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, clauson, apertium, tatoeba, universal-dependencies], anlam: [tdk-portal, nisanyan, clauson, apertium]}}
   - {dil: crh, bicim: ebet, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 1 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
 

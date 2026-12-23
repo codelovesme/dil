@@ -7,7 +7,7 @@ kavramlar:
 - genis
 etimoloji: Ana Türkçe *käŋ 'geniş'. Eski Uygurcadan beri; Kıpçak, Karluk, Kırgız dillerinde
   keñ/kiñ; Oğuz'da keñ + -iş > geniş (ağızlarda gen).
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly; dts
 
 taniklar:
   - dil: otk
@@ -40,8 +40,8 @@ taniklar:
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 2 kez', bicim: kieñ, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba, yazi: киэҥ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: käñ, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: otk, yuzyil: 8-14, bicim: keñ, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'U III 72; TT X 214 (Clauson, keg); Wilkens 2021, madde keŋ', not: 'keñ yetiz ''geniş, enli''.', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: keñ, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson, atif: 'DLT III 358 (Clauson, keg)', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}}
-  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: keñ, metin: Kutadgu Bilig, kaynak: clauson, atif: 'KB 3649 (Clauson, keg)', not: bu keñ dünya., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: keñ, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT III 358 (Clauson, keg); Dankoff & Kelly 1985, dizin, madde keŋ 601', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
+  - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: keñ, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 3649 (Clauson, keg); DTS 1969, madde KEŊ (QB)', not: bu keñ dünya., denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
   - {dil: xqa, yuzyil: 13, bicim: keñ, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 172 (Clauson, keg)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: geñ, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 55, 3 (Clauson, keg)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: keñ, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson, atif: 'Kutb 96; Nehcü''l-Feradis 24 (Clauson, keg)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

@@ -12,7 +12,7 @@ etimoloji: >-
   dillerinde (pis, pız), -z > -s Sayan ve Altay'da (bis), Sahaca ve Dolgancada genişlemiş
   bir biçim (bihigi). Eski Türkçede hem özne hem de cümle sonunda bağ (koşaç) olarak
   kullanılır; bugünkü 1. çoğul kişi ekleri (-ız, -mız) buradan gelir.
-kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; efendioglu-2018; elegant-lexicon; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; okan-2024; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024
+kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; efendioglu-2018; elegant-lexicon; eryigit-2023; gulensoy-1979; kemik-jable-2025; koc-2023; okan-2024; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; dankoff-kelly
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -41,10 +41,10 @@ taniklar:
     bicim: biz
     yazi: بِزْ
     metin: Dîvânu Lugâti't-Türk
-    kaynak: dlt; clauson
-    atif: DLT I 325
+    kaynak: dlt; clauson; dankoff-kelly
+    atif: 'DLT I 325; Dankoff & Kelly 1985, dizin, madde biz 163'
     kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı)
-    denetim: {durum: tek-kaynak, bicim: [dlt, clauson], anlam: [dlt, clauson]}
+    denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}
   - dil: xqa
     yuzyil: 13
     bicim: biz

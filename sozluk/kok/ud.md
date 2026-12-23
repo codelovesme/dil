@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 2/7 · tanık 5 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓3 ◐2**
+**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 2/7 · tanık 5 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓4 ◐1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -32,7 +32,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **ud** |  | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 34; Wilkens 2021, madde ud | ✓ doğrulandı |
-| 11. yy | Karahanlıca |  | **uḏ** | اُوذْ | Dîvânu Lugâti't-Türk |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 34 | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **uḏ** | اُوذْ | Dîvânu Lugâti't-Türk |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson s. 34; Dankoff & Kelly 1985, dizin, madde uδ 34 | ✓ doğrulandı |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -50,4 +50,5 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

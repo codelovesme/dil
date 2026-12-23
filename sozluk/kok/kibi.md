@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 13/40 · ağızlar 0/89 · duraklar 3/7 · tanık 16 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓11 ◑2 ◐3**
+**seviye 0 · diller 13/40 · ağızlar 0/89 · duraklar 3/7 · tanık 16 (kaynaklı %100) · kaynak 8 · yabancı kayıt 0 · denetim ✓11 ◑3 ◐2**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -31,7 +31,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
-| 11. yy | Karahanlıca |  | **kibi** | كِبٖی | Dîvânu Lugâti't-Türk |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **kibi** | كِبٖی | Dîvânu Lugâti't-Türk |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok; Dankoff & Kelly 1985, dizin, madde käp, käpi 494 | ◑ kısmen |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **kibi** | كِبٖی | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/kǟpi; sayfanın kaynakları: yok | ◑ kısmen |
 | 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **kibi** |  | Çağatay metinleri (Senglâh) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 686 | ◐ tek kaynak |
 
@@ -39,6 +39,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 
 Notlar:
 
+- 11. yy, Karahanlıca: Kısmen doğrulandı: kelime Dankoff ve Kelly'de de var, ama Oğuzca 'gibi' käp, käpi biçimindedir.
 - 13.–15. yy, Eski Anadolu Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
 
 ## Yaşayan diller ve ağızlar
@@ -66,5 +67,6 @@ Notlar:
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 9 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 4 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 3 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık

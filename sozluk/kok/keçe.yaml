@@ -11,11 +11,11 @@ etimoloji: Ana Türkçe *kēčä 'akşam'. Oğuz dillerinde 'gece' (gece, giçe)
   Sibirya dillerinde 'dün' (kiçä, keşe, keçe) anlamına kaymış. 'Akşam' anlamı Clauson'a göre en eskisidir
   ('akşam geç vakit'); Kıpçak dillerinde kısa biçim (keç, kis, kiç) 'akşam', uzun biçim (keçe, kisä)
   'dün' olarak ayrışmıştır. Sahaca kiehe ve Tuvaca kejee 'akşam'.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: keçe, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 694-695 (Irk Bitig 1, 2, 22); Wilkens 2021, madde kečä', yazi: 𐰚𐰃𐰲𐰀, anlam: 'akşam, geç vakit', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
-  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: keçe, kaynak: clauson, atif: Clauson s. 695 (Kaş. III 219), anlam: gece, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: keçe, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 695 (Kaş. III 219); Dankoff & Kelly 1985, dizin, madde kečä 541', anlam: gece, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: keçe, kaynak: clauson, atif: Clauson s. 695 (CCI), anlam: gece, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 42 kez; UD_Azerbaijani-TueCL: baş biçim; ASJP AZERBAIJANI: çece', bicim: gecä, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 6 kez; ASJP CRIMEAN_TATAR: keşe', bicim: gece, dil: crh, kaynak: savelyev-turkic; apertium; tatoeba; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
