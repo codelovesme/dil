@@ -8,7 +8,7 @@ kavramlar:
 etimoloji: Ana Türkçe *urug 'tohum; soy'; Eski Türkçe uruğ. Kıpçak'ta urluk, Kıpçak-Bulgar
   orlık, Kırgız uruk; Çuvaşça văra. Sayan dillerinde uruğ 'çocuk' anlamına kaymıştır (bkz.
   çocuk). Kök kimliği o kayıttan ayrılsın diye uruğ-tohum.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -18,17 +18,17 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: urlug
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazımlar uru, ourluc.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde urluk'
+    not: 'Latin harfli yazımlar uru, ourluc.'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: uruğ
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde urug'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: tur
     atif: "Wiktionary Reconstruction:Proto-Turkic/urug; sayfanın kaynakları: clauson, dlt"
     yuzyil: 16-19

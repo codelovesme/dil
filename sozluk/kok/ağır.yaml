@@ -7,7 +7,7 @@ kavramlar:
 - agir
 etimoloji: Ana Türkçe *agïr. Bütün kollarda; Kıpçak awır, Sibirya aar, Kırgız oor, Saha ıarahan,
   Çuvaşça yıvăr. Göktürkçeden beri 'önemli, saygın' mecazı da var.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -17,17 +17,17 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: ağır
-    kaynak: savelyev-turkic
-    atif: noauthor1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde agır'
     not: Latin harfli yazım ager.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: ağır
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde agır'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: tur
     atif: "Wiktionary Reconstruction:Proto-Turkic/agïr; sayfanın kaynakları: clauson, estja, rasanen, tenishev"
     yuzyil: 16-19

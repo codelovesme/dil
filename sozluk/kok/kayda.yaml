@@ -8,7 +8,7 @@ kavramlar:
 etimoloji: 'Soru gövdesi *ka- ile kurulan kayu "hangi"nin bulunma durumudur: kayuda > kayda.
   Kıpçak, Kırgız-Altay ve Sibirya dillerinde ortak soru sözü. Özbekçe kayerda ve Uygurca käyärdä
   "kay yerde" birleşiminden.'
-kaynak: savelyev-turkic; clauson
+kaynak: savelyev-turkic; clauson; gronbech-kuman
 
 taniklar:
   - dil: otk
@@ -23,12 +23,12 @@ taniklar:
     yuzyil: 14
     bicim: kayda
     metin: Codex Cumanicus
-    kaynak: savelyev-turkic
-    atif: Kuun 1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'Kuun 1880; Grønbech, Kuman sözlüğü, madde kayda'
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     not: Latin harfli yazım chayda; ayrıca kani.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 10 kez', bicim: kayza, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, yazi: ҡайҙа, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 7 kez', bicim: kayda, dil: crh, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'tenisev1989, sujuncev1965; apertium-krc.krc.lexc: sözlükte var; tatoeba krc_sentences: 2 kez', bicim: kayda, dil: krc, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}

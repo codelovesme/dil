@@ -6,16 +6,16 @@ ana_turkce: '*adïn'
 kavramlar:
 - baska
 etimoloji: Ana Türkçe *adïn 'başka'; Eski Türkçe adın, Sahaca ve Dolganca atın.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: adın
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde adın'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'aksenova1992, stachowski1993', bicim: atın, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 2 kez; UD_Yakut-YKTDT: baş biçim', bicim: atın, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, yazi: атын, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
 

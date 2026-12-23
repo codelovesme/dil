@@ -7,7 +7,7 @@ kavramlar:
 - ata
 etimoloji: Ana Türkçe *ata. Kıpçak, Karluk, Oğuz (Azerbaycan, Türkmen) ve Altay dillerinde
   'baba'; Güney Sibirya'da ada, Çuvaşça atte. Türkiye Türkçesinde 'ata, cet' anlamında.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu
 
 taniklar:
   - dil: qwm
@@ -17,18 +17,18 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: ata
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde ata'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: tur
-    atif: "Wiktionary Reconstruction:Proto-Turkic/ata; sayfanın kaynakları: estja"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/ata; sayfanın kaynakları: estja; Yeni Tarama Sözlüğü (1983), madde ata'
     yuzyil: 16-19
     bicim: ata
     metin: Osmanlı Türkçesi
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: آتا
-    not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 9 kez', bicim: ata, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez', bicim: ata, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011; Tatoeba''da 6 kez', bicim: atte, dil: chv, kaynak: savelyev-turkic; tatoeba, yazi: атте, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}

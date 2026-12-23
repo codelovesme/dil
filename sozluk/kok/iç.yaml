@@ -7,7 +7,7 @@ kavramlar:
 - ic
 etimoloji: Ana Türkçe *ič-. Kıpçak'ta ç > ş (iş-), Sibirya'da ş/s (is-), Kıpçak-Bulgar'da
   i > e (eç-, es-), Çuvaşça ĕş-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -17,17 +17,17 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: iç
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazımlar yz-, iz-, yč-.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde iç-'
+    not: 'Latin harfli yazımlar yz-, iz-, yč-.'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: iç
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde ič-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 5 kez; UD_Azerbaijani-TueCL: baş biçim; ASJP AZERBAIJANI: içmek', bicim: iç, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; ASJP BASHKIR: esei', bicim: es, dil: bak, kaynak: savelyev-turkic; apertium; asjp, yazi: эс-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 11 kez; ASJP CHUVASH: ış', bicim: ĕş, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba; asjp, yazi: ӗҫ-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}

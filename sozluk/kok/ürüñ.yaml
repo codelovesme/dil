@@ -6,16 +6,16 @@ ana_turkce: '*ürüŋ'
 kavramlar:
 - ak
 etimoloji: Ana Türkçe *ürüŋ 'beyaz'; Eski Türkçe ürüñ. Sahaca ürüñ ve Halaçça hürün bu kökten.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: ürüñ
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde ürüŋ'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: doerfer1980, bicim: hürün, dil: klj, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA_2: iriñ', bicim: ürüñ, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, yazi: үрүҥ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
 

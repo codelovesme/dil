@@ -8,7 +8,7 @@ kavramlar:
 etimoloji: 'bir ''bir'' sayısından birle ''birlikte''; Eski Türkçe birle. Bütün kollarda edat
   ya da ek olarak: bilen, bilan, belän, bile, bla, Kıpçak''ta menen/men (b > m), Türkiye Türkçesi
   ve Azerbaycan Türkçesinde ile/ilä ve -la; Çuvaşça -pa/-pala.'
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -18,16 +18,16 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: birlä
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde birle'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: birle
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde birlä'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; Tatoeba''da 182 kez', bicim: ilä, dil: aze, kaynak: savelyev-turkic; tatoeba, not: Ek olarak -la/-lä., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 22 kez', bicim: menän, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, yazi: менән, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011', bicim: -pala, dil: chv, kaynak: savelyev-turkic, not: -pa/-pala eki., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

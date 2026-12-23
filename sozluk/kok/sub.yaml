@@ -6,10 +6,10 @@ ana_turkce: '*sub'
 kavramlar: [su, irmak]
 etimoloji: Ana Türkçe *sub; Eski Türkçe sub/suv. -b dillere göre -w, -v, -ğ ya da uzun ünlü
   olur (suw, suv, suğ, suu); Başkurtça hıw, Sahaca uu (s- düşer), Çuvaşça şıv.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
-  - {atif: noauthor1880, bicim: su, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde su', bicim: su, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}
   - {atif: 'clauson1972; Wilkens 2021, madde suv (yazım değişkeni: sonda b > v)', bicim: sub, dil: otk, kaynak: savelyev-turkic; wilkens-eski-uygurca, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), not: Clauson suv; Eski Türkçe sub., yuzyil: 8-14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}}
   - {atif: 'Wiktionary Reconstruction:Proto-Turkic/sub; sayfanın kaynakları: clauson, estja, tenishev', bicim: su, dil: eski-anadolu, kaynak: wiktionary-ana-turkce, metin: Eski Anadolu Türkçesi metinleri, yazi: صُو, yuzyil: 13-15, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {atif: 'Wiktionary Reconstruction:Proto-Turkic/sub; sayfanın kaynakları: clauson, estja, tenishev', bicim: su, dil: tur, kaynak: wiktionary-ana-turkce, metin: Osmanlı Türkçesi, yazi: صو, yuzyil: 16-19, not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.', denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}

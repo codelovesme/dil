@@ -8,17 +8,17 @@ kavramlar:
 etimoloji: Ana Türkçe *tïrŋak. Bütün kollarda; Eski Uygurca tırñak/tıñrak, Sibirya'da tırğak,
   dırgak, Saha tıñırax, Çuvaşça çĕrne. Kırgız, Uygur, Altay tırmak biçimleri tarmak 'pençe'
   ile karışmış olabilir.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: tırñak
-    kaynak: savelyev-turkic
-    atif: clauson1972
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde tırŋak'
     not: tıñrak de.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: qwm
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
@@ -26,10 +26,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: tırnak
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazım termac.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde tırmak'
+    not: 'Latin harfli yazım termac. Kısmen doğrulandı: kelime ve anlam Grønbech''te de var, ama okunuş tırmak.'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006', bicim: dırnağ, dil: aze, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: tırnak, dil: bak, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var', bicim: çĕrne, dil: chv, kaynak: savelyev-turkic; apertium, yazi: чӗрне, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

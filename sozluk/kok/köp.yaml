@@ -7,7 +7,7 @@ kavramlar:
 - cok
 etimoloji: Ana Türkçe *köp. Kıpçak, Karluk ve Sibirya dillerinde ve Türkmencede asıl 'çok'
   kelimesi; Kıpçak-Bulgar küp.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu
 
 taniklar:
   - dil: qwm
@@ -17,18 +17,18 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: köp
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde köp'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: eski-anadolu
-    atif: "Wiktionary Reconstruction:Proto-Turkic/köp; sayfanın kaynakları: clauson, rasanen"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/köp; sayfanın kaynakları: clauson, rasanen; Yeni Tarama Sözlüğü (1983), madde köp'
     yuzyil: 13-15
     bicim: köp
     metin: Eski Anadolu Türkçesi metinleri
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: كوپ
-    not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 7 kez', bicim: küp, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, yazi: күп, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'tenisev1989, sujuncev1965', bicim: köb, dil: krc, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: baskakov1974, bicim: köp, dil: kdr, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

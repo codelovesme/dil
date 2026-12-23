@@ -5,7 +5,7 @@ koken: türkçe
 kavramlar:
 - ip
 etimoloji: Kuman örken 'ip'; ör- 'örmek' fiilinden olabilir.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -15,9 +15,9 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: örken
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde örken'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
 
 yok:
   sty-baraba: yerine yip (yip)

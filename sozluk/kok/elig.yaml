@@ -7,7 +7,7 @@ kavramlar:
 - el
 etimoloji: Ana Türkçe *ẹlig 'el'; Eski Türkçe elig. Oğuz dillerinde el, Kuman el, Sahaca ve
   Dolganca ilii, Çuvaşça ală.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -17,9 +17,9 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: el
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde el'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {dil: aze, bicim: äl, yazi: əl, kaynak: tatoeba; asjp, atif: 'Tatoeba metinlerinde 28 kez; ASJP AZERBAIJANI: el', not: Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi., denetim: {durum: dogrulandi, bicim: [tatoeba, asjp], anlam: [asjp]}}
   - {dil: chv, bicim: ală, yazi: алӑ, kaynak: tatoeba; asjp, atif: 'Tatoeba metinlerinde 1 kez; ASJP CHUVASH: alı', not: Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi., denetim: {durum: dogrulandi, bicim: [tatoeba, asjp], anlam: [asjp]}}
   - {atif: 'aksenova1992, stachowski1993; ASJP DOLGAN: ili', bicim: ilii, dil: dlg, kaynak: savelyev-turkic; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}

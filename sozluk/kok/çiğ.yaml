@@ -6,7 +6,7 @@ kavramlar:
 - cig
 etimoloji: çiğ/çığ 'çiğ, ham; nem'. Clauson'a göre orta dönemden önce görülmez ve ses yapısı
   karışıktır; daha eski kelime çı:. Bugün bütün kollarda (çiy, şiki, çig; Saha siikey).
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -16,9 +16,9 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: çiyg
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde çig'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; Tatoeba''da 1 kez', bicim: çiy, dil: aze, kaynak: savelyev-turkic; tatoeba, not: alaçiy de., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: sey, dil: bak, kaynak: savelyev-turkic; apertium, not: Savelyev soru işaretiyle., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: useinov2007, bicim: çiy, dil: crh, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

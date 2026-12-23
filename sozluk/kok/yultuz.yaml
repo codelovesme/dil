@@ -7,7 +7,7 @@ kavramlar:
 - yildiz
 etimoloji: Ana Türkçe *yultuŕ; Eski Türkçe yultuz. Oğuz'da yıldız, ulduz; Kıpçak'ta juldız,
   yoldız; Sibirya'da çıltıs, sıldıs, sulus; Çuvaşça şăltăr (Oğur -r).
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -17,17 +17,17 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: yulduz
-    kaynak: savelyev-turkic
-    atif: noauthor1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde yulduz'
     not: Latin harfli yazım juldus.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: yultuz
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde yultuz'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; Tatoeba''da 1 kez; ASJP AZERBAIJANI: ulduz', bicim: ulduz, dil: aze, kaynak: savelyev-turkic; tatoeba; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez; ASJP BASHKIR: yondos', bicim: yondoz, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba; asjp, yazi: йондоҙ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; ASJP CHUVASH: şıldır', bicim: şăltăr, dil: chv, kaynak: savelyev-turkic; apertium; asjp, not: Oğur -r (Ortak Türkçe -z)., yazi: ҫӑлтӑр, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}

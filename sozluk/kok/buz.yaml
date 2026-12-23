@@ -7,7 +7,7 @@ kavramlar:
 - buz
 etimoloji: Ana Türkçe *buŕ. Oğuz'da buz, Kıpçak'ta muz (b > m), Kıpçak-Bulgar boz, Sibirya
   bus/pus/muus; Çuvaşça păr (Oğur -r).
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -17,10 +17,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: buz
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazımlar bus, buyz.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde buz'
+    not: 'Latin harfli yazımlar bus, buyz.'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 3 kez', bicim: buz, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: boz, dil: bak, kaynak: savelyev-turkic; apertium, yazi: боҙ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var', bicim: păr, dil: chv, kaynak: savelyev-turkic; apertium, not: Oğur -r (Ortak Türkçe -z)., yazi: пӑр, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

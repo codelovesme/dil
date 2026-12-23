@@ -8,16 +8,16 @@ kavramlar:
 - yap
 etimoloji: 'Ana Türkçe *kïl-; Eski Türkçenin asıl ''yapmak'' fiili. Bugün Özbekçe ve Tuvacada asıl,
   öteki dillerde yardımcı fiil. '
-kaynak: savelyev-turkic; northeuralex
+kaynak: savelyev-turkic; northeuralex; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: kıl
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde kıl-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: anlamı "делать"', bicim: kıl, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: кыл-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: anlamı "to do"; tatoeba uzb_sentences: 4 kez; UD_Uzbek-UzUDT/UT: baş biçim; NorthEuraLex ''make'': qilmoq', bicim: kil, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; northeuralex, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, northeuralex], anlam: [savelyev-turkic, apertium, northeuralex]}}
   - {dil: uig, bicim: kil, yazi: قىل, kaynak: tatoeba; universal-dependencies, atif: 'tatoeba uig_sentences: 32 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [tatoeba, universal-dependencies]}}

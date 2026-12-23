@@ -8,7 +8,7 @@ kavramlar:
 - duy
 etimoloji: Ana Türkçe *bil-. Kıpçak-Bulgar'da i > e (bel-), Güney Sibirya'da p- (pil-), Çuvaşça pĕl-.
   Sahacada ve edilgen/dönüşlü biçimiyle Tuvacada 'hissetmek' anlamı da var.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; wilkens-eski-uygurca; yeni-tarama-sozlugu
 
 taniklar:
   - dil: qwm
@@ -18,25 +18,25 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: bil
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde bil-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: bil
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde bil-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: tur
-    atif: "Wiktionary Reconstruction:Proto-Turkic/bil-; sayfanın kaynakları: yok"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/bil-; sayfanın kaynakları: yok; Yeni Tarama Sözlüğü (1983), madde bilmek'
     yuzyil: 16-19
     bicim: bil
     metin: Osmanlı Türkçesi
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: بلمك
-    not: 'Wiktionary''de mastar biçimiyle bilmek. Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''de mastar biçimiyle bilmek. Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 2 kez; UD_Azerbaijani-TueCL: baş biçim; ASJP AZERBAIJANI: bilmek', bicim: bil, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; ASJP BASHKIR_2: belei', bicim: bel, dil: bak, kaynak: savelyev-turkic; apertium; asjp, yazi: бел-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; ASJP CHUVASH_2: pıl', bicim: pĕl, dil: chv, kaynak: savelyev-turkic; apertium; asjp, yazi: пӗл-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}

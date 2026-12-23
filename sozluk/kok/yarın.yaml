@@ -7,16 +7,16 @@ kavramlar:
 - yarin
 etimoloji: Ana Türkçe *yārïn 'sabah, yarın'. Oğuz dillerinde ve Kırım Tatarcasında 'yarın';
   Çuvaşça ıran.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: yarın
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde yarın'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: eski-anadolu
     atif: "Wiktionary Reconstruction:Proto-Turkic/yarïn; sayfanın kaynakları: clauson, estja"
     yuzyil: 13-15

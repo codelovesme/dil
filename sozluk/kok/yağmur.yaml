@@ -7,7 +7,7 @@ kavramlar:
 - yagmur
 etimoloji: Ana Türkçe *yagmur (yağ- 'yağmak' fiilinden). Kıpçak'ta yamğır, jañbır; Güney Sibirya'da
   nañmır, nağbur; Sahaca samıır; Çuvaşça şumăr.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; yeni-tarama-sozlugu
 
 taniklar:
   - dil: qwm
@@ -16,27 +16,27 @@ taniklar:
     metin: Codex Cumanicus
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
-    bicim: yağmur
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazım yamgur.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    bicim: yamğur
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde yamgur'
+    not: 'Latin harfli yazım yamgur. Biçim düzeltildi: iki kaynak da yamgur yazar (eski kayıtta yağmur).'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: yağmur
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde yagmur'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: tur
-    atif: "Wiktionary Reconstruction:Proto-Turkic/yagmur; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/yagmur; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen; Yeni Tarama Sözlüğü (1983), madde yağmur'
     yuzyil: 16-19
     bicim: yağmur
     metin: Osmanlı Türkçesi
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: یاغمور
-    not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez; ASJP BASHKIR_2: yamxur', bicim: yamğır, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba; asjp, yazi: ямғыр, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 6 kez; ASJP CHUVASH_2: şumır', bicim: şumăr, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba; asjp, yazi: ҫумӑр, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'aksenova1992, stachowski1993', bicim: hamıır, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

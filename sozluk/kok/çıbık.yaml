@@ -5,7 +5,7 @@ koken: türkçe
 kavramlar:
 - degnek
 etimoloji: çıbık 'çubuk'; Kuman'da 'değnek'.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -15,10 +15,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: çıbık
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazım čibuch.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde çıbuk'
+    not: 'Latin harfli yazım čibuch. Kısmen doğrulandı: kelime ve anlam Grønbech''te de var, ama okunuş çıbuk.'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
 
 yok:
   sty-baraba: yerine tayak (tayak)

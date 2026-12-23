@@ -9,7 +9,7 @@ etimoloji: 'Ana Türkçe *nē. Eski Türkçeden beri "ne?" sorusunun yanında ü
   zamiri olarak da kullanılır. Birçok dilde -mA ile genişlemiş biçim asıl kelime olmuştur:
   nemä, nime, näme, nima, emne (Kırgızca, ön ses n- düşerek). Kıpçak-Bulgar dillerinde ünlü
   daralmış (ni). Bu çalışmada genişlemiş biçimler aynı kökte toplandı.'
-kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; acar-2025; dinar-2015; efendioglu-2018; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024
+kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; acar-2025; dinar-2015; efendioglu-2018; gulensoy-1979; kemik-jable-2025; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
@@ -26,9 +26,10 @@ taniklar:
     yuzyil: 9-14
     bicim: ne
     metin: Maniheist ve Budist Uygur metinleri
-    kaynak: clauson
+    kaynak: clauson; wilkens-eski-uygurca
     not: ne yörüg 'ne yorum'; ne üçün 'niçin'.
-    denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}
+    atif: 'Wilkens 2021, madde ne'
+    denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}
   - dil: xqa
     yer: Kâşgar
     yuzyil: 11

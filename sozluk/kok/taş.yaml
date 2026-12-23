@@ -7,7 +7,7 @@ kavramlar:
 - tas
 etimoloji: 'Ana Türkçe *tāĺ (uzun a: Sahaca taas, Halaçça taaş). Oğuz''da t- > d- (daş), Kıpçak''ta
   tas; Çuvaşça çul (Oğur ĺ > l) Ana Türkçe *ĺ''nin başlıca kanıtıdır.'
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; yeni-tarama-sozlugu
 
 taniklar:
   - dil: qwm
@@ -17,26 +17,26 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: taş
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazımlar tas, taz.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde taş'
+    not: 'Latin harfli yazımlar tas, taz.'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: taş
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde taš'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - dil: tur
-    atif: "Wiktionary Reconstruction:Proto-Turkic/tālᶴ; sayfanın kaynakları: clauson, estja, rasanen, tenishev"
+    atif: 'Wiktionary Reconstruction:Proto-Turkic/tālᶴ; sayfanın kaynakları: clauson, estja, rasanen, tenishev; Yeni Tarama Sözlüğü (1983), madde taş'
     yuzyil: 16-19
     bicim: taş
     metin: Osmanlı Türkçesi
-    kaynak: wiktionary-ana-turkce
+    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
     yazi: طاش
-    not: 'Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.'
-    denetim: {durum: kismen, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}
+    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
+    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 6 kez; ASJP AZERBAIJANI: doş', bicim: daş, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; ASJP BASHKIR: taş', bicim: taş, dil: bak, kaynak: savelyev-turkic; apertium; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez; ASJP CHUVASH: çul', bicim: çul, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba; asjp, not: 'Oğur ĺ > l: *tāĺ > çul.', yazi: чул, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}

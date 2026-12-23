@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 5/7 · tanık 34 (kaynaklı %97) · kaynak 9 · yabancı kayıt 0 · denetim ✓21 ◑2 ◐10 ⚠1**
+**seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 5/7 · tanık 34 (kaynaklı %97) · kaynak 10 · yabancı kayıt 0 · denetim ✓22 ◑1 ◐10 ⚠1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -34,7 +34,7 @@ Tanığı olmayan diller: Kaşkayca, Horasan Türkçesi, Karayca, Kırımçakça
 | 8.–14. yy | Eski Türkçe |  | **ol** | 𐰆𐰞 | Göktürk ve Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Clauson s. 123; Wilkens 2021, madde ol | ✓ doğrulandı |
 | 11. yy | Karahanlıca |  | **ol** | اُلْ | Dîvânu Lugâti't-Türk; Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 123 (KB 1669, 4672) | ◐ tek kaynak |
 | 13.–14. yy | Volga Bulgarcası |  | **wal** | ول | Volga Bulgar mezar taşları |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ol; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen | ◑ kısmen |
-| 13.–15. yy | Eski Anadolu Türkçesi |  | **ol** | اول | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ol; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen | ◑ kısmen |
+| 13.–15. yy | Eski Anadolu Türkçesi |  | **ol** | اول | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/ol; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen; Yeni Tarama Sözlüğü (1983), madde ol | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça |  | **ol** |  | Kuman metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ol; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen | ◐ tek kaynak |
 | 15.–18. yy | Harezm Türkçesi ve Çağatayca |  | **u** | او | Çağatay metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/ol; sayfanın kaynakları: clauson, dlt, estja, nisanyan, rasanen | ◐ tek kaynak |
 
@@ -43,7 +43,7 @@ Tanığı olmayan diller: Kaşkayca, Horasan Türkçesi, Karayca, Kırımçakça
 Notlar:
 
 - 13.–14. yy, Volga Bulgarcası: Kısmen doğrulandı: Arap harfli mezar taşı yazısından Wiktionary editörünün okuması.
-- 13.–15. yy, Eski Anadolu Türkçesi: Kısmen doğrulandı: biçim Arap harfli yazıdan Wiktionary editörünün okuması; yazı ünlüleri göstermediği için ünlüler tahmindir. Tarama Sözlüğü gibi bir kaynakla denetlenmeli.
+- 13.–15. yy, Eski Anadolu Türkçesi: Wiktionary'nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü'nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.
 
 ## Yaşayan diller ve ağızlar
 
@@ -87,5 +87,6 @@ Notlar:
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 3 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık

@@ -7,7 +7,7 @@ kavramlar:
 - uc
 etimoloji: Ana Türkçe *üč. Kıpçak (Kazak, Karakalpak, Nogay) ve Sibirya'da ç > ş/s; Kıpçak-Bulgar'da
   ü > ö (öç, ös); Çuvaşçada ön ses v- ile viśśĕ.
-kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce
+kaynak: savelyev-turkic; clauson; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
   - dil: otk
@@ -21,12 +21,12 @@ taniklar:
     yer: Kırım ve Deşt-i Kıpçak
     yuzyil: 14
     metin: Codex Cumanicus
-    kaynak: savelyev-turkic
-    atif: Kuun 1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'Kuun 1880; Grønbech, Kuman sözlüğü, madde üç'
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: üç
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 74 kez; UD_Azerbaijani-TueCL: baş biçim', bicim: üç, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 3 kez', bicim: ös, dil: bak, kaynak: savelyev-turkic; apertium; tatoeba, not: ç > s., yazi: өс, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {dil: chv, bicim: vişşĕ, yazi: виҫҫӗ, kaynak: savelyev-turkic; apertium; tatoeba, atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez', not: Oğur ön ses v- ve ç > ś. Yazım düzeltildi (viśśĕ → vişşĕ)., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}

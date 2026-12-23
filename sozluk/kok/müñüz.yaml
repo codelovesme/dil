@@ -7,7 +7,7 @@ kavramlar:
 - boynuz
 etimoloji: Ana Türkçe *müŋüŕ; Eski Türkçe müyüz. Oğuz dillerinde boyun'a benzetilerek boynuz;
   Kıpçak müyiz, Kıpçak-Bulgar mögöz, Sibirya müüs, Sahaca muos; Çuvaşça măyraka.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -17,17 +17,17 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: müñüz
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazım mungus.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde müz'
+    not: 'Latin harfli yazım mungus. Kısmen doğrulandı: Grønbech''te ''boynuz'' müz (143,20); müngüş ise ''köşe'' (130,4). Savelyev''in mungus yazımı ikincisine ait olabilir.'
+    denetim: {durum: kismen, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: müyüz
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde müyüz'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; ASJP AZERBAIJANI: buynuz', bicim: buynuz, dil: aze, kaynak: savelyev-turkic; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; ASJP BASHKIR: meges', bicim: mögöz, dil: bak, kaynak: savelyev-turkic; apertium; asjp, yazi: мөгөҙ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; ASJP CHUVASH: mıraga', bicim: măyraka, dil: chv, kaynak: savelyev-turkic; apertium; asjp, not: Oğur -r., yazi: мӑйраҫа, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}

@@ -6,17 +6,17 @@ kavramlar:
 - curu
 etimoloji: iri- 'çürümek'; Altay, Şor, Tuva ve Hakas dillerinde. Eski Uygurca yirü- ile ilişkisi
   bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wilkens-eski-uygurca
 
 taniklar:
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: yirü
-    kaynak: savelyev-turkic
-    atif: clauson1972
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde yirü-'
     not: '*iri- ile ilişkisi bu çalışmada araştırılmadı.'
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'baskakov1953, cankov1961, subrakova2006', bicim: ĕr, dil: kjh, kaynak: savelyev-turkic, not: Savelyev soru işaretiyle; ĕrĕkte- de., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: baskakov1985, bicim: iri, dil: atv, kaynak: savelyev-turkic, not: irikte- de., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: kurpesko-tannagaseva1993, bicim: irikte, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

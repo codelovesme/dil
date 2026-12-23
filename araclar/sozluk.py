@@ -429,7 +429,8 @@ YALNIZ_BICIM = {"tatoeba"}
 # Biçim var ama Türkçe açıklamada bu kavram geçmiyorsa Wilkens yalnız biçim kanıtıdır (atıfta "(anlam eşleşmedi)")
 YALNIZ_BICIM_KELIME = {"apertium", "universal-dependencies"}  # kelimede yalnız sözlükte/derlemde var mı; ekte etiketli olduğu için anlamı da gösterir
 # Clauson'un aktardığı eserler: biz onları Clauson'dan okuduk, bağımsız sayılmaz
-CLAUSON_ARACILI = {"dlt", "houtsma-leiden", "kitab-idrak", "ibn-muhenna", "najip-xiv"}
+# gronbech-kuman: Clauson, Codex Cumanicus kelimelerini Grønbech'ten alır (maddelerde "Gr. <sayfa>")
+CLAUSON_ARACILI = {"dlt", "houtsma-leiden", "kitab-idrak", "ibn-muhenna", "najip-xiv", "gronbech-kuman"}
 
 
 def denetim_cikar(t: dict, ek: bool) -> dict:

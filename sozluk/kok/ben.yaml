@@ -11,7 +11,7 @@ etimoloji: >-
   dönemde kalın ünlülüdür (baŋa, maŋa). Başta b- > m- değişimi (genizsil ünsüzden önce)
   çok erken başlamıştır; Oğuz dışındaki dillerde men/min olmuştur. Çuvaşça epĕ
   b-'nin düştüğü ayrı bir gelişmedir.
-kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar
+kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar; wilkens-eski-uygurca
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -57,11 +57,11 @@ taniklar:
     yuzyil: 9-14
     bicim: män
     yazi: 𐽹𐽺
-    metin: Maniheist, Budist ve hukuk belgeleri (Eski Uygurca)
-    kaynak: clauson; wiktionary-ana-turkce
-    atif: "s. 346; Wiktionary Reconstruction:Proto-Turkic/be; sayfanın kaynakları: clauson, dlt"
+    metin: 'Maniheist, Budist ve hukuk belgeleri (Eski Uygurca)'
+    kaynak: clauson; wiktionary-ana-turkce; wilkens-eski-uygurca
+    atif: 's. 346; Wiktionary Reconstruction:Proto-Turkic/be; sayfanın kaynakları: clauson, dlt; Wilkens 2021, madde män'
     not: Sık sık mėn diye de yazılır.
-    denetim: {durum: tek-kaynak, bicim: [clauson, wiktionary-ana-turkce], anlam: [clauson, wiktionary-ana-turkce]}
+    denetim: {durum: dogrulandi, bicim: [clauson, wiktionary-ana-turkce, wilkens-eski-uygurca], anlam: [clauson, wiktionary-ana-turkce, wilkens-eski-uygurca]}
   - dil: xqa
     yer: Kâşgar
     yuzyil: 11
@@ -148,7 +148,7 @@ taniklar:
     atif: Grønbech s. 163
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
-    denetim: {durum: dogrulandi, bicim: [gronbech-kuman, clauson], anlam: [gronbech-kuman, clauson]}
+    denetim: {durum: tek-kaynak, bicim: [gronbech-kuman, clauson], anlam: [gronbech-kuman, clauson]}
   - dil: qwm
     yer: Kahire
     yuzyil: 14

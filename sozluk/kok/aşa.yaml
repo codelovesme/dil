@@ -7,7 +7,7 @@ kavramlar:
 - ye
 etimoloji: aş 'yemek, aş' adından türeyen fiil; Kıpçak-Bulgar, Kafkas Kıpçak, Kırım ve Sahaca-Dolgancada
   asıl 'yemek' fiili (aşa-, aha-).
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -17,17 +17,17 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: aşa
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde aşa-'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: otk
     yuzyil: 8-14
     metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
     bicim: aşa
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    not: Clauson'da aşa- 'yemek' (Savelyev soru işaretiyle). Yazım düzeltildi (? aşa → aşa). Savelyev soru işaretiyle (belirsiz).
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; wilkens-eski-uygurca
+    atif: 'clauson1972; Wilkens 2021, madde aša-'
+    not: 'Clauson''da aşa- ''yemek'' (Savelyev soru işaretiyle). Yazım düzeltildi (? aşa → aşa). Savelyev soru işaretiyle (belirsiz).'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var; ASJP BASHKIR_2: aşau', bicim: aşa, dil: bak, kaynak: savelyev-turkic; apertium; asjp, yazi: аша-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: aşa, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'aksenova1992, stachowski1993', bicim: ahaa, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}

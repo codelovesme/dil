@@ -9,7 +9,7 @@ kavramlar:
 etimoloji: tañ 'tan, şafak' adının bulunma durumu (tañda 'tan vakti'); Kuman, Karay, Kafkas Kıpçak
   ve Güney Sibirya dillerinde 'yarın'. Asıl anlamı 'tan, şafak'tır; Kazakçada 'sabah' (tañ, tañerteñ)
   olarak da kullanılır.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; gronbech-kuman
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: tañ, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 510; Wilkens 2021, madde taŋ', anlam: 'tan, şafak', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -22,10 +22,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: tañda
-    kaynak: savelyev-turkic
-    atif: noauthor1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde tanda'
     not: Latin harfli yazım tanda.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'tenisev1989, sujuncev1965; Tatoeba''da 1 kez', bicim: tambla, dil: krc, kaynak: savelyev-turkic; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: baskakov1974, bicim: tañda, dil: kdr, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1953, cankov1961, subrakova2006; Tatoeba''da 1 kez', bicim: tañda, dil: kjh, kaynak: savelyev-turkic; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}

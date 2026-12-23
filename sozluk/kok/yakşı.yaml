@@ -7,7 +7,7 @@ kavramlar:
 - iyi
 etimoloji: yakşı 'iyi'; Kıpçak, Karluk, Altay ve Hakas dillerinde ve Azerbaycan Türkçesinde
   asıl 'iyi' kelimesi (jakşı, çaxsı, daxşı).
-kaynak: savelyev-turkic; wiktionary-ana-turkce; wiktionary-madde
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wiktionary-madde; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -17,10 +17,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: yakşı
-    kaynak: savelyev-turkic
-    atif: noauthor1880
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde yakşı'
     not: Latin harfli yazım yacsi.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - dil: eski-anadolu
     atif: "Wiktionary Reconstruction:Proto-Turkic/yakšï; sayfanın kaynakları: clauson, nisanyan, rasanen"
     yuzyil: 13-15

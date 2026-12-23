@@ -6,7 +6,7 @@ kavramlar:
 - baska
 etimoloji: öz 'kendi' gövdesinden özge 'başka'; Kuman, Tuvaca ve Güney Altaycada (öske, öskö).
   Türkiye Türkçesinde özge 'başka' eskimiş.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; gronbech-kuman
 
 taniklar:
   - dil: qwm
@@ -16,10 +16,10 @@ taniklar:
     kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli)
     yabanci: true
     bicim: özge
-    kaynak: savelyev-turkic
-    atif: noauthor1880
-    not: Latin harfli yazımlar oxga, osge.
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
+    kaynak: savelyev-turkic; gronbech-kuman
+    atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde özge'
+    not: 'Latin harfli yazımlar oxga, osge.'
+    denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'baskakov1947; apertium-alt.alt.lexc: sözlükte var; tatoeba alt_sentences: 3 kez', bicim: öskö, dil: alt, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: öske, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: өске, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
 
