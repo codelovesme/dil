@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: anıyak
+anlam: genç
+koken: belirsiz
+kavramlar:
+- genc
+etimoloji: Tuvaca anıyak 'genç'. Tatarintsev anay 'oğlak, yavru' maddesinde anar; kökeni kesin değil.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tyv, bicim: anıyak, yazi: аныяк, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "young": аныяк; apertium-tyv.tyv.lexc: anlamı "молодой"; tatoeba tyv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: duha, bicim: anhäyak, yazi: anhǝỹak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "young": anhǝỹak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

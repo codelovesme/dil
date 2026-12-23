@@ -1,0 +1,96 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology 1===
+Not to be confused with {{cog|trk-pro|*kāp|t=sack}}, {{m|trk-pro|*kāpla-|t=to surround, cover}} ({{cog|tk|gaplamak|alt=gāplamak}}). (See also {{m|trk-pro|*topïk}})
+
+Bears an uncanny resemblance to {{noncog|mkh-vie-pro|*kəp||to cover}} whose descendants are {{l|vi|gập|t=to fold, shut}} and {{l|vi|gấp|t=to fold, close}}
+
+====Verb====
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[close]]
+#: {{syn|trk-pro|*yap-|t1=to close|*yum-|t2=to close (eyes, mouth)}}
+#: {{ant|trk-pro|*ač-|t=to open}}
+
+=====Derived terms=====
+* {{l|trk-pro|*kapgak|*kap-gak|t=cap, cover}}
+* {{l|trk-pro|*kapgan|*kap-gan|t=trap}}
+* {{l|trk-pro|*kapïg|*kap-ïg|t=gate, door}}
+* {{l|trk-pro|*kapïrčak|*kap-ïr-čak|t=box, coffin; basket}}
+* {{l|trk-pro|*kapïrčak|*kap-sa|t=gate}}
+
+=====Descendants=====
+* {{desc|trk-ogr}}
+** {{desc|cv-mid}}
+*** {{desc|cv-ana|хуп}}
+*** {{desc|cv-vir|хоп}}
+* Common Turkic:
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|ҡапҡа|t=gate}}, {{l|ba|ҡапҡас|t=lid}}
+** Oghuz:
+*** {{desc|trk-oat|قَاپَامَقْ|tr=qapamaq}}
+**** {{desc|az|qapamaq}}
+**** {{desc|gag|kapamaa}}
+**** {{desc|ota|قاپامق|tr=kapamak}}
+***** {{desc|tr|kapamak}}
+*** {{desc|tk|gapmak}} (''dialect'')
+
+===Etymology 2===
+{{rfe|trk-pro}}
+
+====Verb====
+{{head|trk-pro|verb}}
+
+# to [[snatch]], [[take]]
+# to [[bite]]
+
+=====Descendants=====
+* {{desc|xgn-pro|*kabčï-|bor=1|der=1|unc=1}}
+* Oghur:
+** {{desc|cv|хып}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|قَاپْمَقْ|tr=qapmaq}}
+*** {{desc|az|qapmaq}}
+**** {{desc|fa|قاپیدن|tr=qâpidan|bor=1}}
+*** {{desc|gag|kapmaa}}
+*** {{desc|ota|قاپمق|tr=kapmak}}
+**** {{desc|tr|kapmak}}
+** {{desc|tk|gapmak}}
+* Karluk:
+** {{desc|xqa|tr=qap-}}
+*** {{desc|uz|qopmoq}}
+*** {{desc|ug||tr=qapmaq}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|ҡабыу}}
+*** {{desc|tt||tr=qap-}}
+** West Kipchak:
+*** {{desc|crh||tr=qap-}}
+*** {{desc|krc||tr=qap-}}
+*** {{desc|kdr||tr=qap-}}
+*** {{desc|kum||tr=qap-}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|qabıw}}
+**** {{desc|kk|қабу}}
+**** {{desc|nog|кабув}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|кабуу}}
+**** {{desc|alt|кабар|t=to grasp, catch, take}}
+* Siberian:
+** {{desc|otk||tr=kap-}}
+*** {{desc|oui||tr=kap-}}
+** North Siberian:
+*** {{desc|sah|хап}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim||tr=qa'p-}}
+*** Yenisei:
+**** {{desc|kjh||tr=xap-}}
+*** {{desc|atv|кабарга}}
+{{bottom}}

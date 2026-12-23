@@ -1,0 +1,71 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Either composed of {{suf|trk-pro|*bïč-<t:to cut, to cleave>|*-ak<pos:deverbal suffix>}} or  
+{{der+|trk-pro|nocap=1|ltc|-}}, potential candidates for such being {{m|ltc|匕|t=dagger}}<ref>{{cite-journal|title=Türkiye Türkçesi ile Çincedeki Benzer Kelimeler Üzerine|last=İnayet|first=Alimcan|journal=Türk Dil Kurumu|series=Beşinci Uluslararası Türk Dili Kurultayı Bildirileri|issue=1|year=2004|pages=1399-1408}}</ref> or {{m|ltc|劈|t=to slit, to cleave}}.<ref>{{R:trk:Clauson|page=291|entry=bi:}}</ref>
+
+===Noun===
+{{head|trk-pro|n}}
+
+# {{lb|trk-pro|Common Turkic}} [[knife]]
+
+====Declension====
+{{trk-cmn-decl-noun|a}}
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*biček}}
+
+====Descendants====
+{{top3}}
+* Arghu:
+** {{desc|klj|bıçâq}}
+* {{desc|trk-ogz-pro|*bïčɣak}}
+** West Oghuz:
+*** {{desc|trk-oat|}}
+**** {{desc|az|bıçaq}}
+**** {{desctree|ota|بیچاق|tr=bıçak}}
+** East Oghuz:
+*** {{desc|slr|pıçaq}}
+*** {{desc|tk|pyçak}}
+* Karluk
+** {{desc|uz|pichoq|пичоқ}}
+** {{desc|ug|پىچاق|пичақ}}
+* Kipchak
+** West Kipchak
+*** {{desc|crh|pıçaq|пычакъ}}
+*** {{desc|krc|бычакъ}}
+*** {{desc|kum|бичакъ}}
+*** {{desc|uum|пичах}}
+** North Kipchak
+*** {{desc|ba|бысаҡ}}
+*** {{desc|tt|пычак}}
+** South Kipchak
+*** {{desc|kk|пышақ}}
+*** {{desc|kaa|pıshaq}}
+*** {{desc|nog|пышак}}
+** East Kipchak
+*** {{desc|ky|бычак}}
+*** {{desc|alt|бычак}}
+** {{desc|hu|bicska|bor=1}}
+* {{desc|trk-sib}}
+** {{desc|otk}}
+*** {{desc|oui|𐽼𐽶𐽽𐽰𐽷<ts:bičäk>}}
+** {{desc|trk-nsb}}
+*** {{desc|dlg|баһак|tr=bahak}}
+*** {{desc|sah|быһах}}
+** {{desc|trk-ssb}}
+*** Sayan Turkic:
+**** {{desc|kim|пишек|tr=pişek}}
+**** {{desc|tyv|бижек}}
+*** Yenisei Turkic:
+**** {{desc|kjh|пычах}}
+**** {{desc|cjs|пычақ|tr=pıçaq}}
+*** {{desc|atv|биджак|пычак}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:WOT|page=126-17}}

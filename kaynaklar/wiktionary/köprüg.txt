@@ -1,0 +1,72 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Originally, it was considered to be a borrowing from {{noncog|grc|γέφυρα|t=bridge}}, however it has since been refuted due to phonological reasons such as there not being any explanation for the word final ''*-g''.
+
+The current leading theory is the derivation {{suf|trk-pro|*köpür-|t1=to swell, foam|*-g|alt2=*-üg}}, this is semantically not obvious however both Doerfer and Nişanyan suggests that it may have originally referred to pontoons made of swollen leather comparing the semantics of {{cog|xgn-pro|*köxerge|t=bridge, bellows, swollen leather}} (itself possibly from {{m|xgn-pro|*köxe-}} or {{m|xgn-pro|*köxere-|t=to swell, foam}} if not directly borrowed from Turkic).
+
+It should also be noted that the Kipchak variant ''*köpVr'' is a later secondary development, probably via metathesis, as older Kipchak texts lack such a form. The form ''*köprig'' also seen reflected in some descendants may reflect the first form of the word as {{m|trk-pro|*köpür-|t=to swell, foam}} is suggested to be from earlier ''*köpir-''.<ref>{{R:otk:Erdal:1991|page=573|vol=II}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[bridge]]
+
+====Declension====
+{{trk-pro-decl-noun|ü}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|кӗпер}}
+*** {{desc|mhr|кӱвар|bor=1}}
+*** {{desc|mrj|кӹвер|bor=1}}
+
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desctree|az|körpü}}
+*** {{desctree|ota|كوپری}}
+** {{desc|slr|kömür|komuru}}
+** {{desc|tk|köpri}}
+* Karluk:
+** {{desc|xqa||tr=köprüg}}
+*** {{desc|uz|koʻprik}}
+*** {{desc|ug|كۆۋرۈك}}
+* {{desc|qwm|tr1=köprüg|tr2=köprü|tr3=köpri}}
+** North Kipchak:
+*** {{desc|ba|күпер}}
+*** {{desc|tt|күпер}}
+** West Kipchak:
+*** {{desc|crh|köpür}}
+*** {{desc|kum|кёпюр}}
+*** {{desc|krc|кёпюр}}
+** East Kipchak:
+*** {{desc|ky|көпүрө}}
+*** {{desc|alt|кемирӱ|кӧмӱрӱ|кӧмӱр|кӧпир}}
+** South Kipchak:
+*** {{desc|kaa|kópir}}
+*** {{desc|kk|көпір}}
+*** {{desc|nog|коьпир}}
+* Siberian:
+** {{desc|oui||tr=köprüg}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim|кеъприғ|tr=kèpriɣ}}
+**** {{desc|tyv|көвүрүг}}
+*** {{desc|atv|кӧмрӱ}}
+* {{desc|xgn-pro|bor=1|*köxerge|t=bridge, bellows, swollen leather}}<ref>{{R:trk:Clauson:1962|page=238}}</ref><ref>{{R:Nugteren 2011|page=423}}</ref><ref>{{R:xgn:ESMJa|page=137|vol=II}}</ref>
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|entry=köprüg|page=690}}
+* {{R:TMN|vol=III|section=1623|pages=585-587}}
+* {{R:tr:Eren|köprü|pages=258-259}}
+* {{R:trk:ESTJa|page=112|vol=V}}
+* {{R:tr:Nishanyan|köprü}}
+* {{R:trk:Rasanen|page=292}}
+
+{{c|trk-pro|Buildings and structures}}

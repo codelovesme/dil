@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*kïŕïl'
 kavramlar:
 - kizil
-etimoloji: Ana Türkçe *kïŕïl. Kıpçak, Karluk ve Sibirya dillerinde 'kırmızı'; Sahaca kıhıl,
-  Çuvaşça xĕrlĕ (Oğur -r-). Türkiye Türkçesinde kızıl ikincil.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+- altin
+etimoloji: Ana Türkçe *kïŕïl. Kıpçak, Karluk ve Sibirya dillerinde 'kırmızı'; Sahaca kıhıl, Çuvaşça
+  xĕrlĕ (Oğur -r-). Türkiye Türkçesinde kızıl ikincil. Azerbaycancada 'altın' için de kullanılır.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon
 
 taniklar:
   - dil: qwm
@@ -65,8 +66,8 @@ taniklar:
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 4 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: kizil, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 2 kez; ASJP SAKHA_2: kuhul', bicim: kıhıl, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; asjp, yazi: кыһыл, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: dmitrijeva1981, bicim: kızıl, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: aze, bicim: kızıl, yazi: qızıl, kaynak: elegant-lexicon; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "gold": qızıl; tatoeba aze_sentences: 2 kez; UD_Azerbaijani-TueCL: baş biçim', anlam: altın, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
 
 yok:
-  aze: yerine kırmızı (kırmızı, alıntı:ar)
   gag: yerine kırmızı (kırmızı, alıntı:ar)
 tarihi_yok: {}

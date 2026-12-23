@@ -1,0 +1,121 @@
+kavram: geç-
+ingilizce: pass, cross
+anlam: Bir yerin içinden, yanından ya da öte yanına gitmek.
+dogrulandi: false
+kokler:
+- kok: keç
+  koken: türkçe
+  ana_turkce: '*käč-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/keç.yaml).
+  tarihi:
+    otk: käç
+    xqa: keç
+    qwm: keç
+  bicimler:
+    alt:
+      bicim: keç
+      tercih: 0.5
+    atv:
+      bicim: kej
+      tercih: 0.5
+    bak:
+      bicim: kis
+      tercih: 0.5
+    chv:
+      bicim: kaş
+      tercih: 0.5
+    gag: geç
+    kir:
+      bicim: keç
+      tercih: 0.5
+    kjh: kiç
+    tuk: geç
+    tur: geç
+    tyv:
+      bicim: kej
+      tercih: 0.5
+    uig: käç
+    ybe: keş
+    aze: keç
+    kaz:
+      bicim: keş
+      tercih: 0.5
+    sah:
+      bicim: kes
+      tercih: 0.25
+    klj: käç
+    slr: göş
+    uzb:
+      bicim: keç
+      tercih: 0.5
+- kok: öt
+  koken: türkçe
+  ana_turkce: '*öt-'
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öt.yaml).
+  tarihi:
+    otk: öt
+    xqa: öt
+  bicimler:
+    aze:
+      bicim: öt
+      tercih: 0.5
+    bak: üt
+    kaz: öt
+    uzb: öt
+    kir: öt
+    alt: öt
+    atv: öt
+    tat:
+      bicim: üt
+      tercih: 0.5
+    kum: öt
+    nog: öt
+    kaa: öt
+    uig: öt
+    slr:
+      bicim: öt
+      tercih: 0.5
+    tuk:
+      bicim: öt
+      tercih: 0.25
+- kok: ert
+  koken: türkçe
+  ana_turkce: '*ẹrt-'
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ert.yaml).
+  tarihi:
+    otk: ärt
+  bicimler:
+    chv: irt
+    tyv: ert
+- kok: uz-geç
+  koken: türkçe
+  ana_turkce: '*oz-'
+  kaynak: clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uz-geç.yaml).
+  tarihi:
+    otk: oz
+  bicimler:
+    tat: uz
+    bak:
+      bicim: uz
+      tercih: 0.5
+- kok: aş
+  koken: türkçe
+  ana_turkce: '*āĺ-'
+  kaynak: clauson; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aş.yaml).
+  tarihi:
+    xqa: aş
+  bicimler:
+    sah: aas
+    kir:
+      bicim: aş
+      tercih: 0.5
+    tyv:
+      bicim: aş
+      tercih: 0.25
+yok: []
+tarihi_yok: []

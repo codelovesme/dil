@@ -5,13 +5,13 @@
 - **Anlam:** "saymak"
 - **Ana Türkçe:** *sana-
 - **Köken:** türkçe
-- **Kavramlar:** [say](../temel/say.yaml), [dusun](../temel/dusun.yaml)
-- **Etimoloji:** sana- 'saymak' (*sā- 'saymak' tabanından). Kıpçak, Karluk, Kırgız, Sibirya dillerinde; Eski Türkçe sana-; Başkurtça hana-.
+- **Kavramlar:** [say](../temel/say.yaml), [dusun](../temel/dusun.yaml), [oku](../temel/oku.yaml)
+- **Etimoloji:** sana- 'saymak' (*sā- 'saymak' tabanından). Kıpçak, Karluk, Kırgız, Sibirya dillerinde; Eski Türkçe sana-; Başkurtça hana-. Orta Çulımca ve Tofacada 'okumak' için de kullanılır.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 4/7 · tanık 30 (kaynaklı %100) · kaynak 12 · yabancı kayıt 3 · denetim ✓17 ◑1 ◐12**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 4/7 · tanık 32 (kaynaklı %100) · kaynak 13 · yabancı kayıt 3 · denetim ✓17 ◑1 ◐14**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -69,8 +69,10 @@ Notlar:
 | Sibirya kolu | Sarı Uygurca |  | **sana** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **sana** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Tofaca |  | **sana** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tofaca |  | **sana** | сана | okumak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **sana** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Çulımca |  | **sana** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Çulımca |  | **sana** |  | okumak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **sana** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **sana** |  | düşünmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine say (say) |
@@ -79,7 +81,6 @@ Notlar:
 | | Karayca | | — | | | | | kök yok: yerine say (say) |
 | | Türkiye Türkçesi | | — | | | | | kök yok: yerine say (say) |
 | | Dolganca | | — | | | | | kök yok: yerine ak (aağ) |
-| | Sahaca (Yakutça) | | — | | | | | kök yok: yerine aağ (aağ) |
 
 ## Kaynakça
 
@@ -88,6 +89,7 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 7 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 2 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık

@@ -1,0 +1,23 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: nan-ekmek
+anlam: ekmek
+koken: alıntı:fa
+kavramlar:
+- ekmek
+etimoloji: Farsça nān 'ekmek' sözünden (Wiktionary, Özbekçe non maddesi). 'ile' anlamındaki nan ekiyle
+  ilgisi yoktur. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri, bicim: nan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bread": نان', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: ili, bicim: nan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bread": nan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: nan, yazi: нан, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "bread": нан; apertium-kaa.kaa.lexc: sözlükte var; tatoeba kaa_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: nan, yazi: нан, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "bread": нан; apertium-kaz.kaz.lexc: anlamı "bread"; tatoeba kaz_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kir, bicim: nan, yazi: нан, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "bread": нан; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: nan, yazi: na̮n, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bread": na̮n', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: nan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bread": nan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: nan, yazi: نان, kaynak: elegant-lexicon; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "bread": نان; tatoeba uig_sentences: 6 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: non, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''bread'': non; Elegant Lexicon, "bread": non; apertium-uzb.uzb.lexc: anlamı "livelihood bread"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

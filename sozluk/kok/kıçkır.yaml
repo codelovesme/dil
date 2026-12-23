@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kıçkır
+anlam: okumak (bağırmaktan)
+koken: türkçe
+ana_turkce: '*kïčkïr-'
+kavramlar:
+- oku
+etimoloji: 'Türkçe kıçkır- ~ kıykır- ''bağırmak, haykırmak'' ses taklidi kökünden (Räsänen, ky- ile
+  başlayan ''schreien'' maddesi: Teleütçe kıygır, Altayca kıçır). Altay ve Şor-Hakas dillerinde ''okumak''
+  olmuştur; bu dillerdeki biçimlerin tam ilişkisi (kıçkır-, kıygır-) çözülmedi.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: kıçır, yazi: кычыр, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "read": кычыр; tatoeba alt_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: kıcır, yazi: қыҷыр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": қыҷыр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: kıır, yazi: қыыр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": қыыр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: xığır, yazi: хығыр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": хығыр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

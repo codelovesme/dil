@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cavan
+anlam: genç
+koken: alıntı:fa
+kavramlar:
+- genc
+etimoloji: Farsça javān 'genç' sözünden (Wiktionary, Azerbaycanca cavan maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: cavan, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "young": cavan; tatoeba aze_sentences: 7 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: cuvan, yazi: 'ǰuva:n', kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "young": ǰuva:n', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: cuwan, yazi: ǰuwa̮n, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "young": ǰuwa̮n', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: cävan, yazi: ǰävan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "young": ǰävan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

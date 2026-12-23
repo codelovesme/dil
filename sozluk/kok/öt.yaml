@@ -1,0 +1,31 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: öt
+anlam: geçmek, içinden geçmek
+koken: türkçe
+ana_turkce: '*öt-'
+kavramlar:
+- gec
+etimoloji: Ana Türkçe *öt- 'içinden geçmek, geçmek' (Clauson s. 39; Wilkens öt-; Wiktionary). Kuş
+  ötmek anlamındaki öt- ayrı sayılır.
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: öt, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 39; Wilkens 2021, madde öt-', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk; Kutadgu Bilig, bicim: öt, kaynak: clauson, atif: Clauson s. 39, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: aze, bicim: öt, yazi: ötmək, kaynak: northeuralex; wiktionary-ana-turkce, atif: 'NorthEuraLex ''pass'': ötmək; Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: üt, yazi: үтеү, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''pass'': үтеү; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: öt, yazi: өту, kaynak: northeuralex; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''pass'': өту; apertium-kaz.kaz.lexc: sözlükte var; tatoeba kaz_sentences: 1 kez; UD_Kazakh-KTB: baş biçim; Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: öt, yazi: oʻtmoq, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''pass'': o''tmoq; apertium-uzb.uzb.lexc: anlamı "to pass"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: kir, bicim: öt, yazi: өтүү, kaynak: apertium; universal-dependencies; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: anlamı "pass by"; UD_Kyrgyz-KTMU/TueCL: baş biçim; Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: dogrulandi, bicim: [apertium, universal-dependencies, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: öt, yazi: ӧдӧр, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-alt.alt.lexc: anlamı "pass, happen"; Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: öt, yazi: ӧдерге, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: üt, yazi: үтү, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: öt, yazi: оьт, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "пройти"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: öt, yazi: оьт, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "проникать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaa, bicim: öt, yazi: өт, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: öt, yazi: ئۆت, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 2 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: slr, bicim: öt, yazi: ötgüsi, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: öt, yazi: ötmek, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/öt-; sayfanın kaynakları: clauson, nisanyan', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

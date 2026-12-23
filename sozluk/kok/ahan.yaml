@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ahan
+anlam: demir
+koken: alıntı:fa
+kavramlar:
+- demir
+etimoloji: Farsça āhan 'demir' sözünden (biçim ve anlam aynı). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: ahän, yazi: āhän, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "iron": āhän', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: ahän, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "iron": ahän', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

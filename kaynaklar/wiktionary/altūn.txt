@@ -1,0 +1,80 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{unk|trk-pro}}. Possibly derived from {{der|trk-pro|ltc|銅<t:bronze>}} with an unknown first component, perhaps {{cog|trk-pro|*āl|alt=*(h)āl|t=crimson, vermilion}}, hinted at by the [[Yakut]] term with (''preserving''{{?}}) the meaning 'copper'. A similar semantic relation exists in the Chinese term as well, related to {{m|ltc|彤|t=red, vermilion}}. The vowel length disparity, however, should be noted.
+
+Likely related to {{cog|xgn-pro|*altan|t=gold}},<ref>Nugteren, H. (2011). Mongolic phonology and the Qinghai-Gansu languages. LOT.</ref> either via a borrowing to or from ''Mongolic'', or a parallel borrowing from a third source.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[gold]] (metal)
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|xbo|unc=1|الطن|tr=altın}}
+*** {{desc|cv|ылтӑн}}
+* {{desc|trk-cmn-pro|*altun}} {{top3}}
+** {{desc|trk-ogz-pro|*altun}}
+*** {{desc|trk-oat}}
+**** {{desc|az|altun}}
+**** {{desc|ota|آلتون|tr=altun, altın}}
+***** {{desc|gag|altın}}
+***** {{desc|tr|altın}}
+*** {{desc|slr|altun}}
+*** {{desc|tk|altyn}}
+** {{desc|trk-kar}}
+*** {{desc|xqa|التون<tr:ʾltwn><ts:altun>}}<ref>Dankoff, R., & Kelly, J. (1982). Maḥmūd al-Kāšγarī: Compendium of the Turkic Dialects (Dīwān Luγāt at-Turk) (Ş. Tekin & G. A. Tekin, Eds.). Harvard University Printing Office. Vol. 1 (p. 145)</ref>
+**** {{desc|zkh|tr=altūn}}
+***** {{desc|chg|tr=altun}}
+****** {{desc|uz|oltin}}
+****** {{desc|ug|ئالتۇن}}
+** {{desc|trk-kip}}
+*** {{desc|qwm|التن|tr=altın}}
+**** {{desc|trk-kbu}}
+***** {{desc|ba|алтын}}
+***** {{desc|tt|алтын}}
+**** {{desc|trk-kcu}}
+***** {{desc|crh|altın}}
+***** {{desc|krc|алтын}}
+***** {{desc|kum|алтын}}
+***** {{desc|kdr|алтын}}
+***** {{desc|jct|алтын}}
+**** {{desc|trk-kno}}
+***** {{desc|kk|алтын}}
+***** {{desc|kaa|alti’n}}
+***** {{desc|nog|алтын}}
+**** {{desc|trk-kkp}}
+***** {{desc|ky|алтын}}
+***** {{desc|alt|алтын}}
+** {{desc|trk-sib}}
+*** {{desc|otk}}
+**** {{desc|otk-ork|𐰞𐱃𐰆𐰣|ts=altun}}
+**** {{desctree|oui|𐽰𐽰𐾁𐾀𐽳𐽺|ts=altun}}
+*** {{desc|trk-nsb}}
+**** {{desc|dlg|алтан|t=copper}}
+**** {{desc|sah|алтан|t=copper}}
+*** {{desc|trk-ssb}}
+**** Sayan Turkic:
+***** {{desc|tyv|алдын}}
+***** {{desc|kim|аълтан}}
+**** Yeniseian Turkic:
+***** {{desc|kjh|алтын}}
+***** {{desc|cjs|алтын|tr=altın}}
+**** {{desc|atv|алтын}}
+{{bottom}}
+
+===See also===
+{{table:mines/trk-pro}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|entry=altuːn|page=131}}
+* {{R:tr:Tokat 2014}}
+* {{R:Nugteren 2011}}
+
+{{top|trk-pro|Chemical elements|Metals}}

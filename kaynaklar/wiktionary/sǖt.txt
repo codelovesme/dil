@@ -1,0 +1,75 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{cog|trk-pro|*süd-}} (?) "(liquid) leaking, dripping".
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[milk]]
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Derived terms====
+{{col|trk-pro
+|? {{l|trk-pro|*sǖčig|*sǖči-g}}
+|[[*sǖtlig|*sǖt-lig]]
+|[[*sǖtsiŕ|*sǖt-siŕ]]
+|[[*sǖtči|*sǖt-či]]
+}}
+
+====Descendants====
+* Bulgharic:
+** {{desc|cv|сӗт}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|sü̂t}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|süd}} / {{l|az|сүд}}
+*** {{desc|ota|سوت|tr=süt}}
+**** {{desc|tr|süt}} (süd- ''dial.'')
+**** {{desc|gag|süt}}
+** {{desc|slr|süt}}
+** {{desc|tk|süýt}} (süýd-)
+* Kipchak:
+** North Kipchak:
+*** {{desc|tt|сөт}} / {{l|tt|söt}}
+*** {{desc|ba|һөт}}
+** Kipchak-Cuman:
+*** {{desc|crh|süt}}
+*** {{desc|kdr|siuť}}
+*** {{desc|kdr|tr=süt}}
+*** {{desc|kum|сют}}
+** South Kipchak:
+*** Kipchak-Nogai:
+**** {{desc|kaa|sút}}
+**** {{desc|kk|сүт}}
+**** {{desc|nog|суьт}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|сүт}}
+**** {{desc|alt|сӱт}}
+* Karluk:
+** {{desc|chg|سوت}} (süt)
+*** {{desc|uz|sut}} / {{l|uz|сут}}
+*** {{desc|ug|سۈت}}
+* Siberian:
+** {{desc|oui|tr=süt}}
+*** {{desc|ybe|süt}}
+** North Siberian:
+*** {{desc|dlg|үүт}}
+*** {{desc|sah|үүт}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim|сүт}}
+**** {{desc|tyv|сүт}}
+*** Yenisei:
+**** {{desc|cjs|сӱт}}
+**** {{desc|kjh|сӱт}}
+{{bottom}}
+
+{{top|trk-pro|Dairy products}}

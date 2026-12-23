@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kaalga
+anlam: kapı
+koken: alıntı:mn
+kavramlar:
+- kapi
+etimoloji: Moğolca qaγalγa 'kapı' sözünden (Tatarintsev, кажаа-хаалга maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kir, bicim: kaalga, yazi: каалга, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "door": каалга', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: xaalga, yazi: хаалга, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "door": хаалга; apertium-tyv.tyv.lexc: anlamı "дверь"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: suruy
+anlam: yazmak
+koken: alıntı:mn
+kavramlar:
+- yaz
+etimoloji: Moğolca ǰiru- 'çizmek, yazmak' sözünden (Räsänen s. 134; Wiktionary, Sahaca суруй maddesi).
+  Moğolca söz Türkçe yaz- ile eş kökenli sayılır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: huruy, yazi: һуруй, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "write": һуруй', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: suruy, yazi: суруй, kaynak: northeuralex; elegant-lexicon; universal-dependencies, atif: 'NorthEuraLex ''write'': суруй; Elegant Lexicon, "write": суруй; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, universal-dependencies], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

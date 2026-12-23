@@ -1,0 +1,100 @@
+kavram: ekmek
+ingilizce: bread
+anlam: Undan yoğrulup pişirilen temel yiyecek.
+dogrulandi: false
+kokler:
+- kok: etmek
+  koken: türkçe
+  ana_turkce: '*etmek ~ *ötmek'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/etmek.yaml).
+  tarihi:
+    otk: ötmäk
+    xqa: etmek
+    qwm: etmek
+  bicimler:
+    bak: ikmäk
+    clw: itpek
+    crh: ötmek
+    gag: ekmek
+    jct: äkmek
+    kdr: etmak
+    kerkuk: ekmeg
+    kjh: ipek
+    klj: hikmäk
+    kum: ekmek
+    nog: ötpek
+    sty: ikmäk
+    tur: ekmek
+    tat: ikmäk
+    krc: ötmek
+    slr: emex
+    qxq:
+      bicim: äkmäk
+      tercih: 0.5
+    uum: ötmek
+- kok: çörek
+  koken: türkçe
+  ana_turkce: '*čörek'
+  kaynak: clauson; northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çörek.yaml).
+  tarihi:
+    xqa: çörek
+  bicimler:
+    aze: çöräk
+    tuk: çörek
+    kum:
+      bicim: çörek
+      tercih: 0.5
+    qxq: çöräk
+- kok: nan-ekmek
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nan-ekmek.yaml).
+  tarihi:
+    chg: nan
+  bicimler:
+    ili: nan
+    kaa: nan
+    kaz: nan
+    kir: nan
+    kmz: nan
+    tuk:
+      bicim: nan
+      tercih: 0.5
+    uig: nan
+    uzb: non
+- kok: kalaş
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kalaş.yaml).
+  bicimler:
+    alt: kalaş
+    cjs: kalaş
+    kjh:
+      bicim: xalas
+      tercih: 0.5
+    atv: kalaş
+- kok: kiliep
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kiliep.yaml).
+  bicimler:
+    dlg: kiliäp
+    kim: hilääme
+    sah: kiliep
+    soyot: hilääp
+- kok: şăkăr
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şăkăr.yaml).
+  bicimler:
+    chv: şăkăr
+- kok: ipi
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ipi.yaml).
+  bicimler:
+    tat: ipi
+yok: []
+tarihi_yok: []

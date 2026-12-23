@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kömüş
+anlam: gümüş; Sahacada altın da
+koken: belirsiz
+ana_turkce: '*kümüĺ'
+kavramlar:
+- altin
+etimoloji: 'Ana Türkçe *kümüĺ ''gümüş''. Sahacada kıhıl kömüs ''kızıl gümüş'' ve tek başına kömüs
+  ''altın'' demektir. Sözün son kaynağı tartışmalıdır: Çince, gezgin söz ve Türkçe türetme görüşleri
+  vardır (Wiktionary, kümüĺ maddesi).'
+kaynak: northeuralex; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: sah, bicim: kömüs, yazi: көмүс, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''gold'': көмүс/кыһыл көмүс; apertium-sah.sah.lexc: anlamı "золото; серебро"; tatoeba sah_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/kümülᶴ; sayfanın kaynakları: rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

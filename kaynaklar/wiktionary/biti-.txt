@@ -1,0 +1,41 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{der+|trk-pro|ltc|筆|t=writing brush}}
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[write]], to [[inscribe]]
+
+====Derived terms====
+{{col|trk-pro|*bitig<t:[[inscription]]>}}
+
+====Descendants====
+* {{desc|xgn-pro|*bici-|bor=1}}
+** {{desc|bor=1|mn|ᠪᠢᠴᠢᠬᠦ}} / {{l|mn|бичих|t=to write}}
+** {{desc|alt|bor=1|бичиир}}
+** {{desc|atv|bor=1|пичийерге}}
+**
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|بتمك|tr=bitimek}}
+** {{desc|slr|pişdiğüsi}}
+* {{desc|trk-kip}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam|ts=biti-}}
+* Karluk:
+** {{desc|xqa|بِتِیماكْ|ts=bitimek}}
+*** {{desc|zkh|بتیماک|tr=btymʾk|ts=bitimäk|بیتیماک|tr2=bytymʾk|ts2=bitimäk}}
+**** {{desctree|chg|بیتماک|tr=bitmäk}}
+* {{desc|trk-sib}}
+** {{desc|otk|𐰋𐰃𐱅𐰃}}
+** {{desc|oui|𐽼𐽶𐾀𐽶𐽹𐽰𐽷|ts=biti-}}
+** {{desc|trk-ssb}}
+*** {{desc|atv|битиерге}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|page=299-300|biti:-}}

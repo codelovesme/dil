@@ -1,0 +1,22 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kuvan
+anlam: sevinmek
+koken: türkçe
+ana_turkce: '*kuban-'
+kavramlar:
+- sevin
+etimoloji: Eski Uygurca kuban- 'mutlu olmak' (Räsänen s. 282). Wiktionary *kïb 'baht' adına, Nişanyan
+  Türkçe kıvan-'ı Eski Türkçe kıv 'kut, baht' sözüne bağlar.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: kaz, bicim: kuan, yazi: қуаныш, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''joy'': қуаныш/сүйініш/шат-думан/қуаныштылық; apertium-kaz.kaz.lexc: anlamı "rejoice"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: bak, bicim: kuan, yazi: ҡыуаныс, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''joy'': шатлыҡ/ҡыуаныс; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: tat, bicim: kuan, yazi: куан, kaynak: apertium; tatoeba, atif: 'apertium-tat.tat.lexc: anlamı "rejoice"; tatoeba tat_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
+  - {dil: kir, bicim: kuban, yazi: кубан, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "be happy"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: kuuan, yazi: къууан, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "радовать"', not: Apertium maddesi ettirgen biçimdir (kuuandır-)., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: kuvan, yazi: قۇۋان, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: kuvan, yazi: quvan, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kuu
+anlam: açık gri, soluk
+koken: belirsiz
+kavramlar:
+- boz
+etimoloji: 'Tuvaca kuu ''açık gri; soluk''. Kaynaklar ayrılıyor: ESTJa Moğolcadan alınmış sayar,
+  Tatarintsev Türkçe *kug ''kuru, solgun'' köküne bağlar ve Moğolca biçimleri Türkçeden alınma görür.'
+kaynak: elegant-lexicon; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: soyot, bicim: kuu, yazi: қуу, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "gray": қуу', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: kuu, yazi: куу, kaynak: elegant-lexicon; tatarintsev-tuvaca, atif: 'Elegant Lexicon, "gray": куу; Tatarintsev, madde куу I', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca], anlam: [elegant-lexicon, tatarintsev-tuvaca]}}
+
+yok: {}
+tarihi_yok: {}

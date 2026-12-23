@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sıy
+anlam: yazmak
+koken: belirsiz
+kavramlar:
+- yaz
+etimoloji: Altayca siy-, Orta Çulımca ve Tofaca şıy- 'yazmak'. Eski Türkçe çız- 'çizmek' ile bağı
+  düşünülebilir, ama son ses düzenli değildir. Kökeni denetlenmedi.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: siy, yazi: сий, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "write": сий', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: çiy, yazi: чий, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "write": чий', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: şıy, yazi: šïy, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "write": šïy', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: şıy, yazi: шый, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "write": шый', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

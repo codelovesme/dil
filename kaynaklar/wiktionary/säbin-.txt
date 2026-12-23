@@ -1,0 +1,56 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+From {{suffix|trk-pro|*säb-|t1=to love|*-n|alt2=*-in-|t2=reflexive suffix}}.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[rejoice]]; to be [[happy]], to be [[glad]], to be [[joyful]]
+
+====Däriväd tärms====
+{{col|trk-pro
+|[[*säbinč|*säbin-č]]<t:joy, räjoicing>
+|[[*säbiniĺ|*säbin-iĺ]]
+|[[*säbinigmä|*säbin-igmä]]
+|[[*säbinmäk|*säbin-mäk]]
+|[[*säbinir|*säbin-ir]]
+|[[*säbintäči|*säbin-täči]]
+|[[*säbingüči|*säbin-güči]]
+|[[*säbingäy|*säbin-gäy]]
+|[[*säbinmiĺ|*säbin-miĺ]]
+|[[*säbindük|*säbin-dük]]
+|[[*säbingän|*säbin-gän]]
+|[[*säbinä|*säbin-ä]]
+|[[*säbinü|*säbin-ü]]
+|[[*säbinip|*säbin-ip]]
+|[[*säbingäli|*säbin-gäli]]
+|[[*säbinmä-|*säbin-mä-]]
+|* [[*säbinmäŕ|*säbin-mä-ŕ]]
+|[[*säbintür-|*säbin-tür-]]
+}}
+
+====Descendants====
+* {{desc|xqa|سَڤُنْماكْ|tr=sevünmēk|سَڤِنْماكْ|tr2=sevinmēk}}
+* Old Turkic
+** {{desc|otk|𐰾𐰋𐰤|tr=sebin-}}
+** {{desc|oui|sʾβynmʾk|tr=sevinmek}}
+* Oghuz
+** {{desc|ota|سونمك|tr=sevinmek}}
+*** {{desc|tr|sevinmek}}
+** {{desc|slr|söyingüsi}}
+* Kypchak
+** {{desc|ba|һөйөнөү|t=to be glad, to rejoice}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|сүйүнүү}}
+*** {{desc|alt|сӱӱнер}}
+** {{desc|tt|сөенү|t=to be glad, to rejoice}}
+* Siberian
+** South Siberian:
+*** {{desc|atv|сӱгӱнерге}}
+
+===Further reading===
+* {{R:trk:Clauson|entry=sevin-|page=790}}
+
+{{top|trk-pro|Emotions}}

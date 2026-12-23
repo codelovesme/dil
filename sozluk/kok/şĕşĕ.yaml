@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şĕşĕ
+anlam: bıçak
+koken: belirsiz
+kavramlar:
+- bicak
+etimoloji: Çuvaşça şĕşĕ 'bıçak'. Kökeni denetlenmedi.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: şĕşĕ, yazi: ҫӗҫӗ, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''knife'': ҫӗҫӗ; Elegant Lexicon, "knife": ҫӗҫӗ; tatoeba chv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

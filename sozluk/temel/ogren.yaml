@@ -1,0 +1,85 @@
+kavram: öğren-
+ingilizce: learn
+anlam: Bilgi ya da beceri edinmek.
+dogrulandi: false
+kokler:
+- kok: ögren
+  koken: türkçe
+  ana_turkce: '*ögrän-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ögren.yaml).
+  tarihi:
+    otk: ögrän
+    xqa: ögren
+  bicimler:
+    alt: üren
+    atv: üren
+    aze: öyrän
+    bak: öyrän
+    chv: vĕren
+    cjs: ürgen
+    crh: ögren
+    duha: öören
+    fuyu: ürin
+    gag: üüren
+    kaa: üyren
+    kaz: üyren
+    kerkuk: ögren
+    kim: öören
+    kir: üyrön
+    kjh: ügren
+    klj: irgän
+    kmz: urgan
+    kum: üyren
+    qxq: ergän
+    sah: üören
+    soyot: öören
+    sty: öyrän
+    tat: öyrän
+    tuk: öwren
+    tur: öğren
+    uig: ögän
+    uum: ögren
+    uzb: örgan
+    ybe: yörğin
+    krc: üren
+    clw: üren
+    dlg: üören
+    kdr: ögren
+    slr: örgen
+    ili: örgän
+    tyv: öören
+- kok: okı
+  koken: türkçe
+  ana_turkce: '*okï-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; wiktionary-ana-turkce; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/okı.yaml).
+  bicimler:
+    crh:
+      bicim: oku
+      tercih: 0.5
+    kaa:
+      bicim: okı
+      tercih: 0.5
+    kaz:
+      bicim: oku
+      tercih: 0.5
+    kir:
+      bicim: oku
+      tercih: 0.5
+    krc:
+      bicim: oku
+      tercih: 0.5
+    nog:
+      bicim: oku
+      tercih: 0.5
+    sty:
+      bicim: uğı
+      tercih: 0.5
+    uum:
+      bicim: oxu
+      tercih: 0.5
+yok: []
+tarihi_yok: []

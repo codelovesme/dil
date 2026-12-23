@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: nomçu
+anlam: okumak
+koken: alıntı:mn
+kavramlar:
+- oku
+etimoloji: nom 'kitap, din yazısı' sözünden; Moğolca nomči 'din bilgini' ile ilgilidir (Tatarintsev,
+  номчу- maddesi). Tatarintsev fiilin Tuvacada kurulduğunu düşünür; kök yine yabancıdır. Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: soyot, bicim: nomcı, yazi: номҷы, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": номҷы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: nomçu, yazi: номчу, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "read": номчу; apertium-tyv.tyv.lexc: anlamı "читать"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

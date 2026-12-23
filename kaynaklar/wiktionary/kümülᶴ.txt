@@ -1,0 +1,78 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Likely an ancient [[Wanderwort]] believed to have spread from an unknown source to Turkic, Sino-Tibetan and Austroasiatic languages<ref name="Antonov" />.
+
+According to traditional sources, ultimately of Chinese origin, most likely {{w|Early Middle Chinese}} {{m|ltc|金|tr=kˠiɪm}}, possibly from an unattested Chinese nominal compound *金鐐 (kˠiɪmleu)<ref>Joki, Aulis J. 1952. ''Die Lehnworter des Sajan-Samojedischen''. nº 103 Dans Mémoires de la Société Finno-Ougrienne. Helsinki: Suomalais-ugrilainen Seur, page 2010 </ref><ref>{{R:trk:Rasanen|page=308b}}</ref><ref>Cincius, V. I. & Bugaeva T. G. 1979. {{xlit|ru|''К этимологии названий металлов и их сплавов в алтайских языках''. Исследования в области этимологии алтайских языков}}. Leningrad:Nauka.</ref>.<ref>Dybo, A. V. 2007. {{xlit|ru|''Лингвистические контакты ранних тюрков: лексический фонд: пратюркский период''}}. RAN, Institut jazykoznanija, Moskva</ref> However, this hypothetic compound would yield Proto-Turkic *kemle or *kümlü rather than *kümül, and would also mean "wealth", and not "silver" in Classical Chinese, which prompts Antonov and Jacques (2011) to reject this hypothesis <ref name="Antonov">Antonov, A. & Jacques, G., 2011. ''Turkic ''kümüš'' 'silver' and the lambdaism vs sigmatism debate''.</ref> and instead connect the word to {{cog|mkh-pal-pro|*kmuul}}, modern {{cog|kjg|tr=kmuːl}}. They also connect it to a large number of cognates in Sino-Tibetan languages, such as {{cog|bo|དངུལ}}<ref name="Antonov" />.
+
+Antonov-Jacques (2011) find Turkic traditional internal or external explanations for '''*kümüš''' unlikely, and add, quoted verbatim: "We have no way to determine which of these three hypotheses (referring to internal, external and [[Wanderwort]] hypotheses) is the correct one, though the first one seems considerably less likely. The etymon for 'silver' is not derivable in a straightforward manner from any known verbal or nominal root in either Turkic, Sino-Tibetan or Austroasiatic."<ref>{{cite-journal|last=Antonov|first=Anton|last2=Jacques|first2=Guillaume|title=Turkic kümüš ’silver’ and the lambdaism vs sigmatism debate|journal=Turkic languages|year=2011|volume=15|issue=2|pages=151-170|url=https://shs.hal.science/halshs-00655014v1|page=21|archiveurl=https://web.archive.org/web/20250704165040/https://shs.hal.science/halshs-00655014v1|archivedate=4 July 2025}}</ref> They also add: "Since no internal etymology for the word 'silver' is available in either [of the languages, all] borrowing scenarios are equally possible, as is the possibility of both [Sino-Tibetan] and Turkic having borrowed the word from an unknown language."
+
+According to Bonmann and Fries, perhaps {{bor+|nocap=1|trk-pro|qfa-yen-pro|[[*xum|*u̯um ~ *gʷum]]|t=a whitish metal}}<ref>{{cite-journal|last=Bonmann|first=Svenja|last2=Fries|first2=Simon|year=2025|title=Linguistic Evidence Suggests That Xiōng-nú and Huns Spoke the Same Paleo-Siberian Language|url=https://onlinelibrary.wiley.com/doi/pdf/10.1111/1467-968X.12321|journal=Transactions of the Philological Society|volume=0|pages=1-24|doi=10.1111/1467-968X.12321|page=9, 11-12|archiveurl=https://web.archive.org/web/20250812093208/https://onlinelibrary.wiley.com/doi/pdf/10.1111/1467-968X.12321|archivedate=12 August 2025}}</ref> around the time of the {{w|Xiōngnú|Xiōngnú Confederacy}}. However, this proposed Yeniseian origin has been criticized, as the vowel length in Turkic remains to be satisfactorily explained, and it is difficult to demonstrate that the Arin form is genuinely native and not itself a borrowing from Proto-Turkic.<ref>{{cite-journal|last=Ünal|first=Orçun|year=2026|title=Yeniseian as One of the Earliest Languages in Contact with Turkic: Newly Proposed Loanwords in Both Directions|url=https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-968x.70039|journal=Transactions of the Philological Society|doi=10.1111/1467-968x.70039|page=19}}</ref>
+
+An internal Turkic etymology featuring a nominal derivation from {{m+|trk-pro|*kün|t=day, sun}} with a subsequent shift of the intevocalic /n/ to /m/ has been proposed too<ref>{{cite-journal|last=Volker|first=Rybatzki|year=1994|title=Bemerkungen zur turkischen und mongolischen Metallterminologie|journal=Dans Studia Orientalia|vol=73|pages=193-251}}</ref>; compare the semantic extension in Proto-Indo-European {{m|ine-pro|*h₂ŕ̥ǵn̥tom||silver}}, derived from {{m|ine-pro|*h₂erǵ-||white; glittering}}, although Antonov-Jacques also refuse this explanation based on their findings, as summarized above.
+
+===Pronunciation===
+* {{IPA|trk-pro|/ky.myɬ/<ref:{{cite-journal|last=Antonov|first=Anton|last2=Jacques|first2=Guillaume|title=Turkic kümüš ’silver’ and the lambdaism vs sigmatism debate|journal=Turkic languages|year=2011|volume=15|issue=2|pages=151-170|url=https://shs.hal.science/halshs-00655014v1|page=5|archiveurl=https://web.archive.org/web/20250704165040/https://shs.hal.science/halshs-00655014v1|archivedate=4 July 2025}}>}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[silver]] (metal)
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|кӗмӗл}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|trk-oat|}}
+**** {{desc|az|gümüş}}
+**** {{desc|ota|كومش|tr=gümüş}}
+***** {{desc|gag|gümüş}}
+***** {{desc|tr|gümüş}}
+** East Oghuz:
+*** {{desc|slr|gumuş}}
+*** {{desc|tk|kümüş}}
+* Karluk:
+** {{desctree|xqa|كُمُشْ|tr=kümüš}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|көмөш}}
+*** {{desc|tt|көмеш}}
+** West Kipchak:
+*** {{desc|crh|kümüş|кумюш}}
+*** {{desc|krc|кюмюш|tr=kümüş}}
+*** {{desc|kum|гюмюш|tr=gümüş}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|gúmis}}
+**** {{desc|kk|күміс}}
+**** {{desc|nog|куьмис}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|күмүш}}
+**** {{desc|alt|кӱмӱш}}
+* Siberian:
+** North Siberian:
+*** {{desc|sah|көмүс}}
+** South Siberian:
+*** Old Turkic:
+**** {{desc|otk|𐰚𐰇𐰢𐱁|ts=kümüš}}
+**** {{desc|oui|𐽷𐽳𐽶𐽹𐽳𐽿|ts=kümüš}}
+*** Yenisei Turkic:
+**** {{desc|kjh|кӱмӱс}}
+**** {{desc|cjs|кӱмӱш|tr=kümüş}}
+*** {{desc|atv|кӱмиш}}
+{{bottom}}
+
+===See also===
+{{table:mines/trk-pro}}
+
+===References===
+{{reflist}}
+
+{{C|trk-pro|Metals|Chemical elements}}

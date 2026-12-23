@@ -5,13 +5,13 @@
 - **Anlam:** "saymak"
 - **Ana Türkçe:** *sā-
 - **Köken:** türkçe
-- **Kavramlar:** [say](../temel/say.yaml)
-- **Etimoloji:** say- 'saymak' (*sā- tabanından); Oğuz dillerinde ve Kırım Tatarcasında, Uygur ağızlarında.
+- **Kavramlar:** [say](../temel/say.yaml), [oku](../temel/oku.yaml)
+- **Etimoloji:** say- 'saymak' (*sā- tabanından); Oğuz dillerinde ve Kırım Tatarcasında, Uygur ağızlarında. Sahaca aax ve Dolganca aak 'okumak' (ve 'saymak') *sā-k- biçiminden gelir (Wiktionary, Sahaca аах maddesi).
 - **En eski tanık:** 11. yy
 
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 4/7 · tanık 11 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓7 ◑1 ◐3**
+**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 4/7 · tanık 13 (kaynaklı %100) · kaynak 12 · yabancı kayıt 1 · denetim ✓8 ◑1 ◐4**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -54,6 +54,8 @@ Notlar:
 | Oğuz kolu | Azerbaycan Türkçesi |  | **say** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **say** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karayca |  | **say** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | san- de. |
+| Sibirya kolu | Sahaca (Yakutça) |  | **aax** | аах | okumak | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
+| Sibirya kolu | Dolganca |  | **aak** | āk | okumak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine sana (sana) |
 | | Başkurtça | | — | | | | | kök yok: yerine hana (sana) |
 | | Karakalpakça | | — | | | | | kök yok: yerine sana (sana) |
@@ -73,18 +75,18 @@ Notlar:
 | | Tuvaca | | — | | | | | kök yok: yerine sana (sana) |
 | | Uygurca | | — | | | | | kök yok: yerine sana (sana) |
 | | Özbekçe | | — | | | | | kök yok: yerine sana (sana) |
-| | Dolganca | | — | | | | | kök yok: yerine ak (aağ) |
-| | Sahaca (Yakutça) | | — | | | | | kök yok: yerine aağ (aağ) |
 
 ## Kaynakça
 
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 6 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 5 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
-- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 5 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 3 tanık
+- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 2 tanık
-- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık

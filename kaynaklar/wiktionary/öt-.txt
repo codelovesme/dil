@@ -1,0 +1,46 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# to [[pass]], [[go over]]
+# to [[make noise]]
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|cv|вит}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|az|ötmək}}
+** {{desc|ota|اوتمك|tr=ötmek}}
+*** {{desc|gag|ötmää}}
+*** {{desc|tr|ötmek}}
+** {{desc|slr|ötgüsi}}
+** {{desc|tk|ötmek}}
+* Karluk:
+** {{desc|xqa|ts=|اُتماكْ}}
+*** {{desc|chg|اوتماک|ts=ötmäk}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|үтеү}}
+*** {{desc|tt|үтү}}
+** {{desc|trk-kno}}
+*** {{desc|kk|өту}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|өтүү}}
+*** {{desc|alt|ӧдӧр}}
+* Siberian:
+** {{desc|otk|ts=öt-}}
+*** {{desc|oui|ts=öt-}}<ref>{{R:oui:Wilkens|page=542-543}}</ref>
+** {{desc|trk-ssb}}
+*** {{desc|atv|ӧдерге}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:Clauson|page=39|öt-}}.
+* {{R:tr:Nishanyan}}

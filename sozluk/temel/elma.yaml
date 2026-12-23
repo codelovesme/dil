@@ -1,0 +1,79 @@
+kavram: elma
+ingilizce: apple
+anlam: Elma ağacının yemişi.
+dogrulandi: false
+kokler:
+- kok: alma
+  koken: türkçe
+  ana_turkce: '*alma'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/alma.yaml).
+  tarihi:
+    otk: alımla
+    xqa: almıla
+    qwm: alma
+    chg: alma
+  bicimler:
+    alt: alama
+    atv: alama
+    aze: alma
+    bak: alma
+    chv:
+      bicim: ulma
+      odunc: tat
+    crh: alma
+    gag: alma
+    ili: alma
+    jct: alma
+    kaa: alma
+    kaz: alma
+    kdr: alma
+    kerkuk: alma
+    kir: alma
+    kmz: alma
+    krc: alma
+    kum: alma
+    nog: alma
+    qxq: alma
+    sty: alma
+    sty-baraba: alma
+    tat: alma
+    tuk: alma
+    tur: elma
+    uig: alma
+    uum: alma
+    uzb: olma
+    ybe: alma
+    klj: alumla
+- kok: yabloko
+  koken: alıntı:ru
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yabloko.yaml).
+  bicimler:
+    sah: yabloko
+    dlg: yabloko
+    kjh: yabloko
+    tyv: yablaka
+    kim: yabloga
+    cjs: yablok
+    clw: yablaka
+- kok: sib
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sib.yaml).
+  bicimler:
+    klj:
+      bicim: sib
+      tercih: 0.5
+    kmz:
+      bicim: sib
+      tercih: 0.5
+- kok: pingo
+  koken: alıntı:zh
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pingo.yaml).
+  bicimler:
+    slr: piñgo
+yok: []
+tarihi_yok: []

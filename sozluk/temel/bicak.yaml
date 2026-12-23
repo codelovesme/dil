@@ -1,0 +1,60 @@
+kavram: bıçak
+ingilizce: knife
+anlam: Kesmeye yarayan saplı araç.
+dogrulandi: false
+kokler:
+- kok: bıçak
+  koken: türkçe
+  ana_turkce: '*bïčak'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bıçak.yaml).
+  tarihi:
+    otk: biçäk
+    xqa: biçäk
+    qwm: bıçak
+  bicimler:
+    alt: bıçak
+    atv: pıcak
+    aze: bıçak
+    bak: bısak
+    cjs: pıçak
+    clw: pıçak
+    crh: pıçak
+    dlg: bahak
+    fuyu: bıçax
+    gag: bıçak
+    ili: piçak
+    jct: pıçak
+    kaz: pışak
+    kdr: biçax
+    kim: pişek
+    kir: bıçak
+    kjh: pıçax
+    klj: bıçak
+    krc: bıçak
+    kum: biçak
+    nog: pışak
+    qxq: bıçak
+    sah: bıhax
+    slr: piçax
+    soyot: pişäk
+    sty-baraba: pıçak
+    tat: pıçak
+    tuk: pıçak
+    tur: bıçak
+    tyv: bijek
+    uig: piçak
+    uum: pıçax
+    uzb: piçok
+    sty: pıtsak
+    ybe: pıtsak
+    kaa: pışak
+- kok: şĕşĕ
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şĕşĕ.yaml).
+  bicimler:
+    chv: şĕşĕ
+yok: []
+tarihi_yok: []

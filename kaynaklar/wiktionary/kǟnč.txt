@@ -1,0 +1,56 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+According to Wilkens, {{bor+|trk-cmn-pro|sog|𐫐𐫗𐫝<t:girl>|nocap=1}},<ref>{{R:oui:Wilkens|page=355}}</ref><ref> {{R:sog:Gharib|page=190|knc}}</ref> which is ultimately from {{der|trk-pro|iir-pro|*kaniHā́|t=young girl, maiden}}.
+
+===Adjective===
+{{head|trk-pro|adjective}}
+
+# {{lb|trk-pro|Common Turkic}} [[young]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Related terms====
+* {{l|trk-pro|*kančïk}} {{q|possibly}}
+
+====Descendants====
+* {{desc|trk-cmn-pro|*kēnč}}:
+{{top2}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|gənc}}
+*** {{desctree|ota|گنج}}
+* Karluk:
+** {{desc|xqa|کانْجْ|tr=kēnč}}<ref>{{R:xqa:DLT|vol=III|page=438}}</ref>
+* Siberian:
+** {{desc|oui|𐽷𐽺𐽽|ts=känč}}
+{{bottom}}
+* {{desc|xgn-pro|*kenje|bor=1}}<ref>{{R:xgn:ESMJa|vol=II|page=118}}</ref>
+** {{desc|xng|ᠬᠡᠨᠵᠡ}}
+** {{desc|bua|хэнзэ|t=autumn-born small livestock; autumn grass}}
+** {{desc|xal|кенз|t=autumn-born small livestock; autumn grass}}
+** {{desc|mn|хэнз|t=late-grown crop; animal born late in the season}}
+** {{desc|ba|кинйә|bor=1}}
+** {{desc|kum|генже|bor=1}}
+** {{desc|kk|кенже|bor=1}}
+** {{desc|ky|кенже|bor=1}}
+** {{desc|alt|кенје|bor=1}}
+** {{desc|tt|кинцә|bor=1}} {{q|dialectal}}
+** {{desc|tyv|хенче|bor=1|t=autumn-born small livestock}}
+** {{desc|chg|کنجه|bor=1|tr=kenje|t=child born to an aged father; child in general}}
+*** {{desc|ug|كەنجە|t=youngster}}
+*** {{desc|uz|kenja|t=youngest child}}
+**** {{desc|tg|кенҷа|bor=1|t=youngest child}}
+***** {{desc|yai|bor=1|tr=kenǰá, kanǰá}}, {{desc|yai|tr=kenǰagí|nolang=1|der=1}}
+** {{desc|mnc|ᡴᡝᠨ᠋ᠵᡝ|tr=kenje|t=frail, tiny, small|bor=1}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=727|entry=ke:nç}}
+* {{R:TMN|vol=1|page=488|section=352}}
+* {{R:tr:Eren|genç|pages=153-154}}
+* {{R:tr:Nishanyan|genç}}
+* {{R:trk:VEWT|pages=252}}
+* {{R:trk:ESTJa|vol=3|page=20-21}}

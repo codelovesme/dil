@@ -1,0 +1,65 @@
+kavram: demir
+ingilizce: iron
+anlam: Sert, gri maden.
+dogrulandi: false
+kokler:
+- kok: temür
+  koken: türkçe
+  ana_turkce: '*tämür'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; wiktionary-ana-turkce; northeuralex; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/temür.yaml).
+  tarihi:
+    otk: tämir
+    xqa: temür
+    qwm: temir
+  bicimler:
+    alt: temir
+    aze: dämir
+    bak: timer
+    chv: timĕr
+    cjs: tebir
+    clw: temir
+    crh: demir
+    dlg: timir
+    duha: temär
+    fuyu: dimir
+    gag: demir
+    ili: temir
+    jct: demir
+    kaa: temir
+    kaz: temir
+    kdr: temir
+    kerkuk: demr
+    kim: demir
+    kir: temir
+    kjh: timir
+    klj: tämir
+    krc: temir
+    kum: temir
+    nog: temir
+    sah: timir
+    slr: dimur
+    soyot: temir
+    sty: timer
+    sty-baraba: temir
+    tat: timer
+    tuk: demir
+    tur: demir
+    tyv: demir
+    uig: tömür
+    uum: demir
+    uzb: temir
+    ybe: temır
+    atv: temir
+- kok: ahan
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ahan.yaml).
+  bicimler:
+    klj:
+      bicim: ahän
+      tercih: 0.5
+    kmz: ahän
+yok: []
+tarihi_yok: []

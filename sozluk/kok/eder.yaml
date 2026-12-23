@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: eder
+anlam: genç
+koken: belirsiz
+kavramlar:
+- genc
+etimoloji: Sahaca eder 'genç'. Wiktionary'de köken bilgisi yok.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: ädär, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "young": ädär', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: eder, yazi: эдэр, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''young'': эдэр; Elegant Lexicon, "young": эдэр; apertium-sah.sah.lexc: anlamı "young"; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

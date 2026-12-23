@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gri
+anlam: gri
+koken: alıntı:fr
+kavramlar:
+- boz
+etimoloji: Fransızca gris 'gri' sözünden (TDK). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; tdk-portal
+
+taniklar:
+  - {dil: tur, bicim: gri, kaynak: elegant-lexicon; tdk-portal; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "gray": gri; TDK Güncel Türkçe Sözlük, madde gri; apertium-tur.tur.lexc: anlamı "grey"; tatoeba tur_sentences: 88 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, apertium]}}
+
+yok: {}
+tarihi_yok: {}

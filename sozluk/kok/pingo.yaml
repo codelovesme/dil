@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: pingo
+anlam: elma
+koken: alıntı:zh
+kavramlar:
+- elma
+etimoloji: Çince píngguǒ 蘋果 'elma' sözünden (biçim ve anlam uyuyor). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: slr, bicim: piñgo, yazi: piŋgo, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "apple": piŋgo', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

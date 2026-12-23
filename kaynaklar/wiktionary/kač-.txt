@@ -1,0 +1,42 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}} {{tlb|trk-pro|Common Turkic}}
+
+# {{lb|trk-pro|intransitive}} to [[run away]], to [[flee]]
+#: {{syn|trk-pro|*teŕ-|t1=to flee}}
+
+====Conjugation====
+{{trk-cmn-conj-c|kač|a|u|t}}
+
+====Descendants====
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|qaçmaq}}
+*** {{desctree|ota|قاچمق|tr=kaçmak}}
+** {{desc|tk|gaçmak}}
+* Karluk:
+** {{desc|xqa|قَاجْماقْ|tr=qačmāq}}
+*** {{desc|chg|قاچمق|tr=qačmaq}}
+**** {{desc|uz|qochmoq}}
+**** {{desc|ug|قاچماق}}
+* Kipchak:
+** East Kipchak:
+*** {{desc|ky|качуу}}
+*** {{desc|alt|қач}}
+** North Kipchak:
+*** {{desc|ba|ҡасыу}}
+*** {{desc|tt|качу}}
+** South Kipchak:
+*** {{desc|kaa|қашыў}}
+*** {{desc|kk|қашу}}
+*** {{desc|nog|кашув}}
+** West Kipchak:
+*** {{desc|crh|qaçmaq}}
+*** {{desc|krc|къачаргъа}}
+*** {{desc|kum|къачмакъ}}
+* Siberian Turkic:
+** {{desc|otk|𐰴𐰲|tr=qač-}}
+{{bottom}}
