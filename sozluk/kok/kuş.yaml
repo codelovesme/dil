@@ -5,8 +5,10 @@ koken: türkçe
 ana_turkce: '*kuĺ'
 kavramlar:
 - kus
-etimoloji: Ana Türkçe *kuĺ. Kıpçak'ta kus, Kıpçak-Bulgar koş, Hakasça xus.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+- tavuk
+etimoloji: Ana Türkçe *kuĺ. Kıpçak'ta kus, Kıpçak-Bulgar koş, Hakasça xus. Altayca ve Şorcada 'tavuk'
+  için de kullanılır.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon
 
 taniklar:
   - dil: qwm
@@ -60,6 +62,8 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 4 kez; UD_Uyghur-UDT: baş biçim', bicim: kuş, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 1 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: kuş, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: kuş, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: kuş, yazi: куш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": куш', anlam: tavuk, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: kuş, yazi: қуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": қуш', anlam: tavuk, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   krc: yerine kanatlı (kanat)

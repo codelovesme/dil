@@ -5,13 +5,13 @@
 - **Anlam:** "ağız"
 - **Ana Türkçe:** *āgïŕ
 - **Köken:** türkçe
-- **Kavramlar:** [agiz](../temel/agiz.yaml)
-- **Etimoloji:** Ana Türkçe *āgïŕ (uzun a: Halaççada iz). Kıpçak'ta awız, Kırgız-Altay'da ooz/oos, Güney Sibirya'da aas; Çuvaşça şăvar (Oğur -r). Sahaca ayax ve Dolganca añak'ın bu köke bağlanması tartışmalı.
+- **Kavramlar:** [agiz](../temel/agiz.yaml), [dudak](../temel/dudak.yaml)
+- **Etimoloji:** Ana Türkçe *āgïŕ (uzun a: Halaççada iz). Kıpçak'ta awız, Kırgız-Altay'da ooz/oos, Güney Sibirya'da aas; Çuvaşça şăvar (Oğur -r). Sahaca ayax ve Dolganca añak'ın bu köke bağlanması tartışmalı. Sahaca ve Dolganca uos 'dudak' da bu kökten sayılır (Wiktionary, уос maddesi: 'belki').
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 33 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓14 ◑1 ◐18**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 35 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓15 ◑1 ◐19**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -68,7 +68,9 @@ Notlar:
 | Karluk kolu | Özbekçe |  | **oğiz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **eğiz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | **ayax** | айах |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
+| Sibirya kolu | Sahaca (Yakutça) |  | **uos** | уос | dudak | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Dolganca |  | **añak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Dolganca |  | **uos** |  | dudak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **ağıs** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **aas** | аас |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tofaca |  | **aas** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -80,10 +82,12 @@ Notlar:
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 32 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 8 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 9 tanık
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 6 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 5 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 1 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık

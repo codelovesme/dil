@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xataa
+anlam: kilitlemek, kapamak
+koken: alıntı:mn
+kavramlar:
+- kapa
+etimoloji: Moğolca *kada- 'çakmak, tutturmak' sözünden (Wiktionary, Sahaca хатаа maddesi). Alıntı
+  olduğu için seçilmez.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: xataa, yazi: хатаа, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''close'': сап/хатаа; apertium-sah.sah.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

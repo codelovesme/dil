@@ -1,0 +1,84 @@
+kavram: ilkbahar
+ingilizce: spring (season)
+anlam: Kıştan sonra, yazdan önce gelen mevsim.
+dogrulandi: false
+kokler:
+- kok: yaz-mevsim
+  koken: türkçe
+  ana_turkce: '*yāŕ'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; northeuralex;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yaz-mevsim.yaml).
+  tarihi:
+    otk: yaz
+    xqa: yaz
+    qwm: yaz
+  bicimler:
+    aze: yaz
+    bak: yaz
+    chv:
+      bicim: şur
+      miras: true
+    cjs: çaskı
+    clw: çaskı
+    dlg: haas
+    duha: cas
+    fuyu: cas
+    gag: ilkyaz
+    kdr: yazbaşı
+    kim: ças
+    klj: kara-yaᵃz
+    krc: caz
+    sah: saas
+    slr: yaz
+    soyot: ças
+    sty: yas
+    sty-baraba: yas
+    tat: yaz
+    tuk: yaz
+    ybe: yaz
+    alt: jas
+    atv: jas
+    kir: jaz
+    kjh: çasxı
+    kum: yazbaş
+    nog: yazlık
+    qxq: yaz
+    tyv: ças
+- kok: yay
+  koken: türkçe
+  ana_turkce: '*yāy'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yay.yaml).
+  bicimler:
+    nog:
+      bicim: yay
+      tercih: 0.5
+- kok: bahar
+  koken: alıntı:fa
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bahar.yaml).
+  bicimler:
+    aze: bahar
+    crh: baar
+    ili: baxar
+    jct: baar
+    kaa:
+      bicim: bähär
+      tercih: 0.5
+    kerkuk: bahar
+    qxq: bahar
+    tuk: bahar
+    uig: bahar
+    uzb: bahor
+    uum: baar
+    tur: ilkbahar
+- kok: köktem
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/köktem.yaml).
+  bicimler:
+    kaz: köktem
+yok: []
+tarihi_yok: []

@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *bal
 - **Köken:** türkçe
 - **Kavramlar:** [bal](../temel/bal.yaml)
-- **Etimoloji:** Ana Türkçe *bal 'bal' (Clauson s. 330; Wiktionary). Hint-Avrupa dillerinden (krş. Sanskritçe madhu) çok eski bir alıntı olabileceği öne sürülmüştür (Räsänen s. 73; Clauson); Nişanyan kanıtı yetersiz bulur. Söz Ana Türkçeye yeniden kurulduğu için Türkçe sayıldı. Eski Uygurca metinlerde bal için Çinceden mir kullanılır (Wilkens, mir maddesi).
+- **Etimoloji:** Ana Türkçe *bal 'bal' (Clauson s. 330; Wiktionary). Hint-Avrupa dillerinden (krş. Sanskritçe madhu) çok eski bir alıntı olabileceği öne sürülmüştür (Räsänen s. 59; Clauson); Nişanyan kanıtı yetersiz bulur. Söz Ana Türkçeye yeniden kurulduğu için Türkçe sayıldı. Eski Uygurca metinlerde bal için Çinceden mir kullanılır (Wilkens, mir maddesi).
 - **En eski tanık:** 11. yy
 
 ## Kapsam

@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kutuyax
+anlam: fare
+koken: belirsiz
+kavramlar:
+- fare
+etimoloji: Sahaca kutuyax 'fare'. Wiktionary yalnız Kazakça қосаяқ 'arap tavşanı' ile karşılaştırır;
+  köken bilgisi vermez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: kutuyak, yazi: kutujak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mouse": kutujak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: kutuyax, yazi: кутуйах, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''mouse'': кутуйах; Elegant Lexicon, "mouse": кутуйах; apertium-sah.sah.lexc: anlamı "мышь"; tatoeba sah_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

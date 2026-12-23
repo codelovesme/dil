@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: fare
+anlam: fare
+koken: alıntı:ar
+kavramlar:
+- fare
+etimoloji: Arapça faʾra 'fare' sözünden (Nişanyan). Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: tur, bicim: fare, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''mouse'': fare/sıçan; Elegant Lexicon, "mouse": fare; TDK Güncel Türkçe Sözlük, madde fare; Nişanyan Sözlük, madde fare; apertium-tur.tur.lexc: anlamı "mouse"; tatoeba tur_sentences: 130 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+
+yok: {}
+tarihi_yok: {}

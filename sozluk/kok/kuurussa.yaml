@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kuurussa
+anlam: tavuk
+koken: alıntı:ru
+kavramlar:
+- tavuk
+etimoloji: Rusça курица 'tavuk' sözünden (Wiktionary, Sahaca куурусса maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: clw, bicim: kürse, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": kürse', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: kurisa, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": kurisa', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: kuurussa, yazi: куурусса, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''chicken'': куурусса; Elegant Lexicon, "chicken": куурусса; apertium-sah.sah.lexc: anlamı "fowl"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

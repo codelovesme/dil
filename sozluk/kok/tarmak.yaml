@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tarmak
+anlam: parmak; dal, pençe
+koken: türkçe
+ana_turkce: '*tarmak'
+kavramlar:
+- parmak
+etimoloji: Ana Türkçe *tar- kökünden *tarmak 'dal, pençe' (Wiktionary, Sahaca тарбах maddesi). Sahacada
+  ve Sarı Uygurcada 'parmak' olmuştur.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: tarbax, yazi: тарбах, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''finger'': тарбах; Elegant Lexicon, "finger": тарбах; apertium-sah.sah.lexc: anlamı "палец"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: ybe, bicim: tarmak, yazi: tarmaq, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "finger": tarmaq', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

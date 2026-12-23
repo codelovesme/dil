@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: paşm
+anlam: yün
+koken: alıntı:fa
+kavramlar:
+- yun
+etimoloji: Farsça pašm 'yün' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kmz, bicim: paşm, yazi: pašm, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": pašm', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

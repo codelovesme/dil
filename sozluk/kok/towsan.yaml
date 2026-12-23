@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: towsan
+anlam: yaz mevsimi
+koken: belirsiz
+kavramlar:
+- yaz-mevsim
+etimoloji: Horasan Türkçesinde towsan 'yaz'. Farsça tābestān 'yaz' sözünden alıntı gibi görünür;
+  bunu söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: qxq, bicim: towsan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "summer": towsan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

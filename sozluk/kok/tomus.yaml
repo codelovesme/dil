@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tomus
+anlam: yaz mevsimi
+koken: belirsiz
+kavramlar:
+- yaz-mevsim
+etimoloji: Türkmence tomus 'yaz'. Temmuz adıyla (Arapça tammūz) ilgili olabilir; bunu söyleyen bir
+  kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tuk, bicim: tomus, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "summer": tomus; tatoeba tuk_sentences: 4 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

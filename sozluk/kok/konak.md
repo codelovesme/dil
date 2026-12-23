@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *konak
 - **Köken:** türkçe
 - **Kavramlar:** [dari](../temel/dari.yaml)
-- **Etimoloji:** Eski Türkçe konak 'iri taneli darı' (Clauson s. 637; Räsänen s. 294). Moğolca qonag buna bağlanır. Bugün darı adı olarak yaşayan biçimi elimizdeki kaynaklarda bulunamadı.
+- **Etimoloji:** Eski Türkçe konak 'iri taneli darı' (Clauson s. 637; Räsänen s. 280). Moğolca qonag buna bağlanır. Bugün darı adı olarak yaşayan biçimi elimizdeki kaynaklarda bulunamadı.
 - **En eski tanık:** 8. yy
 
 ## Kapsam

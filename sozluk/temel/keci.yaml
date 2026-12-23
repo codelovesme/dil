@@ -1,0 +1,85 @@
+kavram: keçi
+ingilizce: goat
+anlam: Sütü ve eti için beslenen, boynuzlu hayvan.
+dogrulandi: false
+kokler:
+- kok: eçki
+  koken: türkçe
+  ana_turkce: '*äčkü'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eçki.yaml).
+  tarihi:
+    otk: äçkü
+    xqa: äçkü
+    qwm: eçki
+  bicimler:
+    alt: eçki
+    cjs: öşkü
+    crh: eçki
+    duha: öşkä
+    jct: äçki
+    kaa: eşki
+    kaz: eşki
+    kdr: eçki
+    kim: öşkü
+    kir: eçki
+    kjh: öski
+    krc: eçki
+    kum:
+      bicim: erkeç
+      tercih: 0.5
+    nog: eşki
+    slr: eşgu
+    soyot: öşki
+    tyv: öşkü
+    uig: öçkä
+    uum: eçki
+    uzb: eçki
+    ybe: ʂuku
+    atv: eçki
+    klj: äçgü
+- kok: keçi
+  koken: türkçe
+  ana_turkce: '*käči'
+  kaynak: dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce; tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/keçi.yaml).
+  tarihi:
+    xqa: käçi
+  bicimler:
+    aze: keçi
+    bak: käzä
+    gag: keçi
+    kerkuk: geç
+    klj: gäçü
+    kmz: geçi
+    qxq: gӓççi
+    sty: kätsä
+    tat: käcä
+    tuk: geçi
+    tur: keçi
+    chv: kaçaka
+- kok: teke
+  koken: türkçe
+  ana_turkce: '*teke'
+  kaynak: clauson; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/teke.yaml).
+  bicimler:
+    kum:
+      bicim: teke
+      tercih: 0.5
+- kok: erkeç
+  koken: türkçe
+  kaynak: clauson; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/erkeç.yaml).
+  bicimler:
+    kum:
+      bicim: erkeç
+      tercih: 0.5
+- kok: koza-keçi
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koza-keçi.yaml).
+  bicimler:
+    sah: koza
+yok: []
+tarihi_yok: []

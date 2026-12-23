@@ -1,0 +1,88 @@
+kavram: güz
+ingilizce: autumn
+anlam: Yazdan sonra, kıştan önce gelen mevsim.
+dogrulandi: false
+kokler:
+- kok: küz
+  koken: türkçe
+  ana_turkce: '*kǖŕ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küz.yaml).
+  tarihi:
+    otk: küz
+    xqa: küz
+    qwm: küz
+    chg: küz
+  bicimler:
+    alt: küs
+    atv: küs
+    bak: köz
+    chv:
+      bicim: kĕr
+      miras: true
+    cjs: küskü
+    clw: küskü
+    crh: küz
+    dlg: kühün
+    duha: güs
+    fuyu: güs
+    gag: güz
+    ili: ku̇z
+    jct: küz
+    kaa: güz
+    kaz: küz
+    kdr: kuz
+    kim: küs
+    kir: küz
+    kjh: küskü
+    kum: güz
+    nog: küz
+    sah: kühün
+    slr: kuz
+    soyot: küs
+    sty: kös
+    sty-baraba: kös
+    tat: köz
+    tuk: güyz
+    tur:
+      bicim: güz
+      tercih: 0.5
+    tyv: küs
+    uig: küz
+    uum: güz
+    uzb: kuz
+    ybe: kuz
+- kok: payız
+  koken: alıntı:fa
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/payız.yaml).
+  bicimler:
+    aze: payız
+    klj: paiiz
+    qxq: payız
+- kok: sonbahar
+  koken: alıntı:fa
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sonbahar.yaml).
+  bicimler:
+    tur: sonbahar
+- kok: xazan
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xazan.yaml).
+  bicimler:
+    klj:
+      bicim: xizan
+      tercih: 0.5
+    uzb:
+      bicim: xazon
+      tercih: 0.5
+- kok: kaç-güz
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaç-güz.yaml).
+  bicimler:
+    krc: kaç
+yok: []
+tarihi_yok: []

@@ -1,0 +1,59 @@
+kavram: kış
+ingilizce: winter
+anlam: Yılın en soğuk mevsimi.
+dogrulandi: false
+kokler:
+- kok: kış
+  koken: türkçe
+  ana_turkce: '*kïĺ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kış.yaml).
+  tarihi:
+    otk: kış
+    xqa: kış
+    qwm: kış
+    chg: kış
+  bicimler:
+    alt: kış
+    atv: kış
+    aze: kış
+    bak: kış
+    chv:
+      bicim: xĕl
+      miras: true
+    cjs: kışkı
+    clw: kış
+    crh: kış
+    dlg: kıhın
+    duha: gış
+    fuyu: kış
+    gag: kış
+    ili: kış
+    jct: kış
+    kaa: kıs
+    kaz: kıs
+    kdr: kış
+    kerkuk: kış
+    kim: kış
+    kir: kış
+    kjh: xısxı
+    klj: kış
+    krc: kış
+    kum: kış
+    nog: kıs
+    qxq: kış
+    sah: kıhın
+    slr: ğış
+    soyot: kış
+    sty: kış
+    tat: kış
+    tuk: gış
+    tur: kış
+    tyv: kış
+    uig: kiş
+    uum: xış
+    uzb: kiş
+    ybe: kıs
+yok: []
+tarihi_yok: []

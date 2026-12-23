@@ -1,0 +1,64 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{ety|trk-pro|:af|*sïč-<t:to defecate><aftype:naf>|*-gan}}
+From {{af|trk-pro|*sïč-<t:to defecate><naf>|*-gan}}.
+[[nomen agentis|Nomen agentis]] of {{m|trk-pro|*sïč-|t=to defecate}}, literally "the one who defecates".
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[rat]], [[mouse]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* {{desc|hu|cickány|unc=1|bor=1}}
+* Oghur:
+** {{desc|cv|шӑши}}
+{{top3}}
+* Arghu:
+** {{desc|klj|sıçğân}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|az|siçan}}
+*** {{desctree|ota|صیچان|tr=sıçan}}
+** East Oghuz:
+*** {{desc|tk|syçan}}
+* Karluk:
+** {{desc|xqa|سِجْغانْ|tr=sïčɣān}}
+*** {{desc|uz|sichqon}}
+*** {{desc|ug|چاشقان}}
+* Armeno-{{desc|qwm|սըչխան}}
+** West Kipchak:
+*** {{desc|crh|sıçan}}
+*** {{desc|krc|чичхан|чычхан}}
+*** {{desc|kum|чычкъан}}
+** North Kipchak:
+*** {{desc|ba|сысҡан}}
+*** {{desc|tt|тычкан|сычан}}
+** South Kipchak:
+*** {{desc|kk|тышқан|шышқан}} {{q|dialectal}}
+**** {{desc|ru|тушканчик|bor=1|der=1}}
+**** {{desc|ru|тушкан|bor=1}}
+**** {{desc|ru|ушкан|bor=1|der=1}}
+*** {{desc|nog|шышкан}}
+** Kyrgyz-Kipchak:
+*** {{desc|alt|чычкан}}
+*** {{desc|ky|чычкан}}
+* Siberian:
+** {{desc|otk|𐰽𐰲𐰍𐰭|tr=sïčgan}}
+** {{desc|oui|syčγ՚n|tr=sïčɣan}}
+*** {{desc|ybe|tr=šɨɣan}}
+** North Siberian:
+*** {{desc|sah|}}
+** South Siberian:
+*** Yenisei:
+**** {{desc|kjh|}}
+**** {{desc|cjs|шышқан|tr=şışqan}}
+*** {{desc|atv|шьышькан}}
+{{bottom}}
+
+{{C|trk-pro|Rodents}}

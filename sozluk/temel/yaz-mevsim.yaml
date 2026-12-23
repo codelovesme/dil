@@ -1,0 +1,82 @@
+kavram: yaz
+ingilizce: summer
+anlam: Yılın en sıcak mevsimi.
+dogrulandi: false
+kokler:
+- kok: yay
+  koken: türkçe
+  ana_turkce: '*yāy'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yay.yaml).
+  tarihi:
+    otk: yay
+    xqa: yay
+    qwm: yay
+  bicimler:
+    alt: jay
+    aze: yay
+    bak: yäy
+    chv:
+      bicim: şu
+      miras: true
+    cjs: çayğı
+    clw: çayğı
+    dlg: hayın
+    duha: cay
+    fuyu: cay
+    kim: çey
+    kjh: çayğı
+    krc: cay
+    kum: yay
+    nog:
+      bicim: yay
+      tercih: 0.5
+    sah: sayın
+    slr: yi
+    soyot: çay
+    sty: yäy
+    tat: cäy
+    tyv: çay
+    ybe: yay
+    sty-baraba: yäy
+    atv: yay
+    kir: jay
+- kok: yaz-mevsim
+  koken: türkçe
+  ana_turkce: '*yāŕ'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; northeuralex;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yaz-mevsim.yaml).
+  bicimler:
+    crh: yaz
+    gag: yaz
+    ili: yaz
+    jct: yaz
+    kaz: jaz
+    kdr: yaz
+    kerkuk: yaz
+    klj: yaᵃz
+    nog: yaz
+    qxq: yaz
+    tur: yaz
+    uig: yaz
+    uum: yaz
+    uzb: yoz
+    kaa: jaz
+- kok: tomus
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tomus.yaml).
+  bicimler:
+    tuk: tomus
+- kok: towsan
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/towsan.yaml).
+  bicimler:
+    qxq:
+      bicim: towsan
+      tercih: 0.5
+yok: []
+tarihi_yok: []

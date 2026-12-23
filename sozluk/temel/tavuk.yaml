@@ -1,0 +1,107 @@
+kavram: tavuk
+ingilizce: chicken, hen
+anlam: Yumurtası ve eti için beslenen kümes hayvanı.
+dogrulandi: false
+kokler:
+- kok: takıgu
+  koken: türkçe
+  ana_turkce: '*takïgu'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/takıgu.yaml).
+  tarihi:
+    otk: takıgu
+    xqa: takuk
+    qwm: tavuk
+    chg: tavuk
+  bicimler:
+    alt: takaa
+    atv: takaa
+    aze: toyuk
+    bak: tauık
+    chv:
+      bicim: çăx
+      miras: true
+    crh: tavuk
+    fuyu: taxay
+    gag: tauk
+    ili: tȯwu̇k
+    jct: tavux
+    kaz: tauık
+    kdr: tavux
+    kerkuk: tavuğ
+    kim: takkınak
+    kir:
+      bicim: took
+      tercih: 0.5
+    kjh: tañax
+    kmz: tok
+    krc: tauuk
+    kum: tavuk
+    nog: tavık
+    qxq: towuğ
+    slr: tox
+    sty: tauık
+    sty-baraba: tavık
+    tat: tavık
+    tuk: towuk
+    tur: tavuk
+    uig: toxu
+    uum: tavux
+    uzb: tovuk
+    ybe: takağı
+    tyv: dagaa
+- kok: cücä
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cücä.yaml).
+  bicimler:
+    aze:
+      bicim: cücä
+      tercih: 0.25
+    kaa: şöje
+    kir:
+      bicim: jöjö
+      tercih: 0.5
+    qxq:
+      bicim: cücä
+      tercih: 0.5
+    uig: çücä
+- kok: mākiyān
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mākiyān.yaml).
+  tarihi:
+    chg: makiyan
+  bicimler:
+    kaz:
+      bicim: mekien
+      tercih: 0.5
+- kok: kuurussa
+  koken: alıntı:ru
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuurussa.yaml).
+  bicimler:
+    clw: kürse
+    dlg: kurisa
+    sah: kuurussa
+- kok: kuş
+  koken: türkçe
+  ana_turkce: '*kuĺ'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuş.yaml).
+  bicimler:
+    alt:
+      bicim: kuş
+      tercih: 0.25
+    cjs: kuş
+- kok: gigırğa
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gigırğa.yaml).
+  bicimler:
+    fuyu:
+      bicim: gigırğa
+      tercih: 0.5
+yok: []
+tarihi_yok: []

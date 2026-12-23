@@ -1,0 +1,76 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Nişanyan suggests that this is a tabooistic usage of {{m|trk-pro|*ādïg|t=sober}}. A comparison is made with {{noncog|xgn-pro|*ötegen|t=father; bear}}, however the Mongolic word is from {{noncog|xgn-pro|*öte-|t=to get old}}, see also {{noncog|xgn-pro|*ötel-|t=to get old}}. <ref>{{R:Nugteren 2011|page=478}}</ref><ref>{{R:xgn:ESMJa|vol=II|page=229}}</ref>.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic}} [[bear]]
+#: {{syn|trk-pro|*apa}}
+
+====Declension====
+{{trk-cmn-decl-noun|ï}}
+
+====Descendants====
+* {{desc|trk-cmn-pro}} 
+{{top3}}
+* {{desc|trk-ogz}}
+** West Oghuz:
+*** {{desc|trk-oat|آیو|tr=ayu}}
+**** {{desc|az|ayı}}
+**** {{desc|gag|ayı}}
+**** {{desc|ota|آیی|tr=ayı|آیو|tr2=ayu}}
+***** {{desc|tr|ayı}}
+** East Oghuz:
+*** {{desc|tk|aýy}}
+* Karluk:
+** {{desc|xqa|اَذِغْ|tr=aδïɣ}}
+*** {{desc|zkh|tr=aδïɣ}} {{desc|zkh|tr=ayïq|nolang=1}}
+**** {{desc|chg|آيق|tr=ayıq}}
+***** {{desc|uz|ayiq}}
+***** {{desc|ug|ئېيىق}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|qwm-cum|ayu}}
+**** {{desc|qwm-arm|այուվ|tr=ayuv}}
+**** {{desc|qwm-mam|ايو|tr=ayıw}}
+**** {{desc|crh|ayuv}}
+**** {{desc|krc|айю}} {{desc|krc|айыу|nolang=1}}
+**** {{desc|kdr|ayuv}}
+**** {{desc|kum|аюв}}
+** North Kipchak:
+*** {{desc|ba|айыу}}
+*** {{desc|tt|аю}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|ayıw}}
+**** {{desc|kk|аю}}
+**** {{desc|nog|аюв}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|аюу}}
+**** {{desc|alt|айу}}
+* Siberian:
+** {{desc|otk}}
+*** {{desc|otk-ork|𐰑𐰍|tr=adïɣ}}
+*** {{desctree|oui|𐽰𐽰𐽸𐽶𐽲|ts=adïġ}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|адыг}}
+*** Yeniseian Turkic:
+**** {{desc|kjh|азығ}}
+*** {{desc|atv|айуг|айыг}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=45|entry=aḏığ}}
+* {{R:xqa:DLT}}
+* {{R:tr:Eren|ayı|page=28}}
+* {{R:tr:Nishanyan|ayı}}
+* {{R:trk:ESTJa|vol=I|page=112}}
+* {{R:trk:Rasanen|pages=6}}
+
+{{c|trk-pro|Ursids}}

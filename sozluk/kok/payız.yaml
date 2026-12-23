@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: payız
+anlam: güz, sonbahar
+koken: alıntı:fa
+kavramlar:
+- guz
+etimoloji: Farsça pāyīz 'güz' sözünden (Wiktionary, Azerbaycanca payız maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: payız, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''autumn'': payız; Elegant Lexicon, "autumn": payız; tatoeba aze_sentences: 8 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: klj, bicim: paiiz, yazi: på̄i̯ị̄z, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "autumn": på̄i̯ị̄z', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: payız, yazi: payïz, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "autumn": payïz', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

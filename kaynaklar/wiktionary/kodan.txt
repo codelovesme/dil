@@ -1,0 +1,50 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[hare]]
+#: {{syn|trk-pro|*tabïĺgan}}
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* {{desc|trk-cmn-pro|*kodan}}
+** Karluk:
+*** {{desc|uz|quyon}}
+** Kipchak:
+*** West Kipchak:
+**** {{desc|krc|къоян}}
+**** {{desc|kum|къоян}}
+**** {{desc|uum|хойан}}
+*** North Kipchak:
+**** {{desc|ba|ҡуян}}
+**** {{desc|tt|куян}}
+*** Kyrgyz-Kipchak:
+**** {{desc|alt|койон}}
+**** {{desc|ky|коён}}
+*** South Kipchak:
+**** {{desc|kk|қоян}}
+**** {{desc|nog|коян}}
+** Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|хозан}}
+**** {{desc|cjs|қозан|tr=qozan}}
+*** Sayan:
+**** {{desc|kim|һодан|tr=hodan}}
+**** {{desc|tyv|кодан}}
+*** {{desc|atv|койан}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|хотонох}}
+* {{desc|trk-ogz-pro}}
+** West Oghuz:
+*** {{desc|ota}}
+**** {{desc|tr|göden|göcen}}
+
+===Further reading===
+* http://turkic.elegantlexicon.com/turkforms.php?form=rabbit
+
+{{top|trk-pro|Lagomorphs}}

@@ -1,0 +1,28 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bahar
+anlam: ilkbahar
+koken: alıntı:fa
+kavramlar:
+- ilkbahar
+etimoloji: Farsça bahār 'ilkbahar' sözünden (Nişanyan; TDK; Wiktionary; Räsänen s. 56). Türkçe ilkbahar
+  ilk sözüyle kurulmuştur. Wiktionary'ye göre Türkçede yaz ve ilkyaz sözlerinin yerini 17. yüzyıldan
+  sonra almıştır. Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: bahar, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''spring'': yaz/bahar; Elegant Lexicon, "spring": bahar; apertium-aze.aze.lexc: anlamı "spring"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: crh, bicim: baar, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spring": baar', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: ili, bicim: baxar, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spring": baxar', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: baar, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spring": baar', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: bähär, yazi: бәҳәр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spring": бәҳәр; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: bahar, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spring": bahar', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: bahar, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spring": bahar', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: bahar, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spring": bahar; apertium-tuk.tuk.lexc: anlamı "spring"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: bahar, yazi: باھار, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "spring": باھار; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 3 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: bahor, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''spring'': bahor; Elegant Lexicon, "spring": bahor; apertium-uzb.uzb.lexc: anlamı "spring"; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: baar, yazi: баар, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spring": баар', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: ilkbahar, kaynak: northeuralex; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''spring'': ilkbahar; TDK Güncel Türkçe Sözlük, madde bahar; Nişanyan Sözlük, madde bahar; apertium-tur.tur.lexc: anlamı "spring"; tatoeba tur_sentences: 65 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, tdk-portal, nisanyan, apertium]}}
+  - {dil: tur, bicim: bahar, kaynak: elegant-lexicon; tdk-portal; nisanyan; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "spring": bahar; TDK Güncel Türkçe Sözlük, madde bahar; Nişanyan Sözlük, madde bahar; tatoeba tur_sentences: 129 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan]}}
+
+yok: {}
+tarihi_yok: {}

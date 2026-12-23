@@ -1,0 +1,91 @@
+kavram: dudak
+ingilizce: lip
+anlam: Ağzın kenarındaki etli bölümlerden her biri.
+dogrulandi: false
+kokler:
+- kok: erin
+  koken: türkçe
+  ana_turkce: '*erin'
+  kaynak: savelyev-turkic; elegant-lexicon; clauson; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/erin.yaml).
+  tarihi:
+    otk: erin
+    xqa: erin
+    chg: irin
+  bicimler:
+    alt: erin
+    atv: erin
+    bak: iren
+    cjs: erin
+    clw: erin
+    kdr: erin
+    kir: erin
+    kjh: irin
+    krc: erin
+    kum: erin
+    nog: erin
+    sty: iren
+    sty-baraba: ärin
+    tat: iren
+    tyv: erin
+    kaz: erin
+    kaa: erin
+    klj:
+      bicim: ärün
+      tercih: 0.5
+- kok: tutak
+  koken: türkçe
+  ana_turkce: '*tōtak'
+  kaynak: elegant-lexicon; northeuralex; tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tutak.yaml).
+  tarihi:
+    qwm: tudak
+  bicimler:
+    aze: dodak
+    crh: dudak
+    gag: dudak
+    jct: dudak
+    kerkuk: dudağ
+    klj: dudak
+    kmz: dudax
+    slr: dodax
+    tuk: dodak
+    tur: dudak
+    uum: dudax
+    uzb: dudok
+    chv:
+      bicim: tuta
+      odunc: qwm
+- kok: läb
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/läb.yaml).
+  tarihi:
+    xqa: leb
+  bicimler:
+    klj:
+      bicim: lävş
+      tercih: 0.5
+    kmz:
+      bicim: läb
+      tercih: 0.5
+    uig: läv
+    uzb: lab
+- kok: ağız
+  koken: türkçe
+  ana_turkce: '*āgïŕ'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ağız.yaml).
+  bicimler:
+    dlg: uos
+    sah: uos
+- kok: kalpuk
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kalpuk.yaml).
+  bicimler:
+    uig: kalpuk
+yok: []
+tarihi_yok: []

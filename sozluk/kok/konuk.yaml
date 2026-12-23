@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: konuk
+anlam: konuk, misafir
+koken: türkçe
+ana_turkce: '*konuk'
+kavramlar:
+- konuk
+etimoloji: Eski Türkçe kon- 'konmak, gecelemek' fiilinden konuk (Clauson s. 637; Nişanyan); konak
+  biçimi de aynı fiildendir ve çoğu dilde 'konuk' anlamını taşır (Wiktionary, Kazakça қонақ maddesi).
+  Çuvaşça xăna Fedotov'a göre de aynı köktendir. Darı adı konak ayrı bir köktür.
+kaynak: clauson; dankoff-kelly; elegant-lexicon; northeuralex; tdk-portal; nisanyan; cuvasca-etimoloji
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: konuk, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 637; Dankoff & Kelly 1985, dizin, madde qonuq 193; Elegant Lexicon, "guest": qonuq', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: konuk, kaynak: clauson, atif: Clauson s. 637, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: aze, bicim: konak, yazi: qonaq, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''guest'': qonaq/müsafir; Elegant Lexicon, "guest": qonaq; tatoeba aze_sentences: 7 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: bak, bicim: kunak, yazi: ҡунаҡ, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''guest'': ҡунаҡ; Elegant Lexicon, "guest": ҡунаҡ; apertium-bak.bak.lexc: sözlükte var; tatoeba bak_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: gag, bicim: konak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": konak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: konak, yazi: қонақ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "guest": қонақ; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: konak, yazi: қонақ, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''guest'': қонақ/мейман; Elegant Lexicon, "guest": қонақ; apertium-kaz.kaz.lexc: anlamı "guest"; tatoeba kaz_sentences: 7 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kdr, bicim: konax, yazi: конах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": конах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: konağ, yazi: ḳonaġ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": ḳonaġ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: konok, yazi: конок, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "guest": конок; apertium-kir.kir.lexc: sözlükte var; tatoeba kir_sentences: 1 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: konak, yazi: къонакъ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "guest": къонакъ; apertium-krc.krc.lexc: anlamı "гость м"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kum, bicim: konak, yazi: къонакъ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "guest": къонакъ; apertium-kum.kum.lexc: anlamı "гость"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: konak, yazi: конак, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "guest": конак; apertium-nog.nog.lexc: anlamı "guest"; tatoeba nog_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: qxq, bicim: konağ, yazi: qonaɣ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": qonaɣ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: xonoho, yazi: хоноһо, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "guest": хоноһо; apertium-sah.sah.lexc: anlamı "overnight guest;"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: sty, bicim: kunak, yazi: ҡунаҡ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": ҡунаҡ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: konak, yazi: қонақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": қонақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: kunak, yazi: кунак, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''guest'': кунак; Elegant Lexicon, "guest": кунак; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 53 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tur, bicim: konuk, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''guest'': konuk/misafir; Elegant Lexicon, "guest": konuk; TDK Güncel Türkçe Sözlük, madde konuk; Nişanyan Sözlük, madde konuk; apertium-tur.tur.lexc: anlamı "guest"; tatoeba tur_sentences: 32 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: xonax, yazi: хонах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "guest": хонах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: könok, yazi: qoʻnoq, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "guest": qoʻnoq; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: xăna, yazi: хӑна, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium; tatoeba, atif: 'NorthEuraLex ''guest'': хӑна; Elegant Lexicon, "guest": хӑна; Fedotov, madde ХАНА; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

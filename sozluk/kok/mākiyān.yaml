@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: mākiyān
+anlam: tavuk
+koken: alıntı:fa
+kavramlar:
+- tavuk
+etimoloji: Farsça mākiyān 'tavuk' sözünden; biçim ve anlam uyuyor. Eşleme bizimdir. Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: chg, yuzyil: 15-18, metin: Çağatay metinleri, bicim: makiyan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "chicken": مكيان', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: mekien, yazi: мекиен, kaynak: northeuralex, atif: 'NorthEuraLex ''chicken'': тауық/мекиен', denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

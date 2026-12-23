@@ -1,0 +1,71 @@
+kavram: ada
+ingilizce: island
+anlam: Dört yanı su ile çevrili kara parçası.
+dogrulandi: false
+kokler:
+- kok: adağ
+  koken: türkçe
+  ana_turkce: '*ātag'
+  kaynak: rasanen; northeuralex; elegant-lexicon; tdk-portal; nisanyan; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/adağ.yaml).
+  tarihi:
+    qwm: atov
+  bicimler:
+    aze: ada
+    crh: ada
+    gag: ada
+    kaa: ataö
+    kum: atav
+    tat:
+      bicim: atau
+      tercih: 0.5
+    tuk: ada
+    tur: ada
+    uum: ada
+    kaz:
+      bicim: atau
+      tercih: 0.25
+- kok: otruğ
+  koken: türkçe
+  ana_turkce: '*otrug'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/otruğ.yaml).
+  tarihi:
+    otk: otrug
+    xqa: otruğ
+  bicimler:
+    bak: utrau
+    chv:
+      bicim: utrav
+      odunc: tat
+    kdr: otraç
+    kjh: oltırıx
+    soyot: oltırık
+    sty: utrau
+    tat: utrau
+    alt: ortolık
+    atv: ortolık
+    clw: ortuluk
+    kim: ortuluk
+    tyv: ortuluk
+- kok: aral
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aral.yaml).
+  bicimler:
+    dlg: arı
+    kaz: aral
+    kir: aral
+    nog: aral
+    sah: arıı
+    soyot: aral
+    uig: aral
+    uzb: orol
+- kok: ayrımkan
+  koken: türkçe
+  kaynak: elegant-lexicon; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayrımkan.yaml).
+  bicimler:
+    krc: ayrımkan
+yok: []
+tarihi_yok: []

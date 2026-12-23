@@ -1,0 +1,87 @@
+kavram: ayı
+ingilizce: bear
+anlam: Ormanda yaşayan iri, tüylü yırtıcı hayvan.
+dogrulandi: false
+kokler:
+- kok: ayığ
+  koken: türkçe
+  ana_turkce: '*adïg'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayığ.yaml).
+  tarihi:
+    otk: adıg
+    xqa: adığ
+    qwm: ayu
+  bicimler:
+    alt: ayu
+    atv: ayu
+    aze: ayı
+    bak: ayıu
+    cjs: azığ
+    crh: ayuv
+    duha: irey
+    gag: ayı
+    ili: ayu̇w
+    jct: ayuv
+    kaa: ayu
+    kaz: ayu
+    kdr: ayuv
+    kir: ayuu
+    kjh: azığ
+    kum: ayuv
+    nog: ayuv
+    qxq: ayı
+    slr: atıx
+    soyot: adığ
+    sty: ayıu
+    sty-baraba: ayu
+    tat: ayu
+    tuk: ayı
+    tur: ayı
+    uig: eyik
+    uum: ayu
+    uzb: ayik
+    krc: ayyu
+    kim: ire
+    tyv: adıg
+- kok: apa-ayı
+  koken: türkçe
+  ana_turkce: '*apa'
+  kaynak: elegant-lexicon; northeuralex; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/apa-ayı.yaml).
+  tarihi:
+    xqa: apa
+  bicimler:
+    kjh: aba
+    chv: upa
+- kok: ehe
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ehe.yaml).
+  bicimler:
+    sah: ehe
+    dlg: ähä
+- kok: hayrakan
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hayrakan.yaml).
+  bicimler:
+    soyot:
+      bicim: hayrakan
+      tercih: 0.5
+- kok: xirs
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xirs.yaml).
+  bicimler:
+    klj: xirs
+    kmz: xıˊrıs
+- kok: moğalak
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/moğalak.yaml).
+  bicimler:
+    clw: moğalak
+yok: []
+tarihi_yok: []

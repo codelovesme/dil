@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ayrımkan
+anlam: ada
+koken: türkçe
+kavramlar:
+- ada
+etimoloji: ayır- 'ayırmak' kökünden (Räsänen s. 6, Karaçayca ajrymkan 'ada').
+kaynak: elegant-lexicon; rasanen
+
+taniklar:
+  - {dil: krc, bicim: ayrımkan, yazi: айрымкан, kaynak: elegant-lexicon; rasanen; apertium, atif: 'Elegant Lexicon, "island": айрымкан; Räsänen 1969, s. 6: ajrymkan; apertium-krc.krc.lexc: anlamı "остров"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, rasanen, apertium], anlam: [elegant-lexicon, rasanen, apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,78 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Alternative forms===
+* {{l|trk-pro|*käči}}
+
+===Etymology===
+There are two homogeneous Turkic forms {{cog|trk-pro|*äčkü}} and {{cog|trk-pro|*käči}}. The first form is typical for Siberian Turkic, Turki and some Kipchak Turkic languages, while the second form is found in the Oghuz, Volga Kipchak Turkic and Oghur Turkic, both being homogeneous Turkic forms.<ref>https://brill.com/view/book/9789004390768/BP000002.xml</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[goat]]
+
+====Declension====
+{{trk-pro-decl-noun|ö}}
+
+====Descendants====
+* Oghur: '''*kečke'''
+** {{desc|cv|качака}}
+** {{desc|hu|kecske|bor=1}}
+* Common Turkic:
+{{top3}}
+* Arghu: '''*ečkü'''
+** {{desc|klj|əçkü}}
+* Oghuz: {{l|und|كَجیٖ|tr=keçi}}<ref>{{R:xqa:DLT|vol=III|page=219}}</ref>
+** {{desc|trk-oat|}}
+*** {{desc|az|keçi}}
+*** {{desc|ota|كچی|tr=keçi}}
+**** {{desc|gag|keçi}}
+**** {{desc|tr|keçi}}
+*** {{desc|qwm-mam|tr=keşi|bor=1}}<ref>Tiryaki, Esra N. (2011). Yabancılara Türkçe Öğretiminde Tarihî Bir Kaynak:Ed-dürretü'l-mudiyye fi'l-lügati't türkiyye/A Historical Material for Teaching Turkish to Foreigners:Ed-dürretü'l- …. Türkçe Eğitimi Ve Öğretimi Araştırmaları Dergisi. [https://www.academia.edu/1366687/Yabancılara_Türkçe_Öğretiminde_Tarihî_Bir_Kaynak_Ed_dürretül_mudiyye_fil_lügatit_türkiyye_A_Hıstorical_Material_for_Teaching_Turkish_to_Foreigners_Ed_dürretül_]</ref>
+** {{desc|tk|geçi}}
+** {{desc|qwm|tr=keči|bor=1|unc=1}}<ref>{{R:qwm:Toparlı|page=136}}</ref>
+*** {{desc|ba|кәзә}}
+*** {{desc|tt|кәҗә}}
+*** {{desc|cv|кач|bor=1|unc=1}} (''dial.'')
+**** {{desctree|urj-prm-pro|*käć|bor=1|unc=1}}
+*Karluk: '''*ečkü'''
+** {{desc|xqa|اَجْكُو|tr=eçkü}}<ref>{{R:xqa:DLT|page=128|vol=I}}</ref>
+*** {{desc|chg|ایچکی|ts=ečki|ایچکو|ts2=ečkü|اچکو|ts3=äčkü|اوچکی|ts4=öčki|اوچکو|ts5=öčkü|کچکی|ts6=käčki}}
+**** {{desc|uz|echki}}
+**** {{desc|ug|ئۆچكە|alts=1}}
+* {{desc|qwm|-}} '''*ečki'''
+** {{desc|qwm-mam|tr=ečki}}
+** {{desc|qwm-arm|էչքի|tr=ečki}}<ref>{{R:qwm:Toparlı|page=69}}</ref>
+*** {{desc|crh|eçki}}
+*** {{desc|krc|эчки}}
+*** {{desc|kdr|эчки|эцки}}
+*** {{desc|kum|эчки}}
+*** {{desc|jct|эчкы}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|ешки|eshki}}
+**** {{desc|kk|ешкі}}
+**** {{desc|nog|эшки}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|эчки}}
+**** {{desc|alt|эчки}}
+* Siberian: '''*ečkü'''
+** {{desc|otk|tr=ečkü}}
+*** {{desc|oui|tr=ečkü}}
+**** {{desc|ybe|uşqo|uşkö}}
+**** {{desc|slr|eşgü|bor=1}}
+**South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|өъшкү}}
+**** {{desc|tyv|өшкү}}
+*** Yenisei Turkic:
+**** {{desc|kjh|ӧскі}}
+**** {{desc|cjs|ӧшкӱ}}
+*** {{desc|atv|эшке}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+{{top|trk-pro|Goats}}

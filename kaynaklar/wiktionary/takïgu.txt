@@ -1,0 +1,81 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{etymon|trk-pro|:af<unc>|*takï-<aftype:naf>|*-gü<alt:*-gu><id:deverbal>}}
+Perhaps from {{af|trk-pro|*takï-<naf>|*-gü|alt2=*-gu}}. {{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun|head=*takïgu}}
+
+# [[hen]], [[fowl]]
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Descendants====
+* Serbi—Mongolic:
+** {{desc|bor=1|unc=1|xgn-pro|*takïxa}}
+*** {{desc|mn|тахиа}}
+*** {{desc|atv|такаа|bor=1}}
+*** {{desc|tyv|дагаа|bor=1}}
+** {{desc|bor=1|unc=1|zkt|𘰺𘯛𘯺|tr=teqoa}}
+* {{desc|tuw-pro|*tiaku|bor=1|unc=1}}
+** {{desc|mnc|ᠴᠣᡴᠣ}}
+* {{desc|trk-ogr|}}
+** {{desc|xbo-vol|توح|tr=tox}} (as in {{l|xbo|توحجِ|tr=toxçı}})<ref>{{R:xbo:Tekin1988|page=16}}
+</ref>
+*** {{desc|cv|чӑх|чӑхӑ}}
+** {{desc|xbo-dan|тох}}
+** {{desc|hu|tyúk|bor=1}}
+* {{desc|trk-cmn-pro|*taqïɣu}}
+{{top3}}
+* {{desc|trk-ogz|}}
+** {{desctree|trk-eog|تقق|tr=taquq}}
+* {{desc|trk-kar|}}
+** {{desc|xqa|تَقاغُو|tr=taqāɣū}}
+*** Khorezmian: {{l|zkh|طاوق|tr=tavuq}}
+**** {{desc|chg|تاغوغ|tr=tağuğ|تاقوغ|tr2=taquğ|تقوق|tr3=taquq|تاغوق|tr4=tağuq|تاووغ|tr5=tawuğ|تاوق|tr6=tawuq|تاخوق|tr7=taxuq|توخی|tr8=toxi|توخو|tr9=toxu}}
+***** {{desc|uz|tovuq}}
+***** {{desc|ug|توخۇ}}
+* {{desc|trk-kip|}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-cum|tauc}}<ref>{{R:qwm:CC}}</ref>
+**** {{desc|qwm-mam|طاووق|tr=ṭawuq}}
+**** {{desc|qwm-arm|դավուխ|tr=tavuχ|դավուղ|tr2=tavuɣ}}
+***** {{desc|crh|tavuq}}
+***** {{desc|krc|тауукъ}}
+***** {{desc|kum|тавукъ}}
+***** {{desc|uum|тавух}}
+** {{desc|trk-kbu|}}
+*** {{desc|ba|тауыҡ}}
+*** {{desc|tt|тавык}}
+** South Kipchak:
+*** {{desc|trk-kno}}
+**** {{desc|kk|тауық}}
+**** Nogai {{l|nog|тавык}}
+*** Kipchak-Kyrgyz:
+**** {{desc|ky|тоок}}
+**** {{desc|alt|така|таак}}
+* {{desc|trk-sib}}
+** {{desctree|oui|𐾀𐽰𐽲𐽶𐽲𐽳|ts=taḳïġu}}
+** North Siberian:
+*** {{desc|sah|}}
+*** {{desc|dlg|}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim|таӄӄыняӄ}}
+*** Yenisei Turkic:
+**** {{desc|kjh|таңах}}
+{{bottom}}
+
+====See also====
+{{table:animals/trk-pro}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:Clauson|page=468|entry=takı:ğu:}}
+
+{{top|trk-pro|Poultry|Female animals}}

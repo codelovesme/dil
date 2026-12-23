@@ -1,0 +1,27 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: adağ
+anlam: ada
+koken: türkçe
+ana_turkce: '*ātag'
+kavramlar:
+- ada
+etimoloji: Ana Türkçe *ātag 'ada' (Wiktionary, Türkmence ada, Kazakça атау ve Azerbaycanca ada maddeleri).
+  Räsänen (s. 31) Kumanca atov ile Oğuzca ada'yı birleştirir. Nişanyan ise bunu Eski Türkçe otrug
+  sözünün gelişmesi sayar; ses değişimi gösterilemediği için iki kök ayrı tutuldu.
+kaynak: rasanen; northeuralex; elegant-lexicon; tdk-portal; nisanyan; wiktionary-madde
+
+taniklar:
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: atov, kaynak: rasanen, atif: 'Räsänen 1969, s. 31: kom. atov', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [rasanen], anlam: [rasanen]}}
+  - {dil: aze, bicim: ada, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''island'': ada; Elegant Lexicon, "island": ada; apertium-aze.aze.lexc: anlamı "island"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: crh, bicim: ada, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "island": ada; apertium-crh.crh.lexc: anlamı "остров"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: ada, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "island": ada; apertium-gag.gag.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: ataö, yazi: атаў, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "island": атаў', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: atav, yazi: атав, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "island": атав; apertium-kum.kum.lexc: anlamı "остров"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tat, bicim: atau, yazi: атау, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''island'': атау/утрау; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 4 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+  - {dil: tuk, bicim: ada, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "island": ada; apertium-tuk.tuk.lexc: anlamı "island"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: ada, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'NorthEuraLex ''island'': ada; Elegant Lexicon, "island": ada; TDK Güncel Türkçe Sözlük, madde ada; Nişanyan Sözlük, madde ada; apertium-tur.tur.lexc: anlamı "island"; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: ada, yazi: ада, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "island": ада', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: atau, yazi: атау, kaynak: wiktionary-madde; universal-dependencies, atif: 'Wiktionary, атау: Ana Türkçe *ātag ''ada''; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [wiktionary-madde, universal-dependencies], anlam: [wiktionary-madde]}}
+
+yok: {}
+tarihi_yok: {}

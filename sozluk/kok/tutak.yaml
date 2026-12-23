@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tutak
+anlam: dudak
+koken: türkçe
+ana_turkce: '*tōtak'
+kavramlar:
+- dudak
+etimoloji: Oğuzca dudak ~ dodak; Wiktionary Ana Türkçe *tōtak kurar. Nişanyan (Vámbéry gibi) tut-
+  fiilinden türetir. Çuvaşça tuta için Wiktionary Kumancadan alıntı görüşünü verir; Fedotov yalnız
+  Oğuzca ve Çağatayca dudak ile karşılaştırır.
+kaynak: elegant-lexicon; northeuralex; tdk-portal; nisanyan; cuvasca-etimoloji
+
+taniklar:
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: tudak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": toodac', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: dodak, yazi: dodaq, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''lip'': dodaq; Elegant Lexicon, "lip": dodaq; tatoeba aze_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: crh, bicim: dudak, yazi: dudaq, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lip": dudaq; apertium-crh.crh.lexc: anlamı "губа"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: dudak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": dudak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: dudak, yazi: dudaq, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": dudaq', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: dudağ, yazi: dudaġ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": dudaġ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: dudak, yazi: duda·q, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": duda·q', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: dudax, yazi: duda̮x, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": duda̮x', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: slr, bicim: dodax, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": dodax', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: dodak, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "lip": dodak; apertium-tuk.tuk.lexc: anlamı "lips"; tatoeba tuk_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: dudak, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''lip'': dudak; Elegant Lexicon, "lip": dudak; TDK Güncel Türkçe Sözlük, madde dudak; Nişanyan Sözlük, madde dudak; apertium-tur.tur.lexc: anlamı "lip"; tatoeba tur_sentences: 17 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: dudax, yazi: дудах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": дудах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: dudok, yazi: dudoq, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''lip'': dudoq; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: chv, bicim: tuta, yazi: тута, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'NorthEuraLex ''lip'': тута; Elegant Lexicon, "lip": тута; Fedotov, madde ТУТА; apertium-chv.chv.lexc: sözlükte var', not: Wiktionary Kumancadan alıntı sayar., denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

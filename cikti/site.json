@@ -2,9 +2,9 @@
  "ad": "Bitig",
  "aciklama": "Ortak Türk dili: öz Türkçe kökler, tanıklı sözlük ve kaynaklar",
  "sayilar": {
-  "kavram": 340,
-  "kok": 1016,
-  "tanik": 10822,
+  "kavram": 359,
+  "kok": 1096,
+  "tanik": 11657,
   "kaynak": 207,
   "dil": 40
  },
@@ -290,6 +290,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/adağ.md",
+   "baslik": "adağ",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/adın.md",
    "baslik": "adın",
    "tur": "kok"
@@ -390,6 +395,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/apa-ayı.md",
+   "baslik": "apa-ayı",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/apa.md",
    "baslik": "apa",
    "tur": "kok"
@@ -397,6 +407,11 @@
   {
    "yol": "sozluk/kok/ara.md",
    "baslik": "ara",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/aral.md",
+   "baslik": "aral",
    "tur": "kok"
   },
   {
@@ -480,8 +495,23 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/ayrımkan.md",
+   "baslik": "ayrımkan",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/ayt.md",
    "baslik": "ayt",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/ayılçı.md",
+   "baslik": "ayılçı",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/ayığ.md",
+   "baslik": "ayığ",
    "tur": "kok"
   },
   {
@@ -555,6 +585,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/bahar.md",
+   "baslik": "bahar",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/bak.md",
    "baslik": "bak",
    "tur": "kok"
@@ -592,6 +627,11 @@
   {
    "yol": "sozluk/kok/bar.md",
    "baslik": "bar",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/barmak.md",
+   "baslik": "barmak",
    "tur": "kok"
   },
   {
@@ -945,6 +985,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/cücä.md",
+   "baslik": "cücä",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/daara.md",
    "baslik": "daara",
    "tur": "kok"
@@ -1052,6 +1097,11 @@
   {
    "yol": "sozluk/kok/egin.md",
    "baslik": "egin",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/ehe.md",
+   "baslik": "ehe",
    "tur": "kok"
   },
   {
@@ -1460,8 +1510,18 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/erkeç.md",
+   "baslik": "erkeç",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/ermez.md",
    "baslik": "ermez",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/ernek.md",
+   "baslik": "ernek",
    "tur": "kok"
   },
   {
@@ -1505,6 +1565,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/eçki.md",
+   "baslik": "eçki",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/eñek.md",
    "baslik": "eñek",
    "tur": "kok"
@@ -1525,6 +1590,16 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/fare.md",
+   "baslik": "fare",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/filla.md",
+   "baslik": "filla",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/für.md",
    "baslik": "für",
    "tur": "kok"
@@ -1535,6 +1610,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/geme.md",
+   "baslik": "geme",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/genç.md",
    "baslik": "genç",
    "tur": "kok"
@@ -1542,6 +1622,11 @@
   {
    "yol": "sozluk/kok/geple.md",
    "baslik": "geple",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/gigırğa.md",
+   "baslik": "gigırğa",
    "tur": "kok"
   },
   {
@@ -1595,6 +1680,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/hayrakan.md",
+   "baslik": "hayrakan",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/hayır.md",
    "baslik": "hayır",
    "tur": "kok"
@@ -1640,6 +1730,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/höwürtge.md",
+   "baslik": "höwürtge",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/iedes.md",
    "baslik": "iedes",
    "tur": "kok"
@@ -1662,6 +1757,11 @@
   {
    "yol": "sozluk/kok/imiges.md",
    "baslik": "imiges",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/in-yuva.md",
+   "baslik": "in-yuva",
    "tur": "kok"
   },
   {
@@ -1845,6 +1945,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/kalpuk.md",
+   "baslik": "kalpuk",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/kalın.md",
    "baslik": "kalın",
    "tur": "kok"
@@ -1882,6 +1987,11 @@
   {
    "yol": "sozluk/kok/kap.md",
    "baslik": "kap",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/kapa.md",
+   "baslik": "kapa",
    "tur": "kok"
   },
   {
@@ -1992,6 +2102,11 @@
   {
    "yol": "sozluk/kok/kaz.md",
    "baslik": "kaz",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/kaç-güz.md",
+   "baslik": "kaç-güz",
    "tur": "kok"
   },
   {
@@ -2125,6 +2240,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/keçi.md",
+   "baslik": "keçi",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/keñ.md",
    "baslik": "keñ",
    "tur": "kok"
@@ -2230,6 +2350,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/konuk.md",
+   "baslik": "konuk",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/konuş.md",
    "baslik": "konuş",
    "tur": "kok"
@@ -2245,6 +2370,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/koyan.md",
+   "baslik": "koyan",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/koyaş.md",
    "baslik": "koyaş",
    "tur": "kok"
@@ -2252,6 +2382,11 @@
   {
    "yol": "sozluk/kok/koyn.md",
    "baslik": "koyn",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/koza-keçi.md",
+   "baslik": "koza-keçi",
    "tur": "kok"
   },
   {
@@ -2280,6 +2415,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/kufa.md",
+   "baslik": "kufa",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/kuhağan.md",
    "baslik": "kuhağan",
    "tur": "kok"
@@ -2297,6 +2437,11 @@
   {
    "yol": "sozluk/kok/kumursga.md",
    "baslik": "kumursga",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/kuobax.md",
+   "baslik": "kuobax",
    "tur": "kok"
   },
   {
@@ -2335,8 +2480,18 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/kutuyax.md",
+   "baslik": "kutuyax",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/kuu.md",
    "baslik": "kuu",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/kuurussa.md",
+   "baslik": "kuurussa",
    "tur": "kok"
   },
   {
@@ -2380,6 +2535,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/köktem.md",
+   "baslik": "köktem",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/köktö.md",
    "baslik": "köktö",
    "tur": "kok"
@@ -2387,6 +2547,11 @@
   {
    "yol": "sozluk/kok/köl.md",
    "baslik": "köl",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/kölige.md",
+   "baslik": "kölige",
    "tur": "kok"
   },
   {
@@ -2495,6 +2660,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/küsgü.md",
+   "baslik": "küsgü",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/küt.md",
    "baslik": "küt",
    "tur": "kok"
@@ -2502,6 +2672,11 @@
   {
    "yol": "sozluk/kok/küy.md",
    "baslik": "küy",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/küz.md",
+   "baslik": "küz",
    "tur": "kok"
   },
   {
@@ -2600,6 +2775,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/kış.md",
+   "baslik": "kış",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/laktır.md",
    "baslik": "laktır",
    "tur": "kok"
@@ -2617,6 +2797,11 @@
   {
    "yol": "sozluk/kok/luoska.md",
    "baslik": "luoska",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/läb.md",
+   "baslik": "läb",
    "tur": "kok"
   },
   {
@@ -2650,6 +2835,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/mehman.md",
+   "baslik": "mehman",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/mendär.md",
    "baslik": "mendär",
    "tur": "kok"
@@ -2675,6 +2865,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/misafir.md",
+   "baslik": "misafir",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/miçex.md",
    "baslik": "miçex",
    "tur": "kok"
@@ -2695,6 +2890,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/moğalak.md",
+   "baslik": "moğalak",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/mu-da.md",
    "baslik": "mu-da",
    "tur": "kok"
@@ -2702,6 +2902,11 @@
   {
    "yol": "sozluk/kok/mula.md",
    "baslik": "mula",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/mulkaç.md",
+   "baslik": "mulkaç",
    "tur": "kok"
   },
   {
@@ -2727,6 +2932,11 @@
   {
    "yol": "sozluk/kok/müñüz.md",
    "baslik": "müñüz",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/mākiyān.md",
+   "baslik": "mākiyān",
    "tur": "kok"
   },
   {
@@ -2935,6 +3145,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/otruğ.md",
+   "baslik": "otruğ",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/otuz.md",
    "baslik": "otuz",
    "tur": "kok"
@@ -2985,6 +3200,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/oşyon.md",
+   "baslik": "oşyon",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/pas-yaz.md",
    "baslik": "pas-yaz",
    "tur": "kok"
@@ -2997,6 +3217,16 @@
   {
    "yol": "sozluk/kok/payan.md",
    "baslik": "payan",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/payız.md",
+   "baslik": "payız",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/paşm.md",
+   "baslik": "paşm",
    "tur": "kok"
   },
   {
@@ -3022,6 +3252,11 @@
   {
    "yol": "sozluk/kok/piyaz.md",
    "baslik": "piyaz",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/podoğo.md",
+   "baslik": "podoğo",
    "tur": "kok"
   },
   {
@@ -3080,8 +3315,23 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/rūbā.md",
+   "baslik": "rūbā",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/sabah.md",
    "baslik": "sabah",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/sabar.md",
+   "baslik": "sabar",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/sahıl.md",
+   "baslik": "sahıl",
    "tur": "kok"
   },
   {
@@ -3097,6 +3347,11 @@
   {
    "yol": "sozluk/kok/sal.md",
    "baslik": "sal",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/salaa.md",
+   "baslik": "salaa",
    "tur": "kok"
   },
   {
@@ -3135,6 +3390,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/sausak.md",
+   "baslik": "sausak",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/saxsırga.md",
    "baslik": "saxsırga",
    "tur": "kok"
@@ -3142,6 +3402,11 @@
   {
    "yol": "sozluk/kok/say.md",
    "baslik": "say",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/saya.md",
+   "baslik": "saya",
    "tur": "kok"
   },
   {
@@ -3270,6 +3535,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/sonbahar.md",
+   "baslik": "sonbahar",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/sopa.md",
    "baslik": "sopa",
    "tur": "kok"
@@ -3307,6 +3577,11 @@
   {
    "yol": "sozluk/kok/sugulcıñ.md",
    "baslik": "sugulcıñ",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/sulxăn.md",
+   "baslik": "sulxăn",
    "tur": "kok"
   },
   {
@@ -3435,6 +3710,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/sıçgan.md",
+   "baslik": "sıçgan",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/sığır.md",
    "baslik": "sığır",
    "tur": "kok"
@@ -3450,6 +3730,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/takıgu.md",
+   "baslik": "takıgu",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/tala.md",
    "baslik": "tala",
    "tur": "kok"
@@ -3457,6 +3742,11 @@
   {
    "yol": "sozluk/kok/talak.md",
    "baslik": "talak",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/talda.md",
+   "baslik": "talda",
    "tur": "kok"
   },
   {
@@ -3495,6 +3785,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/tarmak.md",
+   "baslik": "tarmak",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/tart.md",
    "baslik": "tart",
    "tur": "kok"
@@ -3507,6 +3802,11 @@
   {
    "yol": "sozluk/kok/tatlı.md",
    "baslik": "tatlı",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/tavışgan.md",
+   "baslik": "tavışgan",
    "tur": "kok"
   },
   {
@@ -3570,6 +3870,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/teke.md",
+   "baslik": "teke",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/temen.md",
    "baslik": "temen",
    "tur": "kok"
@@ -3597,6 +3902,11 @@
   {
    "yol": "sozluk/kok/teriñ.md",
    "baslik": "teriñ",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/teve.md",
+   "baslik": "teve",
    "tur": "kok"
   },
   {
@@ -3642,6 +3952,11 @@
   {
    "yol": "sozluk/kok/tile.md",
    "baslik": "tile",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/tilkü.md",
+   "baslik": "tilkü",
    "tur": "kok"
   },
   {
@@ -3715,8 +4030,18 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/tomus.md",
+   "baslik": "tomus",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/toprak.md",
    "baslik": "toprak",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/towsan.md",
+   "baslik": "towsan",
    "tur": "kok"
   },
   {
@@ -3787,6 +4112,11 @@
   {
    "yol": "sozluk/kok/tut.md",
    "baslik": "tut",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/tutak.md",
+   "baslik": "tutak",
    "tur": "kok"
   },
   {
@@ -4030,6 +4360,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/uya.md",
+   "baslik": "uya",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/uz-geç.md",
    "baslik": "uz-geç",
    "tur": "kok"
@@ -4100,6 +4435,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/xaar-tuva.md",
+   "baslik": "xaar-tuva",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/xaay.md",
    "baslik": "xaay",
    "tur": "kok"
@@ -4115,8 +4455,18 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/xaraltı.md",
+   "baslik": "xaraltı",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/xarbaa.md",
    "baslik": "xarbaa",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/xataa.md",
+   "baslik": "xataa",
    "tur": "kok"
   },
   {
@@ -4127,6 +4477,11 @@
   {
    "yol": "sozluk/kok/xayağas.md",
    "baslik": "xayağas",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/xazan.md",
+   "baslik": "xazan",
    "tur": "kok"
   },
   {
@@ -4145,6 +4500,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/xirs.md",
+   "baslik": "xirs",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/xohla.md",
    "baslik": "xohla",
    "tur": "kok"
@@ -4157,6 +4517,11 @@
   {
    "yol": "sozluk/kok/xulpuşşi.md",
    "baslik": "xulpuşşi",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/xärguş.md",
+   "baslik": "xärguş",
    "tur": "kok"
   },
   {
@@ -4280,8 +4645,18 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/yay.md",
+   "baslik": "yay",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/yayka.md",
    "baslik": "yayka",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/yaz-mevsim.md",
+   "baslik": "yaz-mevsim",
    "tur": "kok"
   },
   {
@@ -4465,6 +4840,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/yum.md",
+   "baslik": "yum",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/yumurtga.md",
    "baslik": "yumurtga",
    "tur": "kok"
@@ -4507,6 +4887,11 @@
   {
    "yol": "sozluk/kok/yux.md",
    "baslik": "yux",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/yuñ.md",
+   "baslik": "yuñ",
    "tur": "kok"
   },
   {
@@ -4880,6 +5265,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/çörçä.md",
+   "baslik": "çörçä",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/çü.md",
    "baslik": "çü",
    "tur": "kok"
@@ -5057,6 +5447,11 @@
   {
    "yol": "sozluk/kok/üle.md",
    "baslik": "üle",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/ümä.md",
+   "baslik": "ümä",
    "tur": "kok"
   },
   {
@@ -5275,6 +5670,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/şutur.md",
+   "baslik": "şutur",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/şuxăşla.md",
    "baslik": "şuxăşla",
    "tur": "kok"
@@ -5357,6 +5757,11 @@
   {
    "yol": "sozluk/temel/ad.md",
    "baslik": "ad",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/ada.md",
+   "baslik": "ada",
    "tur": "kavram"
   },
   {
@@ -5452,6 +5857,11 @@
   {
    "yol": "sozluk/temel/ayak.md",
    "baslik": "ayak",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/ayi.md",
+   "baslik": "ayı",
    "tur": "kavram"
   },
   {
@@ -5745,6 +6155,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/deve.md",
+   "baslik": "deve",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/dik.md",
    "baslik": "dik- (dikiş)",
    "tur": "kavram"
@@ -5792,6 +6207,11 @@
   {
    "yol": "sozluk/temel/dort.md",
    "baslik": "dört",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/dudak.md",
+   "baslik": "dudak",
    "tur": "kavram"
   },
   {
@@ -5880,6 +6300,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/fare.md",
+   "baslik": "fare",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/gec.md",
    "baslik": "geç-",
    "tur": "kavram"
@@ -5945,6 +6370,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/golge.md",
+   "baslik": "gölge",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/gomlek.md",
    "baslik": "gömlek",
    "tur": "kavram"
@@ -5977,6 +6407,11 @@
   {
    "yol": "sozluk/temel/gunes.md",
    "baslik": "güneş",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/guz.md",
+   "baslik": "güz",
    "tur": "kavram"
   },
   {
@@ -6022,6 +6457,11 @@
   {
    "yol": "sozluk/temel/ile.md",
    "baslik": "ile",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/ilkbahar.md",
+   "baslik": "ilkbahar",
    "tur": "kavram"
   },
   {
@@ -6125,6 +6565,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/kapa.md",
+   "baslik": "kapa-",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/kapi.md",
    "baslik": "kapı",
    "tur": "kavram"
@@ -6175,6 +6620,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/keci.md",
+   "baslik": "keçi",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/kemik.md",
    "baslik": "kemik",
    "tur": "kavram"
@@ -6215,6 +6665,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/kis.md",
+   "baslik": "kış",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/kisa.md",
    "baslik": "kısa",
    "tur": "kavram"
@@ -6237,6 +6692,11 @@
   {
    "yol": "sozluk/temel/kok-bitki.md",
    "baslik": "kök",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/konuk.md",
+   "baslik": "konuk",
    "tur": "kavram"
   },
   {
@@ -6445,6 +6905,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/parmak.md",
+   "baslik": "parmak",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/renk.md",
    "baslik": "renk",
    "tur": "kavram"
@@ -6597,6 +7062,21 @@
   {
    "yol": "sozluk/temel/tatli.md",
    "baslik": "tatlı",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/tavsan.md",
+   "baslik": "tavşan",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/tavuk.md",
+   "baslik": "tavuk",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/tilki.md",
+   "baslik": "tilki",
    "tur": "kavram"
   },
   {
@@ -6755,6 +7235,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/yaz-mevsim.md",
+   "baslik": "yaz",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/yaz.md",
    "baslik": "yaz-",
    "tur": "kavram"
@@ -6840,6 +7325,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/yun.md",
+   "baslik": "yün",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/yurek.md",
    "baslik": "yürek",
    "tur": "kavram"
@@ -6852,6 +7342,11 @@
   {
    "yol": "sozluk/temel/yut.md",
    "baslik": "yut-",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/yuva.md",
+   "baslik": "yuva",
    "tur": "kavram"
   },
   {
@@ -7444,6 +7939,34 @@
   },
   {
    "t": "kavram",
+   "ad": "ada",
+   "alt": "island",
+   "yol": "sozluk/temel/ada.md",
+   "ozet": "Ortak dil: utrau · Ana Türkçe tahmini: otrug · En çok kişinin anladığı: ada",
+   "anahtar": [
+    "ada",
+    "aral",
+    "arı",
+    "arıı",
+    "atau",
+    "atav",
+    "ataö",
+    "atov",
+    "ayrımkan",
+    "oltırık",
+    "oltırıx",
+    "orol",
+    "ortolık",
+    "ortuluk",
+    "otraç",
+    "otrug",
+    "otruğ",
+    "utrau",
+    "utrav"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "ağaç",
    "alt": "tree",
    "yol": "sozluk/temel/agac.md",
@@ -7838,6 +8361,39 @@
     "hadak",
     "oyok",
     "ura"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "ayı",
+   "alt": "bear",
+   "yol": "sozluk/temel/ayi.md",
+   "ozet": "Ortak dil: adıg · Ana Türkçe tahmini: apa · En çok kişinin anladığı: ayı",
+   "anahtar": [
+    "aba",
+    "adıg",
+    "adığ",
+    "apa",
+    "atıx",
+    "ayik",
+    "ayu",
+    "ayuu",
+    "ayuv",
+    "ayu̇w",
+    "ayyu",
+    "ayı",
+    "ayıu",
+    "azığ",
+    "ehe",
+    "eyik",
+    "hayrakan",
+    "ire",
+    "irey",
+    "moğalak",
+    "upa",
+    "xirs",
+    "xıˊrıs",
+    "ähä"
    ]
   },
   {
@@ -9119,6 +9675,46 @@
   },
   {
    "t": "kavram",
+   "ad": "deve",
+   "alt": "camel",
+   "yol": "sozluk/temel/deve.md",
+   "ozet": "Ortak dil: tävä · Ana Türkçe tahmini: tävä · En çok kişinin anladığı: tävä",
+   "anahtar": [
+    "deve",
+    "devä",
+    "dävä",
+    "dömö",
+    "döwä",
+    "döya",
+    "döye",
+    "döyä",
+    "düye",
+    "podoğo",
+    "tebe",
+    "tebien",
+    "tebä",
+    "teva",
+    "teve",
+    "tevey",
+    "teβe",
+    "tibe",
+    "tive",
+    "tuya",
+    "tu̇yä",
+    "tävä",
+    "tögä",
+    "töve",
+    "töyä",
+    "töö",
+    "tüe",
+    "tüye",
+    "tüö",
+    "tĕve",
+    "şutur"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "dik- (dikiş)",
    "alt": "sew",
    "yol": "sozluk/temel/dik.md",
@@ -9339,6 +9935,35 @@
     "tööört",
     "tüört",
     "tăvattă"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "dudak",
+   "alt": "lip",
+   "yol": "sozluk/temel/dudak.md",
+   "ozet": "Ortak dil: erin · Ana Türkçe tahmini: erin · En çok kişinin anladığı: dudak",
+   "anahtar": [
+    "dodak",
+    "dodax",
+    "dudak",
+    "dudax",
+    "dudağ",
+    "dudok",
+    "erin",
+    "iren",
+    "irin",
+    "kalpuk",
+    "lab",
+    "leb",
+    "läb",
+    "läv",
+    "lävş",
+    "tudak",
+    "tuta",
+    "uos",
+    "ärin",
+    "ärün"
    ]
   },
   {
@@ -9742,6 +10367,45 @@
   },
   {
    "t": "kavram",
+   "ad": "fare",
+   "alt": "mouse",
+   "yol": "sozluk/temel/fare.md",
+   "ozet": "Ortak dil: sıçan · Ana Türkçe tahmini: sıçgan · En çok kişinin anladığı: sıçan",
+   "anahtar": [
+    "fare",
+    "geme",
+    "güske",
+    "güskı",
+    "kutuyak",
+    "kutuyax",
+    "küske",
+    "küskä",
+    "küskü",
+    "küskӓ",
+    "siçan",
+    "siçkon",
+    "siçğan",
+    "sçan",
+    "sıskan",
+    "sıçan",
+    "sıçgan",
+    "sıçkan",
+    "sıçğan",
+    "tsıtskan",
+    "tıçkan",
+    "tışkan",
+    "çaşkan",
+    "çörçä",
+    "çıçkan",
+    "çıçxan",
+    "şăşi",
+    "şıçan",
+    "şışkan",
+    "ʂığan"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "geç-",
    "alt": "pass, cross",
    "yol": "sozluk/temel/gec.md",
@@ -10047,6 +10711,47 @@
   },
   {
    "t": "kavram",
+   "ad": "gölge",
+   "alt": "shadow",
+   "yol": "sozluk/temel/golge.md",
+   "ozet": "Ortak dil: kölege · Ana Türkçe tahmini: köligä · En çok kişinin anladığı: kölgä",
+   "anahtar": [
+    "gölentgi",
+    "gölete",
+    "gölge",
+    "gölgä",
+    "hölege",
+    "keleke",
+    "kelgä",
+    "kolaga",
+    "kölanka",
+    "kölege",
+    "kölek",
+    "kölekke",
+    "köletke",
+    "köletki",
+    "köleñke",
+    "kölge",
+    "kölgä",
+    "kölige",
+    "köligä",
+    "kölökö",
+    "kölötkö",
+    "külägä",
+    "külük",
+    "kēli",
+    "saya",
+    "saye",
+    "sayä",
+    "soya",
+    "sulxăn",
+    "talda",
+    "xaraltı",
+    "xölege"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "gömlek",
    "alt": "shirt",
    "yol": "sozluk/temel/gomlek.md",
@@ -10198,6 +10903,33 @@
     "küneş",
     "xün",
     "xĕvel"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "güz",
+   "alt": "autumn",
+   "yol": "sozluk/temel/guz.md",
+   "ozet": "Ortak dil: küz · Ana Türkçe tahmini: küz · En çok kişinin anladığı: küz",
+   "anahtar": [
+    "güs",
+    "güyz",
+    "güz",
+    "kaç",
+    "kuz",
+    "ku̇z",
+    "kös",
+    "köz",
+    "kühün",
+    "küs",
+    "küskü",
+    "küz",
+    "kĕr",
+    "paiiz",
+    "payız",
+    "sonbahar",
+    "xazon",
+    "xizan"
    ]
   },
   {
@@ -10422,6 +11154,40 @@
     "nan",
     "pilen",
     "pıla"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "ilkbahar",
+   "alt": "spring (season)",
+   "yol": "sozluk/temel/ilkbahar.md",
+   "ozet": "Ortak dil: yaz · Ana Türkçe tahmini: yaz · En çok kişinin anladığı: yaz",
+   "anahtar": [
+    "baar",
+    "bahar",
+    "bahor",
+    "baxar",
+    "bähär",
+    "cas",
+    "caz",
+    "haas",
+    "ilkbahar",
+    "ilkyaz",
+    "jas",
+    "jaz",
+    "kara-yaᵃz",
+    "köktem",
+    "saas",
+    "yas",
+    "yay",
+    "yaz",
+    "yazbaş",
+    "yazbaşı",
+    "yazlık",
+    "ças",
+    "çaskı",
+    "çasxı",
+    "şur"
    ]
   },
   {
@@ -10919,6 +11685,33 @@
   },
   {
    "t": "kavram",
+   "ad": "kapa-",
+   "alt": "close, shut",
+   "yol": "sozluk/temel/kapa.md",
+   "ozet": "Ortak dil: yap · Ana Türkçe tahmini: kapat · En çok kişinin anladığı: yap",
+   "anahtar": [
+    "bağla",
+    "cap",
+    "hap",
+    "jab",
+    "jap",
+    "kapa",
+    "kapat",
+    "kapla",
+    "sap",
+    "xaar",
+    "xataa",
+    "xup",
+    "yab",
+    "yap",
+    "yom",
+    "yop",
+    "çap",
+    "ört"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "kapı",
    "alt": "door",
    "yol": "sozluk/temel/kapi.md",
@@ -11171,6 +11964,40 @@
   },
   {
    "t": "kavram",
+   "ad": "keçi",
+   "alt": "goat",
+   "yol": "sozluk/temel/keci.md",
+   "ozet": "Ortak dil: äçki · Ana Türkçe tahmini: käçi · En çok kişinin anladığı: eçki",
+   "anahtar": [
+    "erkeç",
+    "eçki",
+    "eşgu",
+    "eşki",
+    "geç",
+    "geçi",
+    "gäçü",
+    "gӓççi",
+    "kaçaka",
+    "keçi",
+    "koza",
+    "käcä",
+    "kätsä",
+    "käzä",
+    "käçi",
+    "teke",
+    "äçgü",
+    "äçki",
+    "äçkü",
+    "öski",
+    "öçkä",
+    "öşki",
+    "öşkä",
+    "öşkü",
+    "ʂuku"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "kemik",
    "alt": "bone",
    "yol": "sozluk/temel/kemik.md",
@@ -11340,6 +12167,25 @@
   },
   {
    "t": "kavram",
+   "ad": "kış",
+   "alt": "winter",
+   "yol": "sozluk/temel/kis.md",
+   "ozet": "Ortak dil: kış · Ana Türkçe tahmini: kış · En çok kişinin anladığı: kış",
+   "anahtar": [
+    "gış",
+    "kiş",
+    "kıhın",
+    "kıs",
+    "kış",
+    "kışkı",
+    "xĕl",
+    "xısxı",
+    "xış",
+    "ğış"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "kısa",
    "alt": "short",
    "yol": "sozluk/temel/kisa.md",
@@ -11436,6 +12282,42 @@
     "yıltıs",
     "yıltız",
     "çıltıs"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "konuk",
+   "alt": "guest",
+   "yol": "sozluk/temel/konuk.md",
+   "ozet": "Ortak dil: konuk · Ana Türkçe tahmini: konuk · En çok kişinin anladığı: konuk",
+   "anahtar": [
+    "aalcı",
+    "aalçı",
+    "aalşä",
+    "ayılçı",
+    "konak",
+    "konax",
+    "konağ",
+    "konok",
+    "konuk",
+    "kunak",
+    "könok",
+    "mehman",
+    "mehmon",
+    "mexman",
+    "meyman",
+    "mihman",
+    "misafir",
+    "miyman",
+    "musaafir",
+    "musafir",
+    "müsafir",
+    "mıhman",
+    "xonax",
+    "xonoho",
+    "xăna",
+    "ümä",
+    "ıalcıt"
    ]
   },
   {
@@ -12424,6 +13306,34 @@
   },
   {
    "t": "kavram",
+   "ad": "parmak",
+   "alt": "finger",
+   "yol": "sozluk/temel/parmak.md",
+   "ozet": "Ortak dil: barmak · Ana Türkçe tahmini: barmak · En çok kişinin anladığı: barmak",
+   "anahtar": [
+    "barmak",
+    "barmax",
+    "barmağ",
+    "barmok",
+    "birmax",
+    "burmak",
+    "burmağ",
+    "ergek",
+    "erhek",
+    "ernek",
+    "erñek",
+    "parmak",
+    "pürne",
+    "sabar",
+    "sala",
+    "salaa",
+    "sausak",
+    "tarbax",
+    "tarmak"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "renk",
    "alt": "colour",
    "yol": "sozluk/temel/renk.md",
@@ -13139,6 +14049,123 @@
   },
   {
    "t": "kavram",
+   "ad": "tavşan",
+   "alt": "rabbit, hare",
+   "yol": "sozluk/temel/tavsan.md",
+   "ozet": "Ortak dil: kuyan · Ana Türkçe tahmini: tavışgan · En çok kişinin anladığı: tavşan",
+   "anahtar": [
+    "dovşan",
+    "dowşan",
+    "hodan",
+    "kodan",
+    "koyan",
+    "koyon",
+    "kozan",
+    "kozın",
+    "kuobak",
+    "kuobax",
+    "kuyan",
+    "kuyon",
+    "ku̇yan",
+    "mulkaç",
+    "tabısxaan",
+    "tabısxan",
+    "tauşan",
+    "tavışgan",
+    "tavışğan",
+    "tavşam",
+    "tavşan",
+    "touşan",
+    "tovuşkon",
+    "tovuşğan",
+    "towşan",
+    "toşen",
+    "toşkan",
+    "tuskan",
+    "uskaan",
+    "xoyan",
+    "xozan",
+    "xärguş"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "tavuk",
+   "alt": "chicken, hen",
+   "yol": "sozluk/temel/tavuk.md",
+   "ozet": "Ortak dil: tavık · Ana Türkçe tahmini: takıgu · En çok kişinin anladığı: tavuk",
+   "anahtar": [
+    "cücä",
+    "dagaa",
+    "gigırğa",
+    "jöjö",
+    "kurisa",
+    "kuurussa",
+    "kuş",
+    "kürse",
+    "makiyan",
+    "mekien",
+    "takaa",
+    "takağı",
+    "takkınak",
+    "takuk",
+    "takıgu",
+    "tauk",
+    "tauuk",
+    "tauık",
+    "tavuk",
+    "tavux",
+    "tavuğ",
+    "tavık",
+    "taxay",
+    "tañax",
+    "tok",
+    "took",
+    "tovuk",
+    "towuk",
+    "towuğ",
+    "tox",
+    "toxu",
+    "toyuk",
+    "tȯwu̇k",
+    "çücä",
+    "çăx",
+    "şöje"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "tilki",
+   "alt": "fox",
+   "yol": "sozluk/temel/tilki.md",
+   "ozet": "Ortak dil: tilki · Ana Türkçe tahmini: tilkü · En çok kişinin anladığı: tilki",
+   "anahtar": [
+    "dilgi",
+    "dülgü",
+    "hahıl",
+    "ruba",
+    "rubou",
+    "sahıl",
+    "tilgä",
+    "tilki",
+    "tilkü",
+    "tilĕ",
+    "tiuluğu",
+    "tulki",
+    "tulku",
+    "tulkı",
+    "tölgö",
+    "tölke",
+    "tölkö",
+    "tülgü",
+    "tüli",
+    "tülki",
+    "tülkä",
+    "tülkü"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "tırnak",
    "alt": "fingernail",
    "yol": "sozluk/temel/tirnak.md",
@@ -13839,6 +14866,33 @@
   },
   {
    "t": "kavram",
+   "ad": "yaz",
+   "alt": "summer",
+   "yol": "sozluk/temel/yaz-mevsim.md",
+   "ozet": "Ortak dil: yay · Ana Türkçe tahmini: yay · En çok kişinin anladığı: yaz",
+   "anahtar": [
+    "cay",
+    "cäy",
+    "hayın",
+    "jay",
+    "jaz",
+    "sayın",
+    "tomus",
+    "towsan",
+    "yay",
+    "yaz",
+    "yaᵃz",
+    "yi",
+    "yoz",
+    "yäy",
+    "çay",
+    "çayğı",
+    "çey",
+    "şu"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "yaz-",
    "alt": "write",
    "yol": "sozluk/temel/yaz.md",
@@ -14274,6 +15328,37 @@
   },
   {
    "t": "kavram",
+   "ad": "yün",
+   "alt": "wool",
+   "yol": "sozluk/temel/yun.md",
+   "ozet": "Ortak dil: yuñ · Ana Türkçe tahmini: yuñ · En çok kişinin anladığı: yun",
+   "anahtar": [
+    "cün",
+    "dük",
+    "jun",
+    "jün",
+    "nüg",
+    "nüñ",
+    "paşm",
+    "tuk",
+    "tük",
+    "tüü",
+    "yon",
+    "yum",
+    "yun",
+    "yung",
+    "yuñ",
+    "yön",
+    "yün",
+    "yünç",
+    "yüñ",
+    "yüñk",
+    "üün",
+    "şăm"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "yürek",
    "alt": "heart",
    "yol": "sozluk/temel/yurek.md",
@@ -14348,6 +15433,28 @@
     "ınır",
     "ıyıhın",
     "şăt"
+   ]
+  },
+  {
+   "t": "kavram",
+   "ad": "yuva",
+   "alt": "nest",
+   "yol": "sozluk/temel/yuva.md",
+   "ozet": "Ortak dil: uya · Ana Türkçe tahmini: uya · En çok kişinin anladığı: uya",
+   "anahtar": [
+    "filla",
+    "höwürtge",
+    "in",
+    "kufa",
+    "oya",
+    "oşyon",
+    "uva",
+    "uya",
+    "u̇ya",
+    "yuva",
+    "yva",
+    "yăva",
+    "ğuya"
    ]
   },
   {
@@ -14481,6 +15588,24 @@
    "anahtar": [
     "aday",
     "адай"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "adağ",
+   "alt": "ada",
+   "yol": "sozluk/kok/adağ.md",
+   "ozet": "11 tanık, en eski 14. yy",
+   "anahtar": [
+    "ada",
+    "atau",
+    "atav",
+    "ataö",
+    "atov",
+    "ада",
+    "атав",
+    "атау",
+    "атаў"
    ]
   },
   {
@@ -14813,6 +15938,20 @@
   },
   {
    "t": "kok",
+   "ad": "apa-ayı",
+   "alt": "ayı",
+   "yol": "sozluk/kok/apa-ayı.md",
+   "ozet": "3 tanık, en eski 11. yy",
+   "anahtar": [
+    "aba",
+    "apa",
+    "upa",
+    "аба",
+    "упа"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "apa",
    "alt": "Salarcada \"baba\"",
    "yol": "sozluk/kok/apa.md",
@@ -14833,6 +15972,23 @@
     "aramaq",
     "arka",
     "ара"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "aral",
+   "alt": "ada",
+   "yol": "sozluk/kok/aral.md",
+   "ozet": "8 tanık, en eski günümüz",
+   "anahtar": [
+    "aral",
+    "arȳ",
+    "arı",
+    "arıı",
+    "orol",
+    "арал",
+    "арыы",
+    "ئارال"
    ]
   },
   {
@@ -15054,6 +16210,17 @@
   },
   {
    "t": "kok",
+   "ad": "ayrımkan",
+   "alt": "ada",
+   "yol": "sozluk/kok/ayrımkan.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "ayrımkan",
+    "айрымкан"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "ayt",
    "alt": "\"söylemek\"",
    "yol": "sozluk/kok/ayt.md",
@@ -15063,6 +16230,67 @@
     "eyt",
     "äyt",
     "әйт-"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "ayılçı",
+   "alt": "konuk, misafir",
+   "yol": "sozluk/kok/ayılçı.md",
+   "ozet": "8 tanık, en eski günümüz",
+   "anahtar": [
+    "aalcı",
+    "aalçı",
+    "aalşä",
+    "aalšǝ",
+    "ayılçı",
+    "yalǧyt",
+    "ıalcıt",
+    "аалчы",
+    "аальҷы",
+    "аалӌы",
+    "айылчы",
+    "ыалдьыт"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "ayığ",
+   "alt": "ayı",
+   "yol": "sozluk/kok/ayığ.md",
+   "ozet": "34 tanık, en eski 8. yy",
+   "anahtar": [
+    "adıg",
+    "adığ",
+    "atıx",
+    "atɨx",
+    "ayik",
+    "ayiq",
+    "ayu",
+    "ayuu",
+    "ayuv",
+    "ayu̇w",
+    "ayyu",
+    "ayï",
+    "ayı",
+    "ayıu",
+    "azığ",
+    "aýy",
+    "eyik",
+    "ire",
+    "irey",
+    "адыг",
+    "адығ",
+    "азығ",
+    "айу",
+    "айув",
+    "айыу",
+    "айю",
+    "аю",
+    "аюв",
+    "аюу",
+    "ире",
+    "ئېيىق"
    ]
   },
   {
@@ -15232,7 +16460,7 @@
    "ad": "ağız",
    "alt": "\"ağız\"",
    "yol": "sozluk/kok/ağız.md",
-   "ozet": "33 tanık, en eski 8. yy",
+   "ozet": "35 tanık, en eski 8. yy",
    "anahtar": [
     "aas",
     "aaz",
@@ -15252,6 +16480,7 @@
     "oos",
     "ooz",
     "oğiz",
+    "uos",
     "şăvar",
     "аас",
     "авыз",
@@ -15259,6 +16488,7 @@
     "ауыз",
     "ауыҙ",
     "ооз",
+    "уос",
     "ҫӑвар",
     "آغِزْ"
    ]
@@ -15311,6 +16541,24 @@
    "anahtar": [
     "bagay",
     "багай"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "bahar",
+   "alt": "ilkbahar",
+   "yol": "sozluk/kok/bahar.md",
+   "ozet": "13 tanık, en eski günümüz",
+   "anahtar": [
+    "baar",
+    "bahar",
+    "bahor",
+    "baxar",
+    "bähär",
+    "ilkbahar",
+    "баар",
+    "бәҳәр",
+    "باھار"
    ]
   },
   {
@@ -15461,6 +16709,39 @@
   },
   {
    "t": "kok",
+   "ad": "barmak",
+   "alt": "parmak",
+   "yol": "sozluk/kok/barmak.md",
+   "ozet": "30 tanık, en eski 11. yy",
+   "anahtar": [
+    "barmaġ",
+    "barmak",
+    "barmaq",
+    "barmax",
+    "barma·q",
+    "barmağ",
+    "barmok",
+    "barmoq",
+    "birmax",
+    "burmak",
+    "burmaq",
+    "burmağ",
+    "burmaɣ",
+    "parmak",
+    "parmaq",
+    "pürne",
+    "бармак",
+    "бармакъ",
+    "бармах",
+    "бармақ",
+    "бармаҡ",
+    "пармаҡ",
+    "пӳрне",
+    "بارماق"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "barça",
    "alt": "hep, hepsi",
    "yol": "sozluk/kok/barça.md",
@@ -15582,7 +16863,7 @@
    "ad": "bağla",
    "alt": "\"bağlamak\"",
    "yol": "sozluk/kok/bağla.md",
-   "ozet": "34 tanık, en eski 8. yy",
+   "ozet": "36 tanık, en eski 8. yy",
    "anahtar": [
     "ba",
     "baala",
@@ -15590,6 +16871,7 @@
     "bavla",
     "bayla",
     "bağla",
+    "baɣla",
     "boğla",
     "bula",
     "bäylä",
@@ -16796,6 +18078,24 @@
   },
   {
    "t": "kok",
+   "ad": "cücä",
+   "alt": "civciv; tavuk",
+   "yol": "sozluk/kok/cücä.md",
+   "ozet": "5 tanık, en eski günümüz",
+   "anahtar": [
+    "cücä",
+    "cücǝ",
+    "jöjö",
+    "çücä",
+    "şöje",
+    "ǰüǰä",
+    "жөжө",
+    "шөже",
+    "چۈجە"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "daara",
    "alt": "Tuva ve Tofacada \"dikmek\"",
    "yol": "sozluk/kok/daara.md",
@@ -17084,6 +18384,18 @@
     "эгин",
     "اكن",
     "اگین"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "ehe",
+   "alt": "ayı; dede",
+   "yol": "sozluk/kok/ehe.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "ehe",
+    "ähä",
+    "эһэ"
    ]
   },
   {
@@ -18074,11 +19386,33 @@
   {
    "t": "kok",
    "ad": "erin",
-   "alt": "\"dudak\"",
+   "alt": "dudak; (Tofacada) çene",
    "yol": "sozluk/kok/erin.md",
-   "ozet": "1 tanık, en eski günümüz",
+   "ozet": "23 tanık, en eski 9. yy",
    "anahtar": [
-    "erin"
+    "erin",
+    "iren",
+    "irin",
+    "ärin",
+    "ärün",
+    "ä·rün",
+    "ерин",
+    "ерін",
+    "ирен",
+    "ирін",
+    "эрин",
+    "ӓрин"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "erkeç",
+   "alt": "erkek keçi; keçi",
+   "yol": "sozluk/kok/erkeç.md",
+   "ozet": "3 tanık, en eski 11. yy",
+   "anahtar": [
+    "erkeç",
+    "эркеч"
    ]
   },
   {
@@ -18108,6 +19442,20 @@
     "эмес",
     "ئەمەس",
     "ایماس"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "ernek",
+   "alt": "parmak",
+   "yol": "sozluk/kok/ernek.md",
+   "ozet": "5 tanık, en eski 8. yy",
+   "anahtar": [
+    "ergek",
+    "erhek",
+    "ernek",
+    "erñek",
+    "эргек"
    ]
   },
   {
@@ -18268,6 +19616,44 @@
   },
   {
    "t": "kok",
+   "ad": "eçki",
+   "alt": "keçi",
+   "yol": "sozluk/kok/eçki.md",
+   "ozet": "26 tanık, en eski 9. yy",
+   "anahtar": [
+    "echki",
+    "erkeç",
+    "eçki",
+    "eşgu",
+    "eşki",
+    "eɕgu",
+    "äçgü",
+    "äçki",
+    "äçkü",
+    "äčgü",
+    "äčki",
+    "öski",
+    "öçkä",
+    "öşki",
+    "öşkä",
+    "öşkü",
+    "öškǝ",
+    "ʂuku",
+    "ешки",
+    "ешкі",
+    "эркеч",
+    "эчки",
+    "эшки",
+    "ӧскі",
+    "ӧшкӱ",
+    "өшкү",
+    "өъшки",
+    "өъшкү",
+    "ئۆچكە"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "eñek",
    "alt": "\"çene\"",
    "yol": "sozluk/kok/eñek.md",
@@ -18369,6 +19755,27 @@
   },
   {
    "t": "kok",
+   "ad": "fare",
+   "alt": "fare",
+   "yol": "sozluk/kok/fare.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "fare"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "filla",
+   "alt": "yuva",
+   "yol": "sozluk/kok/filla.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "filla",
+    "фильля"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "für",
    "alt": "Salarcada \"üflemek\"",
    "yol": "sozluk/kok/für.md",
@@ -18388,6 +19795,16 @@
     "gaça",
     "giçä",
     "گىچە"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "geme",
+   "alt": "fare",
+   "yol": "sozluk/kok/geme.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "geme"
    ]
   },
   {
@@ -18415,6 +19832,17 @@
     "geple",
     "gäpir",
     "گەپىر"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "gigırğa",
+   "alt": "tavuk",
+   "yol": "sozluk/kok/gigırğa.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "gigırğa",
+    "kigïrɣa"
    ]
   },
   {
@@ -18524,6 +19952,17 @@
    "anahtar": [
     "awa",
     "hawa"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "hayrakan",
+   "alt": "ayı",
+   "yol": "sozluk/kok/hayrakan.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "hayrakan",
+    "һайрақан"
    ]
   },
   {
@@ -18674,6 +20113,16 @@
   },
   {
    "t": "kok",
+   "ad": "höwürtge",
+   "alt": "yuva",
+   "yol": "sozluk/kok/höwürtge.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "höwürtge"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "iedes",
    "alt": "Sahacada \"yanak\"",
    "yol": "sozluk/kok/iedes.md",
@@ -18745,6 +20194,16 @@
    "ozet": "1 tanık, en eski günümüz",
    "anahtar": [
     "imiges"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "in-yuva",
+   "alt": "in; yuva",
+   "yol": "sozluk/kok/in-yuva.md",
+   "ozet": "2 tanık, en eski 11. yy",
+   "anahtar": [
+    "in"
    ]
   },
   {
@@ -19326,6 +20785,17 @@
   },
   {
    "t": "kok",
+   "ad": "kalpuk",
+   "alt": "dudak",
+   "yol": "sozluk/kok/kalpuk.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "kalpuk",
+    "كالپۇك"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "kalın",
    "alt": "\"kalın\"",
    "yol": "sozluk/kok/kalın.md",
@@ -19465,6 +20935,25 @@
     "kapat",
     "kapla",
     "xap"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "kapa",
+   "alt": "kapamak, kapatmak",
+   "yol": "sozluk/kok/kapa.md",
+   "ozet": "8 tanık, en eski günümüz",
+   "anahtar": [
+    "kapa",
+    "kapat",
+    "kapla",
+    "ḳapat",
+    "qapa",
+    "qapamaq",
+    "qapat",
+    "xup",
+    "хуп",
+    "ҡапла"
    ]
   },
   {
@@ -19843,6 +21332,17 @@
     "xas",
     "хас-",
     "ҡаҙ-"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "kaç-güz",
+   "alt": "güz, sonbahar",
+   "yol": "sozluk/kok/kaç-güz.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "kaç",
+    "къач"
    ]
   },
   {
@@ -20287,6 +21787,32 @@
   },
   {
    "t": "kok",
+   "ad": "keçi",
+   "alt": "keçi",
+   "yol": "sozluk/kok/keçi.md",
+   "ozet": "13 tanık, en eski 11. yy",
+   "anahtar": [
+    "geç",
+    "geçi",
+    "geči",
+    "gė̄çi̭",
+    "gäçü",
+    "gäčü",
+    "gӓççi",
+    "kaçaka",
+    "keçi",
+    "käcä",
+    "kätsä",
+    "käzä",
+    "käçi",
+    "качака",
+    "кәзә",
+    "кәцә",
+    "кәҗә"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "keñ",
    "alt": "\"geniş\"",
    "yol": "sozluk/kok/keñ.md",
@@ -20663,6 +22189,39 @@
   },
   {
    "t": "kok",
+   "ad": "konuk",
+   "alt": "konuk, misafir",
+   "yol": "sozluk/kok/konuk.md",
+   "ozet": "22 tanık, en eski 11. yy",
+   "anahtar": [
+    "konak",
+    "konax",
+    "konağ",
+    "konok",
+    "konuk",
+    "kunak",
+    "könok",
+    "qonaq",
+    "qonaɣ",
+    "qoʻnoq",
+    "xonax",
+    "xonoho",
+    "xăna",
+    "конак",
+    "конах",
+    "конок",
+    "кунак",
+    "къонакъ",
+    "хонах",
+    "хоноһо",
+    "хӑна",
+    "қонақ",
+    "ҡунаҡ",
+    "ḳonaġ"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "konuş",
    "alt": "konuşmak",
    "yol": "sozluk/kok/konuş.md",
@@ -20705,6 +22264,46 @@
    "ozet": "1 tanık, en eski günümüz",
    "anahtar": [
     "kovzak"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "koyan",
+   "alt": "tavşan",
+   "yol": "sozluk/kok/koyan.md",
+   "ozet": "28 tanık, en eski 14. yy",
+   "anahtar": [
+    "Gozĭn",
+    "hodan",
+    "kodan",
+    "koyan",
+    "koyon",
+    "kozan",
+    "kozın",
+    "kuyan",
+    "kuyon",
+    "ku̇yan",
+    "qoyan",
+    "qozan",
+    "quyon",
+    "qu̇yan",
+    "xoyan",
+    "xozan",
+    "кодан",
+    "козан",
+    "койан",
+    "койон",
+    "коян",
+    "коён",
+    "куян",
+    "къоян",
+    "хозан",
+    "хойан",
+    "қойон",
+    "қоян",
+    "ҡуйан",
+    "ҡуян",
+    "һодан"
    ]
   },
   {
@@ -20763,6 +22362,17 @@
     "قُوىْ",
     "گوْیین",
     "𐰸𐰆𐰪"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "koza-keçi",
+   "alt": "keçi",
+   "yol": "sozluk/kok/koza-keçi.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "koza",
+    "коза"
    ]
   },
   {
@@ -20835,6 +22445,17 @@
     "хӳре",
     "ҡойроҡ",
     "قویروق"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "kufa",
+   "alt": "yuva",
+   "yol": "sozluk/kok/kufa.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "kufa",
+    "ku̱fa"
    ]
   },
   {
@@ -20921,6 +22542,18 @@
     "кырмыска",
     "құмырсқа",
     "ҡырмыҫҡа"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "kuobax",
+   "alt": "tavşan",
+   "yol": "sozluk/kok/kuobax.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "kuobak",
+    "kuobax",
+    "куобах"
    ]
   },
   {
@@ -21053,6 +22686,19 @@
   },
   {
    "t": "kok",
+   "ad": "kutuyax",
+   "alt": "fare",
+   "yol": "sozluk/kok/kutuyax.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "kutujak",
+    "kutuyak",
+    "kutuyax",
+    "кутуйах"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "kuu",
    "alt": "açık gri, soluk",
    "yol": "sozluk/kok/kuu.md",
@@ -21061,6 +22707,19 @@
     "kuu",
     "куу",
     "қуу"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "kuurussa",
+   "alt": "tavuk",
+   "yol": "sozluk/kok/kuurussa.md",
+   "ozet": "3 tanık, en eski günümüz",
+   "anahtar": [
+    "kurisa",
+    "kuurussa",
+    "kürse",
+    "куурусса"
    ]
   },
   {
@@ -21088,7 +22747,7 @@
    "ad": "kuş",
    "alt": "\"kuş\"",
    "yol": "sozluk/kok/kuş.md",
-   "ozet": "27 tanık, en eski 8. yy",
+   "ozet": "29 tanık, en eski 8. yy",
    "anahtar": [
     "guş",
     "koş",
@@ -21097,6 +22756,8 @@
     "kuşkaş",
     "xus",
     "кош",
+    "куш",
+    "қуш",
     "құс",
     "ҡош",
     "قوش"
@@ -21207,6 +22868,17 @@
   },
   {
    "t": "kok",
+   "ad": "köktem",
+   "alt": "ilkbahar",
+   "yol": "sozluk/kok/köktem.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "köktem",
+    "көктем"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "köktö",
    "alt": "Güney Altaycada \"dikmek\"",
    "yol": "sozluk/kok/köktö.md",
@@ -21233,6 +22905,59 @@
     "күөл",
     "кӳлӗ",
     "хөл"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "kölige",
+   "alt": "gölge",
+   "yol": "sozluk/kok/kölige.md",
+   "ozet": "34 tanık, en eski 8. yy",
+   "anahtar": [
+    "gölentgi",
+    "gölete",
+    "gölge",
+    "gölgä",
+    "hölege",
+    "keleke",
+    "kelgä",
+    "kolaga",
+    "koʻlanka",
+    "kölanka",
+    "kölege",
+    "kölek",
+    "kölekke",
+    "köletke",
+    "köletki",
+    "köleñke",
+    "kölge",
+    "kölgä",
+    "kölgə",
+    "kölige",
+    "köligä",
+    "kölökö",
+    "kölötkö",
+    "kọ̈lgä",
+    "külägä",
+    "külük",
+    "kēli",
+    "kʰeleke",
+    "xölege",
+    "гёлентги",
+    "гӧлетʹе",
+    "кöлöткö",
+    "ке:ли",
+    "коьлетки",
+    "кёлекке",
+    "кёлягя",
+    "күлүк",
+    "күләгә",
+    "кӧлек",
+    "кӧлетке",
+    "көлеңке",
+    "көлөкө",
+    "хөлеге",
+    "һөлеге"
    ]
   },
   {
@@ -21625,6 +23350,26 @@
   },
   {
    "t": "kok",
+   "ad": "küsgü",
+   "alt": "fare, sıçan",
+   "yol": "sozluk/kok/küsgü.md",
+   "ozet": "7 tanık, en eski 8. yy",
+   "anahtar": [
+    "güske",
+    "güskĭ",
+    "güskı",
+    "küske",
+    "küskä",
+    "küskü",
+    "küskӓ",
+    "күске",
+    "күскә",
+    "кӱске",
+    "кӱскӓ"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "küt",
    "alt": "beklemek",
    "yol": "sozluk/kok/küt.md",
@@ -21662,6 +23407,46 @@
     "köy",
     "küy",
     "küyün"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "küz",
+   "alt": "güz, sonbahar",
+   "yol": "sozluk/kok/küz.md",
+   "ozet": "38 tanık, en eski 8. yy",
+   "anahtar": [
+    "güs",
+    "güyz",
+    "güz",
+    "güýz",
+    "kuz",
+    "ku̇z",
+    "kös",
+    "köz",
+    "kühün",
+    "küs",
+    "küskü",
+    "küz",
+    "kĕr",
+    "quz",
+    "гюз",
+    "гүз",
+    "гӱз",
+    "кÿс",
+    "куьз",
+    "кюзь",
+    "күз",
+    "күс",
+    "күһүн",
+    "кӗр",
+    "кӧ̆с",
+    "көз",
+    "көс",
+    "көҙ",
+    "кӱс",
+    "кӱскӱ",
+    "كۈز"
    ]
   },
   {
@@ -21969,6 +23754,49 @@
   },
   {
    "t": "kok",
+   "ad": "kış",
+   "alt": "kış mevsimi",
+   "yol": "sozluk/kok/kış.md",
+   "ozet": "42 tanık, en eski 8. yy",
+   "anahtar": [
+    "Gĭš",
+    "gyş",
+    "gïʰš",
+    "gış",
+    "kiş",
+    "kıhın",
+    "kıs",
+    "kış",
+    "kışkı",
+    "ḳış",
+    "qish",
+    "qïs",
+    "qïš",
+    "qış",
+    "qıš",
+    "xĕl",
+    "xısxı",
+    "xış",
+    "ğış",
+    "ɢɨɕ",
+    "къыш",
+    "кыс",
+    "кыш",
+    "кыһын",
+    "хысхы",
+    "хыш",
+    "хӗл",
+    "қыс",
+    "қыш",
+    "қышқы",
+    "қыъш",
+    "ҡыш",
+    "ӄыъш",
+    "قىش"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "laktır",
    "alt": "\"fırlatmak\"",
    "yol": "sozluk/kok/laktır.md",
@@ -22013,6 +23841,22 @@
     "luoska",
     "luosku",
     "луоска"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "läb",
+   "alt": "dudak",
+   "yol": "sozluk/kok/läb.md",
+   "ozet": "5 tanık, en eski 11. yy",
+   "anahtar": [
+    "lab",
+    "leb",
+    "läb",
+    "läv",
+    "lävş",
+    "lävš",
+    "لەۋ"
    ]
   },
   {
@@ -22082,6 +23926,28 @@
   },
   {
    "t": "kok",
+   "ad": "mehman",
+   "alt": "konuk, misafir",
+   "yol": "sozluk/kok/mehman.md",
+   "ozet": "10 tanık, en eski günümüz",
+   "anahtar": [
+    "mehman",
+    "mehma̮n",
+    "mehmon",
+    "mexman",
+    "meyman",
+    "mihman",
+    "mihmå̄n",
+    "miyman",
+    "myhman",
+    "mıhman",
+    "мейман",
+    "мийман",
+    "مېھمان"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "mendär",
    "alt": "yastık, minder",
    "yol": "sozluk/kok/mendär.md",
@@ -22133,6 +23999,20 @@
    "anahtar": [
     "minnyiges",
     "минньигэс"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "misafir",
+   "alt": "konuk, misafir",
+   "yol": "sozluk/kok/misafir.md",
+   "ozet": "5 tanık, en eski günümüz",
+   "anahtar": [
+    "misafir",
+    "musaafir",
+    "musafir",
+    "müsafir",
+    "мисафир"
    ]
   },
   {
@@ -22203,6 +24083,17 @@
   },
   {
    "t": "kok",
+   "ad": "moğalak",
+   "alt": "ayı",
+   "yol": "sozluk/kok/moğalak.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "moğalak",
+    "моғалақ"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "mu-da",
    "alt": "de",
    "yol": "sozluk/kok/mu-da.md",
@@ -22220,6 +24111,17 @@
    "ozet": "1 tanık, en eski günümüz",
    "anahtar": [
     "mula"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "mulkaç",
+   "alt": "tavşan",
+   "yol": "sozluk/kok/mulkaç.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "mulkaç",
+    "мулкач"
    ]
   },
   {
@@ -22304,6 +24206,18 @@
     "мӑйраҫа",
     "мөгез",
     "мөгөҙ"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "mākiyān",
+   "alt": "tavuk",
+   "yol": "sozluk/kok/mākiyān.md",
+   "ozet": "2 tanık, en eski 15. yy",
+   "anahtar": [
+    "makiyan",
+    "mekien",
+    "мекиен"
    ]
   },
   {
@@ -22960,6 +24874,34 @@
   },
   {
    "t": "kok",
+   "ad": "otruğ",
+   "alt": "ada",
+   "yol": "sozluk/kok/otruğ.md",
+   "ozet": "14 tanık, en eski 8. yy",
+   "anahtar": [
+    "oltırık",
+    "oltırıx",
+    "ortolık",
+    "ortuluk",
+    "otraç",
+    "otrug",
+    "otruğ",
+    "utrau",
+    "utrav",
+    "олтырых",
+    "ольтырық",
+    "ортолык",
+    "ортолық",
+    "ортулук",
+    "ортулуқ",
+    "отрач",
+    "оъртулуӄ",
+    "утрав",
+    "утрау"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "otuz",
    "alt": "\"otuz (sayı)\"",
    "yol": "sozluk/kok/otuz.md",
@@ -23131,6 +25073,17 @@
   },
   {
    "t": "kok",
+   "ad": "oşyon",
+   "alt": "yuva",
+   "yol": "sozluk/kok/oşyon.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "oshyon",
+    "oşyon"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "pas-yaz",
    "alt": "yazmak",
    "yol": "sozluk/kok/pas-yaz.md",
@@ -23160,6 +25113,30 @@
    "anahtar": [
     "payan",
     "паян"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "payız",
+   "alt": "güz, sonbahar",
+   "yol": "sozluk/kok/payız.md",
+   "ozet": "3 tanık, en eski günümüz",
+   "anahtar": [
+    "paiiz",
+    "payïz",
+    "payız",
+    "på̄i̯ị̄z"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "paşm",
+   "alt": "yün",
+   "yol": "sozluk/kok/paşm.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "paşm",
+    "pašm"
    ]
   },
   {
@@ -23219,6 +25196,17 @@
     "пияз",
     "пыйас",
     "پىياز"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "podoğo",
+   "alt": "deve",
+   "yol": "sozluk/kok/podoğo.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "podoğo",
+    "подоғо"
    ]
   },
   {
@@ -23361,6 +25349,19 @@
   },
   {
    "t": "kok",
+   "ad": "rūbā",
+   "alt": "tilki",
+   "yol": "sozluk/kok/rūbā.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "ruba",
+    "rubou",
+    "rūbā",
+    "rụbou̯"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "sabah",
    "alt": "sabah",
    "yol": "sozluk/kok/sabah.md",
@@ -23369,6 +25370,30 @@
     "saba",
     "sabah",
     "saboh"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "sabar",
+   "alt": "parmak",
+   "yol": "sozluk/kok/sabar.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "sabar",
+    "сабар"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "sahıl",
+   "alt": "tilki",
+   "yol": "sozluk/kok/sahıl.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "hahyl",
+    "hahıl",
+    "sahıl",
+    "саһыл"
    ]
   },
   {
@@ -23415,6 +25440,18 @@
     "салыр",
     "салыргъа",
     "һалыу"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "salaa",
+   "alt": "parmak; dal",
+   "yol": "sozluk/kok/salaa.md",
+   "ozet": "4 tanık, en eski günümüz",
+   "anahtar": [
+    "sala",
+    "salaa",
+    "салаа"
    ]
   },
   {
@@ -23529,6 +25566,17 @@
   },
   {
    "t": "kok",
+   "ad": "sausak",
+   "alt": "parmak",
+   "yol": "sozluk/kok/sausak.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "sausak",
+    "саусақ"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "saxsırga",
    "alt": "Sahacada \"sinek\"",
    "yol": "sozluk/kok/saxsırga.md",
@@ -23552,6 +25600,23 @@
     "say",
     "āk",
     "аах"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "saya",
+   "alt": "gölge",
+   "yol": "sozluk/kok/saya.md",
+   "ozet": "6 tanık, en eski günümüz",
+   "anahtar": [
+    "saya",
+    "saye",
+    "sayä",
+    "sa̮ya",
+    "soya",
+    "så̄ya",
+    "сая",
+    "سايە"
    ]
   },
   {
@@ -24027,6 +26092,16 @@
   },
   {
    "t": "kok",
+   "ad": "sonbahar",
+   "alt": "güz, sonbahar",
+   "yol": "sozluk/kok/sonbahar.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "sonbahar"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "sopa",
    "alt": "\"sopa\"",
    "yol": "sozluk/kok/sopa.md",
@@ -24167,6 +26242,17 @@
    "ozet": "1 tanık, en eski günümüz",
    "anahtar": [
     "sugulcıñ"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "sulxăn",
+   "alt": "gölge; serinlik",
+   "yol": "sozluk/kok/sulxăn.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "sulxăn",
+    "сулхӑн"
    ]
   },
   {
@@ -24562,6 +26648,54 @@
   },
   {
    "t": "kok",
+   "ad": "sıçgan",
+   "alt": "fare, sıçan",
+   "yol": "sozluk/kok/sıçgan.md",
+   "ozet": "30 tanık, en eski 8. yy",
+   "anahtar": [
+    "sichqon",
+    "siçan",
+    "siçkon",
+    "siçğan",
+    "sičɣan",
+    "syçan",
+    "sçan",
+    "sïčan",
+    "sıskan",
+    "sıçan",
+    "sıçgan",
+    "sıçkan",
+    "sıçğan",
+    "sⁱčan",
+    "tsıtskan",
+    "tıçkan",
+    "tışkan",
+    "çaşkan",
+    "çıçkan",
+    "çıçxan",
+    "şăşi",
+    "şıçan",
+    "şışkan",
+    "ʂïɣan",
+    "ʂığan",
+    "сысҡан",
+    "сычан",
+    "тычкан",
+    "тышқан",
+    "цыцқан",
+    "цыцҡан",
+    "чычкан",
+    "чычкъан",
+    "чычхан",
+    "шычан",
+    "шышкан",
+    "шышқан",
+    "шӑши",
+    "چاشقان"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "sığır",
    "alt": "inek, sığır",
    "yol": "sozluk/kok/sığır.md",
@@ -24621,6 +26755,65 @@
   },
   {
    "t": "kok",
+   "ad": "takıgu",
+   "alt": "tavuk; kümes kuşu",
+   "yol": "sozluk/kok/takıgu.md",
+   "ozet": "36 tanık, en eski 8. yy",
+   "anahtar": [
+    "dagaa",
+    "tahay",
+    "takaa",
+    "takağı",
+    "takkınak",
+    "takuk",
+    "takıgu",
+    "tauk",
+    "tauuk",
+    "tauık",
+    "tavuk",
+    "tavuq",
+    "tavux",
+    "tavuğ",
+    "tavık",
+    "taxay",
+    "tañax",
+    "taʰqaɣï",
+    "tok",
+    "took",
+    "tovuk",
+    "tovuq",
+    "towuk",
+    "towuğ",
+    "towuɣ",
+    "tox",
+    "toxu",
+    "toyuk",
+    "toyuq",
+    "tāvuġ",
+    "tōq",
+    "tȯwu̇k",
+    "tȯwu̇q",
+    "tʰox",
+    "çăx",
+    "дагаа",
+    "тавукъ",
+    "тавух",
+    "тавык",
+    "тавық",
+    "такаа",
+    "тауукъ",
+    "тауық",
+    "тауыҡ",
+    "тақаа",
+    "таңах",
+    "таӄӄыняӄ",
+    "тоок",
+    "чӑх",
+    "توخۇ"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "tala",
    "alt": "\"dalamak, ısırmak\"",
    "yol": "sozluk/kok/tala.md",
@@ -24637,6 +26830,16 @@
    "ozet": "1 tanık, en eski günümüz",
    "anahtar": [
     "talak"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "talda",
+   "alt": "gölge",
+   "yol": "sozluk/kok/talda.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "talda"
    ]
   },
   {
@@ -24731,6 +26934,19 @@
   },
   {
    "t": "kok",
+   "ad": "tarmak",
+   "alt": "parmak; dal, pençe",
+   "yol": "sozluk/kok/tarmak.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "tarbax",
+    "tarmak",
+    "tarmaq",
+    "тарбах"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "tart",
    "alt": "\"çekmek\"",
    "yol": "sozluk/kok/tart.md",
@@ -24800,6 +27016,45 @@
     "таттуу",
     "тәттi",
     "تاتلىق"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "tavışgan",
+   "alt": "tavşan",
+   "yol": "sozluk/kok/tavışgan.md",
+   "ozet": "22 tanık, en eski 8. yy",
+   "anahtar": [
+    "dovşan",
+    "dowşan",
+    "dowšan",
+    "tabısxaan",
+    "tabısxan",
+    "tauşan",
+    "tavışgan",
+    "tavışğan",
+    "tavşam",
+    "tavşan",
+    "tavšan",
+    "touşan",
+    "tou̯šan",
+    "tovushqon",
+    "tovuşkon",
+    "tovuşğan",
+    "towşan",
+    "toşen",
+    "toşkan",
+    "toɕen",
+    "to̧vušɣa·n",
+    "tuskan",
+    "tusqan",
+    "uskaan",
+    "uskān",
+    "табысхаан",
+    "табысхан",
+    "тавшан",
+    "таушан",
+    "توشقان"
    ]
   },
   {
@@ -24992,6 +27247,17 @@
   },
   {
    "t": "kok",
+   "ad": "teke",
+   "alt": "erkek keçi, teke; keçi",
+   "yol": "sozluk/kok/teke.md",
+   "ozet": "2 tanık, en eski 11. yy",
+   "anahtar": [
+    "teke",
+    "теке"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "temen",
    "alt": "iri iğne, çuvaldız; iğne",
    "yol": "sozluk/kok/temen.md",
@@ -25113,6 +27379,67 @@
     "тирән",
     "тәрән",
     "دریڭ"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "teve",
+   "alt": "deve",
+   "yol": "sozluk/kok/teve.md",
+   "ozet": "41 tanık, en eski 8. yy",
+   "anahtar": [
+    "deve",
+    "devä",
+    "dėve",
+    "dävä",
+    "dömö",
+    "döwä",
+    "döya",
+    "döye",
+    "döyä",
+    "døje",
+    "düye",
+    "düýe",
+    "dǝvǝ",
+    "tebe",
+    "tebien",
+    "tebä",
+    "teva",
+    "teve",
+    "tevey",
+    "teβe",
+    "tibe",
+    "tive",
+    "tuya",
+    "tu̇yä",
+    "tävä",
+    "tögä",
+    "töve",
+    "töyä",
+    "töö",
+    "tüe",
+    "tüye",
+    "tüö",
+    "tĕve",
+    "tʰeβe",
+    "дэве",
+    "дөйә",
+    "дөя",
+    "тöö",
+    "теве",
+    "тевя",
+    "тибе",
+    "тэбе",
+    "тэбиэн",
+    "тэбә",
+    "тюе",
+    "түйе",
+    "тӗве",
+    "тӧӧ",
+    "төйә",
+    "төө",
+    "тӱӧ",
+    "تۆگە"
    ]
   },
   {
@@ -25270,6 +27597,54 @@
     "тилӓ",
     "тіле",
     "تىلە"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "tilkü",
+   "alt": "tilki",
+   "yol": "sozluk/kok/tilkü.md",
+   "ozet": "40 tanık, en eski 8. yy",
+   "anahtar": [
+    "dilgi",
+    "dülgü",
+    "tilgä",
+    "tilgə",
+    "tilki",
+    "tilkü",
+    "tilĕ",
+    "tiuluğu",
+    "tiuluɣu",
+    "tulki",
+    "tulku",
+    "tulkı",
+    "tölgö",
+    "tölke",
+    "tölkö",
+    "tülgü",
+    "tüli",
+    "tülki",
+    "tülkä",
+    "tülkü",
+    "tülkṷ̈",
+    "tʰulkï",
+    "дилги",
+    "ділги",
+    "тÿлкÿ",
+    "тильки",
+    "тилӗ",
+    "туьлки",
+    "тюлкю",
+    "тюлькю",
+    "түлки",
+    "түлкі",
+    "түлкү",
+    "төлгө",
+    "төлке",
+    "төлкө",
+    "тӱлгӱ",
+    "тӱли",
+    "تۈلكە"
    ]
   },
   {
@@ -25568,6 +27943,16 @@
   },
   {
    "t": "kok",
+   "ad": "tomus",
+   "alt": "yaz mevsimi",
+   "yol": "sozluk/kok/tomus.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "tomus"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "toprak",
    "alt": "\"toprak; toz\"",
    "yol": "sozluk/kok/toprak.md",
@@ -25576,6 +27961,16 @@
     "tobrax",
     "toprak",
     "turpaak"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "towsan",
+   "alt": "yaz mevsimi",
+   "yol": "sozluk/kok/towsan.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "towsan"
    ]
   },
   {
@@ -25760,6 +28155,31 @@
   },
   {
    "t": "kok",
+   "ad": "tutak",
+   "alt": "dudak",
+   "yol": "sozluk/kok/tutak.md",
+   "ozet": "14 tanık, en eski 14. yy",
+   "anahtar": [
+    "dodak",
+    "dodaq",
+    "dodax",
+    "dudak",
+    "dudaq",
+    "dudax",
+    "duda·q",
+    "dudağ",
+    "dudaġ",
+    "duda̮x",
+    "dudok",
+    "dudoq",
+    "tudak",
+    "tuta",
+    "дудах",
+    "тута"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "tuy",
    "alt": "duymak, hissetmek, fark etmek",
    "yol": "sozluk/kok/tuy.md",
@@ -25910,17 +28330,25 @@
    "ad": "tük",
    "alt": "\"kıl, tüy\"",
    "yol": "sozluk/kok/tük.md",
-   "ozet": "13 tanık, en eski 8. yy",
+   "ozet": "26 tanık, en eski 8. yy",
    "anahtar": [
+    "dük",
     "kanatlı tük",
     "tik",
+    "tuk",
     "tü",
     "tük",
     "tüy",
     "tüü",
+    "tǖ",
     "tĕk",
+    "дүк",
+    "тÿк",
+    "тюк",
+    "түк",
     "түү",
-    "тӗк"
+    "тӗк",
+    "тӱк"
    ]
   },
   {
@@ -26503,6 +28931,33 @@
   },
   {
    "t": "kok",
+   "ad": "uya",
+   "alt": "yuva",
+   "yol": "sozluk/kok/uya.md",
+   "ozet": "35 tanık, en eski 9. yy",
+   "anahtar": [
+    "oya",
+    "uja",
+    "uva",
+    "uya",
+    "u̇ya",
+    "yuva",
+    "yṷva",
+    "yva",
+    "yăva",
+    "ğuya",
+    "гъуйа",
+    "йӑва",
+    "ойа",
+    "оя",
+    "уйа",
+    "уя",
+    "ұя",
+    "ئۇۋا"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "uz-geç",
    "alt": "geçmek, önüne geçmek",
    "yol": "sozluk/kok/uz-geç.md",
@@ -26685,6 +29140,17 @@
   },
   {
    "t": "kok",
+   "ad": "xaar-tuva",
+   "alt": "kapamak",
+   "yol": "sozluk/kok/xaar-tuva.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "xaar",
+    "хаар"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "xaay",
    "alt": "Sayan dillerinde \"burun\"",
    "yol": "sozluk/kok/xaay.md",
@@ -26720,6 +29186,17 @@
   },
   {
    "t": "kok",
+   "ad": "xaraltı",
+   "alt": "karaltı; gölge",
+   "yol": "sozluk/kok/xaraltı.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "xaraltı",
+    "харалты"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "xarbaa",
    "alt": "süpürmek",
    "yol": "sozluk/kok/xarbaa.md",
@@ -26727,6 +29204,17 @@
    "anahtar": [
     "xarbaa",
     "харбаа"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "xataa",
+   "alt": "kilitlemek, kapamak",
+   "yol": "sozluk/kok/xataa.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "xataa",
+    "хатаа"
    ]
   },
   {
@@ -26750,6 +29238,18 @@
    "anahtar": [
     "xayağas",
     "хайаҕас"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "xazan",
+   "alt": "güz; yaprak dökümü",
+   "yol": "sozluk/kok/xazan.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "xazon",
+    "xizan",
+    "xị̄zān"
    ]
   },
   {
@@ -26788,6 +29288,18 @@
   },
   {
    "t": "kok",
+   "ad": "xirs",
+   "alt": "ayı",
+   "yol": "sozluk/kok/xirs.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "xirs",
+    "xïˊrïs",
+    "xıˊrıs"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "xohla",
    "alt": "istemek",
    "yol": "sozluk/kok/xohla.md",
@@ -26818,6 +29330,17 @@
    "anahtar": [
     "xulpuşşi",
     "хулпуҫҫи"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "xärguş",
+   "alt": "tavşan",
+   "yol": "sozluk/kok/xärguş.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "xärguş",
+    "xärguš"
    ]
   },
   {
@@ -27057,13 +29580,16 @@
    "ad": "yap",
    "alt": "yapmak; (asıl) kapamak, örtmek",
    "yol": "sozluk/kok/yap.md",
-   "ozet": "28 tanık, en eski 8. yy",
+   "ozet": "53 tanık, en eski 8. yy",
    "anahtar": [
     "cap",
     "dap",
     "hap",
+    "jab",
     "jap",
+    "jап",
     "sap",
+    "yab",
     "yap",
     "yapın",
     "yop",
@@ -27071,9 +29597,20 @@
     "çıp",
     "ýap",
     "şıp",
+    "джап",
+    "жаб",
+    "жап",
     "жап-",
+    "йап",
+    "сап",
     "сап-",
+    "чап",
     "шып-",
+    "яб",
+    "ябу",
+    "яп",
+    "јап",
+    "ياپماق",
     "ياپنماق"
    ]
   },
@@ -27238,12 +29775,100 @@
   },
   {
    "t": "kok",
+   "ad": "yay",
+   "alt": "yaz mevsimi; ilkbahar",
+   "yol": "sozluk/kok/yay.md",
+   "ozet": "28 tanık, en eski 8. yy",
+   "anahtar": [
+    "cay",
+    "cäy",
+    "hayın",
+    "jay",
+    "jaй",
+    "ji",
+    "sayın",
+    "yay",
+    "yi",
+    "yäy",
+    "çay",
+    "çayğı",
+    "çey",
+    "čayɣï",
+    "şu",
+    "ǰay",
+    "джай",
+    "жай",
+    "йӓй",
+    "йәй",
+    "сайын",
+    "чай",
+    "чайғы",
+    "чей",
+    "яй",
+    "јай",
+    "җәй",
+    "ҫу",
+    "һайын"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "yayka",
    "alt": "\"çalkalamak, yıkamak\"",
    "yol": "sozluk/kok/yayka.md",
    "ozet": "1 tanık, en eski günümüz",
    "anahtar": [
     "yayka"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "yaz-mevsim",
+   "alt": "yaz mevsimi; ilkbahar",
+   "yol": "sozluk/kok/yaz-mevsim.md",
+   "ozet": "47 tanık, en eski 8. yy",
+   "anahtar": [
+    "cas",
+    "caz",
+    "haas",
+    "ilkyaz",
+    "jas",
+    "jaz",
+    "kara-yaᵃz",
+    "qara-yāᵃz",
+    "saas",
+    "yas",
+    "yaz",
+    "yazbaş",
+    "yazbaşı",
+    "yazlık",
+    "yaᵃz",
+    "yoz",
+    "yāᵃz",
+    "ças",
+    "çaskı",
+    "çasxı",
+    "ýaz",
+    "časqï",
+    "şur",
+    "ǰas",
+    "джаз",
+    "жаз",
+    "йаз",
+    "йазбашы",
+    "йас",
+    "саас",
+    "час",
+    "часхы",
+    "часқы",
+    "яз",
+    "язбаш",
+    "язлык",
+    "яҙ",
+    "јас",
+    "ҫур",
+    "һаас",
+    "ياز"
    ]
   },
   {
@@ -28167,6 +30792,18 @@
   },
   {
    "t": "kok",
+   "ad": "yum",
+   "alt": "yummak, (göz, ağız) kapamak",
+   "yol": "sozluk/kok/yum.md",
+   "ozet": "2 tanık, en eski 9. yy",
+   "anahtar": [
+    "yom",
+    "yum",
+    "йомоу"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "yumurtga",
    "alt": "\"yumurta\"",
    "yol": "sozluk/kok/yumurtga.md",
@@ -28310,6 +30947,48 @@
    "anahtar": [
     "yux",
     "юх-"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "yuñ",
+   "alt": "yün",
+   "yol": "sozluk/kok/yuñ.md",
+   "ozet": "32 tanık, en eski 8. yy",
+   "anahtar": [
+    "cün",
+    "jun",
+    "jün",
+    "nüg",
+    "nüñ",
+    "yon",
+    "yum",
+    "yun",
+    "yung",
+    "yu·ŋ",
+    "yuñ",
+    "yön",
+    "yün",
+    "yünç",
+    "yüñ",
+    "yüñk",
+    "yüŋ",
+    "yụ̈ŋk",
+    "üün",
+    "ýüň",
+    "şăm",
+    "джюн",
+    "жүн",
+    "йон",
+    "йӧ̆н",
+    "йөн",
+    "йӱн",
+    "нӱг",
+    "нӱң",
+    "юн",
+    "јум",
+    "ҫӑм",
+    "يۇڭ"
    ]
   },
   {
@@ -29357,6 +32036,17 @@
   },
   {
    "t": "kok",
+   "ad": "çörçä",
+   "alt": "fare",
+   "yol": "sozluk/kok/çörçä.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "çörçä",
+    "чӧрчӓ"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "çü",
    "alt": "Tuvaca ve Tofacada \"ne\"",
    "yol": "sozluk/kok/çü.md",
@@ -29720,9 +32410,10 @@
    "ad": "ört",
    "alt": "\"örtmek\"",
    "yol": "sozluk/kok/ört.md",
-   "ozet": "3 tanık, en eski günümüz",
+   "ozet": "4 tanık, en eski günümüz",
    "anahtar": [
-    "ört"
+    "ört",
+    "ӧрт"
    ]
   },
   {
@@ -29941,6 +32632,16 @@
     "üle",
     "ülä",
     "үлэ"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "ümä",
+   "alt": "konuk",
+   "yol": "sozluk/kok/ümä.md",
+   "ozet": "1 tanık, en eski 11. yy",
+   "anahtar": [
+    "ümä"
    ]
   },
   {
@@ -30597,6 +33298,17 @@
    "anahtar": [
     "şurăm",
     "ҫурӑм"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "şutur",
+   "alt": "deve",
+   "yol": "sozluk/kok/şutur.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "şutur",
+    "šutur"
    ]
   },
   {

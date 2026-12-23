@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xaraltı
+anlam: karaltı; gölge
+koken: türkçe
+kavramlar:
+- golge
+etimoloji: kara sözünden türemiş karaltı 'karanlık görünen şey' (Türkçe karaltı ile aynı yapı); eşleme
+  bizimdir. Urumcada 'gölge' için de verilir.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uum, bicim: xaraltı, yazi: харалты, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": харалты', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

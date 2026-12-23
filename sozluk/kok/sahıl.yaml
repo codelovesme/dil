@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sahıl
+anlam: tilki
+koken: türkçe
+ana_turkce: '*yāĺïl'
+kavramlar:
+- tilki
+etimoloji: Yaygın görüş Ana Türkçe *yāĺïl 'yeşil' sözünden, 'sarı, kızıl' anlamı üzerinden geldiğidir
+  (Wiktionary, саһыл maddesi). Aynı madde bu anlam değişmesini tartışmaya açık bulur.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: dlg, bicim: hahıl, yazi: hahyl, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "fox": hahyl', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: sahıl, yazi: саһыл, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''fox'': саһыл; Elegant Lexicon, "fox": саһыл; apertium-sah.sah.lexc: anlamı "лиса, лисица"; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

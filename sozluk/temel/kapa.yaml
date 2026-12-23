@@ -1,0 +1,98 @@
+kavram: kapa-
+ingilizce: close, shut
+anlam: Açık bir şeyi (kapıyı) örtmek.
+dogrulandi: false
+kokler:
+- kok: yap
+  koken: türkçe
+  ana_turkce: '*yap-'
+  kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan; gronbech-kuman; yeni-tarama-sozlugu;
+    clauson; dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yap.yaml).
+  tarihi:
+    xqa: yap
+    otk: yap
+    qwm: yap
+  bicimler:
+    alt: jap
+    atv: yap
+    bak: yap
+    cjs: çap
+    clw: çap
+    crh:
+      bicim: yap
+      tercih: 0.5
+    dlg: hap
+    fuyu: yap
+    kaa: jab
+    kaz: jab
+    kdr: yap
+    kir: jap
+    kjh: çap
+    krc: cap
+    kum: yap
+    sah: sap
+    sty: yap
+    sty-baraba: yap
+    tat: yab
+    tuk: yap
+    uig: yap
+    uum: yap
+    uzb: yop
+    nog: yab
+- kok: kapa
+  koken: türkçe
+  ana_turkce: '*kap-'
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kapa.yaml).
+  bicimler:
+    aze: kapa
+    crh: kapat
+    gag: kapa
+    jct: kapa
+    kerkuk: kapat
+    tur: kapat
+    chv: xup
+    sty:
+      bicim: kapla
+      tercih: 0.5
+- kok: bağla
+  koken: türkçe
+  ana_turkce: '*bā-'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bağla.yaml).
+  bicimler:
+    aze: bağla
+    qxq: bağla
+- kok: yum
+  koken: türkçe
+  ana_turkce: '*yum-'
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yum.yaml).
+  bicimler:
+    bak:
+      bicim: yom
+      tercih: 0.25
+- kok: ört
+  koken: türkçe
+  ana_turkce: '*ört-'
+  kaynak: savelyev-turkic; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ört.yaml).
+  bicimler:
+    uum: ört
+- kok: xataa
+  koken: alıntı:mn
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xataa.yaml).
+  bicimler:
+    sah:
+      bicim: xataa
+      tercih: 0.5
+- kok: xaar-tuva
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xaar-tuva.yaml).
+  bicimler:
+    tyv: xaar
+yok: []
+tarihi_yok: []

@@ -1,0 +1,85 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+There have been attempts (such as Räsänen's) to connect this word with {{noncog|urj-pro|*tewä|t=deer}} noting that the Siberian descendants have the meaning "deer", however this is not generally accepted and may simply be a coincidence. For the semantics, compare {{m+|trk-pro|*bugra||male deer; camel stallion}}, which is of Mongolic origin.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[camel]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Descendants====
+* Oghur:
+** {{desc|xbo-vol|*täwä}}<ref>{{R:cv:Fedotov|vol=II|pages=211}}</ref>
+*** {{desc|cv|тӗве}}
+*** {{desc|mhr|тӱе|bor=1}}
+*** {{desc|myv|дуе|bor=1}}
+*** {{desc|udm|дуэ|bor=1}}
+** {{desc|hu|teve|bor=1}}<ref>{{R:trk:WOT|pages=903-906|vol=II}}</ref>
+*** {{desc|sk|ťava|bor=1}}
+* {{desc|trk-cmn-pro|*tebe}}
+{{top3}}
+* Arghu:
+** {{desc|klj|təvə}}
+* Oghuz:
+** {{desc|trk-oat|دوه|tr=dävä|دیوه|tr2=devä}}
+*** {{desc|az|dəvə}}
+*** {{desctree|ota|دوه}}
+** {{desc|slr|döve|döye}}
+** {{desc|tk|düýe}}
+* Karluk:
+** {{desc|xqa||tr=teve(y)}}
+*** {{desc|chg|تیوه|tr=tewä|تویه|tr2=töyä, tüyä|تویا|tr3=töyä, tüyä|توگا|tr4=tögä}}
+**** {{desc|uz|tuya}}
+**** {{desc|ug|تۆگە}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|дөйә}}
+*** {{desc|tt|дөя}}
+** West Kipchak:
+*** {{desc|crh|deve}}
+*** {{desc|kum|тюе}}
+*** {{desc|kdr|tüye}}
+*** {{desc|krc|тюе}}
+** East Kipchak:
+*** {{desc|ky|төө}}
+*** {{desc|alt|тӧӧ}}
+** South Kipchak:
+*** {{desc|kaa|túye}}
+*** {{desc|kk|түйе}}
+*** {{desc|nog|туье}}
+* Siberian:
+** {{desc|otk-kir|𐱆𐰌𐰄|ts=tebi}}
+** {{desc|oui|𐾀𐽰𐽱𐽰|ts=teve}}
+*** {{desc|ybe|te|ti}}
+** North Siberian:
+*** {{desc|dlg|таба|t=deer}}
+*** {{desc|sah|таба|t=deer}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim|тебе}}
+**** {{desc|tyv|теве}}
+*** Yenisei:
+**** {{desc|cjs|тӧӧ}}
+**** {{desc|kjh|тибе}}
+*** {{desc|atv|тӧн}}
+* {{desc|xgn-pro|bor=1|*temexen|t=camel}}<ref>{{R:Nugteren 2011|page=517}}</ref><ref>{{R:xgn:ESMJa|page=161|vol=III}}</ref> {{see desc}}
+{{bottom}}
+
+====See also====
+{{table:animals/trk-pro}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|pages=447|entry=tevey}}
+* {{R:tr:Eren|page=100|deve}}
+* {{R:tr:Nishanyan|deve}}
+* {{R:trk:VEWT|pages=368}}
+* {{R:trk:ESTJa|page=313|vol=III}}
+
+{{c|trk-pro|Camelids}}

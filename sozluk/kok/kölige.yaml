@@ -1,0 +1,51 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kölige
+anlam: gölge
+koken: türkçe
+ana_turkce: '*köli-ge'
+kavramlar:
+- golge
+etimoloji: Eski Türkçe köli- 'gölgelemek' fiilinden kölige (Clauson s. 717-718; Nişanyan; Wiktionary,
+  Sahaca күлүк maddesi). Sibirya'da kölek ve külük, Kıpçakçada köletki ve köleñke gibi öbür türevler
+  de aynı köktendir. Kaşgarlı köşige biçimini de verir.
+kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+  northeuralex; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: köligä, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 718; Wilkens 2021, madde köligä; Elegant Lexicon, "shadow": köligä', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kölige, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 718; Dankoff & Kelly 1985, dizin, madde köligä 226; Elegant Lexicon, "shadow": kölīgä', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: kölege, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde kölege', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: kölge, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde kölge', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: alt, bicim: kölötkö, yazi: кöлöткö, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": кöлöткö', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: köletke, yazi: кӧлетке, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": кӧлетке', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: kölgä, yazi: kölgə, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''shadow'': kölgə; Elegant Lexicon, "shadow": kölgə; tatoeba aze_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: bak, bicim: külägä, yazi: күләгә, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''shadow'': күләгә; Elegant Lexicon, "shadow": күләгә; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: cjs, bicim: kölek, yazi: кӧлек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": кӧлек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: kölge, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": kölge', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: külük, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": külük', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: gölgä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": gölgä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: köleñke, yazi: көлеңке, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": көлеңке', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: köleñke, yazi: көлеңке, kaynak: northeuralex; elegant-lexicon; universal-dependencies, atif: 'NorthEuraLex ''shadow'': көлеңке; Elegant Lexicon, "shadow": көлеңке; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, universal-dependencies], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: kdr, bicim: kolaga, yazi: кёлягя, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": кёлягя', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: kölge, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": kölge', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: hölege, yazi: һөлеге, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": һөлеге', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: kölökö, yazi: көлөкө, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "shadow": көлөкө; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: kölek, yazi: кӧлек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": кӧлек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: kölgä, yazi: kọ̈lgä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": kọ̈lgä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: kölekke, yazi: кёлекке, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": кёлекке', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: gölentgi, yazi: гёлентги, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": гёлентги', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: köletki, yazi: коьлетки, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": коьлетки', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: qxq, bicim: kelgä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": kelgä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: külük, yazi: күлүк, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''shadow'': күлүк; Elegant Lexicon, "shadow": күлүк; apertium-sah.sah.lexc: anlamı "shade, shadow"; tatoeba sah_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: sty, bicim: külägä, yazi: күләгә, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": күләгә', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: külägä, yazi: күләгә, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''shadow'': күләгә; Elegant Lexicon, "shadow": күләгә; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 10 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tuk, bicim: kölege, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "shadow": kölege; apertium-tuk.tuk.lexc: anlamı "shadow"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: gölge, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''shadow'': gölge; Elegant Lexicon, "shadow": gölge; TDK Güncel Türkçe Sözlük, madde gölge; Nişanyan Sözlük, madde gölge; apertium-tur.tur.lexc: anlamı "shadow"; tatoeba tur_sentences: 35 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: tyv, bicim: xölege, yazi: хөлеге, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "shadow": хөлеге; apertium-tyv.tyv.lexc: anlamı "тень"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: gölete, yazi: гӧлетʹе, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": гӧлетʹе', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: kölanka, yazi: koʻlanka, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "shadow": koʻlanka; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: keleke, yazi: kʰeleke, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": kʰeleke', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: kēli, yazi: 'ке:ли', kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": ке:ли', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

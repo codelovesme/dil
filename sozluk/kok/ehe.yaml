@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ehe
+anlam: ayı; dede
+koken: türkçe
+kavramlar:
+- ayi
+etimoloji: 'Sahaca ehe ''dede'' sözünün ayı için örtmece kullanımı (Wiktionary, эһэ maddesi: Eski
+  Türkçe eçi ile karşılaştırır).'
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: ehe, yazi: эһэ, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''bear'': эһэ; Elegant Lexicon, "bear": эһэ; apertium-sah.sah.lexc: anlamı "медведь"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: dlg, bicim: ähä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bear": ähä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

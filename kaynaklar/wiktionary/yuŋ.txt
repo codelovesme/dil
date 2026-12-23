@@ -1,0 +1,67 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Length is seen in Gagauz and Karakhanid. {{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[wool]]
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Alternative reconstructions====
+* {{l|trk-pro|*yūŋ}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ҫӑм}}
+{{top3}}
+* Arghu:
+** {{desc|klj|yung}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|yun}}
+*** {{desc|gag|üün}}
+*** {{desc|ota|یون|tr=yün}}
+**** {{desc|tr|yün}}
+** {{desc|slr|yuñ}}
+** {{desc|tk|ýüň}}
+* Karluk:
+** {{desc|xqa|يُونكْ|يُنكْلاماقْ|tr2=yuŋlāmāq|tr=yuŋ/yūŋ}}<ref>{{R:xqa:DLT|vol=III|page=3, 404}} No per item for yuŋ. Length in sentence can be different.</ref>
+*** {{desc|chg|یونک|ts1=yuŋ|جونک|ts2=juŋ|یون|ts3=yun}}
+**** {{desc|ug|يۇڭ}}
+**** {{desc|uz|yung|jun}}
+* Kipchak::
+** North Kipchak:
+*** {{desc|ba|йөн}}
+*** {{desc|tt|йон}}
+** West Kipchak:
+*** {{desc|crh|yün}}
+*** {{desc|krc|джюн}}
+*** {{desc|kum|юн}}
+** South Kipchak:
+*** {{desc|kaa|jún}}
+*** {{desc|kk|жүн}}
+*** {{desc|nog|юн}}
+** East Kipchak:
+*** {{desc|ky|жүн}}
+*** {{desc|alt|јум|јуҥ}}
+* Siberian:
+** South Siberian
+*** Yenisei:
+**** {{desc|kjh|нӱң}}
+**** {{desc|cjs|нӱг}}
+*** Sayan:
+**** {{desc|tyv|чүң}}
+*** {{desc|ybe|yun|yün|yüŋ}}
+*** {{desc|atv|дьонъ|ньум}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+{{top|trk-pro|Fabrics}}

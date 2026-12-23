@@ -5,8 +5,10 @@ koken: türkçe
 ana_turkce: '*tüŕ'
 kavramlar:
 - tuy
-etimoloji: tük/tü 'kıl, tüy'. Oğuz'da tüy, öteki dillerde tük; Sahaca tüü, Çuvaşça tĕk.
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+- yun
+etimoloji: tük/tü 'kıl, tüy'. Oğuz'da tüy, öteki dillerde tük; Sahaca tüü, Çuvaşça tĕk. Sibirya dillerinin
+  çoğunda 'yün' için de kullanılır.
+kaynak: savelyev-turkic; wilkens-eski-uygurca; elegant-lexicon; northeuralex; tatarintsev-tuvaca
 
 taniklar:
   - dil: otk
@@ -28,13 +30,22 @@ taniklar:
   - {atif: 'rassadin1971, rassadin2005', bicim: tük, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 16 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP TURKISH_3: tiy', bicim: tüy, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: tüü, dil: sah, kaynak: savelyev-turkic; apertium, yazi: түү, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: tük, yazi: тӱк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": тӱк', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: tük, yazi: тӱк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": тӱк', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: tük, yazi: тÿк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": тÿк', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: tük, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": tük', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: tüü, yazi: tǖ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": tǖ', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: tuk, yazi: тюк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": тюк', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: tük, yazi: түк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": түк', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: tük, yazi: тӱк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": тӱк', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: tük, yazi: тюк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": тюк', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: tüü, yazi: түү, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''wool'': түү; Elegant Lexicon, "wool": түү; apertium-sah.sah.lexc: anlamı "fur, fluff;"', anlam: yün, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: tyv, bicim: dük, yazi: дүк, kaynak: elegant-lexicon; tatarintsev-tuvaca, atif: 'Elegant Lexicon, "wool": дүк; Tatarintsev, madde дүк', anlam: yün, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca], anlam: [elegant-lexicon, tatarintsev-tuvaca]}}
+  - {dil: soyot, bicim: tük, yazi: түк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wool": түк', anlam: yün, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: tük, yazi: түк, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "wool": түк; apertium-kaa.kaa.lexc: sözlükte var', anlam: yün, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
 
 yok:
-  kjh: yerine çüg (yüñ)
   cjs: yerine çüg (yüñ)
-  tyv: yerine çüg (yüñ)
-  alt: yerine kanat (kanat)
-  crh: yerine kanat (kanat)
   tuk: yerine yelek (yelek)
   slr: yerine mimilux (mimilux)
 tarihi_yok: {}

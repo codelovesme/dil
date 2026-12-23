@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: köktem
+anlam: ilkbahar
+koken: türkçe
+kavramlar:
+- ilkbahar
+etimoloji: 'kök ''gök, yeşil'' sözünden: köktem ''yeşerme zamanı'' (Wiktionary, Kazakça көктем maddesi:
+  көктеу ''yeşermek'').'
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: kaz, bicim: köktem, yazi: көктем, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''spring'': көктем; Elegant Lexicon, "spring": көктем; apertium-kaz.kaz.lexc: anlamı "spring,springtime"; tatoeba kaz_sentences: 3 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

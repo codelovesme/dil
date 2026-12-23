@@ -5,10 +5,12 @@ koken: türkçe
 ana_turkce: '*āgïŕ'
 kavramlar:
 - agiz
-etimoloji: 'Ana Türkçe *āgïŕ (uzun a: Halaççada iz). Kıpçak''ta awız, Kırgız-Altay''da ooz/oos,
-  Güney Sibirya''da aas; Çuvaşça şăvar (Oğur -r). Sahaca ayax ve Dolganca añak''ın bu köke
-  bağlanması tartışmalı.'
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+- dudak
+etimoloji: 'Ana Türkçe *āgïŕ (uzun a: Halaççada iz). Kıpçak''ta awız, Kırgız-Altay''da ooz/oos, Güney
+  Sibirya''da aas; Çuvaşça şăvar (Oğur -r). Sahaca ayax ve Dolganca añak''ın bu köke bağlanması tartışmalı.
+  Sahaca ve Dolganca uos ''dudak'' da bu kökten sayılır (Wiktionary, уос maddesi: ''belki'').'
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
+  northeuralex
 
 taniklar:
   - dil: qwm
@@ -68,6 +70,8 @@ taniklar:
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 1 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: oğiz, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA_2: ayax', bicim: ayax, dil: sah, kaynak: savelyev-turkic; apertium; universal-dependencies; asjp, yazi: айах, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: dmitrijeva1981, bicim: awıs, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: dlg, bicim: uos, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": uos', anlam: dudak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: uos, yazi: уос, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''lip'': уос; Elegant Lexicon, "lip": уос; apertium-sah.sah.lexc: anlamı "губа"', anlam: dudak, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
 
 yok: {}
 tarihi_yok: {}

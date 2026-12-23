@@ -1,0 +1,66 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[fox]]
+
+====Declension====
+{{trk-pro-decl-noun|ü}}
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*tülki}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|тилӗ}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|tilkü}}
+* Oghuz:
+** {{desc|trk-oat|دلكو|tr=dilkü}}
+*** {{desc|az|tülkü}}
+*** {{desc|gag|tilki}}
+*** {{desc|ota|تلكی|tr=tilki}}
+**** {{desc|tr|tilki}}
+** {{desc|tk|tilki}}
+* Karluk:
+** {{desc|xqa||tr=tilkü, tilki}}
+*** {{desc|ug|تۈلكە}}
+*** {{desc|uz|tulki}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|төлкө}}
+*** {{desc|tt|төлке}}
+** South Kipchak:
+*** Kipchak-Nogai:
+**** {{desc|kaa|tr=tülki}}
+**** {{desc|kk|түлкі}}
+**** {{desc|nog|туьлки}}
+*** Kyrgyz–Kipchak:
+**** {{desc|ky|түлкү}}
+**** {{desc|alt|тӱлкӱ}}
+** West Kipchak:
+*** {{desc|crh|tilki}}
+*** {{desc|krc|тюлкю}}
+*** {{desc|kum|тюлкю}}
+* Siberian:
+** {{desc|oui|𐱅𐰃𐰠𐰚𐰇|tr=tilkü}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|дилги}}
+**** {{desc|kjh|тӱлгӱ}}
+**** {{desc|cjs|тӱлгӱ}}
+*** {{desc|atv|тӱлги}}
+{{bottom}}
+
+{{table:animals/trk-pro}}
+
+===References===
+{{reflist}}
+* {{R:tr:Nishanyan|tilki|date=2015-01-27}}
+* {{R:trk:Clauson|entry=tilkü|page=498}}
+
+{{topics|trk-pro|Foxes}}

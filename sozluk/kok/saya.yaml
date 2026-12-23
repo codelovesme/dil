@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: saya
+anlam: gölge
+koken: alıntı:fa
+kavramlar:
+- golge
+etimoloji: Farsça sāya 'gölge' sözünden (Wiktionary, Kazakça сая maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: crh, bicim: saye, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "shadow": saye; apertium-crh.crh.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: saya, yazi: сая, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "shadow": сая; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: saya, yazi: så̄ya, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": så̄ya', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: sayä, yazi: سايە, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "shadow": سايە; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: soya, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''shadow'': soya; apertium-uzb.uzb.lexc: anlamı "shade/protection"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: kmz, bicim: saya, yazi: sa̮ya, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shadow": sa̮ya', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

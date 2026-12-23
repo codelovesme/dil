@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xirs
+anlam: ayı
+koken: alıntı:fa
+kavramlar:
+- ayi
+etimoloji: Farsça xirs 'ayı' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: xirs, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bear": xirs', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: xıˊrıs, yazi: xïˊrïs, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bear": xïˊrïs', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

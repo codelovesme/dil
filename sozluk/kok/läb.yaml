@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: läb
+anlam: dudak
+koken: alıntı:fa
+kavramlar:
+- dudak
+etimoloji: Farsça lab 'dudak' sözünden (Räsänen s. 315; Wiktionary, Özbekçe lab maddesi). Alıntı
+  olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: leb, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": leb', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: lävş, yazi: lävš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": lävš', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: läb, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lip": läb', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: läv, yazi: لەۋ, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "lip": لەۋ; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: lab, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lip": lab; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
