@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çıkanak
+anlam: dirsek
+koken: türkçe
+ana_turkce: '*čïkanak'
+kavramlar:
+- dirsek
+etimoloji: Ana Türkçe *čïkanak 'dirsek, ön kol' (Wiktionary, Kırgızca чыканак maddesi; Räsänen s.
+  96, 107 Kırgızca, Kuzey Altayca ve Hakasça biçimleri verir). Kazakça şıntak için Wiktionary aynı
+  kökü yalnız olası sayar.
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: alt, bicim: çakanak, yazi: чаканак, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": чаканак', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: şanaak, yazi: шанаақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": шанаақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: şığanak, yazi: шығанақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": шығанақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: şığanak, yazi: шығанақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": шығанақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: şığanak, yazi: шығанақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": шығанақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: şıntak, yazi: шынтақ, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''elbow'': шынтақ; Elegant Lexicon, "elbow": шынтақ; apertium-kaz.kaz.lexc: anlamı "elbow"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kim, bicim: çehenek, yazi: чеъһенэк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": чеъһенэк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: çıkanak, yazi: чыканак, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "elbow": чыканак; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: sığanax, yazi: сығанах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": сығанах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: şıganak, yazi: шыганак, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": шыганак', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: şenäk, yazi: шенәк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": шенәк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: şenek, yazi: шенек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "elbow": шенек; apertium-tyv.tyv.lexc: anlamı "локоть"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: ybe, bicim: çikinik, yazi: ɕʰikinik, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": ɕʰikinik', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

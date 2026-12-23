@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kamān
+anlam: yay (silah)
+koken: alıntı:fa
+kavramlar:
+- yay-silah
+etimoloji: Farsça kamān 'yay' sözünden (Wiktionary, Azerbaycanca kaman maddesi). Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: kaman, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bow": kaman', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: kȧman, yazi: kȧmå̄n, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bow": kȧmå̄n', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

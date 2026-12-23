@@ -5,33 +5,49 @@ koken: türkçe
 ana_turkce: '*teŋri'
 kavramlar:
 - gok
-etimoloji: Ana Türkçe *teŋri 'gök; gök tanrısı'. Güney Sibirya dillerinde ve Sarı Uygurcada
-  'gök' (tiger, tegri, teñeri, deer); öteki dillerde 'Tanrı'.
-kaynak: savelyev-turkic
+- tanri
+etimoloji: Ana Türkçe *täŋri 'gök; gök tanrısı' (Clauson s. 523). Wiktionary köken üzerinde görüş
+  birliği olmadığını yazar; Vovin'in Yenisey dilleri açıklamasını yalnız öneri olarak anar. Moğolca
+  teŋri ~ tenger ile ortaktır (Nişanyan). Güney Sibirya dillerinde ve Sarı Uygurcada 'gök' (tiger,
+  tegri, teñeri, deer); öteki dillerde 'Tanrı'. Çuvaşça tură düzenli gelişmedir (Wiktionary).
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman;
+  northeuralex; wiktionary-ana-turkce; tdk-portal; nisanyan
 
 taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: teñri, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 523; Wilkens 2021, madde täŋri; Elegant Lexicon, "god": täŋri', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: teñri, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 523; Dankoff & Kelly 1985, dizin, madde täŋri 608; Elegant Lexicon, "god": täŋri', anlam: Tanrı; gök, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: tengri, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde tengri, tengeri', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
   - {atif: 'baskakov1953, cankov1961, subrakova2006', bicim: tiger, dil: kjh, kaynak: savelyev-turkic, yazi: тигiр, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'malov1957, tenisev1966', bicim: teñir, dil: ybe, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: kurpesko-tannagaseva1993, bicim: tegri, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1947; tatoeba alt_sentences: 5 kez', bicim: teñeri, dil: alt, kaynak: savelyev-turkic; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'rassadin1971, rassadin2005', bicim: deere, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: deer, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: дээр, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: aze, bicim: tanrı, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''god'': tanrı; Elegant Lexicon, "god": tanrı', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: bak, bicim: täñre, yazi: тәңре, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: tură, yazi: турӑ, kaynak: northeuralex; elegant-lexicon; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''god'': турӑ; Elegant Lexicon, "god": турӑ; tatoeba chv_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: tañrı, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": tañrı; apertium-crh.crh.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: tañara, yazi: таҥара, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": таҥара', anlam: Tanrı, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: duha, bicim: teer, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": teer', anlam: Tanrı, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: tañrı, yazi: taŋrï, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": taŋrï', anlam: Tanrı, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: täñir, yazi: тәңир, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaa.kaa.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: täñiri, yazi: тәңірі, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''god'': алла/құдай/тәңірі/пәруардігер/жаратқан тәңірі; Elegant Lexicon, "god": тәңірі', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: kdr, bicim: tenri, yazi: теньри, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": теньри; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kerkuk, bicim: tanrı, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": tanrı', anlam: Tanrı, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: teñir, yazi: теңир, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": теңир; apertium-kir.kir.lexc: anlamı "God"; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: teyri, yazi: тейри, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": тейри; apertium-krc.krc.lexc: anlamı "рел. бог"; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: teñiri, yazi: тенгири, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": тенгири; apertium-kum.kum.lexc: anlamı "бог"; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: tañir, yazi: таьнъир, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: qxq, bicim: tarı, yazi: tarï, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": tarï', anlam: Tanrı, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: tañara, yazi: таҥара, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": таҥара; apertium-sah.sah.lexc: anlamı "бог"; tatoeba sah_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: täñre, yazi: тәңре, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": тәңре; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 19 kez; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: tañrı, yazi: taňry, kaynak: elegant-lexicon; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": taňry; tatoeba tuk_sentences: 3 kez; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: tanrı, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'NorthEuraLex ''god'': tanrı; Elegant Lexicon, "god": tanrı; TDK Güncel Türkçe Sözlük, madde tanrı; Nişanyan Sözlük, madde tanrı; apertium-tur.tur.lexc: sözlükte var; UD_Turkish-BOUN/IMST: baş biçim', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan]}}
+  - {dil: uig, bicim: täñri, yazi: تەڭرى, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": تەڭرى; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: tañri, yazi: tangri, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
 
 yok:
   sty-baraba: yerine kök (kök)
   atv: yerine kök (kök)
-  aze: yerine göy (kök)
-  bak: yerine kük (kök)
-  crh: yerine kök (kök)
   gag: yerine gök (kök)
-  krc: yerine kök (kök)
-  kdr: yerine kök (kök)
-  kir: yerine kök (kök)
-  kum: yerine kök (kök)
-  nog: yerine kök (kök)
-  tat: yerine kük (kök)
-  tur: yerine gök (kök)
-  dlg: yerine kallaan (xallaan)
-  sah: yerine xallaan (xallaan)
-  chv: yerine tüpe (tüpe)
 tarihi_yok: {}

@@ -1,0 +1,104 @@
+kavram: kuzu
+ingilizce: lamb
+anlam: Koyun yavrusu.
+dogrulandi: false
+kokler:
+- kok: kuzı
+  koken: türkçe
+  ana_turkce: '*koŕï'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuzı.yaml).
+  tarihi:
+    otk: kuzı
+    xqa: kozı
+    qwm: kozı
+    chg: kuzı
+  bicimler:
+    aze: kuzu
+    bak: kuzı
+    crh: kozu
+    gag: kuzu
+    ili: kȯzı
+    kaa: kozı
+    kaz: kozı
+    kdr: kuzu
+    kerkuk: kuzı
+    kir: kozu
+    klj: kuzı
+    kmz: ğuzı
+    krc: kozu
+    kum: kozu
+    nog: kozı
+    sty: kusı
+    sty-baraba: küzä
+    tat:
+      bicim: kuzı
+      tercih: 0.5
+    tuk: guzı
+    tur: kuzu
+    uig: koza
+    uum: xozu
+    uzb: közi
+    ybe: kozı
+- kok: kurağan
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kurağan.yaml).
+  bicimler:
+    alt: kuraan
+    atv: kuraan
+    kim: hurağan
+    kjh: xurağan
+    soyot: hurağan
+    tyv: xuragan
+- kok: toktı
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/toktı.yaml).
+  bicimler:
+    bak:
+      bicim: tuktı
+      tercih: 0.5
+    ybe:
+      bicim: toktı
+      tercih: 0.5
+- kok: barra
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/barra.yaml).
+  bicimler:
+    kmz:
+      bicim: bärra
+      tercih: 0.5
+- kok: bärän
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bärän.yaml).
+  bicimler:
+    tat: bärän
+- kok: baraan
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baraan.yaml).
+  bicimler:
+    sah: baraan oğoto
+- kok: baglan
+  koken: türkçe
+  kaynak: dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baglan.yaml).
+  bicimler:
+    uig:
+      bicim: paklan
+      tercih: 0.5
+- kok: bäti
+  koken: belirsiz
+  kaynak: elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bäti.yaml).
+  bicimler:
+    chv: putek
+    tat:
+      bicim: bäti
+      tercih: 0.25
+yok: []
+tarihi_yok: []

@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xotoy
+anlam: kartal
+koken: belirsiz
+kavramlar:
+- kartal
+etimoloji: Sahaca xotoy 'kartal'. Wiktionary kökenini bilinmiyor sayar.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: xotoy, yazi: хотой, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''eagle'': хотой; Elegant Lexicon, "eagle": хотой; apertium-sah.sah.lexc: anlamı "орёл"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

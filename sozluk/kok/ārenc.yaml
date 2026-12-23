@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ārenc
+anlam: dirsek
+koken: alıntı:fa
+kavramlar:
+- dirsek
+etimoloji: Farsça āranǰ 'dirsek' sözünden; biçim ve anlam uyuyor. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: aränc, yazi: āränǰ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": āränǰ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

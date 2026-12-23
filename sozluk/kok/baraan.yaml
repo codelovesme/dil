@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: baraan
+anlam: kuzu
+koken: alıntı:ru
+kavramlar:
+- kuzu
+etimoloji: 'Sahaca baraan oğoto ''koyun yavrusu'': Rusça баран ''koç'' sözünden; eşleme bizimdir.
+  Alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: baraan oğoto, yazi: бараан оҕото, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": бараан оҕото', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

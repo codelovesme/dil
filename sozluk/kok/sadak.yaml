@@ -1,0 +1,21 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sadak
+anlam: sadak; yay; ok
+koken: alıntı:mn
+kavramlar:
+- yay-silah
+- ok
+etimoloji: Moğolca sagadag 'okluk' sözünden (Wiktionary, Kazakça садақ ve Başkurtça һаҙаҡ maddeleri).
+  Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: saadak, yazi: саадак, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bow": саадак', anlam: yay (silah), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: saadak, yazi: саадақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bow": саадақ', anlam: yay (silah), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: sadak, yazi: садақ, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "bow": садақ; apertium-kaz.kaz.lexc: sözlükte var; UD_Kazakh-KTB: baş biçim', anlam: yay (silah), denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: sadak caya, yazi: садакъ джая, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bow": садакъ джая', anlam: yay (silah), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: sadak, yazi: садақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bow": садақ', anlam: yay (silah), denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: sadak, yazi: садакъ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "arrow": садакъ; apertium-krc.krc.lexc: anlamı "(-гъы) стрела (для стрельбы из лука)"', anlam: ok, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

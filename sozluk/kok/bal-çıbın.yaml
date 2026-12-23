@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bal-çıbın
+anlam: arı
+koken: türkçe
+kavramlar:
+- ari
+etimoloji: 'bal ile çıbın ''sinek'' sözlerinden bileşik: ''bal sineği''. Eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kdr, bicim: bal çibin, yazi: bal čibiń, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": bal čibiń', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: bal çibin, yazi: бал чибин, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": бал чибин', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: baljibin, yazi: балжибин, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "bee": балжибин; apertium-kum.kum.lexc: anlamı "пчела"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: bal şıbın, yazi: бал шыбын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": бал шыбын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: slr, bicim: palᴅjiin, yazi: palᴅžiin, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": palᴅžiin', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: balçibin, yazi: балчибин, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": балчибин', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

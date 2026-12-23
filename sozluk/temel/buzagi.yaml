@@ -1,0 +1,112 @@
+kavram: buzağı
+ingilizce: calf
+anlam: Sığır yavrusu.
+dogrulandi: false
+kokler:
+- kok: buzağu
+  koken: türkçe
+  ana_turkce: '*buŕagu'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; tdk-portal; nisanyan; cuvasca-etimoloji; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/buzağu.yaml).
+  tarihi:
+    otk: buzağu
+    xqa: buzağu
+    qwm: buzav
+    chg: buzağu
+  bicimler:
+    alt: bozu
+    atv: pıza
+    aze: buzov
+    bak: bızau
+    cjs: pıza
+    crh: buzav
+    gag: buza
+    ili: bu̇zaw
+    kaa: buzaö
+    kaz: buzau
+    kdr: buzov
+    kir: muzoo
+    kjh: pızo
+    krc: buzou
+    kum: buzav
+    nog: buzav
+    slr: puza
+    sty: pısau
+    sty-baraba: pozaw
+    tat: bozau
+    tuk: buzaw
+    tur: buzağı
+    uig: mozay
+    uum: buzov
+    uzb: buzok
+    chv:
+      bicim: păru
+      miras: true
+    tyv: bızaa
+- kok: tugul
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tugul.yaml).
+  bicimler:
+    fuyu: duxul
+    kim: tuğul
+    soyot: tuğul
+- kok: tana
+  koken: türkçe
+  ana_turkce: '*tāna'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tana.yaml).
+  bicimler:
+    aze:
+      bicim: dana
+      tercih: 0.5
+    gag:
+      bicim: dana
+      tercih: 0.5
+    kdr:
+      bicim: tana
+      tercih: 0.5
+    uum:
+      bicim: tana
+      tercih: 0.5
+- kok: torpı
+  koken: türkçe
+  kaynak: dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/torpı.yaml).
+  bicimler:
+    kir:
+      bicim: torpok
+      tercih: 0.5
+- kok: gūsāla
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gūsāla.yaml).
+  bicimler:
+    klj: guᵒsala
+    kmz:
+      bicim: gusalȧ
+      tercih: 0.5
+- kok: göle
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/göle.yaml).
+  bicimler:
+    kmz: gölä
+    tuk: göle
+- kok: baspak
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baspak.yaml).
+  bicimler:
+    kaa:
+      bicim: baspak
+      tercih: 0.5
+- kok: nyirey
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nyirey.yaml).
+  bicimler:
+    sah: nyirey
+yok: []
+tarihi_yok: []

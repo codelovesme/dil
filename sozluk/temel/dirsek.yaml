@@ -1,0 +1,108 @@
+kavram: dirsek
+ingilizce: elbow
+anlam: Kolun ortasındaki eklem yeri.
+dogrulandi: false
+kokler:
+- kok: tirsgek
+  koken: türkçe
+  ana_turkce: '*tīrsgäk'
+  kaynak: clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce; northeuralex; elegant-lexicon;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tirsgek.yaml).
+  tarihi:
+    xqa: tirsgek
+    chg: tirsek
+  bicimler:
+    alt:
+      bicim: tirsek
+      tercih: 0.5
+    aze: dirsäk
+    bak: terhäk
+    crh: tirsek
+    gag: dirsek
+    kaz:
+      bicim: tirsek
+      tercih: 0.5
+    kerkuk: dirseg
+    kir:
+      bicim: tirsek
+      tercih: 0.5
+    klj: tirsäk
+    kmz: dirsäk
+    kum: tirsek
+    qxq: dirsäg
+    sty: tersäk
+    tat: tersäk
+    tuk: tirsek
+    tur: dirsek
+    uum: tirsek
+    uzb: tirsak
+- kok: çıkanak
+  koken: türkçe
+  ana_turkce: '*čïkanak'
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çıkanak.yaml).
+  bicimler:
+    alt: çakanak
+    atv: şanaak
+    cjs: şığanak
+    clw: şığanak
+    kaa: şığanak
+    kaz: şıntak
+    kim: çehenek
+    kir: çıkanak
+    kjh: sığanax
+    nog: şıganak
+    soyot: şenäk
+    tyv: şenek
+    ybe: çikinik
+- kok: çavsa
+  koken: belirsiz
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çavsa.yaml).
+  bicimler:
+    chv: çavsa
+- kok: toñonok
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/toñonok.yaml).
+  bicimler:
+    dlg: togonok
+    sah: toñolox
+- kok: ārenc
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ārenc.yaml).
+  bicimler:
+    klj: aränc
+- kok: zäñgiçä
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zäñgiçä.yaml).
+  bicimler:
+    kmz: zäñgiçä
+- kok: cäynäk
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cäynäk.yaml).
+  bicimler:
+    uig: cäynäk
+- kok: bilek
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bilek.yaml).
+  bicimler:
+    alt:
+      bicim: bilek
+      tercih: 0.25
+    uum:
+      bicim: bilek
+      tercih: 0.5
+- kok: lokot
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/lokot.yaml).
+  bicimler:
+    kdr: lokot
+yok: []
+tarihi_yok: []

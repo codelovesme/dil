@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cebe
+anlam: ok; ok ucu
+koken: alıntı:mn
+kavramlar:
+- ok
+etimoloji: Moğolca ǰebe 'ok ucu, silah' sözünden (Wiktionary, Kazakça ve Kırgızca жебе maddeleri).
+  Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: kaz, bicim: jebe, yazi: жебе, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''arrow'': жебе; Elegant Lexicon, "arrow": жебе; apertium-kaz.kaz.lexc: sözlükte var; tatoeba kaz_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: kir, bicim: jebe, yazi: жебе, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "arrow": жебе; apertium-kir.kir.lexc: anlamı "arrow"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

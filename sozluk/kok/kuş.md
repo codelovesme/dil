@@ -5,13 +5,13 @@
 - **Anlam:** "kuş"
 - **Ana Türkçe:** *kuĺ
 - **Köken:** türkçe
-- **Kavramlar:** [kus](../temel/kus.yaml), [tavuk](../temel/tavuk.yaml)
-- **Etimoloji:** Ana Türkçe *kuĺ. Kıpçak'ta kus, Kıpçak-Bulgar koş, Hakasça xus. Altayca ve Şorcada 'tavuk' için de kullanılır.
+- **Kavramlar:** [kus](../temel/kus.yaml), [tavuk](../temel/tavuk.yaml), [ordek](../temel/ordek.yaml)
+- **Etimoloji:** Ana Türkçe *kuĺ. Kıpçak'ta kus, Kıpçak-Bulgar koş, Hakasça xus. Altayca ve Şorcada 'tavuk' için de kullanılır. Sahaca ve Dolgancada kus 'ördek' anlamına daralmıştır (Wiktionary, кус maddeleri).
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 3/7 · tanık 29 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓19 ◑1 ◐9**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 3/7 · tanık 31 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓20 ◑1 ◐10**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -64,6 +64,8 @@ Notlar:
 | Kıpçak kolu | Güney Altayca |  | **kuş** | куш | tavuk | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Karluk kolu | Özbekçe |  | **kuş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **kuş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
+| Sibirya kolu | Sahaca (Yakutça) |  | **kus** | кус | ördek | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
+| Sibirya kolu | Dolganca |  | **kus** | кус | ördek | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **kus** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **kuş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Tofaca |  | **kuşkaş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -74,18 +76,17 @@ Notlar:
 | Sibirya kolu | Kuzey Altayca |  | **kuş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Karaçay-Malkarca | | — | | | | | kök yok: yerine kanatlı (kanat) |
 | | Kırgızca | | — | | | | | kök yok: yerine kanattuu (kanat) |
-| | Dolganca | | — | | | | | kök yok: yerine kötör (kötör) |
-| | Sahaca (Yakutça) | | — | | | | | kök yok: yerine kötör (kötör) |
 | | Çuvaşça | | — | | | | | kök yok: yerine kayăk (kayăk) |
 
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 26 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 16 tanık
-- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 13 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 17 tanık
+- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 14 tanık
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 6 tanık
-- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 4 tanık
-- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 2 tanık
+- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 4 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 1 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık

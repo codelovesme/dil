@@ -4,11 +4,14 @@ anlam: '"bel"'
 koken: türkçe
 kavramlar:
 - sirt
-etimoloji: bel 'bel'; Güney Altaycada 'sırt'.
-kaynak: savelyev-turkic
+- kusak
+etimoloji: bel 'bel'; Güney Altaycada 'sırt'. Karayca ve Urumcada kaynağımız 'kemer' için de verir.
+kaynak: savelyev-turkic; elegant-lexicon
 
 taniklar:
   - {atif: baskakov1947, bicim: bel, dil: alt, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: bel, yazi: бель, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": бель', anlam: kuşak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: bel, yazi: бель, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": бель', anlam: kuşak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   sty-baraba: yerine arğa (arka)
@@ -18,7 +21,6 @@ yok:
   crh: yerine arka (arka)
   gag: yerine arka (arka)
   kaa: yerine arka (arka)
-  kdr: yerine arka (arka)
   kaz: yerine arka (arka)
   kjh: yerine arğa (arka)
   klj: yerine arka (arka)

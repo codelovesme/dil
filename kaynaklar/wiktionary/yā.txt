@@ -1,0 +1,75 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|weapons}} [[bow]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Coordinate terms====
+* {{l|trk-pro|*ok|t=arrow}}
+
+====Descendants====
+* Oghur
+** {{desc|cv|укҫу|der=1}} (< {{m|trk-pro|*ok|t=arrow}} + ''*yā'' ("bow"))<ref>{{R:cv:Fedotov|укҫу|page=274|vol=II}}</ref><ref>{{R:cv:Yegorov|укҫу|page=271}}</ref>
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|یا|tr1=ya|یای|tr2=yay}}
+*** {{desc|az|yay}}
+*** {{desc|ota|یای|tr=yay}}
+**** {{desc|gag|yay}}
+**** {{desc|tr|yay}}
+** {{desc|tk|ýāý}}
+* Karluk:
+** {{desc|xqa|یا|tr=ya}}
+*** {{desc|uz|yoy|yo}}
+*** {{desc|ug|يا}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|tt|җәйә}}
+*** {{desc|ba|йәйә}}
+** West Kipchak:
+*** {{desc|crh|yay}}
+*** {{desc|kum|жая}}
+*** {{desc|krc|джая}}
+*** {{desc|kdr|йай|йаа|йайа}}
+*** {{desc|jct|йай}}
+** South Kipchak:
+*** {{desc|kk|жай|жақ}} {{q|dialectal or obsolete}}
+*** {{desc|kaa|jay}}
+*** {{desc|nog|яй}}
+** East Kipchak:
+*** {{desc|alt|јаа}}
+*** {{desc|ky|жаа}}
+* Siberian:
+** {{desc|oui|𐽶𐽰|ts=ya}}
+*** {{desc|ybe|ja|tr=ya|t=arrow}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|саа|t=rifle}}
+**** {{desc|dlg|һаа|t=rifle}}
+** {{desc|trk-ssb}}
+*** Yenisei Turkic:
+**** {{desc|kjh|чааӌах}}
+**** {{desc|cjs|чачақ|tr=čačaq}}
+*** Sayan Turkic:
+**** {{desc|kim|чаа}}
+**** {{desc|tyv|ча}}
+*** {{desc|atv|дьа}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:Clauson|page=869}}
+* {{R:TMN|vol=IV|page=121-122}}
+* {{R:trk:Rasanen|page=524}}
+* {{R:trk:ESTJa|vol=IV|page=74-75}}
+* {{R:SIGTYA|page=570}}
+* {{R:trk:Tekin:1995|page=175}}
+
+{{top|trk-pro|Archery|Tools}}

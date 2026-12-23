@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: örümçek
+anlam: örümcek
+koken: türkçe
+ana_turkce: '*ȫrmekči'
+kavramlar:
+- orumcek
+etimoloji: ör- 'örmek' fiilinden (Clauson s. 231; Räsänen s. 375; Nişanyan; Wiktionary Ana Türkçe
+  *ȫrmekči kurar). Dillerdeki örmekçi, örümçik, ürmäküç gibi biçimler aynı fiilden farklı eklerle
+  kurulmuştur. Çuvaşça ereşmen de buraya bağlanır (Fedotov).
+kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; northeuralex;
+  tdk-portal; nisanyan; cuvasca-etimoloji
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: örümçik, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde örümčik; Elegant Lexicon, "spider": örümčik', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: örümçek, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 231; Dankoff & Kelly 1985, dizin, madde örümčäk 87; Elegant Lexicon, "spider": örümčäk', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: örümçik, kaynak: clauson, atif: Clauson s. 231, yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: örgemçi, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde örgemci', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: aze, bicim: hörümçäk, yazi: hörümçək, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''spider'': hörümçək; Elegant Lexicon, "spider": hörümçək; tatoeba aze_sentences: 4 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: bak, bicim: ürmäkse, yazi: үрмәксе, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''spider'': үрмәксе; Elegant Lexicon, "spider": үрмәксе; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: crh, bicim: örümçek, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": örümçek', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: duha, bicim: eeremcäk, yazi: eeremǰǝk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": eeremǰǝk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: örümcäk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": örümcäk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: örmekşi, yazi: өрмекши, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": өрмекши', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: örmekşi, yazi: өрмекші, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''spider'': өрмекші; Elegant Lexicon, "spider": өрмекші; apertium-kaz.kaz.lexc: anlamı "spider"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: kim, bicim: eremcik, yazi: эремҷик, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": эремҷик', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: irimcik, yazi: ірімҷік, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spider": ірімҷік; apertium-kjh.kjh.lexc: anlamı "паук"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: ermekşen, yazi: эрмекшен, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": эрмекшен', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: eremcik, yazi: эремҷик, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": эремҷик', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: ürmäktse, yazi: үрмәкце, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": үрмәкце', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: ürmäküç, yazi: үрмәкүч, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''spider'': үрмәкүч; Elegant Lexicon, "spider": үрмәкүч; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 14 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: tur, bicim: örümcek, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''spider'': örümcek; Elegant Lexicon, "spider": örümcek; TDK Güncel Türkçe Sözlük, madde örümcek; Nişanyan Sözlük, madde örümcek; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 73 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan]}}
+  - {dil: tyv, bicim: eeremçik, yazi: ээремчик, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spider": ээремчик; apertium-tyv.tyv.lexc: anlamı "паук"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: örümçek, yazi: ӧрӱмчек, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spider": ӧрӱмчек', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: örgimçak, yazi: oʻrgimchak, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''spider'': o''rgimchak; Elegant Lexicon, "spider": oʻrgimchak; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: chv, bicim: ereşmen, yazi: эрешмен, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; tatoeba, atif: 'NorthEuraLex ''spider'': эрешмен; Elegant Lexicon, "spider": эрешмен; Fedotov, madde ЭРЕШМЕН; tatoeba chv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, tatoeba], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

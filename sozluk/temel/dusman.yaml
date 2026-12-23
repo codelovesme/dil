@@ -1,0 +1,127 @@
+kavram: düşman
+ingilizce: enemy
+anlam: Birinin kötülüğünü isteyen, onunla savaşan kimse.
+dogrulandi: false
+kokler:
+- kok: yağı
+  koken: türkçe
+  ana_turkce: '*yagï'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yağı.yaml).
+  tarihi:
+    otk: yağı
+    xqa: yağı
+    qwm: yağı
+  bicimler:
+    aze:
+      bicim: yağı
+      tercih: 0.25
+    bak:
+      bicim: yau
+      tercih: 0.25
+    crh:
+      bicim: yağı
+      tercih: 0.25
+    kaa: jaö
+    kaz: jau
+    kir:
+      bicim: joo
+      tercih: 0.5
+    klj: yağı
+    krc:
+      bicim: cau
+      tercih: 0.5
+    kum:
+      bicim: yav
+      tercih: 0.25
+    nog:
+      bicim: yav
+      tercih: 0.5
+    slr: yağı
+    tat:
+      bicim: yau
+      tercih: 0.25
+    tuk:
+      bicim: yagı
+      tercih: 0.25
+    tur:
+      bicim: yağı
+      tercih: 0.25
+    uig:
+      bicim: yav
+      tercih: 0.5
+    ybe: yağı
+- kok: duşman
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/duşman.yaml).
+  tarihi:
+    chg: duşman
+  bicimler:
+    atv: tuşman
+    aze: düşmän
+    bak: doşman
+    chv: tăşman
+    crh: duşman
+    gag: duşman
+    kaa: duşpan
+    kaz: duşpan
+    kdr: duşman
+    klj: duşman
+    kmz: düşmän
+    krc: duşman
+    kum: duşman
+    nog: duşpan
+    qxq: duşmän
+    sty: toşman
+    sty-baraba: tuşman
+    tat: doşman
+    tuk: duşman
+    tur: düşman
+    uig: düşmän
+    uum: duşman
+    uzb: duşman
+- kok: dayzın
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dayzın.yaml).
+  bicimler:
+    soyot: dayzın
+    tyv: dayzın
+- kok: öçlüg
+  koken: türkçe
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öçlüg.yaml).
+  bicimler:
+    alt: öştü
+    atv: öçtü
+    cjs: öştüg
+    dlg: östöök
+    kim: öştüğ
+    sah: östööx
+- kok: ırçı
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ırçı.yaml).
+  bicimler:
+    cjs:
+      bicim: ırçı
+      tercih: 0.5
+    kjh: ıırcı
+- kok: vrag
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/vrag.yaml).
+  bicimler:
+    clw: vrak
+- kok: kas-düşman
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kas-düşman.yaml).
+  bicimler:
+    kaa:
+      bicim: kas
+      tercih: 0.5
+yok: []
+tarihi_yok: []

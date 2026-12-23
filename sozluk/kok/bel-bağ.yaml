@@ -1,0 +1,27 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bel-bağ
+anlam: kuşak, kemer
+koken: türkçe
+kavramlar:
+- kusak
+etimoloji: 'bel ile bağ sözlerinden bileşik: ''bel bağı''. Kırgızca bel boo ayrı yazılır. Eşleme
+  bizimdir.'
+kaynak: elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: bak, bicim: bilbau, yazi: билбау, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "belt": билбау; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: ili, bicim: belwaw, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": belwaw', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: belbeö, yazi: белбеў, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": белбеў', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: belbeu, yazi: белбеу, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''belt'': белбеу; Elegant Lexicon, "belt": белбеу', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: kdr, bicim: beli-bav, yazi: бели-бав, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": бели-бав', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: bel boo, yazi: бел боо, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": бел боо', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: belibau, yazi: белибау, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": белибау', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: belbav, yazi: белбав, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "belt": белбав; apertium-kum.kum.lexc: anlamı "пояс"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: belbav, yazi: белбав, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": белбав', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: pilbau, yazi: пилбау, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": пилбау', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: bilbau, yazi: билбау, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''belt'': билбау; Elegant Lexicon, "belt": билбау; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: uig, bicim: bälbağ, yazi: بەلباغ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "belt": بەلباغ; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: belbav, yazi: бельбав, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": бельбав', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

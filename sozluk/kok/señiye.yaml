@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: señiye
+anlam: sakal
+koken: belirsiz
+kavramlar:
+- sakal
+etimoloji: 'Sahaca señiye bıtıga ''çene bıyığı'': señiye ''çene'' ve bıtık ''bıyık'' sözlerinden.
+  señiye sözünün kökeni baktığımız kaynaklarda bulunamadı.'
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: señiye bıtıga, yazi: сэҥийэ бытыга, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''beard'': сэҥийэ бытыга; Elegant Lexicon, "beard": сэҥийэ бытыга', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

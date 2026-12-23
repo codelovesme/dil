@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kartal
+anlam: kartal
+koken: türkçe
+ana_turkce: '*kartal'
+kavramlar:
+- kartal
+etimoloji: Eski Türkçe kartal 'aklı karalı, alaca' (Clauson s. 648); Nişanyan kara sözüyle kurulmuş
+  bir birleşikten getirir. Kuş adı olarak Oğuz dillerinde ve Kırım Tatarcasında yaşar.
+kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: kartal, yazi: qartal, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''eagle'': qartal/qaraquş; Elegant Lexicon, "eagle": qartal; apertium-aze.aze.lexc: anlamı "eagle"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: crh, bicim: kartal, yazi: qartal, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "eagle": qartal; apertium-crh.crh.lexc: anlamı "орел"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: kartal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eagle": kartal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: kartal, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''eagle'': kartal/karakuş; Elegant Lexicon, "eagle": kartal; TDK Güncel Türkçe Sözlük, madde kartal; Nişanyan Sözlük, madde kartal; apertium-tur.tur.lexc: anlamı "eagle"; tatoeba tur_sentences: 41 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uum, bicim: xartalxuş, yazi: харталхуш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "eagle": харталхуш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

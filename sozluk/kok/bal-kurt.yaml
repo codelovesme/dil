@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bal-kurt
+anlam: arı
+koken: türkçe
+kavramlar:
+- ari
+etimoloji: 'bal ile kurt ''böcek'' sözlerinden bileşik: ''bal böceği'' (Wiktionary, *ārï sayfası;
+  aynı sayfa Kıpçak dillerinin bu birleşiği *ārï yerine sonradan benimsediğini yazar). Çuvaşça karşılığı
+  pıl-xurt maddesindedir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: balkurt, yazi: balqurt, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "bee": balqurt; apertium-crh.crh.lexc: anlamı "пчела"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: jct, bicim: balkurt, yazi: balqurt, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": balqurt', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: bal kortı, yazi: бал корты, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": бал корты', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: balxurt, yazi: балхурт, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": балхурт', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: bal korto, yazi: бал ҡорто, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bee": бал ҡорто', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

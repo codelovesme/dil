@@ -1,0 +1,78 @@
+kavram: aslan
+ingilizce: lion
+anlam: Erkeği yeleli, iri yırtıcı hayvan.
+dogrulandi: false
+kokler:
+- kok: arslan
+  koken: türkçe
+  ana_turkce: '*arsïlan'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    tdk-portal; nisanyan; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/arslan.yaml).
+  tarihi:
+    otk: arslan
+    xqa: arslan
+    qwm: arslan
+    chg: arslan
+  bicimler:
+    alt: arslan
+    atv: arslan
+    aze:
+      bicim: aslan
+      tercih: 0.5
+    bak: arıslan
+    chv:
+      bicim: arăslan
+      odunc: tat
+    crh: arslan
+    fuyu: arıslıñ
+    gag: aslan
+    jct: aslan
+    kaa: arıslan
+    kaz: arıstan
+    kdr: arıslan
+    kerkuk: aslan
+    kir: arstan
+    krc: aslan
+    kum: arslan
+    nog: arslan
+    slr: aslan
+    soyot: arsılañ
+    sty: arıslan
+    sty-baraba: arıslan
+    tat: arıslan
+    tuk:
+      bicim: arslan
+      tercih: 0.5
+    tur: aslan
+    uig:
+      bicim: arslan
+      tercih: 0.5
+    uum: aslan
+    uzb: arslon
+    ybe: arslan
+    tyv: arzılañ
+- kok: şīr
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şīr.yaml).
+  bicimler:
+    aze: şir
+    crh:
+      bicim: şir
+      tercih: 0.5
+    kaa: şer
+    klj: şir
+    kmz: şer
+    qxq: şer
+    tuk: şīr
+    uig: şir
+    uzb: şer
+- kok: xaxay
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xaxay.yaml).
+  bicimler:
+    sah: xaxay
+yok: []
+tarihi_yok: []

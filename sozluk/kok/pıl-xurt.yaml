@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: pıl-xurt
+anlam: arı
+koken: türkçe
+kavramlar:
+- ari
+etimoloji: Çuvaşça pıl 'bal' ile xurt 'böcek; arı' sözlerinden bileşik (Fedotov, ХУРТ maddesi). Kıpçak
+  dillerindeki bal kurtı ile aynı yapıdadır. Wiktionary (*ārï sayfası) iki kolun bu birleşiği *ārï
+  yerine sonradan benimsediğini yazar; ortak miras kanıtı sayılmaması için ayrı madde yapıldı.
+kaynak: elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: pıl xurçĕ, yazi: пыл хурчӗ, kaynak: elegant-lexicon; cuvasca-etimoloji, atif: 'Elegant Lexicon, "bee": пыл хурчӗ; Fedotov, madde ХУРТ', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

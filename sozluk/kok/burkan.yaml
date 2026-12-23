@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: burkan
+anlam: Buda; Tanrı
+koken: alıntı:mn
+kavramlar:
+- tanri
+etimoloji: Moğolca burkan 'Buda, Tanrı' sözünden; o da Eski Uygurca burkan 'Buda' sözünden gelir
+  (Wiktionary, Tuvaca бурган maddesi). İlk parçası Çince 'Buda' adıdır (Räsänen s. 89). Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: kim, bicim: burhan, yazi: буърһан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": буърһан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: burhan, yazi: буърһан, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "god": буърһан', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: burgan, yazi: бурган, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "god": бурган; Tatarintsev, madde бурган; apertium-tyv.tyv.lexc: anlamı "бог"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+
+yok: {}
+tarihi_yok: {}

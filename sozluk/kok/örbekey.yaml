@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: örbekey
+anlam: kelebek
+koken: belirsiz
+kavramlar:
+- kelebek
+etimoloji: Hakasça örbekey 'kelebek'. Räsänen (s. 375) ör- 'örmek' kökünün altında verir; Moğolca
+  erbeekei 'kelebek' ile de aynı görünür. Hangisinin kaynak olduğu açık değildir.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kjh, bicim: örbekey, yazi: ӧрбекей, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "butterfly": ӧрбекей; apertium-kjh.kjh.lexc: anlamı "бабочка, мотылёк"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

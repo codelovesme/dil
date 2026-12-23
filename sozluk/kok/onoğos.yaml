@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: onoğos
+anlam: ok
+koken: belirsiz
+kavramlar:
+- ok
+etimoloji: Sahaca onoğos, Dolganca onogos 'ok'. Wiktionary Ana Türkçe *sok- fiilinden getirir, ama
+  biçim ilişkisini açıklamaz.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: dlg, bicim: onogos, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "arrow": onogos', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: onoğos, yazi: оноҕос, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "arrow": оноҕос; apertium-sah.sah.lexc: anlamı "стрела"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

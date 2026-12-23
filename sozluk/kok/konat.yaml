@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: konat
+anlam: kelebek
+koken: belirsiz
+kavramlar:
+- kelebek
+etimoloji: Soyotça konat, Şorca konak 'kelebek'. Wiktionary (Başkurtça күбәләк maddesi) Kuzey Altayca
+  конак biçimini kepelek ile eş kökenli gösterir, ama ses gelişmesini açıklamaz.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: cjs, bicim: konak, yazi: қонақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": қонақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: konat, yazi: қонат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": қонат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

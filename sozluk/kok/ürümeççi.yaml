@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ürümeççi
+anlam: kelebek
+koken: türkçe
+kavramlar:
+- kelebek
+etimoloji: Sahaca ürüme 'zar, ince deri' sözünden; Wiktionary (үрүмэччи maddesi) ör- 'örmek' köküne
+  bağlar.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: sah, bicim: ürümeççi, yazi: үрүмэччи, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''butterfly'': лыах/үрүмэччи; Elegant Lexicon, "butterfly": үрүмэччи; apertium-sah.sah.lexc: anlamı "butterfly"', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

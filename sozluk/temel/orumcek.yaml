@@ -1,0 +1,93 @@
+kavram: örümcek
+ingilizce: spider
+anlam: Ağ ören sekiz bacaklı hayvan.
+dogrulandi: false
+kokler:
+- kok: örümçek
+  koken: türkçe
+  ana_turkce: '*ȫrmekči'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; northeuralex;
+    tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/örümçek.yaml).
+  tarihi:
+    otk: örümçik
+    xqa: örümçek
+    qwm: örümçik
+    chg: örgemçi
+  bicimler:
+    aze: hörümçäk
+    bak: ürmäkse
+    crh: örümçek
+    duha: eeremcäk
+    gag: örümcäk
+    kaa: örmekşi
+    kaz: örmekşi
+    kim: eremcik
+    kjh: irimcik
+    nog: ermekşen
+    soyot: eremcik
+    sty: ürmäktse
+    tat: ürmäküç
+    tur: örümcek
+    tyv: eeremçik
+    uum: örümçek
+    uzb: örgimçak
+    chv: ereşmen
+- kok: bög
+  koken: türkçe
+  ana_turkce: '*bȫg'
+  kaynak: dankoff-kelly; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bög.yaml).
+  bicimler:
+    crh:
+      bicim: biy
+      tercih: 0.5
+    kum:
+      bicim: miyama
+      tercih: 0.5
+    nog:
+      bicim: biy
+      tercih: 0.5
+    tuk: möy
+    uum:
+      bicim: biy
+      tercih: 0.5
+- kok: yörgemiş
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yörgemiş.yaml).
+  bicimler:
+    alt: yörgömöş
+    kir: jörgömüş
+    ybe: yörın𝼝ı
+- kok: ömüçük
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ömüçük.yaml).
+  bicimler:
+    uig: ömüçük
+- kok: ankabut
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ankabut.yaml).
+  bicimler:
+    kum:
+      bicim: ankabut
+      tercih: 0.5
+    tuk:
+      bicim: leñkewut
+      tercih: 0.5
+- kok: kılavula
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kılavula.yaml).
+  bicimler:
+    kdr: kılabıla
+- kok: ooğuy
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ooğuy.yaml).
+  bicimler:
+    sah: ooğuy
+yok: []
+tarihi_yok: []

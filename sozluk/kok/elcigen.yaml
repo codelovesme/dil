@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: elcigen
+anlam: eşek
+koken: alıntı:mn
+kavramlar:
+- esek
+etimoloji: Moğolca elǰigen 'eşek' sözünden (Wiktionary, Tuvaca элчиген maddesi); Moğolca sözün de
+  Türkçe eşgek ile ilgili olduğu düşünülür. Şeyh Süleyman Çağatayca için ilçigen biçimini verir.
+  Alıntı olduğu için seçilmez.
+kaynak: seyh-suleyman-durgut; elegant-lexicon
+
+taniklar:
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: ilçigen, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde ilçigen', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: atv, bicim: elyigen, yazi: элјиген, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "donkey": элјиген', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: ılcıgın, yazi: ĭljĭgĭn, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "donkey": ĭljĭgĭn', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: elcigän, yazi: эльҷигән, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "donkey": эльҷигән', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: elçigen, yazi: элчиген, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "donkey": элчиген; apertium-tyv.tyv.lexc: anlamı "осёл"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

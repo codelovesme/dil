@@ -1,0 +1,102 @@
+kavram: ok
+ingilizce: arrow
+anlam: Yayla atılan, ucu sivri ince çubuk.
+dogrulandi: false
+kokler:
+- kok: ok
+  koken: türkçe
+  ana_turkce: '*ok'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; wiktionary-ana-turkce; northeuralex;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ok.yaml).
+  tarihi:
+    otk: ok
+    xqa: ok
+    chg: ok
+  bicimler:
+    alt: ok
+    aze: ox
+    bak: uk
+    clw: ok
+    crh: ok
+    duha: ok
+    fuyu: ox
+    gag: ok
+    kaa: ok
+    kaz:
+      bicim: ok
+      tercih: 0.5
+    kerkuk: ox
+    kjh: ux
+    kum: ok
+    nog: ok
+    sah:
+      bicim: ox
+      tercih: 0.5
+    slr: ox
+    sty: uk
+    sty-baraba: ok
+    tat: uk
+    tuk: ok
+    tur: ok
+    uig: ok
+    uum: ox
+    uzb: ök
+    ybe: ok
+    chv: uxă yĕppi
+    kdr: ok
+    kir:
+      bicim: ok
+      tercih: 0.5
+    tyv:
+      bicim: ok
+      tercih: 0.5
+- kok: soğan-ok
+  koken: türkçe
+  ana_turkce: '*sagun'
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/soğan-ok.yaml).
+  bicimler:
+    alt: sogon
+    atv: soon
+    cjs: soğan
+    kim: soğun
+    kjh: soğan
+    soyot: soğın
+    tyv: sogun
+- kok: cebe
+  koken: alıntı:mn
+  kaynak: northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cebe.yaml).
+  bicimler:
+    kaz: jebe
+    kir: jebe
+- kok: onoğos
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/onoğos.yaml).
+  bicimler:
+    dlg: onogos
+    sah: onoğos
+- kok: sadak
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sadak.yaml).
+  bicimler:
+    krc: sadak
+- kok: şĕmren
+  koken: türkçe
+  kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şĕmren.yaml).
+  bicimler:
+    chv:
+      bicim: şĕmren
+      tercih: 0.5
+- kok: tīr
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tīr.yaml).
+  bicimler:
+    klj: tir
+yok: []
+tarihi_yok: []

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: korak
+anlam: karga
+koken: türkçe
+kavramlar:
+- karga
+etimoloji: Çuvaşça kurak 'ekin kargası'; ula kurak 'alaca karga'. Fedotov (КУРАК maddesi) xura 'kara'
+  ile, Räsänen (s. 237) karga ile birleştirir; Fedotov ses taklidi olasılığını da anar.
+kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji
+
+taniklar:
+  - {dil: chv, bicim: ula kurak, yazi: ула курак, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji, atif: 'NorthEuraLex ''crow'': ула курак; Elegant Lexicon, "crow": ула курак; Fedotov, madde КУРАК; rasanen: Räsänen 1969, s. 237: korak', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

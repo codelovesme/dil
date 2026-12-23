@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tirsgek
+anlam: dirsek
+koken: türkçe
+ana_turkce: '*tīrsgäk'
+kavramlar:
+- dirsek
+etimoloji: Ana Türkçe *tīŕ 'diz' sözünden *tirsgäk 'dirsek' (Clauson s. 553; Nişanyan; Wiktionary).
+kaynak: clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce; northeuralex; elegant-lexicon;
+  tdk-portal; nisanyan
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: tirsgek, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 553; Dankoff & Kelly 1985, dizin, madde tirsgäk 628', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: tirsek, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde tirsek', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: alt, bicim: tirsek, yazi: тирсек, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: dirsäk, yazi: dirsǝk, kaynak: northeuralex; elegant-lexicon; wiktionary-ana-turkce, atif: 'NorthEuraLex ''elbow'': dirsək; Elegant Lexicon, "elbow": dirsǝk; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: terhäk, yazi: терһәк, kaynak: northeuralex; elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''elbow'': терһәк; Elegant Lexicon, "elbow": терһәк; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: tirsek, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "elbow": tirsek; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: dirsek, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "elbow": dirsek; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: tirsek, yazi: тірсек, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kerkuk, bicim: dirseg, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": dirseg', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: tirsek, yazi: тирсек, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: klj, bicim: tirsäk, yazi: tīrsäk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": tīrsäk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: dirsäk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": dirsäk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: tirsek, yazi: тирсек, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "elbow": тирсек; apertium-kum.kum.lexc: anlamı "локоть"; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: qxq, bicim: dirsäg, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": dirsäg', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: tersäk, yazi: терсәк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": терсәк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: tersäk, yazi: терсәк, kaynak: northeuralex; elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''elbow'': терсәк; Elegant Lexicon, "elbow": терсәк; apertium-tat.tat.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: tirsek, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "elbow": tirsek; apertium-tuk.tuk.lexc: anlamı "elbow"; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: dirsek, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''elbow'': dirsek; Elegant Lexicon, "elbow": dirsek; TDK Güncel Türkçe Sözlük, madde dirsek; Nişanyan Sözlük, madde dirsek; apertium-tur.tur.lexc: anlamı "elbow"; tatoeba tur_sentences: 13 kez; UD_Turkish-BOUN/IMST: baş biçim; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, wiktionary-ana-turkce]}}
+  - {dil: uum, bicim: tirsek, yazi: тирсек, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "elbow": тирсек; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: tirsak, kaynak: northeuralex; elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex ''elbow'': tirsak; Elegant Lexicon, "elbow": tirsak; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tirsgäk; sayfanın kaynakları: clauson, dlt', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

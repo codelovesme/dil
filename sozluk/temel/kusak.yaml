@@ -1,0 +1,117 @@
+kavram: kuşak
+ingilizce: belt
+anlam: Bele bağlanan kuşak ya da kemer.
+dogrulandi: false
+kokler:
+- kok: kur
+  koken: türkçe
+  ana_turkce: '*kur'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kur.yaml).
+  tarihi:
+    otk: kur
+    xqa: kur
+    qwm: kur
+  bicimler:
+    alt: kur
+    atv: kur
+    cjs: kur
+    clw: kur
+    dlg: kur
+    fuyu: kur
+    kir:
+      bicim: kur
+      tercih: 0.25
+    kjh: xur
+    sah: kur
+    soyot: kur
+    tyv: kur
+- kok: kuşak
+  koken: türkçe
+  ana_turkce: '*kuršak'
+  kaynak: wiktionary-ana-turkce; elegant-lexicon; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuşak.yaml).
+  bicimler:
+    aze:
+      bicim: kurşak
+      tercih: 0.5
+    crh: kuşak
+    gag: kuşak
+    kerkuk: kurşağ
+    tuk: guşak
+    tur:
+      bicim: kuşak
+      tercih: 0.5
+    uum: xuşax
+- kok: bel-bağ
+  koken: türkçe
+  kaynak: elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bel-bağ.yaml).
+  bicimler:
+    bak: bilbau
+    ili: belwaw
+    kaa: belbeö
+    kaz: belbeu
+    kdr: beli-bav
+    kir: bel boo
+    krc: belibau
+    kum: belbav
+    nog: belbav
+    sty: pilbau
+    tat: bilbau
+    uig: bälbağ
+    uum: belbav
+- kok: kayış
+  koken: türkçe
+  ana_turkce: '*kadïš'
+  kaynak: clauson; northeuralex; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kayış.yaml).
+  bicimler:
+    bak:
+      bicim: kayış
+      tercih: 0.5
+    crh:
+      bicim: kayış
+      tercih: 0.5
+    kaa:
+      bicim: kayıs
+      tercih: 0.5
+- kok: kemer
+  koken: alıntı:fa
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kemer.yaml).
+  bicimler:
+    aze: kämär
+    gag: kemer
+    kerkuk: kemer
+    klj: kämärbänd
+    tur: kemer
+    uzb: kamar
+- kok: bel
+  koken: türkçe
+  kaynak: savelyev-turkic; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bel.yaml).
+  bicimler:
+    kdr:
+      bicim: bel
+      tercih: 0.25
+    uum:
+      bicim: bel
+      tercih: 0.25
+- kok: pişixxi
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pişixxi.yaml).
+  bicimler:
+    chv: pişixxi
+- kok: tasma
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tasma.yaml).
+  bicimler:
+    uzb:
+      bicim: tasma
+      tercih: 0.5
+yok: []
+tarihi_yok: []

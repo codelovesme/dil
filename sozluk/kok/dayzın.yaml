@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: dayzın
+anlam: düşman
+koken: alıntı:mn
+kavramlar:
+- dusman
+etimoloji: Moğolca dayisun 'düşman' sözünden (Tatarintsev, дайзын maddesi; Wiktionary). Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: soyot, bicim: dayzın, yazi: дайзын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "enemy": дайзын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: dayzın, yazi: дайзын, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "enemy": дайзын; Tatarintsev, madde дайзын; apertium-tyv.tyv.lexc: anlamı "враг"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+
+yok: {}
+tarihi_yok: {}

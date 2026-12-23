@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tugul
+anlam: buzağı
+koken: belirsiz
+kavramlar:
+- buzagi
+etimoloji: Moğolca tugul 'buzağı' sözüyle aynı görünür; Tofaca, Soyotça ve Fuyu Kırgızcasında yaşar.
+  Alıntı olduğunu söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: fuyu, bicim: duxul, yazi: duhul, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "calf": duhul', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: tuğul, yazi: туғул, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "calf": туғул', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: tuğul, yazi: туғул, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "calf": туғул', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

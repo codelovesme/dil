@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: toktı
+anlam: altı aylık ya da bir yaşında kuzu, toklu
+koken: türkçe
+kavramlar:
+- kuzu
+etimoloji: Eski Türkçe toklı 'altı aylık kuzu' (Clauson s. 469; Dankoff ve Kelly, madde 217). Başkurtça
+  ve Sarı Uygurcada 'kuzu' için de verilir.
+kaynak: clauson; dankoff-kelly; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: toklı, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 469; Dankoff & Kelly 1985, dizin, madde toqli 217', anlam: altı aylık kuzu, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: bak, bicim: tuktı, yazi: туҡты, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "lamb": туҡты; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: toktı, yazi: toʰqtï, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lamb": toʰqtï', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

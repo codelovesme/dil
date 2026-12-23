@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: lörüö
+anlam: kelebek
+koken: belirsiz
+kavramlar:
+- kelebek
+etimoloji: Dolganca lörüö 'kelebek'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: dlg, bicim: lörüö, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": lörüö', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

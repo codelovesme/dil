@@ -1,0 +1,78 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[frog]], [[toad]]
+# [[tortoise]], [[turtle]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Alternative reconstructions====
+* {{alter|trk-pro|*bākka}}
+
+====Derived terms====
+* {{l|trk-pro|*kurbāka|*kur-bāka}}
+
+====Descendants====
+* Oghur:
+** {{desc|hu|béka|bor=1}} <ref>{{R:Gombocz 1912}}</ref>
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* Arghu:
+** {{desc|klj|bâqa}}
+* {{desc|trk-ogz-pro|*baɣa}}
+** West Oghuz:
+*** {{desc|trk-oat}}
+**** {{desc|az|bağa}}
+**** {{desc|ota}}
+***** {{desc|tr|bağa}}
+** East Oghuz:
+*** {{desc|slr|bağa}}
+*** {{desc|tk|gurbāga|der=1}}
+* Karluk:
+** {{desc|xqa|tr=baqa}}
+*** {{desc|chg|tr=baqa}}
+**** {{desc|uz|baqa}}
+***** {{desc|prs|بَقَه|bor=1}}
+**** {{desc|ug|پاقا}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|баҡа}}
+*** {{desc|tt|бака}}
+** West Kipchak:
+*** {{desc|crh|baqa}}
+*** {{desc|krc|макъа}}
+*** {{desc|kum|бакъа}}
+** South Kipchak:
+*** {{desc|kaa|бақа}}
+*** {{desc|kk|бақа}}
+*** {{desc|nog|бака|tr=baka}}
+** East Kipchak:
+*** {{desc|ky|бака}}
+*** {{desc|alt|бака}}
+* Siberian:
+** {{desctree|oui|𐽼𐽰𐽲𐽰|ts=baḳa}}
+** North Siberian:
+*** {{desc|dlg|бага|tr=baga}}
+*** {{desc|sah|баҕа}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|пага}}
+**** {{desc|kim|баға|tr=bağa}}
+*** Yenisei:
+**** {{desc|clw|маға|tr=mağa}}
+**** {{desc|kjh|паға}}
+**** {{desc|cjs|паға|tr=pağa}}
+*** {{desc|atv|пага}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=311-312; 646-647}}
+* {{R:trk:VEWT|page=58}}
+
+{{C|trk-pro|Reptiles}}

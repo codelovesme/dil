@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bärän
+anlam: kuzu
+koken: belirsiz
+kavramlar:
+- kuzu
+etimoloji: Tatarca bärän 'kuzu'. Farsça barra 'kuzu' ya da Rusça баран 'koç' sözünden alıntı gibi
+  görünür; bunu söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tat, bicim: bärän, yazi: бәрән, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "lamb": бәрән; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 8 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: osyol
+anlam: eşek
+koken: alıntı:ru
+kavramlar:
+- esek
+etimoloji: Rusça осёл 'eşek' sözünden (Wiktionary, Sahaca осёл maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kjh, bicim: osyol, yazi: осёл, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "donkey": осёл', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: osyol, yazi: осёл, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "donkey": осёл', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

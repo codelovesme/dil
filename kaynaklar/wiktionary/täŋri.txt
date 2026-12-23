@@ -1,0 +1,89 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+{{etymon|trk-pro|id=sky}}
+{{unc|trk-pro}}. Multiple theories have been posited over the years with no consensus. See Doerfer (1965) for more.
+
+Most notably, Vovin has suggested a {{der|trk-pro|qfa-yen-pro|-|nocat=1}} origin<ref>{{cite-journal|en|last=Vovin|first=Alexander|title=Did the Xiongnu speak a Yeniseian language? Part 2: Vocabulary|url=https://www.academia.edu/1804191|year=2003|journal=Altaica Budapestinensia MMII: proceedings of the 45th Permanent International Altaistic Conference (PIAC), Budapest, Hungary, June 23-28, 2002|archiveurl=https://web.archive.org/web/20241213181606/https://www.academia.edu/1804191|archivedate=13 December 2024}}</ref><ref>{{R:yen:Werner:2002|page=309|vol=2|entry=tɨŋal's'/tɨŋgal's'}}</ref><ref>{{R:qfa-yen:Vajda-Werner:2022|page=934|entry=*tʰɯŋgʌl|vol=2}}</ref>.
+
+More at [[w:Tengri#Name|Tengri]].
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[sky]]
+# {{lb|trk-pro|religion}} [[god]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Descendants====
+* {{desc|mis-xnu|unc=1|撐犁|tr=*rtʰaːŋ.riːl}}<ref>{{R:trk:Dybo:2014|page=8}}</ref>
+* {{desc|trk-ogr|*teŋri}}
+** Late-{{desc|trk-ogr|*teɣri}}
+*** {{desc|trk-bul-pro|*tewri/*tawrï}}
+**** {{desc|xbo-dan|Ταγγρα|tr=Taɣra}}
+**** {{desc|xbo-vol|*täü̯ri}}
+***** {{desc|cv-mid|*tåu̯ri}}
+****** {{desc|cv-ana|турӑ}}
+****** {{desc|cv-vir|торӑ}}
+* {{desc|trk-cmn-pro|*teŋri}}
+** {{desc|xgn-pro|*taŋgarag|bor=1|unc=1|t=oath}}
+*** {{desc|xng|ᠲᠠᠩᠭᠠᠷᠢᠭ}}
+**** {{desc|mn|тангараг}}
+**** {{desc|mnc|bor=1|tr=taŋgarik}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desctree|trk-oat|تكری|tr=teŋri}}
+*** {{desc|crh|tañrı|bor=1}}
+*** → Crimean {{desc|kdr|танри|танъры}}
+*** {{desc|jct|taŋrï|bor=1}}
+** {{desc|slr|danru}}
+** {{desc|tk|taňry}}
+* {{desc|trk-kar}}
+** {{desc|xqa|تَنْكْرٖى|tr=tankrī|ts=teŋri}}
+*** {{desc|zkh|تنکری|ts=täŋri, teŋri|tr=tnkry}}
+**** {{desc|chg|تینگری|tr=teŋri|تنکری|tr2=täŋri}}
+***** {{desc|uz|tangri}}
+***** {{desc|ug|تەڭرى}}
+* {{desc|trk-kip}}
+** North Kipchak
+*** {{desc|ba|тәңре|тәре}}
+*** {{desc|tt|тәңре}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-cum|teꝯri|tengri}}
+**** {{desc|qwm-mam|تنكري}}
+**** {{desc|kum|тенгири}}
+**** {{desc|krc|тейри}}
+**** {{desc|kdr|тэнъри|тэнри|тэндри}}
+**** {{desc|jct|teŋri}}
+** {{desc|trk-kno}}
+*** {{desc|kaa|тәңир}}
+*** {{desc|kk|тәңір|тәйірі}}
+*** {{desc|nog|таьнъир}}
+** {{desc|trk-kkp}}
+*** {{desc|alt|теҥери}}
+*** {{desc|ky|теңир|теңири}}
+* {{desc|trk-sib}}
+** {{desc|otk|𐱅𐰭𐰼𐰃|ts=täŋri}}
+** {{desctree|oui|𐾀𐽺𐽷𐽾𐽶|ts=täŋri}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|таҥара}}
+** {{desc|trk-ssb}}
+*** Yenisei:
+**** {{desc|kjh|тигiр}}
+**** {{desc|cjs|тегри|tr=tegri}}
+*** Sayan:
+**** {{desc|tyv|дээр}}
+**** {{desc|trk-dkh||tr=teer}}
+**** {{desc|kim|дээрі}}
+*** {{desc|atv|тегре|тенъери|qq=Kumandy-Kizhi}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:cv:Agyagasi:2019|page=240}}
+* {{R:trk:Clauson|page=523-524|entry=teŋri:}}
+* {{R:TMN|vol=II|page=577-585|entry=944. تنکری (tängrī)}}
+* {{R:trk:VEWT|page=474}}

@@ -1,0 +1,20 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kemer
+anlam: kemer
+koken: alıntı:fa
+kavramlar:
+- kusak
+etimoloji: Farsça kamar 'kemer, bel' sözünden (Nişanyan; Räsänen s. 228; Wiktionary). Alıntı olduğu
+  için seçilmez.
+kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: kämär, yazi: kəmər, kaynak: northeuralex; elegant-lexicon; tatoeba, atif: 'NorthEuraLex ''belt'': kəmər; Elegant Lexicon, "belt": kəmər; tatoeba aze_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tatoeba], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: gag, bicim: kemer, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": kemer', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: kemer, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": kemer', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: kämärbänd, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "belt": kämärbänd', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: kemer, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "belt": kemer; TDK Güncel Türkçe Sözlük, madde kemer; Nişanyan Sözlük, madde kemer; apertium-tur.tur.lexc: anlamı "belt"; tatoeba tur_sentences: 45 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: uzb, bicim: kamar, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "belt": kamar; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

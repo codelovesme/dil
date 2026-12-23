@@ -1,0 +1,85 @@
+kavram: yay (silah)
+ingilizce: bow (weapon)
+anlam: Ok atmaya yarayan, iki ucuna kiriş gerilmiş eğri çubuk.
+dogrulandi: false
+kokler:
+- kok: ya
+  koken: türkçe
+  ana_turkce: '*yā'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; northeuralex;
+    wiktionary-ana-turkce; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ya.yaml).
+  tarihi:
+    otk: ya
+    xqa: ya
+    qwm: ya
+  bicimler:
+    atv: yaa
+    aze: yay
+    cjs: çaçak
+    crh: yay
+    dlg: saa
+    duha: caycak
+    fuyu: ca
+    gag: yay
+    kdr: yay
+    kerkuk: yay
+    kim: ça
+    kir: jaa
+    krc: caya
+    kum: jaya
+    nog: yay
+    sah: aya
+    slr: ya
+    soyot: çacak
+    tat: cäya
+    tuk: yay
+    tur: yay
+    tyv: ça
+    uig: ya
+    uum: yay
+    uzb: yoy
+    ybe: ja
+    chv:
+      bicim: ukşu
+      tercih: 0.5
+    bak: yäyä
+    alt:
+      bicim: ok jaa
+      tercih: 0.5
+    kaa: okjay
+    kjh: oxçaa
+    kaz:
+      bicim: jak
+      tercih: 0.5
+- kok: sadak
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sadak.yaml).
+  bicimler:
+    alt: saadak
+    atv: saadak
+    kaz: sadak
+    krc: sadak caya
+    sty-baraba: sadak
+- kok: ok
+  koken: türkçe
+  ana_turkce: '*ok'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; wiktionary-ana-turkce; northeuralex;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ok.yaml).
+  bicimler:
+    chv: uxă
+    sah: ox
+    ybe: ok
+- kok: kamān
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kamān.yaml).
+  bicimler:
+    aze:
+      bicim: kaman
+      tercih: 0.5
+    klj: kȧman
+yok: []
+tarihi_yok: []

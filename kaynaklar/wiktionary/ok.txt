@@ -1,0 +1,78 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{unk|trk-pro}}. Perhaps [[Appendix:Glossary#onomatopoeic|onomatopoeic]], imitative of the landing sound of an arrow.
+
+{{w|Gerard Clauson|Clauson}} states that, owing to the supposed ceremonial and ritual uses of arrows in Turkic cultures, the word for arrow may have influenced {{m|trk-pro|*ōk|t=kin, sub-tribe, clan}} and {{m|trk-pro|*ōk|t=shared inheritance}}.
+
+According to {{w|Martti Räsänen|Räsänen}}, this word may be related to {{noncog|fi|oka|t=thorn}} and {{noncog|hu|fok|t=back of an ax or knife, eye of a needle/ax, peak}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[arrow]], [[shaft]]
+# {{lb|trk-pro|Common Turkic}} [[axle]], [[rolling-pin]]
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Coordinate terms====
+* {{l|trk-pro|*yā|t=bow}}
+
+====Descendants====
+* {{desc|trk-ogr|*ōχ}}<ref>{{R:cv:Agyagasi:2019|page=206}}</ref>
+** {{desc|trk-bul-pro|*āχ}}<ref>{{R:cv:Agyagasi:2019|page=206}}</ref>
+*** {{desc|cv-mid|*åχă}}<ref>{{R:cv:Agyagasi:2019|page=176}}</ref>
+**** {{desc|cv-ana|ухӑ|t=bow, arrow}}
+**** {{desc|cv-vir|охӑ|t=bow}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desctree|trk-oat|tr=oq|اوق}}
+** {{desc|tk|ok}}
+** {{desc|slr|oq}}
+* Karluk:
+** {{desc|xqa|اُق|tr=ok}}<ref>{{R:xqa:DLT|page=37|vol=1}}</ref>
+*** {{desc|ug|ئوق}}
+*** {{desc|uz|oʻq}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|уҡ|tr=uq}}
+*** {{desc|tt|ук|tr=uq}}
+** {{desc|trk-kcu}}
+*** {{desc|crh|oq}}
+*** {{desc|kum|окъ}}
+*** {{desc|kdr|ок|tr=oq}}
+** {{desc|trk-kno}}
+**** {{desc|kk|оқ}}
+**** {{desc|nog|ок}}
+**** {{desc|kaa|oq}}
+*** {{desc|trk-kkp}}
+**** {{desc|ky|ок}}
+**** {{desc|alt|ок}}
+* {{desc|trk-sib}}
+** {{desc|otk-ork|𐰸|ts=ok}}
+** {{desc|otk-kir|𐰹|ts=ok}}
+** {{desc|oui|𐽰𐽳𐽲|ts=ok|t=arrow, hand of a sundial}}
+*** {{desc|ybe|ohq|tr=oʰq}}
+** North Siberian:
+*** {{desc|sah|ох}}
+** South Siberian:
+*** Yenisei:
+**** {{desc|kjh|ух}}
+**** {{desc|cjs|ух|tr=oq}}
+*** Sayan Turkic:
+**** {{desc|trk-dkh|ok}}
+*** {{desc|atv|ок}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=76|entry=(1) ok}}
+* {{R:otk:DTS|page=368-369|OQ (I)}}
+* {{R:trk:Rasanen|page=359|(atü. uig. usw.) ok}}
+* {{R:trk:ESTJa|page=437|vol=1|(I) ОҚ/OQ}}
+* {{R:tr:Tietze|vol=6|page=121-122|oh (II), oh (III)}}
+
+{{top|trk-pro|Archery|Tools}}

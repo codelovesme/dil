@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çavsa
+anlam: dirsek
+koken: belirsiz
+kavramlar:
+- dirsek
+etimoloji: Çuvaşça çavsa 'dirsek'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: northeuralex; elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: çavsa, yazi: чавса, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''elbow'': чавса; Elegant Lexicon, "elbow": чавса; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

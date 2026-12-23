@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ooğuy
+anlam: örümcek
+koken: belirsiz
+kavramlar:
+- orumcek
+etimoloji: Sahaca ooğuy oğus 'örümcek'; ikinci söz oğus 'öküz'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: northeuralex
+
+taniklar:
+  - {dil: sah, bicim: ooğuy, yazi: ооҕуй, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''spider'': ооҕуй; apertium-sah.sah.lexc: anlamı "паук"; tatoeba sah_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
+
+yok: {}
+tarihi_yok: {}

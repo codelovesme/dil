@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: torpı
+anlam: bir yaşında buzağı
+koken: türkçe
+kavramlar:
+- buzagi
+etimoloji: Karahanlıca torpı 'bir yaşında buzağı' (Dankoff ve Kelly, madde 209). Kırgızca torpok
+  aynı köktendir; eşleme bizimdir.
+kaynak: dankoff-kelly; elegant-lexicon
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: torpı, kaynak: dankoff-kelly; elegant-lexicon, atif: 'Dankoff & Kelly 1985, dizin, madde torpi 209; Elegant Lexicon, "calf": torpi', anlam: bir yaşında buzağı, denetim: {durum: dogrulandi, bicim: [dankoff-kelly, elegant-lexicon], anlam: [dankoff-kelly, elegant-lexicon]}}
+  - {dil: kir, bicim: torpok, yazi: торпок, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "calf": торпок; apertium-kir.kir.lexc: anlamı "calf"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

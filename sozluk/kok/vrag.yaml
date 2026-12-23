@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: vrag
+anlam: düşman
+koken: alıntı:ru
+kavramlar:
+- dusman
+etimoloji: Rusça враг 'düşman' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: clw, bicim: vrak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "enemy": vrak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

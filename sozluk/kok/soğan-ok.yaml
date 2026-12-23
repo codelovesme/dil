@@ -1,0 +1,22 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: soğan-ok
+anlam: ok
+koken: türkçe
+ana_turkce: '*sagun'
+kavramlar:
+- ok
+etimoloji: Güney Sibirya dillerinde sogan ~ sogun 'ok'. Wiktionary (Tuvaca согун maddesi) StarLing'e
+  dayanarak Ana Türkçe *sagun kurar. Sebze adı soğan ayrı köktendir.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: sogon, yazi: согон, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "arrow": согон', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: soon, yazi: соон, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "arrow": соон', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: soğan, yazi: соған, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "arrow": соған', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: soğun, yazi: соғун, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "arrow": соғун', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: soğan, yazi: соған, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "arrow": соған; apertium-kjh.kjh.lexc: anlamı "стрела"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: soğın, yazi: соғын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "arrow": соғын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: sogun, yazi: согун, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "arrow": согун', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
