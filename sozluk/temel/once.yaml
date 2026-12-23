@@ -81,20 +81,20 @@ kokler:
       bicim: oldin
       tercih: 0.5
 - kok: murnay
-  koken: belirsiz
-  kaynak: ''
+  koken: türkçe
+  kaynak: tatarintsev-tuvaca
   not: Tanıklar sözlük maddesinde (sozluk/kok/murnay.yaml).
   bicimler:
     tyv: murnay
 - kok: urut
-  koken: belirsiz
-  kaynak: northeuralex
+  koken: alıntı:mn
+  kaynak: northeuralex; rasanen; sibirya-eski-sozlukler
   not: Tanıklar sözlük maddesinde (sozluk/kok/urut.yaml).
   bicimler:
     sah: urut
 - kok: malta
-  koken: belirsiz
-  kaynak: northeuralex
+  koken: türkçe
+  kaynak: northeuralex; cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/malta.yaml).
   bicimler:
     chv: maltan

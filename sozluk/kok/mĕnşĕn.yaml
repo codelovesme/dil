@@ -1,12 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: mĕnşĕn
 anlam: niçin
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - nicin
-etimoloji: Çuvaşça mĕn 'ne' + -şĕn 'için'. Türkçe ne için ile aynı kuruluştadır, ama ilk öge ayrı
-  bir kelimedir.
-kaynak: northeuralex
+etimoloji: 'Çuvaşça mĕn ''ne'' + -şĕn ''için''; Türkçe ne için ile aynı kuruluş. Fedotov (I, madde МӖН) mĕn''i Türkçe ne(n) köküne bağlar ve başka görüşler olduğunu da yazar; Yegorov (s. 133) aynı karşılaştırmayı verir.'
+kaynak: northeuralex; cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: mĕnşĕn, yazi: мӗншӗн, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''why'': ма/мӗншӗн; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 19 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}

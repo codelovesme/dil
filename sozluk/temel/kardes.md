@@ -27,8 +27,8 @@
 | [ini](../kok/ini.md) | türkçe | 0.12 (*ini*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~76 milyon (%39, *ini*) | *ini |
 | [bağır](../kok/bağır.md) | türkçe | -0.44 (*bawır*) | Çuvaşça %0 | Kazakça (1 hat) | ~84 milyon (%44, *bawır*) | *bagïr |
 | [uka](../kok/uka.md) | belirsiz | seçilemez | | | |  |
-| [tuñma](../kok/tuñma.md) | belirsiz | seçilemez | | | |  |
-| [ubay](../kok/ubay.md) | belirsiz | seçilemez | | | |  |
+| [tuñma](../kok/tuñma.md) | türkçe | -0.41 (*duñma*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *duñma*) |  |
+| [ubay](../kok/ubay.md) | türkçe | -0.40 (*ubay*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *ubay*) |  |
 
 - ⚠ Çuvaşça'daki *tuğan* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 
@@ -107,21 +107,21 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kerindaş | kerindaş | kerindaş | kerindaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | kerindaş ↑ | ini ↑ | kerindaş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *ini* (ini) | ini | *ini* (ini) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ini | ini | ini |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ini | ini | ini | ubay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ini | ini | ini | ubay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ini ↑ | ini ↑ | ini ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *xarındas* (karındaş) | *xarındas* (karındaş) | *xarındas* (karındaş) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | xarındas ↑ | xarındas ↑ | xarındas ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | xarındas ↑ | xarındas ↑ | xarındas ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | xarındas ↑ | xarındas ↑ | xarındas ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | xarındas ↑ | xarındas ↑ | xarındas ↑ | duñma |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xarındas ↑ | xarındas ↑ | xarındas ↑ | duñma |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | xarındas ↑ | xarındas ↑ | xarındas ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | xarındas ↑ | xarındas ↑ | xarındas ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | xarındas ↑ | xarındas ↑ | xarındas ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | xarındas ↑ | xarındas ↑ | xarındas ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | xarındas | xarındas | xarındas |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *ubay* (ubay) | ini | *ubay* (ubay) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ubay | *ubay* (ubay) | ubay | ubay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ubay | ubay | ubay | ubay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ubay ↑ | ini ↑ | ubay ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *duñma* (tuñma) | *xarındas* (karındaş) | *duñma* (tuñma) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | duñma ↑ | xarındas ↑ | duñma ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | duñma | *duñma* (tuñma) | duñma |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | duñma | duñma | duñma |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | duñma | duñma | duñma | duñma |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | duñma | duñma | duñma | duñma |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | duñma ↑ | duñma ↑ | duñma ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | duñma ↑ | duñma ↑ | duñma ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | duñma ↑ | duñma ↑ | duñma ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | duñma ↑ | duñma ↑ | duñma ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *xarındas* (karındaş) | xarındas | *xarındas* (karındaş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | xarındas | xarındas | xarındas | xarındas |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xarındas | xarındas | xarındas | xarındas |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | xarındas ↑ | xarındas ↑ | xarındas ↑ |  |
@@ -134,7 +134,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | karındaş | tuğan | ini | bağır | uka (belirsiz) | tuñma (belirsiz) | ubay (belirsiz) |
+| Kol | Dil | Ağız | karındaş | tuğan | ini | bağır | uka (belirsiz) | tuñma | ubay |
 |---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | tăvan (ödünç: tat) |  |  |  |  |  |
 | Halaç kolu | Halaçça |  |  |  | ini |  |  |  |  |

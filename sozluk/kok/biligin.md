@@ -5,7 +5,7 @@
 - **Anlam:** şimdi
 - **Köken:** belirsiz
 - **Kavramlar:** [simdi](../temel/simdi.yaml)
-- **Etimoloji:** Sahaca biligin 'şimdi'. Sonundaki -gin'in kün 'gün' olması olası; denetlenmedi.
+- **Etimoloji:** Sahaca biligin 'şimdi'. Pekarski (sütun 466) bili 'o, şu' + kün 'gün' ya da bu + ilki diye çözer, ama ikisini de soru işaretiyle verir. İkinci bir kaynak bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

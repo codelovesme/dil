@@ -5,7 +5,7 @@
 - **Anlam:** istemek
 - **Köken:** belirsiz
 - **Kavramlar:** [iste](../temel/iste.yaml)
-- **Etimoloji:** Kazakça qala-, Kırgızca kaala-, Karakalpakça qa'le- 'istemek'. Kökeni denetlenmedi.
+- **Etimoloji:** Kazakça qala-, Kırgızca kaala-, Karakalpakça qále- 'istemek'. Kaynaklar anlaşamaz: Räsänen (s. 224) Moğolca qala- sözünden, Wiktionary Farsça xâh 'istek' + -la- ekinden getirir. İkisi de alıntı sayar, ama kaynak dil çözülmediği için belirsiz bırakıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

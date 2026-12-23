@@ -4,8 +4,8 @@ anlam: Sahacada "o, bilinen"
 koken: belirsiz
 kavramlar:
 - su-isaret
-etimoloji: Sahaca bili 'o, sözü edilen'. bil- fiiliyle ilişkisi denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Sahaca bili ''o, sözü edilen''. Pekarski (sütun 464) soru işaretiyle bu + ilik diye çözer; Wiktionary aynı çözümü verir, ama bağımsız olup olmadığı bilinmiyor. bil- ''bilmek'' ile ilişki kuran kaynak yoktur.'
+kaynak: northeuralex; sibirya-eski-sozlukler; wiktionary-madde
 
 taniklar:
   - {dil: sah, bicim: bili, yazi: били, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''that'': били; apertium-sah.sah.lexc: anlamı "тот, тот самый"; tatoeba sah_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}

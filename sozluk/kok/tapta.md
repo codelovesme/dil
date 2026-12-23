@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tapta.yaml`](tapta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "sevmek"
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [sev](../temel/sev.yaml)
-- **Etimoloji:** Sahaca taptaa- 'sevmek'. Kökeni bu çalışmada araştırılmadı.
+- **Etimoloji:** Sahaca taptaa- 'sevmek'. Eski Uygurca tapla- 'beğenmek, hoşnut olmak' ile birleştirilir (Pekarski sütun 2561; Wiktionary); tap 'istek, hoşnutluk' + -la- (Räsänen s. 452). Pekarski Moğolca taγala- 'sevmek' ile de karşılaştırır.
 - **En eski tanık:** günümüz
 
 ## Kapsam

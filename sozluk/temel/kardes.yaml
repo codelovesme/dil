@@ -113,7 +113,7 @@ kokler:
     kaz: bawır
 - kok: uka
   koken: belirsiz
-  kaynak: northeuralex
+  kaynak: northeuralex; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/uka.yaml).
   bicimler:
     uzb: uka
@@ -121,14 +121,14 @@ kokler:
       bicim: uka
       tercih: 0.5
 - kok: tuñma
-  koken: belirsiz
-  kaynak: ''
+  koken: türkçe
+  kaynak: tatarintsev-tuvaca; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/tuñma.yaml).
   bicimler:
     tyv: duñma
 - kok: ubay
-  koken: belirsiz
-  kaynak: northeuralex
+  koken: türkçe
+  kaynak: northeuralex; rasanen; sibirya-eski-sozlukler
   not: Tanıklar sözlük maddesinde (sozluk/kok/ubay.yaml).
   bicimler:
     sah: ubay

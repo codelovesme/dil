@@ -67,25 +67,25 @@ kokler:
       tercih: 0.5
 - kok: çenli
   koken: belirsiz
-  kaynak: ''
+  kaynak: rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/çenli.yaml).
   bicimler:
     tuk: çenli
 - kok: çeyin
   koken: belirsiz
-  kaynak: ''
+  kaynak: estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/çeyin.yaml).
   bicimler:
     kir: çeyin
 - kok: tiklem
-  koken: belirsiz
-  kaynak: ''
+  koken: türkçe
+  kaynak: estja; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/tiklem.yaml).
   bicimler:
     bak: tiklem
 - kok: taran
   koken: belirsiz
-  kaynak: ''
+  kaynak: cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/taran.yaml).
   bicimler:
     chv: taran

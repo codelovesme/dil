@@ -5,7 +5,7 @@
 - **Anlam:** Sahaca ve Dolgancada "o" kişi zamiri; çoğulu kiniler
 - **Köken:** türkçe
 - **Kavramlar:** [onlar](../temel/onlar.yaml)
-- **Etimoloji:** Sahaca ve Dolgancada üçüncü şahıs zamiri ol değil kini'dir; çoğulu -LAr ekiyle kiniler. Bu gövdenin kökeni bu çalışmada araştırılmadı.
+- **Etimoloji:** Sahaca kini 'o'. kentü 'kendi' sözünden (Räsänen s. 252; Wiktionary *kentü). Pekarski (sütun 1093) köken vermez. Üçüncü kişi zamiri olarak kullanılması Sahacaya özgüdür.
 - **En eski tanık:** günümüz
 
 ## Kapsam

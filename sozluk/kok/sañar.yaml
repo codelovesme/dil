@@ -4,8 +4,8 @@ anlam: konuşmak
 koken: belirsiz
 kavramlar:
 - soyle
-etimoloji: Sahaca sañar- 'konuşmak', saña 'söz, dil'. Kökeni denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Sahaca sañar- ''konuşmak'', saña ''ses, söz'' adından. Pekarski (sütun 2083) Türkçe yañğır- ''ses çıkarmak'' ve Moğolca ǰaŋγura- ''bağırmak'' ile karşılaştırır; Wiktionary de kararsızdır. Türkçe mi Moğolca mı olduğu çözülmedi.'
+kaynak: northeuralex; sibirya-eski-sozlukler; wiktionary-madde
 
 taniklar:
   - {dil: sah, bicim: sañar, yazi: саҥар, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''speak'': эт/саҥар; apertium-sah.sah.lexc: anlamı "to speak"; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}

@@ -84,7 +84,7 @@ kokler:
     chv: xal
 - kok: biligin
   koken: belirsiz
-  kaynak: northeuralex
+  kaynak: northeuralex; sibirya-eski-sozlukler
   not: Tanıklar sözlük maddesinde (sozluk/kok/biligin.yaml).
   bicimler:
     sah: biligin

@@ -134,7 +134,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [et](temel/et-ad.md) | meat, flesh | **et** | **et** | **et** | uyuşuyor |
 | [et-/kıl-](temel/et.md) | do, make | **et** | **et** | **et** | uyuşuyor |
 | [ev](temel/ev.md) | house | **ev** | **ev** | **ev** | uyuşuyor |
-| [evet](temel/evet.md) | yes | **evet** | **evet** | **evet** | uyuşuyor |
+| [evet](temel/evet.md) | yes | **äye** | **evet** | **evet** | ayrişiyor |
 | [gece](temel/gece.md) | night | **tün** | **gece** | **gece** | ayrişiyor |
 | [gel-](temel/gel.md) | come | **kel** | **kel** | **kel** | uyuşuyor |
 | [geniş](temel/genis.md) | wide | **keñ** | **keñ** | **keñ** | uyuşuyor |

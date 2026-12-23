@@ -5,7 +5,7 @@
 - **Anlam:** kadar
 - **Köken:** belirsiz
 - **Kavramlar:** [kadar](../temel/kadar.yaml)
-- **Etimoloji:** Kırgızca çeyin 'kadar'. Kökeni denetlenmedi.
+- **Etimoloji:** Kırgızca çeyin 'kadar'. Kazakça deyin ile benzer, ama ESTJa III deyin maddesinde Kırgızca çeyin'i anmaz. Wiktionary'de köken bilgisi bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

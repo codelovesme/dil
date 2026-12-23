@@ -5,7 +5,7 @@
 - **Anlam:** niçin
 - **Köken:** belirsiz
 - **Kavramlar:** [nicin](../temel/nicin.yaml)
-- **Etimoloji:** Sahaca toğo 'niçin', tuox 'ne' ile ilişkili görünür; denetlenmedi.
+- **Etimoloji:** Sahaca toğo 'niçin', tuox 'ne' zamirinin yönelme hâlidir (Pekarski sütun 2697); yapısı 'neye' demektir. tuox'un kendi kökeni bulunamadığı için belirsiz bırakıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -25,7 +25,7 @@
 | [kaç-soru](../kok/kaç-soru.md) | türkçe | -0.07 (*kaç*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~149 milyon (%77, *kaç*) |  |
 | [neçe](../kok/neçe.md) | türkçe | 0.54 (*neçe*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~147 milyon (%76, *neçe*) | *nǟčä |
 | [kança](../kok/kança.md) | türkçe | -0.21 (*kança*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~110 milyon (%57, *kança*) |  |
-| [mişe](../kok/mişe.md) | belirsiz | seçilemez | | | |  |
+| [mişe](../kok/mişe.md) | türkçe | -0.36 (*mişe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *mişe*) |  |
 
 **Büyük topluluklarda *neçe* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Kırım Tatarcası %0, Karakalpakça %0, Sahaca %0, Tuvaca %0, Kırgızca %50, Başkurtça %78, Uygurca %80, Tatarca %84, Karaçay-Malkarca %85, Azerbaycan Türkçesi %94, Türkmence %94, Kazakça %94, Özbekçe %94, Kumukça %100.
 
@@ -36,9 +36,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | neçe | neçe | neçe |  |
-| &nbsp;&nbsp;**Oğur kolu** | neçe ↑ | neçe ↑ | neçe ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | neçe ↑ | neçe ↑ | neçe ↑ | mişe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | neçe ↑ | neçe ↑ | neçe ↑ | mişe |
+| &nbsp;&nbsp;**Oğur kolu** | *mişe* (mişe) | *mişe* (mişe) | *mişe* (mişe) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | mişe | mişe | mişe | mişe |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | mişe | mişe | mişe | mişe |
 | &nbsp;&nbsp;**Ortak Türkçe** | neçe | neçe | neçe |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | näççä | näççä | näççä |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | näççä | näççä | näççä | näççä |
@@ -129,7 +129,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | kaç-soru | neçe | kança | mişe (belirsiz) |
+| Kol | Dil | Ağız | kaç-soru | neçe | kança | mişe |
 |---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  |  | mişe |
 | Halaç kolu | Halaçça |  |  | näççä |  |  |

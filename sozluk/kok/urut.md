@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`urut.yaml`](urut.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** önce
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [once](../temel/once.yaml)
-- **Etimoloji:** Sahaca urut 'önce'. Kökeni denetlenmedi.
+- **Etimoloji:** Sahaca urut 'önce'. Moğolca uri-da, urid 'önce, ileride' sözünden (Räsänen s. 516; Pekarski sütun 3073 aynı karşılaştırmayı verir). Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

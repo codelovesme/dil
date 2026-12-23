@@ -4,8 +4,8 @@ anlam: küçük kardeş
 koken: belirsiz
 kavramlar:
 - kardes
-etimoloji: Özbekçe uka, Uygurca uka 'küçük erkek kardeş'. Kökeni denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Özbekçe uka, Uygurca uka ''küçük erkek kardeş''. Räsänen (s. 370) Çağatayca ve Doğu Türkçesi ökä ''küçük kardeş'' biçimini verir, köken göstermez. Wiktionary''de de köken yoktur.'
+kaynak: northeuralex; rasanen; wiktionary-madde
 
 taniklar:
   - {dil: uzb, bicim: uka, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''brother'': og''a/uka; apertium-uzb.uzb.lexc: anlamı "younger brother"; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}

@@ -5,7 +5,7 @@
 - **Anlam:** niçin
 - **Köken:** belirsiz
 - **Kavramlar:** [nicin](../temel/nicin.yaml)
-- **Etimoloji:** Tuvaca çop 'niçin'. çü 'ne' ile ilişkili görünür; denetlenmedi.
+- **Etimoloji:** Tuvaca çop 'niçin'. çü 'ne' ile ilişkili görünür, kaynak bulunamadı. Wiktionary'de köken bilgisi bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

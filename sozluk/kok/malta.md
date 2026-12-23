@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`malta.yaml`](malta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** önce
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [once](../temel/once.yaml)
-- **Etimoloji:** Çuvaşça malta / maltan 'önce', mal 'ön' + bulunma ve çıkma eki. Kökeni denetlenmedi.
+- **Etimoloji:** Çuvaşça malta / maltan 'önce', mal 'ön' + bulunma ya da çıkma eki. mal, um 'ön' + al 'ön' birleşmesinden açıklanır (Yegorov s. 128; Fedotov I, madde МАЛ). al 'ön' Türkçedir (Kazakça alda, Özbekçe olga ile karşılaştırılır).
 - **En eski tanık:** günümüz
 
 ## Kapsam

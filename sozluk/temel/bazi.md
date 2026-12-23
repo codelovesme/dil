@@ -24,10 +24,10 @@
 |---|---|---|---|---|---|---|
 | [bazı](../kok/bazı.md) | alıntı:ar | seçilemez | | | |  |
 | [kaybir](../kok/kaybir.md) | türkçe | -0.04 (*kaybir*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~103 milyon (%53, *käbir*) |  |
-| [kezik](../kok/kezik.md) | belirsiz | seçilemez | | | |  |
+| [kezik](../kok/kezik.md) | türkçe | -0.44 (*kezik*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~67 milyon (%34, *kezik*) |  |
 | [çamdık](../kok/çamdık.md) | belirsiz | seçilemez | | | |  |
 | [sorox](../kok/sorox.md) | belirsiz | seçilemez | | | |  |
-| [xăş](../kok/xăş.md) | belirsiz | seçilemez | | | |  |
+| [xăş](../kok/xăş.md) | türkçe | -0.33 (*xăş*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *xăş*) |  |
 
 - ⚠ **Canlandırma:** *kaybir* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -40,9 +40,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kaybir | keybir | käbir |  |
-| &nbsp;&nbsp;**Oğur kolu** | kaybir ↑ | keybir ↑ | käbir ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kaybir ↑ | keybir ↑ | käbir ↑ | xăş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ | xăş |
+| &nbsp;&nbsp;**Oğur kolu** | *xăş* (xăş) | *xăş* (xăş) | *xăş* (xăş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | xăş | xăş | xăş | xăş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xăş | xăş | xăş | xăş |
 | &nbsp;&nbsp;**Ortak Türkçe** | kaybir | keybir | käbir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kaybir ↑ | keybir ↑ | käbir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kaybir ↑ | keybir ↑ | käbir ↑ |  |
@@ -96,8 +96,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | keebir | keebir | keebir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | keebir | keebir | keebir | keebir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keebir | keebir | keebir | keebir |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | keebir ↑ | keebir ↑ | keebir ↑ | kezik |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keebir ↑ | keebir ↑ | keebir ↑ | kezik |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *kezik* (kezik) | *kezik* (kezik) | *kezik* (kezik) | kezik |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kezik | kezik | kezik | kezik |
 | &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | kaybir ↑ | keybir ↑ | käbir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | kaybir ↑ | keybir ↑ | käbir ↑ | bazi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaybir ↑ | keybir ↑ | käbir ↑ | bazi |
@@ -133,7 +133,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | bazı (alıntı:ar) | kaybir | kezik (belirsiz) | çamdık (belirsiz) | sorox (belirsiz) | xăş (belirsiz) |
+| Kol | Dil | Ağız | bazı (alıntı:ar) | kaybir | kezik | çamdık (belirsiz) | sorox (belirsiz) | xăş |
 |---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  |  |  |  | xăş |
 | Oğuz kolu | Türkiye Türkçesi |  | bazı |  |  |  |  |  |

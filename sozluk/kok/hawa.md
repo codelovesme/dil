@@ -5,7 +5,7 @@
 - **Anlam:** evet
 - **Köken:** belirsiz
 - **Kavramlar:** [evet](../temel/evet.yaml)
-- **Etimoloji:** Türkmence hawa ve Karakalpakça awa 'evet'. Bağlantı ve köken denetlenmedi.
+- **Etimoloji:** Türkmence hawa ve Karakalpakça awa 'evet'. Wiktionary awa'yı Kırgızca ooba ile aynı kökte toplar (*ebe 'iyi', EDAL'a dayanarak). Türkmence hawa'yı bağlayan ve ikinci bir kaynak bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

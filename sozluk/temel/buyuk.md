@@ -24,9 +24,9 @@
 |---|---|---|---|---|---|---|
 | [uluğ](../kok/uluğ.md) | türkçe | 0.40 (*uluğ*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~85 milyon (%44, *uluğ*) | *uluɣ |
 | [bedük](../kok/bedük.md) | türkçe | -0.11 (*büyük*) | Türkmence %0 | Ana Türkçe (2 hat) | ~153 milyon (%79, *büyük*) | *bedük |
-| ülken | belirsiz | seçilemez | | | |  |
-| çoñ | belirsiz | seçilemez | | | |  |
-| zur | belirsiz | seçilemez | | | |  |
+| ülken | türkçe | -0.40 (*ülken*) | Çuvaşça %0 | Kıpçak-Nogay (Aral-Hazar) (3 hat) | ~91 milyon (%47, *üyken*) |  |
+| çoñ | alıntı:zh | seçilemez | | | |  |
+| zur | alıntı:fa | seçilemez | | | |  |
 | katta | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *uluğ* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Tatarca %36, Başkurtça %38, Kırgızca %44, Özbekçe %50, Uygurca %50, Sahaca %73, Kumukça %75, Karaçay-Malkarca %75, Türkmence %78, Sibirya Tatarcası %78, Tuvaca %100.
@@ -63,13 +63,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulı | ulı | ulı | ulı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | ulı ↑ | ulı ↑ | ulı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | ullı | ullı | *ullı* (uluğ) | ullı |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | uluu | ulu | *ulu* (uluğ) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | olo | olo | olı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | uluu | ulu | *ülken* (ülken) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | olo | olo | *olı* (uluğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | olı | olı | olı | zur |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | olı | olı | olı | zur |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | olo | olo | olo | zur |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | olo | olo | olo | zur |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | ullu | ullu | ullu |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | ullu | ullu | *ullu* (uluğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *büyük* (bedük) | *büyük* (bedük) | *büyük* (bedük) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | büyük | büyük | büyük | büyük |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | büyük | büyük | büyük | büyük |
@@ -82,17 +82,17 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ullu | ullu | ullu | ullu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | ullu | ullu | ullu | ullu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ullu | ullu | ullu | ullu |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | ulı | ulı | ulı |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | ulı ↑ | ulı ↑ | ulı ↑ | ülken |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulı ↑ | ulı ↑ | ulı ↑ | ülken |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | ulı ↑ | ulı ↑ | ulı ↑ | ülken |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulı ↑ | ulı ↑ | ulı ↑ | ülken |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | ulı ↑ | ulı ↑ | ulı ↑ | üyken |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulı ↑ | ulı ↑ | ulı ↑ | üyken |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ulı | ulı | ulı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *ülken* (ülken) | *ülken* (ülken) | ülken |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | ülken | ülken | ülken | ülken |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ülken | ülken | ülken | ülken |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | ülken | ülken | ülken | ülken |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ülken | ülken | ülken | ülken |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | üyken | üyken | üyken | üyken |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üyken | üyken | üyken | üyken |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | *ulı* (uluğ) | *ulı* (uluğ) | *ulı* (uluğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulı ↑ | ulı ↑ | ulı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | ulı | ulı | ulı | ulı |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | uluu | uluu | ulu |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | uluu | uluu | *ulu* (uluğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | uluu | uluu | uluu | çoñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uluu | uluu | uluu | çoñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ulu | ulu | ulu | ulu |
@@ -132,7 +132,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | uluğ | bedük | ülken (belirsiz) | çoñ (belirsiz) | zur (belirsiz) | katta (belirsiz) |
+| Kol | Dil | Ağız | uluğ | bedük | ülken | çoñ (alıntı:zh) | zur (alıntı:fa) | katta (belirsiz) |
 |---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | pısăk |  |  |  |  |
 | Halaç kolu | Halaçça |  |  | büdük |  |  |  |  |

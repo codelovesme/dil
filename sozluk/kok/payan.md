@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`payan.yaml`](payan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "bugün"
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [bugun](../temel/bugun.yaml)
-- **Etimoloji:** Çuvaşça payan 'bugün'. pu 'bu' + kun 'gün' olup olmadığı denetlenmedi.
+- **Etimoloji:** Çuvaşça payan 'bugün'. Kaynaklar yapıda anlaşamaz: Räsänen (s. 85) bugün ile birleştirir (bu + kün). Yegorov (s. 145) buna karşı çıkar ve Tatarca bayağınak 'az önce' (baya + ğınak) sözünden alındığını savunur; Fedotov I onun görüşünü aktarır. İki açıklamada da kök Türkçedir, ama Çuvaşçaya Tatarcadan geçmiş olabilir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

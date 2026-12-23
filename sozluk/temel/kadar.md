@@ -30,7 +30,7 @@
 | [çaklı](../kok/çaklı.md) | türkçe | -0.44 (*çaklı*) | Çuvaşça %0 | Tatarca (1 hat) | ~36 milyon (%19, *çaklı*) |  |
 | [çenli](../kok/çenli.md) | belirsiz | seçilemez | | | |  |
 | [çeyin](../kok/çeyin.md) | belirsiz | seçilemez | | | |  |
-| [tiklem](../kok/tiklem.md) | belirsiz | seçilemez | | | |  |
+| [tiklem](../kok/tiklem.md) | türkçe | -0.39 (*tiklem*) | Çuvaşça %0 | Başkurtça (1 hat) | ~55 milyon (%28, *tiklem*) |  |
 | [taran](../kok/taran.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ **Canlandırma:** *tegi* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
@@ -70,11 +70,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | değin ↑ | değin ↑ | değin ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | değin ↑ | değin ↑ | değin ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | deyin | *deyre* (tegrü) | deyin |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *çaklı* (çaklı) | *çaklı* (çaklı) | *çaklı* (çaklı) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | çaklı | çaklı | çaklı | kadär |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *tiklem* (tiklem) | *tiklem* (tiklem) | *tiklem* (tiklem) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | *çaklı* (çaklı) | *çaklı* (çaklı) | *çaklı* (çaklı) | kadär |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çaklı | çaklı | çaklı | kadär |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | çaklı ↑ | çaklı ↑ | çaklı ↑ | tiklem |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çaklı ↑ | çaklı ↑ | çaklı ↑ | tiklem |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | tiklem | tiklem | tiklem | tiklem |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tiklem | tiklem | tiklem | tiklem |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *deri* (tegrü) | deri | *deri* (tegrü) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | deri ↑ | deri ↑ | deri ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | deri ↑ | deri ↑ | deri ↑ | kadar |
@@ -137,7 +137,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | kadar (alıntı:ar) | tegi | tegrü | yetire | gaça | çaklı | çenli (belirsiz) | çeyin (belirsiz) | tiklem (belirsiz) | taran (belirsiz) |
+| Kol | Dil | Ağız | kadar (alıntı:ar) | tegi | tegrü | yetire | gaça | çaklı | çenli (belirsiz) | çeyin (belirsiz) | tiklem | taran (belirsiz) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  |  |  |  |  |  |  |  | taran |
 | Oğuz kolu | Türkiye Türkçesi |  | kadar | değin (tercih 0.25) |  |  |  |  |  |  |  |  |

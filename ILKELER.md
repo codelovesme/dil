@@ -345,7 +345,7 @@ Her kavram için birden çok **aday kök** (etimon) olabilir. Örneğin "büyük
 | Alan | Açıklama |
 |---|---|
 | `kok` | Kökün kimliği |
-| `koken` | `türkçe`, `alıntı:<dil>` veya `belirsiz`. Yalnızca `türkçe` seçilebilir. |
+| `koken` | `türkçe`, `alıntı:<dil>` (`ar`, `fa`, `mn` Moğolca, `zh` Çince, `ru` Rusça, `sogd` Soğdca) veya `belirsiz`. Yalnızca `türkçe` seçilebilir. Kaynaklar kökün Türkçe olduğunda birleşip yalnızca yapısında ayrılıyorsa `türkçe`; kök dilinde ayrılıyorsa ya da kaynak yoksa `belirsiz` yazılır ve nedeni açıklanır. |
 | `tarihi` | Tarihî tanık kodu → biçim (ör. `{ otk: tağ, xqa: tağ, qwm: taw }`) |
 | `bicimler` | Dil ya da ağız kodu → biçim. Ayrıntılı biçimde: `{ bicim, tercih, odunc, miras, kaynak }` |
 | `ana_turkce` | Bilim insanlarının yeniden kurduğu Ana Türkçe biçim (ör. `"*tāĺ"`) |

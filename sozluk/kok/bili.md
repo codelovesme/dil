@@ -5,7 +5,7 @@
 - **Anlam:** Sahacada "o, bilinen"
 - **Köken:** belirsiz
 - **Kavramlar:** [su-isaret](../temel/su-isaret.yaml)
-- **Etimoloji:** Sahaca bili 'o, sözü edilen'. bil- fiiliyle ilişkisi denetlenmedi.
+- **Etimoloji:** Sahaca bili 'o, sözü edilen'. Pekarski (sütun 464) soru işaretiyle bu + ilik diye çözer; Wiktionary aynı çözümü verir, ama bağımsız olup olmadığı bilinmiyor. bil- 'bilmek' ile ilişki kuran kaynak yoktur.
 - **En eski tanık:** günümüz
 
 ## Kapsam

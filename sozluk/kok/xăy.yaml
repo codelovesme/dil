@@ -4,8 +4,8 @@ anlam: Çuvaşçada "kendi"
 koken: belirsiz
 kavramlar:
 - kendi
-etimoloji: Çuvaşça xăy (хам 'kendim', ху 'kendin'). Kökeni bu çalışmada araştırılmadı.
-kaynak: ''
+etimoloji: 'Çuvaşça xăy (хам ''kendim'', ху ''kendin''). Fedotov (II, madde ХАМ) kökeni ''tartışmalı'' der; Räsänen''in *ök(a) önerisini ve Farsça hem karşılaştırmasını aktarır. Çözülmediği için belirsiz bırakıldı.'
+kaynak: cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: xăy, yazi: хӑй, kaynak: apertium; tatoeba, atif: 'apertium-chv.chv.lexc: anlamı "сам"; tatoeba chv_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}

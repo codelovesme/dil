@@ -5,7 +5,7 @@
 - **Anlam:** gibi
 - **Köken:** belirsiz
 - **Kavramlar:** [gibi](../temel/gibi.yaml)
-- **Etimoloji:** Sahaca kurduk 'gibi'. Kökeni denetlenmedi.
+- **Etimoloji:** Sahaca kurduk 'gibi'. Pekarski (sütun 1247) ve Räsänen (s. 302) Kazakça qurdı 'tıpkı öyle' ile karşılaştırır, ama kök göstermezler.
 - **En eski tanık:** günümüz
 
 ## Kapsam

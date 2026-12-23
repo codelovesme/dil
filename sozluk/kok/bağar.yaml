@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: bağar
 anlam: istemek
-koken: belirsiz
+koken: alıntı:mn
 kavramlar:
 - iste
-etimoloji: Sahaca bağar- 'istemek'. Kökeni denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Sahaca bağar- ''istemek'', bağa ''istek'' adından türemiştir. Bu ad Moğolca baγa ''istek, zevk'' sözündendir (Räsänen s. 55; Pekarski sütun 324 ve 326; Wiktionary). Alıntı olduğu için seçilmez.'
+kaynak: northeuralex; rasanen; sibirya-eski-sozlukler; wiktionary-madde
 
 taniklar:
   - {dil: sah, bicim: bağar, yazi: баҕар, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''want'': баҕар; apertium-sah.sah.lexc: anlamı "to desire"; tatoeba sah_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}

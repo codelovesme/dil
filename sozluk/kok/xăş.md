@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xăş.yaml`](xăş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bazı
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [bazi](../temel/bazi.yaml)
-- **Etimoloji:** Çuvaşça xăş 'hangi; bazı'. Kökeni denetlenmedi.
+- **Etimoloji:** Çuvaşça xăş, xăşĕ 'hangi; bazı'. Ortak Türkçe kay 'hangi' + iyelik ekinden (kaysı ile aynı kuruluş): Yegorov s. 296; Fedotov II, madde ХӐШ.
 - **En eski tanık:** günümüz
 
 ## Kapsam

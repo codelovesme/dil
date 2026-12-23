@@ -13,8 +13,8 @@ kokler:
     tur: evet
     crh: ebet
 - kok: äye
-  koken: belirsiz
-  kaynak: ''
+  koken: türkçe
+  kaynak: estja; tatarintsev-tuvaca; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/äye.yaml).
   bicimler:
     tat: äye
@@ -40,32 +40,32 @@ kokler:
       tercih: 0.5
 - kok: hawa
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/hawa.yaml).
   bicimler:
     tuk: hawa
     kaa: awa
 - kok: ooba
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/ooba.yaml).
   bicimler:
     kir: ooba
 - kok: dür-evet
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/dür-evet.yaml).
   bicimler:
     kum: dür
 - kok: aşe
   koken: belirsiz
-  kaynak: ''
+  kaynak: wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/aşe.yaml).
   bicimler:
     nog: aşe
 - kok: söp
-  koken: belirsiz
-  kaynak: ''
+  koken: alıntı:mn
+  kaynak: rasanen; sibirya-eski-sozlukler
   not: Tanıklar sözlük maddesinde (sozluk/kok/söp.yaml).
   bicimler:
     sah: söp

@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: mişe
 anlam: Çuvaşçada "kaç"
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - kac
-etimoloji: Çuvaşça mişe (миҫе) 'kaç'; soru kökü mĕn 'ne' ile ilişkili görünür. Denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Çuvaşça mişe (миҫе, ağızda minse) ''kaç''. Soru kökü min / mĕn ''ne'' + -şe. Kök, Ortak Türkçe ne ile birleştirilir (Hakasça ninçe, Karaçayca nença ''kaç'' ile aynı kuruluş). Ek için Fedotov (I, madde МӖН) Türkçe eşitlik eki -çe''yi, Yegorov (s. 134) Farsça çand''ı önerir.'
+kaynak: northeuralex; cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: mişe, yazi: миҫе, kaynak: northeuralex; tatoeba, atif: 'NorthEuraLex ''how much'': миҫе; tatoeba chv_sentences: 14 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, tatoeba], anlam: [northeuralex]}}

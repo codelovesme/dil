@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaşni.yaml`](kaşni.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** her
-- **Köken:** belirsiz
+- **Köken:** alıntı:ru
 - **Kavramlar:** [her](../temel/her.yaml)
-- **Etimoloji:** Çuvaşça kaşni 'her'. Rusça каждый'dan alıntı olabilir; denetlenmedi.
+- **Etimoloji:** Çuvaşça kaşni 'her'. Rusça каждый (ağızlarda кажный, кажинный) sözünden (Fedotov I, madde КАШНИ). Ses ve anlam açıktır, ama elimizdeki tek kaynak budur. Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

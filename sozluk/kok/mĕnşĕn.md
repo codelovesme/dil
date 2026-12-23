@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mĕnşĕn.yaml`](mĕnşĕn.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [nicin](../temel/nicin.yaml)
-- **Etimoloji:** Çuvaşça mĕn 'ne' + -şĕn 'için'. Türkçe ne için ile aynı kuruluştadır, ama ilk öge ayrı bir kelimedir.
+- **Etimoloji:** Çuvaşça mĕn 'ne' + -şĕn 'için'; Türkçe ne için ile aynı kuruluş. Fedotov (I, madde МӖН) mĕn'i Türkçe ne(n) köküne bağlar ve başka görüşler olduğunu da yazar; Yegorov (s. 133) aynı karşılaştırmayı verir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

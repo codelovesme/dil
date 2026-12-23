@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: yalı
 anlam: gibi
-koken: belirsiz
+koken: alıntı:zh
 kavramlar:
 - gibi
-etimoloji: Türkmence yalı 'gibi'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Türkmence yalı (ya:lı) ''gibi''. yaŋ ''biçim, tarz'' + -lı ekinden; eski biçimi yaŋlığ (ESTJa IV s. 121). yaŋ sözü Çince yang ''biçim, tarz''dan gelir (ESTJa IV s. 121; Räsänen s. 186). Türetme Türkçedir, ama kök alıntı olduğu için seçilmez.'
+kaynak: estja; rasanen
 
 taniklar:
   - {dil: tuk, bicim: yalı, yazi: ýaly, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "like, as"; tatoeba tuk_sentences: 136 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}

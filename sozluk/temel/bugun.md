@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [bugün](../kok/bugün.md) | türkçe | 0.98 (*bögün*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~188 milyon (%97, *bugün*) |  |
-| [payan](../kok/payan.md) | belirsiz | seçilemez | | | |  |
+| [payan](../kok/payan.md) | türkçe | -0.35 (*payan*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *payan*) |  |
 
 **Büyük topluluklarda *bögün* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %88, Kazakça %88, Karakalpakça %88, Özbekçe %90, Başkurtça %95, Kırım Tatarcası %95, Kumukça %95, Uygurca %95, Sahaca %95, Türkiye Türkçesi %95, Gagavuzca %95, Azerbaycan Türkçesi %95, Türkmence %95, Karaçay-Malkarca %95, Kırgızca %95, Tuvaca %100.
 
@@ -34,9 +34,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | bögün | bökün | bugün |  |
-| &nbsp;&nbsp;**Oğur kolu** | bögün ↑ | bökün ↑ | bugün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | bögün ↑ | bökün ↑ | bugün ↑ | payan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bögün ↑ | bökün ↑ | bugün ↑ | payan |
+| &nbsp;&nbsp;**Oğur kolu** | *payan* (payan) | *payan* (payan) | *payan* (payan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | payan | payan | payan | payan |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | payan | payan | payan | payan |
 | &nbsp;&nbsp;**Ortak Türkçe** | bögün | bökün | bugün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | bögün ↑ | bökün ↑ | bugün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | bögün ↑ | bökün ↑ | bugün ↑ |  |
@@ -127,7 +127,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | bugün | payan (belirsiz) |
+| Kol | Dil | Ağız | bugün | payan |
 |---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | payan |
 | Oğuz kolu | Türkiye Türkçesi |  | bugün |  |

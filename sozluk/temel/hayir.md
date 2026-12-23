@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [yok](../kok/yok.md) | türkçe | 0.63 (*yok*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *yok*) | *yōk |
 | [hayır](../kok/hayır.md) | alıntı:ar | seçilemez | | | |  |
-| [yak-hayır](../kok/yak-hayır.md) | belirsiz | seçilemez | | | |  |
+| [yak-hayır](../kok/yak-hayır.md) | türkçe | -0.37 (*yak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~106 milyon (%55, *yak*) |  |
 | [uğay](../kok/uğay.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *yok* biçiminin anlaşılırlığı:** Karaçay-Malkarca %0, Karakalpakça %0, Uygurca %0, Azerbaycan Türkçesi %46, Türkiye Türkçesi %50, Sahaca %69, Çuvaşça %75, Tuvaca %83, Türkmence %88, Başkurtça %92, Kazakça %92, Özbekçe %92, Tatarca %92, Kırgızca %92, Gagavuzca %100, Kırım Tatarcası %100, Kumukça %100.
@@ -83,8 +83,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | jok | jok | jok |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | jok | jok | jok | jok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jok | jok | jok | jok |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | jok ↑ | jok ↑ | jok ↑ | yak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jok ↑ | jok ↑ | jok ↑ | yak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | *yak* (yak-hayır) | *yak* (yak-hayır) | *yak* (yak-hayır) | yak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yak | yak | yak | yak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | yok | yok | yok | yok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yok | yok | yok | yok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | jok ↑ | jok ↑ | jok ↑ |  |
@@ -97,10 +97,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yök | yök | yök |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | yök | yök | yök | yök |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yök | yök | yök | yök |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | yök ↑ | yök ↑ | yök ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yök ↑ | yök ↑ | yök ↑ | yak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yök ↑ | yök ↑ | yök ↑ | yak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yök ↑ | yök ↑ | yök ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *yak* (yak-hayır) | *yak* (yak-hayır) | *yak* (yak-hayır) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yak | yak | yak | yak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yak | yak | yak | yak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yak ↑ | yak ↑ | yak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | çox | suox | suox |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | suox | suox | suox |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | suox | suox | suox | suox |
@@ -129,7 +129,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | yok | hayır (alıntı:ar) | yak-hayır (belirsiz) | uğay (belirsiz) |
+| Kol | Dil | Ağız | yok | hayır (alıntı:ar) | yak-hayır | uğay (belirsiz) |
 |---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | şuk |  |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | yok (tercih 0.5) | hayır |  |  |

@@ -5,7 +5,7 @@
 - **Anlam:** bazı
 - **Köken:** belirsiz
 - **Kavramlar:** [bazi](../temel/bazi.yaml)
-- **Etimoloji:** Sahaca sorox 'bazı'. Kökeni denetlenmedi.
+- **Etimoloji:** Sahaca sorox 'bazı, öteki'. Pekarski (sütun 2286) köken vermez; bakılan öteki kaynaklarda da bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

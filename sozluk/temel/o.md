@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [ol](../kok/ol.md) | türkçe | 0.97 (*ol*) | Sahaca %25 | Ana Türkçe (2 hat) | ~172 milyon (%89, *o*) | *ol (eğik gövde *an-) |
-| [kini](../kok/kini.md) | belirsiz | seçilemez | | | |  |
+| [kini](../kok/kini.md) | türkçe | -0.41 (*kini*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *kini*) |  |
 
 **Büyük topluluklarda *ol* biçiminin anlaşılırlığı:** Sahaca %25, Özbekçe %62, Uygurca %62, Çuvaşça %71, Gagavuzca %75, Azerbaycan Türkçesi %75, Irak Türkmencesi %75, Türkiye Türkçesi %75, Kırgızca %81, Tatarca %88, Başkurtça %88, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Tuvaca %100.
 
@@ -100,10 +100,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | u | u | u | u |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | u ↑ | u ↑ | u ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ol | ol | ol |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ol | ol | ol |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ol | ol | ol | kini |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | kini |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ol | ol | ol | ol |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *kini* (kini) | ol | ol |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | kini | *kini* (kini) | ol | kini |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kini | kini | *kini* (kini) | kini |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | *ol* (ol) | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | ol | ol | ol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | ol ↑ | ol ↑ | ol ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | ol | ol | ol |  |
@@ -127,7 +127,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | ol | kini (belirsiz) |
+| Kol | Dil | Ağız | ol | kini |
 |---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | văl |  |
 | Halaç kolu | Halaçça |  | o |  |

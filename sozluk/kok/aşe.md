@@ -5,7 +5,7 @@
 - **Anlam:** evet
 - **Köken:** belirsiz
 - **Kavramlar:** [evet](../temel/evet.yaml)
-- **Etimoloji:** Nogayca aşe 'evet'. Kökeni denetlenmedi.
+- **Etimoloji:** Nogayca aşe 'evet'. Wiktionary'de köken bilgisi bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -4,8 +4,8 @@ anlam: niçin
 koken: belirsiz
 kavramlar:
 - nicin
-etimoloji: Sahaca toğo 'niçin', tuox 'ne' ile ilişkili görünür; denetlenmedi.
-kaynak: northeuralex
+etimoloji: 'Sahaca toğo ''niçin'', tuox ''ne'' zamirinin yönelme hâlidir (Pekarski sütun 2697); yapısı ''neye'' demektir. tuox''un kendi kökeni bulunamadığı için belirsiz bırakıldı.'
+kaynak: northeuralex; sibirya-eski-sozlukler
 
 taniklar:
   - {dil: sah, bicim: toğo, yazi: тоҕо, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''why'': тоҕо; apertium-sah.sah.lexc: anlamı "почему"; tatoeba sah_sentences: 7 kez; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}

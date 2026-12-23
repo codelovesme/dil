@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: xăş
 anlam: bazı
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - bazi
-etimoloji: Çuvaşça xăş 'hangi; bazı'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Çuvaşça xăş, xăşĕ ''hangi; bazı''. Ortak Türkçe kay ''hangi'' + iyelik ekinden (kaysı ile aynı kuruluş): Yegorov s. 296; Fedotov II, madde ХӐШ.'
+kaynak: cuvasca-etimoloji
 
 taniklar:
   - {dil: chv, bicim: xăş, yazi: хӑш, kaynak: tatoeba, atif: 'tatoeba chv_sentences: 5 kez', denetim: {durum: kismen, bicim: [tatoeba]}}

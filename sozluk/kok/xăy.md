@@ -5,7 +5,7 @@
 - **Anlam:** Çuvaşçada "kendi"
 - **Köken:** belirsiz
 - **Kavramlar:** [kendi](../temel/kendi.yaml)
-- **Etimoloji:** Çuvaşça xăy (хам 'kendim', ху 'kendin'). Kökeni bu çalışmada araştırılmadı.
+- **Etimoloji:** Çuvaşça xăy (хам 'kendim', ху 'kendin'). Fedotov (II, madde ХАМ) kökeni 'tartışmalı' der; Räsänen'in *ök(a) önerisini ve Farsça hem karşılaştırmasını aktarır. Çözülmediği için belirsiz bırakıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -4,8 +4,8 @@ anlam: niçin
 koken: belirsiz
 kavramlar:
 - nicin
-etimoloji: Tuvaca çop 'niçin'. çü 'ne' ile ilişkili görünür; denetlenmedi.
-kaynak: ''
+etimoloji: 'Tuvaca çop ''niçin''. çü ''ne'' ile ilişkili görünür, kaynak bulunamadı. Wiktionary''de köken bilgisi bulunamadı.'
+kaynak: wiktionary-madde
 
 taniklar:
   - {dil: tyv, bicim: çop, yazi: чоп, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "зачем, почему?"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: tuñma
 anlam: küçük kardeş
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - kardes
-etimoloji: Tuvaca duñma 'küçük kardeş (erkek ya da kız)'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Tuvaca duñma ''küçük kardeş''. *tuğ- ''doğmak'' fiilinden tuğ-ma ''doğmuş olan''; Güney Sibirya''da -ğ- m önünde -ñ- olur (Tatarintsev II, madde дуңма, Pokrovskaya ve Rassadin''e dayanarak). Räsänen (s. 500) Lebed tuñma, Kumandı tumya biçimlerini aynı maddede verir. tuğan ile aynı fiilden gelir.'
+kaynak: tatarintsev-tuvaca; rasanen
 
 taniklar:
   - {dil: tyv, bicim: duñma, yazi: дуңма, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "младший брат, младшая сестра"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

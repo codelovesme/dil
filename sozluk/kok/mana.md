@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mana.yaml`](mana.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "beklemek"
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [bekle](../temel/bekle.yaml)
-- **Etimoloji:** Tuvaca mana- 'beklemek'. Kökeni araştırılmadı; Moğolca olabilir.
+- **Etimoloji:** Tuvaca mana- 'beklemek; nöbet tutmak'. Moğolca mana- 'nöbet tutmak' sözünden (Räsänen s. 325; Tatarintsev IV, madde мана-). Tatarintsev, Moğolca kökün de çok eski bir Türkçe *ban 'çit' sözüne dayanabileceğini ekler; bu yalnızca bir olasılıktır. Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -52,8 +52,8 @@ kokler:
     alt: kança
     uzb: kança
 - kok: mişe
-  koken: belirsiz
-  kaynak: northeuralex
+  koken: türkçe
+  kaynak: northeuralex; cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/mişe.yaml).
   bicimler:
     chv: mişe

@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: söp
 anlam: evet
-koken: belirsiz
+koken: alıntı:mn
 kavramlar:
 - evet
-etimoloji: Sahaca söp 'doğru, evet'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Sahaca söp ''uygun, doğru; evet''. Moğolca ǰöb ''doğru'' sözünden (Räsänen s. 128). Pekarski (sütun 2304) hem Moğolca ǰöb hem Türk dillerindeki yöp, cöp, çöp biçimleriyle karşılaştırır; Räsänen bunları da Moğolcadan sayar. Alıntı olduğu için seçilmez.'
+kaynak: rasanen; sibirya-eski-sozlukler
 
 taniklar:
   - {dil: sah, bicim: söp, yazi: сөп, kaynak: apertium; tatoeba, atif: 'apertium-sah.sah.lexc: anlamı "правый"; tatoeba sah_sentences: 8 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}

@@ -4,8 +4,8 @@ anlam: gibi
 koken: belirsiz
 kavramlar:
 - gibi
-etimoloji: Sahaca kurduk 'gibi'. Kökeni denetlenmedi.
-kaynak: ''
+etimoloji: 'Sahaca kurduk ''gibi''. Pekarski (sütun 1247) ve Räsänen (s. 302) Kazakça qurdı ''tıpkı öyle'' ile karşılaştırır, ama kök göstermezler.'
+kaynak: sibirya-eski-sozlukler; rasanen
 
 taniklar:
   - {dil: sah, bicim: kurduk, yazi: курдук, kaynak: apertium; tatoeba, atif: 'apertium-sah.sah.lexc: anlamı "как"; tatoeba sah_sentences: 23 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}

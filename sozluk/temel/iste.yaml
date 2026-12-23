@@ -61,7 +61,7 @@ kokler:
       tercih: 0.5
 - kok: kala-iste
   koken: belirsiz
-  kaynak: northeuralex
+  kaynak: northeuralex; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/kala-iste.yaml).
   bicimler:
     kaz: kala
@@ -78,8 +78,8 @@ kokler:
     tyv: küze
     alt: küünze
 - kok: bağar
-  koken: belirsiz
-  kaynak: northeuralex
+  koken: alıntı:mn
+  kaynak: northeuralex; rasanen; sibirya-eski-sozlukler; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/bağar.yaml).
   bicimler:
     sah: bağar

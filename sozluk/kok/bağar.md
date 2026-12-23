@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bağar.yaml`](bağar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** istemek
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [iste](../temel/iste.yaml)
-- **Etimoloji:** Sahaca bağar- 'istemek'. Kökeni denetlenmedi.
+- **Etimoloji:** Sahaca bağar- 'istemek', bağa 'istek' adından türemiştir. Bu ad Moğolca baγa 'istek, zevk' sözündendir (Räsänen s. 55; Pekarski sütun 324 ve 326; Wiktionary). Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

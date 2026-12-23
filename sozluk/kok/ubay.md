@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ubay.yaml`](ubay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ağabey
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [kardes](../temel/kardes.yaml)
-- **Etimoloji:** Sahaca ubay 'ağabey'. Kökeni denetlenmedi.
+- **Etimoloji:** Sahaca ubay 'ağabey'. aba 'baba, büyük erkek akraba' + seslenme eki -y (Räsänen s. 1; Pekarski sütun 2966). Kök bir aile seslenme sözüdür; Moğolca aba, abaγai de aynı kümededir, bu yüzden alışverişin yönü kesin değildir.
 - **En eski tanık:** günümüz
 
 ## Kapsam
