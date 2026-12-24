@@ -6,6 +6,12 @@
 > [ceviri/MOTOR.md](../ceviri/MOTOR.md)): 68 yönün 67'sinde kopyanın üstünde.
 > LLM için seçenekler: Euglena'daki yerel LocalAI modeli (sahibin makinesinde,
 > buradan erişilemiyor) ya da açık model NLLB-200 (`huggingface.co` erişimi gerekir).
+>
+> **2026-12-24:** Çeviri sayfası statik sitede (`ceviri.html`; sahibin kararı: önce
+> sitede). Kurallı motor tarayıcıda çalışır (`araclar/site/motor.js`), sunucu ve anahtar
+> gerekmez. Başvuru uygulaması Python'dur; motor kuralı değişirse ikisi birlikte
+> değişir, `araclar/site_sinama.py` farkı yakalar. Ortak dil taslak hedef olarak
+> seçilebilir. Euglena uygulaması ve LLM (Aşama 4–5) sonraki iş.
 
 ## Amaç
 

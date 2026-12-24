@@ -39,6 +39,8 @@ UYGUR = {"ا": "a", "ە": "ä", "ب": "b", "پ": "p", "ت": "t", "ج": "c", "چ"
          "گ": "g", "ڭ": "ñ", "ل": "l", "م": "m", "ن": "n", "ھ": "h", "و": "o", "ۇ": "u", "ۆ": "ö",
          "ۈ": "ü", "ۋ": "v", "ې": "e", "ى": "i", "ي": "y", "ئ": "", "ـ": ""}
 
+NOKTALI_I = {"tur", "aze", "crh", "gag"}      # Latin yazısında büyük I = ı (İ = i)
+
 _KIRIL_RX = re.compile("[Ѐ-ӿ]")
 _ARAP_RX = re.compile("[؀-ۿ]")
 
@@ -56,8 +58,18 @@ def _latin(kod: str, s: str) -> str:
     return s
 
 
+def sade(bicim: str) -> str:
+    """Zaten çalışma yazımında olan sözlük biçimi: yalnız küçük harf ve noktalama.
+    calisma() burada kullanılmaz; dilin yazı kurallarını ikinci kez uygular
+    (Türkmence yazıda y = ı olduğu için "yer" biçimi "ıer" olurdu)."""
+    return calisma("", bicim)
+
+
 def calisma(kod: str, metin: str) -> str:
-    s = unicodedata.normalize("NFC", metin).lower().replace("İ".lower(), "i")
+    s = unicodedata.normalize("NFC", metin)
+    if kod in NOKTALI_I:
+        s = s.replace("I", "ı")
+    s = s.lower().replace("İ".lower(), "i")
     if _ARAP_RX.search(s):
         if kod == "uig":
             s = "".join(UYGUR.get(ch, ch) for ch in s)

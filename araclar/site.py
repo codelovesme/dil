@@ -21,17 +21,22 @@ import os
 import posixpath
 import re
 import shutil
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 import markdown
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ceviri_site  # noqa: E402
 
 KOK = Path(__file__).resolve().parent.parent
 DEPO = os.environ.get("GITHUB_REPOSITORY", "codelovesme/dil")
 DAL = os.environ.get("BITIG_DAL", "main")
 GITHUB = f"https://github.com/{DEPO}"
 
-MENU = [("sozluk/SOZLUK.md", "Sözlük"), ("sozluk/KAVRAMLAR.md", "Kavramlar"),
+CEVIRI = "ceviri.html"
+MENU = [(CEVIRI, "Çeviri"), ("sozluk/SOZLUK.md", "Sözlük"), ("sozluk/KAVRAMLAR.md", "Kavramlar"),
         ("KARSILASTIRMA.md", "Karşılaştırma"), ("kaynaklar/KAYNAKLAR.md", "Kaynaklar"),
         ("AGIRLIKLAR.md", "Diller"), ("ILKELER.md", "İlkeler")]
 
@@ -49,6 +54,8 @@ def slug(metin: str, ayrac: str = "-") -> str:
 def html_yolu(md_yolu: str) -> str:
     if md_yolu == "README.md":
         return "proje.html"
+    if md_yolu.endswith(".html"):
+        return md_yolu
     return md_yolu[:-3] + ".html"
 
 
@@ -79,7 +86,8 @@ def baglantilari_cevir(govde: str, sayfa: str, sayfalar: set[str]) -> str:
 
 # ==================================================================== şablon
 
-def sayfa_html(baslik: str, govde: str, yol: str, site: dict, tur: str = "") -> str:
+def sayfa_html(baslik: str, govde: str, yol: str, site: dict, tur: str = "",
+               betikler: tuple[str, ...] = ()) -> str:
     kok = "../" * yol.count("/")
     menu = "".join(
         f'<a href="{kok}{html_yolu(m)}"{" aria-current=page" if m == yol else ""}>{ad}</a>'
@@ -88,6 +96,7 @@ def sayfa_html(baslik: str, govde: str, yol: str, site: dict, tur: str = "") -> 
     sha = os.environ.get("GITHUB_SHA", "")[:7]
     kaynak = f'<a href="{GITHUB}/blob/{DAL}/{yol}">kaynak dosya</a> · ' if yol.endswith(".md") else ""
     surum = f' · <a href="{GITHUB}/commit/{sha}">{sha}</a>' if sha else ""
+    ek_betik = "".join(f'\n<script src="{kok}varlik/{b}" defer></script>' for b in betikler)
     return f"""<!doctype html>
 <html lang="tr">
 <head>
@@ -122,7 +131,7 @@ def sayfa_html(baslik: str, govde: str, yol: str, site: dict, tur: str = "") -> 
   <p>Bitig — öz Türkçe köklerle ortak Türk dili çalışması. {kaynak}<a href="{GITHUB}">GitHub</a> ·
   güncelleme {zaman}{surum}</p>
 </footer>
-<script src="{kok}varlik/site.js" defer></script>
+<script src="{kok}varlik/site.js" defer></script>{ek_betik}
 </body>
 </html>
 """
@@ -147,12 +156,13 @@ def ana_sayfa(site: dict) -> str:
   </ul>
 </section>
 <section class="hedefler">
-  <h2>Dört soru</h2>
+  <h2>Beş soru</h2>
   <div class="kartlar">
     <a class="kart" href="KARSILASTIRMA.html"><b>1. Ortak dil</b><span>Ne kadar çok farklı Türk topluluğu kullanıyor? Asıl ürün.</span></a>
     <a class="kart" href="KARSILASTIRMA.html"><b>2. Ana Türkçe</b><span>Kök soy ağacının ne kadar derinine iniyor? Türkçenin en eski hâli.</span></a>
     <a class="kart" href="KARSILASTIRMA.html"><b>3. En çok kişi</b><span>İkinci dil yoluyla da en çok kim anlıyor?</span></a>
     <a class="kart" href="sozluk/SOZLUK.html"><b>4. Tanıklı sözlük</b><span>Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış?</span></a>
+    <a class="kart" href="ceviri.html"><b>5. Çeviri</b><span>Türk dilleri arasında ve ortak dile çevir. Deneysel.</span></a>
   </div>
 </section>
 <section>
@@ -161,6 +171,45 @@ def ana_sayfa(site: dict) -> str:
   <p><a href="sozluk/SIRA.html">Çalışma sırası</a> · <a href="ILKELER.html">İlkeler</a> · <a href="GOZDEN-GECIRME.html">Gözden geçirme</a> ·
   <a href="proje.html">Proje</a></p>
 </section>
+"""
+
+
+def ceviri_sayfasi() -> str:
+    return """
+<h1>Çeviri</h1>
+<p class="cv-giris">Türk dilleri arasında ve <b>ortak dile</b> kelime kelime çeviri. Yalnız sözlüğümüzü ve ek
+kurallarını kullanır; yazdığınız metin tarayıcınızdan çıkmaz.</p>
+<noscript><p>Bu sayfa JavaScript ister.</p></noscript>
+<section class="cv" id="cv" hidden>
+  <div class="cv-diller">
+    <label class="cv-sec"><span>Kaynak dil</span><select id="cv-kaynak"></select></label>
+    <button type="button" id="cv-degis" aria-label="Dilleri değiştir" title="Dilleri değiştir">⇄</button>
+    <label class="cv-sec"><span>Hedef dil</span><select id="cv-hedef"></select></label>
+  </div>
+  <div class="cv-paneller">
+    <div class="cv-panel">
+      <textarea id="cv-girdi" dir="auto" rows="6" maxlength="20000" spellcheck="false"
+        aria-label="Çevrilecek metin" placeholder="Metni buraya yazın…"></textarea>
+      <div class="cv-alt"><button type="button" id="cv-ornek">Örnek cümle</button>
+        <button type="button" id="cv-sil">Temizle</button></div>
+    </div>
+    <div class="cv-panel cv-sonuc">
+      <div id="cv-cikti" aria-live="polite" aria-label="Çeviri"></div>
+      <div class="cv-alt"><button type="button" id="cv-kopyala" disabled>Kopyala</button>
+        <span id="cv-kapsam"></span></div>
+    </div>
+  </div>
+  <p class="cv-kalite" id="cv-kalite"></p>
+  <div id="cv-kelimeler"></div>
+</section>
+<p id="cv-durum" role="status">Sözlük yükleniyor…</p>
+<h2>Nasıl çalışır?</h2>
+<ul>
+  <li>Kelime tabanına ve eklerine ayrılır; taban hedef dildeki karşılığıyla, ekler o dilin ses uyumuyla yeniden kurulur.</li>
+  <li>Sözlükte olmayan kelime olduğu gibi kalır ve <span class="cv-yok">altı noktalı</span> gösterilir.</li>
+  <li>Sonuç Latin harfli <a href="ILKELER.html#11-yazim">çalışma yazımındadır</a>; dilin kendi yazısı kelime tablosundadır.</li>
+  <li>Söz dizimi ve anlam bağlamı işlenmez, eş sesli kelimeler karışabilir. <a href="ceviri/MOTOR.html">Ölçüm sonuçları</a></li>
+</ul>
 """
 
 
@@ -195,13 +244,17 @@ def kur(cikti: Path):
     (cikti / "404.html").write_text(sayfa_html(
         "Bulunamadı", '<h1>Sayfa bulunamadı</h1><p>Aradığınız sayfa yok. Yukarıdaki aramayı deneyin ya da '
         '<a href="index.html">ana sayfaya</a> dönün.</p>', "404.html", site), encoding="utf-8")
+    (cikti / CEVIRI).write_text(sayfa_html("Çeviri", ceviri_sayfasi(), CEVIRI, site, "ceviri",
+                                           ("motor.js", "ceviri.js")), encoding="utf-8")
+    (cikti / "varlik" / "ceviri.json").write_text(
+        json.dumps(ceviri_site.veri(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     arama = [{**a, "yol": html_yolu(a["yol"].split("#")[0]) + ("#" + a["yol"].split("#")[1] if "#" in a["yol"] else "")}
              for a in site["arama"]]
     (cikti / "varlik" / "arama.json").write_text(json.dumps(arama, ensure_ascii=False), encoding="utf-8")
-    for ad in ("site.css", "site.js"):
+    for ad in ("site.css", "site.js", "motor.js", "ceviri.js"):
         shutil.copy(KOK / "araclar" / "site" / ad, cikti / "varlik" / ad)
     (cikti / ".nojekyll").write_text("", encoding="utf-8")
-    print(f"{len(site['sayfalar']) + 2} sayfa → {cikti}")
+    print(f"{len(site['sayfalar']) + 3} sayfa → {cikti}")
 
 
 def main():
