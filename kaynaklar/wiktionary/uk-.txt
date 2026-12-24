@@ -1,0 +1,46 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}.
+
+===Noun===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[understand]]
+#: {{syn|trk-pro|*āŋla-}}
+# {{lb|trk-pro|transitive}} to [[hear]]
+#: {{syn|trk-pro|*ẹĺit-|*tïŋla-}}
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Kipchak:
+** South Kipchak:
+***Caspian:
+****{{desc|kaa|uǵıw}}
+****{{desc|kk|ұғу}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|угуу}}
+**** {{desc|alt|угар}}
+* Karluk:
+** {{desc|xqa|اُقْماقْ|tr=ʾuqmʾq|ts=uqmāq}}
+*** {{desc|chg|اوقماق|ts=uqmaq|اوغماق|ts2=uġmaq}}
+**** {{desc|ug|ئۇخماق|ئۇقماق}}
+**** {{desc|uz|uqmoq}}
+* Siberian:
+** {{desc|otk|𐰆𐰴|ts=uq-}}
+*** {{desc|oui|𐽰𐽳𐽲𐽹𐽰𐽲|ts=uḳmaḳ}}
+** South Siberian:
+*** Caspian:
+**** {{desc|tyv|tr=uq-}}
+*** Yenisei:
+**** {{desc|kjh|tr=ux-}}
+**** {{desc|cjs|tr=uq}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|page=77-68|uk-}}
+* {{R:trk:Räsänen|page=511}}
+
+{{top|trk-pro|Thinking}}

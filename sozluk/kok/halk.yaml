@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: halk
+anlam: halk
+koken: alıntı:ar
+kavramlar:
+- halk
+etimoloji: Arapça xalq.
+kaynak: northeuralex; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: tur, bicim: halk, kaynak: apertium; northeuralex, atif: 'apertium-tur.tur.lexc: "people"; NorthEuraLex 243_people', yazi: halk, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: aze, bicim: xalk, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 243_people; Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: xalq, denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: xalk, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: "nation, people"; Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: halk, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: gag, bicim: halk, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', yazi: halk, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: xalk, kaynak: apertium, atif: 'apertium-crh.crh.lexc: "народ"', yazi: halq, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: xalık, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 243_people; apertium-tat-eng: people', yazi: халык, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: bak, bicim: xalık, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''people'' maddesinin çeviri tablosu; apertium-bak.bak.lexc: sözlükte var', yazi: халыҡ, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: krc, bicim: xalk, kaynak: apertium, atif: 'apertium-krc.krc.lexc: sözlükte var', yazi: халкъ, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kum, bicim: xalk, kaynak: apertium, atif: 'apertium-kum.kum.lexc: sözlükte var', yazi: халкъ, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: xalk, kaynak: apertium, atif: 'apertium-nog.nog.lexc: sözlükte var', yazi: халк, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: xalık, kaynak: apertium; northeuralex, atif: 'apertium-kaz.kaz.lexc: "people"; NorthEuraLex 244_nation', yazi: халық, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: kaa, bicim: xalık, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: "people"', yazi: xalıq, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: kalk, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: "people/nation"; Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: калк, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: kalık, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: калык, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: xalk, kaynak: apertium; northeuralex, atif: 'apertium-uzb.uzb.lexc: "people"; NorthEuraLex 244_nation', yazi: xalq, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: uig, bicim: xälk, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''people'' maddesinin çeviri tablosu; apertium-uig.uig.lexc: sözlükte var', yazi: خەلق, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: xalăx, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 244_nation; Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: халӑх, denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+
+yok:
+  kjh: yerine çon (çon)
+  tyv: yerine çon (çon)
+  sah: yerine con (çon)
+  dlg: yerine con (çon)
+tarihi_yok: {}

@@ -1,0 +1,126 @@
+kavram: halk, topluluk
+ingilizce: people, community
+anlam: Bir ülkenin ya da boyun insanları; topluluk.
+dogrulandi: false
+kokler:
+- kok: el
+  koken: türkçe
+  ana_turkce: '*ẹ̄l'
+  kaynak: clauson; starling; wiktionary-ana-turkce; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly;
+    yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/el.yaml).
+  tarihi:
+    xqa: el
+    qwm: el
+    chg: el
+    eski-anadolu: il
+  bicimler:
+    kum: el
+    kir: el
+    kaz:
+      bicim: el
+      tercih: 0.5
+    uzb:
+      bicim: el
+      tercih: 0.5
+    tuk:
+      bicim: il
+      tercih: 0.5
+    aze:
+      bicim: el
+      tercih: 0.5
+    alt:
+      bicim: el
+      tercih: 0.5
+    uig:
+      bicim: el
+      tercih: 0.25
+    kaa:
+      bicim: el
+      tercih: 0.25
+    nog:
+      bicim: el
+      tercih: 0.25
+    crh:
+      bicim: el
+      tercih: 0.25
+    gag:
+      bicim: el
+      tercih: 0.25
+    kjh:
+      bicim: il
+      tercih: 0.25
+- kok: bodun
+  koken: türkçe
+  ana_turkce: '*bodun'
+  kaynak: clauson; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bodun.yaml).
+  tarihi:
+    otk: bodun
+    xqa: bodun
+  bicimler: {}
+- kok: topluluk
+  koken: türkçe
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/topluluk.yaml).
+  bicimler:
+    tur:
+      bicim: topluluk
+      tercih: 0.5
+    crh:
+      bicim: toplulık
+      tercih: 0.5
+- kok: ulus
+  koken: alıntı:mn
+  kaynak: starling; clauson; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ulus.yaml).
+  tarihi:
+    chg: ulus
+  bicimler:
+    tyv:
+      bicim: ulus
+      tercih: 0.5
+    alt:
+      bicim: ulus
+      tercih: 0.5
+    tur:
+      bicim: ulus
+      tercih: 0.25
+    uzb:
+      bicim: ulus
+      tercih: 0.25
+- kok: çon
+  koken: belirsiz
+  kaynak: northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çon.yaml).
+  bicimler:
+    sah: con
+    dlg: con
+    tyv: çon
+    kjh: çon
+- kok: halk
+  koken: alıntı:ar
+  kaynak: northeuralex; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/halk.yaml).
+  bicimler:
+    tur: halk
+    aze: xalk
+    tuk: xalk
+    gag: halk
+    crh: xalk
+    tat: xalık
+    bak: xalık
+    krc: xalk
+    kum:
+      bicim: xalk
+      tercih: 0.5
+    nog: xalk
+    kaz: xalık
+    kaa: xalık
+    kir: kalk
+    alt: kalık
+    uzb: xalk
+    uig: xälk
+    chv: xalăx
+yok: []
+tarihi_yok: []

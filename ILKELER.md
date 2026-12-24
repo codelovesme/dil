@@ -628,6 +628,9 @@ eski tanığın yüzyılı gösterilir. Dizin: [`sozluk/SOZLUK.md`](sozluk/SOZLU
 - Kavram dosyasındaki `bicimler` ve `tarihi` alanları maddenin tanıklarının
   özetidir. `python3 araclar/sozluk.py --denetle` ikisini karşılaştırır.
   Uyuşmazlık varsa önce tanığa bakılır.
+- Kökün bir dildeki anlamı kavramın dışında kalmışsa (ör. *el* kökünden Çuvaşça
+  *yal* 'köy') tanık `kavram_disi: true` ile işaretlenir: sözlükte durur, kavramın
+  seçiminde sayılmaz ve denetimde uyuşmazlık çıkarmaz.
 - Hedef 2 için maddenin en eski tanığı, kökün ağaçtaki yaşına ek bir kanıttır.
 - "Öz Türkçe" ilkesi için tanıklar ödünç sınamasına yardım eder. Örneğin bir
   kelime ilk kez Moğol döneminde ve yalnız Moğolca temaslı dillerde görünüyorsa

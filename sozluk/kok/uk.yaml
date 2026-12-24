@@ -5,15 +5,27 @@ koken: türkçe
 ana_turkce: '*uk-'
 kavramlar:
 - isit
+- anla
 etimoloji: Ana Türkçe *uk- 'anlamak, işitmek'; Kırgız, Altay ve Şor dillerinde asıl 'işitmek'
   fiili.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly; starling; apertium
 
 taniklar:
   - {atif: 'judakhin1985, judakhin1957; apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim; ASJP KYRGYZ: ugu', bicim: uk, dil: kir, kaynak: savelyev-turkic; apertium; universal-dependencies; asjp, yazi: ук-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'baskakov1985; ASJP NORTH_ALTAI: uk', bicim: uk, dil: atv, kaynak: savelyev-turkic; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'kurpesko-tannagaseva1993; ASJP SHOR: uğorğo', bicim: uk, dil: cjs, kaynak: savelyev-turkic; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'baskakov1947; apertium-alt.alt.lexc: sözlükte var; tatoeba alt_sentences: 1 kez', bicim: uk, dil: alt, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: uk, atif: 'Wilkens 2021, madde uk-', anlam: 'anlamak, bilmek, kavramak', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: uk, atif: DLT 93, anlam: anlamak, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: uk, atif: 'Clauson 1972, madde uk-', anlam: anlamak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: uk, atif: 'Clauson 1972, madde uk-; İd. 17', anlam: anlamak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: uk, atif: 'Clauson 1972, madde uk-; Kutb 199', anlam: anlamak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaz, bicim: uk, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-eng-kaz: understand; Wiktionary, ''understand'' maddesinin çeviri tablosu', yazi: ұқ, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: uk, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; StarLing turcet, *uk-', yazi: uq, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uig, bicim: uk, kaynak: starling; apertium, atif: 'StarLing turcet, *uk-; apertium-uig.uig.lexc: sözlükte var', yazi: ئۇق, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [starling, apertium], anlam: [starling]}}
+  - {dil: uzb, bicim: uk, kaynak: starling; apertium, atif: 'StarLing turcet, *uk-; apertium-uzb.uzb.lexc: sözlükte var', yazi: uq, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [starling, apertium], anlam: [starling]}}
+  - {dil: tyv, bicim: uğ, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''understand'' maddesinin çeviri tablosu; StarLing turcet, *uk-', yazi: угаар, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kjh, bicim: ux, kaynak: starling; wiktionary-ana-turkce, atif: 'StarLing turcet, *uk-; Reconstruction:Proto-Turkic/uk-', anlam: 'anlamak, işitmek', denetim: {durum: dogrulandi, bicim: [starling, wiktionary-ana-turkce], anlam: [starling, wiktionary-ana-turkce]}}
 
 yok:
   sty-baraba: yerine işit (eşit)
@@ -23,11 +35,8 @@ yok:
   crh: yerine eşit (eşit)
   dlg: yerine ihit (eşit)
   gag: yerine işit (eşit)
-  kaa: yerine esit (eşit)
   krc: yerine eşit (eşit)
   kdr: yerine esit (eşit)
-  kaz: yerine esit (eşit)
-  kjh: yerine is (eşit)
   klj: yerine işüt (eşit)
   kum: yerine eşit (eşit)
   clw: yerine äs (eşit)
@@ -36,10 +45,7 @@ yok:
   tat: yerine işet (eşit)
   tur: yerine işit (eşit)
   tuk: yerine eşit (eşit)
-  uig: yerine işit (eşit)
-  uzb: yerine eşit (eşit)
   sah: yerine ihit (eşit)
   ybe: yerine tıñna (tıñla)
   kim: yerine tıñna (tıñla)
-  tyv: yerine dıñna (tıñla)
 tarihi_yok: {}

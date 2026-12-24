@@ -1,0 +1,32 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: san
+anlam: sanmak, tahmin etmek
+koken: türkçe
+kavramlar:
+- tahmin
+etimoloji: 'sa- ''saymak'' fiilinin dönüşlüsü: ''sayılmak'' > ''saymak, sanmak'' (Clauson). Eski Uygurca
+  ve Karahanlıcada daha ''sayılmak''; ''sanmak'' anlamı 13. yüzyıldan sonra.'
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: san, atif: 'Wilkens 2021, madde san-', anlam: 'sayılmak, … -ya ait olmak', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: san, atif: DLT 278, anlam: sayılmak, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: san, atif: 'Clauson 1972, madde san-; Kutb 152', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: san, atif: 'Clauson 1972, madde san-; Senglah', anlam: 'ölçüp biçmek, tahmin etmek', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: san, atif: 'Clauson 1972, madde san-; İd. 58', boy: Türkmen, anlam: 'sanmak, tahmin etmek', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-19, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: san, atif: 'Clauson 1972, madde san-', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: san, kaynak: apertium, atif: 'apertium-tur.tur.lexc: "suppose"', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: aze, bicim: san, kaynak: apertium, atif: 'apertium-aze.aze.lexc: "suppose"', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: san, kaynak: apertium, atif: 'apertium-nog.nog.lexc: "думать"', yazi: сан, anlam: düşünmek, kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  crh: yerine taxmin (tahmin)
+  uzb: yerine taxmin (tahmin)
+  uig: yerine täxmin (tahmin)
+  tat: yerine farazla (faraz)
+  bak: yerine farazla (faraz)
+  kaz: yerine bolja (bolja)
+  kaa: yerine bolja (bolja)
+  kir: yerine bojomol (bolja)
+  alt: yerine molco (bolja)
+tarihi_yok: {}

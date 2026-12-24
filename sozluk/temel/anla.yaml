@@ -1,0 +1,112 @@
+kavram: anla-
+ingilizce: understand
+anlam: Bir sözün ya da durumun anlamını kavramak.
+dogrulandi: false
+kokler:
+- kok: añla
+  koken: türkçe
+  ana_turkce: '*āŋla-'
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/añla.yaml).
+  tarihi:
+    otk: añla
+    qwm: añla
+    chg: añla
+  bicimler:
+    tur: anla
+    aze: anla
+    crh: añla
+    tat: añla
+    bak: añla
+    kum: añla
+    nog: añla
+    krc: añıla
+    chv: ănlan
+    gag: anna
+    uzb:
+      bicim: añla
+      tercih: 0.5
+    tuk:
+      bicim: añla
+      tercih: 0.5
+    klj:
+      bicim: añla
+      odunc: aze
+    alt: oñdo
+- kok: uk
+  koken: türkçe
+  ana_turkce: '*uk-'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly; starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uk.yaml).
+  tarihi:
+    otk: uk
+    xqa: uk
+    qwm: uk
+    chg: uk
+  bicimler:
+    kjh: ux
+    cjs: uk
+    tyv: uğ
+    kir:
+      bicim: uk
+      tercih: 0.5
+    kaz:
+      bicim: uk
+      tercih: 0.5
+    kaa:
+      bicim: uk
+      tercih: 0.5
+    uig:
+      bicim: uk
+      tercih: 0.5
+    uzb:
+      bicim: uk
+      tercih: 0.25
+- kok: düşün
+  koken: türkçe
+  kaynak: savelyev-turkic; apertium; northeuralex; wiktionary-sozluk; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/düşün.yaml).
+  bicimler:
+    kaz: tüsin
+    kaa: tüsin
+    kir: tüşün
+    uzb: tuşun
+    uig: çüşän
+    tuk: düşün
+    tat:
+      bicim: töşen
+      tercih: 0.5
+    bak:
+      bicim: töşön
+      tercih: 0.5
+- kok: bil
+  koken: türkçe
+  ana_turkce: '*bil-'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; wilkens-eski-uygurca;
+    yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bil.yaml).
+  bicimler:
+    chv:
+      bicim: pĕl
+      tercih: 0.5
+      miras: true
+    tyv:
+      bicim: bil
+      tercih: 0.5
+    uig:
+      bicim: bil
+      tercih: 0.25
+- kok: öydöö
+  koken: belirsiz
+  kaynak: northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öydöö.yaml).
+  bicimler:
+    sah: öydöö
+- kok: tuolkulaa
+  koken: alıntı:ru
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tuolkulaa.yaml).
+  bicimler:
+    dlg: tuolkulaa
+yok: []
+tarihi_yok: []

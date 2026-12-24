@@ -4,27 +4,29 @@ anlam: '"düşünmek"'
 koken: türkçe
 kavramlar:
 - dusun
+- anla
 etimoloji: düşün- 'düşünmek' (düş 'rüya' ile ilgili olabilir); Oğuz dillerinde.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; apertium; northeuralex; wiktionary-sozluk; starling
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 5 kez; UD_Azerbaijani-TueCL: baş biçim', bicim: düşün, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: düşün, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 132 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: düşün, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: tüsin, kaynak: apertium; northeuralex, atif: 'apertium-eng-kaz: understand; NorthEuraLex 998_understand', yazi: түсін, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: kaa, bicim: tüsin, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: түсін-', yazi: túsin, anlam: anlamak, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: tüşün, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: "understand"; Wiktionary, ''understand'' maddesinin çeviri tablosu', yazi: түшүн, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: tuşun, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''understand'' maddesinin çeviri tablosu; StarLing turcet, *düĺ-ün-', yazi: tushun, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: uig, bicim: çüşän, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig-tur: anla-; Wiktionary, ''understand'' maddesinin çeviri tablosu', yazi: چۈشەن, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: düşün, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''understand'' maddesinin çeviri tablosu; StarLing turcet, *düĺ-ün-', anlam: anlamak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: tat, bicim: töşen, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 998_understand; apertium-tat-eng: understand', yazi: төшен, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: bak, bicim: töşön, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''understand'' maddesinin çeviri tablosu; apertium-bak.bak.lexc: sözlükte var', yazi: төшөн, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
 
 yok:
   sty-baraba: yerine oyla (oyla)
-  bak: yerine uyla (oyla)
   crh: yerine oyla (oyla)
-  kaa: yerine oyla (oyla)
   krc: yerine oyla (oyla)
-  kaz: yerine oyla (oyla)
-  kir: yerine oyla (oyla)
   kum: yerine oylaş (oyla)
   nog: yerine oyla (oyla)
-  tat: yerine uyla (oyla)
-  uig: yerine oyla (oyla)
-  uzb: yerine öyla (oyla)
   klj: yerine san (sakın)
   kdr: yerine sağın (sakın)
   kjh: yerine sağın (sakın)

@@ -1,0 +1,28 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ulan
+anlam: kullanmak
+koken: belirsiz
+kavramlar:
+- kullan
+etimoloji: Türkmencenin olağan fiili; kökeni bu çalışmada araştırılmadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: tuk, bicim: ulan, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: "use"', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine kullan (kullan)
+  gag: yerine kullan (kullan)
+  crh: yerine kullan (kullan)
+  tat: yerine kullan (kullan)
+  bak: yerine kullan (kullan)
+  nog: yerine kullan (kullan)
+  kaz: yerine koldan (kullan)
+  kaa: yerine kollan (kullan)
+  kir: yerine koldon (kullan)
+  uzb: yerine köllan (kullan)
+  uig: yerine kollan (kullan)
+  kum: yerine işlet (işlet)
+  sah: yerine tutun (tutun)
+  aze: yerine istifadä (istifadä)
+tarihi_yok: {}

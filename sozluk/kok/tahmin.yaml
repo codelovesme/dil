@@ -1,0 +1,24 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tahmin
+anlam: tahmin
+koken: alıntı:ar
+kavramlar:
+- tahmin
+etimoloji: Arapça taxmīn.
+kaynak: apertium
+
+taniklar:
+  - {dil: tur, bicim: tahmin, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''guess'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: täxmin, kaynak: apertium, atif: 'apertium-tur-aze: tahmin', yazi: təxmin, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: taxmin, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', yazi: tahmin, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: taxmin, kaynak: apertium, atif: 'apertium-tur-uzb: tahmin', yazi: taxmin, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: täxmin, kaynak: apertium, atif: 'apertium-uig-tur: tahmin', yazi: تەخمىن, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tat: yerine farazla (faraz)
+  bak: yerine farazla (faraz)
+  kaz: yerine bolja (bolja)
+  kaa: yerine bolja (bolja)
+  kir: yerine bojomol (bolja)
+  alt: yerine molco (bolja)
+tarihi_yok: {}

@@ -1,0 +1,59 @@
+kavram: san-, tahmin et-
+ingilizce: suppose, guess
+anlam: Kesin bilmeden bir sonuca varmak; sanmak, tahmin etmek.
+dogrulandi: false
+kokler:
+- kok: san
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/san.yaml).
+  tarihi:
+    chg: san
+    qwm: san
+    eski-anadolu: san
+  bicimler:
+    tur:
+      bicim: san
+      tercih: 0.5
+    aze:
+      bicim: san
+      tercih: 0.5
+- kok: tahmin
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tahmin.yaml).
+  bicimler:
+    tur: tahmin
+    aze: täxmin
+    crh: taxmin
+    uzb: taxmin
+    uig: täxmin
+- kok: faraz
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/faraz.yaml).
+  bicimler:
+    tat: farazla
+    bak: farazla
+    uig:
+      bicim: päräz
+      tercih: 0.5
+- kok: bolja
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bolja.yaml).
+  bicimler:
+    kaz: bolja
+    kaa: bolja
+    kir: bojomol
+    alt: molco
+- kok: çamala
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çamala.yaml).
+  bicimler:
+    uig:
+      bicim: çamila
+      tercih: 0.5
+yok: []
+tarihi_yok: []

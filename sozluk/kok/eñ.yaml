@@ -1,0 +1,44 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: eñ
+anlam: 'üstünlük bildiren söz: en (çok)'
+koken: türkçe
+ana_turkce: '*äŋ'
+kavramlar:
+- en
+etimoloji: 'Ana Türkçe *äŋ (Wiktionary). Clauson: sıfatın önüne gelip üstünlük kurar; bütün büyük dil
+  gruplarında yaşar. Dudak ünsüzünden önce em biçimi (Codex em burun, Karaçayca em).'
+kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; gronbech-kuman; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: äñ, atif: 'Wilkens 2021, madde äŋ', anlam: sıfatın üstünlük derecesi, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: eñ, atif: 'Clauson 1972, madde 1 eŋ', not: Göktürkçe eŋ ilki; Clauson Brahmi yazımına göre e ile okur., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: eñ, atif: 'Clauson 1972, madde 1 eŋ; KB 137, 793', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, kaynak: gronbech-kuman, bicim: eñ, atif: 'Grønbech, Kuman sözlüğü, madde eng', not: Dudak ünsüzünden önce em (em burun)., denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: tur, bicim: en, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-tur.tur.lexc: sözlükte var', yazi: en, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: än, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-aze.aze.lexc: sözlükte var', yazi: ən, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: en, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-gag.gag.lexc: sözlükte var', yazi: en, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: eñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-crh.crh.lexc: sözlükte var', yazi: eñ, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: iñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-tat.tat.lexc: sözlükte var', yazi: иң, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: iñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-bak.bak.lexc: sözlükte var', yazi: иң, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: em, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-krc.krc.lexc: sözlükte var', yazi: эм, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: iñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-kum.kum.lexc: sözlükte var', yazi: инг, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: eñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-nog.nog.lexc: sözlükte var', yazi: энъ, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: eñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-kaz.kaz.lexc: sözlükte var', yazi: ең, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: eñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-kaa.kaa.lexc: sözlükte var', yazi: eń, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: eñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-kir.kir.lexc: sözlükte var', yazi: эң, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: eñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-uzb.uzb.lexc: sözlükte var', yazi: eng, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: eñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-uig.uig.lexc: sözlükte var', yazi: ئەڭ, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: eñ, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/äŋ', yazi: эҥ, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: eñ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/äŋ; apertium-tyv.tyv.lexc: sözlükte var', yazi: эң, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: iñ, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/äŋ', yazi: iň, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: iñ, kaynak: wiktionary-ana-turkce; wiktionary-sozluk, atif: 'Reconstruction:Proto-Turkic/äŋ; Wiktionary, ''most'' maddesinin çeviri tablosu', yazi: иң, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk], anlam: [wiktionary-ana-turkce, wiktionary-sozluk]}}
+  - {dil: cjs, bicim: eñ, kaynak: wiktionary-ana-turkce; wiktionary-sozluk, atif: 'Reconstruction:Proto-Turkic/äŋ; Wiktionary, ''most'' maddesinin çeviri tablosu', yazi: эң, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk], anlam: [wiktionary-ana-turkce, wiktionary-sozluk]}}
+  - {dil: kim, bicim: eñ, kaynak: wiktionary-ana-turkce; wiktionary-sozluk, atif: 'Reconstruction:Proto-Turkic/äŋ; Wiktionary, ''most'' maddesinin çeviri tablosu', yazi: эӈ, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk], anlam: [wiktionary-ana-turkce, wiktionary-sozluk]}}
+  - {dil: atv, bicim: eñ, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/äŋ', yazi: энъ, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uum, bicim: en, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''most'' maddesinin çeviri tablosu', yazi: эн, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kdr, bicim: enk, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''most'' maddesinin çeviri tablosu', yazi: ėnk, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: ĕm, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/äŋ', yazi: ӗм-, not: Yalnız kalıplaşmış ön öge; günlük üstünlük sözü çi., kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok:
+  sah: yerine saamay (saamay)
+tarihi_yok: {}

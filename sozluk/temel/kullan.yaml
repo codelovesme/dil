@@ -1,0 +1,83 @@
+kavram: kullan-
+ingilizce: use
+anlam: Bir şeyi bir iş için kullanmak.
+dogrulandi: false
+kokler:
+- kok: kullan
+  koken: türkçe
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kullan.yaml).
+  bicimler:
+    tur: kullan
+    gag: kullan
+    crh: kullan
+    tat: kullan
+    bak: kullan
+    nog: kullan
+    kaz: koldan
+    kaa: kollan
+    kir: koldon
+    uzb: köllan
+    uig: kollan
+- kok: işlet
+  koken: türkçe
+  kaynak: wilkens-eski-uygurca; clauson; dankoff-kelly; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/işlet.yaml).
+  tarihi:
+    otk: işlät
+    xqa: işlet
+  bicimler:
+    kum: işlet
+    uzb: işlat
+    uig:
+      bicim: işlät
+      tercih: 0.5
+- kok: tutun
+  koken: türkçe
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tutun.yaml).
+  bicimler:
+    sah: tutun
+    kaz:
+      bicim: tutın
+      tercih: 0.25
+    kaa:
+      bicim: tutın
+      tercih: 0.25
+- kok: ulan
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ulan.yaml).
+  bicimler:
+    tuk: ulan
+- kok: istifadä
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/istifadä.yaml).
+  bicimler:
+    aze: istifadä
+- kok: paydalan
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/paydalan.yaml).
+  bicimler:
+    tat:
+      bicim: faydalan
+      tercih: 0.5
+    bak:
+      bicim: fayzalan
+      tercih: 0.5
+    kaz:
+      bicim: paydalan
+      tercih: 0.5
+    kaa:
+      bicim: paydalan
+      tercih: 0.5
+    kir:
+      bicim: paydalan
+      tercih: 0.5
+    uig:
+      bicim: paydilan
+      tercih: 0.5
+yok: []
+tarihi_yok: []

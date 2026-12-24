@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: topluluk
+anlam: topluluk
+koken: türkçe
+kavramlar:
+- halk
+etimoloji: toplu + -luk; toplu 'bir arada' < top. Oğuz ve Kırım Tatar yazı dillerinde yeni bir türetme.
+kaynak: apertium
+
+taniklar:
+  - {dil: tur, bicim: topluluk, kaynak: bilgi, denetim: {durum: dogrulanmadi}}
+  - {dil: crh, bicim: toplulık, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: topluluk', yazi: toplulıq, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  kum: yerine el (el)
+  kir: yerine el (el)
+  kaz: yerine xalık (halk)
+  uzb: yerine xalk (halk)
+  tuk: yerine xalk (halk)
+  aze: yerine xalk (halk)
+  alt: yerine kalık (halk)
+  uig: yerine xälk (halk)
+  kaa: yerine xalık (halk)
+  nog: yerine xalk (halk)
+  gag: yerine halk (halk)
+  kjh: yerine çon (çon)
+  tyv: yerine çon (çon)
+  sah: yerine con (çon)
+  dlg: yerine con (çon)
+  tat: yerine xalık (halk)
+  bak: yerine xalık (halk)
+  krc: yerine xalk (halk)
+  chv: yerine xalăx (halk)
+tarihi_yok: {}

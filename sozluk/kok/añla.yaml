@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: añla
+anlam: anlamak
+koken: türkçe
+ana_turkce: '*āŋla-'
+kavramlar:
+- anla
+etimoloji: '*āŋ ''akıl, anlayış'' + -la-. Eski Türkçede seyrek, olağan fiil uk- (Clauson); Kâşgarlı Oğuzlara
+  bağlar. 13. yüzyıldan sonra yaygınlaşmış. Uygurca ve Sarı Uygurcada anlam ''işitmek''.'
+kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: añla, atif: 'Wilkens 2021, madde aŋla-', anlam: araştırmak; anlamak, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: añla, atif: 'Clauson 1972, madde aŋla-; U I 8, 16', not: 'Clauson: Eski Türkçede çok seyrek; olağan fiil uk-.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: oguz, boy: Oğuz, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: añla, atif: DLT 147, not: Kâşgarlı kelimeyi Oğuzlara bağlar., denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, kaynak: gronbech-kuman, bicim: añla, atif: 'Grønbech, Kuman sözlüğü, madde angla-', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: añla, atif: 'Clauson 1972, madde aŋla-; İd. 25', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: añla, atif: 'Clauson 1972, madde aŋla-; Senglah', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: anla, kaynak: apertium; northeuralex, atif: 'apertium-tur.tur.lexc: "understand"; NorthEuraLex 998_understand', yazi: anla, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: aze, bicim: anla, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: "understand"; Wiktionary, ''understand'' maddesinin çeviri tablosu', yazi: anla, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: crh, bicim: añla, kaynak: apertium, atif: 'apertium-crh-tur: anla-', yazi: añla, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: añla, kaynak: apertium; northeuralex, atif: 'apertium-tat.tat.lexc: "understand"; NorthEuraLex 998_understand', yazi: аңла, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: bak, bicim: añla, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 998_understand; Wiktionary, ''understand'' maddesinin çeviri tablosu', yazi: аңла, denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kum, bicim: añla, kaynak: apertium, atif: 'apertium-kum.kum.lexc: "понимать"', yazi: англа, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: añla, kaynak: apertium, atif: 'apertium-nog.nog.lexc: "понимать"', yazi: анъла, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: krc, bicim: añıla, kaynak: apertium, atif: 'apertium-krc.krc.lexc: ангыларча "понятно"', yazi: ангыла, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: añla, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 998_understand; Wiktionary, ''understand'' maddesinin çeviri tablosu', yazi: angla, denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: chv, bicim: ănlan, kaynak: apertium; cuvasca-etimoloji, atif: 'apertium-chv-tat: аңла-; Fedotov I, s. 83, madde ӐН', yazi: ӑнлан, not: 'StarLing Çuvaşça ъʷn ''akıl'' biçimini *āŋ ile birleştirir; Fedotov ӑнла- fiilini Tatarca аңла- ile karşılaştırır (~), ödünç demez. Tatarcadan ödünç olma olasılığı dışlanmadı.', denetim: {durum: dogrulandi, bicim: [apertium, cuvasca-etimoloji], anlam: [cuvasca-etimoloji]}}
+  - {dil: gag, bicim: anna, kaynak: bilgi, not: Kaynakla doğrulanmadı., denetim: {durum: dogrulanmadi}}
+  - {dil: tuk, bicim: añla, kaynak: starling, atif: 'StarLing turcet, *āŋ, *āŋ-la-', yazi: aňla, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: uig, bicim: añla, kaynak: starling; apertium, atif: 'StarLing turcet, *āŋ, *āŋ-la-; apertium-uig.uig.lexc: sözlükte var', yazi: ئاڭلا, anlam: işitmek, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [starling, apertium], anlam: [starling]}}
+  - {dil: ybe, bicim: añna, kaynak: starling, atif: 'StarLing turcet, *āŋ, *āŋ-la-', anlam: işitmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sah, bicim: añlaa, kaynak: starling, atif: 'StarLing turcet, *āŋ, *āŋ-la-', anlam: ayırt etmek (ağız), kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: añla, kaynak: starling, atif: 'StarLing turcet, *āŋ, *āŋ-la-', not: 'StarLing: Azerbaycan Türkçesinden ödünç.', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: oñdo, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''understand'' maddesinin çeviri tablosu', yazi: оҥдоор, not: Clauson'un aŋla- maddesindeki 'NE oŋna-' biçimiyle birleştirildi; bağ kesin değil., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  kjh: yerine ux (uk)
+  cjs: yerine uk (uk)
+  tyv: yerine uğ (uk)
+  kir: yerine tüşün (düşün)
+  kaz: yerine tüsin (düşün)
+  kaa: yerine tüsin (düşün)
+  dlg: yerine tuolkulaa (tuolkulaa)
+tarihi_yok: {}
