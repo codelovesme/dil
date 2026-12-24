@@ -1,4 +1,4 @@
-# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14, şablon: .claude/skills/kelime-arastir/kok-sablon.yaml
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 # Okunur sayfa bu dosyadan üretilir: python3 araclar/sozluk.py --yaz
 kok: ben
 anlam: birinci tekil şahıs zamiri ("ben")
