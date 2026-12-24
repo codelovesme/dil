@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: balığ
+anlam: yara; yaralı
+koken: türkçe
+ana_turkce: '*bālïg'
+kavramlar:
+- yara
+etimoloji: baş 'yara' ile aynı *ba- kökünden (Clauson). Eski Türkçede 'yaralı'; Sibirya dillerinde 'yara'.
+  balık 'balık' ile ilgisi yok.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: balığ, atif: 'Wilkens 2021, madde balıg (''verwundet'')', anlam: yaralı, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: balığ, atif: 'Clauson 1972, madde ba:lığ; Chuas. I 9', anlam: yaralı, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: balığ, atif: 'Dankoff-Kelly, madde baliγ (205)', anlam: yaralı, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: balığ, atif: 'Clauson 1972, madde ba:lığ; KB 5430', anlam: yaralı, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tyv, bicim: balıg, yazi: балыг, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: anlamı "рана"; Wiktionary, ''wound'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kjh, bicim: palığ, yazi: палығ, kaynak: clauson, atif: 'Clauson 1972, madde ba:lığ', not: 'Tek kaynak: Clauson ''yara, şişlik'' der.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  tur: yerine yara (yara)
+  aze: yerine yara (yara)
+  gag: yerine yara (yara)
+  tuk: yerine yara (yara)
+  crh: yerine yara (yara)
+  kum: yerine yara (yara)
+  krc: yerine jara (yara)
+  nog: yerine yara (yara)
+  tat: yerine yara (yara)
+  bak: yerine yara (yara)
+  kaz: yerine jara (yara)
+  kaa: yerine jara (yara)
+  kir: yerine jara (yara)
+  alt: yerine yara (yara)
+  uzb: yerine yara (yara)
+  uig: yerine yara (yara)
+  klj: yerine yara (yara)
+  sah: yerine baas (baş-yara)
+  dlg: yerine baas (baş-yara)
+  chv: yerine suran (suran)
+  slr: yerine şañ (şañ)
+tarihi_yok: {}

@@ -1,0 +1,39 @@
+{{also|Reconstruction:Proto-Turkic/yara-}}
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+Potentially from {{m|trk-pro|*yār-|t=to split}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[wound]], [[scar]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Derived terms====
+* {{l|trk-pro|*yarala-}}
+
+====Descendants====
+* Oghuz
+** West Oghuz
+*** {{desc|az|yara}}
+*** Ottoman Turkish {{l|ota|یاره|tr=yara}}
+**** {{desc|tr|yara}}
+** East Oghuz 
+*** {{desc|tk|ýara}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|kum|яра}}
+** North Kipchak:
+*** {{desc|ba|яра}}
+** South Kipchak:
+*** {{desc|kk|жара}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|жара}}
+*** {{desc|alt|јара}}
+* Karluk:
+** {{desc|uz|yara}}
+** {{desc|ug|يارا}}

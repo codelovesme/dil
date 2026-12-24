@@ -1,0 +1,31 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sayrı
+anlam: hasta
+koken: belirsiz
+kavramlar:
+- hasta
+etimoloji: Eski Anadolu Türkçesi sayru. Clauson'da maddesi yok; Wiktionary yalnız Osmanlıcaya kadar götürür.
+kaynak: yeni-tarama-sozlugu; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: sayru, atif: 'Yeni Tarama Sözlüğü (1983), madde sayru', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: sayrı, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: sayrı, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; Wiktionary, ''sayrı'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tat: yerine avıru (ağrığ)
+  bak: yerine auırıu (ağrığ)
+  kaz: yerine auru (ağrığ)
+  kaa: yerine awrıw (ağrığ)
+  kir: yerine ooruluu (ağrığ)
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  uig: yerine kesäl (kesel)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  gag: yerine hasta (hasta)
+  crh: yerine hasta (hasta)
+  tuk: yerine sırkaw (sırkav)
+  uzb: yerine kasal (kesel)
+  chv: yerine çirlĕ (çer-hastalık)
+tarihi_yok: {}

@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sökel
+anlam: hasta
+koken: türkçe
+kavramlar:
+- hasta
+etimoloji: Belki sök- 'diz çökmek' fiilinden (Clauson). DLT'de Oğuzca; 15. yüzyıla kadar Harezm, Kıpçak
+  ve Anadolu metinlerinde.
+kaynak: clauson; dankoff-kelly; yeni-tarama-sozlugu; wiktionary-sozluk
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: sökel, atif: 'Dankoff-Kelly, madde sökäl (199)', boy: Oğuz, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: sökel, atif: 'Clauson 1972, madde sökel; Qutb 160; Nahc. 235, 5', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: sökel, atif: 'Clauson 1972, madde sökel; İd. 53', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: sökel, atif: 'Clauson 1972, madde sökel; San. 245v. 25', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: sökel, atif: 'Yeni Tarama Sözlüğü (1983), madde sökel', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: sökel, kaynak: clauson; wiktionary-sozluk, atif: 'Clauson 1972, madde sökel; SDD 1248; Wiktionary, ''sökel'' maddesi', not: Ağızlarda; yazı dilinde yaşamıyor., denetim: {durum: dogrulandi, bicim: [clauson, wiktionary-sozluk], anlam: [clauson, wiktionary-sozluk]}}
+
+yok:
+  tat: yerine avıru (ağrığ)
+  bak: yerine auırıu (ağrığ)
+  kaz: yerine auru (ağrığ)
+  kaa: yerine awrıw (ağrığ)
+  kir: yerine ooruluu (ağrığ)
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  uig: yerine kesäl (kesel)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  aze: yerine xästä (hasta)
+  gag: yerine hasta (hasta)
+  crh: yerine hasta (hasta)
+  tuk: yerine sırkaw (sırkav)
+  uzb: yerine kasal (kesel)
+  chv: yerine çirlĕ (çer-hastalık)
+tarihi_yok: {}

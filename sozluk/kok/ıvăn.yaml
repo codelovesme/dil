@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ıvăn
+anlam: yorulmak
+koken: belirsiz
+kavramlar:
+- yorul
+etimoloji: Çuvaşça ıvăn- 'yorulmak'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: chv, bicim: ıvăn, yazi: ывӑн, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: yorul', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  bak: yerine arı (ar-yorul)
+  tat: yerine arı (ar-yorul)
+  kaz: yerine şarşa (çarça)
+  kir: yerine çarça (çarça)
+  kaa: yerine şarşa (çarça)
+  nog: yerine arı (ar-yorul)
+  kum: yerine arı (ar-yorul)
+  krc: yerine arı (ar-yorul)
+  alt: yerine arı (ar-yorul)
+  uzb: yerine çarça (çarça)
+  uig: yerine har (ar-yorul)
+  tuk: yerine yada (yada)
+  tur: yerine yorul (yorul)
+  klj: yerine harkan (ar-yorul)
+  aze: yerine yorul (yorul)
+  gag: yerine yorul (yorul)
+  crh: yerine yorul (yorul)
+  kdr: yerine yorul (yorul)
+  sah: yerine sılay (sılay)
+  tyv: yerine moga (moga)
+tarihi_yok: {}

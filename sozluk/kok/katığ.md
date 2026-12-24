@@ -5,7 +5,7 @@
 - **Anlam:** "katı, sert"
 - **Ana Türkçe:** *katïg
 - **Köken:** türkçe
-- **Kavramlar:** [kati](../temel/kati.yaml)
+- **Kavramlar:** [kati](../temel/kati.yaml), [saglikli](../temel/saglikli.yaml)
 - **Etimoloji:** Ana Türkçe *katïg (kat- 'katılaşmak'). Bütün kollarda (katı, kattı, katuu, kadığ, xıtă); Sahaca kıtaanax.
 - **En eski tanık:** 8. yy
 
@@ -19,7 +19,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 39 (kaynaklı %100) · kaynak 17 · yabancı kayıt 4 · denetim ✓24 ◑1 ◐14**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 40 (kaynaklı %100) · kaynak 18 · yabancı kayıt 4 · denetim ✓25 ◑1 ◐14**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (4 tanık)
@@ -86,6 +86,7 @@ Notlar:
 | Sibirya kolu | Dolganca |  | **kıtaanak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **katığ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **kadığ** | кадыг |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **kadık** | кадык | sağlıklı; sağlık | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ✓ doğrulandı | kadıg 'sert' ile aynı kökten ikiz biçim (Wiktionary). |
 | Sibirya kolu | Tofaca |  | **katığ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **xatığ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Şorca |  | **kadığ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -97,7 +98,7 @@ Notlar:
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 29 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 15 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 16 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 11 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 10 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
@@ -113,3 +114,4 @@ Notlar:
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
 - [Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — 1 tanık
 - [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık
+- [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık

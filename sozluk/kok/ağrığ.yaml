@@ -1,0 +1,51 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ağrığ
+anlam: ağrı; hastalık, hasta
+koken: türkçe
+ana_turkce: '*agrïg'
+kavramlar:
+- hasta
+etimoloji: ağrı- 'ağrımak, hasta olmak' + -ğ. Eski Uygurcada 'ağrı' yanında 'hastalık' anlamı da var,
+  özellikle ig ağrığ ikilemesinde (Clauson; Wilkens). Kıpçak, Kırgız ve Sibirya dillerinde 'hasta' da
+  demek; Oğuz dillerinde yalnız 'ağrı'.
+kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly; apertium;
+  northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ağrığ, atif: 'Wilkens 2021, madde agrıg (''Schmerz, Krankheit''); agrıglıg ''krank''', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ağrığ, atif: 'Clauson 1972, madde ağrığ; Suv. 585, 16', anlam: ağrı; hastalık, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: ağrığ, atif: 'Dankoff-Kelly, madde aγriγ (61)', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: ağrığ, atif: 'Clauson 1972, madde ağrığ; Qutb 5', anlam: 'ağrı, hastalık', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: ağrık, atif: 'Grønbech, Kuman sözlüğü, madde ayryq (''Krankheit, Leiden; krank''); 125, 15; 137, 11', not: 'Codex yazımları agrik, agrich, agirich.', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: ağrığ, atif: 'Clauson 1972, madde ağrığ; San. 43v. 27', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: ağrı, atif: 'Clauson 1972, madde ağrığ; TTS I 12; II 14; IV 9', anlam: 'ağrı, keder', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tat, bicim: avıru, yazi: авыру, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tur-tat: hasta; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: bak, bicim: auırıu, yazi: ауырыу, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 554_sickill; apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kaz, bicim: auru, yazi: ауру, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "ill, sickly"; apertium-eng-kaz: sick; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: awrıw, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: ауру', not: Apertium karşılığı isim ('hastalık'); sıfat biçimi awruwlı da sözlükte var., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: ooruluu, yazi: оорулуу, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: hasta; Wiktionary, ''ill'' maddesinin çeviri tablosu', not: ooru + -luu; yalın оору da çeviri tablosunda var., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: ooru, yazi: оору, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ill'' maddesinin çeviri tablosu', not: Tek kaynak. Tabloda оорулу da var., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: krc, bicim: auruulu, yazi: ауруулу, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "больной"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: avru, yazi: авру, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "болеть II"', anlam: 'ağrımak, hasta olmak', kavram_disi: true, not: Fiil; 'hasta' sıfatı baktığımız kaynaklarda bulunamadı., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: avıruv, yazi: авырув, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "боль"', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: ağrik, yazi: ئاغرىق, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: hasta', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: sah, bicim: ıalcar, yazi: ыалдьар, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 554_sickill; apertium-kaz-sah: ауру; Wiktionary, ''ыалдьар'' maddesi', not: Wiktionary'ye göre ıarıy- 'hasta olmak' fiilinin sıfat-fiili., denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: sah, bicim: ıarı, yazi: ыары, kaynak: apertium, atif: 'apertium-sah.sah.lexc: anlamı "sick, ill"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: dlg, bicim: ıarıı, yazi: ыарыы, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: aarıg, yazi: аарыг, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: anlamı "болезнь"; Wiktionary, ''аарыг'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kim, bicim: aarığ, yazi: аарығ, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: ağırığ, yazi: ағырығ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kjh.kjh.lexc: anlamı "боль"; Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: ağrığ, yazi: ағрығ, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: agru, yazi: агру, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: ağrı, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tur.tur.lexc: anlamı "ache"; Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: ağrı, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-aze.aze.lexc: anlamı "ache"; Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: aarı, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: ağrı, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "боль"', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tuk, bicim: agırı, yazi: agyry, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: slr, bicim: ağırık, yazi: ağırıq, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: klj, bicim: hağrığ, yazi: hâğrığ, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: oğrik, yazi: ogʻriq, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: ıratu, yazi: ырату, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/agrïg', anlam: 'ağrı, sızı', kavram_disi: true, not: 'Wiktionary: ettirgen gövdeden (*agrïtïg).', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

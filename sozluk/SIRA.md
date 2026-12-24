@@ -108,6 +108,7 @@ bulunamayan dillerin (Karay, Şor, Halaç, Salar, Sibirya Tatar, Dolgan) biçiml
 - **İş ve eylem:** [x] [başla-](temel/basla.yaml) · [x] [bit-](temel/bit-fiil.yaml) · [x] [seç-](temel/sec.yaml) · [x] [değiş-](temel/degis.yaml) · [x] [dene-, sına-](temel/dene.yaml) · [x] [böl-](temel/bol-fiil.yaml)
 - **Duygu:** [x] [utan-](temel/utan.yaml) · [x] [öfkelen-, kız-](temel/ofkelen.yaml) · [x] [um-, umut et-](temel/um.yaml) · [x] [inan-](temel/inan.yaml) · [x] [özle-](temel/ozle.yaml) · [x] [üzül-](temel/uzul.yaml)
 - **Zaman ve hız:** [x] [zaman, çağ](temel/zaman.yaml) · [x] [erken](temel/erken.yaml) · [x] [geç (zaman)](temel/gec-zaman.yaml) · [x] [çabuk, hızlı](temel/cabuk.yaml) · [x] [yavaş](temel/yavas.yaml) · [x] [yine, tekrar](temel/yine.yaml)
+- **Sağlık ve güç:** [x] [hasta](temel/hasta.yaml) · [x] [yara](temel/yara.yaml) · [x] [güç, kuvvet](temel/guc.yaml) · [x] [yorul-](temel/yorul.yaml) · [x] [aç (karnı)](temel/ac-aclik.yaml) · [x] [sağlıklı, sağ](temel/saglikli.yaml)
 
 > Biçimlerin çoğu Savelyev & Robbeets veri setinden (özgün sözlük künyeleriyle) ve
 > Clauson, DLT, Wiktionary gibi kaynaklardan alındı; `kaynak: bilgi` olanlar henüz

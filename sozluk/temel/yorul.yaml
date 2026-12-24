@@ -1,0 +1,153 @@
+kavram: yorul-
+ingilizce: get tired, be tired
+anlam: Gücü tükenmek.
+dogrulandi: false
+kokler:
+- kok: ar-yorul
+  koken: türkçe
+  ana_turkce: '*ār-'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; yeni-tarama-sozlugu;
+    seyh-suleyman-durgut; starling; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ar-yorul.yaml).
+  tarihi:
+    otk: ar
+    xqa: ar
+    chg: ar
+    qwm: ar
+    eski-anadolu: ar
+  bicimler:
+    bak: arı
+    tat: arı
+    kaz:
+      bicim: arı
+      tercih: 0.5
+    kir:
+      bicim: arı
+      tercih: 0.5
+    kaa:
+      bicim: harı
+      tercih: 0.5
+    nog: arı
+    kum: arı
+    krc: arı
+    alt: arı
+    uzb:
+      bicim: hori
+      tercih: 0.5
+    uig: har
+    tuk:
+      bicim: ar
+      tercih: 0.25
+    tur:
+      bicim: arı
+      tercih: 0.25
+    klj: harkan
+    chv:
+      bicim: ır
+      tercih: 0.25
+      miras: true
+- kok: yorul
+  koken: türkçe
+  ana_turkce: '*yor-'
+  kaynak: starling; wiktionary-sozluk; clauson; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yorul.yaml).
+  tarihi:
+    qwm: yorul
+    eski-anadolu: yorul
+  bicimler:
+    tur: yorul
+    aze: yorul
+    gag: yorul
+    crh: yorul
+    kdr: yorul
+    kum:
+      bicim: yorul
+      tercih: 0.5
+- kok: çarça
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çarça.yaml).
+  bicimler:
+    kaz: şarşa
+    kaa: şarşa
+    kir: çarça
+    uzb: çarça
+    uig:
+      bicim: çarçañğu
+      tercih: 0.5
+- kok: boldır
+  koken: belirsiz
+  kaynak: apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/boldır.yaml).
+  bicimler:
+    kaz:
+      bicim: boldır
+      tercih: 0.5
+    kaa:
+      bicim: boldır
+      tercih: 0.5
+    crh:
+      bicim: boldur
+      tercih: 0.5
+- kok: yalık
+  koken: türkçe
+  ana_turkce: '*yalk-'
+  kayma: Asıl anlamı 'tiksinmek, bıkmak' (Clauson, yalk- maddesi; Wiktionary, жалығу maddesi).
+  kaynak: clauson; wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yalık.yaml).
+  bicimler:
+    tat:
+      bicim: yalık
+      tercih: 0.5
+    kaz:
+      bicim: jalık
+      tercih: 0.25
+- kok: tal
+  koken: türkçe
+  ana_turkce: '*dāl-'
+  kayma: Asıl anlamı 'güçten düşmek, bayılmak' (StarLing *dāl-; Clauson, tal- maddesi).
+  kaynak: starling; clauson; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tal.yaml).
+  tarihi:
+    chg: tal
+    qwm: tal
+  bicimler:
+    kaz:
+      bicim: tal
+      tercih: 0.25
+- kok: yada
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; gronbech-kuman; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yada.yaml).
+  tarihi:
+    qwm: yada
+  bicimler:
+    tuk: yada
+- kok: ĕşen
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ĕşen.yaml).
+  bicimler:
+    chv: ĕşen
+- kok: ıvăn
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ıvăn.yaml).
+  bicimler:
+    chv:
+      bicim: ıvăn
+      tercih: 0.5
+- kok: sılay
+  koken: belirsiz
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sılay.yaml).
+  bicimler:
+    sah: sılay
+- kok: moga
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/moga.yaml).
+  bicimler:
+    tyv: moga
+yok: []
+tarihi_yok: []

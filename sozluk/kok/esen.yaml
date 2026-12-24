@@ -1,0 +1,47 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: esen
+anlam: sağ salim, sağlıklı
+koken: türkçe
+ana_turkce: '*esen'
+kavramlar:
+- saglikli
+etimoloji: Ortak Türkçe *esen (Wiktionary). Clauson Farsça āsān 'kolay' ile karıştırılmaması gerektiğini
+  söyler. Bugün çoğu dilde 'sağ salim, hayatta' ya da selam sözü.
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-sozluk; yeni-tarama-sozlugu; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: esen, atif: 'Wilkens 2021, madde äsän (''wohl, gesund'')', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: esen, atif: 'Clauson 1972, madde esen; IrkB 15', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: esen, atif: 'Clauson 1972, madde esen; Kaş. I 77', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: esen, atif: 'Clauson 1972, madde esen; KB 1190', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: esen, atif: 'Clauson 1972, madde esen; İd. 13', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: esen, atif: 'Clauson 1972, madde esen; San. 104v', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: esen, atif: 'Yeni Tarama Sözlüğü (1983), madde esen (I)', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: esen, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''esen'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: krc, bicim: esen, yazi: эсен, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "здоровый"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: esen, yazi: эсен, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''esen'' maddesi', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: esen, yazi: эсен, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; Wiktionary, ''esen'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tat, bicim: isän, yazi: исән, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: sözlükte var; Wiktionary, ''исән'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: bak, bicim: isän, yazi: иҫән, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''иҫән'' maddesi', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: ezen, yazi: эзен, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''healthy'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kjh, bicim: izen, yazi: изен, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''esen'' maddesi', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: eson, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''esen'' maddesi', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  aze: yerine sağlam (sağ)
+  gag: yerine saa (sağ)
+  crh: yerine sağlam (sağ)
+  tuk: yerine sağ (sağ)
+  slr: yerine sıx (sağ)
+  klj: yerine sağ (sağ)
+  kdr: yerine saw (sağ)
+  nog: yerine sav (sağ)
+  kaz: yerine sau (sağ)
+  kaa: yerine saw (sağ)
+  atv: yerine sag (sağ)
+  uig: yerine sağlam (sağ)
+  ybe: yerine sağ (sağ)
+  chv: yerine sıvă (sağ)
+  tyv: yerine kadık (katığ)
+  sah: yerine doruobay (doruobay)
+tarihi_yok: {}

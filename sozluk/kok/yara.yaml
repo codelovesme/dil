@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yara
+anlam: yara
+koken: türkçe
+ana_turkce: '*yara'
+kavramlar:
+- yara
+etimoloji: Belki yar- 'yarmak' fiilinden (Wiktionary). StarLing (KW, Şçerbak ve Doerfer'e dayanarak) Moğolca
+  yara'yı Türkçeden alıntı sayar; Clauson ise (ba:ş maddesinde, geçerken) Türkçedekini Moğolca alıntı
+  sayar. Çoğunluk ve Türkçe türetme izlendi. Codex Cumanicus'tan önce tanığı bulunamadı.
+kaynak: wiktionary-ana-turkce; starling; clauson; gronbech-kuman; seyh-suleyman-durgut; apertium; northeuralex
+
+taniklar:
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: yara, atif: 'Grønbech, Kuman sözlüğü, madde jara; 124, 35; 125, 15; 126, 22', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: yara, atif: 'Şeyh Süleyman (Durgut), madde yara', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: tur, bicim: yara, kaynak: northeuralex; apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 396_wound; apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: yara, kaynak: northeuralex; apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 396_wound; apertium-tur-aze: yara; Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: yara, kaynak: starling, atif: 'StarLing turcet, *jara', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tuk, bicim: yara, yazi: ýara, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: yara, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "рана"; apertium-crh-tur: yara; Wiktionary, ''wound'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kum, bicim: yara, yazi: яра, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/yara; StarLing turcet, *jara', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: krc, bicim: jara, yazi: жара, kaynak: apertium; starling, atif: 'apertium-krc.krc.lexc: sözlükte var; StarLing turcet, *jara', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: nog, bicim: yara, yazi: яра, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''яра'' maddesi; StarLing turcet, *jara', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: tat, bicim: yara, yazi: яра, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 396_wound; apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: wound', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: bak, bicim: yara, yazi: яра, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: яра; Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: jara, yazi: жара, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-kaz.kaz.lexc: anlamı "wound"; apertium-eng-kaz: wound; Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [apertium, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: jara, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: жара; StarLing turcet, *jara', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kir, bicim: jara, yazi: жара, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: yara; Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: yara, yazi: јара, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: yara, kaynak: northeuralex; apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 396_wound; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: yara, yazi: يارا, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: sözlükte var; Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yara', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: klj, bicim: yara, yazi: jāra, kaynak: starling, atif: 'StarLing turcet, *jara', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  sah: yerine baas (baş-yara)
+  dlg: yerine baas (baş-yara)
+  tyv: yerine balıg (balığ)
+  kjh: yerine palığ (balığ)
+  chv: yerine suran (suran)
+  slr: yerine şañ (şañ)
+tarihi_yok: {}

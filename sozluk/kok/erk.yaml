@@ -1,0 +1,44 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: erk
+anlam: güç, yetki
+koken: türkçe
+ana_turkce: '*erk'
+kavramlar:
+- guc
+etimoloji: Ana Türkçe *erk 'güç, yetki' (Wiktionary, erk maddesi). Bugün çoğu dilde 'irade, özgürlük'.
+kaynak: wilkens-eski-uygurca; gronbech-kuman; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: erk, atif: 'Wilkens 2021, madde ärk (''Macht, Kraft, Stärke, Herrschaft'')', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: erk, atif: 'Grønbech, Kuman sözlüğü, madde erk (''Kraft, Macht''); 121, 10; 159, 2', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: tur, bicim: erk, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "energy"; Wiktionary, ''erk'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  aze: yerine güc (küç)
+  gag: yerine güç (küç)
+  tuk: yerine güyç (küç)
+  slr: yerine küş (küç)
+  klj: yerine küç (küç)
+  crh: yerine küç (küç)
+  kum: yerine güç (küç)
+  krc: yerine küç (küç)
+  kdr: yerine küç (küç)
+  nog: yerine küş (küç)
+  kaz: yerine küş (küç)
+  kaa: yerine küş (küç)
+  kir: yerine küç (küç)
+  alt: yerine küç (küç)
+  tat: yerine köç (küç)
+  bak: yerine kös (küç)
+  uzb: yerine kuç (küç)
+  uig: yerine küç (küç)
+  ybe: yerine kuş (küç)
+  sah: yerine küüs (küç)
+  dlg: yerine küüs (küç)
+  tyv: yerine küş (küç)
+  kim: yerine küş (küç)
+  kjh: yerine küs (küç)
+  cjs: yerine küş (küç)
+  atv: yerine küş (küç)
+  chv: yerine văy (văy)
+tarihi_yok: {}

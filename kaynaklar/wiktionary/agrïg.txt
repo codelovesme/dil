@@ -1,0 +1,72 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+From {{suf|trk-pro|*agrï-|t1=to be in pain, to ache|*-g}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|pain}} [[pain]], [[ache]]
+#: {{syn|trk-pro|*āčïg}}
+
+====Declension====
+{{trk-pro-decl-noun|ï}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ырату}} {{q|from a causative form; *agrïtïg}}
+* {{desc|trk-cmn-pro|*agrïg}} {{top3}}
+** Arghu:
+*** {{desc|klj|hâğrığ}}
+** {{desc|trk-ogz-pro|*aɣrïɣ}}
+*** West Oghuz:
+**** {{desc|trk-oat|tr=ağrı}}
+***** {{desc|az|ağrı}}
+***** {{desc|ota|آغری|tr=ağrı}}
+****** {{desc|gag|aarı}}
+****** {{desc|tr|ağrı}}
+*** East Oghuz:
+**** {{desc|slr|ağırıq}}
+**** {{desc|tk|agyry}}
+** Karluk:
+*** {{desc|xqa|اَغْرِغْ|tr=aɣrïɣ}}
+**** {{desc|zkh|tr=aɣrïɣ}} {{desc|zkh|tr=aɣrïq|nolang=1}}
+***** {{desc|chg|tr=ağrıq}}
+****** {{desc|uz|ogʻriq}}
+****** {{desc|ug|ئاغرىق}}
+** Kipchak:
+*** North Kipchak:
+**** {{desc|ba|ауырыу|аурыу}}
+**** {{desc|tt|авыру}}
+*** South Kipchak:
+**** {{desc|kk|ауру}}
+*** East Kipchak:
+**** {{desc|ky|оору}}
+**** {{desc|alt|оору}}
+** Siberian:
+*** {{desctree|oui|𐽰𐽰𐽲𐽾𐽶𐽲|ts=aġrïġ}}
+*** {{desc|oui|der=1|𐽰𐽰𐽲𐽾𐽳𐽲|ts=aġruġ|t=load, difficulty}}
+**** {{desc|oui|der=1|𐽰𐽰𐽲𐽾𐽳𐽲𐾁𐽳𐽲|ts=aġruġluġ|t=pregnant}}
+*** North Siberian:
+**** {{desc|dlg|ыарыы|tr=ıarıı}}
+**** {{desc|sah|ыарыы}}
+*** South Siberian:
+**** Sayan Turkic:
+***** {{desc|kim|аарығ|tr=aarığ}}
+***** {{desc|tyv|аарыг}}
+**** Yeniseian Turkic:
+***** {{desc|kjh|ағырығ}}
+***** {{desc|cjs|ағрығ|tr=ağrığ}}
+**** {{desc|atv|агру}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:Clauson|page=90|entry=ağrığ}}
+* {{R:xqa:DLT}}
+* {{R:trk:ESTJa|vol=I|page=86}}
+* {{R:tr:Nishanyan|ağrı}}

@@ -114,6 +114,18 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/apa
     sha256: c4e1ce015e9a5e7d924100be11124be26306bf1e6507b0459fc13b29763a512f
+  ar-yorul:
+    ham:
+    - oui:Wilkens
+    - qwm:CC
+    - trk:Clauson
+    - trk:Räsänen
+    kaynaklar:
+    - clauson
+    - rasanen
+    - wilkens-eski-uygurca
+    sayfa: Reconstruction:Proto-Turkic/ār-
+    sha256: 52dda49610f8b6ae503afbb63497649d9aff7145d67312f3b93e34fcc1722304
   arka:
     ham: []
     kaynaklar: []
@@ -226,6 +238,28 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/ārᶻ
     sha256: ca04a649aab5d48ec56af7ff8ee0eb927ab8b25851f7dd372ab47099e0b31875
+  aç-açlık:
+    ham:
+    - trk:Clauson
+    - trk:ESTJa
+    kaynaklar:
+    - clauson
+    - estja
+    sayfa: Reconstruction:Proto-Turkic/āč
+    sha256: 42c498adc6fd14ddb4485252e0393508417ffcb72411ca620dc933e6dd461b08
+  ağrığ:
+    ham:
+    - tr:Nishanyan
+    - trk:Clauson
+    - trk:ESTJa
+    - xqa:DLT
+    kaynaklar:
+    - clauson
+    - dlt
+    - estja
+    - nisanyan
+    sayfa: Reconstruction:Proto-Turkic/agrïg
+    sha256: 858b429636208226a037c7f11e6f808c0a10692640ce0d164360499b9a416360
   ağıl:
     ham:
     - SIGTYA
@@ -383,6 +417,22 @@ sayfalar:
     - tenishev
     sayfa: Reconstruction:Proto-Turkic/bagïr
     sha256: 8fad7dddd749eb88cd77b6571e6f221eaf3176a88bb4768fed01f17358c7da11
+  baş-yara:
+    ham:
+    - cv:Fedotov
+    - cv:Yegorov
+    - otk:Erdal:1991
+    - trk-pro:SDM
+    - trk:Clauson
+    - trk:ESTJa
+    - trk:Tekin:1995
+    - trk:VEWT
+    kaynaklar:
+    - clauson
+    - estja
+    - rasanen
+    sayfa: Reconstruction:Proto-Turkic/bāĺ
+    sha256: 786bfeddb4c2c9de4ccf37866eebe1a9c9ec8c3799cc27413c8cd7290b4645a3
   ben:
     ham:
     - trk:Clauson
@@ -753,6 +803,13 @@ sayfalar:
     - rasanen
     sayfa: Reconstruction:Proto-Turkic/kǟnč
     sha256: 839eed217e10cea5f02498b252b4228365a85ec467044333d909b47afe16cafc
+  iglig:
+    ham:
+    - trk:Clauson
+    kaynaklar:
+    - clauson
+    sayfa: Reconstruction:Proto-Turkic/īg
+    sha256: 8064248e060923cb340db0bafe5800d0261e5af87154af7d868ab0cc33b75c75
   ilk:
     ham:
     - xbo:Tekin1987
@@ -1273,6 +1330,15 @@ sayfalar:
     - rasanen
     sayfa: Reconstruction:Proto-Turkic/kǖd-
     sha256: 9e75f00fcd76ed42b5b595271c3587b782950fe1f73644174eb9d138555194f0
+  küç:
+    ham:
+    - tr:Nishanyan
+    - trk:Clauson
+    kaynaklar:
+    - clauson
+    - nisanyan
+    sayfa: Reconstruction:Proto-Turkic/kǖč
+    sha256: 77521b46b0ab24bc051c9d88eb4a80e2c486e492781316406bb4023607f99e63
   kırk:
     ham: []
     kaynaklar: []
@@ -1502,6 +1568,17 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/sač
     sha256: eb729afb7ccc324aa1da407576df44581af651a87d7d155db9cb468d2eec46d4
+  sağ:
+    ham:
+    - TMN
+    - trk-pro:SDM
+    - trk:Clauson
+    - xqa:DLT
+    kaynaklar:
+    - clauson
+    - dlt
+    sayfa: Reconstruction:Proto-Turkic/sag
+    sha256: f81d4140ba1562e02b61a89fa27d382d2241dc6c80a5b3e9670c5d50c245f60c
   sekiz:
     ham:
     - otk:Bitig
@@ -2133,6 +2210,11 @@ sayfalar:
     kaynaklar: []
     sayfa: Reconstruction:Proto-Turkic/yap-
     sha256: 3b7d6589d3244eb7b21116e4cba8fe50ccd951ea0dab49219308ac80e31bcde5
+  yara:
+    ham: []
+    kaynaklar: []
+    sayfa: Reconstruction:Proto-Turkic/yara
+    sha256: 413191f6f91bc698afa7ecd517f3c11f08b18106e6e5d56c092c77da91376ce3
   yarın:
     ham:
     - gag:trBaskakov

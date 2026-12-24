@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çer-hastalık
+anlam: bedende ağırlık; hastalık
+koken: türkçe
+ana_turkce: '*čẹr'
+kavramlar:
+- hasta
+etimoloji: 'DLT çer ''bedende ağırlık, hastalık''. StarLing Tatarca çir, Çuvaşça çir ''hastalık'' sözlerini
+  buna bağlar. Sıfat -le ile: çirle.'
+kaynak: starling; dankoff-kelly; apertium; northeuralex
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: çer, atif: 'Dankoff-Kelly, madde čar (162)', anlam: bedende ağırlık ya da hastalık, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: tat, bicim: çirle, yazi: чирле, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 554_sickill; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: bak, bicim: sirle, yazi: сирле, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 554_sickill; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: chv, bicim: çirlĕ, yazi: чирлӗ, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 554_sickill; apertium-chv.chv.lexc: sözlükte var; apertium-chv-tat: авыру', not: 'Tatarca çirle''den alıntı sayıldı: Ana Türkçe *č- Çuvaşçada ҫ- olur (aynı kökten ҫӗр- ''çürümek''), burada ç- kalmış. Alıntı olduğunu açıkça söyleyen bir kaynağa bakılamadı.', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok:
+  kaz: yerine auru (ağrığ)
+  kaa: yerine awrıw (ağrığ)
+  kir: yerine ooruluu (ağrığ)
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  uig: yerine kesäl (kesel)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  tur: yerine hasta (hasta)
+  aze: yerine xästä (hasta)
+  gag: yerine hasta (hasta)
+  crh: yerine hasta (hasta)
+  tuk: yerine sırkaw (sırkav)
+  uzb: yerine kasal (kesel)
+tarihi_yok: {}

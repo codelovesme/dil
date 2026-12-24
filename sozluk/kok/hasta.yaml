@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hasta
+anlam: hasta
+koken: alıntı:fa
+kavramlar:
+- hasta
+etimoloji: Farsça xasta 'yaralı; hasta' (Wiktionary, hasta ve xəstə maddeleri).
+kaynak: wiktionary-sozluk; apertium; northeuralex
+
+taniklar:
+  - {dil: tur, bicim: hasta, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 554_sickill; apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: xästä, yazi: xəstə, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 554_sickill; apertium-aze.aze.lexc: sözlükte var; apertium-tur-aze: hasta; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: gag, bicim: hasta, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''hasta'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: crh, bicim: hasta, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: hasta; Wiktionary, ''hasta'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: hassa, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: anlamı "sick"; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: xasta, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ill'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: xästä, yazi: خەستە, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', not: Apertium anlamı vermiyor; yalnız biçim kanıtı., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: xasta, yazi: хаста, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 394_illness; apertium-tat.tat.lexc: sözlükte var', not: NorthEuraLex'te 'hastalık' karşılığı., denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: bak, bicim: xästä, yazi: хәстә, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', not: Apertium anlamı vermiyor; yalnız biçim kanıtı., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  kaz: yerine auru (ağrığ)
+  kaa: yerine awrıw (ağrığ)
+  kir: yerine ooruluu (ağrığ)
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  chv: yerine çirlĕ (çer-hastalık)
+tarihi_yok: {}

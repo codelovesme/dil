@@ -1,0 +1,47 @@
+kavram: aç (karnı)
+ingilizce: hungry
+anlam: Karnı boş olan, yemek yemesi gereken.
+dogrulandi: false
+kokler:
+- kok: aç-açlık
+  koken: türkçe
+  ana_turkce: '*āč'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aç-açlık.yaml).
+  tarihi:
+    otk: aç
+    xqa: aç
+    chg: aç
+    qwm: aç
+    eski-anadolu: aç
+  bicimler:
+    tur: aç
+    aze: ac
+    tuk: aç
+    klj: aç
+    crh: aç
+    kum: aç
+    krc: aç
+    kdr: aç
+    nog: aş
+    kaz: aş
+    kaa: aş
+    kir: aç
+    alt: aç
+    tat: aç
+    bak: as
+    uzb: oç
+    uig: aç
+    tyv: aş
+    kim: aş
+    kjh: as
+    cjs: aş
+    atv: aç
+    sah: aççık
+    dlg: aççık
+    chv:
+      bicim: vışă
+      miras: true
+yok: []
+tarihi_yok: []

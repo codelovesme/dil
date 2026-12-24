@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sıvmar
+anlam: hasta, sağlıksız
+koken: türkçe
+kavramlar:
+- hasta
+etimoloji: Çuvaşça sıvă 'sağlıklı' (*sag) + mar 'değil' (sözlükteki ermez kökü). Çözümleme bizimdir.
+kaynak: apertium
+
+taniklar:
+  - {dil: chv, bicim: sıvmar, yazi: сывмар, kaynak: apertium, atif: 'apertium-chv-tur: hasta', not: Tek kaynak. İki parçası da miras sözlerdir., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tat: yerine avıru (ağrığ)
+  bak: yerine auırıu (ağrığ)
+  kaz: yerine auru (ağrığ)
+  kaa: yerine awrıw (ağrığ)
+  kir: yerine ooruluu (ağrığ)
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  uig: yerine kesäl (kesel)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  tur: yerine hasta (hasta)
+  aze: yerine xästä (hasta)
+  gag: yerine hasta (hasta)
+  crh: yerine hasta (hasta)
+  tuk: yerine sırkaw (sırkav)
+  uzb: yerine kasal (kesel)
+tarihi_yok: {}

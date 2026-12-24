@@ -1,0 +1,30 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[illness]], [[disease]]
+# [[pain]]
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|cv|йӑх}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desctree|trk-oat|ایك|tr=ig}}
+* {{desc|trk-kip}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam|tr=yig}}
+*** {{desc|qwm|íy}} {{q|Codex Cumanicus}}
+* Karluk:
+** {{desc|xqa|اٖیكْ|tr=īk|ts=īg}}
+*** {{desc|zkh|tr=ig}}
+**** {{desc|chg||tr=ig}}
+* {{desc|trk-sib}}
+** {{desc|oui||ts=i:g}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|page=98-99|i:g}}

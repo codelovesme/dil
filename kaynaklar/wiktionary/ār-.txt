@@ -1,0 +1,89 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology 1===
+{{rfe|trk-pro}}.
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*hār-}}<ref>{{R:trk:Räsänen|page=22}}</ref>
+
+====Verb====
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to be [[tired]]
+
+=====Descendants=====
+* Oghur:
+** {{desc|xbo-vol|*يار|tr=*yār-}}
+*** {{desc|cv|ыр}}
+* Common Turkic:
+** {{desc|otk|<alt:*aroq><t:tired, exhausted>|der=1}}
+*** {{desc|otk-kir|𐰀𐰺𐰴<ts:aroḳ>}}
+*** {{desc|oui|𐽰𐽰𐽾𐽳𐽲<ts:aroḳ>}}
+*** {{desc|xqa|اَرُق<tr:ʾaruq><ts:⁠āruḳ>}}
+{{top3}}
+* Arghu:
+** {{desc|klj|harqân|der=1}}
+* Oghuz:
+** {{desc|trk-oat|ارمق|tr=armaq}}
+*** {{desc|gag|arımaa|arıtmaa|arınnamaa|argımaa|argın|der2=1|der3=1|der4=1|der5=1}}
+*** {{desc|ota|آرمق|tr=armak}}
+**** {{desc|tr|argın|arımak|arılmak|q2=dialect|q3=dialect|der=1}}
+** {{desc|tk|ārmak|ārgyn|der2=1}}
+* Karluk:
+** {{desctree|xqa|اارْماقْ|tr=ʾʾrmʾq|ts=ārmāq}}
+* Kipchak:
+** {{desc|trk-kcu}}
+*** {{desc|qwm|ar|q={{w|Codex Cumanicus}}}}<ref>{{R:qwm:CC|page=552}}</ref>
+** {{desc|trk-kbu}}
+*** {{desc|ba|арыу}}
+*** {{desc|tt|ару}}
+** {{desc|trk-kno}}
+*** {{desc|kk|ару}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|аруу}}
+*** {{desc|alt|арыыр}}
+* Siberian Turkic:
+** {{desc|otk}}
+*** {{desc|oui|𐽰𐽰𐽾𐽹𐽰𐽲|ts=ar-}}<ref>{{R:oui:Wilkens|page=56}}</ref>
+** {{desc|trk-nsb}}
+*** {{desc|sah|ыр}}
+{{bottom}}
+* {{desc|trk-pro|*ārïk|der=1|t=lean}}
+{{top2}}
+* Oghuz:
+** {{desc|trk-oat|ارق|tr=aruq}}
+*** {{desc|az|arıq|arıqlamaq|der2=1|arıqmaq|der3=1|q3=dialect}}
+*** {{desc|ota|آریق|tr=arık}}
+**** {{desc|tr|arık|arıklamak|der2=1}}
+** {{desc|slr|aruq|aruqlağusı|der2=1}}
+** {{desc|tk|arryk|arryklamak|der2=1}}
+* Karluk:
+** {{desc|xqa|اَرِقْ|tr=arïq}}
+*** {{desc|chg|اریغ|ts=arıġ|اریق|ts2=arıq}}
+* {{desc|trk-kip}}
+** {{desc|trk-kno}}
+*** {{desc|kk|арық}}
+** {{desc|trk-kkp}}
+*** {{desc|alt|арык}}
+{{bottom}}
+
+===Etymology 2===
+Possibly distantly related to {{m|trk-pro|*āl|t=deceit, trick}}.<ref>{{R:trk:Clauson|page=193|a:r-}}</ref>
+
+====Verb====
+{{head|trk-pro|verb}}
+
+# to [[deceive]], [[trick]]
+
+====Descendants====
+* {{desc|trk-kar}}
+** {{desc|xqa|اارْماقْ|tr=ʾʾrmʾq|ts=ārmāq}}
+*** {{desc|chg|ارماق|ts=armaq}}
+* {{desc|trk-sib}}
+** {{desc|otk}}
+*** {{desc|otk-ork|𐰺|ts=ar-}}
+*** {{desc|oui|𐽰𐽰𐽾𐽹𐽰𐽲|ts=armaḳ}}
+
+===References===
+{{reflist}}

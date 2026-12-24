@@ -1,0 +1,120 @@
+kavram: yara
+ingilizce: wound
+anlam: Bedende kesik, açılma.
+dogrulandi: false
+kokler:
+- kok: yara
+  koken: türkçe
+  ana_turkce: '*yara'
+  kaynak: wiktionary-ana-turkce; starling; clauson; gronbech-kuman; seyh-suleyman-durgut; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yara.yaml).
+  tarihi:
+    qwm: yara
+    chg: yara
+  bicimler:
+    tur: yara
+    aze: yara
+    gag: yara
+    tuk: yara
+    crh: yara
+    kum: yara
+    krc: jara
+    nog: yara
+    tat: yara
+    bak: yara
+    kaz: jara
+    kaa: jara
+    kir: jara
+    alt: yara
+    uzb: yara
+    uig: yara
+    klj: yara
+- kok: baş-yara
+  koken: türkçe
+  ana_turkce: '*bāĺ'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; starling; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baş-yara.yaml).
+  tarihi:
+    otk: baş
+    xqa: baş
+    chg: baş
+    qwm: baş
+    eski-anadolu: baş
+  bicimler:
+    sah:
+      bicim: baas
+      miras: true
+    dlg: baas
+    tuk:
+      bicim: baş
+      tercih: 0.25
+    tyv:
+      bicim: bais
+      tercih: 0.25
+    tur:
+      bicim: baş
+      tercih: 0.25
+- kok: balığ
+  koken: türkçe
+  ana_turkce: '*bālïg'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/balığ.yaml).
+  bicimler:
+    tyv: balıg
+    kjh: palığ
+- kok: cerahat
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cerahat.yaml).
+  bicimler:
+    tat:
+      bicim: cäräxät
+      tercih: 0.5
+    bak:
+      bicim: yäräxät
+      tercih: 0.5
+    kaz:
+      bicim: jarakat
+      tercih: 0.5
+    kir:
+      bicim: jarakat
+      tercih: 0.5
+    uzb:
+      bicim: jarohat
+      tercih: 0.5
+    uig:
+      bicim: carahät
+      tercih: 0.5
+- kok: zaxm
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; clauson; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zaxm.yaml).
+  bicimler:
+    uzb:
+      bicim: zaxm
+      tercih: 0.25
+    kaz:
+      bicim: zakım
+      tercih: 0.25
+- kok: hasaret
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hasaret.yaml).
+  bicimler:
+    aze:
+      bicim: xäsarät
+      tercih: 0.5
+- kok: suran
+  koken: belirsiz
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/suran.yaml).
+  bicimler:
+    chv: suran
+- kok: şañ
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şañ.yaml).
+  bicimler:
+    slr: şañ
+yok: []
+tarihi_yok: []
