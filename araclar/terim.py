@@ -168,14 +168,14 @@ class Sozluk:
             for k in kv["kokler"]:
                 for dil, liste in k["bicimler"].items():
                     for b in liste:
-                        bc = yazim.calisma(dil, b["bicim"]).replace(" ", "")
+                        bc = yazim.sade(b["bicim"]).replace(" ", "")
                         if len(bc) >= 2:
                             self.tabanlar[dil][bc].append((kimlik, k["kok"]))
         for kimlik, kv in self.v["ekler"].items():
             for k in kv["kokler"]:
                 for dil, liste in k["bicimler"].items():
                     for b in liste:
-                        for e in ek_bicimleri(yazim.calisma(dil, b["bicim"]).replace(" ", "")):
+                        for e in ek_bicimleri(yazim.sade(b["bicim"]).replace(" ", "")):
                             if kimlik not in self.ekler[dil][e]:
                                 self.ekler[dil][e].append(kimlik)
 
@@ -220,7 +220,8 @@ class Sozluk:
                 if sonuc:
                     if len(sonuc) == 2 and sonuc[0][1] == sonuc[1][1]:   # ek ayırt etmiyor: ikisi de
                         return a, sonuc[0][0] + sonuc[1][0], sonuc[0][1]
-                    es, ekler = min(sonuc, key=lambda x: len(x[1]))
+                    # az ekli çözüm; eşitse fiil ("içti": iç- + geçmiş, iç + belirtme değil)
+                    es, ekler = min(reversed(sonuc), key=lambda x: len(x[1]))
                     return a, es, ekler
         return None
 
@@ -252,7 +253,7 @@ class Sozluk:
 
 def _isabet(sz: Sozluk, hedef: str, terim: dict, ref_kelimeler: list[str]) -> bool:
     for b in terim["hedef"]:
-        bc = yazim.calisma(hedef, b["bicim"]).replace(" ", "")
+        bc = yazim.sade(b["bicim"]).replace(" ", "")
         for r in ref_kelimeler:
             if r == bc or (len(bc) >= 3 and r.startswith(bc)):
                 return True

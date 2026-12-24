@@ -60,6 +60,8 @@ araclar/capraz_dogrula.py  tanıkları Apertium, Tatoeba, UD ve ASJP ile çapraz
 araclar/surum_kaydet.py  kaynak dosyalarının tarih ve parmak izi kaydı (kaynaklar/surumler.yaml)
 araclar/orgu.py     örgüyü veriden ölçer, ag.yaml'daki boşlukları doldurur (gözden geçirmelerde)
 araclar/yayinla.py  bütün okunur çıktılar: kavram ve kök sayfaları, dizinler, cikti/site.json, cikti/sozluk.json
+araclar/ceviri_site.py  sitedeki çeviri sayfasının verisi (varlik/ceviri.json); araclar/site/motor.js bunu kullanır
+araclar/site_sinama.py  tarayıcı motoru Python motoruyla aynı sonucu veriyor mu (node gerekir)
 araclar/site.py     statik site (GitHub Pages; .github/workflows/site.yml)
 uygulama/PLAN.md    bitig.codeloves.me: site planı ve ileride Euglena uygulamaları
 .claude/skills/kelime-arastir/   bir kelimeyi araştırma yöntemi ve şablon

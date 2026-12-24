@@ -28,6 +28,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Çıktılar veriyle güncel mi
         run: python3 araclar/yayinla.py --denetle
+      - name: Tarayıcı motoru Python motoruyla aynı mı
+        run: python3 araclar/site_sinama.py
       - name: Siteyi kur
         run: python3 araclar/site.py --cikti _site
       - uses: actions/upload-pages-artifact@v3

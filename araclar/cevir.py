@@ -3,6 +3,7 @@
 
 Kullanım:
     python3 araclar/cevir.py --kaynak tur --hedef kaz "Babam evde suyu içti."
+    python3 araclar/cevir.py --kaynak tur --hedef ortak "Babam evde suyu içti."   # taslak
     python3 araclar/cevir.py --olc              # bütün ölçüm setlerinde chrF, kopyayla karşılaştırma
     python3 araclar/cevir.py --olc --md > ceviri/MOTOR.md
 
@@ -79,6 +80,9 @@ DIL = {
     "sah": dict(on_a="e", on_i="i", dortlu=True, a_yuv=True, L="kipcak", N="kipcak", yaklasik=True),
 }
 VARSAYILAN = dict(on_a="e", on_i="i", L="sabit", N="oguz", yaklasik=True)
+# Hedef 1'in seçtiği kök ve ekler. Ses ve yazım kuralları henüz karara bağlanmadı
+# (ILKELER §9, §11); burada VARSAYILAN uyum kullanılır, sonuç taslaktır.
+ORTAK = "ortak"
 
 
 def _son_unlu(s: str) -> str | None:
@@ -208,16 +212,34 @@ class Motor:
             for k in kv["kokler"]:
                 for dil, liste in k["bicimler"].items():
                     b = liste[0]
-                    bc = yazim.calisma(dil, b["bicim"]).replace(" ", "")
+                    bc = yazim.sade(b["bicim"]).replace(" ", "")
                     d = desen_coz(b["desen"]) if b.get("desen") else None
                     self._ek_desen.setdefault((kimlik, dil), d or desenden_cikar(bc, dil))
+            if (o := kv["ortak"].get(ORTAK)):
+                self._ek_desen[(kimlik, ORTAK)] = self._ortak_desen(kv, o)
+
+    @staticmethod
+    def _ortak_desen(kv: dict, o: dict) -> list[str]:
+        """Seçilen ekin deseni: aynı kökten aynı biçimi taşıyan ilk dilin deseni,
+        yoksa biçimden yaklaşık."""
+        for k in kv["kokler"]:
+            if k["kok"] != o["kok"]:
+                continue
+            for liste in k["bicimler"].values():
+                for b in liste:
+                    if b["bicim"] == o["bicim"] and b.get("desen") and (d := desen_coz(b["desen"])):
+                        return d
+        return desenden_cikar(yazim.sade(o["bicim"]).replace(" ", ""), ORTAK)
 
     def taban(self, kimlik: str, kok: str, hedef: str) -> str | None:
+        if hedef == ORTAK:
+            o = self.sz.v["kavramlar"][kimlik]["ortak"].get(ORTAK)
+            return yazim.sade(o["bicim"]) if o else None
         b = self.sz.hedef_bicimleri(kimlik, kok, hedef)
         if not b:
             return None
         b.sort(key=lambda x: (-x.get("tercih", 1.0), not x["soydas"]))
-        return yazim.calisma(hedef, b[0]["bicim"])
+        return yazim.sade(b[0]["bicim"])
 
     def kelime(self, kaynak: str, hedef: str, kelime: str, ek_cevir: bool = False) -> str:
         c = self.sz.cozumle(kaynak, kelime)
