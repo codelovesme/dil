@@ -160,7 +160,7 @@ def ana_sayfa(site: dict) -> str:
   <div class="kartlar">
     <a class="kart" href="KARSILASTIRMA.html"><b>1. Ortak dil</b><span>Ne kadar çok farklı Türk topluluğu kullanıyor? Asıl ürün.</span></a>
     <a class="kart" href="KARSILASTIRMA.html"><b>2. Ana Türkçe</b><span>Kök soy ağacının ne kadar derinine iniyor? Türkçenin en eski hâli.</span></a>
-    <a class="kart" href="KARSILASTIRMA.html"><b>3. En çok kişi</b><span>İkinci dil yoluyla da en çok kim anlıyor?</span></a>
+    <a class="kart" href="KARSILASTIRMA.html"><b>3. En çok kişinin anladığı</b><span>İkinci dil yoluyla da en çok kim anlıyor?</span></a>
     <a class="kart" href="sozluk/SOZLUK.html"><b>4. Tanıklı sözlük</b><span>Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış?</span></a>
     <a class="kart" href="ceviri.html"><b>5. Çeviri</b><span>Türk dilleri arasında ve ortak dile çevir. Deneysel.</span></a>
   </div>

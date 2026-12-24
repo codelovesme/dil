@@ -550,7 +550,7 @@ Parametreler her hedef için ayrı ayrı [`hedefler.yaml`](hedefler.yaml)
 dosyasında tutulur. Komut satırından seçili hedef için değiştirilebilir
 (`--hedef nufus --beta 0.5` gibi).
 
-| Parametre | 1. Ortak dil | 2. Ana Türkçe | 3. En çok kişi | Anlamı |
+| Parametre | 1. Ortak dil | 2. Ana Türkçe | 3. En çok kişinin anladığı | Anlamı |
 |---|---|---|---|---|
 | yöntem | köprü | yaş | kişi | Ölçünün türü |
 | benzerlik eşiği | 0.5 | — | — | Bu anlaşılırlığın altındaki komşular "aynı grup" sayılmaz |
