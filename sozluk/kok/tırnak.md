@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tırnak.yaml`](tırnak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "tırnak"
+- **Anlam:** tırnak; toynak
 - **Ana Türkçe:** *tïrŋak
 - **Köken:** türkçe
-- **Kavramlar:** [tirnak](../temel/tirnak.yaml)
-- **Etimoloji:** Ana Türkçe *tïrŋak. Bütün kollarda; Eski Uygurca tırñak/tıñrak, Sibirya'da tırğak, dırgak, Saha tıñırax, Çuvaşça çĕrne. Kırgız, Uygur, Altay tırmak biçimleri tarmak 'pençe' ile karışmış olabilir.
+- **Kavramlar:** [tirnak](../temel/tirnak.yaml), [toynak](../temel/toynak.yaml)
+- **Etimoloji:** Ana Türkçe *tïrŋak. Bütün kollarda; Eski Uygurca tırñak/tıñrak, Sibirya'da tırğak, dırgak, Saha tıñırax, Çuvaşça çĕrne. Kırgız, Uygur, Altay tırmak biçimleri tarmak 'pençe' ile karışmış olabilir. Azerbaycan Türkçesi, Gagavuzca, Özbekçe ve Çuvaşçada 'toynak' için de kullanılır (Fedotov, ЧЁРНЕ maddesi).
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 0/89 · duraklar 2/7 · tanık 31 (kaynaklı %100) · kaynak 6 · yabancı kayıt 1 · denetim ✓15 ◑1 ◐15**
+**seviye 0 · diller 29/40 · ağızlar 0/89 · duraklar 2/7 · tanık 35 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓17 ◑1 ◐17**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -46,10 +46,13 @@ Notlar:
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | **çĕrne** | чӗрне |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Oğur kolu | Çuvaşça |  | **çĕrne** | чӗрне | toynak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [cuvasca-etimoloji](../../kaynaklar/KAYNAKLAR.md#cuvasca-etimoloji), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Halaç kolu | Halaçça |  | **tırnak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Oğuz kolu | Türkiye Türkçesi |  | **tırnak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **tırnak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Oğuz kolu | Gagavuzca |  | **tırnak** |  | toynak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **dırnağ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Oğuz kolu | Azerbaycan Türkçesi |  | **dırnak** | dırnaq | toynak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Oğuz kolu | Türkmence |  | **dırnak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Oğuz kolu | Salarca |  | **tırnax** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Tatarca |  | **tırnak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
@@ -64,6 +67,7 @@ Notlar:
 | Kıpçak kolu | Kırgızca |  | **tırmak** | тырмак |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı | Clauson tırmak'ı tarmak 'pençe' ile ilişkilendirir. |
 | Kıpçak kolu | Güney Altayca |  | **tırmax** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Karluk kolu | Özbekçe |  | **tirnok** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Karluk kolu | Özbekçe |  | **tirnok** | tirnoq | toynak | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **tirmak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | **tıñırax** | тыҥырах |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Dolganca |  | **tıñırak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -78,8 +82,10 @@ Notlar:
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 31 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 12 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 14 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 4 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 4 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [Çuvaşça etimoloji sözlükleri (Yegorov 1964, Fedotov 1996, Zolotnitski 1875, Paasonen)](../../kaynaklar/KAYNAKLAR.md#cuvasca-etimoloji) — 1 tanık

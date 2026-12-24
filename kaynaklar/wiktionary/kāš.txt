@@ -1,0 +1,47 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-cmn-pro|noun|head=*kāš}}
+
+# [[eyebrow]] {{lb|trk-pro|Common Turkic}}
+# [[edge]], [[side]], [[corner]] {{lb|trk-pro|Common Turkic}}
+
+====Declension====
+{{trk-cmn-decl-noun|a}}
+
+====Descendants====
+{{top3}}
+* Arghu:
+** {{desc|klj|qâş}}
+* {{desc|trk-ogz-pro|*kāš}}
+** {{desc|trk-oat|}}
+*** {{desc|az|qaş}}
+*** {{desctree|ota|قاش|tr=kaş}}
+** {{desc|slr|qaş|t=edge}}
+** {{desc|tk|gāş}}
+* Karluk:
+** {{desc|xqa|قاشْ|tr=qāš}}
+*** {{desc|zkh|قاش|tr=qaš}}
+**** {{desctree|chg|قاش|tr=qaš}}
+* {{desctree|qwm|قاش|tr=qaš}}
+* Siberian:
+** Old Turkic:
+*** {{desc|otk|𐰴𐱁|tr=qaš}}
+*** {{desc|oui|q̈՚š|tr=qaš}}
+** North Siberian:
+*** {{desc|dlg|каас|tr=kaas}}
+*** {{desc|sah|хаас}}
+** South Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|хас|кас}}
+**** {{desc|cjs|қаш}}
+*** Sayan Turkic:
+**** {{desc|kim|хаш}}
+**** {{desc|tyv|каш}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=669|entry=ka:ş}}
+
+{{top|trk-pro|Eye|Hair}}

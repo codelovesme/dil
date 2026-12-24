@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: koş-soguna
+anlam: sarımsak
+koken: türkçe
+kavramlar:
+- sarimsak
+etimoloji: 'Tuvaca koş soguna ''çift soğan'': koş ''çift'' ve sogan sözlerinden; eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tyv, bicim: koş soguna, yazi: кош-согуна, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "garlic": кош-согуна', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

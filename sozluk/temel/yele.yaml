@@ -1,0 +1,78 @@
+kavram: yele
+ingilizce: mane
+anlam: Atın boynundaki uzun kıllar.
+dogrulandi: false
+kokler:
+- kok: yal
+  koken: türkçe
+  ana_turkce: '*yāl'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; tdk-portal;
+    nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yal.yaml).
+  tarihi:
+    otk: yalıg
+    xqa: yal
+    qwm: yalı
+  bicimler:
+    alt: yal
+    atv: yal
+    aze: yal
+    bak: yal
+    clw: çäläk
+    crh: yalın
+    gag: elä
+    kaa: jal
+    kaz: jal
+    kim: çel
+    kir: jal
+    kjh: çilin
+    klj: yaᵃl
+    krc: cal
+    kum: yal
+    nog: yal
+    sah: siel
+    soyot: çal
+    sty: yal
+    tat: yal
+    tuk: yal
+    tur: yele
+    tyv: çel
+    uum: yal
+    uzb: yol
+    chv:
+      bicim: şilxe
+      miras: true
+- kok: yayla-yele
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yayla-yele.yaml).
+  bicimler:
+    uig: yayla
+- kok: griva
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/griva.yaml).
+  bicimler:
+    kdr: griva
+- kok: töñ-yele
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/töñ-yele.yaml).
+  bicimler:
+    sty-baraba: töñ
+- kok: çitkä
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çitkä.yaml).
+  bicimler:
+    clw:
+      bicim: çitkä
+      tercih: 0.5
+- kok: kıl-yele
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kıl-yele.yaml).
+  bicimler:
+    fuyu: kıl
+yok: []
+tarihi_yok: []

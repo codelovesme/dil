@@ -1,14 +1,18 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: mäñiz
-anlam: Uygurcada "yanak"
+anlam: yüz, beniz; yanak
 koken: türkçe
 kavramlar:
 - yanak
-etimoloji: Uygurca; kökeni bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic
+- yuz
+etimoloji: Uygurca; kökeni bu çalışmada araştırılmadı. Eski Uygurca meñiz 'görünüş, yüz' (Wilkens;
+  Räsänen s. 70); Türkçe beniz aynı sözdür. Çulımcada 'yüz' anlamındadır.
+kaynak: savelyev-turkic; wilkens-eski-uygurca; elegant-lexicon
 
 taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: meñiz, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde mäŋiz; Elegant Lexicon, "face": mäŋiz', anlam: 'yüz, görünüş', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
   - {atif: nadzip1968, bicim: mäñiz, dil: uig, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: clw, bicim: meñzi, yazi: meŋzi, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": meŋzi', anlam: 'yüz, surat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   sty-baraba: yerine yañak (yañak)
@@ -23,7 +27,6 @@ yok:
   kdr: yerine yayak (yañak)
   kjh: yerine naax (yañak)
   kum: yerine yayak (yañak)
-  clw: yerine çaağ (yañak)
   slr: yerine yanax (yañak)
   ybe: yerine yañak (yañak)
   cjs: yerine naak (yañak)

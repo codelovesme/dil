@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kemik-miyi
+anlam: ilik
+koken: belirsiz
+kavramlar:
+- ilik
+etimoloji: '''Kemik beyni'': kemik ve miy ''beyin'' sözlerinden (Kırım Tatarcası, Urumca). Birinci
+  parça için kemik maddesine bakınız; eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: kemik miyi, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "marrow": kemik miyi', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: temik miyi, yazi: тʹемик мийи, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "marrow": тʹемик мийи', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

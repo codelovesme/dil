@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öz.yaml`](öz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** kendi; öz
+- **Anlam:** öz, iç; ilik
 - **Ana Türkçe:** *ȫŕ
 - **Köken:** türkçe
-- **Kavramlar:** [kendi](../temel/kendi.yaml)
-- **Etimoloji:** Ana Türkçe *ȫŕ 'öz, kendi; iç'. Clauson'a göre asıl anlam insanın elle tutulmayan yanı, 'ruh'tur; buradan 'kendi' gelişmiştir. Oğuz (doğu), Kıpçak ve Karluk dillerinde iyelik ekiyle dönüşlülük zamiridir (özüm, özi). Sahaca ve Dolganca üös, Çuvaşça var 'iç, orta' anlamında kaldığı için bu kavrama yazılmadı.
+- **Kavramlar:** [kendi](../temel/kendi.yaml), [ilik](../temel/ilik.yaml)
+- **Etimoloji:** Ana Türkçe *ȫŕ 'öz, kendi; iç'. Clauson'a göre asıl anlam insanın elle tutulmayan yanı, 'ruh'tur; buradan 'kendi' gelişmiştir. Oğuz (doğu), Kıpçak ve Karluk dillerinde iyelik ekiyle dönüşlülük zamiridir (özüm, özi). Sahaca ve Dolganca üös, Çuvaşça var 'iç, orta' anlamında kaldığı için bu kavrama yazılmadı. Gagavuzcada 'ilik' için de kullanılır.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 26 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓19 ◐7**
+**seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 27 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓19 ◐8**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -50,6 +50,7 @@ Notlar:
 |---|---|---|---|---|---|---|---|---|
 | Oğuz kolu | Türkiye Türkçesi |  | **öz** |  |  | [tdk-portal](../../kaynaklar/KAYNAKLAR.md#tdk-portal), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı | Asıl anlamı 'öz, asıl'; dönüşlülük zamiri kendi'dir. |
 | Oğuz kolu | Gagavuzca |  | **öz** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Oğuz kolu | Gagavuzca |  | **öz** |  | ilik | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **öz** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Oğuz kolu | Türkmence |  | **öz** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı | Uzun ünlü: ȫz. |
 | Oğuz kolu | Salarca |  | **iz** |  |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
@@ -81,3 +82,4 @@ Notlar:
 - [Atalay 1970 — Abuşka Lügati veya Çağatay Sözlüğü](../../kaynaklar/KAYNAKLAR.md#abuska-atalay) — 1 tanık
 - [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık

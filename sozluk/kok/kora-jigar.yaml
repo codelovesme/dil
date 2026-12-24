@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kora-jigar
+anlam: dalak
+koken: alıntı:fa
+kavramlar:
+- dalak
+etimoloji: 'Özbekçe qorajigar ''kara ciğer'': kara ile Farsça cigar sözlerinden. Anlamı taşıyan parça
+  alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uzb, bicim: korajigar, yazi: qorajigar, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spleen": qorajigar; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

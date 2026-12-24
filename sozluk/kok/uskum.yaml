@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uskum
+anlam: sarımsak
+koken: belirsiz
+kavramlar:
+- sarimsak
+etimoloji: Altayca uskum, Kuzey Altayca uksım, Şorca çer oksumu 'sarımsak'. Eski Uygurca osgun 'soğan,
+  sarımsak' (Wilkens) ile ilgisi araştırılmaya değer; bağ kuran bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: uskum, yazi: ускум, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "garlic": ускум', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: uksım, yazi: уқсым, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "garlic": уқсым', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: çer oksumu, yazi: чер оқсуму, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "garlic": чер оқсуму', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

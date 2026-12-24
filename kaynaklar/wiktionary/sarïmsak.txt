@@ -1,0 +1,59 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Initially held to be derived from [[sarmak#Etymology_1|''sarım'']] ("winding"), which was later found phonetically and morphologically problematic. Another theory conceptualizes it after its yellowish-white root as a ''sarımsı'' (“yellowish, whitish” < ''[[sarı]]'' "yellow", from Proto-Turkic {{m|trk-pro|*siarïg|*sāryg|t=yellow}}, derived from the root *siar(ï)- originally preserving the primary meaning ‘white’ in Chuvash as [[шурӑ]] {šură}.
+
+Alternatively borrowed from {{bor|trk-pro|ira}}, with the argument of the absence in {{cog|cv|-}} and {{cog|trk-sib|-}}. Found in {{cog|fa|سیرمو|tr=sirmu}}, {{m|fa|سیر|tr=sir|t=garlic|id=garlic}}, {{cog|kho|tr=sarme}}, {{m|kho||tr=sarmā|pos=an eaten bulb of uncertain identification}}, doubtfully further connected to {{cog|sla-pro|*čermъša|t=ramsons}}, {{cog|lt|kermùšė|t=ramsons}}, {{cog|grc|κρόμμυον}}, {{cog|gmw-pro|*hramusō|t=ramson}}, {{cog|mga|crem|t=ramson}} ({{cog|ga|creamh}}). The suffix ''-sak'' (compare: {{m|tr|-cik}}) of the Turkic word is depicted by {{cog|xco|tr=-cyk}}, {{cog|sog|tr=-cyq}} that form the [[nisba]] adjective and noun. This suffix is recently held to be derived from the native form [[-sı|s(ı)]] + Old Turkic participle suffix [[-ak|ak]] or ''ç'' + diminutive suffix ''ak''.<br/>
+{{cog|hu|sárma}}, meaning {{taxfmt|Ornithogalum|genus}} species, which is of the same botanical order as garlic, is either an {{der|hu|xln|-|nocat=1}} or a {{cog|trk|-}} borrowing, observing also that in Turkic words which otherwise denote the garlic are used for {{taxfmt|Ornithogalum|genus}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[garlic]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Alternative reconstructions====
+* {{alter|trk-pro|*sarmïsak|*sarmusak}}
+
+====Descendants====
+* {{desc|xqa|سَرْمُسَقْ|tr=sarmusaq|سَرُمْسَقْ|tr2=sarumsaq|سَمُرْسَقْ|tr3=samursaq}}
+* Oghuz
+** West Oghuz
+*** {{desc|az|sarımsaq}}
+*** {{desc|gag|sarmısak}}
+*** {{desc|ota|صارمساق|tr=sarımsaq}}
+**** {{desc|tr|sarmısak|sarımsak|samırsak}}
+** East Oghuz
+*** {{desc|tk|sarymsak}}
+* Kipchak
+** West Kipchak
+*** {{desc|krc|сарсмакъ|tr=sarsmaq|сарымсах|tr2=sarımsax}}
+*** {{desc|kum|самурсакъ|tr=samursaq}}
+** North Kipchak
+*** {{desc|ba|һарымһаҡ}}
+*** {{desc|tt|сарымсак}}
+** South Kipchak
+*** Caspian
+**** {{desc|kk|сарымсақ}}
+**** Karakalpak {{l|kaa|sarımsaq}}
+***Kyrgyz-Kipchak
+**** {{desc|ky|сарымсак}}
+**** {{desc|alt|сарымсак}} (dialectal)
+* Karluk:
+** {{desc|chg|ساریمساق|tr=sarımsaq}}
+*** {{desc|uz|sarimsoq}}
+*** {{desc|ug|سامساق}}
+* {{desc|xgn-pro|*sarïmsag|bor=1}}
+** {{desc|sce|samusa}}
+** {{desc|mn|сармис|alts=1}}
+
+===References===
+* {{R:trk:Clauson|page=853}}
+* {{R:tr:Stachowski|page=294|sarımsak ~ sarmısak}}
+* {{cite-journal|title=[https://core.ac.uk/display/78478424 A Eurasian Etymology: ''sarmysak < *k'irmus(V)/kermus(V)/karmus(V)'' 'Garlic']|doi=10.1556/aorient.55.2002.1-3.17|year=2002|last=Tatár|first=Maria Magdolna|url=https://www.academia.edu/3646679/A_EURASIAN_ETYMOLOGY_SARMYSAK_KIRMUS_V_KERMUS_V_KARMUS_V_GARLIC|publisher=Akadémiai Kiadó|work=Acta Orientalia Academiae Scientiarum Hungaricae|volume=55|issue=1/3|pages=237–251|archiveurl=https://web.archive.org/web/20260927063201/https://www.academia.edu/3646679/A_EURASIAN_ETYMOLOGY_SARMYSAK_KIRMUS_V_KERMUS_V_KARMUS_V_GARLIC|archivedate=27 September 2026}}
+* {{cite-journal|title=derivational suffixes in Chinese Tatar|year=2011|work=Türkiyat Mecmuası|last=Teres|first=Ersin|url=https://dergipark.org.tr/tr/download/article-file/173034|archiveurl=https://web.archive.org/web/20250807132746/https://dergipark.org.tr/tr/download/article-file/173034|archivedate=7 August 2025}}, regarding +şak / +şek endings.
+
+{{topics|trk-pro|Asparagales order plants|Vegetables}}

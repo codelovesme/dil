@@ -1,0 +1,79 @@
+kavram: kaburga
+ingilizce: rib
+anlam: Göğüs kafesini oluşturan kemiklerden her biri.
+dogrulandi: false
+kokler:
+- kok: eyegü
+  koken: türkçe
+  ana_turkce: '*eyegü'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eyegü.yaml).
+  tarihi:
+    otk: eyegü
+    xqa: eyegü
+    chg: eyegü
+  bicimler:
+    gag: iyä
+    kim: eegi
+    krc: iegi
+    ybe: yikı
+    tyv: eegi
+- kok: kabırga
+  koken: belirsiz
+  kaynak: gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kabırga.yaml).
+  tarihi:
+    qwm: kaburka
+    chg: kaburga
+  bicimler:
+    alt: kabırga
+    atv: kavra
+    aze: kabırğa
+    bak: kabırğa
+    cjs: kabırğa
+    clw: kabırğa
+    crh: kaburğa
+    gag: koburga
+    kaa: kabırğa
+    kaz: kabırğa
+    kdr: kaburğa
+    kerkuk: kabırğa
+    kir: kabırga
+    kjh: xabırğa
+    kum: kaburğa
+    nog: kabırga
+    sty: kabırğa
+    tat: kabırga
+    tuk: gabırga
+    tur: kaburga
+    uig: kovurğa
+    uum: xaburğa
+    uzb: kovurğa
+- kok: oyoğos
+  koken: türkçe
+  kaynak: elegant-lexicon; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oyoğos.yaml).
+  bicimler:
+    dlg: oyogos
+    sah: oyoğos
+- kok: ayak-pĕrçi
+  koken: belirsiz
+  kaynak: elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayak-pĕrçi.yaml).
+  bicimler:
+    chv: ayak pĕrçi
+- kok: jebra
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/jebra.yaml).
+  bicimler:
+    kdr: jebra
+- kok: ğoxğa
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ğoxğa.yaml).
+  bicimler:
+    slr: ğoxğa
+yok: []
+tarihi_yok: []

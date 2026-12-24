@@ -1,0 +1,56 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[crane]]
+
+====Descendants====
+* Oghur:
+** {{desc|cv|тӑрна}} (''if not borrowed from Tatar'')
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|durna}}
+**** {{desc|fa|درنا|tr=dorna|bor=1}}
+*** {{desctree|ota|طورنه}}
+** {{desc|slr|tırna}}
+** {{desc|tk|durna}}
+* Karluk:
+** {{desc|xqa|tr=turna}}
+*** {{desc|chg|tr=turna}}
+**** {{desc|ug|تۇرنا|tr=turna}}
+**** {{desc|uz|turna}}
+**** {{desc|tg|турна|bor=1}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|торна}}
+*** {{desc|tt|торна}}
+** West Kipchak:
+*** {{desc|crh|turna}}
+*** {{desc|kum|турна}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|тырна}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|турна}}
+**** {{desc|alt|турна}}
+* Siberian:
+** {{desc|otk|𐱃𐰆𐰺𐰪𐰖𐰀|ts=turńya}}
+*** {{desc|otk-kir|𐱄𐰆𐰺𐰪|tr=turńa}}
+**** {{desc|kjh|турна}}
+**** {{desc|cjs|туруна}}
+*** {{desc|oui||tr=turya|tr2=turna}}
+**** {{desc|kim|tr=durya}}
+**** {{desc|tyv|дуруяа}}
+*** {{desc|atv|туруна}}
+** North Siberian:
+*** {{desc|sah|туруйа}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|page=551}}

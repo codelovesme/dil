@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: eñer
+anlam: eyer
+koken: belirsiz
+kavramlar:
+- eyer
+etimoloji: Salarca eñer 'eyer'. Eyer ya da ıñır köküne bağlanabilir; hangisi olduğunu söyleyen bir
+  kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: slr, bicim: eñer, yazi: eŋer, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": eŋer', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,81 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Possibly borrowed from {{bor|trk-pro|ira-nei}},<ref>{{R:sq:SAEW|90}}</ref><ref name="Dybo" /> from {{der|trk-pro|ira-pro|*arpacyaH|*Hr̥pā́š|t=barley}}, or perhaps {{bor|trk-pro|ine-toc|-}},<ref>{{R:trk:Clauson|?F arpa|page=198b}}</ref> both from {{der|trk-pro|ine-pro|*h₂élbʰit}}. 
+
+The term appears to be related to {{cog|xgn-pro|*arbaï||barley}} as well, possibly through borrowing. Compare also {{cog|mn|арвай}}, {{cog|sce|apa}}.<ref>{{R:tr:Tokat 2014}}</ref><ref>{{R:Nugteren 2011}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}<ref>{{R:SIGTYA|vol=IV|head=*arpa|pages=460-461}}</ref><ref name="Dybo">{{R:trk:Dybo:2014|9}}</ref>
+
+# [[barley]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv}}
+*** {{desc|cv-ana|урпа}}
+*** {{desc|cv-vir|орпа}}
+** {{desc|hu|árpa|bor=1}}
+** {{desc|xgn-pro|*arbaï|bor=1}}
+*** {{desc|mn|арвай}}
+*** {{desc|tyv|арвай|bor=1}}
+* {{desc|trk-cmn-pro|*arpa}}
+{{top3}}
+* Arghu:
+** {{desc|klj|arpa}}
+* Oghuz:
+** {{desc|trk-ogz-pro|*arpa}}
+*** {{desc|trk-oat|tr=arpa}}
+**** {{desc|az|arpa}}
+**** {{desc|ota|آرپه|tr=arpa}}
+***** {{desc|gag|arpa}}
+***** {{desc|tr|arpa}}
+*** {{desc|slr|arfa}}
+*** {{desc|tk|arpa}}
+* Karluk:
+** {{desc|zkh|tr=arpa}}
+*** {{desc|chg|ارپا|tr=arpa}}
+**** {{desc|uz|arpa}}
+**** {{desc|ug|ئارپا}}
+* Kipchak:
+** {{desc|qwm|ارپا|tr=arpa}}
+*** North Kipchak:
+**** {{desc|ba|арпа}}
+**** {{desc|tt|арпа}}
+*** West Kipchak:
+**** {{desc|crh|arpa}}
+**** {{desc|krc|арпа}}
+**** {{desc|kdr|арпа}}
+**** {{desc|kum|арпа}}
+*** South Kipchak:
+**** Caspian:
+***** {{desc|kk|арпа}}
+***** {{desc|kaa|arpa}}
+***** {{desc|nog|арпа}}
+**** Kyrgyz-Kipchak:
+***** {{desc|ky|арпа}}
+***** {{desc|alt|арба}}
+* Siberian:
+** {{desc|otk}}
+*** {{desctree|oui|𐽰𐽰𐽾𐽼𐽰|ts=arpa}}
+*** {{desc|xqa|اَربَا<ts:⁠arpā><tr:ʾarbaʾ>}}
+** South Siberian
+*** Yenisei Turkic:
+**** {{desc|cjs|арба}}
+*** {{desc|atv|арба|арва}}
+{{bottom}}
+
+====See also====
+{{table:foods/trk-pro}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{cite-book|year=2014|author=Hyllested, Adam|title=Word Exchange at the Gates of Europe: Five Millennia of Language Contact|url=https://static-curis.ku.dk/portal/files/136022384/Ph.d._2015_Adam_Hyllested.pdf|location=Copenhagen|publisher=University of Copenhagen, Faculty of Humanities|pages=32-33}}
+
+{{top|trk-pro|Grains}}

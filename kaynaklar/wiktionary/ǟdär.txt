@@ -1,0 +1,58 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+EDAL suggests that it may be the same word as {{m|trk-pro|*ïŋïr|t=saddle}} and thus reconstructs it as *''ẹ̆dŋe-r''.<ref>{{R:trk-pro:SDM|*ẹ̆dŋe-r|334}}</ref> However, the general consensus is against this relation.<ref>{{R:TMN|vol=II|page=129}}</ref><ref>{{R:trk:Rasanen|page=166}}</ref><ref>{{R:trk:WOT|vol=II|page=1212}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic}} [[saddle]]
+#: {{syn|trk-pro|*ïŋïr}}
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|trk-oat|ایر|tr=eyer}}
+**** {{desc|az|yəhər}}
+**** {{desc|gag|er}}
+**** {{desc|ota|ایر|اگر|tr1=eyer|tr2=eğer}}
+***** {{desc|tr|eyer}}
+** East Oghuz:
+*** {{desc|tk|eýer}}
+** {{desc|xqa|اذر|alt=اَذَرْ|tr=eδer}}
+*** {{desc|uz|egar}}
+*** {{desc|ug|ئىگەر}}
+* {{desc|qwm|tr1=eyer|tr2=eger|tr3=egir|tr4=iyer|tr5=izer}}
+** North Kipchak:
+*** {{desc|ba|эйәр}}
+*** {{desc|tt|ээр}}
+** West Kipchak:
+*** {{desc|crh|eger}}
+*** {{desc|krc|джэр|иер}}
+** South Kipchak:
+*** {{desc|kk|ер}}
+** East Kipchak:
+*** {{desc|ky|ээр}}
+*** {{desc|alt|ээр}}
+* Siberian:
+** {{desc|otk|𐰓𐰼𐰠𐰏|tr=ederlig|t=saddled|der=1}}
+*** {{desc|oui|tr=eder}}
+**** {{desc|ybe|ezer}}
+** Sayan Turkic:
+*** {{desc|tyv|эзер}}
+** Yeniseian Turkic:
+*** {{desc|kjh|изер}}
+*** {{desc|cjs|эзер}}
+** {{desc|atv|эр}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|entry=eḏer|page=63}}
+* {{R:trk:Rasanen|page=36}}
+* {{R:trk:Tekin:1995|page=180}}
+
+{{c|trk-pro|Horse tack}}

@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çıray
+anlam: yüz; yüz ifadesi
+koken: alıntı:mn
+kavramlar:
+- yuz
+etimoloji: Moğolca çirai 'yüz' sözünden (Wiktionary; чырай, шырай, сирэй ve çıray maddeleri). Räsänen
+  (s. 109) Moğolca biçimi karşılaştırma olarak verir. Kumancada da vardır; eski bir alıntıdır. Alıntı
+  olduğu için seçilmez.
+kaynak: gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; northeuralex
+
+taniklar:
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: çıray, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde çıray', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: çıray, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde çıray', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: atv, bicim: çirayi, yazi: чирайи, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": чирайи', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: sıray, yazi: сырай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "face": сырай; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: hıray, yazi: hyraj, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": hyraj', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: ili, bicim: çiräy, yazi: čiräy, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": čiräy', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: çıray, yazi: čïray, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": čïray', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: şıray, yazi: шырай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": шырай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: şıray, yazi: шырай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": шырай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: sıray, yazi: сырай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "face": сырай; apertium-kjh.kjh.lexc: anlamı "лицо"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: krc, bicim: çıray, yazi: чырай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": чырай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: çıray, yazi: чырай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": чырай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: şıray, yazi: шырай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": шырай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: sirey, yazi: сирэй, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba, atif: 'NorthEuraLex ''face'': сирэй; Elegant Lexicon, "face": сирэй; apertium-sah.sah.lexc: anlamı "face  individual, person"; tatoeba sah_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: şıray, yazi: шырай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": шырай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: tsıray, yazi: цырай, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": цырай', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: çıray, yazi: чырай, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "face": чырай; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 5 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: şıray, yazi: шырай, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "face": шырай; apertium-tyv.tyv.lexc: anlamı "лицо"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uig, bicim: çiray, yazi: چىراي, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "face": چىراي; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

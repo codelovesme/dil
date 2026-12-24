@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: rüya
+anlam: düş, rüya
+koken: alıntı:ar
+kavramlar:
+- dus-ruya
+etimoloji: Arapça ruʾyā 'düş' sözünden (Nişanyan; Wiktionary). Alıntı olduğu için seçilmez.
+kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: aze, bicim: röya, kaynak: northeuralex; elegant-lexicon, atif: 'NorthEuraLex ''dream'': röya; Elegant Lexicon, "dream": röya', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: crh, bicim: ruya, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "dream": ruya', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: ruˀya, yazi: ru'ya, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "dream": ru''ya', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: rüya, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''dream'': düş/rüya; Elegant Lexicon, "dream": rüya; TDK Güncel Türkçe Sözlük, madde rüya; Nişanyan Sözlük, madde rüya; tatoeba tur_sentences: 237 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, tatoeba, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan]}}
+
+yok: {}
+tarihi_yok: {}

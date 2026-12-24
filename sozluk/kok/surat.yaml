@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: surat
+anlam: yüz (surat)
+koken: alıntı:ar
+kavramlar:
+- yuz
+etimoloji: Arapça ṣūra 'biçim, görünüş' sözünden (Nişanyan; Wiktionary). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: gag, bicim: surat, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": surat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: surät, yazi: sụrät, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": sụrät', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: surat, yazi: '-', kaynak: tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde surat; Nişanyan Sözlük, madde surat; apertium-tur.tur.lexc: sözlükte var; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [tdk-portal, nisanyan]}}
+
+yok: {}
+tarihi_yok: {}

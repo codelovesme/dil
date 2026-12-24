@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sasık-pıyaz
+anlam: sarımsak
+koken: alıntı:fa
+kavramlar:
+- sarimsak
+etimoloji: 'Kırgızca sasık pıyaz ''pis kokulu soğan'': sasık ile Farsça piyāz ''soğan'' sözlerinden.
+  Anlamı taşıyan parça alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kir, bicim: sasık pıyaz, yazi: сасык пыяз, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "garlic": сасык пыяз', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

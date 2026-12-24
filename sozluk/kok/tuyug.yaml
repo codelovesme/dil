@@ -1,0 +1,50 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tuyug
+anlam: toynak
+koken: türkçe
+ana_turkce: '*tuńak'
+kavramlar:
+- toynak
+etimoloji: Ana Türkçe *tuńak 'toynak' (Räsänen s. 499-500; Wiktionary; Tatarintsev, дуюг maddesi).
+  Tırnak ile bağı belirsizdir (Nişanyan). Güney Sibirya biçimlerinde (tuygak) ayrı bir ek vardır.
+kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+  tdk-portal; nisanyan; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: tuyug, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde tuyug; Elegant Lexicon, "hoof": tuyug', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: tuyag, kaynak: dankoff-kelly, atif: 'Dankoff & Kelly 1985, dizin, madde tuyaγ 517', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: tuynak, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde tuynak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: alt, bicim: tuygak, yazi: туйгак, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": туйгак; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: tuyak, yazi: туйақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": туйақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: toyak, yazi: тояҡ, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": тояҡ; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: tuyğak, yazi: туйғақ, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": туйғақ; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: clw, bicim: tuyak, yazi: туяқ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": туяқ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: tuyak, yazi: tuyaq, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": tuyaq', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: tunak, yazi: tuńak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": tuńak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: duha, bicim: toỹäğ, yazi: toỹǝɣ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": toỹǝɣ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: durax, yazi: durah, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": durah', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: ili, bicim: tu̇yak, yazi: tu̇yaq, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": tu̇yaq', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: tuyak, yazi: туяқ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "hoof": туяқ; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: tuyak, yazi: тұяқ, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": тұяқ; apertium-kaz.kaz.lexc: anlamı "hoof"; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: kdr, bicim: tuyax, yazi: туйах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": туйах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: tuyuğ, yazi: туйуғ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": туйуғ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: tuyak, yazi: туяк, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": туяк; apertium-kir.kir.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: tuyğax, yazi: туйғах, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": туйғах; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: tuyak, yazi: туякъ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": туякъ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: tuyak, yazi: туякъ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "hoof": туякъ; apertium-kum.kum.lexc: anlamı "копыто"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: tuyak, yazi: туяк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": туяк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: tuyax, yazi: туйах, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": туйах; apertium-sah.sah.lexc: anlamı "hoof"; tatoeba sah_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: soyot, bicim: tuyığ, yazi: туйығ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": туйығ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: toyak, yazi: тойаҡ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": тойаҡ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: toyak, yazi: тойақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": тойақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: toyak, yazi: тояк, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": тояк; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 3 kez; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: toynak, yazi: toýnak, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": toýnak; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: toynak, kaynak: elegant-lexicon; tdk-portal; nisanyan; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": toynak; TDK Güncel Türkçe Sözlük, madde toynak; Nişanyan Sözlük, madde toynak; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, wiktionary-ana-turkce], anlam: [elegant-lexicon, tdk-portal, nisanyan, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: tuyak, yazi: تۇياق, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": تۇياق; apertium-uig.uig.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: uum, bicim: tuyax, yazi: туйах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": туйах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: tuyok, yazi: tuyoq, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": tuyoq; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: ybe, bicim: tuyığ, yazi: tuyïɣ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": tuyïɣ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: duyug, yazi: дуюг, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "hoof": дуюг; Tatarintsev, madde дуюг; apertium-tyv.tyv.lexc: anlamı "копыто"; Wiktionary Reconstruction:Proto-Turkic/tunʸak; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

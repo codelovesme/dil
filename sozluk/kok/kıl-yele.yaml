@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kıl-yele
+anlam: yele
+koken: türkçe
+kavramlar:
+- yele
+etimoloji: Fuyu Kırgızcası kıl 'yele'; kıl 'at kılı' sözünden görünür, eşleme bizimdir.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: fuyu, bicim: kıl, yazi: Gĭl, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": Gĭl', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çehre
+anlam: yüz (surat)
+koken: alıntı:fa
+kavramlar:
+- yuz
+etimoloji: Farsça çihra 'yüz' sözünden (Nişanyan; Wiktionary). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: crh, bicim: çere, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "face": çere; apertium-crh.crh.lexc: anlamı "лице"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: çehre, yazi: '-', kaynak: tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'TDK Güncel Türkçe Sözlük, madde çehre; Nişanyan Sözlük, madde çehre; apertium-tur.tur.lexc: anlamı "face"; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [tdk-portal, nisanyan, apertium]}}
+
+yok: {}
+tarihi_yok: {}

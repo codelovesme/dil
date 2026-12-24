@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hergele
+anlam: aygır
+koken: alıntı:fa
+kavramlar:
+- aygir
+etimoloji: Farsça hargala 'at sürüsü' sözünden (Räsänen s. 159). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: gag, bicim: hergelä, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "stallion": hergelä; apertium-gag.gag.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

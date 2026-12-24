@@ -1,0 +1,72 @@
+kavram: turna
+ingilizce: crane
+anlam: Uzun bacaklı, uzun boyunlu göçmen kuş.
+dogrulandi: false
+kokler:
+- kok: turna
+  koken: türkçe
+  ana_turkce: '*turńa'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan; cuvasca-etimoloji; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/turna.yaml).
+  tarihi:
+    otk: turya
+    xqa: turña
+    qwm: turna
+    chg: turna
+  bicimler:
+    alt: turna
+    atv: turna
+    aze: durna
+    bak: torna
+    cjs: turuna
+    clw: turna
+    crh: turna
+    duha: turäỹãã
+    gag: turna
+    kaa: tırna
+    kaz: tırna
+    kim: turuya
+    kir: turna
+    kjh: turna
+    klj: durna
+    krc: turna
+    kum: turna
+    nog: turna
+    sah: turuya
+    slr: tırna
+    soyot: turnaa
+    sty: torna
+    sty-baraba: torna
+    tat: torna
+    tuk: durna
+    tur: turna
+    uig: turna
+    uum: turna
+    uzb: turna
+    chv:
+      bicim: tărna
+      miras: true
+    tyv: duruyaa
+- kok: jurov
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/jurov.yaml).
+  bicimler:
+    kdr: jurov
+- kok: kırlu
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kırlu.yaml).
+  bicimler:
+    nog:
+      bicim: kırlu
+      tercih: 0.5
+- kok: surelçı
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/surelçı.yaml).
+  bicimler:
+    ybe: surelçı
+yok: []
+tarihi_yok: []

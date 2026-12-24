@@ -1,0 +1,92 @@
+kavram: düş (rüya)
+ingilizce: dream
+anlam: Uykuda görülen şey.
+dogrulandi: false
+kokler:
+- kok: tüş-rüya
+  koken: türkçe
+  ana_turkce: '*tǖĺ'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tüş-rüya.yaml).
+  tarihi:
+    otk: tül
+    xqa: tüş
+    qwm: tüş
+    chg: tüş
+  bicimler:
+    alt: tüş
+    atv: tüş
+    aze: düş
+    bak: töş
+    cjs: tüş
+    clw: tüş
+    crh: tüş
+    dlg: tüül
+    duha: tüş
+    fuyu: tüş
+    gag: düş
+    jct: düş
+    kaa: tüs
+    kaz: tüs
+    kdr: tuş
+    kerkuk: diş
+    kim: tüş
+    kir: tüş
+    kjh: tüs
+    klj: tiş
+    krc: tüş
+    kum: tüş
+    nog: tüs
+    qxq: diş
+    sah: tüül
+    slr: tiş
+    soyot: düş
+    sty-baraba: tüş
+    tat: töş
+    tuk: düyş
+    tur: düş
+    uig: çuş
+    uum: tiş
+    uzb: tuş
+    ybe: tıl
+    chv:
+      bicim: tĕlĕk
+      miras: true
+    tyv: düş
+- kok: rüya
+  koken: alıntı:ar
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/rüya.yaml).
+  bicimler:
+    aze: röya
+    crh:
+      bicim: ruya
+      tercih: 0.5
+    kerkuk: ruˀya
+    tur: rüya
+- kok: hayal
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hayal.yaml).
+  bicimler:
+    crh:
+      bicim: hayal
+      tercih: 0.5
+- kok: uyku-düş
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uyku-düş.yaml).
+  bicimler:
+    atv:
+      bicim: uyu
+      tercih: 0.5
+    aze: yuxu
+- kok: morat
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/morat.yaml).
+  bicimler:
+    sty: morat
+yok: []
+tarihi_yok: []

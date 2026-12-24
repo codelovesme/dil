@@ -1,0 +1,59 @@
+kavram: kaz (kuş)
+ingilizce: goose
+anlam: Ördekten iri, uzun boyunlu su kuşu.
+dogrulandi: false
+kokler:
+- kok: kaz-kuş
+  koken: türkçe
+  ana_turkce: '*kāŕ'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; northeuralex; tdk-portal; nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaz-kuş.yaml).
+  tarihi:
+    otk: kaz
+    xqa: kaz
+    qwm: kaz
+    chg: kaz
+  bicimler:
+    alt: kas
+    atv: kas
+    aze: kaz
+    bak: kaz
+    chv-viryal: xor
+    cjs: kas
+    clw: kas
+    crh: kaz
+    dlg: kaas
+    fuyu: kas
+    gag: kaz
+    ili: ğaz
+    jct: kaz
+    kaa: ğaz
+    kaz: kaz
+    kdr: kaz
+    kerkuk: kaz
+    kim: kas
+    kir: kaz
+    kjh: xas
+    krc: kaz
+    kum: kaz
+    nog: kaz
+    qxq: ğaz
+    sah: xaas
+    slr: qaz
+    soyot: kas
+    sty: kas
+    sty-baraba: kas
+    tat: kaz
+    tuk: gaz
+    tur: kaz
+    tyv: kas
+    uig: ğaz
+    uum: xaz
+    uzb: ğoz
+    ybe: kaz
+    chv:
+      bicim: xur
+      miras: true
+yok: []
+tarihi_yok: []

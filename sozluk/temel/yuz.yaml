@@ -1,0 +1,215 @@
+kavram: yüz (surat)
+ingilizce: face
+anlam: Başın ön yanı; surat.
+dogrulandi: false
+kokler:
+- kok: yüz-ad
+  koken: türkçe
+  ana_turkce: '*yüŕ'
+  kaynak: savelyev-turkic; clauson; elegant-lexicon; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    northeuralex; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yüz-ad.yaml).
+  tarihi:
+    otk: yüz
+    xqa: yüz
+    qwm: yüz
+    chg: yüz
+  bicimler:
+    alt: yüs
+    atv: yüs
+    aze: üz
+    bak: yöz
+    cjs: çüs
+    crh: yüz
+    gag: yüz
+    jct: yüz
+    kaz: jüz
+    kdr: yüz
+    kerkuk: üz
+    kir: jüz
+    klj: yüz
+    kmz: üz
+    kum: yuz
+    nog: yuz
+    qxq: iz
+    slr: yüz
+    sty: yös
+    sty-baraba: yüs
+    tat: yöz
+    tuk: yüz
+    tur: yüz
+    uig: yüz
+    uum: yüz
+    uzb: yuz
+    ybe: yüz
+- kok: bet
+  koken: türkçe
+  kaynak: savelyev-turkic; clauson; gronbech-kuman; seyh-suleyman-durgut; northeuralex; elegant-lexicon;
+    cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bet.yaml).
+  tarihi:
+    otk: bet
+    qwm: bet
+    chg: bet
+  bicimler:
+    bak: bit
+    crh: bet
+    ili: bet
+    jct: bet
+    kaa: bet
+    kaz: bet
+    kir: bet
+    krc: bet
+    kum: bet
+    nog: bet
+    sty: pit
+    tat: bit
+    uum: bet
+    uzb: bet
+    chv:
+      bicim: pit
+      odunc: tat
+- kok: çıray
+  koken: alıntı:mn
+  kaynak: gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çıray.yaml).
+  tarihi:
+    qwm: çıray
+    chg: çıray
+  bicimler:
+    atv:
+      bicim: çirayi
+      tercih: 0.5
+    bak:
+      bicim: sıray
+      tercih: 0.5
+    dlg: hıray
+    ili:
+      bicim: çiräy
+      tercih: 0.5
+    jct:
+      bicim: çıray
+      tercih: 0.5
+    kaa:
+      bicim: şıray
+      tercih: 0.5
+    kim: şıray
+    kjh: sıray
+    krc:
+      bicim: çıray
+      tercih: 0.5
+    kum:
+      bicim: çıray
+      tercih: 0.5
+    nog:
+      bicim: şıray
+      tercih: 0.5
+    sah: sirey
+    soyot: şıray
+    sty:
+      bicim: tsıray
+      tercih: 0.5
+    tat:
+      bicim: çıray
+      tercih: 0.5
+    tyv: şıray
+    uig:
+      bicim: çiray
+      tercih: 0.5
+- kok: mäñiz
+  koken: türkçe
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mäñiz.yaml).
+  tarihi:
+    otk: meñiz
+  bicimler:
+    clw: meñzi
+- kok: alın
+  koken: türkçe
+  ana_turkce: '*alïn'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
+    tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/alın.yaml).
+  bicimler:
+    kim: alın
+    soyot: alın
+    tyv: arın
+- kok: öñ-renk
+  koken: türkçe
+  ana_turkce: '*öŋ'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öñ-renk.yaml).
+  bicimler:
+    kaa:
+      bicim: öñ
+      tercih: 0.5
+- kok: surat
+  koken: alıntı:ar
+  kaynak: elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/surat.yaml).
+  bicimler:
+    gag: surat
+    kmz: surät
+    tur:
+      bicim: surat
+      tercih: 0.5
+- kok: sıfat
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sıfat.yaml).
+  bicimler:
+    krc:
+      bicim: sıfat
+      tercih: 0.5
+    kum:
+      bicim: sıpat
+      tercih: 0.5
+    nog:
+      bicim: sıpat
+      tercih: 0.5
+- kok: sıma
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sıma.yaml).
+  bicimler:
+    crh:
+      bicim: sıma
+      tercih: 0.5
+- kok: çehre
+  koken: alıntı:fa
+  kaynak: elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çehre.yaml).
+  bicimler:
+    crh:
+      bicim: çere
+      tercih: 0.5
+    tur:
+      bicim: çehre
+      tercih: 0.25
+- kok: tös-yüz
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tös-yüz.yaml).
+  bicimler:
+    bak:
+      bicim: tös
+      tercih: 0.5
+- kok: türsün
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/türsün.yaml).
+  bicimler:
+    krc:
+      bicim: türsün
+      tercih: 0.5
+- kok: mīs
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mīs.yaml).
+  bicimler:
+    fuyu: mis
+    clw:
+      bicim: meegis
+      tercih: 0.5
+yok: []
+tarihi_yok: []

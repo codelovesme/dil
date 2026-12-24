@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sipurz
+anlam: dalak
+koken: alıntı:fa
+kavramlar:
+- dalak
+etimoloji: 'İran''daki bir Oğuz ağzında sipurz: Farsça siporz ''dalak'' sözüyle uyuşur; eşleme bizimdir.
+  Alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kmz, bicim: sipurz, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": sipurz', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

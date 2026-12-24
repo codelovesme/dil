@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`alın.yaml`](alın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "alın"
+- **Anlam:** alın; yüz
 - **Ana Türkçe:** *alïn
 - **Köken:** türkçe
-- **Kavramlar:** [alin](../temel/alin.yaml)
-- **Etimoloji:** Ana Türkçe *alïn; Eski Türkçe alın. Oğuz dillerinde ve Kuman'da 'alın'; Halaçça haanlı.
+- **Kavramlar:** [alin](../temel/alin.yaml), [yuz](../temel/yuz.yaml)
+- **Etimoloji:** Ana Türkçe *alïn; Eski Türkçe alın. Oğuz dillerinde ve Kuman'da 'alın'; Halaçça haanlı. Tuvaca arın, Tofaca ve Soyotça alın 'yüz' anlamındadır (Tatarintsev, арын maddesi).
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 17/40 · ağızlar 0/89 · duraklar 2/7 · tanık 8 (kaynaklı %100) · kaynak 6 · yabancı kayıt 1 · denetim ✓4 ◐4**
+**seviye 0 · diller 18/40 · ağızlar 0/89 · duraklar 2/7 · tanık 11 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓5 ◐6**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -23,7 +23,7 @@
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
-Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Tatarca, Başkurtça, Kırım Tatarcası, Karayca, Kırımçakça, Urumca, Kumukça, Karaçay-Malkarca, Kazakça, Karakalpakça, Nogayca, Sibirya Tatarcası, Güney Altayca, Özbekçe, Uygurca, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Fuyu Kırgızcası.
+Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Tatarca, Başkurtça, Kırım Tatarcası, Karayca, Kırımçakça, Urumca, Kumukça, Karaçay-Malkarca, Kazakça, Karakalpakça, Nogayca, Sibirya Tatarcası, Güney Altayca, Özbekçe, Uygurca, İli Türkçesi, Duhaca (Tsaatan), Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -50,23 +50,26 @@ Notlar:
 | Oğuz kolu | Azerbaycan Türkçesi |  | **alın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Oğuz kolu | Türkmence |  | **alın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **alın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **arın** | арын | yüz, surat | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [tatarintsev-tuvaca](../../kaynaklar/KAYNAKLAR.md#tatarintsev-tuvaca), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Sibirya kolu | Tofaca |  | **alın** | алын | yüz, surat | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Soyotça |  | **alın** | алын | yüz, surat | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine kabak (kabak) |
 | | Hakasça | | — | | | | | kök yok: yerine xamax (kabak) |
 | | Çulımca | | — | | | | | kök yok: yerine kamak (kabak) |
 | | Şorca | | — | | | | | kök yok: yerine kabak (kabak) |
-| | Tuvaca | | — | | | | | kök yok: yerine xavak (kabak) |
 | | Dolganca | | — | | | | | kök yok: yerine hüüs (süüs) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine süüs (süüs) |
 | | Kırgızca | | — | | | | | kök yok: yerine çeke (çeke) |
 | | Çuvaşça | | — | | | | | kök yok: yerine şamka (şamka) |
-| | Tofaca | | — | | | | | kök yok: yerine dostak (dostak) |
 | | Salarca | | — | | | | | kök yok: yerine menzi (menzi) |
 
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 8 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 3 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [Tatarintsev — Tuvacanın etimolojik sözlüğü (2000-)](../../kaynaklar/KAYNAKLAR.md#tatarintsev-tuvaca) — 1 tanık

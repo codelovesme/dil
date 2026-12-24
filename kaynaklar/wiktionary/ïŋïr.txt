@@ -1,0 +1,71 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Alternative reconstructions===
+* {{l|trk-pro|*ïŋï̄r}} (Ünal)
+
+===Etymology===
+{{unknown|trk-pro}}. EDAL suggests that it may be the same word as {{m|trk-pro|*ǟdär|t=saddle}} and thus reconstructs it as *''ẹ̆dŋe-r''.<ref>{{R:trk-pro:SDM|*ẹ̆dŋe-r|334}}</ref> However, the general consensus is against this relation.<ref>{{R:TMN|vol=II|page=129}}</ref><ref>{{R:trk:Rasanen|page=166}}</ref><ref>{{R:trk:WOT|vol=II|page=1212}}</ref><ref name="Dybo">{{R:trk:Dybo:2007|pages=151–152}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[saddle]], [[pack saddle]]
+#: {{syn|trk-pro|*ǟdär}}
+
+====Derived terms====
+* {{l|trk-pro|*ïŋïrčak|t=pack saddle}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|cv|йӗнер}}
+** {{desc|urj-prm-pro|*änär|bor=1}}
+*** {{desc|kv}}
+**** {{desc|kpv|ӧныр}} {{q|dialectal}}
+*** {{desc|udm|энер}}
+* {{desc|trk-cmn-pro|*ïŋïr}}
+** {{desc|trk-kip}}
+*** {{desc|trk-kcu}}
+**** {{desc|kdr||tr=ïyïr}} {{q|Halich}}
+** {{desc|trk-sib}}
+*** {{desc|trk-nsb}}
+**** {{desc|sah|ыҥыыр}}
+**** {{desc|dlg|ыӈыыр|t=reindeer pack saddle}}
+** {{desc|mtm||tr=angïr|t=saddle|bor=1}}<ref name="Dybo"/>
+
+* {{desc|trk-pro|*ïŋïrčak|der=1|t=pack saddle}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|tr|ıngırcak}} {{q|dialectal}}
+** {{desc|slr||tr=ïŋïržak}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|ыңғырсаҡ}}
+*** {{desc|tt|ыңгырчак}}
+** {{desc|trk-kcu}}
+*** {{desc|krc||tr=ïŋïrčaq}}
+** {{desc|trk-kno}}
+*** {{desc|kk|ыңыршақ}}
+*** {{desc|kaa|ыңыршақ}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|ыңырчак}}
+*** {{desc|alt|ыҥырчак}}
+**** {{desc|xas||tr=əŋərd'ak|t=reindeer saddle|bor=1}}<ref name="Dybo"/>
+* {{desc|trk-kar}}
+** {{desc|ug||tr=ïŋurčaq}} {{q|dialectal}}
+* {{desc|trk-sib}}
+** {{desc|trk-ssb}}
+*** Sayan Turkic:
+**** {{desc|tyv|ыңгыржак}}
+*** Yenisei Turkic:
+**** {{desc|kjh|ыңарчах}}
+{{bottom}}
+* {{desc|xng||tr=ïŋirčaq|bor=1}}<ref name="Dybo"/>
+** {{desc|cmg||tr=janyirčaq}}
+** {{desc|qwm-cum||tr=yengirzac|bor=1}}
+
+===References===
+<references/>
+* {{R:trk:Rasanen|page=166}}
+* {{R:trk:WOT|pages=1210–1213}}
+* Ragagnin, Elisabetta (2009), “A rediscovered low-land Tofan variety in northern Mongolia”, in ''Turkic Languages'', volume 13, pages 229–230.

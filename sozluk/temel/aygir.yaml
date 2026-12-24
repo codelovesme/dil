@@ -1,0 +1,82 @@
+kavram: aygır
+ingilizce: stallion
+anlam: Damızlık erkek at.
+dogrulandi: false
+kokler:
+- kok: adgır
+  koken: türkçe
+  ana_turkce: '*adgïr'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; wiktionary-ana-turkce; tdk-portal;
+    nisanyan; cuvasca-etimoloji; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/adgır.yaml).
+  tarihi:
+    otk: adgır
+    xqa: adgır
+  bicimler:
+    alt: aygır
+    atv: ayar
+    aze: ayğır
+    bak: ayğır
+    cjs: askır
+    clw: askır
+    crh: ayğır
+    duha: askär
+    fuyu: axsır
+    gag: haygır
+    kaa: ayğır
+    kaz: ayğır
+    kim: askır
+    kir: aygır
+    kjh: asxır
+    kum: ayğır
+    nog: aygır
+    qxq: ayğır
+    sah: atıır
+    soyot: askır
+    sty: ayğır
+    sty-baraba: ayğır
+    tat: aygır
+    tuk: aygır
+    tur: aygır
+    uig: ayğir
+    uum: ayğır
+    uzb: ayğir
+    ybe: azğır
+    chv:
+      bicim: ăyăr
+      odunc: tat
+    tyv: askır
+- kok: acir
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/acir.yaml).
+  bicimler:
+    krc: acir
+- kok: at-hayvan
+  koken: türkçe
+  ana_turkce: '*at'
+  kaynak: clauson; wiktionary-ana-turkce; northeuralex; tdk-portal; wilkens-eski-uygurca; yeni-tarama-sozlugu;
+    dankoff-kelly; senglah-heyet; toparli-kipcak; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/at-hayvan.yaml).
+  bicimler:
+    kdr:
+      bicim: at
+      tercih: 0.5
+- kok: erkek-at
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/erkek-at.yaml).
+  bicimler:
+    uig:
+      bicim: ärkäk at
+      tercih: 0.5
+- kok: hergele
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hergele.yaml).
+  bicimler:
+    gag:
+      bicim: hergelä
+      tercih: 0.5
+yok: []
+tarihi_yok: []

@@ -1,0 +1,104 @@
+kavram: eyer
+ingilizce: saddle
+anlam: Binmek için atın sırtına konan oturak.
+dogrulandi: false
+kokler:
+- kok: eyer
+  koken: türkçe
+  ana_turkce: '*ēder'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eyer.yaml).
+  tarihi:
+    otk: eder
+    xqa: eder
+    qwm: eyer
+  bicimler:
+    alt: eer
+    atv: eer
+    aze: yähär
+    bak: eyär
+    cjs: ezer
+    crh: eger
+    duha: eser
+    fuyu: izır
+    gag: er
+    kaa: er
+    kaz: er
+    kdr: er
+    kim: ezer
+    kir: eer
+    kjh: izer
+    krc: ier
+    kum: yer
+    nog: ier
+    soyot: ezer
+    sty: eyär
+    sty-baraba: iyer
+    tat: iyar
+    tuk: eyer
+    tur: eyer
+    tyv: ezer
+    uig: egär
+    uum: eger
+    uzb: egar
+    ybe: ezer
+- kok: ıñır
+  koken: türkçe
+  ana_turkce: '*ïŋïr'
+  kaynak: elegant-lexicon; wiktionary-ana-turkce; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ıñır.yaml).
+  bicimler:
+    dlg: ıñır
+    sah: ıñıır
+    chv:
+      bicim: yĕner
+      miras: true
+- kok: eñer
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eñer.yaml).
+  bicimler:
+    slr: eñer
+- kok: at-cer
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/at-cer.yaml).
+  bicimler:
+    krc: at cer
+- kok: kaltak
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaltak.yaml).
+  bicimler:
+    gag: kaltak
+- kok: sele
+  koken: alıntı:fr
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sele.yaml).
+  bicimler:
+    tur:
+      bicim: sele
+      tercih: 0.25
+- kok: sedlo
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sedlo.yaml).
+  bicimler:
+    clw: sedlo
+- kok: zin
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zin.yaml).
+  bicimler:
+    klj: zin
+- kok: çukandı
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çukandı.yaml).
+  bicimler:
+    dlg:
+      bicim: çukandı
+      tercih: 0.5
+yok: []
+tarihi_yok: []

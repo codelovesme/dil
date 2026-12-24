@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: at-cer
+anlam: eyer
+koken: türkçe
+kavramlar:
+- eyer
+etimoloji: 'Karaçay-Balkarca at cer ''at eyeri'': at ve eyer (yer) sözlerinden; eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: krc, bicim: at cer, yazi: ат джер, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": ат джер', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

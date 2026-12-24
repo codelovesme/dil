@@ -1,0 +1,28 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: baytal
+anlam: kısrak; henüz doğurmamış kısrak
+koken: türkçe
+kavramlar:
+- kisrak
+etimoloji: 'Ortak Türkçe baytal ''genç kısrak'' (Räsänen s. 57; Wiktionary, байтал maddeleri: Ana
+  Türkçe *bayta-). Moğolca baitasun ''henüz çiftleşmemiş kısrak'' ile ortaktır; veren dil gösterilmez.
+  Birçok dilde her kısrak için kullanılır.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: baytal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": baytal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: baytal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": baytal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: baytal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": baytal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: baytal, yazi: байтал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": байтал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: baytal, yazi: байтал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": байтал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: baytal, yazi: байтал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": байтал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: baytal, yazi: байтал, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mare": байтал; apertium-kum.kum.lexc: anlamı "зоол. кобыла"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: baytal, yazi: байтал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": байтал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: baytal, yazi: байтал, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mare": байтал; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: baytal, yazi: baýtal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": baýtal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: baytla, yazi: بايتلا, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": بايتلا', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: baytal, yazi: байтал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": байтал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: baytal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": baytal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

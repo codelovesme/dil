@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: karak-kaajı
+anlam: kaş
+koken: türkçe
+kavramlar:
+- kas
+etimoloji: 'Çulımca karak ka:jı ''gözün kaşı'': karak ''göz'' ve kaş sözlerinden; eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: clw, bicim: karak ka jı, yazi: 'қарақ қа:жы', kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": қарақ қа:жы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

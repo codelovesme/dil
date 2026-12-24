@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çavana
+anlam: dalak
+koken: belirsiz
+kavramlar:
+- dalak
+etimoloji: Tuvaca çavana 'dalak'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tyv, bicim: çavana, yazi: чавана, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spleen": чавана; apertium-tyv.tyv.lexc: anlamı "селезёнка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+
+yok: {}
+tarihi_yok: {}

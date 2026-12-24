@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: be
+anlam: kısrak
+koken: türkçe
+ana_turkce: '*bē'
+kavramlar:
+- kisrak
+etimoloji: Ana Türkçe *bē 'kısrak' (Clauson s. 291; Räsänen s. 75; Wiktionary, биэ ve бээ maddeleri).
+  Tatarintsev (бе maddesi) Çinceden alıntı önerisini inandırıcı bulmaz. Kaşgarlı'nın Türkler için
+  verdiği sözdür, Oğuzlar kısrak der (Dankoff ve Kelly, madde 535).
+kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: be, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 291; Wilkens 2021, madde bi ~ be; Elegant Lexicon, "mare": be', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: be, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 291; Dankoff & Kelly 1985, dizin, madde bē 535; Elegant Lexicon, "mare": be', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: biye, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde biye', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: alt, bicim: bee, yazi: бее, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": бее', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: pee, yazi: пее, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": пее', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: beyä, yazi: бейә, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mare": бейә; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: pey, yazi: пей, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": пей', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: pey, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": pey', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: bii at, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": bii at', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: biye, yazi: бийе, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mare": бийе; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: bie, yazi: бие, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "mare": бие; apertium-kaz.kaz.lexc: anlamı "mare"; tatoeba kaz_sentences: 1 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kim, bicim: be, yazi: бе, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": бе', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: bee, yazi: бээ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mare": бээ; apertium-kir.kir.lexc: anlamı "mare"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kjh, bicim: pii, yazi: пии, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mare": пии; apertium-kjh.kjh.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: bie, yazi: биэ, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "mare": биэ; apertium-sah.sah.lexc: anlamı "кобыла"; tatoeba sah_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: bee, yazi: беэ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": беэ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: peyä, yazi: пейә, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": пейә', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: piyä, yazi: пийӓ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": пийӓ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: biya, yazi: бия, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "mare": бия; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: biyä, yazi: بىيە, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": بىيە', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: biye, yazi: бийе, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": бийе', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: biya, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mare": biya; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: ybe, bicim: pi, yazi: pʰi, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": pʰi', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: be, yazi: бе, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "mare": бе; Tatarintsev, madde бе; apertium-tyv.tyv.lexc: anlamı "кобыла"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+
+yok: {}
+tarihi_yok: {}

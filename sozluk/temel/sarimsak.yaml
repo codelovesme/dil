@@ -1,0 +1,131 @@
+kavram: sarımsak
+ingilizce: garlic
+anlam: Keskin kokulu, dişli soğanlı bitki.
+dogrulandi: false
+kokler:
+- kok: sarımsak
+  koken: türkçe
+  ana_turkce: '*sarïmsak'
+  kaynak: clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; wiktionary-ana-turkce; elegant-lexicon;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sarımsak.yaml).
+  tarihi:
+    xqa: sarumsak
+    qwm: sarmısak
+    chg: sarımsak
+  bicimler:
+    alt: sarımsak
+    aze: sarımsak
+    bak: harımhak
+    crh: sarımsak
+    gag: sarmısak
+    kaa: sarımsak
+    kaz: sarımsak
+    kdr: sarımsax
+    kerkuk: samırsağ
+    kir: sarımsak
+    klj: särımsak
+    krc: sarısmak
+    kum: samursak
+    nog: sarımsak
+    sty: sarımsak
+    sty-baraba: sarımsak
+    tat: sarımsak
+    tuk: sarımsak
+    tur: sarımsak
+    uig: samsak
+    uum: sarımsax
+    uzb: sarimsok
+    ybe: sarımsak
+- kok: çesnok
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çesnok.yaml).
+  bicimler:
+    alt:
+      bicim: çesnok
+      tercih: 0.5
+    clw: çesnok
+    tyv: çesnok
+- kok: sīr
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sīr.yaml).
+  bicimler:
+    klj: sir
+- kok: mañır
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mañır.yaml).
+  bicimler:
+    atv:
+      bicim: mañır
+      tercih: 0.5
+- kok: sasık-pıyaz
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sasık-pıyaz.yaml).
+  bicimler:
+    kir:
+      bicim: sasık pıyaz
+      tercih: 0.5
+- kok: koş-soguna
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koş-soguna.yaml).
+  bicimler:
+    tyv:
+      bicim: koş soguna
+      tercih: 0.5
+- kok: suanda
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/suanda.yaml).
+  bicimler:
+    fuyu: suanda
+- kok: ıxra
+  koken: belirsiz
+  kaynak: elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ıxra.yaml).
+  bicimler:
+    chv: ıxra
+- kok: uskum
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uskum.yaml).
+  bicimler:
+    alt: uskum
+    atv:
+      bicim: uksım
+      tercih: 0.5
+    cjs: çer oksumu
+- kok: pağırğan
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pağırğan.yaml).
+  bicimler:
+    atv:
+      bicim: pağırğan
+      tercih: 0.5
+- kok: çama-sarımsak
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çama-sarımsak.yaml).
+  bicimler:
+    kjh: çama
+- kok: çoçunaax
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çoçunaax.yaml).
+  bicimler:
+    sah: çoçunaax
+- kok: sañsirik
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sañsirik.yaml).
+  bicimler:
+    ybe:
+      bicim: sañsirik
+      tercih: 0.5
+yok: []
+tarihi_yok: []

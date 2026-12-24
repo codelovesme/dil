@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: zarda
+anlam: öd
+koken: alıntı:fa
+kavramlar:
+- od
+etimoloji: 'Uygurca zärdä, Özbekçe zarda: Räsänen (s. 530) Farsça zahra ''öd'' sözüne bağlar. Halaçça
+  zälä de aynı kaynağa benzer; o eşleme bizimdir. Alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: zälä, yazi: zǟlä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bile": zǟlä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: zärdä, yazi: زەردە, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "bile": زەردە; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: zarda, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "bile": zarda; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

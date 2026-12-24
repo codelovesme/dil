@@ -1,0 +1,89 @@
+kavram: ilik
+ingilizce: marrow
+anlam: Kemiğin içindeki yumuşak doku.
+dogrulandi: false
+kokler:
+- kok: yilik
+  koken: türkçe
+  ana_turkce: '*yilik'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; tdk-portal;
+    nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yilik.yaml).
+  tarihi:
+    otk: yilik
+    xqa: yilik
+    qwm: yilik
+  bicimler:
+    alt: jilik
+    atv: yilek
+    aze: ilik
+    bak: yelek
+    clw: çiliñ
+    kdr: ilik
+    kim: çiliğ
+    kir:
+      bicim: jiliktin çuçugu
+      tercih: 0.5
+    kjh: çiliñ
+    kum:
+      bicim: yilik may
+      tercih: 0.5
+    nog:
+      bicim: yilik mayı
+      tercih: 0.5
+    sah: silii
+    soyot: çiliğ
+    tat: celek
+    tuk: yilik
+    tur: ilik
+    tyv: çilig
+    uig: yilik
+    uzb: ilik
+- kok: süyek-mayı
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/süyek-mayı.yaml).
+  bicimler:
+    kaa: süyek miyi
+    kaz: süyek mayı
+    krc: süekni ciligi
+    nog:
+      bicim: süek mıyı
+      tercih: 0.5
+- kok: kemik-miyi
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kemik-miyi.yaml).
+  bicimler:
+    crh: kemik miyi
+    uum: temik miyi
+- kok: kemik
+  koken: türkçe
+  kaynak: savelyev-turkic; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kemik.yaml).
+  bicimler:
+    nog:
+      bicim: kemik
+      tercih: 0.5
+- kok: öz
+  koken: türkçe
+  ana_turkce: '*ȫŕ'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; yeni-tarama-sozlugu;
+    dankoff-kelly; abuska-atalay; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öz.yaml).
+  bicimler:
+    gag: öz
+- kok: şămă-mimi
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şămă-mimi.yaml).
+  bicimler:
+    chv: şămă mimi
+- kok: çoñku
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çoñku.yaml).
+  bicimler:
+    dlg: çoñku
+yok: []
+tarihi_yok: []

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kaltak
+anlam: eyer ağacı; eyer
+koken: türkçe
+kavramlar:
+- eyer
+etimoloji: 'Gagavuzca kaltak ''eyer''; asıl anlamı eyerin ağaç bölümüdür (Wiktionary, kaltak maddesi:
+  Ana Türkçe *kaltak).'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: gag, bicim: kaltak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": kaltak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: madyan
+anlam: kısrak
+koken: alıntı:fa
+kavramlar:
+- kisrak
+etimoloji: Farsça mādiyān 'kısrak' sözünden (Wiktionary, madyan maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: aze, bicim: madyan, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": madyan', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
