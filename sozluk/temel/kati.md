@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **katığ** | [katığ](../kok/katığ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **katığ** | [katığ](../kok/katığ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **katı** | [katığ](../kok/katığ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [katığ](../kok/katığ.md) (seviye 0), [berk](../kok/berk.md) (seviye 0), [çetin](../kok/çetin.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **katığ** | katığ | [katığ](../kok/katığ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **katığ** | katığ | [katığ](../kok/katığ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **katı** | katı | [katığ](../kok/katığ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [katığ](../kok/katığ.md) (seviye 0), [berk](../kok/berk.md) (seviye 0), [çetin](../kok/çetin.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | katığ | katığ | katı |  |
 | &nbsp;&nbsp;**Oğur kolu** | xıtă | xıtă | xıtă |  |

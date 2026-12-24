@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sekiz** | [sekiz](../kok/sekiz.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sekiz** | [sekiz](../kok/sekiz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sekiz** | [sekiz](../kok/sekiz.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sekiz](../kok/sekiz.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sekiz** | sekiz | [sekiz](../kok/sekiz.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sekiz** | sekiz | [sekiz](../kok/sekiz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sekiz** | sekiz | [sekiz](../kok/sekiz.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sekiz](../kok/sekiz.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -30,7 +30,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | sekiz | sekiz | sekiz |  |
 | &nbsp;&nbsp;**Oğur kolu** | sakkăr | sakkăr | sakkăr |  |

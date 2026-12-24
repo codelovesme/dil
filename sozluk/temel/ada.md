@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **utrau** | [otruğ](../kok/otruğ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **otrug** | [otruğ](../kok/otruğ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ada** | [adağ](../kok/adağ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [adağ](../kok/adağ.md) (seviye 0), [otruğ](../kok/otruğ.md) (seviye 0), [aral](../kok/aral.md) (seviye 0), [ayrımkan](../kok/ayrımkan.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **utrau** | utrav | [otruğ](../kok/otruğ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **otrug** | otruğ | [otruğ](../kok/otruğ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ada** | ada | [adağ](../kok/adağ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [adağ](../kok/adağ.md) (seviye 0), [otruğ](../kok/otruğ.md) (seviye 0), [aral](../kok/aral.md) (seviye 0), [ayrımkan](../kok/ayrımkan.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | utrau | otrug | ada |  |
 | &nbsp;&nbsp;**Oğur kolu** | utrav | otrug ↑ | *utrav* (otruğ) |  |

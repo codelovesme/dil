@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ayt** | [ayt](../kok/ayt.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **te** | [te](../kok/te.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **de** | [te](../kok/te.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ayt](../kok/ayt.md) (seviye 0), [te](../kok/te.md) (seviye 0), [çooxta](../kok/çooxta.md) (seviye 0), [çugaala](../kok/çugaala.md) (seviye 0), [haay](../kok/haay.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ayt** | ayt | [ayt](../kok/ayt.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **te** | te | [te](../kok/te.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **de** | te | [te](../kok/te.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ayt](../kok/ayt.md) (seviye 0), [te](../kok/te.md) (seviye 0), [çooxta](../kok/çooxta.md) (seviye 0), [çugaala](../kok/çugaala.md) (seviye 0), [haay](../kok/haay.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -34,7 +34,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | ayt | te | de |  |
 | &nbsp;&nbsp;**Oğur kolu** | *te* (te) | te | te |  |

@@ -6,6 +6,7 @@ ana_turkce: '*bil-'
 kavramlar:
 - bil
 - duy
+- anla
 etimoloji: Ana Türkçe *bil-. Kıpçak-Bulgar'da i > e (bel-), Güney Sibirya'da p- (pil-), Çuvaşça pĕl-.
   Sahacada ve edilgen/dönüşlü biçimiyle Tuvacada 'hissetmek' anlamı da var.
 kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; wilkens-eski-uygurca; yeni-tarama-sozlugu
@@ -68,6 +69,7 @@ taniklar:
   - {atif: dmitrijeva1981, bicim: pil, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: sah, bicim: bil, yazi: бил, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''feel'': бил; apertium-sah.sah.lexc: sözlükte var; UD_Yakut-YKTDT: baş biçim', anlam: hissetmek, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex]}}
   - {dil: tyv, bicim: bilin, yazi: билин, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "чувствовать"', anlam: hissetmek, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tyv, bicim: bil, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''understand'' maddesinin çeviri tablosu', yazi: билир, anlam: anlamak, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok:
   atv: yerine oñna (oñna)

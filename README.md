@@ -3,11 +3,11 @@
 Bütün Türk kavimlerinin birbirini anlamasını kolaylaştıracak, **öz ve eski
 Türkçe** kelimelere dayanan ortak bir dil oluşturma çalışması.
 
-Aynı veriden beş soruya cevap aranır; her birinin kendi ölçüsü vardır. İlk üçü kelime seçer, dördüncüsü kökün bütün tanıklarını belgeler, beşincisi veriyi çeviride kullanır:
+Aynı veriden beş soruya cevap aranır; her birinin kendi ölçüsü vardır. İlk üçü birer ortak dil önerir (kelime seçer), dördüncüsü kökün bütün tanıklarını belgeler, beşincisi veriyi çeviride kullanır:
 
 | Hedef | Soru | Ölçü |
 |---|---|---|
-| **1. Ortak dil** (asıl ürün) | Ortak kelime: ne kadar çok farklı grup kullanıyor? | Yaygınlık; gruplar etiketle değil örgüdeki benzerlikle belirlenir |
+| **1. En çok topluluğun kullandığı** (asıl ürün) | Ortak kelime: ne kadar çok farklı grup kullanıyor? | Yaygınlık; gruplar etiketle değil örgüdeki benzerlikle belirlenir |
 | **2. Ana Türkçe tahmini** | Türkçenin en eski hâli neydi? | Kök yaşı: kök soy ağacının hangi düğümüne kadar gidiyor |
 | **3. En çok kişinin anladığı** | En fazla insan anlasın | Anlayan kişi sayısı (ikinci dil dahil) |
 | **4. Tanıklı sözlük** | Her kök nerede, ne zaman, nasıl, hangi anlamda kullanılmış? | Kapsam: diller, ağızlar, tarihî duraklar, kaynaklar |
@@ -42,6 +42,7 @@ ag.yaml             örgü: anlaşılırlık, ikinci dil ve temas bağları (tah
 tarihi.yaml         tarihî tanıklar (Eski Türkçe, Karahanlıca, Kuman-Kıpçakça…)
 AGIRLIKLAR.md       üç hedefin ağırlık tabloları (üretilir)
 KARSILASTIRMA.md    her kavram için üç hedefin seçimi (üretilir)
+SES.md              üç dilin kendi ses kuralları ve değişen okunuşlar (üretilir)
 ORGU.md             örgünün veriden denetimi (araclar/orgu.py --yaz ile üretilir)
 GOZDEN-GECIRME.md   büyük gözden geçirme raporu (yöntem sürüm 1)
 kaynaklar/          kaynak sözlüğü: ~170 kaynak, ihtiyaca ve dile göre (KAYNAKLAR.md)
@@ -75,7 +76,7 @@ Araştırma `kelime-arastir` yöntemine göre yapılır.
 ```bash
 pip install -r requirements.txt
 
-python3 araclar/puanla.py                     # bütün kavramlar (asıl hedef: ortak dil)
+python3 araclar/puanla.py                     # bütün kavramlar (asıl hedef: 1)
 python3 araclar/puanla.py buyuk --derinlik 3  # tek kavram, ilk 3 seviye
 python3 araclar/puanla.py su --agizlar        # ağızlar dahil
 python3 araclar/puanla.py buyuk --hedef ana   # başka hedef: ortak | ana | nufus

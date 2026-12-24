@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: el
+anlam: ülke; halk, topluluk
+koken: türkçe
+ana_turkce: '*ẹ̄l'
+kavramlar:
+- halk
+etimoloji: Eski Türkçede 'bağımsız bir hükümdarın yönettiği ülke'; Karahanlıcadan sonra 'ülkenin halkı,
+  topluluk' (Clauson). Çuvaşça yal 'köy' mirastır; kök Ana Türkçeye gider.
+kaynak: clauson; starling; wiktionary-ana-turkce; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly;
+  yeni-tarama-sozlugu
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: el, atif: 'Wilkens 2021, madde el', anlam: 'memleket, imparatorluk, devlet', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: el, atif: 'Clauson 1972, madde 1 é:l', anlam: bağımsız bir hükümdarın yönettiği ülke, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: el, atif: DLT 36, anlam: 'ülke, il; barış', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: el, atif: 'Clauson 1972, madde 1 é:l', not: 'Clauson: Karahanlıcadan başlayarak sık sık ''ülkenin halkı, topluluk'' anlamında, bodun''un yerine.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, kaynak: gronbech-kuman, bicim: el, atif: 'Grønbech, Kuman sözlüğü, madde el', anlam: millet; memleket, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: el, atif: 'Clauson 1972, madde 1 é:l; İd. 22', anlam: ülke; barış, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: el, atif: 'Clauson 1972, madde 1 é:l; Vel. 72, Senglah', anlam: 'halk, topluluk', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: il, atif: 'Yeni Tarama Sözlüğü, madde il (I)', anlam: 'ülke; halk, ahali; oba, aşiret', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: kum, bicim: el, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: "народ"; Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: эл, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: el, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: "nation"; Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: эл, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: el, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: "country,nation"; apertium-kaz-rus: народ', yazi: ел, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: el, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: "people"', yazi: el, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: il, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: "people"; Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: il, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: el, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''people'' maddesinin çeviri tablosu', yazi: el, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: el, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''nation'' maddesinin çeviri tablosu', yazi: эл, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tat, bicim: il, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: ил, anlam: ülke, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: bak, bicim: il, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: ил, anlam: ülke, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: uig, bicim: el, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: ئەل, anlam: 'ülke, halk', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kaa, bicim: el, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: el, anlam: 'ülke, halk', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: nog, bicim: el, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: эл, anlam: 'ülke, halk', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: crh, bicim: el, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: el, anlam: 'ülke, halk', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: gag, bicim: el, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: el, anlam: 'ülke, halk', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kjh, bicim: il, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: ил, anlam: 'ülke, halk', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: sah, bicim: il, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: ил, anlam: 'barış, uyum', kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: krc, bicim: el, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: "село"; Reconstruction:Proto-Turkic/ǟl', yazi: эл, anlam: köy, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: yal, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: ял, anlam: köy, not: Miras biçim., kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: tur, bicim: il, kaynak: apertium, atif: 'apertium-tur.tur.lexc: "province"', anlam: 'il, vilayet', kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tyv: yerine çon (çon)
+  dlg: yerine con (çon)
+tarihi_yok: {}

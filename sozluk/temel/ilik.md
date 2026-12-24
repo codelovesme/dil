@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yilik** | [yilik](../kok/yilik.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yilik** | [yilik](../kok/yilik.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ilik** | [yilik](../kok/yilik.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yilik](../kok/yilik.md) (seviye 0), [süyek-mayı](../kok/süyek-mayı.md) (seviye 0), [kemik-miyi](../kok/kemik-miyi.md) (seviye 0), [kemik](../kok/kemik.md) (seviye 0), [öz](../kok/öz.md) (seviye 0), [şămă-mimi](../kok/şămă-mimi.md) (seviye 0), [çoñku](../kok/çoñku.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yilik** | yilik | [yilik](../kok/yilik.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yilik** | yilik | [yilik](../kok/yilik.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ilik** | ilik | [yilik](../kok/yilik.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yilik](../kok/yilik.md) (seviye 0), [süyek-mayı](../kok/süyek-mayı.md) (seviye 0), [kemik-miyi](../kok/kemik-miyi.md) (seviye 0), [kemik](../kok/kemik.md) (seviye 0), [öz](../kok/öz.md) (seviye 0), [şămă-mimi](../kok/şămă-mimi.md) (seviye 0), [çoñku](../kok/çoñku.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yilik | yilik | ilik |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şămă mimi* (şămă-mimi) | *şămă mimi* (şămă-mimi) | *şămă mimi* (şămă-mimi) |  |

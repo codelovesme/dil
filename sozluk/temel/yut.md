@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yut** | [yut](../kok/yut.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yut** | [yut](../kok/yut.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yut** | [yut](../kok/yut.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yut](../kok/yut.md) (seviye 0), [azır](../kok/azır.md) (seviye 0), [siñir](../kok/siñir.md) (seviye 0), [ıyıhın](../kok/ıyıhın.md) (seviye 0), [batır](../kok/batır.md) (seviye 0), [ux-yut](../kok/ux-yut.md) (seviye 0), [oorta](../kok/oorta.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yut** | yut | [yut](../kok/yut.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yut** | yut | [yut](../kok/yut.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yut** | yut | [yut](../kok/yut.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yut](../kok/yut.md) (seviye 0), [azır](../kok/azır.md) (seviye 0), [siñir](../kok/siñir.md) (seviye 0), [ıyıhın](../kok/ıyıhın.md) (seviye 0), [batır](../kok/batır.md) (seviye 0), [ux-yut](../kok/ux-yut.md) (seviye 0), [oorta](../kok/oorta.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yut | yut | yut |  |
 | &nbsp;&nbsp;**Oğur kolu** | şăt | şăt | şăt |  |

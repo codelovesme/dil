@@ -35,7 +35,7 @@
 #   yabanci_en_az : Seviye 3 için gereken yabancı kayıt sayısı (tanıkta `yabanci: true`)
 
 - kod: ortak
-  ad: Ortak dil
+  ad: En çok topluluğun kullandığı
   soru: Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi.
   asil: true
   yontem: kopru

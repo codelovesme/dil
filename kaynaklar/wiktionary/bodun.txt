@@ -1,0 +1,28 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+From {{suf|trk-pro|*bod|*n|alt2=*un|gloss1=kin, tribe|gloss2=ancient plural-forming suffix}}. <ref> {{R:trk:Clauson:2002|chapter=s|page=92}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[people]], [[nation]]
+
+====Declension====
+{{trk-pro-decl-noun|o}}
+
+====Descendants====
+* Karluk:
+** {{desc|xqa|بُذُونْ|tr=buδūn}} <ref>{{R:xqa:DLT|page=75, 90|vol=3}}</ref>
+* Siberian:
+** {{desc|otk|𐰉𐰆𐰑𐰣|tr=bodun}}
+** {{desc|oui|pwdwn|tr=bodun}}
+
+====References====
+{{reflist}}
+* {{R:trk:Clauson|page=306}}
+* {{R:TMN|page=812|vol=2}}
+* {{R:trk:SIGTJa|page=316}}
+
+{{C|trk-pro|People}}

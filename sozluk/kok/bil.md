@@ -5,13 +5,13 @@
 - **Anlam:** bilmek
 - **Ana Türkçe:** *bil-
 - **Köken:** türkçe
-- **Kavramlar:** [bil](../temel/bil.yaml), [duy](../temel/duy.yaml)
+- **Kavramlar:** [bil](../temel/bil.yaml), [duy](../temel/duy.yaml), [anla](../temel/anla.yaml)
 - **Etimoloji:** Ana Türkçe *bil-. Kıpçak-Bulgar'da i > e (bel-), Güney Sibirya'da p- (pil-), Çuvaşça pĕl-. Sahacada ve edilgen/dönüşlü biçimiyle Tuvacada 'hissetmek' anlamı da var.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 34 (kaynaklı %100) · kaynak 10 · yabancı kayıt 1 · denetim ✓25 ◐9**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 35 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓25 ◐10**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -72,6 +72,7 @@ Notlar:
 | Sibirya kolu | Sarı Uygurca |  | **pil** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **bil** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Tuvaca |  | **bilin** | билин | hissetmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **bil** | билир | anlamak | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak |  |
 | Sibirya kolu | Tofaca |  | **bil** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **pil** | пiл- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Sibirya kolu | Şorca |  | **pil** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -90,3 +91,4 @@ Notlar:
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 1 tanık
 - [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık
+- [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık

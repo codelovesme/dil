@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eñek** | [eñek](../kok/eñek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eñek** | [eñek](../kok/eñek.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **eñek** | [eñek](../kok/eñek.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [eñek](../kok/eñek.md) (seviye 0), [çene](../kok/çene.md) (seviye 0), [erin](../kok/erin.md) (seviye 0), [segel](../kok/segel.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eñek** | eñek | [eñek](../kok/eñek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eñek** | eñek | [eñek](../kok/eñek.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **eñek** | eñek | [eñek](../kok/eñek.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [eñek](../kok/eñek.md) (seviye 0), [çene](../kok/çene.md) (seviye 0), [erin](../kok/erin.md) (seviye 0), [segel](../kok/segel.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -33,7 +33,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | eñek | eñek | eñek |  |
 | &nbsp;&nbsp;**Oğur kolu** | eñek ↑ | eñek ↑ | eñek ↑ |  |

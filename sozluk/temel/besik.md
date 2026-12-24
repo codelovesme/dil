@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **beşik** | [beşik](../kok/beşik.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **beşik** | [beşik](../kok/beşik.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **beşik** | [beşik](../kok/beşik.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [beşik](../kok/beşik.md) (seviye 0), [kabay](../kok/kabay.md) (seviye 0), [nänni](../kok/nänni.md) (seviye 0), [zıbka](../kok/zıbka.md) (seviye 0), [lülka](../kok/lülka.md) (seviye 0), [şältep](../kok/şältep.md) (seviye 0), [bällü](../kok/bällü.md) (seviye 0), [xundax](../kok/xundax.md) (seviye 0), [säñgeldäk](../kok/säñgeldäk.md) (seviye 0), [gaylek](../kok/gaylek.md) (seviye 0), [abıtxıs](../kok/abıtxıs.md) (seviye 0), [oray](../kok/oray.md) (seviye 0), [pelek](../kok/pelek.md) (seviye 0), [sallançak](../kok/sallançak.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **beşik** | beşik | [beşik](../kok/beşik.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **beşik** | beşik | [beşik](../kok/beşik.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **beşik** | beşik | [beşik](../kok/beşik.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [beşik](../kok/beşik.md) (seviye 0), [kabay](../kok/kabay.md) (seviye 0), [nänni](../kok/nänni.md) (seviye 0), [zıbka](../kok/zıbka.md) (seviye 0), [lülka](../kok/lülka.md) (seviye 0), [şältep](../kok/şältep.md) (seviye 0), [bällü](../kok/bällü.md) (seviye 0), [xundax](../kok/xundax.md) (seviye 0), [säñgeldäk](../kok/säñgeldäk.md) (seviye 0), [gaylek](../kok/gaylek.md) (seviye 0), [abıtxıs](../kok/abıtxıs.md) (seviye 0), [oray](../kok/oray.md) (seviye 0), [pelek](../kok/pelek.md) (seviye 0), [sallançak](../kok/sallançak.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -43,7 +43,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | beşik | beşik | beşik |  |
 | &nbsp;&nbsp;**Oğur kolu** | beşik ↑ | beşik ↑ | beşik ↑ |  |

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **soñ** | [soñ](../kok/soñ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **soñ** | [soñ](../kok/soñ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **soñra** | [soñ](../kok/soñ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [soñ](../kok/soñ.md) (seviye 0), [keyin](../kok/keyin.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **soñ** | soñ | [soñ](../kok/soñ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **soñ** | soñ | [soñ](../kok/soñ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **soñra** | soñra | [soñ](../kok/soñ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [soñ](../kok/soñ.md) (seviye 0), [keyin](../kok/keyin.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -31,7 +31,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | soñ | soñ | soñra |  |
 | &nbsp;&nbsp;**Oğur kolu** | soñ ↑ | soñ ↑ | soñra ↑ |  |

@@ -2,7 +2,7 @@
 
 > Bu dosya `python3 araclar/puanla.py --agirliklar --md > AGIRLIKLAR.md` komutuyla üretilir; elle düzenlemeyin. Her hedef kendi ölçüsünü kullanır (bkz. `hedefler.yaml`, ILKELER.md §1). Bir dilin içinde yazı dili %50, ağızlar kalan %50'yi paylaşır (Hedef 1 ve 3).
 
-## Ortak dil
+## En çok topluluğun kullandığı
 
 *Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi.* dil ağırlığı = kendine özgülük × basamak / 8; kendine özgülük = b / (b + Σ pay(s) × b_komşu), pay(s) = (s − 0.5) / (1 − 0.5).
 

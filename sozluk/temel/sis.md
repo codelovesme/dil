@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **şış** | [şiş](../kok/şiş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sış** | [şiş](../kok/şiş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **şiş** | [şiş](../kok/şiş.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [şiş](../kok/şiş.md) (seviye 0), [iş-şiş](../kok/iş-şiş.md) (seviye 0), [köp-fiil](../kok/köp-fiil.md) (seviye 0), [tiji](../kok/tiji.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **şış** | şış | [şiş](../kok/şiş.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sış** | sış | [şiş](../kok/şiş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **şiş** | şiş | [şiş](../kok/şiş.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [şiş](../kok/şiş.md) (seviye 0), [iş-şiş](../kok/iş-şiş.md) (seviye 0), [köp-fiil](../kok/köp-fiil.md) (seviye 0), [tiji](../kok/tiji.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | şış | sış | şiş |  |
 | &nbsp;&nbsp;**Oğur kolu** | şış | sış ↑ | şış |  |

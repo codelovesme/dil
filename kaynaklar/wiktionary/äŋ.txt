@@ -1,0 +1,58 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Adverb===
+{{head|trk-pro|adverb}}
+
+# [[most]], [[-est]].
+#: {{ux|trk-pro|''{{l|trk-pro|*äŋ}}'' {{l|trk-pro|*bedük}}.|t='''the''' bigg'''est'''.}}
+
+===Determiner===
+{{head|trk-pro|determiner}}
+
+# [[most]], [[-est]].
+
+====Descendants====
+* Oghur:
+** {{desc|cv|[[ӗм]]-}}
+* {{desc|trk-cmn-pro|*eŋ}}
+{{top4}}
+* {{desc|trk-ogz-pro|*eŋ}}
+** West Oghuz:
+*** {{desc|trk-oat|اَكْ|tr=äŋ}}
+**** {{desc|az|ən}}
+**** {{desctree|ota|اڭ|tr=eñ}}
+***** {{desc|gag|en}}
+** East Oghuz:
+*** {{desc|tk|iň}}
+* Karluk:
+** {{desc|uz|eng}}
+** {{desc|ug|ئەڭ}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|иң}}
+*** {{desc|tt|иң}}
+** West Kipchak:
+*** {{desc|crh|eñ}}
+*** {{desc|krc|эм}}
+*** {{desc|kum|инг}}
+** South Kipchak:
+*** {{desc|kk|ең}}
+*** {{desc|kaa|ең|tr=eŋ}}
+*** {{desc|nog|энъ}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|эң}}
+*** {{desc|alt|эҥ}}
+* Siberian:
+** {{desc|otk|𐰭|ts=eŋ}}
+** {{desc|oui|tr=eŋ}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|эӈ|tr=eŋ}}
+**** {{desc|tyv|эң}}
+*** Yenisei Turkic:
+**** {{desc|cjs|эң}}
+**** {{desc|kjh|иң}}
+**** {{desc|atv|энъ}}
+{{bottom}}

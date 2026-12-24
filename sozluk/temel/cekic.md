@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **balka** | [balka](../kok/balka.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **balğa** | [balka](../kok/balka.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **bolka** | [balka](../kok/balka.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [balka](../kok/balka.md) (seviye 0), [maska](../kok/maska.md) (seviye 0), [çeküç](../kok/çeküç.md) (seviye 0), [aluka](../kok/aluka.md) (seviye 0), [molotok](../kok/molotok.md) (seviye 0), [tokımak](../kok/tokımak.md) (seviye 0), [ötüye](../kok/ötüye.md) (seviye 0), [halta](../kok/halta.md) (seviye 0), [taptavış](../kok/taptavış.md) (seviye 0), [soñkap](../kok/soñkap.md) (seviye 0), [çokan](../kok/çokan.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **balka** | balka | [balka](../kok/balka.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **balğa** | balğa | [balka](../kok/balka.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **bolka** | bolka | [balka](../kok/balka.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [balka](../kok/balka.md) (seviye 0), [maska](../kok/maska.md) (seviye 0), [çeküç](../kok/çeküç.md) (seviye 0), [aluka](../kok/aluka.md) (seviye 0), [molotok](../kok/molotok.md) (seviye 0), [tokımak](../kok/tokımak.md) (seviye 0), [ötüye](../kok/ötüye.md) (seviye 0), [halta](../kok/halta.md) (seviye 0), [taptavış](../kok/taptavış.md) (seviye 0), [soñkap](../kok/soñkap.md) (seviye 0), [çokan](../kok/çokan.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -42,7 +42,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | balka | balğa | bolka |  |
 | &nbsp;&nbsp;**Oğur kolu** | balka ↑ | balğa ↑ | bolka ↑ |  |

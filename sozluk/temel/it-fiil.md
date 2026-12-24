@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **it** | [it](../kok/it.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **it** | [it](../kok/it.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **it** | [it](../kok/it.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [it](../kok/it.md) (seviye 0), [teber](../kok/teber.md) (seviye 0), [tĕk](../kok/tĕk.md) (seviye 0), [as-it](../kok/as-it.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **it** | it | [it](../kok/it.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **it** | it | [it](../kok/it.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **it** | it | [it](../kok/it.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [it](../kok/it.md) (seviye 0), [teber](../kok/teber.md) (seviye 0), [tĕk](../kok/tĕk.md) (seviye 0), [as-it](../kok/as-it.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -33,7 +33,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | it | it | it |  |
 | &nbsp;&nbsp;**Oğur kolu** | *tĕk* (tĕk) | *tĕk* (tĕk) | *tĕk* (tĕk) |  |

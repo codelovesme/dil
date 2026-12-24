@@ -79,6 +79,7 @@ aşamasında ele alınacak.
 - [x] [dik-](temel/dik.yaml) · [x] [doku-](temel/doku.yaml) · [x] [oyna-](temel/oyna.yaml) · [x] [sakla-](temel/sakla.yaml) · [x] [kaşı-](temel/kasi.yaml) · [x] [şiş-](temel/sis.yaml)
 - [x] [düşün-](temel/dusun.yaml) · [x] [bul-](temel/bul.yaml) · [x] [ak- (sıvı)](temel/ak-fiil.yaml) · [x] [don-](temel/don.yaml) · [x] [büyü-](temel/buyu.yaml)
 - [x] [kır-](temel/kir-fiil.yaml) · [x] [ört-](temel/ort.yaml) · [x] [öksür-](temel/oksur.yaml) · [x] [çürü-](temel/curu.yaml) · [x] [sıçra-](temel/sicra.yaml)
+- [x] [en (üstünlük)](temel/en.yaml) · [x] [anla-](temel/anla.yaml) · [x] [halk, topluluk](temel/halk.yaml) · [x] [kullan-](temel/kullan.yaml) · [x] [san-, tahmin et-](temel/tahmin.yaml)
 
 ## 12. Ekler (Hedef 5 için öne alındı)
 

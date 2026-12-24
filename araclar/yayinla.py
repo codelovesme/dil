@@ -11,6 +11,7 @@ Kullanım:
     sozluk/SOZLUK.md           sözlük dizini ve kapsam
     sozluk/KAVRAMLAR.md        kavram dizini
     KARSILASTIRMA.md           hedeflerin karşılaştırması
+    SES.md                     üç dilin kendi ses kuralları ve değişen okunuşlar
     AGIRLIKLAR.md              dil ağırlıkları
     kaynaklar/KAYNAKLAR.md     kaynak sözlüğü
     cikti/site.json            sayfa listesi ve arama dizini
@@ -28,6 +29,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kaynaklar as kaynak_araci  # noqa: E402
 import puanla as P  # noqa: E402
+import ses  # noqa: E402
 import sozluk as S  # noqa: E402
 import terim as T  # noqa: E402
 
@@ -59,7 +61,7 @@ def _yuzde(x: float) -> str:
 
 # ============================================================ kavram sayfası
 
-def kavram_md(kv, agac, hedefler, b: S.Baglam, kok_dosyalari: set[str]) -> str:
+def kavram_md(kv, agac, hedefler, b: S.Baglam, kok_dosyalari: set[str], diller) -> str:
     h1, h2, h3 = (P._hedef(hedefler, y) for y in ("kopru", "yas", "kisi"))
     secimler = P.hedef_secimleri(kv, agac, hedefler)
     y: list[str] = [f"# {kv.ad}\n", URETILDI + f" Veri: [`{kv.yol.name}`]({kv.yol.name}).\n"]
@@ -74,17 +76,17 @@ def kavram_md(kv, agac, hedefler, b: S.Baglam, kok_dosyalari: set[str]) -> str:
         return f"[{kimlik}](../kok/{kimlik}.md)" if kimlik in kok_dosyalari else kimlik
 
     y.append("## Dört hedef\n")
-    y.append("| Hedef | Soru | Seçim | Kök |")
-    y.append("|---|---|---|---|")
+    y.append("| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |")
+    y.append("|---|---|---|---|---|")
     for i, (kod, s) in enumerate(secimler.items(), 1):
         h = hedefler[kod]
-        y.append(f"| {i}. {h.ad} | {_h(h.soru)} | **{s.bicim}** | {kok_bag(s.kok.kimlik)} |")
+        y.append(f"| {i}. {h.ad} | {_h(h.soru)} | **{s.bicim}** | {diller[kod].oku(kv, s)} | {kok_bag(s.kok.kimlik)} |")
     kokler4 = [k for k in kv.kokler if k.kimlik in kok_dosyalari]
     if kokler4:
         bag = ", ".join(f"[{k.kimlik}](../kok/{k.kimlik}.md) (seviye "
                         f"{S.Kapsam(S.Madde(S.KOK_DIZIN / (k.kimlik + '.yaml'), b), b).seviye})"
                         for k in kokler4)
-        y.append(f"| 4. Tanıklı sözlük | {_h(b.hedef.get('soru'))} | — | {bag} |")
+        y.append(f"| 4. Tanıklı sözlük | {_h(b.hedef.get('soru'))} | — | — | {bag} |")
     y.append(f"\nİlk üç hedef **{P.uyum(secimler).lower()}**.\n")
 
     y.append("## Adaylar ve ölçüler\n")
@@ -283,15 +285,18 @@ def uret() -> dict[Path, str]:
     maddeler = S.maddeleri_yukle(b, [])
     kok_dosyalari = {m.kok for m in maddeler}
 
+    diller = ses.diller(kavramlar, agac, hedefler)
+
     c: dict[Path, str] = {}
     for kv in kavramlar:
-        c[kv.yol.with_suffix(".md")] = kavram_md(kv, agac, hedefler, b, kok_dosyalari)
+        c[kv.yol.with_suffix(".md")] = kavram_md(kv, agac, hedefler, b, kok_dosyalari, diller)
     c[KOK / "sozluk" / "KAVRAMLAR.md"] = kavramlar_md(kavramlar, agac, hedefler)
     for m in maddeler:
         c[m.yol.with_suffix(".md")] = S.madde_md(m, b)
     c[S.DIZIN_DOSYASI] = S.dizin_md(maddeler, b)
 
     c[KOK / "KARSILASTIRMA.md"] = _yakala(P.karsilastirma_raporu, kavramlar, agac, hedefler, True)
+    c[KOK / "SES.md"] = ses.ses_md(kavramlar, agac, hedefler)
     agirlik = io.StringIO()
     with contextlib.redirect_stdout(agirlik):
         print("# Ağırlıklar\n")

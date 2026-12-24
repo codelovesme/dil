@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kübäläk** | [kepelek](../kok/kepelek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **käläpi** | [kepelek](../kok/kepelek.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kelebek** | [kepelek](../kok/kepelek.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kepelek](../kok/kepelek.md) (seviye 0), [lıax](../kok/lıax.md) (seviye 0), [ürümeççi](../kok/ürümeççi.md) (seviye 0), [örbekey](../kok/örbekey.md) (seviye 0), [lörüö](../kok/lörüö.md) (seviye 0), [lĕpĕş](../kok/lĕpĕş.md) (seviye 0), [konat](../kok/konat.md) (seviye 0), [şāparak](../kok/şāparak.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kübäläk** | kübelek | [kepelek](../kok/kepelek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **käläpi** | kelepi | [kepelek](../kok/kepelek.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kelebek** | kelebek | [kepelek](../kok/kepelek.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kepelek](../kok/kepelek.md) (seviye 0), [lıax](../kok/lıax.md) (seviye 0), [ürümeççi](../kok/ürümeççi.md) (seviye 0), [örbekey](../kok/örbekey.md) (seviye 0), [lörüö](../kok/lörüö.md) (seviye 0), [lĕpĕş](../kok/lĕpĕş.md) (seviye 0), [konat](../kok/konat.md) (seviye 0), [şāparak](../kok/şāparak.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -37,7 +37,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kübäläk | käläpi | kelebek |  |
 | &nbsp;&nbsp;**Oğur kolu** | kübäläk ↑ | käläpi ↑ | kelebek ↑ |  |

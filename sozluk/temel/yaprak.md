@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yapırak** | [yaprak](../kok/yaprak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yapırğak** | [yaprak](../kok/yaprak.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaprak** | [yaprak](../kok/yaprak.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yaprak](../kok/yaprak.md) (seviye 0), [bür](../kok/bür.md) (seviye 0), [sebirdek](../kok/sebirdek.md) (seviye 0), [şulşă](../kok/şulşă.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yapırak** | yapırak | [yaprak](../kok/yaprak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yapırğak** | yapırğak | [yaprak](../kok/yaprak.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaprak** | yaprak | [yaprak](../kok/yaprak.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yaprak](../kok/yaprak.md) (seviye 0), [bür](../kok/bür.md) (seviye 0), [sebirdek](../kok/sebirdek.md) (seviye 0), [şulşă](../kok/şulşă.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -33,7 +33,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yapırak | yapırğak | yaprak |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şulşă* (şulşă) | *şulşă* (şulşă) | *şulşă* (şulşă) |  |

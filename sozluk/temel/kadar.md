@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **değin** | [tegi](../kok/tegi.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tegi** | [tegi](../kok/tegi.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deyim** | [tegi](../kok/tegi.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kadar](../kok/kadar.md) (seviye 0), [tegi](../kok/tegi.md) (seviye 0), [tegrü](../kok/tegrü.md) (seviye 0), [yetire](../kok/yetire.md) (seviye 0), [gaça](../kok/gaça.md) (seviye 0), [çaklı](../kok/çaklı.md) (seviye 0), [çenli](../kok/çenli.md) (seviye 0), [çeyin](../kok/çeyin.md) (seviye 0), [tiklem](../kok/tiklem.md) (seviye 0), [taran](../kok/taran.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **değin** | tegin | [tegi](../kok/tegi.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tegi** | tegi | [tegi](../kok/tegi.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deyim** | teyim | [tegi](../kok/tegi.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kadar](../kok/kadar.md) (seviye 0), [tegi](../kok/tegi.md) (seviye 0), [tegrü](../kok/tegrü.md) (seviye 0), [yetire](../kok/yetire.md) (seviye 0), [gaça](../kok/gaça.md) (seviye 0), [çaklı](../kok/çaklı.md) (seviye 0), [çenli](../kok/çenli.md) (seviye 0), [çeyin](../kok/çeyin.md) (seviye 0), [tiklem](../kok/tiklem.md) (seviye 0), [taran](../kok/taran.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -41,7 +41,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | değin | tegi | deyim |  |
 | &nbsp;&nbsp;**Oğur kolu** | değin ↑ | tegi ↑ | deyim ↑ |  |

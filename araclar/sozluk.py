@@ -34,7 +34,7 @@ YASAYAN_ESIK = 20     # bu yüzyıldan itibaren tanık "yaşayan dil" kapsamına
 MADDE_ALANLARI = {"kok", "anlam", "koken", "ana_turkce", "kavramlar", "etimoloji", "kaynak",
                   "not", "taniklar", "yok", "tarihi_yok"}
 TANIK_ALANLARI = {"dil", "boy", "yer", "yuzyil", "bicim", "yazi", "anlam", "metin", "kaynak",
-                  "atif", "kaydeden", "yabanci", "not", "denetim"}
+                  "atif", "kaydeden", "yabanci", "not", "kavram_disi", "denetim"}
 # Doğrulama durumu (ILKELER §12). denetim: {durum, bicim: [kaynaklar], anlam: [kaynaklar]}
 DENETIM = {"dogrulandi": "✓", "kismen": "◑", "tek-kaynak": "◐", "celiski": "✗", "dogrulanmadi": "⚠"}
 DENETIM_AD = {"dogrulandi": "doğrulandı", "kismen": "kısmen", "tek-kaynak": "tek kaynak",
@@ -292,8 +292,11 @@ def denetle(maddeler: list[Madde], b: Baglam) -> int:
                           f"tanık {', '.join(sorted(gunumuz[kod]))}")
                     sorun += 1
             coklu = len(m.v.get("kavramlar") or []) > 1   # kök başka kavramlarda da kullanılıyor
+            # Anlamı kavramın dışında kalan tanıklar (ör. Çuvaşça yal 'köy') kavramda aranmaz.
+            disi = {kod for kod in gunumuz
+                    if all(t.alan.get("kavram_disi") for t in m.taniklar if t.gunumuz and t.dil == kod)}
             for kod in ([] if coklu else gunumuz):
-                if kod not in k.bicimler:
+                if kod not in k.bicimler and kod not in disi:
                     print(f"{m.kok} → {ad}: {kod} tanıklı ama kavram dosyasında yok")
                     sorun += 1
             for kod, bc in k.tarihi.items():

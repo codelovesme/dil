@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **burun** | [burun](../kok/burun.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **burun** | [burun](../kok/burun.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **önce** | [öñ](../kok/öñ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [öñ](../kok/öñ.md) (seviye 0), [burun](../kok/burun.md) (seviye 0), [ilk](../kok/ilk.md) (seviye 0), [avval](../kok/avval.md) (seviye 0), [ozal](../kok/ozal.md) (seviye 0), [oldin](../kok/oldin.md) (seviye 0), [murnay](../kok/murnay.md) (seviye 0), [urut](../kok/urut.md) (seviye 0), [malta](../kok/malta.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **burun** | burun | [burun](../kok/burun.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **burun** | burun | [burun](../kok/burun.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **önce** | önce | [öñ](../kok/öñ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [öñ](../kok/öñ.md) (seviye 0), [burun](../kok/burun.md) (seviye 0), [ilk](../kok/ilk.md) (seviye 0), [avval](../kok/avval.md) (seviye 0), [ozal](../kok/ozal.md) (seviye 0), [oldin](../kok/oldin.md) (seviye 0), [murnay](../kok/murnay.md) (seviye 0), [urut](../kok/urut.md) (seviye 0), [malta](../kok/malta.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -41,7 +41,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | burun | burun | önce |  |
 | &nbsp;&nbsp;**Oğur kolu** | *maltan* (malta) | *maltan* (malta) | *maltan* (malta) |  |

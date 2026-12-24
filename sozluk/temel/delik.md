@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **teşik** | [teşik](../kok/teşik.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **teşik** | [teşik](../kok/teşik.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deşik** | [teşik](../kok/teşik.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [teşik](../kok/teşik.md) (seviye 0), [delik](../kok/delik.md) (seviye 0), [üt](../kok/üt.md) (seviye 0), [teplük](../kok/teplük.md) (seviye 0), [xayağas](../kok/xayağas.md) (seviye 0), [şătăk](../kok/şătăk.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **teşik** | teşik | [teşik](../kok/teşik.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **teşik** | teşik | [teşik](../kok/teşik.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deşik** | teşik | [teşik](../kok/teşik.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [teşik](../kok/teşik.md) (seviye 0), [delik](../kok/delik.md) (seviye 0), [üt](../kok/üt.md) (seviye 0), [teplük](../kok/teplük.md) (seviye 0), [xayağas](../kok/xayağas.md) (seviye 0), [şătăk](../kok/şătăk.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | teşik | teşik | deşik |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şătăk* (şătăk) | *şătăk* (şătăk) | *şătăk* (şătăk) |  |

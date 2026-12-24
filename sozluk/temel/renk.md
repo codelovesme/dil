@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öñ** | [öñ-renk](../kok/öñ-renk.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öñ** | [öñ-renk](../kok/öñ-renk.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **öñ** | [öñ-renk](../kok/öñ-renk.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tüs](../kok/tüs.md) (seviye 0), [öñ-renk](../kok/öñ-renk.md) (seviye 0), [renk](../kok/renk.md) (seviye 0), [boya](../kok/boya.md) (seviye 0), [çüsün](../kok/çüsün.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öñ** | öñ | [öñ-renk](../kok/öñ-renk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öñ** | öñ | [öñ-renk](../kok/öñ-renk.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **öñ** | öñ | [öñ-renk](../kok/öñ-renk.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tüs](../kok/tüs.md) (seviye 0), [öñ-renk](../kok/öñ-renk.md) (seviye 0), [renk](../kok/renk.md) (seviye 0), [boya](../kok/boya.md) (seviye 0), [çüsün](../kok/çüsün.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -37,7 +37,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | öñ | öñ | öñ |  |
 | &nbsp;&nbsp;**Oğur kolu** | *tĕs* (tüs) | öñ ↑ | *tĕs* (tüs) |  |

@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ulus
+anlam: halk, millet
+koken: alıntı:mn
+kavramlar:
+- halk
+etimoloji: 'Geri ödünç: Eski Türkçe uluş ''ülke, şehir'' > Moğolca ulus > bugünkü Türk dilleri (StarLing;
+  -ş yerine -s bunu gösterir). Eski biçim: Eski Uygurca uluş, Karahanlıca uluş ''köy, şehir'' (DLT 43),
+  Karayca uluş.'
+kaynak: starling; clauson; wiktionary-sozluk
+
+taniklar:
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: ulus, atif: 'Clauson 1972, madde uluş; Vel. 119, Senglah', anlam: halk, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tyv, bicim: ulus, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''people'' maddesinin çeviri tablosu; apertium-tyv.tyv.lexc: "люди"', yazi: улус, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: ulus, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''nation'' maddesinin çeviri tablosu; apertium-alt.alt.lexc: "nation"', yazi: улус, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: ulus, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 244_nation; Wiktionary, ''nation'' maddesinin çeviri tablosu', anlam: millet, denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: ulus, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''nation'' maddesinin çeviri tablosu', anlam: millet, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  kum: yerine el (el)
+  kir: yerine el (el)
+  kaz: yerine xalık (halk)
+  tuk: yerine xalk (halk)
+  aze: yerine xalk (halk)
+  uig: yerine xälk (halk)
+  kaa: yerine xalık (halk)
+  nog: yerine xalk (halk)
+  crh: yerine xalk (halk)
+  gag: yerine halk (halk)
+  kjh: yerine çon (çon)
+  sah: yerine con (çon)
+  dlg: yerine con (çon)
+  tat: yerine xalık (halk)
+  bak: yerine xalık (halk)
+  krc: yerine xalk (halk)
+  chv: yerine xalăx (halk)
+tarihi_yok: {}

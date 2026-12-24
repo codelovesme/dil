@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **taşla** | [taşla](../kok/taşla.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **părax** | [bırak](../kok/bırak.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **at** | [at-fiil](../kok/at-fiil.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [at-fiil](../kok/at-fiil.md) (seviye 0), [taşla](../kok/taşla.md) (seviye 0), [laktır](../kok/laktır.md) (seviye 0), [bırak](../kok/bırak.md) (seviye 0), [kemiş](../kok/kemiş.md) (seviye 0), [çel](../kok/çel.md) (seviye 0), [tarda](../kok/tarda.md) (seviye 0), [kağ](../kok/kağ.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **taşla** | taşla | [taşla](../kok/taşla.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **părax** | barak | [bırak](../kok/bırak.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **at** | at | [at-fiil](../kok/at-fiil.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [at-fiil](../kok/at-fiil.md) (seviye 0), [taşla](../kok/taşla.md) (seviye 0), [laktır](../kok/laktır.md) (seviye 0), [bırak](../kok/bırak.md) (seviye 0), [kemiş](../kok/kemiş.md) (seviye 0), [çel](../kok/çel.md) (seviye 0), [tarda](../kok/tarda.md) (seviye 0), [kağ](../kok/kağ.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -39,7 +39,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | taşla | părax | at |  |
 | &nbsp;&nbsp;**Oğur kolu** | *părax* (bırak) | părax | *părax* (bırak) |  |

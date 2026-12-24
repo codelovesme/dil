@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaş** | [kaş](../kok/kaş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaş** | [kaş](../kok/kaş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kaş** | [kaş](../kok/kaş.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kaş](../kok/kaş.md) (seviye 0), [kuş-xarşi](../kok/kuş-xarşi.md) (seviye 0), [kabak](../kok/kabak.md) (seviye 0), [karak-kaajı](../kok/karak-kaajı.md) (seviye 0), [kömiske](../kok/kömiske.md) (seviye 0), [kurlüx](../kok/kurlüx.md) (seviye 0), [kayrı](../kok/kayrı.md) (seviye 0), [gımsıx](../kok/gımsıx.md) (seviye 0), [kırmık](../kok/kırmık.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaş** | kaş | [kaş](../kok/kaş.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaş** | kaş | [kaş](../kok/kaş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kaş** | kaş | [kaş](../kok/kaş.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kaş](../kok/kaş.md) (seviye 0), [kuş-xarşi](../kok/kuş-xarşi.md) (seviye 0), [kabak](../kok/kabak.md) (seviye 0), [karak-kaajı](../kok/karak-kaajı.md) (seviye 0), [kömiske](../kok/kömiske.md) (seviye 0), [kurlüx](../kok/kurlüx.md) (seviye 0), [kayrı](../kok/kayrı.md) (seviye 0), [gımsıx](../kok/gımsıx.md) (seviye 0), [kırmık](../kok/kırmık.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -40,7 +40,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kaş | kaş | kaş |  |
 | &nbsp;&nbsp;**Oğur kolu** | kaş ↑ | kaş ↑ | kaş ↑ |  |

@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: orduk
+anlam: daha çok, fazla
+koken: belirsiz
+kavramlar:
+- en
+etimoloji: Sahaca orduk 'daha, fazla'. Ortak Türkçe artuk ile bağı bu çalışmada araştırılmadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: sah, bicim: orduk, kaynak: apertium, atif: 'apertium-sah.sah.lexc: sözlükte var ("more, better, extra"); apertium-kaz-sah: ең', yazi: ордук, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine en (eñ)
+  aze: yerine än (eñ)
+  gag: yerine en (eñ)
+  crh: yerine eñ (eñ)
+  tat: yerine iñ (eñ)
+  bak: yerine iñ (eñ)
+  krc: yerine em (eñ)
+  kum: yerine iñ (eñ)
+  nog: yerine eñ (eñ)
+  kaz: yerine eñ (eñ)
+  kaa: yerine eñ (eñ)
+  kir: yerine eñ (eñ)
+  uzb: yerine eñ (eñ)
+  uig: yerine eñ (eñ)
+  alt: yerine eñ (eñ)
+  tyv: yerine eñ (eñ)
+  tuk: yerine iñ (eñ)
+  kjh: yerine iñ (eñ)
+  cjs: yerine eñ (eñ)
+  kim: yerine eñ (eñ)
+  atv: yerine eñ (eñ)
+  uum: yerine en (eñ)
+  kdr: yerine enk (eñ)
+  chv: yerine çi (çi)
+tarihi_yok: {}

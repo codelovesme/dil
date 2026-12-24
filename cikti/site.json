@@ -2,9 +2,9 @@
  "ad": "Bitig",
  "aciklama": "Ortak Türk dili: öz Türkçe kökler, tanıklı sözlük ve kaynaklar",
  "sayilar": {
-  "kavram": 411,
-  "kok": 1447,
-  "tanik": 13986,
+  "kavram": 416,
+  "kok": 1471,
+  "tanik": 14177,
   "kaynak": 207,
   "dil": 40
  },
@@ -72,6 +72,11 @@
   {
    "yol": "KARSILASTIRMA.md",
    "baslik": "Hedeflerin karşılaştırması",
+   "tur": "dizin"
+  },
+  {
+   "yol": "SES.md",
+   "baslik": "Ses kuralları",
    "tur": "dizin"
   },
   {
@@ -640,6 +645,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/añla.md",
+   "baslik": "añla",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/añnal.md",
    "baslik": "añnal",
    "tur": "kok"
@@ -1005,8 +1015,18 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/bodun.md",
+   "baslik": "bodun",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/bol.md",
    "baslik": "bol",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/bolja.md",
+   "baslik": "bolja",
    "tur": "kok"
   },
   {
@@ -1795,6 +1815,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/el.md",
+   "baslik": "el",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/elcigen.md",
    "baslik": "elcigen",
    "tur": "kok"
@@ -1920,6 +1945,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/eñ.md",
+   "baslik": "eñ",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/eñek.md",
    "baslik": "eñek",
    "tur": "kok"
@@ -1952,6 +1982,11 @@
   {
    "yol": "sozluk/kok/eşt.md",
    "baslik": "eşt",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/faraz.md",
+   "baslik": "faraz",
    "tur": "kok"
   },
   {
@@ -2082,6 +2117,11 @@
   {
    "yol": "sozluk/kok/hali.md",
    "baslik": "hali",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/halk.md",
+   "baslik": "halk",
    "tur": "kok"
   },
   {
@@ -2265,6 +2305,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/istifadä.md",
+   "baslik": "istifadä",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/it.md",
    "baslik": "it",
    "tur": "kok"
@@ -2322,6 +2367,11 @@
   {
    "yol": "sozluk/kok/işle.md",
    "baslik": "işle",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/işlet.md",
+   "baslik": "işlet",
    "tur": "kok"
   },
   {
@@ -3062,6 +3112,11 @@
   {
    "yol": "sozluk/kok/kulkak.md",
    "baslik": "kulkak",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/kullan.md",
+   "baslik": "kullan",
    "tur": "kok"
   },
   {
@@ -4035,6 +4090,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/orduk.md",
+   "baslik": "orduk",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/orman.md",
    "baslik": "orman",
    "tur": "kok"
@@ -4152,6 +4212,11 @@
   {
    "yol": "sozluk/kok/payan.md",
    "baslik": "payan",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/paydalan.md",
+   "baslik": "paydalan",
    "tur": "kok"
   },
   {
@@ -4305,6 +4370,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/saamay.md",
+   "baslik": "saamay",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/sabah.md",
    "baslik": "sabah",
    "tur": "kok"
@@ -4357,6 +4427,11 @@
   {
    "yol": "sozluk/kok/sallançak.md",
    "baslik": "sallançak",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/san.md",
+   "baslik": "san",
    "tur": "kok"
   },
   {
@@ -4860,6 +4935,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/tahmin.md",
+   "baslik": "tahmin",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/taki.md",
    "baslik": "taki",
    "tur": "kok"
@@ -5240,6 +5320,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/topluluk.md",
+   "baslik": "topluluk",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/toprak.md",
    "baslik": "toprak",
    "tur": "kok"
@@ -5320,6 +5405,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/tuolkulaa.md",
+   "baslik": "tuolkulaa",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/tur.md",
    "baslik": "tur",
    "tur": "kok"
@@ -5362,6 +5452,11 @@
   {
    "yol": "sozluk/kok/tutak.md",
    "baslik": "tutak",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/tutun.md",
+   "baslik": "tutun",
    "tur": "kok"
   },
   {
@@ -5587,6 +5682,16 @@
   {
    "yol": "sozluk/kok/uktaa.md",
    "baslik": "uktaa",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/ulan.md",
+   "baslik": "ulan",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/ulus.md",
+   "baslik": "ulus",
    "tur": "kok"
   },
   {
@@ -6565,6 +6670,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/çamala.md",
+   "baslik": "çamala",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/çamdık.md",
    "baslik": "çamdık",
    "tur": "kok"
@@ -6685,6 +6795,11 @@
    "tur": "kok"
   },
   {
+   "yol": "sozluk/kok/çi.md",
+   "baslik": "çi",
+   "tur": "kok"
+  },
+  {
    "yol": "sozluk/kok/çimçirik.md",
    "baslik": "çimçirik",
    "tur": "kok"
@@ -6737,6 +6852,11 @@
   {
    "yol": "sozluk/kok/çomak.md",
    "baslik": "çomak",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/çon.md",
+   "baslik": "çon",
    "tur": "kok"
   },
   {
@@ -7042,6 +7162,11 @@
   {
    "yol": "sozluk/kok/ötüye.md",
    "baslik": "ötüye",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/öydöö.md",
+   "baslik": "öydöö",
    "tur": "kok"
   },
   {
@@ -7585,6 +7710,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/anla.md",
+   "baslik": "anla-",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/ara.md",
    "baslik": "ara-",
    "tur": "kavram"
@@ -8110,6 +8240,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/en.md",
+   "baslik": "en (üstünlük)",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/er.md",
    "baslik": "er (erkek)",
    "tur": "kavram"
@@ -8267,6 +8402,11 @@
   {
    "yol": "sozluk/temel/guz.md",
    "baslik": "güz",
+   "tur": "kavram"
+  },
+  {
+   "yol": "sozluk/temel/halk.md",
+   "baslik": "halk, topluluk",
    "tur": "kavram"
   },
   {
@@ -8660,6 +8800,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/kullan.md",
+   "baslik": "kullan-",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/kum.md",
    "baslik": "kum",
    "tur": "kavram"
@@ -9030,6 +9175,11 @@
    "tur": "kavram"
   },
   {
+   "yol": "sozluk/temel/tahmin.md",
+   "baslik": "san-, tahmin et-",
+   "tur": "kavram"
+  },
+  {
    "yol": "sozluk/temel/tanri.md",
    "baslik": "Tanrı",
    "tur": "kavram"
@@ -9386,7 +9536,7 @@
    "ad": "ayrılma hâli eki",
    "alt": "ablative suffix",
    "yol": "sozluk/ek/ayrilma.md",
-   "ozet": "Ortak dil: dan · Ana Türkçe tahmini: dan · En çok kişinin anladığı: dan",
+   "ozet": "En çok topluluğun kullandığı: dan · Ana Türkçe tahmini: dan · En çok kişinin anladığı: dan",
    "anahtar": [
     "dan",
     "dañ",
@@ -9403,7 +9553,7 @@
    "ad": "belirtme hâli eki",
    "alt": "accusative suffix",
    "yol": "sozluk/ek/belirtme.md",
-   "ozet": "Ortak dil: nı · Ana Türkçe tahmini: nı · En çok kişinin anladığı: nı",
+   "ozet": "En çok topluluğun kullandığı: nı · Ana Türkçe tahmini: nı · En çok kişinin anladığı: nı",
    "anahtar": [
     "ni",
     "nı",
@@ -9415,7 +9565,7 @@
    "ad": "bildirme eki",
    "alt": "copula / assertive suffix (-DIr)",
    "yol": "sozluk/ek/bildirme.md",
-   "ozet": "Ortak dil: dır · Ana Türkçe tahmini: dır · En çok kişinin anladığı: dır",
+   "ozet": "En çok topluluğun kullandığı: dır · Ana Türkçe tahmini: dır · En çok kişinin anladığı: dır",
    "anahtar": [
     "dir",
     "dur",
@@ -9428,7 +9578,7 @@
    "ad": "bulunma hâli eki",
    "alt": "locative suffix",
    "yol": "sozluk/ek/bulunma.md",
-   "ozet": "Ortak dil: da · Ana Türkçe tahmini: da · En çok kişinin anladığı: da",
+   "ozet": "En çok topluluğun kullandığı: da · Ana Türkçe tahmini: da · En çok kişinin anladığı: da",
    "anahtar": [
     "da",
     "la",
@@ -9441,7 +9591,7 @@
    "ad": "çoğul eki",
    "alt": "plural suffix",
    "yol": "sozluk/ek/cogul.md",
-   "ozet": "Ortak dil: lar · Ana Türkçe tahmini: lar · En çok kişinin anladığı: lar",
+   "ozet": "En çok topluluğun kullandığı: lar · Ana Türkçe tahmini: lar · En çok kişinin anladığı: lar",
    "anahtar": [
     "lar",
     "sem"
@@ -9452,7 +9602,7 @@
    "ad": "emir eki (3. kişi)",
    "alt": "3rd person imperative",
    "yol": "sozluk/ek/emir-3.md",
-   "ozet": "Ortak dil: sın · Ana Türkçe tahmini: sın · En çok kişinin anladığı: sın",
+   "ozet": "En çok topluluğun kullandığı: sın · Ana Türkçe tahmini: sın · En çok kişinin anladığı: sın",
    "anahtar": [
     "hın",
     "sin",
@@ -9468,7 +9618,7 @@
    "ad": "görülen geçmiş zaman eki",
    "alt": "past tense suffix",
    "yol": "sozluk/ek/gecmis.md",
-   "ozet": "Ortak dil: dı · Ana Türkçe tahmini: dı · En çok kişinin anladığı: dı",
+   "ozet": "En çok topluluğun kullandığı: dı · Ana Türkçe tahmini: dı · En çok kişinin anladığı: dı",
    "anahtar": [
     "di",
     "dı",
@@ -9483,7 +9633,7 @@
    "ad": "gelecek zaman eki",
    "alt": "future suffix",
    "yol": "sozluk/ek/gelecek.md",
-   "ozet": "Ortak dil: acak · Ana Türkçe tahmini: acak · En çok kişinin anladığı: acak",
+   "ozet": "En çok topluluğun kullandığı: acak · Ana Türkçe tahmini: acak · En çok kişinin anladığı: acak",
    "anahtar": [
     "acak",
     "ajak",
@@ -9496,7 +9646,7 @@
    "ad": "geniş zaman eki",
    "alt": "aorist suffix",
    "yol": "sozluk/ek/genis-zaman.md",
-   "ozet": "Ortak dil: ar · Ana Türkçe tahmini: ar · En çok kişinin anladığı: ar",
+   "ozet": "En çok topluluğun kullandığı: ar · Ana Türkçe tahmini: ar · En çok kişinin anladığı: ar",
    "anahtar": [
     "ar",
     "ır"
@@ -9507,7 +9657,7 @@
    "ad": "ilgi hâli eki",
    "alt": "genitive suffix",
    "yol": "sozluk/ek/ilgi.md",
-   "ozet": "Ortak dil: nıñ · Ana Türkçe tahmini: nıñ · En çok kişinin anladığı: nın",
+   "ozet": "En çok topluluğun kullandığı: nıñ · Ana Türkçe tahmini: nıñ · En çok kişinin anladığı: nın",
    "anahtar": [
     "n",
     "niñ",
@@ -9521,7 +9671,7 @@
    "ad": "istek eki (1. çoğul)",
    "alt": "1pl optative",
    "yol": "sozluk/ek/istek-1c.md",
-   "ozet": "Ortak dil: ayık · Ana Türkçe tahmini: alım · En çok kişinin anladığı: alım",
+   "ozet": "En çok topluluğun kullandığı: ayık · Ana Türkçe tahmini: alım · En çok kişinin anladığı: alım",
    "anahtar": [
     "ak",
     "alı",
@@ -9537,7 +9687,7 @@
    "ad": "istek eki (1. tekil)",
    "alt": "1sg optative",
    "yol": "sozluk/ek/istek-1t.md",
-   "ozet": "Ortak dil: ayım · Ana Türkçe tahmini: ayım · En çok kişinin anladığı: ayım",
+   "ozet": "En çok topluluğun kullandığı: ayım · Ana Türkçe tahmini: ayım · En çok kişinin anladığı: ayım",
    "anahtar": [
     "am",
     "ay",
@@ -9551,7 +9701,7 @@
    "ad": "iyelik eki (1. çoğul)",
    "alt": "1pl possessive",
    "yol": "sozluk/ek/iyelik-1c.md",
-   "ozet": "Ortak dil: mız · Ana Türkçe tahmini: mız · En çok kişinin anladığı: mız",
+   "ozet": "En çok topluluğun kullandığı: mız · Ana Türkçe tahmini: mız · En çok kişinin anladığı: mız",
    "anahtar": [
     "bıs",
     "bıt",
@@ -9567,7 +9717,7 @@
    "ad": "iyelik eki (1. tekil)",
    "alt": "1sg possessive",
    "yol": "sozluk/ek/iyelik-1t.md",
-   "ozet": "Ortak dil: m · Ana Türkçe tahmini: m · En çok kişinin anladığı: m",
+   "ozet": "En çok topluluğun kullandığı: m · Ana Türkçe tahmini: m · En çok kişinin anladığı: m",
    "anahtar": [
     "m"
    ]
@@ -9577,7 +9727,7 @@
    "ad": "iyelik eki (2. çoğul)",
    "alt": "2pl possessive",
    "yol": "sozluk/ek/iyelik-2c.md",
-   "ozet": "Ortak dil: ñız · Ana Türkçe tahmini: nız · En çok kişinin anladığı: nız",
+   "ozet": "En çok topluluğun kullandığı: ñız · Ana Türkçe tahmini: nız · En çok kişinin anladığı: nız",
    "anahtar": [
     "gız",
     "nız",
@@ -9596,7 +9746,7 @@
    "ad": "iyelik eki (2. tekil)",
    "alt": "2sg possessive",
    "yol": "sozluk/ek/iyelik-2t.md",
-   "ozet": "Ortak dil: ñ · Ana Türkçe tahmini: ñ · En çok kişinin anladığı: n",
+   "ozet": "En çok topluluğun kullandığı: ñ · Ana Türkçe tahmini: ñ · En çok kişinin anladığı: n",
    "anahtar": [
     "n",
     "u",
@@ -9609,7 +9759,7 @@
    "ad": "iyelik eki (3. kişi)",
    "alt": "3rd person possessive",
    "yol": "sozluk/ek/iyelik-3.md",
-   "ozet": "Ortak dil: sı · Ana Türkçe tahmini: sı · En çok kişinin anladığı: sı",
+   "ozet": "En çok topluluğun kullandığı: sı · Ana Türkçe tahmini: sı · En çok kişinin anladığı: sı",
    "anahtar": [
     "hı",
     "i",
@@ -9624,7 +9774,7 @@
    "ad": "kişi eki (1. çoğul)",
    "alt": "1pl personal ending",
    "yol": "sozluk/ek/kisi-1c.md",
-   "ozet": "Ortak dil: bız · Ana Türkçe tahmini: bız · En çok kişinin anladığı: yız",
+   "ozet": "En çok topluluğun kullandığı: bız · Ana Türkçe tahmini: bız · En çok kişinin anladığı: yız",
    "anahtar": [
     "bıs",
     "bıt",
@@ -9641,7 +9791,7 @@
    "ad": "kişi eki (1. tekil)",
    "alt": "1sg personal ending",
    "yol": "sozluk/ek/kisi-1t.md",
-   "ozet": "Ortak dil: mın · Ana Türkçe tahmini: man · En çok kişinin anladığı: yım",
+   "ozet": "En çok topluluğun kullandığı: mın · Ana Türkçe tahmini: man · En çok kişinin anladığı: yım",
    "anahtar": [
     "bın",
     "ma",
@@ -9658,7 +9808,7 @@
    "ad": "kişi eki (2. çoğul)",
    "alt": "2pl personal ending",
    "yol": "sozluk/ek/kisi-2c.md",
-   "ozet": "Ortak dil: sız · Ana Türkçe tahmini: sız · En çok kişinin anladığı: sınız",
+   "ozet": "En çok topluluğun kullandığı: sız · Ana Türkçe tahmini: sız · En çok kişinin anladığı: sınız",
    "anahtar": [
     "hığız",
     "silar",
@@ -9675,7 +9825,7 @@
    "ad": "kişi eki (2. tekil)",
    "alt": "2sg personal ending",
    "yol": "sozluk/ek/kisi-2t.md",
-   "ozet": "Ortak dil: sın · Ana Türkçe tahmini: sıñ · En çok kişinin anladığı: sın",
+   "ozet": "En çok topluluğun kullandığı: sın · Ana Türkçe tahmini: sıñ · En çok kişinin anladığı: sın",
    "anahtar": [
     "hıñ",
     "sa",
@@ -9693,7 +9843,7 @@
    "ad": "-CI eki (meslek, uğraş)",
    "alt": "-CI (agent) suffix",
    "yol": "sozluk/ek/meslek.md",
-   "ozet": "Ortak dil: çı · Ana Türkçe tahmini: çı · En çok kişinin anladığı: çı",
+   "ozet": "En çok topluluğun kullandığı: çı · Ana Türkçe tahmini: çı · En çok kişinin anladığı: çı",
    "anahtar": [
     "cı",
     "hıt",
@@ -9708,7 +9858,7 @@
    "ad": "öğrenilen geçmiş zaman eki",
    "alt": "evidential / perfect past suffix",
    "yol": "sozluk/ek/ogrenilen-gecmis.md",
-   "ozet": "Ortak dil: ğan · Ana Türkçe tahmini: ğan · En çok kişinin anladığı: mış",
+   "ozet": "En çok topluluğun kullandığı: ğan · Ana Türkçe tahmini: ğan · En çok kişinin anladığı: mış",
    "anahtar": [
     "an",
     "bıt",
@@ -9724,7 +9874,7 @@
    "ad": "olumsuzluk eki",
    "alt": "negative suffix",
    "yol": "sozluk/ek/olumsuzluk.md",
-   "ozet": "Ortak dil: ma · Ana Türkçe tahmini: ma · En çok kişinin anladığı: ma",
+   "ozet": "En çok topluluğun kullandığı: ma · Ana Türkçe tahmini: ma · En çok kişinin anladığı: ma",
    "anahtar": [
     "ba",
     "ma"
@@ -9735,7 +9885,7 @@
    "ad": "-lI eki (sahiplik sıfatı)",
    "alt": "-lI (having) suffix",
    "yol": "sozluk/ek/sahiplik.md",
-   "ozet": "Ortak dil: lı · Ana Türkçe tahmini: lı · En çok kişinin anladığı: lı",
+   "ozet": "En çok topluluğun kullandığı: lı · Ana Türkçe tahmini: lı · En çok kişinin anladığı: lı",
    "anahtar": [
     "laax",
     "li",
@@ -9750,7 +9900,7 @@
    "ad": "şart eki",
    "alt": "conditional suffix",
    "yol": "sozluk/ek/sart.md",
-   "ozet": "Ortak dil: sa · Ana Türkçe tahmini: sa · En çok kişinin anladığı: sa",
+   "ozet": "En çok topluluğun kullandığı: sa · Ana Türkçe tahmini: sa · En çok kişinin anladığı: sa",
    "anahtar": [
     "ha",
     "sa",
@@ -9764,7 +9914,7 @@
    "ad": "sıfat-fiil eki",
    "alt": "participle suffix (-GAn / -(y)An)",
    "yol": "sozluk/ek/sifat-fiil.md",
-   "ozet": "Ortak dil: ğan · Ana Türkçe tahmini: ğan · En çok kişinin anladığı: an",
+   "ozet": "En çok topluluğun kullandığı: ğan · Ana Türkçe tahmini: ğan · En çok kişinin anladığı: an",
    "anahtar": [
     "an",
     "bıt",
@@ -9778,7 +9928,7 @@
    "ad": "şimdiki zaman eki",
    "alt": "present tense suffix",
    "yol": "sozluk/ek/simdiki-zaman.md",
-   "ozet": "Ortak dil: a · Ana Türkçe tahmini: a · En çok kişinin anladığı: ıyor",
+   "ozet": "En çok topluluğun kullandığı: a · Ana Türkçe tahmini: a · En çok kişinin anladığı: ıyor",
    "anahtar": [
     "a",
     "at",
@@ -9796,7 +9946,7 @@
    "ad": "soru eki",
    "alt": "question particle",
    "yol": "sozluk/ek/soru.md",
-   "ozet": "Ortak dil: mı · Ana Türkçe tahmini: mı · En çok kişinin anladığı: mı",
+   "ozet": "En çok topluluğun kullandığı: mı · Ana Türkçe tahmini: mı · En çok kişinin anladığı: mı",
    "anahtar": [
     "ba",
     "be",
@@ -9814,7 +9964,7 @@
    "ad": "-lIk eki (soyut isim)",
    "alt": "-lIk (abstract noun) suffix",
    "yol": "sozluk/ek/soyut-isim.md",
-   "ozet": "Ortak dil: lık · Ana Türkçe tahmini: lık · En çok kişinin anladığı: lık",
+   "ozet": "En çok topluluğun kullandığı: lık · Ana Türkçe tahmini: lık · En çok kişinin anladığı: lık",
    "anahtar": [
     "lik",
     "lăx",
@@ -9826,7 +9976,7 @@
    "ad": "vasıta eki",
    "alt": "instrumental / comitative",
    "yol": "sozluk/ek/vasita.md",
-   "ozet": "Ortak dil: bilan · Ana Türkçe tahmini: yla · En çok kişinin anladığı: yla",
+   "ozet": "En çok topluluğun kullandığı: bilan · Ana Türkçe tahmini: yla · En çok kişinin anladığı: yla",
    "anahtar": [
     "belän",
     "bilan",
@@ -9848,7 +9998,7 @@
    "ad": "-sIz eki (yoksunluk)",
    "alt": "-sIz (without) suffix",
    "yol": "sozluk/ek/yoksunluk.md",
-   "ozet": "Ortak dil: sız · Ana Türkçe tahmini: sız · En çok kişinin anladığı: sız",
+   "ozet": "En çok topluluğun kullandığı: sız · Ana Türkçe tahmini: sız · En çok kişinin anladığı: sız",
    "anahtar": [
     "hız",
     "siz",
@@ -9861,7 +10011,7 @@
    "ad": "yönelme hâli eki",
    "alt": "dative suffix",
    "yol": "sozluk/ek/yonelme.md",
-   "ozet": "Ortak dil: ğa · Ana Türkçe tahmini: ğa · En çok kişinin anladığı: ya",
+   "ozet": "En çok topluluğun kullandığı: ğa · Ana Türkçe tahmini: ğa · En çok kişinin anladığı: ya",
    "anahtar": [
     "a",
     "ga",
@@ -9875,7 +10025,7 @@
    "ad": "zarf-fiil eki -A",
    "alt": "converb -A",
    "yol": "sozluk/ek/zarf-fiil-a.md",
-   "ozet": "Ortak dil: a · Ana Türkçe tahmini: a · En çok kişinin anladığı: a",
+   "ozet": "En çok topluluğun kullandığı: a · Ana Türkçe tahmini: a · En çok kişinin anladığı: a",
    "anahtar": [
     "a"
    ]
@@ -9885,7 +10035,7 @@
    "ad": "zarf-fiil eki -(I)p",
    "alt": "converb -(I)p",
    "yol": "sozluk/ek/zarf-fiil-ip.md",
-   "ozet": "Ortak dil: ıp · Ana Türkçe tahmini: ıp · En çok kişinin anladığı: ıp",
+   "ozet": "En çok topluluğun kullandığı: ıp · Ana Türkçe tahmini: ıp · En çok kişinin anladığı: ıp",
    "anahtar": [
     "an",
     "ib",
@@ -9899,7 +10049,7 @@
    "ad": "aç-",
    "alt": "open",
    "yol": "sozluk/temel/ac.md",
-   "ozet": "Ortak dil: aç · Ana Türkçe tahmini: aç · En çok kişinin anladığı: aç",
+   "ozet": "En çok topluluğun kullandığı: aç · Ana Türkçe tahmini: aç · En çok kişinin anladığı: aç",
    "anahtar": [
     "ac",
     "ajıt",
@@ -9917,7 +10067,7 @@
    "ad": "acı",
    "alt": "bitter",
    "yol": "sozluk/temel/aci.md",
-   "ozet": "Ortak dil: açığ · Ana Türkçe tahmini: açığ · En çok kişinin anladığı: acı",
+   "ozet": "En çok topluluğun kullandığı: açığ · Ana Türkçe tahmini: açığ · En çok kişinin anladığı: acı",
    "anahtar": [
     "aacı",
     "accı",
@@ -9942,7 +10092,7 @@
    "ad": "ad",
    "alt": "name",
    "yol": "sozluk/temel/ad.md",
-   "ozet": "Ortak dil: at · Ana Türkçe tahmini: at · En çok kişinin anladığı: at",
+   "ozet": "En çok topluluğun kullandığı: at · Ana Türkçe tahmini: at · En çok kişinin anladığı: at",
    "anahtar": [
     "aat",
     "ad",
@@ -9957,7 +10107,7 @@
    "ad": "ada",
    "alt": "island",
    "yol": "sozluk/temel/ada.md",
-   "ozet": "Ortak dil: utrau · Ana Türkçe tahmini: otrug · En çok kişinin anladığı: ada",
+   "ozet": "En çok topluluğun kullandığı: utrau · Ana Türkçe tahmini: otrug · En çok kişinin anladığı: ada",
    "anahtar": [
     "ada",
     "aral",
@@ -9985,7 +10135,7 @@
    "ad": "ağaç",
    "alt": "tree",
    "yol": "sozluk/temel/agac.md",
-   "ozet": "Ortak dil: ağaç · Ana Türkçe tahmini: ığaç · En çok kişinin anladığı: ağaç",
+   "ozet": "En çok topluluğun kullandığı: ağaç · Ana Türkçe tahmini: ığaç · En çok kişinin anladığı: ağaç",
    "anahtar": [
     "aaç",
     "ağac",
@@ -10009,7 +10159,7 @@
    "ad": "ağır",
    "alt": "heavy",
    "yol": "sozluk/temel/agir.md",
-   "ozet": "Ortak dil: ağır · Ana Türkçe tahmini: ağır · En çok kişinin anladığı: ağır",
+   "ozet": "En çok topluluğun kullandığı: ağır · Ana Türkçe tahmini: ağır · En çok kişinin anladığı: ağır",
    "anahtar": [
     "aar",
     "avur",
@@ -10031,7 +10181,7 @@
    "ad": "ağız",
    "alt": "mouth",
    "yol": "sozluk/temel/agiz.md",
-   "ozet": "Ortak dil: ağız · Ana Türkçe tahmini: ağız · En çok kişinin anladığı: ağız",
+   "ozet": "En çok topluluğun kullandığı: ağız · Ana Türkçe tahmini: ağız · En çok kişinin anladığı: ağız",
    "anahtar": [
     "aas",
     "aaz",
@@ -10059,7 +10209,7 @@
    "ad": "ağla-",
    "alt": "cry, weep",
    "yol": "sozluk/temel/agla.md",
-   "ozet": "Ortak dil: ığla · Ana Türkçe tahmini: ığla · En çok kişinin anladığı: ağla",
+   "ozet": "En çok topluluğun kullandığı: ığla · Ana Türkçe tahmini: ığla · En çok kişinin anladığı: ağla",
    "anahtar": [
     "aala",
     "ağla",
@@ -10084,7 +10234,7 @@
    "ad": "ak- (sıvı)",
    "alt": "flow",
    "yol": "sozluk/temel/ak-fiil.md",
-   "ozet": "Ortak dil: ak · Ana Türkçe tahmini: ak · En çok kişinin anladığı: ak",
+   "ozet": "En çok topluluğun kullandığı: ak · Ana Türkçe tahmini: ak · En çok kişinin anladığı: ak",
    "anahtar": [
     "ak",
     "ax",
@@ -10098,7 +10248,7 @@
    "ad": "ak",
    "alt": "white",
    "yol": "sozluk/temel/ak.md",
-   "ozet": "Ortak dil: ak · Ana Türkçe tahmini: ak · En çok kişinin anladığı: ak",
+   "ozet": "En çok topluluğun kullandığı: ak · Ana Türkçe tahmini: ak · En çok kişinin anladığı: ak",
    "anahtar": [
     "ak",
     "akvus",
@@ -10116,7 +10266,7 @@
    "ad": "akciğer",
    "alt": "lung",
    "yol": "sozluk/temel/akciger.md",
-   "ozet": "Ortak dil: öpke · Ana Türkçe tahmini: öpke · En çok kişinin anladığı: öpke",
+   "ozet": "En çok topluluğun kullandığı: öpke · Ana Türkçe tahmini: öpke · En çok kişinin anladığı: öpke",
    "anahtar": [
     "akcer",
     "akciger",
@@ -10147,7 +10297,7 @@
    "ad": "akşam",
    "alt": "evening",
    "yol": "sozluk/temel/aksam.md",
-   "ozet": "Ortak dil: keç · Ana Türkçe tahmini: keçe · En çok kişinin anladığı: keç",
+   "ozet": "En çok topluluğun kullandığı: keç · Ana Türkçe tahmini: keçe · En çok kişinin anladığı: keç",
    "anahtar": [
     "agşam",
     "akşam",
@@ -10171,7 +10321,7 @@
    "ad": "al-",
    "alt": "take",
    "yol": "sozluk/temel/al.md",
-   "ozet": "Ortak dil: al · Ana Türkçe tahmini: al · En çok kişinin anladığı: al",
+   "ozet": "En çok topluluğun kullandığı: al · Ana Türkçe tahmini: al · En çok kişinin anladığı: al",
    "anahtar": [
     "al",
     "götür",
@@ -10185,7 +10335,7 @@
    "ad": "alın",
    "alt": "forehead",
    "yol": "sozluk/temel/alin.md",
-   "ozet": "Ortak dil: alın · Ana Türkçe tahmini: alın · En çok kişinin anladığı: alın",
+   "ozet": "En çok topluluğun kullandığı: alın · Ana Türkçe tahmini: alın · En çok kişinin anladığı: alın",
    "anahtar": [
     "alın",
     "annı",
@@ -10207,7 +10357,7 @@
    "ad": "altı",
    "alt": "six",
    "yol": "sozluk/temel/alti.md",
-   "ozet": "Ortak dil: altı · Ana Türkçe tahmini: altı · En çok kişinin anladığı: altı",
+   "ozet": "En çok topluluğun kullandığı: altı · Ana Türkçe tahmini: altı · En çok kişinin anladığı: altı",
    "anahtar": [
     "aldı",
     "alta",
@@ -10223,7 +10373,7 @@
    "ad": "altın",
    "alt": "gold",
    "yol": "sozluk/temel/altin.md",
-   "ozet": "Ortak dil: altun · Ana Türkçe tahmini: altun · En çok kişinin anladığı: altın",
+   "ozet": "En çok topluluğun kullandığı: altun · Ana Türkçe tahmini: altun · En çok kişinin anladığı: altın",
    "anahtar": [
     "aldın",
     "altan",
@@ -10244,7 +10394,7 @@
    "ad": "ana",
    "alt": "mother",
    "yol": "sozluk/temel/ana.md",
-   "ozet": "Ortak dil: ana · Ana Türkçe tahmini: ana · En çok kişinin anladığı: ana",
+   "ozet": "En çok topluluğun kullandığı: ana · Ana Türkçe tahmini: ana · En çok kişinin anladığı: ana",
    "anahtar": [
     "ana",
     "anne",
@@ -10261,10 +10411,39 @@
   },
   {
    "t": "kavram",
+   "ad": "anla-",
+   "alt": "understand",
+   "yol": "sozluk/temel/anla.md",
+   "ozet": "En çok topluluğun kullandığı: añla · Ana Türkçe tahmini: añla · En çok kişinin anladığı: añla",
+   "anahtar": [
+    "anla",
+    "anna",
+    "añla",
+    "añıla",
+    "bil",
+    "düşün",
+    "oñdo",
+    "pĕl",
+    "tuolkulaa",
+    "tuşun",
+    "töşen",
+    "töşön",
+    "tüsin",
+    "tüşün",
+    "uk",
+    "ux",
+    "uğ",
+    "çüşän",
+    "öydöö",
+    "ănlan"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "ara-",
    "alt": "seek, look for",
    "yol": "sozluk/temel/ara.md",
-   "ozet": "Ortak dil: izle · Ana Türkçe tahmini: iste · En çok kişinin anladığı: ara",
+   "ozet": "En çok topluluğun kullandığı: izle · Ana Türkçe tahmini: iste · En çok kişinin anladığı: ara",
    "anahtar": [
     "aara",
     "ara",
@@ -10299,7 +10478,7 @@
    "ad": "arı",
    "alt": "bee",
    "yol": "sozluk/temel/ari.md",
-   "ozet": "Ortak dil: arı · Ana Türkçe tahmini: arı · En çok kişinin anladığı: arı",
+   "ozet": "En çok topluluğun kullandığı: arı · Ana Türkçe tahmini: arı · En çok kişinin anladığı: arı",
    "anahtar": [
     "aar",
     "aarı",
@@ -10330,7 +10509,7 @@
    "ad": "arpa",
    "alt": "barley",
    "yol": "sozluk/temel/arpa.md",
-   "ozet": "Ortak dil: arpa · Ana Türkçe tahmini: arpa · En çok kişinin anladığı: arpa",
+   "ozet": "En çok topluluğun kullandığı: arpa · Ana Türkçe tahmini: arpa · En çok kişinin anladığı: arpa",
    "anahtar": [
     "arba",
     "arbay",
@@ -10355,7 +10534,7 @@
    "ad": "aslan",
    "alt": "lion",
    "yol": "sozluk/temel/aslan.md",
-   "ozet": "Ortak dil: arslan · Ana Türkçe tahmini: arslan · En çok kişinin anladığı: arslan",
+   "ozet": "En çok topluluğun kullandığı: arslan · Ana Türkçe tahmini: arslan · En çok kişinin anladığı: arslan",
    "anahtar": [
     "arslan",
     "arslon",
@@ -10378,7 +10557,7 @@
    "ad": "at",
    "alt": "horse",
    "yol": "sozluk/temel/at-hayvan.md",
-   "ozet": "Ortak dil: at · Ana Türkçe tahmini: at · En çok kişinin anladığı: at",
+   "ozet": "En çok topluluğun kullandığı: at · Ana Türkçe tahmini: at · En çok kişinin anladığı: at",
    "anahtar": [
     "aht",
     "at",
@@ -10395,7 +10574,7 @@
    "ad": "at-",
    "alt": "throw",
    "yol": "sozluk/temel/at.md",
-   "ozet": "Ortak dil: taşla · Ana Türkçe tahmini: părax · En çok kişinin anladığı: at",
+   "ozet": "En çok topluluğun kullandığı: taşla · Ana Türkçe tahmini: părax · En çok kişinin anladığı: at",
    "anahtar": [
     "at",
     "bılaktır",
@@ -10420,7 +10599,7 @@
    "ad": "ata",
    "alt": "father",
    "yol": "sozluk/temel/ata.md",
-   "ozet": "Ortak dil: ata · Ana Türkçe tahmini: ata · En çok kişinin anladığı: ata",
+   "ozet": "En çok topluluğun kullandığı: ata · Ana Türkçe tahmini: ata · En çok kişinin anladığı: ata",
    "anahtar": [
     "ada",
     "aga",
@@ -10442,7 +10621,7 @@
    "ad": "ateş",
    "alt": "fire",
    "yol": "sozluk/temel/ates.md",
-   "ozet": "Ortak dil: ot · Ana Türkçe tahmini: ot · En çok kişinin anladığı: ot",
+   "ozet": "En çok topluluğun kullandığı: ot · Ana Türkçe tahmini: ot · En çok kişinin anladığı: ot",
    "anahtar": [
     "ateş",
     "huot",
@@ -10459,7 +10638,7 @@
    "ad": "ay",
    "alt": "moon; month",
    "yol": "sozluk/temel/ay.md",
-   "ozet": "Ortak dil: ay · Ana Türkçe tahmini: ay · En çok kişinin anladığı: ay",
+   "ozet": "En çok topluluğun kullandığı: ay · Ana Türkçe tahmini: ay · En çok kişinin anladığı: ay",
    "anahtar": [
     "ay",
     "haay",
@@ -10473,7 +10652,7 @@
    "ad": "ayak",
    "alt": "leg, foot",
    "yol": "sozluk/temel/ayak.md",
-   "ozet": "Ortak dil: ayak · Ana Türkçe tahmini: adak · En çok kişinin anladığı: ayak",
+   "ozet": "En çok topluluğun kullandığı: ayak · Ana Türkçe tahmini: adak · En çok kişinin anladığı: ayak",
    "anahtar": [
     "adak",
     "atak",
@@ -10493,7 +10672,7 @@
    "ad": "aygır",
    "alt": "stallion",
    "yol": "sozluk/temel/aygir.md",
-   "ozet": "Ortak dil: aygır · Ana Türkçe tahmini: adgır · En çok kişinin anladığı: aygır",
+   "ozet": "En çok topluluğun kullandığı: aygır · Ana Türkçe tahmini: adgır · En çok kişinin anladığı: aygır",
    "anahtar": [
     "acir",
     "adgır",
@@ -10519,7 +10698,7 @@
    "ad": "ayı",
    "alt": "bear",
    "yol": "sozluk/temel/ayi.md",
-   "ozet": "Ortak dil: adıg · Ana Türkçe tahmini: apa · En çok kişinin anladığı: ayı",
+   "ozet": "En çok topluluğun kullandığı: adıg · Ana Türkçe tahmini: apa · En çok kişinin anladığı: ayı",
    "anahtar": [
     "aba",
     "adıg",
@@ -10552,7 +10731,7 @@
    "ad": "az",
    "alt": "few, little (quantity)",
    "yol": "sozluk/temel/az.md",
-   "ozet": "Ortak dil: az · Ana Türkçe tahmini: az · En çok kişinin anladığı: az",
+   "ozet": "En çok topluluğun kullandığı: az · Ana Türkçe tahmini: az · En çok kişinin anladığı: az",
    "anahtar": [
     "aaz",
     "as",
@@ -10567,7 +10746,7 @@
    "ad": "bağla-",
    "alt": "tie",
    "yol": "sozluk/temel/bagla.md",
-   "ozet": "Ortak dil: bağla · Ana Türkçe tahmini: ba · En çok kişinin anladığı: bağla",
+   "ozet": "En çok topluluğun kullandığı: bağla · Ana Türkçe tahmini: ba · En çok kişinin anladığı: bağla",
    "anahtar": [
     "ba",
     "baala",
@@ -10590,7 +10769,7 @@
    "ad": "bak-",
    "alt": "look",
    "yol": "sozluk/temel/bak.md",
-   "ozet": "Ortak dil: kara · Ana Türkçe tahmini: bak · En çok kişinin anladığı: bak",
+   "ozet": "En çok topluluğun kullandığı: kara · Ana Türkçe tahmini: bak · En çok kişinin anladığı: bak",
    "anahtar": [
     "bak",
     "bax",
@@ -10606,7 +10785,7 @@
    "ad": "bakır",
    "alt": "copper",
    "yol": "sozluk/temel/bakir.md",
-   "ozet": "Ortak dil: bakır · Ana Türkçe tahmini: bakır · En çok kişinin anladığı: bakır",
+   "ozet": "En çok topluluğun kullandığı: bakır · Ana Türkçe tahmini: bakır · En çok kişinin anladığı: bakır",
    "anahtar": [
     "altan",
     "bagır",
@@ -10635,7 +10814,7 @@
    "ad": "bal",
    "alt": "honey",
    "yol": "sozluk/temel/bal.md",
-   "ozet": "Ortak dil: bal · Ana Türkçe tahmini: bal · En çok kişinin anladığı: bal",
+   "ozet": "En çok topluluğun kullandığı: bal · Ana Türkçe tahmini: bal · En çok kişinin anladığı: bal",
    "anahtar": [
     "asal",
     "bal",
@@ -10654,7 +10833,7 @@
    "ad": "balık",
    "alt": "fish",
    "yol": "sozluk/temel/balik.md",
-   "ozet": "Ortak dil: balık · Ana Türkçe tahmini: balık · En çok kişinin anladığı: balık",
+   "ozet": "En çok topluluğun kullandığı: balık · Ana Türkçe tahmini: balık · En çok kişinin anladığı: balık",
    "anahtar": [
     "balik",
     "balux",
@@ -10673,7 +10852,7 @@
    "ad": "balta",
    "alt": "axe",
    "yol": "sozluk/temel/balta.md",
-   "ozet": "Ortak dil: balta · Ana Türkçe tahmini: baltu · En çok kişinin anladığı: balta",
+   "ozet": "En çok topluluğun kullandığı: balta · Ana Türkçe tahmini: baltu · En çok kişinin anladığı: balta",
    "anahtar": [
     "baldu",
     "baldı",
@@ -10697,7 +10876,7 @@
    "ad": "baş",
    "alt": "head",
    "yol": "sozluk/temel/bas.md",
-   "ozet": "Ortak dil: baş · Ana Türkçe tahmini: baş · En çok kişinin anladığı: baş",
+   "ozet": "En çok topluluğun kullandığı: baş · Ana Türkçe tahmini: baş · En çok kişinin anladığı: baş",
    "anahtar": [
     "baaş",
     "bas",
@@ -10713,7 +10892,7 @@
    "ad": "başka",
    "alt": "other",
    "yol": "sozluk/temel/baska.md",
-   "ozet": "Ortak dil: başka · Ana Türkçe tahmini: başka · En çok kişinin anladığı: başka",
+   "ozet": "En çok topluluğun kullandığı: başka · Ana Türkçe tahmini: başka · En çok kişinin anladığı: başka",
    "anahtar": [
     "adın",
     "artan",
@@ -10740,7 +10919,7 @@
    "ad": "bazı",
    "alt": "some, certain",
    "yol": "sozluk/temel/bazi.md",
-   "ozet": "Ortak dil: kaybir · Ana Türkçe tahmini: keybir · En çok kişinin anladığı: käbir",
+   "ozet": "En çok topluluğun kullandığı: kaybir · Ana Türkçe tahmini: keybir · En çok kişinin anladığı: käbir",
    "anahtar": [
     "bazi",
     "bazı",
@@ -10763,7 +10942,7 @@
    "ad": "bekle-",
    "alt": "wait",
    "yol": "sozluk/temel/bekle.md",
-   "ozet": "Ortak dil: küt · Ana Türkçe tahmini: küd · En çok kişinin anladığı: küt",
+   "ozet": "En çok topluluğun kullandığı: küt · Ana Türkçe tahmini: küd · En çok kişinin anladığı: küt",
    "anahtar": [
     "bekle",
     "bäklä",
@@ -10784,7 +10963,7 @@
    "ad": "ben",
    "alt": "I",
    "yol": "sozluk/temel/ben.md",
-   "ozet": "Ortak dil: män · Ana Türkçe tahmini: bän · En çok kişinin anladığı: ben",
+   "ozet": "En çok topluluğun kullandığı: män · Ana Türkçe tahmini: bän · En çok kişinin anladığı: ben",
    "anahtar": [
     "ben",
     "bän",
@@ -10799,7 +10978,7 @@
    "ad": "beş",
    "alt": "five",
    "yol": "sozluk/temel/bes.md",
-   "ozet": "Ortak dil: beş · Ana Türkçe tahmini: beş · En çok kişinin anladığı: beş",
+   "ozet": "En çok topluluğun kullandığı: beş · Ana Türkçe tahmini: beş · En çok kişinin anladığı: beş",
    "anahtar": [
     "bes",
     "beş",
@@ -10819,7 +10998,7 @@
    "ad": "beşik",
    "alt": "cradle",
    "yol": "sozluk/temel/besik.md",
-   "ozet": "Ortak dil: beşik · Ana Türkçe tahmini: beşik · En çok kişinin anladığı: beşik",
+   "ozet": "En çok topluluğun kullandığı: beşik · Ana Türkçe tahmini: beşik · En çok kişinin anladığı: beşik",
    "anahtar": [
     "abıtxıs",
     "becik",
@@ -10856,7 +11035,7 @@
    "ad": "beyin",
    "alt": "brain",
    "yol": "sozluk/temel/beyin.md",
-   "ozet": "Ortak dil: meye · Ana Türkçe tahmini: meyi · En çok kişinin anladığı: beyin",
+   "ozet": "En çok topluluğun kullandığı: meye · Ana Türkçe tahmini: meyi · En çok kişinin anladığı: beyin",
    "anahtar": [
     "beyin",
     "beyn",
@@ -10892,7 +11071,7 @@
    "ad": "bıçak",
    "alt": "knife",
    "yol": "sozluk/temel/bicak.md",
-   "ozet": "Ortak dil: bıçak · Ana Türkçe tahmini: biçäk · En çok kişinin anladığı: bıçak",
+   "ozet": "En çok topluluğun kullandığı: bıçak · Ana Türkçe tahmini: biçäk · En çok kişinin anladığı: bıçak",
    "anahtar": [
     "bahak",
     "bijek",
@@ -10921,7 +11100,7 @@
    "ad": "bil-",
    "alt": "know",
    "yol": "sozluk/temel/bil.md",
-   "ozet": "Ortak dil: bil · Ana Türkçe tahmini: bil · En çok kişinin anladığı: bil",
+   "ozet": "En çok topluluğun kullandığı: bil · Ana Türkçe tahmini: bil · En çok kişinin anladığı: bil",
    "anahtar": [
     "bel",
     "bil",
@@ -10935,7 +11114,7 @@
    "ad": "bin",
    "alt": "thousand",
    "yol": "sozluk/temel/bin.md",
-   "ozet": "Ortak dil: miñ · Ana Türkçe tahmini: biñ · En çok kişinin anladığı: bin",
+   "ozet": "En çok topluluğun kullandığı: miñ · Ana Türkçe tahmini: biñ · En çok kişinin anladığı: bin",
    "anahtar": [
     "bin",
     "biñ",
@@ -10954,7 +11133,7 @@
    "ad": "bir",
    "alt": "one",
    "yol": "sozluk/temel/bir.md",
-   "ozet": "Ortak dil: bir · Ana Türkçe tahmini: bir · En çok kişinin anladığı: bir",
+   "ozet": "En çok topluluğun kullandığı: bir · Ana Türkçe tahmini: bir · En çok kişinin anladığı: bir",
    "anahtar": [
     "ber",
     "bii",
@@ -10970,7 +11149,7 @@
    "ad": "bit",
    "alt": "louse",
    "yol": "sozluk/temel/bit.md",
-   "ozet": "Ortak dil: bit · Ana Türkçe tahmini: bit · En çok kişinin anladığı: bit",
+   "ozet": "En çok topluluğun kullandığı: bit · Ana Türkçe tahmini: bit · En çok kişinin anladığı: bit",
    "anahtar": [
     "bet",
     "bit",
@@ -10988,7 +11167,7 @@
    "ad": "biz",
    "alt": "we",
    "yol": "sozluk/temel/biz.md",
-   "ozet": "Ortak dil: biz · Ana Türkçe tahmini: biz · En çok kişinin anladığı: biz",
+   "ozet": "En çok topluluğun kullandığı: biz · Ana Türkçe tahmini: biz · En çok kişinin anladığı: biz",
    "anahtar": [
     "bez",
     "bihigi",
@@ -11005,7 +11184,7 @@
    "ad": "böbrek",
    "alt": "kidney",
    "yol": "sozluk/temel/bobrek.md",
-   "ozet": "Ortak dil: böörek · Ana Türkçe tahmini: bögür · En çok kişinin anladığı: böbrek",
+   "ozet": "En çok topluluğun kullandığı: böörek · Ana Türkçe tahmini: bögür · En çok kişinin anladığı: böbrek",
    "anahtar": [
     "beyräg",
     "buvrek",
@@ -11046,7 +11225,7 @@
    "ad": "boğaz",
    "alt": "throat",
    "yol": "sozluk/temel/bogaz.md",
-   "ozet": "Ortak dil: tamak · Ana Türkçe tahmini: boğuz · En çok kişinin anladığı: boğaz",
+   "ozet": "En çok topluluğun kullandığı: tamak · Ana Türkçe tahmini: boğuz · En çok kişinin anladığı: boğaz",
    "anahtar": [
     "boos",
     "boostaa",
@@ -11069,7 +11248,7 @@
    "ad": "ol-",
    "alt": "be, become",
    "yol": "sozluk/temel/bol.md",
-   "ozet": "Ortak dil: bol · Ana Türkçe tahmini: bol · En çok kişinin anladığı: bol",
+   "ozet": "En çok topluluğun kullandığı: bol · Ana Türkçe tahmini: bol · En çok kişinin anladığı: bol",
    "anahtar": [
     "bal",
     "bol",
@@ -11086,7 +11265,7 @@
    "ad": "boş",
    "alt": "empty",
    "yol": "sozluk/temel/bos.md",
-   "ozet": "Ortak dil: boş · Ana Türkçe tahmini: boş · En çok kişinin anladığı: boş",
+   "ozet": "En çok topluluğun kullandığı: boş · Ana Türkçe tahmini: boş · En çok kişinin anladığı: boş",
    "anahtar": [
     "bos",
     "boş",
@@ -11117,7 +11296,7 @@
    "ad": "boynuz",
    "alt": "horn",
    "yol": "sozluk/temel/boynuz.md",
-   "ozet": "Ortak dil: müyüz · Ana Türkçe tahmini: müyüz · En çok kişinin anladığı: müyüz",
+   "ozet": "En çok topluluğun kullandığı: müyüz · Ana Türkçe tahmini: müyüz · En çok kişinin anladığı: müyüz",
    "anahtar": [
     "boynuz",
     "buynuz",
@@ -11140,7 +11319,7 @@
    "ad": "boyun",
    "alt": "neck",
    "yol": "sozluk/temel/boyun.md",
-   "ozet": "Ortak dil: boyun · Ana Türkçe tahmini: boyın · En çok kişinin anladığı: boyun",
+   "ozet": "En çok topluluğun kullandığı: boyun · Ana Türkçe tahmini: boyın · En çok kişinin anladığı: boyun",
    "anahtar": [
     "boyun",
     "boyın",
@@ -11163,7 +11342,7 @@
    "ad": "boz",
    "alt": "grey",
    "yol": "sozluk/temel/boz.md",
-   "ozet": "Ortak dil: boz · Ana Türkçe tahmini: sur · En çok kişinin anladığı: boz",
+   "ozet": "En çok topluluğun kullandığı: boz · Ana Türkçe tahmini: sur · En çok kişinin anladığı: boz",
    "anahtar": [
     "bora",
     "boro",
@@ -11194,7 +11373,7 @@
    "ad": "bu",
    "alt": "this",
    "yol": "sozluk/temel/bu.md",
-   "ozet": "Ortak dil: bu · Ana Türkçe tahmini: bu · En çok kişinin anladığı: bu",
+   "ozet": "En çok topluluğun kullandığı: bu · Ana Türkçe tahmini: bu · En çok kişinin anladığı: bu",
    "anahtar": [
     "bo",
     "bu",
@@ -11210,7 +11389,7 @@
    "ad": "buğday",
    "alt": "wheat",
    "yol": "sozluk/temel/bugday.md",
-   "ozet": "Ortak dil: buğday · Ana Türkçe tahmini: bugday · En çok kişinin anladığı: buğday",
+   "ozet": "En çok topluluğun kullandığı: buğday · Ana Türkçe tahmini: bugday · En çok kişinin anladığı: buğday",
    "anahtar": [
     "biday",
     "biyday",
@@ -11245,7 +11424,7 @@
    "ad": "bugün",
    "alt": "today",
    "yol": "sozluk/temel/bugun.md",
-   "ozet": "Ortak dil: bögün · Ana Türkçe tahmini: bökün · En çok kişinin anladığı: bugün",
+   "ozet": "En çok topluluğun kullandığı: bögün · Ana Türkçe tahmini: bökün · En çok kişinin anladığı: bugün",
    "anahtar": [
     "bugun",
     "bugün",
@@ -11264,7 +11443,7 @@
    "ad": "bul-",
    "alt": "find",
    "yol": "sozluk/temel/bul.md",
-   "ozet": "Ortak dil: tap · Ana Türkçe tahmini: tap · En çok kişinin anladığı: tap",
+   "ozet": "En çok topluluğun kullandığı: tap · Ana Türkçe tahmini: tap · En çok kişinin anladığı: tap",
    "anahtar": [
     "bul",
     "tap",
@@ -11278,7 +11457,7 @@
    "ad": "bulut",
    "alt": "cloud",
    "yol": "sozluk/temel/bulut.md",
-   "ozet": "Ortak dil: bulut · Ana Türkçe tahmini: bulıt · En çok kişinin anladığı: bulut",
+   "ozet": "En çok topluluğun kullandığı: bulut · Ana Türkçe tahmini: bulıt · En çok kişinin anladığı: bulut",
    "anahtar": [
     "bolot",
     "bolıt",
@@ -11296,7 +11475,7 @@
    "ad": "burada",
    "alt": "here",
    "yol": "sozluk/temel/burada.md",
-   "ozet": "Ortak dil: munda · Ana Türkçe tahmini: bunta · En çok kişinin anladığı: munda",
+   "ozet": "En çok topluluğun kullandığı: munda · Ana Türkçe tahmini: bunta · En çok kişinin anladığı: munda",
    "anahtar": [
     "bu yerda",
     "bu yerde",
@@ -11321,7 +11500,7 @@
    "ad": "burun",
    "alt": "nose",
    "yol": "sozluk/temel/burun.md",
-   "ozet": "Ortak dil: burun · Ana Türkçe tahmini: burun · En çok kişinin anladığı: burun",
+   "ozet": "En çok topluluğun kullandığı: burun · Ana Türkçe tahmini: burun · En çok kişinin anladığı: burun",
    "anahtar": [
     "borın",
     "burnu",
@@ -11346,7 +11525,7 @@
    "ad": "bütün, hep",
    "alt": "all, whole",
    "yol": "sozluk/temel/butun.md",
-   "ozet": "Ortak dil: bütün · Ana Türkçe tahmini: bütün · En çok kişinin anladığı: bütün",
+   "ozet": "En çok topluluğun kullandığı: bütün · Ana Türkçe tahmini: bütün · En çok kişinin anladığı: bütün",
    "anahtar": [
     "baarı",
     "bari",
@@ -11381,7 +11560,7 @@
    "ad": "büyü-",
    "alt": "grow",
    "yol": "sozluk/temel/buyu.md",
-   "ozet": "Ortak dil: ös · Ana Türkçe tahmini: ös · En çok kişinin anladığı: ös",
+   "ozet": "En çok topluluğun kullandığı: ös · Ana Türkçe tahmini: ös · En çok kişinin anladığı: ös",
    "anahtar": [
     "bidi",
     "böyü",
@@ -11399,7 +11578,7 @@
    "ad": "büyük",
    "alt": "big",
    "yol": "sozluk/temel/buyuk.md",
-   "ozet": "Ortak dil: uluğ · Ana Türkçe tahmini: büyük · En çok kişinin anladığı: büyük",
+   "ozet": "En çok topluluğun kullandığı: uluğ · Ana Türkçe tahmini: büyük · En çok kişinin anladığı: büyük",
    "anahtar": [
     "böyük",
     "büdük",
@@ -11429,7 +11608,7 @@
    "ad": "buz",
    "alt": "ice",
    "yol": "sozluk/temel/buz.md",
-   "ozet": "Ortak dil: buz · Ana Türkçe tahmini: buz · En çok kişinin anladığı: buz",
+   "ozet": "En çok topluluğun kullandığı: buz · Ana Türkçe tahmini: buz · En çok kişinin anladığı: buz",
    "anahtar": [
     "boz",
     "bus",
@@ -11453,7 +11632,7 @@
    "ad": "buzağı",
    "alt": "calf",
    "yol": "sozluk/temel/buzagi.md",
-   "ozet": "Ortak dil: buzau · Ana Türkçe tahmini: buzağu · En çok kişinin anladığı: buzağı",
+   "ozet": "En çok topluluğun kullandığı: buzau · Ana Türkçe tahmini: buzağu · En çok kişinin anladığı: buzağı",
    "anahtar": [
     "baspak",
     "bozau",
@@ -11496,7 +11675,7 @@
    "ad": "çek-",
    "alt": "pull",
    "yol": "sozluk/temel/cek.md",
-   "ozet": "Ortak dil: tart · Ana Türkçe tahmini: tart · En çok kişinin anladığı: tart",
+   "ozet": "En çok topluluğun kullandığı: tart · Ana Türkçe tahmini: tart · En çok kişinin anladığı: tart",
    "anahtar": [
     "dart",
     "taat",
@@ -11513,7 +11692,7 @@
    "ad": "çekiç",
    "alt": "hammer",
    "yol": "sozluk/temel/cekic.md",
-   "ozet": "Ortak dil: balka · Ana Türkçe tahmini: balğa · En çok kişinin anladığı: bolka",
+   "ozet": "En çok topluluğun kullandığı: balka · Ana Türkçe tahmini: balğa · En çok kişinin anladığı: bolka",
    "anahtar": [
     "alaga",
     "alaha",
@@ -11555,7 +11734,7 @@
    "ad": "çene",
    "alt": "chin",
    "yol": "sozluk/temel/cene.md",
-   "ozet": "Ortak dil: eñek · Ana Türkçe tahmini: eñek · En çok kişinin anladığı: eñek",
+   "ozet": "En çok topluluğun kullandığı: eñek · Ana Türkçe tahmini: eñek · En çok kişinin anladığı: eñek",
    "anahtar": [
     "eeg",
     "eek",
@@ -11582,7 +11761,7 @@
    "ad": "çiçek",
    "alt": "flower",
    "yol": "sozluk/temel/cicek.md",
-   "ozet": "Ortak dil: çeçek · Ana Türkçe tahmini: çeçek · En çok kişinin anladığı: çeçek",
+   "ozet": "En çok topluluğun kullandığı: çeçek · Ana Türkçe tahmini: çeçek · En çok kişinin anladığı: çeçek",
    "anahtar": [
     "akkaş",
     "säskä",
@@ -11605,7 +11784,7 @@
    "ad": "çiğ",
    "alt": "raw",
    "yol": "sozluk/temel/cig.md",
-   "ozet": "Ortak dil: çiy · Ana Türkçe tahmini: çiyg · En çok kişinin anladığı: çiğ",
+   "ozet": "En çok topluluğun kullandığı: çiy · Ana Türkçe tahmini: çiyg · En çok kişinin anladığı: çiğ",
    "anahtar": [
     "hiikey",
     "sey",
@@ -11632,7 +11811,7 @@
    "ad": "ciğer (karaciğer)",
    "alt": "liver",
    "yol": "sozluk/temel/ciger.md",
-   "ozet": "Ortak dil: bağır · Ana Türkçe tahmini: bağır · En çok kişinin anladığı: bağır",
+   "ozet": "En çok topluluğun kullandığı: bağır · Ana Türkçe tahmini: bağır · En çok kişinin anladığı: bağır",
    "anahtar": [
     "baar",
     "bavur",
@@ -11655,7 +11834,7 @@
    "ad": "çiğne-",
    "alt": "chew",
    "yol": "sozluk/temel/cigne.md",
-   "ozet": "Ortak dil: çayna · Ana Türkçe tahmini: çayna · En çok kişinin anladığı: çiyne",
+   "ozet": "En çok topluluğun kullandığı: çayna · Ana Türkçe tahmini: çayna · En çok kişinin anladığı: çiyne",
    "anahtar": [
     "dayna",
     "säynä",
@@ -11677,7 +11856,7 @@
    "ad": "çık-",
    "alt": "go out, exit",
    "yol": "sozluk/temel/cik.md",
-   "ozet": "Ortak dil: çık · Ana Türkçe tahmini: taşık · En çok kişinin anladığı: çık",
+   "ozet": "En çok topluluğun kullandığı: çık · Ana Türkçe tahmini: taşık · En çok kişinin anladığı: çık",
    "anahtar": [
     "sık",
     "sıx",
@@ -11696,7 +11875,7 @@
    "ad": "çocuk",
    "alt": "child",
    "yol": "sozluk/temel/cocuk.md",
-   "ozet": "Ortak dil: bala · Ana Türkçe tahmini: bala · En çok kişinin anladığı: çocuk",
+   "ozet": "En çok topluluğun kullandığı: bala · Ana Türkçe tahmini: bala · En çok kişinin anladığı: çocuk",
    "anahtar": [
     "aça",
     "bala",
@@ -11718,7 +11897,7 @@
    "ad": "çok",
    "alt": "many, much",
    "yol": "sozluk/temel/cok.md",
-   "ozet": "Ortak dil: köp · Ana Türkçe tahmini: köp · En çok kişinin anladığı: çok",
+   "ozet": "En çok topluluğun kullandığı: köp · Ana Türkçe tahmini: köp · En çok kişinin anladığı: çok",
    "anahtar": [
     "elbex",
     "kep",
@@ -11738,7 +11917,7 @@
    "ad": "çürü-",
    "alt": "rot",
    "yol": "sozluk/temel/curu.md",
-   "ozet": "Ortak dil: çiri · Ana Türkçe tahmini: çürü · En çok kişinin anladığı: çürü",
+   "ozet": "En çok topluluğun kullandığı: çiri · Ana Türkçe tahmini: çürü · En çok kişinin anladığı: çürü",
    "anahtar": [
     "hıtıy",
     "iri",
@@ -11767,7 +11946,7 @@
    "ad": "dağ",
    "alt": "mountain",
    "yol": "sozluk/temel/dag.md",
-   "ozet": "Ortak dil: tağ · Ana Türkçe tahmini: tağ · En çok kişinin anladığı: tağ",
+   "ozet": "En çok topluluğun kullandığı: tağ · Ana Türkçe tahmini: tağ · En çok kişinin anladığı: tağ",
    "anahtar": [
     "bayır",
     "dağ",
@@ -11788,7 +11967,7 @@
    "ad": "da / de (dahi)",
    "alt": "also, too",
    "yol": "sozluk/temel/dahi.md",
-   "ozet": "Ortak dil: da · Ana Türkçe tahmini: takı · En çok kişinin anladığı: da",
+   "ozet": "En çok topluluğun kullandığı: da · Ana Türkçe tahmini: takı · En çok kişinin anladığı: da",
    "anahtar": [
     "da",
     "daa",
@@ -11807,7 +11986,7 @@
    "ad": "dal",
    "alt": "branch",
    "yol": "sozluk/temel/dal.md",
-   "ozet": "Ortak dil: butak · Ana Türkçe tahmini: butık · En çok kişinin anladığı: butak",
+   "ozet": "En çok topluluğun kullandığı: butak · Ana Türkçe tahmini: butık · En çok kişinin anladığı: butak",
    "anahtar": [
     "botak",
     "budak",
@@ -11830,7 +12009,7 @@
    "ad": "dalak",
    "alt": "spleen",
    "yol": "sozluk/temel/dalak.md",
-   "ozet": "Ortak dil: talak · Ana Türkçe tahmini: solak · En çok kişinin anladığı: talak",
+   "ozet": "En çok topluluğun kullandığı: talak · Ana Türkçe tahmini: solak · En çok kişinin anladığı: talak",
    "anahtar": [
     "dalak",
     "dolağ",
@@ -11863,7 +12042,7 @@
    "ad": "dar",
    "alt": "narrow",
    "yol": "sozluk/temel/dar.md",
-   "ozet": "Ortak dil: tar · Ana Türkçe tahmini: tar · En çok kişinin anladığı: tar",
+   "ozet": "En çok topluluğun kullandığı: tar · Ana Türkçe tahmini: tar · En çok kişinin anladığı: tar",
    "anahtar": [
     "anzĕr",
     "dar",
@@ -11880,7 +12059,7 @@
    "ad": "darı",
    "alt": "millet",
    "yol": "sozluk/temel/dari.md",
-   "ozet": "Ortak dil: tarı · Ana Türkçe tahmini: üyür · En çok kişinin anladığı: tarı",
+   "ozet": "En çok topluluğun kullandığı: tarı · Ana Türkçe tahmini: üyür · En çok kişinin anladığı: tarı",
    "anahtar": [
     "darı",
     "konak",
@@ -11906,7 +12085,7 @@
    "ad": "de-/ayt-",
    "alt": "say",
    "yol": "sozluk/temel/de.md",
-   "ozet": "Ortak dil: ayt · Ana Türkçe tahmini: te · En çok kişinin anladığı: de",
+   "ozet": "En çok topluluğun kullandığı: ayt · Ana Türkçe tahmini: te · En çok kişinin anladığı: de",
    "anahtar": [
     "ayt",
     "de",
@@ -11924,7 +12103,7 @@
    "ad": "değil",
    "alt": "not (copular negation)",
    "yol": "sozluk/temel/degil.md",
-   "ozet": "Ortak dil: emes · Ana Türkçe tahmini: ermez · En çok kişinin anladığı: degil",
+   "ozet": "En çok topluluğun kullandığı: emes · Ana Türkçe tahmini: ermez · En çok kişinin anladığı: degil",
    "anahtar": [
     "buolbatax",
     "degil",
@@ -11958,7 +12137,7 @@
    "ad": "değnek",
    "alt": "stick",
    "yol": "sozluk/temel/degnek.md",
-   "ozet": "Ortak dil: tayak · Ana Türkçe tahmini: tayak · En çok kişinin anladığı: sopa",
+   "ozet": "En çok topluluğun kullandığı: tayak · Ana Türkçe tahmini: tayak · En çok kişinin anladığı: sopa",
    "anahtar": [
     "dayañgıış",
     "mas",
@@ -11976,7 +12155,7 @@
    "ad": "delik",
    "alt": "hole",
    "yol": "sozluk/temel/delik.md",
-   "ozet": "Ortak dil: teşik · Ana Türkçe tahmini: teşik · En çok kişinin anladığı: deşik",
+   "ozet": "En çok topluluğun kullandığı: teşik · Ana Türkçe tahmini: teşik · En çok kişinin anladığı: deşik",
    "anahtar": [
     "dejik",
     "delik",
@@ -12002,7 +12181,7 @@
    "ad": "demir",
    "alt": "iron",
    "yol": "sozluk/temel/demir.md",
-   "ozet": "Ortak dil: temir · Ana Türkçe tahmini: tämir · En çok kişinin anladığı: temir",
+   "ozet": "En çok topluluğun kullandığı: temir · Ana Türkçe tahmini: tämir · En çok kişinin anladığı: temir",
    "anahtar": [
     "ahän",
     "demir",
@@ -12027,7 +12206,7 @@
    "ad": "deniz",
    "alt": "sea",
    "yol": "sozluk/temel/deniz.md",
-   "ozet": "Ortak dil: teñiz · Ana Türkçe tahmini: teñiz · En çok kişinin anladığı: deñiz",
+   "ozet": "En çok topluluğun kullandığı: teñiz · Ana Türkçe tahmini: teñiz · En çok kişinin anladığı: deñiz",
    "anahtar": [
     "deniz",
     "deñiz",
@@ -12044,7 +12223,7 @@
    "ad": "deri",
    "alt": "skin, hide",
    "yol": "sozluk/temel/deri.md",
-   "ozet": "Ortak dil: teri · Ana Türkçe tahmini: teri · En çok kişinin anladığı: teri",
+   "ozet": "En çok topluluğun kullandığı: teri · Ana Türkçe tahmini: teri · En çok kişinin anladığı: teri",
    "anahtar": [
     "deri",
     "däri",
@@ -12064,7 +12243,7 @@
    "ad": "derin",
    "alt": "deep",
    "yol": "sozluk/temel/derin.md",
-   "ozet": "Ortak dil: tereñ · Ana Türkçe tahmini: teriñ · En çok kişinin anladığı: derin",
+   "ozet": "En çok topluluğun kullandığı: tereñ · Ana Türkçe tahmini: teriñ · En çok kişinin anladığı: derin",
    "anahtar": [
     "deren",
     "dereñ",
@@ -12090,7 +12269,7 @@
    "ad": "deve",
    "alt": "camel",
    "yol": "sozluk/temel/deve.md",
-   "ozet": "Ortak dil: tävä · Ana Türkçe tahmini: tävä · En çok kişinin anladığı: tävä",
+   "ozet": "En çok topluluğun kullandığı: tävä · Ana Türkçe tahmini: tävä · En çok kişinin anladığı: tävä",
    "anahtar": [
     "deve",
     "devä",
@@ -12130,7 +12309,7 @@
    "ad": "dik- (dikiş)",
    "alt": "sew",
    "yol": "sozluk/temel/dik.md",
-   "ozet": "Ortak dil: tik · Ana Türkçe tahmini: tik · En çok kişinin anladığı: tik",
+   "ozet": "En çok topluluğun kullandığı: tik · Ana Türkçe tahmini: tik · En çok kişinin anladığı: tik",
    "anahtar": [
     "daara",
     "dik",
@@ -12147,7 +12326,7 @@
    "ad": "dil",
    "alt": "tongue",
    "yol": "sozluk/temel/dil.md",
-   "ozet": "Ortak dil: til · Ana Türkçe tahmini: tıl · En çok kişinin anladığı: til",
+   "ozet": "En çok topluluğun kullandığı: til · Ana Türkçe tahmini: tıl · En çok kişinin anladığı: til",
    "anahtar": [
     "cil",
     "dil",
@@ -12163,7 +12342,7 @@
    "ad": "dirsek",
    "alt": "elbow",
    "yol": "sozluk/temel/dirsek.md",
-   "ozet": "Ortak dil: tirsek · Ana Türkçe tahmini: tirsgek · En çok kişinin anladığı: tirsek",
+   "ozet": "En çok topluluğun kullandığı: tirsek · Ana Türkçe tahmini: tirsgek · En çok kişinin anladığı: tirsek",
    "anahtar": [
     "aränc",
     "bilek",
@@ -12201,7 +12380,7 @@
    "ad": "diş",
    "alt": "tooth",
    "yol": "sozluk/temel/dis.md",
-   "ozet": "Ortak dil: tiş · Ana Türkçe tahmini: tiş · En çok kişinin anladığı: tiş",
+   "ozet": "En çok topluluğun kullandığı: tiş · Ana Türkçe tahmini: tiş · En çok kişinin anladığı: tiş",
    "anahtar": [
     "diş",
     "teş",
@@ -12220,7 +12399,7 @@
    "ad": "diz",
    "alt": "knee",
    "yol": "sozluk/temel/diz.md",
-   "ozet": "Ortak dil: tiz · Ana Türkçe tahmini: tiz · En çok kişinin anladığı: tiz",
+   "ozet": "En çok topluluğun kullandığı: tiz · Ana Türkçe tahmini: tiz · En çok kişinin anladığı: tiz",
    "anahtar": [
     "diskek",
     "diz",
@@ -12246,7 +12425,7 @@
    "ad": "doğ-",
    "alt": "be born",
    "yol": "sozluk/temel/dog.md",
-   "ozet": "Ortak dil: tug · Ana Türkçe tahmini: tug · En çok kişinin anladığı: tuğ",
+   "ozet": "En çok topluluğun kullandığı: tug · Ana Türkçe tahmini: tug · En çok kişinin anladığı: tuğ",
    "anahtar": [
     "cık",
     "dog",
@@ -12280,7 +12459,7 @@
    "ad": "doku-",
    "alt": "weave",
    "yol": "sozluk/temel/doku.md",
-   "ozet": "Ortak dil: tokı · Ana Türkçe tahmini: tokı · En çok kişinin anladığı: toku",
+   "ozet": "En çok topluluğun kullandığı: tokı · Ana Türkçe tahmini: tokı · En çok kişinin anladığı: toku",
    "anahtar": [
     "arğı",
     "doka",
@@ -12303,7 +12482,7 @@
    "ad": "dokuz",
    "alt": "nine",
    "yol": "sozluk/temel/dokuz.md",
-   "ozet": "Ortak dil: toğuz · Ana Türkçe tahmini: tokuz · En çok kişinin anladığı: dokuz",
+   "ozet": "En çok topluluğun kullandığı: toğuz · Ana Türkçe tahmini: tokuz · En çok kişinin anladığı: dokuz",
    "anahtar": [
     "dokkuz",
     "dokos",
@@ -12333,7 +12512,7 @@
    "ad": "dolu",
    "alt": "full",
    "yol": "sozluk/temel/dolu.md",
-   "ozet": "Ortak dil: tolu · Ana Türkçe tahmini: tolu · En çok kişinin anladığı: tolu",
+   "ozet": "En çok topluluğun kullandığı: tolu · Ana Türkçe tahmini: tolu · En çok kişinin anladığı: tolu",
    "anahtar": [
     "dolu",
     "dolı",
@@ -12358,7 +12537,7 @@
    "ad": "domuz",
    "alt": "pig",
    "yol": "sozluk/temel/domuz.md",
-   "ozet": "Ortak dil: doñuz · Ana Türkçe tahmini: toñuz · En çok kişinin anladığı: doñuz",
+   "ozet": "En çok topluluğun kullandığı: doñuz · Ana Türkçe tahmini: toñuz · En çok kişinin anladığı: doñuz",
    "anahtar": [
     "cocko",
     "dombuz",
@@ -12400,7 +12579,7 @@
    "ad": "don-",
    "alt": "freeze",
    "yol": "sozluk/temel/don.md",
-   "ozet": "Ortak dil: toñ · Ana Türkçe tahmini: toñ · En çok kişinin anladığı: toñ",
+   "ozet": "En çok topluluğun kullandığı: toñ · Ana Türkçe tahmini: toñ · En çok kişinin anladığı: toñ",
    "anahtar": [
     "buzla",
     "don",
@@ -12418,7 +12597,7 @@
    "ad": "dört",
    "alt": "four",
    "yol": "sozluk/temel/dort.md",
-   "ozet": "Ortak dil: dört · Ana Türkçe tahmini: dört · En çok kişinin anladığı: dört",
+   "ozet": "En çok topluluğun kullandığı: dört · Ana Türkçe tahmini: dört · En çok kişinin anladığı: dört",
    "anahtar": [
     "dörd",
     "dört",
@@ -12434,7 +12613,7 @@
    "ad": "dudak",
    "alt": "lip",
    "yol": "sozluk/temel/dudak.md",
-   "ozet": "Ortak dil: erin · Ana Türkçe tahmini: erin · En çok kişinin anladığı: dudak",
+   "ozet": "En çok topluluğun kullandığı: erin · Ana Türkçe tahmini: erin · En çok kişinin anladığı: dudak",
    "anahtar": [
     "dodak",
     "dodax",
@@ -12463,7 +12642,7 @@
    "ad": "düğüm",
    "alt": "knot",
    "yol": "sozluk/temel/dugum.md",
-   "ozet": "Ortak dil: tüyün · Ana Türkçe tahmini: tügün · En çok kişinin anladığı: tügüm",
+   "ozet": "En çok topluluğun kullandığı: tüyün · Ana Türkçe tahmini: tügün · En çok kişinin anladığı: tügüm",
    "anahtar": [
     "doñ",
     "dügüm",
@@ -12501,7 +12680,7 @@
    "ad": "duman",
    "alt": "smoke",
    "yol": "sozluk/temel/duman.md",
-   "ozet": "Ortak dil: tütün · Ana Türkçe tahmini: tütün · En çok kişinin anladığı: tütün",
+   "ozet": "En çok topluluğun kullandığı: tütün · Ana Türkçe tahmini: tütün · En çok kişinin anladığı: tütün",
    "anahtar": [
     "buruo",
     "cücün",
@@ -12528,7 +12707,7 @@
    "ad": "dün",
    "alt": "yesterday",
    "yol": "sozluk/temel/dun.md",
-   "ozet": "Ortak dil: tünegün · Ana Türkçe tahmini: tünekün · En çok kişinin anladığı: tünegün",
+   "ozet": "En çok topluluğun kullandığı: tünegün · Ana Türkçe tahmini: tünekün · En çok kişinin anladığı: tünegün",
    "anahtar": [
     "begehee",
     "dün",
@@ -12560,7 +12739,7 @@
    "ad": "düş (rüya)",
    "alt": "dream",
    "yol": "sozluk/temel/dus-ruya.md",
-   "ozet": "Ortak dil: tüş · Ana Türkçe tahmini: tül · En çok kişinin anladığı: tüş",
+   "ozet": "En çok topluluğun kullandığı: tüş · Ana Türkçe tahmini: tül · En çok kişinin anladığı: tüş",
    "anahtar": [
     "diş",
     "düyş",
@@ -12590,7 +12769,7 @@
    "ad": "düş-",
    "alt": "fall",
    "yol": "sozluk/temel/dus.md",
-   "ozet": "Ortak dil: yığıl · Ana Türkçe tahmini: tüş · En çok kişinin anladığı: düş",
+   "ozet": "En çok topluluğun kullandığı: yığıl · Ana Türkçe tahmini: tüş · En çok kişinin anladığı: düş",
    "anahtar": [
     "añnal",
     "cığıl",
@@ -12614,7 +12793,7 @@
    "ad": "düşman",
    "alt": "enemy",
    "yol": "sozluk/temel/dusman.md",
-   "ozet": "Ortak dil: yağı · Ana Türkçe tahmini: yağı · En çok kişinin anladığı: yağı",
+   "ozet": "En çok topluluğun kullandığı: yağı · Ana Türkçe tahmini: yağı · En çok kişinin anladığı: yağı",
    "anahtar": [
     "cau",
     "dayzın",
@@ -12651,7 +12830,7 @@
    "ad": "düşün-",
    "alt": "think",
    "yol": "sozluk/temel/dusun.md",
-   "ozet": "Ortak dil: oyla · Ana Türkçe tahmini: sakın · En çok kişinin anladığı: düşün",
+   "ozet": "En çok topluluğun kullandığı: oyla · Ana Türkçe tahmini: sakın · En çok kişinin anladığı: düşün",
    "anahtar": [
     "boda",
     "düşün",
@@ -12673,7 +12852,7 @@
    "ad": "duy- (hisset-)",
    "alt": "feel, sense",
    "yol": "sozluk/temel/duy.md",
-   "ozet": "Ortak dil: tuy · Ana Türkçe tahmini: tuy · En çok kişinin anladığı: tuy",
+   "ozet": "En çok topluluğun kullandığı: tuy · Ana Türkçe tahmini: tuy · En çok kişinin anladığı: tuy",
    "anahtar": [
     "bil",
     "bilin",
@@ -12693,7 +12872,7 @@
    "ad": "ekmek",
    "alt": "bread",
    "yol": "sozluk/temel/ekmek.md",
-   "ozet": "Ortak dil: ötmek · Ana Türkçe tahmini: ötmäk · En çok kişinin anladığı: ekmek",
+   "ozet": "En çok topluluğun kullandığı: ötmek · Ana Türkçe tahmini: ötmäk · En çok kişinin anladığı: ekmek",
    "anahtar": [
     "ekmeg",
     "ekmek",
@@ -12728,7 +12907,7 @@
    "ad": "ekşi",
    "alt": "sour",
    "yol": "sozluk/temel/eksi.md",
-   "ozet": "Ortak dil: açığ · Ana Türkçe tahmini: ekşig · En çok kişinin anladığı: ekşi",
+   "ozet": "En çok topluluğun kullandığı: açığ · Ana Türkçe tahmini: ekşig · En çok kişinin anladığı: ekşi",
    "anahtar": [
     "acığ",
     "ahıı",
@@ -12756,7 +12935,7 @@
    "ad": "el",
    "alt": "hand, arm",
    "yol": "sozluk/temel/el.md",
-   "ozet": "Ortak dil: kol · Ana Türkçe tahmini: el · En çok kişinin anladığı: kol",
+   "ozet": "En çok topluluğun kullandığı: kol · Ana Türkçe tahmini: el · En çok kişinin anladığı: kol",
    "anahtar": [
     "ală",
     "el",
@@ -12774,7 +12953,7 @@
    "ad": "elli",
    "alt": "fifty",
    "yol": "sozluk/temel/elli.md",
-   "ozet": "Ortak dil: elli · Ana Türkçe tahmini: ellig · En çok kişinin anladığı: elli",
+   "ozet": "En çok topluluğun kullandığı: elli · Ana Türkçe tahmini: ellig · En çok kişinin anladığı: elli",
    "anahtar": [
     "allă",
     "elig",
@@ -12796,7 +12975,7 @@
    "ad": "elma",
    "alt": "apple",
    "yol": "sozluk/temel/elma.md",
-   "ozet": "Ortak dil: alma · Ana Türkçe tahmini: alımla · En çok kişinin anladığı: alma",
+   "ozet": "En çok topluluğun kullandığı: alma · Ana Türkçe tahmini: alımla · En çok kişinin anladığı: alma",
    "anahtar": [
     "alama",
     "alma",
@@ -12819,7 +12998,7 @@
    "ad": "em-",
    "alt": "suck",
    "yol": "sozluk/temel/em.md",
-   "ozet": "Ortak dil: sor · Ana Türkçe tahmini: em · En çok kişinin anladığı: em",
+   "ozet": "En çok topluluğun kullandığı: sor · Ana Türkçe tahmini: em · En çok kişinin anladığı: em",
    "anahtar": [
     "em",
     "hur",
@@ -12835,10 +13014,28 @@
   },
   {
    "t": "kavram",
+   "ad": "en (üstünlük)",
+   "alt": "most (superlative)",
+   "yol": "sozluk/temel/en.md",
+   "ozet": "En çok topluluğun kullandığı: eñ · Ana Türkçe tahmini: eñ · En çok kişinin anladığı: eñ",
+   "anahtar": [
+    "em",
+    "en",
+    "enk",
+    "eñ",
+    "iñ",
+    "orduk",
+    "saamay",
+    "än",
+    "çi"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "er (erkek)",
    "alt": "man (male)",
    "yol": "sozluk/temel/er.md",
-   "ozet": "Ortak dil: er · Ana Türkçe tahmini: er · En çok kişinin anladığı: erkek",
+   "ozet": "En çok topluluğun kullandığı: er · Ana Türkçe tahmini: er · En çok kişinin anladığı: erkek",
    "anahtar": [
     "arşın",
     "er",
@@ -12862,7 +13059,7 @@
    "ad": "eşek",
    "alt": "donkey",
    "yol": "sozluk/temel/esek.md",
-   "ozet": "Ortak dil: eşek · Ana Türkçe tahmini: eşgek · En çok kişinin anladığı: eşek",
+   "ozet": "En çok topluluğun kullandığı: eşek · Ana Türkçe tahmini: eşgek · En çok kişinin anladığı: eşek",
    "anahtar": [
     "aşak",
     "elcigän",
@@ -12890,7 +13087,7 @@
    "ad": "eski",
    "alt": "old (thing)",
    "yol": "sozluk/temel/eski.md",
-   "ozet": "Ortak dil: eski · Ana Türkçe tahmini: eski · En çok kişinin anladığı: eski",
+   "ozet": "En çok topluluğun kullandığı: eski · Ana Türkçe tahmini: eski · En çok kişinin anladığı: eski",
    "anahtar": [
     "erge",
     "ergi",
@@ -12910,7 +13107,7 @@
    "ad": "et",
    "alt": "meat, flesh",
    "yol": "sozluk/temel/et-ad.md",
-   "ozet": "Ortak dil: et · Ana Türkçe tahmini: et · En çok kişinin anladığı: et",
+   "ozet": "En çok topluluğun kullandığı: et · Ana Türkçe tahmini: et · En çok kişinin anladığı: et",
    "anahtar": [
     "et",
     "göş",
@@ -12924,7 +13121,7 @@
    "ad": "et-/kıl-",
    "alt": "do, make",
    "yol": "sozluk/temel/et.md",
-   "ozet": "Ortak dil: et · Ana Türkçe tahmini: et · En çok kişinin anladığı: et",
+   "ozet": "En çok topluluğun kullandığı: et · Ana Türkçe tahmini: et · En çok kişinin anladığı: et",
    "anahtar": [
     "et",
     "eşlä",
@@ -12947,7 +13144,7 @@
    "ad": "ev",
    "alt": "house",
    "yol": "sozluk/temel/ev.md",
-   "ozet": "Ortak dil: ev · Ana Türkçe tahmini: ev · En çok kişinin anladığı: ev",
+   "ozet": "En çok topluluğun kullandığı: ev · Ana Türkçe tahmini: ev · En çok kişinin anladığı: ev",
    "anahtar": [
     "em",
     "ev",
@@ -12970,7 +13167,7 @@
    "ad": "evet",
    "alt": "yes",
    "yol": "sozluk/temel/evet.md",
-   "ozet": "Ortak dil: äye · Ana Türkçe tahmini: evet · En çok kişinin anladığı: evet",
+   "ozet": "En çok topluluğun kullandığı: äye · Ana Türkçe tahmini: evet · En çok kişinin anladığı: evet",
    "anahtar": [
     "awa",
     "aşe",
@@ -12995,7 +13192,7 @@
    "ad": "eyer",
    "alt": "saddle",
    "yol": "sozluk/temel/eyer.md",
-   "ozet": "Ortak dil: eyer · Ana Türkçe tahmini: yĕner · En çok kişinin anladığı: eyer",
+   "ozet": "En çok topluluğun kullandığı: eyer · Ana Türkçe tahmini: yĕner · En çok kişinin anladığı: eyer",
    "anahtar": [
     "at cer",
     "eder",
@@ -13031,7 +13228,7 @@
    "ad": "fare",
    "alt": "mouse",
    "yol": "sozluk/temel/fare.md",
-   "ozet": "Ortak dil: sıçan · Ana Türkçe tahmini: sıçgan · En çok kişinin anladığı: sıçan",
+   "ozet": "En çok topluluğun kullandığı: sıçan · Ana Türkçe tahmini: sıçgan · En çok kişinin anladığı: sıçan",
    "anahtar": [
     "fare",
     "geme",
@@ -13070,7 +13267,7 @@
    "ad": "gaga",
    "alt": "beak",
    "yol": "sozluk/temel/gaga.md",
-   "ozet": "Ortak dil: tumşuk · Ana Türkçe tahmini: tumşuk · En çok kişinin anladığı: tumşuk",
+   "ozet": "En çok topluluğun kullandığı: tumşuk · Ana Türkçe tahmini: tumşuk · En çok kişinin anladığı: tumşuk",
    "anahtar": [
     "burun",
     "dimdig",
@@ -13109,7 +13306,7 @@
    "ad": "geç-",
    "alt": "pass, cross",
    "yol": "sozluk/temel/gec.md",
-   "ozet": "Ortak dil: keç · Ana Türkçe tahmini: käç · En çok kişinin anladığı: käç",
+   "ozet": "En çok topluluğun kullandığı: keç · Ana Türkçe tahmini: käç · En çok kişinin anladığı: käç",
    "anahtar": [
     "aas",
     "aş",
@@ -13137,7 +13334,7 @@
    "ad": "gece",
    "alt": "night",
    "yol": "sozluk/temel/gece.md",
-   "ozet": "Ortak dil: tün · Ana Türkçe tahmini: gece · En çok kişinin anladığı: gece",
+   "ozet": "En çok topluluğun kullandığı: tün · Ana Türkçe tahmini: gece · En çok kişinin anladığı: gece",
    "anahtar": [
     "dün",
     "dünne",
@@ -13160,7 +13357,7 @@
    "ad": "gel-",
    "alt": "come",
    "yol": "sozluk/temel/gel.md",
-   "ozet": "Ortak dil: kel · Ana Türkçe tahmini: kel · En çok kişinin anladığı: kel",
+   "ozet": "En çok topluluğun kullandığı: kel · Ana Türkçe tahmini: kel · En çok kişinin anladığı: kel",
    "anahtar": [
     "gel",
     "gäl",
@@ -13175,7 +13372,7 @@
    "ad": "genç",
    "alt": "young",
    "yol": "sozluk/temel/genc.md",
-   "ozet": "Ortak dil: yaş · Ana Türkçe tahmini: yaş · En çok kişinin anladığı: yaş",
+   "ozet": "En çok topluluğun kullandığı: yaş · Ana Türkçe tahmini: yaş · En çok kişinin anladığı: yaş",
    "anahtar": [
     "anhäyak",
     "anıyak",
@@ -13212,7 +13409,7 @@
    "ad": "geniş",
    "alt": "wide",
    "yol": "sozluk/temel/genis.md",
-   "ozet": "Ortak dil: keñ · Ana Türkçe tahmini: keñ · En çok kişinin anladığı: keñ",
+   "ozet": "En çok topluluğun kullandığı: keñ · Ana Türkçe tahmini: keñ · En çok kişinin anladığı: keñ",
    "anahtar": [
     "aalhığ",
     "geniş",
@@ -13232,7 +13429,7 @@
    "ad": "gibi",
    "alt": "like, as",
    "yol": "sozluk/temel/gibi.md",
-   "ozet": "Ortak dil: kibi · Ana Türkçe tahmini: teg · En çok kişinin anladığı: kibi",
+   "ozet": "En çok topluluğun kullandığı: kibi · Ana Türkçe tahmini: teg · En çok kişinin anladığı: kibi",
    "anahtar": [
     "deg",
     "dek",
@@ -13266,7 +13463,7 @@
    "ad": "gir-",
    "alt": "enter",
    "yol": "sozluk/temel/gir.md",
-   "ozet": "Ortak dil: kir · Ana Türkçe tahmini: kir · En çok kişinin anladığı: kir",
+   "ozet": "En çok topluluğun kullandığı: kir · Ana Türkçe tahmini: kir · En çok kişinin anladığı: kir",
    "anahtar": [
     "dir",
     "en",
@@ -13283,7 +13480,7 @@
    "ad": "git-/bar-",
    "alt": "go",
    "yol": "sozluk/temel/git.md",
-   "ozet": "Ortak dil: bar · Ana Türkçe tahmini: bar · En çok kişinin anladığı: bar",
+   "ozet": "En çok topluluğun kullandığı: bar · Ana Türkçe tahmini: bar · En çok kişinin anladığı: bar",
    "anahtar": [
     "bar",
     "bor",
@@ -13300,7 +13497,7 @@
    "ad": "göbek",
    "alt": "navel",
    "yol": "sozluk/temel/gobek.md",
-   "ozet": "Ortak dil: kindik · Ana Türkçe tahmini: kindik · En çok kişinin anladığı: kindik",
+   "ozet": "En çok topluluğun kullandığı: kindik · Ana Türkçe tahmini: kindik · En çok kişinin anladığı: kindik",
    "anahtar": [
     "gindik",
     "göbek",
@@ -13326,7 +13523,7 @@
    "ad": "göğüs",
    "alt": "breast, chest",
    "yol": "sozluk/temel/gogus.md",
-   "ozet": "Ortak dil: kökräk · Ana Türkçe tahmini: kökräk · En çok kişinin anladığı: kögüs",
+   "ozet": "En çok topluluğun kullandığı: kökräk · Ana Türkçe tahmini: kökräk · En çok kişinin anladığı: kögüs",
    "anahtar": [
     "gös",
     "göğüs",
@@ -13357,7 +13554,7 @@
    "ad": "mavi (gök)",
    "alt": "blue",
    "yol": "sozluk/temel/gok-mavi.md",
-   "ozet": "Ortak dil: kök · Ana Türkçe tahmini: kök · En çok kişinin anladığı: kök",
+   "ozet": "En çok topluluğun kullandığı: kök · Ana Türkçe tahmini: kök · En çok kişinin anladığı: kök",
    "anahtar": [
     "gök",
     "göy",
@@ -13376,7 +13573,7 @@
    "ad": "gök",
    "alt": "sky",
    "yol": "sozluk/temel/gok.md",
-   "ozet": "Ortak dil: kök · Ana Türkçe tahmini: kök · En çok kişinin anladığı: kök",
+   "ozet": "En çok topluluğun kullandığı: kök · Ana Türkçe tahmini: kök · En çok kişinin anladığı: kök",
    "anahtar": [
     "deer",
     "deere",
@@ -13398,7 +13595,7 @@
    "ad": "göl",
    "alt": "lake",
    "yol": "sozluk/temel/gol.md",
-   "ozet": "Ortak dil: köl · Ana Türkçe tahmini: köl · En çok kişinin anladığı: köl",
+   "ozet": "En çok topluluğun kullandığı: köl · Ana Türkçe tahmini: köl · En çok kişinin anladığı: köl",
    "anahtar": [
     "göl",
     "höl",
@@ -13414,7 +13611,7 @@
    "ad": "gölge",
    "alt": "shadow",
    "yol": "sozluk/temel/golge.md",
-   "ozet": "Ortak dil: kölege · Ana Türkçe tahmini: köligä · En çok kişinin anladığı: kölgä",
+   "ozet": "En çok topluluğun kullandığı: kölege · Ana Türkçe tahmini: köligä · En çok kişinin anladığı: kölgä",
    "anahtar": [
     "gölentgi",
     "gölete",
@@ -13455,7 +13652,7 @@
    "ad": "gömlek",
    "alt": "shirt",
    "yol": "sozluk/temel/gomlek.md",
-   "ozet": "Ortak dil: köylek · Ana Türkçe tahmini: köñlek · En çok kişinin anladığı: gömlek",
+   "ozet": "En çok topluluğun kullandığı: köylek · Ana Türkçe tahmini: köñlek · En çok kişinin anladığı: gömlek",
    "anahtar": [
     "camca",
     "gölek",
@@ -13498,7 +13695,7 @@
    "ad": "gör-",
    "alt": "see",
    "yol": "sozluk/temel/gor.md",
-   "ozet": "Ortak dil: kör · Ana Türkçe tahmini: kör · En çok kişinin anladığı: kör",
+   "ozet": "En çok topluluğun kullandığı: kör · Ana Türkçe tahmini: kör · En çok kişinin anladığı: kör",
    "anahtar": [
     "gör",
     "ker",
@@ -13512,7 +13709,7 @@
    "ad": "göz",
    "alt": "eye",
    "yol": "sozluk/temel/goz.md",
-   "ozet": "Ortak dil: köz · Ana Türkçe tahmini: köz · En çok kişinin anladığı: köz",
+   "ozet": "En çok topluluğun kullandığı: köz · Ana Türkçe tahmini: köz · En çok kişinin anladığı: köz",
    "anahtar": [
     "goz",
     "göz",
@@ -13529,7 +13726,7 @@
    "ad": "gül-",
    "alt": "laugh",
    "yol": "sozluk/temel/gul.md",
-   "ozet": "Ortak dil: kül · Ana Türkçe tahmini: kül · En çok kişinin anladığı: kül",
+   "ozet": "En çok topluluğun kullandığı: kül · Ana Türkçe tahmini: kül · En çok kişinin anladığı: kül",
    "anahtar": [
     "gül",
     "kakkır",
@@ -13548,7 +13745,7 @@
    "ad": "gümüş",
    "alt": "silver",
    "yol": "sozluk/temel/gumus.md",
-   "ozet": "Ortak dil: kümüş · Ana Türkçe tahmini: kümüş · En çok kişinin anladığı: kümüş",
+   "ozet": "En çok topluluğun kullandığı: kümüş · Ana Türkçe tahmini: kümüş · En çok kişinin anladığı: kümüş",
    "anahtar": [
     "ak-möñgün",
     "gümis",
@@ -13574,7 +13771,7 @@
    "ad": "gün",
    "alt": "day; sun",
    "yol": "sozluk/temel/gun.md",
-   "ozet": "Ortak dil: kün · Ana Türkçe tahmini: kün · En çok kişinin anladığı: kün",
+   "ozet": "En çok topluluğun kullandığı: kün · Ana Türkçe tahmini: kün · En çok kişinin anladığı: kün",
    "anahtar": [
     "gün",
     "hün",
@@ -13589,7 +13786,7 @@
    "ad": "güneş",
    "alt": "sun",
    "yol": "sozluk/temel/gunes.md",
-   "ozet": "Ortak dil: kün · Ana Türkçe tahmini: koyaş · En çok kişinin anladığı: kün",
+   "ozet": "En çok topluluğun kullandığı: kün · Ana Türkçe tahmini: koyaş · En çok kişinin anladığı: kün",
    "anahtar": [
     "gün",
     "güneş",
@@ -13610,7 +13807,7 @@
    "ad": "güz",
    "alt": "autumn",
    "yol": "sozluk/temel/guz.md",
-   "ozet": "Ortak dil: küz · Ana Türkçe tahmini: küz · En çok kişinin anladığı: küz",
+   "ozet": "En çok topluluğun kullandığı: küz · Ana Türkçe tahmini: küz · En çok kişinin anladığı: küz",
    "anahtar": [
     "güs",
     "güyz",
@@ -13634,10 +13831,34 @@
   },
   {
    "t": "kavram",
+   "ad": "halk, topluluk",
+   "alt": "people, community",
+   "yol": "sozluk/temel/halk.md",
+   "ozet": "En çok topluluğun kullandığı: el · Ana Türkçe tahmini: el · En çok kişinin anladığı: el",
+   "anahtar": [
+    "bodun",
+    "con",
+    "el",
+    "halk",
+    "il",
+    "kalk",
+    "kalık",
+    "topluluk",
+    "toplulık",
+    "ulus",
+    "xalk",
+    "xalăx",
+    "xalık",
+    "xälk",
+    "çon"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "hangi",
    "alt": "which",
    "yol": "sozluk/temel/hangi.md",
-   "ozet": "Ortak dil: kaysı · Ana Türkçe tahmini: kayım · En çok kişinin anladığı: hangi",
+   "ozet": "En çok topluluğun kullandığı: kaysı · Ana Türkçe tahmini: kayım · En çok kişinin anladığı: hangi",
    "anahtar": [
     "angısı",
     "hangi",
@@ -13664,7 +13885,7 @@
    "ad": "hayır",
    "alt": "no (answer)",
    "yol": "sozluk/temel/hayir.md",
-   "ozet": "Ortak dil: yok · Ana Türkçe tahmini: yok · En çok kişinin anladığı: yok",
+   "ozet": "En çok topluluğun kullandığı: yok · Ana Türkçe tahmini: yok · En çok kişinin anladığı: yok",
    "anahtar": [
     "hayır",
     "jok",
@@ -13687,7 +13908,7 @@
    "ad": "her",
    "alt": "every, each",
    "yol": "sozluk/temel/her.md",
-   "ozet": "Ortak dil: sayın · Ana Türkçe tahmini: sayu · En çok kişinin anladığı: sayın",
+   "ozet": "En çok topluluğun kullandığı: sayın · Ana Türkçe tahmini: sayu · En çok kişinin anladığı: sayın",
    "anahtar": [
     "aayı",
     "ar",
@@ -13711,7 +13932,7 @@
    "ad": "hiç",
    "alt": "not at all, none",
    "yol": "sozluk/temel/hic.md",
-   "ozet": "Ortak dil: nim · Ana Türkçe tahmini: neñ · En çok kişinin anladığı: nañ",
+   "ozet": "En çok topluluğun kullandığı: nim · Ana Türkçe tahmini: neñ · En çok kişinin anladığı: nañ",
    "anahtar": [
     "eç",
     "eş",
@@ -13731,7 +13952,7 @@
    "ad": "iç-",
    "alt": "drink",
    "yol": "sozluk/temel/ic.md",
-   "ozet": "Ortak dil: iç · Ana Türkçe tahmini: iç · En çok kişinin anladığı: iç",
+   "ozet": "En çok topluluğun kullandığı: iç · Ana Türkçe tahmini: iç · En çok kişinin anladığı: iç",
    "anahtar": [
     "es",
     "eç",
@@ -13746,7 +13967,7 @@
    "ad": "için",
    "alt": "for, because of",
    "yol": "sozluk/temel/icin.md",
-   "ozet": "Ortak dil: üçün · Ana Türkçe tahmini: üçün · En çok kişinin anladığı: üçün",
+   "ozet": "En çok topluluğun kullandığı: üçün · Ana Türkçe tahmini: üçün · En çok kişinin anladığı: üçün",
    "anahtar": [
     "ihin",
     "içi",
@@ -13770,7 +13991,7 @@
    "ad": "iğne",
    "alt": "needle",
    "yol": "sozluk/temel/igne.md",
-   "ozet": "Ortak dil: ignä · Ana Türkçe tahmini: yignä · En çok kişinin anladığı: igne",
+   "ozet": "En çok topluluğun kullandığı: ignä · Ana Türkçe tahmini: yignä · En çok kişinin anladığı: igne",
    "anahtar": [
     "enä",
     "igna",
@@ -13806,7 +14027,7 @@
    "ad": "iki",
    "alt": "two",
    "yol": "sozluk/temel/iki.md",
-   "ozet": "Ortak dil: iki · Ana Türkçe tahmini: iki · En çok kişinin anladığı: iki",
+   "ozet": "En çok topluluğun kullandığı: iki · Ana Türkçe tahmini: iki · En çok kişinin anladığı: iki",
    "anahtar": [
     "eki",
     "eki ~ ekki",
@@ -13829,7 +14050,7 @@
    "ad": "ile",
    "alt": "with",
    "yol": "sozluk/temel/ile.md",
-   "ozet": "Ortak dil: bile · Ana Türkçe tahmini: birle · En çok kişinin anladığı: bile",
+   "ozet": "En çok topluluğun kullandığı: bile · Ana Türkçe tahmini: birle · En çok kişinin anladığı: bile",
    "anahtar": [
     "-la",
     "-nan",
@@ -13861,7 +14082,7 @@
    "ad": "ilik",
    "alt": "marrow",
    "yol": "sozluk/temel/ilik.md",
-   "ozet": "Ortak dil: yilik · Ana Türkçe tahmini: yilik · En çok kişinin anladığı: ilik",
+   "ozet": "En çok topluluğun kullandığı: yilik · Ana Türkçe tahmini: yilik · En çok kişinin anladığı: ilik",
    "anahtar": [
     "celek",
     "ilik",
@@ -13893,7 +14114,7 @@
    "ad": "ilkbahar",
    "alt": "spring (season)",
    "yol": "sozluk/temel/ilkbahar.md",
-   "ozet": "Ortak dil: yaz · Ana Türkçe tahmini: yaz · En çok kişinin anladığı: yaz",
+   "ozet": "En çok topluluğun kullandığı: yaz · Ana Türkçe tahmini: yaz · En çok kişinin anladığı: yaz",
    "anahtar": [
     "baar",
     "bahar",
@@ -13927,7 +14148,7 @@
    "ad": "ince",
    "alt": "thin",
    "yol": "sozluk/temel/ince.md",
-   "ozet": "Ortak dil: yuka · Ana Türkçe tahmini: yuka · En çok kişinin anladığı: yuka",
+   "ozet": "En çok topluluğun kullandığı: yuka · Ana Türkçe tahmini: yuka · En çok kişinin anladığı: yuka",
    "anahtar": [
     "cuka",
     "duka",
@@ -13953,7 +14174,7 @@
    "ad": "inek",
    "alt": "cow",
    "yol": "sozluk/temel/inek.md",
-   "ozet": "Ortak dil: inek · Ana Türkçe tahmini: ingek · En çok kişinin anladığı: inek",
+   "ozet": "En çok topluluğun kullandığı: inek · Ana Türkçe tahmini: ingek · En çok kişinin anladığı: inek",
    "anahtar": [
     "eñgäk",
     "hıyır",
@@ -13984,7 +14205,7 @@
    "ad": "ip",
    "alt": "rope",
    "yol": "sozluk/temel/ip.md",
-   "ozet": "Ortak dil: bağ · Ana Türkçe tahmini: pağ · En çok kişinin anladığı: ip",
+   "ozet": "En çok topluluğun kullandığı: bağ · Ana Türkçe tahmini: pağ · En çok kişinin anladığı: ip",
    "anahtar": [
     "arkan",
     "arkon",
@@ -14010,7 +14231,7 @@
    "ad": "ırmak",
    "alt": "river",
    "yol": "sozluk/temel/irmak.md",
-   "ozet": "Ortak dil: suw · Ana Türkçe tahmini: su · En çok kişinin anladığı: ırmak",
+   "ozet": "En çok topluluğun kullandığı: suw · Ana Türkçe tahmini: su · En çok kişinin anladığı: ırmak",
    "anahtar": [
     "ebe",
     "hem",
@@ -14037,7 +14258,7 @@
    "ad": "iş",
    "alt": "work",
    "yol": "sozluk/temel/is.md",
-   "ozet": "Ortak dil: iş · Ana Türkçe tahmini: iş · En çok kişinin anladığı: iş",
+   "ozet": "En çok topluluğun kullandığı: iş · Ana Türkçe tahmini: iş · En çok kişinin anladığı: iş",
    "anahtar": [
     "acäl",
     "ajıl",
@@ -14063,7 +14284,7 @@
    "ad": "ısır-",
    "alt": "bite",
    "yol": "sozluk/temel/isir.md",
-   "ozet": "Ortak dil: tişle · Ana Türkçe tahmini: tişle · En çok kişinin anladığı: tişle",
+   "ozet": "En çok topluluğun kullandığı: tişle · Ana Türkçe tahmini: tişle · En çok kişinin anladığı: tişle",
    "anahtar": [
     "dala",
     "dişle",
@@ -14092,7 +14313,7 @@
    "ad": "işit-/duy-",
    "alt": "hear",
    "yol": "sozluk/temel/isit.md",
-   "ozet": "Ortak dil: eşit · Ana Türkçe tahmini: eşit · En çok kişinin anladığı: eşit",
+   "ozet": "En çok topluluğun kullandığı: eşit · Ana Türkçe tahmini: eşit · En çok kişinin anladığı: eşit",
    "anahtar": [
     "dıñna",
     "esit",
@@ -14114,7 +14335,7 @@
    "ad": "iste-",
    "alt": "want",
    "yol": "sozluk/temel/iste.md",
-   "ozet": "Ortak dil: istä · Ana Türkçe tahmini: tile · En çok kişinin anladığı: iste",
+   "ozet": "En çok topluluğun kullandığı: istä · Ana Türkçe tahmini: tile · En çok kişinin anladığı: iste",
    "anahtar": [
     "bağar",
     "dile",
@@ -14143,7 +14364,7 @@
    "ad": "it-",
    "alt": "push",
    "yol": "sozluk/temel/it-fiil.md",
-   "ozet": "Ortak dil: it · Ana Türkçe tahmini: it · En çok kişinin anladığı: it",
+   "ozet": "En çok topluluğun kullandığı: it · Ana Türkçe tahmini: it · En çok kişinin anladığı: it",
    "anahtar": [
     "as",
     "et",
@@ -14171,7 +14392,7 @@
    "ad": "it",
    "alt": "dog",
    "yol": "sozluk/temel/it.md",
-   "ozet": "Ortak dil: it · Ana Türkçe tahmini: ıt · En çok kişinin anladığı: it",
+   "ozet": "En çok topluluğun kullandığı: it · Ana Türkçe tahmini: ıt · En çok kişinin anladığı: it",
    "anahtar": [
     "aday",
     "et",
@@ -14190,7 +14411,7 @@
    "ad": "iyi",
    "alt": "good",
    "yol": "sozluk/temel/iyi.md",
-   "ozet": "Ortak dil: yakşı · Ana Türkçe tahmini: yakşı · En çok kişinin anladığı: yaxşı",
+   "ozet": "En çok topluluğun kullandığı: yakşı · Ana Türkçe tahmini: yakşı · En çok kişinin anladığı: yaxşı",
    "anahtar": [
     "aşxı",
     "daxşı",
@@ -14217,7 +14438,7 @@
    "ad": "kabuk",
    "alt": "bark",
    "yol": "sozluk/temel/kabuk.md",
-   "ozet": "Ortak dil: kabuk · Ana Türkçe tahmini: kabuk · En çok kişinin anladığı: kabuk",
+   "ozet": "En çok topluluğun kullandığı: kabuk · Ana Türkçe tahmini: kabuk · En çok kişinin anladığı: kabuk",
    "anahtar": [
     "gabık",
     "gabığ",
@@ -14244,7 +14465,7 @@
    "ad": "kaburga",
    "alt": "rib",
    "yol": "sozluk/temel/kaburga.md",
-   "ozet": "Ortak dil: eegi · Ana Türkçe tahmini: eyegü · En çok kişinin anladığı: iyä",
+   "ozet": "En çok topluluğun kullandığı: eegi · Ana Türkçe tahmini: eyegü · En çok kişinin anladığı: iyä",
    "anahtar": [
     "ayak pĕrçi",
     "eegi",
@@ -14274,7 +14495,7 @@
    "ad": "kaç-",
    "alt": "flee, run away",
    "yol": "sozluk/temel/kac-fiil.md",
-   "ozet": "Ortak dil: kaç · Ana Türkçe tahmini: täz · En çok kişinin anladığı: kaç",
+   "ozet": "En çok topluluğun kullandığı: kaç · Ana Türkçe tahmini: täz · En çok kişinin anladığı: kaç",
    "anahtar": [
     "des",
     "gaç",
@@ -14292,7 +14513,7 @@
    "ad": "kaç",
    "alt": "how many",
    "yol": "sozluk/temel/kac.md",
-   "ozet": "Ortak dil: neçe · Ana Türkçe tahmini: neçe · En çok kişinin anladığı: neçe",
+   "ozet": "En çok topluluğun kullandığı: neçe · Ana Türkçe tahmini: neçe · En çok kişinin anladığı: neçe",
    "anahtar": [
     "kança",
     "kanşa",
@@ -14318,7 +14539,7 @@
    "ad": "kadar",
    "alt": "until, up to",
    "yol": "sozluk/temel/kadar.md",
-   "ozet": "Ortak dil: değin · Ana Türkçe tahmini: tegi · En çok kişinin anladığı: deyim",
+   "ozet": "En çok topluluğun kullandığı: değin · Ana Türkçe tahmini: tegi · En çok kişinin anladığı: deyim",
    "anahtar": [
     "deri",
     "deyim",
@@ -14346,7 +14567,7 @@
    "ad": "kadın",
    "alt": "woman",
    "yol": "sozluk/temel/kadin.md",
-   "ozet": "Ortak dil: tişiriw · Ana Türkçe tahmini: tişi · En çok kişinin anladığı: tişiriw",
+   "ozet": "En çok topluluğun kullandığı: tişiriw · Ana Türkçe tahmini: tişi · En çok kişinin anladığı: tişiriw",
    "anahtar": [
     "ipçi kizi",
     "kadın",
@@ -14374,7 +14595,7 @@
    "ad": "kal-",
    "alt": "remain",
    "yol": "sozluk/temel/kal.md",
-   "ozet": "Ortak dil: kal · Ana Türkçe tahmini: kal · En çok kişinin anladığı: kal",
+   "ozet": "En çok topluluğun kullandığı: kal · Ana Türkçe tahmini: kal · En çok kişinin anladığı: kal",
    "anahtar": [
     "art",
     "gal",
@@ -14391,7 +14612,7 @@
    "ad": "kalın",
    "alt": "thick",
    "yol": "sozluk/temel/kalin.md",
-   "ozet": "Ortak dil: kalın · Ana Türkçe tahmini: kalın · En çok kişinin anladığı: kalın",
+   "ozet": "En çok topluluğun kullandığı: kalın · Ana Türkçe tahmini: kalın · En çok kişinin anladığı: kalın",
    "anahtar": [
     "dombay",
     "galın",
@@ -14416,7 +14637,7 @@
    "ad": "kan",
    "alt": "blood",
    "yol": "sozluk/temel/kan.md",
-   "ozet": "Ortak dil: kan · Ana Türkçe tahmini: kan · En çok kişinin anladığı: kan",
+   "ozet": "En çok topluluğun kullandığı: kan · Ana Türkçe tahmini: kan · En çok kişinin anladığı: kan",
    "anahtar": [
     "gaan",
     "kaan",
@@ -14432,7 +14653,7 @@
    "ad": "kanat",
    "alt": "wing",
    "yol": "sozluk/temel/kanat.md",
-   "ozet": "Ortak dil: kanat · Ana Türkçe tahmini: kanat · En çok kişinin anladığı: kanat",
+   "ozet": "En çok topluluğun kullandığı: kanat · Ana Türkçe tahmini: kanat · En çok kişinin anladığı: kanat",
    "anahtar": [
     "ganat",
     "hanat",
@@ -14450,7 +14671,7 @@
    "ad": "kapa-",
    "alt": "close, shut",
    "yol": "sozluk/temel/kapa.md",
-   "ozet": "Ortak dil: yap · Ana Türkçe tahmini: kapat · En çok kişinin anladığı: yap",
+   "ozet": "En çok topluluğun kullandığı: yap · Ana Türkçe tahmini: kapat · En çok kişinin anladığı: yap",
    "anahtar": [
     "bağla",
     "cap",
@@ -14477,7 +14698,7 @@
    "ad": "kapı",
    "alt": "door",
    "yol": "sozluk/temel/kapi.md",
-   "ozet": "Ortak dil: eşik · Ana Türkçe tahmini: eşik · En çok kişinin anladığı: kapı",
+   "ozet": "En çok topluluğun kullandığı: eşik · Ana Türkçe tahmini: eşik · En çok kişinin anladığı: kapı",
    "anahtar": [
     "aan",
     "alăk",
@@ -14508,7 +14729,7 @@
    "ad": "kar",
    "alt": "snow",
    "yol": "sozluk/temel/kar.md",
-   "ozet": "Ortak dil: kar · Ana Türkçe tahmini: kar · En çok kişinin anladığı: kar",
+   "ozet": "En çok topluluğun kullandığı: kar · Ana Türkçe tahmini: kar · En çok kişinin anladığı: kar",
    "anahtar": [
     "gar",
     "kaar",
@@ -14524,7 +14745,7 @@
    "ad": "kara",
    "alt": "black",
    "yol": "sozluk/temel/kara.md",
-   "ozet": "Ortak dil: kara · Ana Türkçe tahmini: kara · En çok kişinin anladığı: kara",
+   "ozet": "En çok topluluğun kullandığı: kara · Ana Türkçe tahmini: kara · En çok kişinin anladığı: kara",
    "anahtar": [
     "gara",
     "kara",
@@ -14538,7 +14759,7 @@
    "ad": "kardeş",
    "alt": "sibling, brother",
    "yol": "sozluk/temel/kardes.md",
-   "ozet": "Ortak dil: garındaş · Ana Türkçe tahmini: karındaş · En çok kişinin anladığı: kardaş",
+   "ozet": "En çok topluluğun kullandığı: garındaş · Ana Türkçe tahmini: karındaş · En çok kişinin anladığı: kardaş",
    "anahtar": [
     "bawır",
     "dogan",
@@ -14569,7 +14790,7 @@
    "ad": "karga",
    "alt": "crow",
    "yol": "sozluk/temel/karga.md",
-   "ozet": "Ortak dil: karga · Ana Türkçe tahmini: karga · En çok kişinin anladığı: karga",
+   "ozet": "En çok topluluğun kullandığı: karga · Ana Türkçe tahmini: karga · En çok kişinin anladığı: karga",
    "anahtar": [
     "garga",
     "huor",
@@ -14598,7 +14819,7 @@
    "ad": "karı",
    "alt": "wife",
    "yol": "sozluk/temel/kari.md",
-   "ozet": "Ortak dil: karı · Ana Türkçe tahmini: eş · En çok kişinin anladığı: karı",
+   "ozet": "En çok topluluğun kullandığı: karı · Ana Türkçe tahmini: eş · En çok kişinin anladığı: karı",
    "anahtar": [
     "abakay",
     "abakayı",
@@ -14658,7 +14879,7 @@
    "ad": "karın",
    "alt": "belly",
    "yol": "sozluk/temel/karin.md",
-   "ozet": "Ortak dil: iç · Ana Türkçe tahmini: karın · En çok kişinin anladığı: karın",
+   "ozet": "En çok topluluğun kullandığı: iç · Ana Türkçe tahmini: karın · En çok kişinin anladığı: karın",
    "anahtar": [
     "es",
     "eç",
@@ -14686,7 +14907,7 @@
    "ad": "karınca",
    "alt": "ant",
    "yol": "sozluk/temel/karinca.md",
-   "ozet": "Ortak dil: kumurska · Ana Türkçe tahmini: kumursğa · En çok kişinin anladığı: kumurska",
+   "ozet": "En çok topluluğun kullandığı: kumurska · Ana Türkçe tahmini: kumursğa · En çok kişinin anladığı: kumurska",
    "anahtar": [
     "garınca",
     "gumurğaaç",
@@ -14717,7 +14938,7 @@
    "ad": "kartal",
    "alt": "eagle",
    "yol": "sozluk/temel/kartal.md",
-   "ozet": "Ortak dil: bürküt · Ana Türkçe tahmini: karakuş · En çok kişinin anladığı: kartal",
+   "ozet": "En çok topluluğun kullandığı: bürküt · Ana Türkçe tahmini: karakuş · En çok kişinin anladığı: kartal",
    "anahtar": [
     "burgut",
     "börket",
@@ -14747,7 +14968,7 @@
    "ad": "kaş",
    "alt": "eyebrow",
    "yol": "sozluk/temel/kas.md",
-   "ozet": "Ortak dil: kaş · Ana Türkçe tahmini: kaş · En çok kişinin anladığı: kaş",
+   "ozet": "En çok topluluğun kullandığı: kaş · Ana Türkçe tahmini: kaş · En çok kişinin anladığı: kaş",
    "anahtar": [
     "gaş",
     "gımsıx",
@@ -14779,7 +15000,7 @@
    "ad": "kaşı-",
    "alt": "scratch",
    "yol": "sozluk/temel/kasi.md",
-   "ozet": "Ortak dil: kaşı · Ana Türkçe tahmini: kaşı · En çok kişinin anladığı: kaşı",
+   "ozet": "En çok topluluğun kullandığı: kaşı · Ana Türkçe tahmini: kaşı · En çok kişinin anladığı: kaşı",
    "anahtar": [
     "gaşa",
     "gaşı",
@@ -14803,7 +15024,7 @@
    "ad": "kaşık",
    "alt": "spoon",
    "yol": "sozluk/temel/kasik.md",
-   "ozet": "Ortak dil: kaşuk · Ana Türkçe tahmini: kaşuk · En çok kişinin anladığı: kaşık",
+   "ozet": "En çok topluluğun kullandığı: kaşuk · Ana Türkçe tahmini: kaşuk · En çok kişinin anladığı: kaşık",
    "anahtar": [
     "humaaş",
     "kahık",
@@ -14838,7 +15059,7 @@
    "ad": "katı",
    "alt": "hard",
    "yol": "sozluk/temel/kati.md",
-   "ozet": "Ortak dil: katığ · Ana Türkçe tahmini: katığ · En çok kişinin anladığı: katı",
+   "ozet": "En çok topluluğun kullandığı: katığ · Ana Türkçe tahmini: katığ · En çok kişinin anladığı: katı",
    "anahtar": [
     "bärk",
     "gatı",
@@ -14864,7 +15085,7 @@
    "ad": "kaz (kuş)",
    "alt": "goose",
    "yol": "sozluk/temel/kaz-kus.md",
-   "ozet": "Ortak dil: kaz · Ana Türkçe tahmini: kaz · En çok kişinin anladığı: kaz",
+   "ozet": "En çok topluluğun kullandığı: kaz · Ana Türkçe tahmini: kaz · En çok kişinin anladığı: kaz",
    "anahtar": [
     "gaz",
     "kaas",
@@ -14885,7 +15106,7 @@
    "ad": "kaz-",
    "alt": "dig",
    "yol": "sozluk/temel/kaz.md",
-   "ozet": "Ortak dil: kaz · Ana Türkçe tahmini: kaz · En çok kişinin anladığı: kaz",
+   "ozet": "En çok topluluğun kullandığı: kaz · Ana Türkçe tahmini: kaz · En çok kişinin anladığı: kaz",
    "anahtar": [
     "gaz",
     "kas",
@@ -14901,7 +15122,7 @@
    "ad": "keçi",
    "alt": "goat",
    "yol": "sozluk/temel/keci.md",
-   "ozet": "Ortak dil: äçki · Ana Türkçe tahmini: käçi · En çok kişinin anladığı: eçki",
+   "ozet": "En çok topluluğun kullandığı: äçki · Ana Türkçe tahmini: käçi · En çok kişinin anladığı: eçki",
    "anahtar": [
     "erkeç",
     "eçki",
@@ -14935,7 +15156,7 @@
    "ad": "kelebek",
    "alt": "butterfly",
    "yol": "sozluk/temel/kelebek.md",
-   "ozet": "Ortak dil: kübäläk · Ana Türkçe tahmini: käläpi · En çok kişinin anladığı: kelebek",
+   "ozet": "En çok topluluğun kullandığı: kübäläk · Ana Türkçe tahmini: käläpi · En çok kişinin anladığı: kelebek",
    "anahtar": [
     "gomalak",
     "göbelekke",
@@ -14975,7 +15196,7 @@
    "ad": "kemik",
    "alt": "bone",
    "yol": "sozluk/temel/kemik.md",
-   "ozet": "Ortak dil: sümük · Ana Türkçe tahmini: süñük · En çok kişinin anladığı: sümük",
+   "ozet": "En çok topluluğun kullandığı: sümük · Ana Türkçe tahmini: süñük · En çok kişinin anladığı: sümük",
    "anahtar": [
     "höyäk",
     "kemik",
@@ -14999,7 +15220,7 @@
    "ad": "kenar",
    "alt": "edge",
    "yol": "sozluk/temel/kenar.md",
-   "ozet": "Ortak dil: kıdığ · Ana Türkçe tahmini: kıdığ · En çok kişinin anladığı: çet",
+   "ozet": "En çok topluluğun kullandığı: kıdığ · Ana Türkçe tahmini: kıdığ · En çok kişinin anladığı: çet",
    "anahtar": [
     "kenar",
     "kıdığ",
@@ -15029,7 +15250,7 @@
    "ad": "kendi",
    "alt": "self",
    "yol": "sozluk/temel/kendi.md",
-   "ozet": "Ortak dil: öz · Ana Türkçe tahmini: öz · En çok kişinin anladığı: öz",
+   "ozet": "En çok topluluğun kullandığı: öz · Ana Türkçe tahmini: öz · En çok kişinin anladığı: öz",
    "anahtar": [
     "bot",
     "boy",
@@ -15050,7 +15271,7 @@
    "ad": "kes-",
    "alt": "cut",
    "yol": "sozluk/temel/kes.md",
-   "ozet": "Ortak dil: kes · Ana Türkçe tahmini: kes · En çok kişinin anladığı: kes",
+   "ozet": "En çok topluluğun kullandığı: kes · Ana Türkçe tahmini: kes · En çok kişinin anladığı: kes",
    "anahtar": [
     "bıs",
     "ges",
@@ -15065,7 +15286,7 @@
    "ad": "keskin",
    "alt": "sharp",
    "yol": "sozluk/temel/keskin.md",
-   "ozet": "Ortak dil: yiti · Ana Türkçe tahmini: yiti · En çok kişinin anladığı: iti",
+   "ozet": "En çok topluluğun kullandığı: yiti · Ana Türkçe tahmini: yiti · En çok kişinin anladığı: iti",
    "anahtar": [
     "citi",
     "hıtıı",
@@ -15093,7 +15314,7 @@
    "ad": "kim",
    "alt": "who",
    "yol": "sozluk/temel/kim.md",
-   "ozet": "Ortak dil: kim · Ana Türkçe tahmini: kim · En çok kişinin anladığı: kim",
+   "ozet": "En çok topluluğun kullandığı: kim · Ana Türkçe tahmini: kim · En çok kişinin anladığı: kim",
    "anahtar": [
     "kam",
     "kem",
@@ -15108,7 +15329,7 @@
    "ad": "kır-",
    "alt": "break",
    "yol": "sozluk/temel/kir-fiil.md",
-   "ozet": "Ortak dil: sındır · Ana Türkçe tahmini: sındur · En çok kişinin anladığı: sındır",
+   "ozet": "En çok topluluğun kullandığı: sındır · Ana Türkçe tahmini: sındur · En çok kişinin anladığı: sındır",
    "anahtar": [
     "döw",
     "hındır",
@@ -15129,7 +15350,7 @@
    "ad": "kırk",
    "alt": "forty",
    "yol": "sozluk/temel/kirk.md",
-   "ozet": "Ortak dil: kırk · Ana Türkçe tahmini: kırk · En çok kişinin anladığı: kırk",
+   "ozet": "En çok topluluğun kullandığı: kırk · Ana Türkçe tahmini: kırk · En çok kişinin anladığı: kırk",
    "anahtar": [
     "gırx",
     "kirk",
@@ -15144,7 +15365,7 @@
    "ad": "kirpik",
    "alt": "eyelash",
    "yol": "sozluk/temel/kirpik.md",
-   "ozet": "Ortak dil: kirpik · Ana Türkçe tahmini: kirpik · En çok kişinin anladığı: kirpik",
+   "ozet": "En çok topluluğun kullandığı: kirpik · Ana Türkçe tahmini: kirpik · En çok kişinin anladığı: kirpik",
    "anahtar": [
     "gözläri pülki",
     "karak tügü",
@@ -15169,7 +15390,7 @@
    "ad": "kış",
    "alt": "winter",
    "yol": "sozluk/temel/kis.md",
-   "ozet": "Ortak dil: kış · Ana Türkçe tahmini: kış · En çok kişinin anladığı: kış",
+   "ozet": "En çok topluluğun kullandığı: kış · Ana Türkçe tahmini: kış · En çok kişinin anladığı: kış",
    "anahtar": [
     "gış",
     "kiş",
@@ -15188,7 +15409,7 @@
    "ad": "kısa",
    "alt": "short",
    "yol": "sozluk/temel/kisa.md",
-   "ozet": "Ortak dil: kıska · Ana Türkçe tahmini: kısga · En çok kişinin anladığı: kısa",
+   "ozet": "En çok topluluğun kullandığı: kıska · Ana Türkçe tahmini: kısga · En çok kişinin anladığı: kısa",
    "anahtar": [
     "gısga",
     "karsak",
@@ -15210,7 +15431,7 @@
    "ad": "kişi",
    "alt": "person",
    "yol": "sozluk/temel/kisi.md",
-   "ozet": "Ortak dil: kişi · Ana Türkçe tahmini: kişi · En çok kişinin anladığı: kişi",
+   "ozet": "En çok topluluğun kullandığı: kişi · Ana Türkçe tahmini: kişi · En çok kişinin anladığı: kişi",
    "anahtar": [
     "gişi",
     "keşe",
@@ -15229,7 +15450,7 @@
    "ad": "kısrak",
    "alt": "mare",
    "yol": "sozluk/temel/kisrak.md",
-   "ozet": "Ortak dil: be · Ana Türkçe tahmini: kısrak · En çok kişinin anladığı: kısrak",
+   "ozet": "En çok topluluğun kullandığı: be · Ana Türkçe tahmini: kısrak · En çok kişinin anladığı: kısrak",
    "anahtar": [
     "baytal",
     "baytla",
@@ -15264,7 +15485,7 @@
    "ad": "kız",
    "alt": "girl, daughter",
    "yol": "sozluk/temel/kiz.md",
-   "ozet": "Ortak dil: kız · Ana Türkçe tahmini: kız · En çok kişinin anladığı: kız",
+   "ozet": "En çok topluluğun kullandığı: kız · Ana Türkçe tahmini: kız · En çok kişinin anladığı: kız",
    "anahtar": [
     "gız",
     "hir",
@@ -15283,7 +15504,7 @@
    "ad": "kızıl",
    "alt": "red",
    "yol": "sozluk/temel/kizil.md",
-   "ozet": "Ortak dil: kızıl · Ana Türkçe tahmini: kızıl · En çok kişinin anladığı: kızıl",
+   "ozet": "En çok topluluğun kullandığı: kızıl · Ana Türkçe tahmini: kızıl · En çok kişinin anladığı: kızıl",
    "anahtar": [
     "gızıl",
     "kizil",
@@ -15300,7 +15521,7 @@
    "ad": "koca",
    "alt": "husband",
    "yol": "sozluk/temel/koca.md",
-   "ozet": "Ortak dil: er · Ana Türkçe tahmini: aşşak · En çok kişinin anladığı: er",
+   "ozet": "En çok topluluğun kullandığı: er · Ana Türkçe tahmini: aşşak · En çok kişinin anladığı: er",
    "anahtar": [
     "adam",
     "akay",
@@ -15336,7 +15557,7 @@
    "ad": "kök",
    "alt": "root",
    "yol": "sozluk/temel/kok-bitki.md",
-   "ozet": "Ortak dil: tamır · Ana Türkçe tahmini: tamır · En çok kişinin anladığı: kök",
+   "ozet": "En çok topluluğun kullandığı: tamır · Ana Türkçe tahmini: tamır · En çok kişinin anladığı: kök",
    "anahtar": [
     "dazıl",
     "hilis",
@@ -15359,7 +15580,7 @@
    "ad": "konuk",
    "alt": "guest",
    "yol": "sozluk/temel/konuk.md",
-   "ozet": "Ortak dil: konuk · Ana Türkçe tahmini: konuk · En çok kişinin anladığı: konuk",
+   "ozet": "En çok topluluğun kullandığı: konuk · Ana Türkçe tahmini: konuk · En çok kişinin anladığı: konuk",
    "anahtar": [
     "aalcı",
     "aalçı",
@@ -15395,7 +15616,7 @@
    "ad": "köprü",
    "alt": "bridge",
    "yol": "sozluk/temel/kopru.md",
-   "ozet": "Ortak dil: köpür · Ana Türkçe tahmini: köprüg · En çok kişinin anladığı: köprü",
+   "ozet": "En çok topluluğun kullandığı: köpür · Ana Türkçe tahmini: köprüg · En çok kişinin anladığı: köprü",
    "anahtar": [
     "kepriğ",
     "kumür",
@@ -15428,7 +15649,7 @@
    "ad": "kör",
    "alt": "blind",
    "yol": "sozluk/temel/kor.md",
-   "ozet": "Ortak dil: sokur · Ana Türkçe tahmini: sokur · En çok kişinin anladığı: sokur",
+   "ozet": "En çok topluluğun kullandığı: sokur · Ana Türkçe tahmini: sokur · En çok kişinin anladığı: sokur",
    "anahtar": [
     "bali",
     "ema",
@@ -15475,7 +15696,7 @@
    "ad": "kork-",
    "alt": "fear",
    "yol": "sozluk/temel/kork.md",
-   "ozet": "Ortak dil: kork · Ana Türkçe tahmini: kork · En çok kişinin anladığı: kork",
+   "ozet": "En çok topluluğun kullandığı: kork · Ana Türkçe tahmini: kork · En çok kişinin anladığı: kork",
    "anahtar": [
     "gork",
     "kooruk",
@@ -15498,7 +15719,7 @@
    "ad": "koş-",
    "alt": "run",
    "yol": "sozluk/temel/kos.md",
-   "ozet": "Ortak dil: jügür · Ana Türkçe tahmini: yügür · En çok kişinin anladığı: koş",
+   "ozet": "En çok topluluğun kullandığı: jügür · Ana Türkçe tahmini: yügür · En çok kişinin anladığı: koş",
    "anahtar": [
     "dügür",
     "hüür",
@@ -15531,7 +15752,7 @@
    "ad": "kötü",
    "alt": "bad",
    "yol": "sozluk/temel/kotu.md",
-   "ozet": "Ortak dil: yaman · Ana Türkçe tahmini: yaman · En çok kişinin anladığı: yaman",
+   "ozet": "En çok topluluğun kullandığı: yaman · Ana Türkçe tahmini: yaman · En çok kişinin anladığı: yaman",
    "anahtar": [
     "alama",
     "aman",
@@ -15554,7 +15775,7 @@
    "ad": "koy-",
    "alt": "put",
    "yol": "sozluk/temel/koy.md",
-   "ozet": "Ortak dil: koy · Ana Türkçe tahmini: kod · En çok kişinin anladığı: koy",
+   "ozet": "En çok topluluğun kullandığı: koy · Ana Türkçe tahmini: kod · En çok kişinin anladığı: koy",
    "anahtar": [
     "goy",
     "hal",
@@ -15576,7 +15797,7 @@
    "ad": "koyun",
    "alt": "sheep",
    "yol": "sozluk/temel/koyun.md",
-   "ozet": "Ortak dil: koy · Ana Türkçe tahmini: sarık · En çok kişinin anladığı: koyun",
+   "ozet": "En çok topluluğun kullandığı: koy · Ana Türkçe tahmini: sarık · En çok kişinin anladığı: koyun",
    "anahtar": [
     "goy",
     "goyin",
@@ -15600,7 +15821,7 @@
    "ad": "küçük",
    "alt": "small",
    "yol": "sozluk/temel/kucuk.md",
-   "ozet": "Ortak dil: kiçig · Ana Türkçe tahmini: kiçig · En çok kişinin anladığı: kiçik",
+   "ozet": "En çok topluluğun kullandığı: kiçig · Ana Türkçe tahmini: kiçig · En çok kişinin anladığı: kiçik",
    "anahtar": [
     "bäläkäy",
     "gitçe",
@@ -15629,7 +15850,7 @@
    "ad": "kül",
    "alt": "ash",
    "yol": "sozluk/temel/kul.md",
-   "ozet": "Ortak dil: kül · Ana Türkçe tahmini: kül · En çok kişinin anladığı: kül",
+   "ozet": "En çok topluluğun kullandığı: kül · Ana Türkçe tahmini: kül · En çok kişinin anladığı: kül",
    "anahtar": [
     "hül",
     "kil",
@@ -15645,7 +15866,7 @@
    "ad": "kulak",
    "alt": "ear",
    "yol": "sozluk/temel/kulak.md",
-   "ozet": "Ortak dil: kulak · Ana Türkçe tahmini: kulkak · En çok kişinin anladığı: kulak",
+   "ozet": "En çok topluluğun kullandığı: kulak · Ana Türkçe tahmini: kulkak · En çok kişinin anladığı: kulak",
    "anahtar": [
     "gulak",
     "kolak",
@@ -15662,10 +15883,35 @@
   },
   {
    "t": "kavram",
+   "ad": "kullan-",
+   "alt": "use",
+   "yol": "sozluk/temel/kullan.md",
+   "ozet": "En çok topluluğun kullandığı: kullan · Ana Türkçe tahmini: işlät · En çok kişinin anladığı: kullan",
+   "anahtar": [
+    "faydalan",
+    "fayzalan",
+    "istifadä",
+    "işlat",
+    "işlet",
+    "işlät",
+    "koldan",
+    "koldon",
+    "kollan",
+    "kullan",
+    "köllan",
+    "paydalan",
+    "paydilan",
+    "tutun",
+    "tutın",
+    "ulan"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "kum",
    "alt": "sand",
    "yol": "sozluk/temel/kum.md",
-   "ozet": "Ortak dil: kum · Ana Türkçe tahmini: kum · En çok kişinin anladığı: kum",
+   "ozet": "En çok topluluğun kullandığı: kum · Ana Türkçe tahmini: kum · En çok kişinin anladığı: kum",
    "anahtar": [
     "hum",
     "kom",
@@ -15683,7 +15929,7 @@
    "ad": "kurbağa",
    "alt": "frog",
    "yol": "sozluk/temel/kurbaga.md",
-   "ozet": "Ortak dil: baka · Ana Türkçe tahmini: baka · En çok kişinin anladığı: kurbaka",
+   "ozet": "En çok topluluğun kullandığı: baka · Ana Türkçe tahmini: baka · En çok kişinin anladığı: kurbaka",
    "anahtar": [
     "baga",
     "baka",
@@ -15710,7 +15956,7 @@
    "ad": "kurt (böcek)",
    "alt": "worm",
    "yol": "sozluk/temel/kurt-bocek.md",
-   "ozet": "Ortak dil: kurt · Ana Türkçe tahmini: kurt · En çok kişinin anladığı: kurt",
+   "ozet": "En çok topluluğun kullandığı: kurt · Ana Türkçe tahmini: kurt · En çok kişinin anladığı: kurt",
    "anahtar": [
     "gurçuk",
     "kort",
@@ -15730,7 +15976,7 @@
    "ad": "kurt (hayvan)",
    "alt": "wolf",
    "yol": "sozluk/temel/kurt.md",
-   "ozet": "Ortak dil: böri · Ana Türkçe tahmini: böri · En çok kişinin anladığı: böri",
+   "ozet": "En çok topluluğun kullandığı: böri · Ana Türkçe tahmini: böri · En çok kişinin anladığı: böri",
    "anahtar": [
     "böri",
     "börä",
@@ -15758,7 +16004,7 @@
    "ad": "kuru",
    "alt": "dry",
    "yol": "sozluk/temel/kuru.md",
-   "ozet": "Ortak dil: kuruğ · Ana Türkçe tahmini: kuruğ · En çok kişinin anladığı: kuru",
+   "ozet": "En çok topluluğun kullandığı: kuruğ · Ana Türkçe tahmini: kuruğ · En çok kişinin anladığı: kuru",
    "anahtar": [
     "guru",
     "gurı",
@@ -15786,7 +16032,7 @@
    "ad": "kus-",
    "alt": "vomit",
    "yol": "sozluk/temel/kus-fiil.md",
-   "ozet": "Ortak dil: kus · Ana Türkçe tahmini: kus · En çok kişinin anladığı: kus",
+   "ozet": "En çok topluluğun kullandığı: kus · Ana Türkçe tahmini: kus · En çok kişinin anladığı: kus",
    "anahtar": [
     "gus",
     "kos",
@@ -15801,7 +16047,7 @@
    "ad": "kuş",
    "alt": "bird",
    "yol": "sozluk/temel/kus.md",
-   "ozet": "Ortak dil: kuş · Ana Türkçe tahmini: kuş · En çok kişinin anladığı: kuş",
+   "ozet": "En çok topluluğun kullandığı: kuş · Ana Türkçe tahmini: kuş · En çok kişinin anladığı: kuş",
    "anahtar": [
     "guş",
     "kanatlı",
@@ -15820,7 +16066,7 @@
    "ad": "kuşak",
    "alt": "belt",
    "yol": "sozluk/temel/kusak.md",
-   "ozet": "Ortak dil: kur · Ana Türkçe tahmini: kur · En çok kişinin anladığı: kuşak",
+   "ozet": "En çok topluluğun kullandığı: kur · Ana Türkçe tahmini: kur · En çok kişinin anladığı: kuşak",
    "anahtar": [
     "bel",
     "bel boo",
@@ -15855,7 +16101,7 @@
    "ad": "kuyruk",
    "alt": "tail",
    "yol": "sozluk/temel/kuyruk.md",
-   "ozet": "Ortak dil: kuyruk · Ana Türkçe tahmini: kudruk · En çok kişinin anladığı: kuyruk",
+   "ozet": "En çok topluluğun kullandığı: kuyruk · Ana Türkçe tahmini: kudruk · En çok kişinin anladığı: kuyruk",
    "anahtar": [
     "guyruk",
     "koyrok",
@@ -15877,7 +16123,7 @@
    "ad": "kuzu",
    "alt": "lamb",
    "yol": "sozluk/temel/kuzu.md",
-   "ozet": "Ortak dil: kuzı · Ana Türkçe tahmini: kuzı · En çok kişinin anladığı: kuzı",
+   "ozet": "En çok topluluğun kullandığı: kuzı · Ana Türkçe tahmini: kuzı · En çok kişinin anladığı: kuzı",
    "anahtar": [
     "baraan oğoto",
     "bärra",
@@ -15910,7 +16156,7 @@
    "ad": "nasıl",
    "alt": "how",
    "yol": "sozluk/temel/nasil.md",
-   "ozet": "Ortak dil: neçuk · Ana Türkçe tahmini: neçük · En çok kişinin anladığı: necä",
+   "ozet": "En çok topluluğun kullandığı: neçuk · Ana Türkçe tahmini: neçük · En çok kişinin anladığı: necä",
    "anahtar": [
     "haydah",
     "kalay",
@@ -15942,7 +16188,7 @@
    "ad": "ne zaman",
    "alt": "when",
    "yol": "sozluk/temel/ne-zaman.md",
-   "ozet": "Ortak dil: kaçan · Ana Türkçe tahmini: kaçan · En çok kişinin anladığı: kaçan",
+   "ozet": "En çok topluluğun kullandığı: kaçan · Ana Türkçe tahmini: kaçan · En çok kişinin anladığı: kaçan",
    "anahtar": [
     "açan",
     "haçan",
@@ -15968,7 +16214,7 @@
    "ad": "ne",
    "alt": "what",
    "yol": "sozluk/temel/ne.md",
-   "ozet": "Ortak dil: ne · Ana Türkçe tahmini: ne · En çok kişinin anladığı: ne",
+   "ozet": "En çok topluluğun kullandığı: ne · Ana Türkçe tahmini: ne · En çok kişinin anladığı: ne",
    "anahtar": [
     "emne",
     "mĕn",
@@ -15994,7 +16240,7 @@
    "ad": "nere",
    "alt": "where",
    "yol": "sozluk/temel/nere.md",
-   "ozet": "Ortak dil: kayda · Ana Türkçe tahmini: kayuda · En çok kişinin anladığı: kayda",
+   "ozet": "En çok topluluğun kullandığı: kayda · Ana Türkçe tahmini: kayuda · En çok kişinin anladığı: kayda",
    "anahtar": [
     "hanna",
     "harada",
@@ -16023,7 +16269,7 @@
    "ad": "niçin",
    "alt": "why",
    "yol": "sozluk/temel/nicin.md",
-   "ozet": "Ortak dil: nege · Ana Türkçe tahmini: neke · En çok kişinin anladığı: niçin",
+   "ozet": "En çok topluluğun kullandığı: nege · Ana Türkçe tahmini: neke · En çok kişinin anladığı: niçin",
    "anahtar": [
     "mĕnşĕn",
     "ne üçün",
@@ -16049,7 +16295,7 @@
    "ad": "o",
    "alt": "he / she / it",
    "yol": "sozluk/temel/o.md",
-   "ozet": "Ortak dil: ol · Ana Türkçe tahmini: ol · En çok kişinin anladığı: o",
+   "ozet": "En çok topluluğun kullandığı: ol · Ana Türkçe tahmini: ol · En çok kişinin anladığı: o",
    "anahtar": [
     "al",
     "kini",
@@ -16066,7 +16312,7 @@
    "ad": "öd",
    "alt": "bile",
    "yol": "sozluk/temel/od.md",
-   "ozet": "Ortak dil: öt · Ana Türkçe tahmini: öt · En çok kişinin anladığı: öt",
+   "ozet": "En çok topluluğun kullandığı: öt · Ana Türkçe tahmini: öt · En çok kişinin anladığı: öt",
    "anahtar": [
     "bälğäm",
     "ot",
@@ -16091,7 +16337,7 @@
    "ad": "odun",
    "alt": "wood (firewood)",
    "yol": "sozluk/temel/odun.md",
-   "ozet": "Ortak dil: ağaç · Ana Türkçe tahmini: otuñ · En çok kişinin anladığı: ağaç",
+   "ozet": "En çok topluluğun kullandığı: ağaç · Ana Türkçe tahmini: otuñ · En çok kişinin anladığı: ağaç",
    "anahtar": [
     "aaç",
     "ağac",
@@ -16117,7 +16363,7 @@
    "ad": "öğren-",
    "alt": "learn",
    "yol": "sozluk/temel/ogren.md",
-   "ozet": "Ortak dil: ögren · Ana Türkçe tahmini: ögrän · En çok kişinin anladığı: ögren",
+   "ozet": "En çok topluluğun kullandığı: ögren · Ana Türkçe tahmini: ögrän · En çok kişinin anladığı: ögren",
    "anahtar": [
     "ergän",
     "irgän",
@@ -16153,7 +16399,7 @@
    "ad": "oğul",
    "alt": "son",
    "yol": "sozluk/temel/ogul.md",
-   "ozet": "Ortak dil: oğul · Ana Türkçe tahmini: oğul · En çok kişinin anladığı: oğul",
+   "ozet": "En çok topluluğun kullandığı: oğul · Ana Türkçe tahmini: oğul · En çok kişinin anladığı: oğul",
    "anahtar": [
     "avıl",
     "ogul",
@@ -16174,7 +16420,7 @@
    "ad": "ok",
    "alt": "arrow",
    "yol": "sozluk/temel/ok.md",
-   "ozet": "Ortak dil: ok · Ana Türkçe tahmini: ok · En çok kişinin anladığı: ok",
+   "ozet": "En çok topluluğun kullandığı: ok · Ana Türkçe tahmini: ok · En çok kişinin anladığı: ok",
    "anahtar": [
     "jebe",
     "ok",
@@ -16201,7 +16447,7 @@
    "ad": "öksür-",
    "alt": "cough",
    "yol": "sozluk/temel/oksur.md",
-   "ozet": "Ortak dil: yötäl · Ana Türkçe tahmini: öskür · En çok kişinin anladığı: öksür",
+   "ozet": "En çok topluluğun kullandığı: yötäl · Ana Türkçe tahmini: öskür · En çok kişinin anladığı: öksür",
    "anahtar": [
     "cötgür",
     "hötölöö",
@@ -16233,7 +16479,7 @@
    "ad": "oku-",
    "alt": "read",
    "yol": "sozluk/temel/oku.md",
-   "ozet": "Ortak dil: okı · Ana Türkçe tahmini: okı · En çok kişinin anladığı: oku",
+   "ozet": "En çok topluluğun kullandığı: okı · Ana Türkçe tahmini: okı · En çok kişinin anladığı: oku",
    "anahtar": [
     "aak",
     "aax",
@@ -16262,7 +16508,7 @@
    "ad": "öküz",
    "alt": "ox",
    "yol": "sozluk/temel/okuz.md",
-   "ozet": "Ortak dil: öküz · Ana Türkçe tahmini: öküz · En çok kişinin anladığı: öküz",
+   "ozet": "En çok topluluğun kullandığı: öküz · Ana Türkçe tahmini: öküz · En çok kişinin anladığı: öküz",
    "anahtar": [
     "atır",
     "bua",
@@ -16292,7 +16538,7 @@
    "ad": "öl-",
    "alt": "die",
    "yol": "sozluk/temel/ol.md",
-   "ozet": "Ortak dil: öl · Ana Türkçe tahmini: öl · En çok kişinin anladığı: öl",
+   "ozet": "En çok topluluğun kullandığı: öl · Ana Türkçe tahmini: öl · En çok kişinin anladığı: öl",
    "anahtar": [
     "ul",
     "vil",
@@ -16306,7 +16552,7 @@
    "ad": "öldür-",
    "alt": "kill",
    "yol": "sozluk/temel/oldur.md",
-   "ozet": "Ortak dil: ölür · Ana Türkçe tahmini: ölür · En çok kişinin anladığı: öldür",
+   "ozet": "En çok topluluğun kullandığı: ölür · Ana Türkçe tahmini: ölür · En çok kişinin anladığı: öldür",
    "anahtar": [
     "hiläär",
     "vĕler",
@@ -16332,7 +16578,7 @@
    "ad": "omuz",
    "alt": "shoulder",
    "yol": "sozluk/temel/omuz.md",
-   "ozet": "Ortak dil: egin · Ana Türkçe tahmini: egin · En çok kişinin anladığı: omuz",
+   "ozet": "En çok topluluğun kullandığı: egin · Ana Türkçe tahmini: egin · En çok kişinin anladığı: omuz",
    "anahtar": [
     "carın",
     "egin",
@@ -16363,7 +16609,7 @@
    "ad": "on",
    "alt": "ten",
    "yol": "sozluk/temel/on.md",
-   "ozet": "Ortak dil: on · Ana Türkçe tahmini: on · En çok kişinin anladığı: on",
+   "ozet": "En çok topluluğun kullandığı: on · Ana Türkçe tahmini: on · En çok kişinin anladığı: on",
    "anahtar": [
     "on",
     "oon",
@@ -16378,7 +16624,7 @@
    "ad": "önce",
    "alt": "before, earlier",
    "yol": "sozluk/temel/once.md",
-   "ozet": "Ortak dil: burun · Ana Türkçe tahmini: burun · En çok kişinin anladığı: önce",
+   "ozet": "En çok topluluğun kullandığı: burun · Ana Türkçe tahmini: burun · En çok kişinin anladığı: önce",
    "anahtar": [
     "avval",
     "boron",
@@ -16408,7 +16654,7 @@
    "ad": "onlar",
    "alt": "they",
    "yol": "sozluk/temel/onlar.md",
-   "ozet": "Ortak dil: olar · Ana Türkçe tahmini: olar · En çok kişinin anladığı: olar",
+   "ozet": "En çok topluluğun kullandığı: olar · Ana Türkçe tahmini: olar · En çok kişinin anladığı: olar",
    "anahtar": [
     "ala",
     "alar",
@@ -16433,7 +16679,7 @@
    "ad": "öp-",
    "alt": "kiss",
    "yol": "sozluk/temel/op.md",
-   "ozet": "Ortak dil: öp · Ana Türkçe tahmini: öp · En çok kişinin anladığı: öp",
+   "ozet": "En çok topluluğun kullandığı: öp · Ana Türkçe tahmini: öp · En çok kişinin anladığı: öp",
    "anahtar": [
     "ep",
     "okço",
@@ -16457,7 +16703,7 @@
    "ad": "orada",
    "alt": "there",
    "yol": "sozluk/temel/orada.md",
-   "ozet": "Ortak dil: anta · Ana Türkçe tahmini: anta · En çok kişinin anladığı: anda",
+   "ozet": "En çok topluluğun kullandığı: anta · Ana Türkçe tahmini: anta · En çok kişinin anladığı: anda",
    "anahtar": [
     "anda",
     "anta",
@@ -16478,7 +16724,7 @@
    "ad": "ördek",
    "alt": "duck",
    "yol": "sozluk/temel/ordek.md",
-   "ozet": "Ortak dil: ördek · Ana Türkçe tahmini: ördek · En çok kişinin anladığı: ördek",
+   "ozet": "En çok topluluğun kullandığı: ördek · Ana Türkçe tahmini: ördek · En çok kişinin anladığı: ördek",
    "anahtar": [
     "añıt",
     "babiş",
@@ -16510,7 +16756,7 @@
    "ad": "orman",
    "alt": "forest",
    "yol": "sozluk/temel/orman.md",
-   "ozet": "Ortak dil: orman · Ana Türkçe tahmini: orman · En çok kişinin anladığı: orman",
+   "ozet": "En çok topluluğun kullandığı: orman · Ana Türkçe tahmini: orman · En çok kişinin anladığı: orman",
    "anahtar": [
     "aaç",
     "arığ",
@@ -16533,7 +16779,7 @@
    "ad": "ört-",
    "alt": "cover",
    "yol": "sozluk/temel/ort.md",
-   "ozet": "Ortak dil: yap · Ana Türkçe tahmini: yap · En çok kişinin anladığı: yap",
+   "ozet": "En çok topluluğun kullandığı: yap · Ana Türkçe tahmini: yap · En çok kişinin anladığı: yap",
    "anahtar": [
     "cap",
     "dap",
@@ -16557,7 +16803,7 @@
    "ad": "örümcek",
    "alt": "spider",
    "yol": "sozluk/temel/orumcek.md",
-   "ozet": "Ortak dil: örümçek · Ana Türkçe tahmini: örümçik · En çok kişinin anladığı: örümçek",
+   "ozet": "En çok topluluğun kullandığı: örümçek · Ana Türkçe tahmini: örümçik · En çok kişinin anladığı: örümçek",
    "anahtar": [
     "ankabut",
     "biy",
@@ -16594,7 +16840,7 @@
    "ad": "ot",
    "alt": "grass",
    "yol": "sozluk/temel/ot.md",
-   "ozet": "Ortak dil: ot · Ana Türkçe tahmini: ot · En çok kişinin anladığı: ot",
+   "ozet": "En çok topluluğun kullandığı: ot · Ana Türkçe tahmini: ot · En çok kişinin anladığı: ot",
    "anahtar": [
     "kurăk",
     "oht",
@@ -16615,7 +16861,7 @@
    "ad": "otur-",
    "alt": "sit",
    "yol": "sozluk/temel/otur.md",
-   "ozet": "Ortak dil: olur · Ana Türkçe tahmini: olur · En çok kişinin anladığı: otur",
+   "ozet": "En çok topluluğun kullandığı: olur · Ana Türkçe tahmini: olur · En çok kişinin anladığı: otur",
    "anahtar": [
     "lar",
     "odur",
@@ -16638,7 +16884,7 @@
    "ad": "otuz",
    "alt": "thirty",
    "yol": "sozluk/temel/otuz.md",
-   "ozet": "Ortak dil: otuz · Ana Türkçe tahmini: otuz · En çok kişinin anladığı: otuz",
+   "ozet": "En çok topluluğun kullandığı: otuz · Ana Türkçe tahmini: otuz · En çok kişinin anladığı: otuz",
    "anahtar": [
     "hottuz",
     "odus",
@@ -16658,7 +16904,7 @@
    "ad": "oyna-",
    "alt": "play",
    "yol": "sozluk/temel/oyna.md",
-   "ozet": "Ortak dil: oyna · Ana Türkçe tahmini: oyna · En çok kişinin anladığı: oyna",
+   "ozet": "En çok topluluğun kullandığı: oyna · Ana Türkçe tahmini: oyna · En çok kişinin anladığı: oyna",
    "anahtar": [
     "oona",
     "oonnyoo",
@@ -16673,7 +16919,7 @@
    "ad": "parmak",
    "alt": "finger",
    "yol": "sozluk/temel/parmak.md",
-   "ozet": "Ortak dil: barmak · Ana Türkçe tahmini: barmak · En çok kişinin anladığı: barmak",
+   "ozet": "En çok topluluğun kullandığı: barmak · Ana Türkçe tahmini: barmak · En çok kişinin anladığı: barmak",
    "anahtar": [
     "barmak",
     "barmax",
@@ -16701,7 +16947,7 @@
    "ad": "renk",
    "alt": "colour",
    "yol": "sozluk/temel/renk.md",
-   "ozet": "Ortak dil: öñ · Ana Türkçe tahmini: öñ · En çok kişinin anladığı: öñ",
+   "ozet": "En çok topluluğun kullandığı: öñ · Ana Türkçe tahmini: öñ · En çok kişinin anladığı: öñ",
    "anahtar": [
     "boduğ",
     "boya",
@@ -16731,7 +16977,7 @@
    "ad": "sabah",
    "alt": "morning",
    "yol": "sozluk/temel/sabah.md",
-   "ozet": "Ortak dil: erten · Ana Türkçe tahmini: erte · En çok kişinin anladığı: erten",
+   "ozet": "En çok topluluğun kullandığı: erten · Ana Türkçe tahmini: erte · En çok kişinin anladığı: erten",
    "anahtar": [
     "ertalab",
     "ertden",
@@ -16755,7 +17001,7 @@
    "ad": "saç",
    "alt": "hair (head)",
    "yol": "sozluk/temel/sac.md",
-   "ozet": "Ortak dil: saç · Ana Türkçe tahmini: saç · En çok kişinin anladığı: saç",
+   "ozet": "En çok topluluğun kullandığı: saç · Ana Türkçe tahmini: saç · En çok kişinin anladığı: saç",
    "anahtar": [
     "as",
     "caç",
@@ -16776,7 +17022,7 @@
    "ad": "sağ (yön)",
    "alt": "right (side)",
    "yol": "sozluk/temel/sag.md",
-   "ozet": "Ortak dil: oñ · Ana Türkçe tahmini: oñ · En çok kişinin anladığı: oñ",
+   "ozet": "En çok topluluğun kullandığı: oñ · Ana Türkçe tahmini: oñ · En çok kişinin anladığı: oñ",
    "anahtar": [
     "bod",
     "oñ",
@@ -16793,7 +17039,7 @@
    "ad": "sakal",
    "alt": "beard",
    "yol": "sozluk/temel/sakal.md",
-   "ozet": "Ortak dil: sakal · Ana Türkçe tahmini: sakal · En çok kişinin anladığı: sakal",
+   "ozet": "En çok topluluğun kullandığı: sakal · Ana Türkçe tahmini: sakal · En çok kişinin anladığı: sakal",
    "anahtar": [
     "hakal",
     "saal",
@@ -16819,7 +17065,7 @@
    "ad": "sakla-",
    "alt": "hide",
    "yol": "sozluk/temel/sakla.md",
-   "ozet": "Ortak dil: yaşır · Ana Türkçe tahmini: yaşur · En çok kişinin anladığı: yaşır",
+   "ozet": "En çok topluluğun kullandığı: yaşır · Ana Türkçe tahmini: yaşur · En çok kişinin anladığı: yaşır",
    "anahtar": [
     "caşır",
     "dajır",
@@ -16851,7 +17097,7 @@
    "ad": "sarı",
    "alt": "yellow",
    "yol": "sozluk/temel/sari.md",
-   "ozet": "Ortak dil: sarığ · Ana Türkçe tahmini: sarığ · En çok kişinin anladığı: sarı",
+   "ozet": "En çok topluluğun kullandığı: sarığ · Ana Türkçe tahmini: sarığ · En çok kişinin anladığı: sarı",
    "anahtar": [
     "arağas",
     "hahıl",
@@ -16870,7 +17116,7 @@
    "ad": "sarımsak",
    "alt": "garlic",
    "yol": "sozluk/temel/sarimsak.md",
-   "ozet": "Ortak dil: sarımsak · Ana Türkçe tahmini: sarumsak · En çok kişinin anladığı: sarımsak",
+   "ozet": "En çok topluluğun kullandığı: sarımsak · Ana Türkçe tahmini: sarumsak · En çok kişinin anladığı: sarımsak",
    "anahtar": [
     "harımhak",
     "koş soguna",
@@ -16904,7 +17150,7 @@
    "ad": "sat-",
    "alt": "sell",
    "yol": "sozluk/temel/sat.md",
-   "ozet": "Ortak dil: sat · Ana Türkçe tahmini: sat · En çok kişinin anladığı: sat",
+   "ozet": "En çok topluluğun kullandığı: sat · Ana Türkçe tahmini: sat · En çok kişinin anladığı: sat",
    "anahtar": [
     "atılaa",
     "atıılaa",
@@ -16919,7 +17165,7 @@
    "ad": "say-",
    "alt": "count",
    "yol": "sozluk/temel/say.md",
-   "ozet": "Ortak dil: sana · Ana Türkçe tahmini: sana · En çok kişinin anladığı: say",
+   "ozet": "En çok topluluğun kullandığı: sana · Ana Türkçe tahmini: sana · En çok kişinin anladığı: say",
    "anahtar": [
     "aağ",
     "ak",
@@ -16935,7 +17181,7 @@
    "ad": "sekiz",
    "alt": "eight",
    "yol": "sozluk/temel/sekiz.md",
-   "ozet": "Ortak dil: sekiz · Ana Türkçe tahmini: sekiz · En çok kişinin anladığı: sekiz",
+   "ozet": "En çok topluluğun kullandığı: sekiz · Ana Türkçe tahmini: sekiz · En çok kişinin anladığı: sekiz",
    "anahtar": [
     "agıs",
     "ağıs",
@@ -16960,7 +17206,7 @@
    "ad": "sen",
    "alt": "you (singular)",
    "yol": "sozluk/temel/sen.md",
-   "ozet": "Ortak dil: sen · Ana Türkçe tahmini: sän · En çok kişinin anladığı: sen",
+   "ozet": "En çok topluluğun kullandığı: sen · Ana Türkçe tahmini: sän · En çok kişinin anladığı: sen",
    "anahtar": [
     "en",
     "esĕ",
@@ -16975,7 +17221,7 @@
    "ad": "serçe",
    "alt": "sparrow",
    "yol": "sozluk/temel/serce.md",
-   "ozet": "Ortak dil: çıpçık · Ana Türkçe tahmini: kuşgaç · En çok kişinin anladığı: jımçık",
+   "ozet": "En çok topluluğun kullandığı: çıpçık · Ana Türkçe tahmini: kuşgaç · En çok kişinin anladığı: jımçık",
    "anahtar": [
     "barabıay",
     "bora xökpeş",
@@ -17016,7 +17262,7 @@
    "ad": "sev-",
    "alt": "love",
    "yol": "sozluk/temel/sev.md",
-   "ozet": "Ortak dil: sav · Ana Türkçe tahmini: sev · En çok kişinin anladığı: sev",
+   "ozet": "En çok topluluğun kullandığı: sav · Ana Türkçe tahmini: sev · En çok kişinin anladığı: sev",
    "anahtar": [
     "höy",
     "sav",
@@ -17036,7 +17282,7 @@
    "ad": "sevin-",
    "alt": "rejoice",
    "yol": "sozluk/temel/sevin.md",
-   "ozet": "Ortak dil: sevin · Ana Türkçe tahmini: sävin · En çok kişinin anladığı: sevin",
+   "ozet": "En çok topluluğun kullandığı: sevin · Ana Türkçe tahmini: sävin · En çok kişinin anladığı: sevin",
    "anahtar": [
     "höyön",
     "kuan",
@@ -17062,7 +17308,7 @@
    "ad": "sıcak",
    "alt": "hot",
    "yol": "sozluk/temel/sicak.md",
-   "ozet": "Ortak dil: isig · Ana Türkçe tahmini: isig · En çok kişinin anladığı: issik",
+   "ozet": "En çok topluluğun kullandığı: isig · Ana Türkçe tahmini: isig · En çok kişinin anladığı: issik",
    "anahtar": [
     "ese",
     "esse",
@@ -17089,7 +17335,7 @@
    "ad": "sıçra-",
    "alt": "jump",
    "yol": "sozluk/temel/sicra.md",
-   "ozet": "Ortak dil: sekir · Ana Türkçe tahmini: sekri · En çok kişinin anladığı: sekir",
+   "ozet": "En çok topluluğun kullandığı: sekir · Ana Türkçe tahmini: sekri · En çok kişinin anladığı: sekir",
    "anahtar": [
     "atla",
     "atıl",
@@ -17115,7 +17361,7 @@
    "ad": "şimdi",
    "alt": "now",
    "yol": "sozluk/temel/simdi.md",
-   "ozet": "Ortak dil: endi · Ana Türkçe tahmini: amtı · En çok kişinin anladığı: şimdi",
+   "ozet": "En çok topluluğun kullandığı: endi · Ana Türkçe tahmini: amtı · En çok kişinin anladığı: şimdi",
    "anahtar": [
     "am",
     "amdı",
@@ -17147,7 +17393,7 @@
    "ad": "şimşek",
    "alt": "lightning",
    "yol": "sozluk/temel/simsek.md",
-   "ozet": "Ortak dil: yaşın · Ana Türkçe tahmini: yaşın · En çok kişinin anladığı: şimşek",
+   "ozet": "En çok topluluğun kullandığı: yaşın · Ana Türkçe tahmini: yaşın · En çok kişinin anladığı: şimşek",
    "anahtar": [
     "ildırım",
     "jalkın",
@@ -17191,7 +17437,7 @@
    "ad": "sinek",
    "alt": "fly (insect)",
    "yol": "sozluk/temel/sinek.md",
-   "ozet": "Ortak dil: çibin · Ana Türkçe tahmini: çibin · En çok kişinin anladığı: sinek",
+   "ozet": "En çok topluluğun kullandığı: çibin · Ana Türkçe tahmini: çibin · En çok kişinin anladığı: sinek",
    "anahtar": [
     "cibin",
     "gudğu",
@@ -17218,7 +17464,7 @@
    "ad": "sırt",
    "alt": "back",
    "yol": "sozluk/temel/sirt.md",
-   "ozet": "Ortak dil: arka · Ana Türkçe tahmini: arka · En çok kişinin anladığı: arka",
+   "ozet": "En çok topluluğun kullandığı: arka · Ana Türkçe tahmini: arka · En çok kişinin anladığı: arka",
    "anahtar": [
     "arka",
     "arxa",
@@ -17240,7 +17486,7 @@
    "ad": "şiş-",
    "alt": "swell",
    "yol": "sozluk/temel/sis.md",
-   "ozet": "Ortak dil: şış · Ana Türkçe tahmini: sış · En çok kişinin anladığı: şiş",
+   "ozet": "En çok topluluğun kullandığı: şış · Ana Türkçe tahmini: sış · En çok kişinin anladığı: şiş",
    "anahtar": [
     "is",
     "işşä",
@@ -17263,7 +17509,7 @@
    "ad": "siz",
    "alt": "you (plural; polite)",
    "yol": "sozluk/temel/siz.md",
-   "ozet": "Ortak dil: siz · Ana Türkçe tahmini: siz · En çok kişinin anladığı: siz",
+   "ozet": "En çok topluluğun kullandığı: siz · Ana Türkçe tahmini: siz · En çok kişinin anladığı: siz",
    "anahtar": [
     "ehigi",
     "esir",
@@ -17281,7 +17527,7 @@
    "ad": "soğan",
    "alt": "onion",
    "yol": "sozluk/temel/sogan.md",
-   "ozet": "Ortak dil: sogan · Ana Türkçe tahmini: sogun · En çok kişinin anladığı: soğan",
+   "ozet": "En çok topluluğun kullandığı: sogan · Ana Türkçe tahmini: sogun · En çok kişinin anladığı: soğan",
    "anahtar": [
     "huğan",
     "luk",
@@ -17315,7 +17561,7 @@
    "ad": "soğuk",
    "alt": "cold",
    "yol": "sozluk/temel/soguk.md",
-   "ozet": "Ortak dil: soğuk · Ana Türkçe tahmini: soğık · En çok kişinin anladığı: soğuk",
+   "ozet": "En çok topluluğun kullandığı: soğuk · Ana Türkçe tahmini: soğık · En çok kişinin anladığı: soğuk",
    "anahtar": [
     "hıwık",
     "sivĕ",
@@ -17339,7 +17585,7 @@
    "ad": "sol",
    "alt": "left (side)",
    "yol": "sozluk/temel/sol.md",
-   "ozet": "Ortak dil: sol · Ana Türkçe tahmini: sol · En çok kişinin anladığı: sol",
+   "ozet": "En çok topluluğun kullandığı: sol · Ana Türkçe tahmini: sol · En çok kişinin anladığı: sol",
    "anahtar": [
     "hul",
     "kañas",
@@ -17354,7 +17600,7 @@
    "ad": "sonra",
    "alt": "after, later",
    "yol": "sozluk/temel/sonra.md",
-   "ozet": "Ortak dil: soñ · Ana Türkçe tahmini: soñ · En çok kişinin anladığı: soñra",
+   "ozet": "En çok topluluğun kullandığı: soñ · Ana Türkçe tahmini: soñ · En çok kişinin anladığı: soñra",
    "anahtar": [
     "huñ",
     "keyin",
@@ -17372,7 +17618,7 @@
    "ad": "sor-",
    "alt": "ask",
    "yol": "sozluk/temel/sor.md",
-   "ozet": "Ortak dil: sora · Ana Türkçe tahmini: sora · En çok kişinin anladığı: sor",
+   "ozet": "En çok topluluğun kullandığı: sora · Ana Türkçe tahmini: sora · En çok kişinin anladığı: sor",
    "anahtar": [
     "dile",
     "dilä",
@@ -17395,7 +17641,7 @@
    "ad": "söyle-, konuş-",
    "alt": "speak, tell",
    "yol": "sozluk/temel/soyle.md",
-   "ozet": "Ortak dil: sözle · Ana Türkçe tahmini: kele · En çok kişinin anladığı: söyle",
+   "ozet": "En çok topluluğun kullandığı: sözle · Ana Türkçe tahmini: kele · En çok kişinin anladığı: söyle",
    "anahtar": [
     "gapir",
     "geple",
@@ -17423,7 +17669,7 @@
    "ad": "şu, o (işaret)",
    "alt": "that (demonstrative)",
    "yol": "sozluk/temel/su-isaret.md",
-   "ozet": "Ortak dil: ol · Ana Türkçe tahmini: ol · En çok kişinin anladığı: o",
+   "ozet": "En çok topluluğun kullandığı: ol · Ana Türkçe tahmini: ol · En çok kişinin anladığı: o",
    "anahtar": [
     "al",
     "bili",
@@ -17451,7 +17697,7 @@
    "ad": "su",
    "alt": "water",
    "yol": "sozluk/temel/su.md",
-   "ozet": "Ortak dil: suw · Ana Türkçe tahmini: sub · En çok kişinin anladığı: su",
+   "ozet": "En çok topluluğun kullandığı: suw · Ana Türkçe tahmini: sub · En çok kişinin anladığı: su",
    "anahtar": [
     "hıw",
     "su",
@@ -17469,7 +17715,7 @@
    "ad": "süpür-",
    "alt": "sweep",
    "yol": "sozluk/temel/supur.md",
-   "ozet": "Ortak dil: sipir · Ana Türkçe tahmini: sipir · En çok kişinin anladığı: süpür",
+   "ozet": "En çok topluluğun kullandığı: sipir · Ana Türkçe tahmini: sipir · En çok kişinin anladığı: süpür",
    "anahtar": [
     "heper",
     "mäniktää",
@@ -17499,7 +17745,7 @@
    "ad": "süt",
    "alt": "milk",
    "yol": "sozluk/temel/sut.md",
-   "ozet": "Ortak dil: süt · Ana Türkçe tahmini: süt · En çok kişinin anladığı: süt",
+   "ozet": "En çok topluluğun kullandığı: süt · Ana Türkçe tahmini: süt · En çok kişinin anladığı: süt",
    "anahtar": [
     "höt",
     "sid",
@@ -17514,10 +17760,29 @@
   },
   {
    "t": "kavram",
+   "ad": "san-, tahmin et-",
+   "alt": "suppose, guess",
+   "yol": "sozluk/temel/tahmin.md",
+   "ozet": "En çok topluluğun kullandığı: san · Ana Türkçe tahmini: san · En çok kişinin anladığı: san",
+   "anahtar": [
+    "bojomol",
+    "bolja",
+    "farazla",
+    "molco",
+    "päräz",
+    "san",
+    "tahmin",
+    "taxmin",
+    "täxmin",
+    "çamila"
+   ]
+  },
+  {
+   "t": "kavram",
    "ad": "Tanrı",
    "alt": "god",
    "yol": "sozluk/temel/tanri.md",
-   "ozet": "Ortak dil: täñri · Ana Türkçe tahmini: teñri · En çok kişinin anladığı: tenri",
+   "ozet": "En çok topluluğun kullandığı: täñri · Ana Türkçe tahmini: teñri · En çok kişinin anladığı: tenri",
    "anahtar": [
     "alda",
     "alla",
@@ -17566,7 +17831,7 @@
    "ad": "taş",
    "alt": "stone",
    "yol": "sozluk/temel/tas.md",
-   "ozet": "Ortak dil: taş · Ana Türkçe tahmini: taş · En çok kişinin anladığı: taş",
+   "ozet": "En çok topluluğun kullandığı: taş · Ana Türkçe tahmini: taş · En çok kişinin anladığı: taş",
    "anahtar": [
     "daş",
     "taas",
@@ -17582,7 +17847,7 @@
    "ad": "tatlı",
    "alt": "sweet",
    "yol": "sozluk/temel/tatli.md",
-   "ozet": "Ortak dil: tatlı · Ana Türkçe tahmini: tatığlığ · En çok kişinin anladığı: tatlı",
+   "ozet": "En çok topluluğun kullandığı: tatlı · Ana Türkçe tahmini: tatığlığ · En çok kişinin anladığı: tatlı",
    "anahtar": [
     "minnyiges",
     "pılak",
@@ -17610,7 +17875,7 @@
    "ad": "tavşan",
    "alt": "rabbit, hare",
    "yol": "sozluk/temel/tavsan.md",
-   "ozet": "Ortak dil: kuyan · Ana Türkçe tahmini: tavışgan · En çok kişinin anladığı: tavşan",
+   "ozet": "En çok topluluğun kullandığı: kuyan · Ana Türkçe tahmini: tavışgan · En çok kişinin anladığı: tavşan",
    "anahtar": [
     "dovşan",
     "dowşan",
@@ -17651,7 +17916,7 @@
    "ad": "tavuk",
    "alt": "chicken, hen",
    "yol": "sozluk/temel/tavuk.md",
-   "ozet": "Ortak dil: tavık · Ana Türkçe tahmini: takıgu · En çok kişinin anladığı: tavuk",
+   "ozet": "En çok topluluğun kullandığı: tavık · Ana Türkçe tahmini: takıgu · En çok kişinin anladığı: tavuk",
    "anahtar": [
     "cücä",
     "dagaa",
@@ -17696,7 +17961,7 @@
    "ad": "ter",
    "alt": "sweat",
    "yol": "sozluk/temel/ter.md",
-   "ozet": "Ortak dil: ter · Ana Türkçe tahmini: ter · En çok kişinin anladığı: ter",
+   "ozet": "En çok topluluğun kullandığı: ter · Ana Türkçe tahmini: ter · En çok kişinin anladığı: ter",
    "anahtar": [
     "der",
     "dir",
@@ -17712,7 +17977,7 @@
    "ad": "tilki",
    "alt": "fox",
    "yol": "sozluk/temel/tilki.md",
-   "ozet": "Ortak dil: tilki · Ana Türkçe tahmini: tilkü · En çok kişinin anladığı: tilki",
+   "ozet": "En çok topluluğun kullandığı: tilki · Ana Türkçe tahmini: tilkü · En çok kişinin anladığı: tilki",
    "anahtar": [
     "dilgi",
     "dülgü",
@@ -17743,7 +18008,7 @@
    "ad": "tırnak",
    "alt": "fingernail",
    "yol": "sozluk/temel/tirnak.md",
-   "ozet": "Ortak dil: tırnak · Ana Türkçe tahmini: tırñak · En çok kişinin anladığı: tırnak",
+   "ozet": "En çok topluluğun kullandığı: tırnak · Ana Türkçe tahmini: tırñak · En çok kişinin anladığı: tırnak",
    "anahtar": [
     "dırbak",
     "dırgak",
@@ -17769,7 +18034,7 @@
    "ad": "tohum",
    "alt": "seed",
    "yol": "sozluk/temel/tohum.md",
-   "ozet": "Ortak dil: uruğ · Ana Türkçe tahmini: uruğ · En çok kişinin anladığı: uruğ",
+   "ozet": "En çok topluluğun kullandığı: uruğ · Ana Türkçe tahmini: uruğ · En çok kişinin anladığı: uruğ",
    "anahtar": [
     "orlok",
     "orlık",
@@ -17789,7 +18054,7 @@
    "ad": "toynak",
    "alt": "hoof",
    "yol": "sozluk/temel/toynak.md",
-   "ozet": "Ortak dil: tuyak · Ana Türkçe tahmini: tuyug · En çok kişinin anladığı: tuyak",
+   "ozet": "En çok topluluğun kullandığı: tuyak · Ana Türkçe tahmini: tuyug · En çok kişinin anladığı: tuyak",
    "anahtar": [
     "durax",
     "duyug",
@@ -17824,7 +18089,7 @@
    "ad": "toz",
    "alt": "dust",
    "yol": "sozluk/temel/toz.md",
-   "ozet": "Ortak dil: toz · Ana Türkçe tahmini: toz · En çok kişinin anladığı: toz",
+   "ozet": "En çok topluluğun kullandığı: toz · Ana Türkçe tahmini: toz · En çok kişinin anladığı: toz",
    "anahtar": [
     "buku",
     "doozun",
@@ -17849,7 +18114,7 @@
    "ad": "tükür-",
    "alt": "spit",
    "yol": "sozluk/temel/tukur.md",
-   "ozet": "Ortak dil: tükür · Ana Türkçe tahmini: tükür · En çok kişinin anladığı: tükür",
+   "ozet": "En çok topluluğun kullandığı: tükür · Ana Türkçe tahmini: tükür · En çok kişinin anladığı: tükür",
    "anahtar": [
     "sillee",
     "sod",
@@ -17873,7 +18138,7 @@
    "ad": "dur-/tur-",
    "alt": "stand",
    "yol": "sozluk/temel/tur.md",
-   "ozet": "Ortak dil: tur · Ana Türkçe tahmini: tur · En çok kişinin anladığı: tur",
+   "ozet": "En çok topluluğun kullandığı: tur · Ana Türkçe tahmini: tur · En çok kişinin anladığı: tur",
    "anahtar": [
     "dur",
     "dır",
@@ -17887,7 +18152,7 @@
    "ad": "turna",
    "alt": "crane",
    "yol": "sozluk/temel/turna.md",
-   "ozet": "Ortak dil: turna · Ana Türkçe tahmini: turya · En çok kişinin anladığı: turna",
+   "ozet": "En çok topluluğun kullandığı: turna · Ana Türkçe tahmini: turya · En çok kişinin anladığı: turna",
    "anahtar": [
     "durna",
     "duruyaa",
@@ -17911,7 +18176,7 @@
    "ad": "tut-",
    "alt": "hold, grasp",
    "yol": "sozluk/temel/tut.md",
-   "ozet": "Ortak dil: tut · Ana Türkçe tahmini: tut · En çok kişinin anladığı: tut",
+   "ozet": "En çok topluluğun kullandığı: tut · Ana Türkçe tahmini: tut · En çok kişinin anladığı: tut",
    "anahtar": [
     "dut, tut",
     "tot",
@@ -17925,7 +18190,7 @@
    "ad": "tüy",
    "alt": "feather",
    "yol": "sozluk/temel/tuy.md",
-   "ozet": "Ortak dil: tük · Ana Türkçe tahmini: tü · En çok kişinin anladığı: tüy",
+   "ozet": "En çok topluluğun kullandığı: tük · Ana Türkçe tahmini: tü · En çok kişinin anladığı: tüy",
    "anahtar": [
     "kanat",
     "kanatlı tük",
@@ -17946,7 +18211,7 @@
    "ad": "tuz",
    "alt": "salt",
    "yol": "sozluk/temel/tuz.md",
-   "ozet": "Ortak dil: tuz · Ana Türkçe tahmini: tuz · En çok kişinin anladığı: tuz",
+   "ozet": "En çok topluluğun kullandığı: tuz · Ana Türkçe tahmini: tuz · En çok kişinin anladığı: tuz",
    "anahtar": [
     "dus",
     "duz",
@@ -17964,7 +18229,7 @@
    "ad": "uç-",
    "alt": "fly",
    "yol": "sozluk/temel/uc-fiil.md",
-   "ozet": "Ortak dil: uç · Ana Türkçe tahmini: uç · En çok kişinin anladığı: uç",
+   "ozet": "En çok topluluğun kullandığı: uç · Ana Türkçe tahmini: uç · En çok kişinin anladığı: uç",
    "anahtar": [
     "köt",
     "os",
@@ -17981,7 +18246,7 @@
    "ad": "üç",
    "alt": "three",
    "yol": "sozluk/temel/uc.md",
-   "ozet": "Ortak dil: üç · Ana Türkçe tahmini: üç · En çok kişinin anladığı: üç",
+   "ozet": "En çok topluluğun kullandığı: üç · Ana Türkçe tahmini: üç · En çok kişinin anladığı: üç",
    "anahtar": [
     "uç",
     "uş",
@@ -17999,7 +18264,7 @@
    "ad": "üfle-",
    "alt": "blow",
    "yol": "sozluk/temel/ufle.md",
-   "ozet": "Ortak dil: es · Ana Türkçe tahmini: ür · En çok kişinin anladığı: es",
+   "ozet": "En çok topluluğun kullandığı: es · Ana Türkçe tahmini: ür · En çok kişinin anladığı: es",
    "anahtar": [
     "es",
     "eş",
@@ -18023,7 +18288,7 @@
    "ad": "un",
    "alt": "flour",
    "yol": "sozluk/temel/un.md",
-   "ozet": "Ortak dil: un · Ana Türkçe tahmini: un · En çok kişinin anladığı: un",
+   "ozet": "En çok topluluğun kullandığı: un · Ana Türkçe tahmini: un · En çok kişinin anladığı: un",
    "anahtar": [
     "burduk",
     "dalgan",
@@ -18045,7 +18310,7 @@
    "ad": "unut-",
    "alt": "forget",
    "yol": "sozluk/temel/unut.md",
-   "ozet": "Ortak dil: unıt · Ana Türkçe tahmini: unıt · En çok kişinin anladığı: unut",
+   "ozet": "En çok topluluğun kullandığı: unıt · Ana Türkçe tahmini: unıt · En çok kişinin anladığı: unut",
    "anahtar": [
     "man",
     "onot",
@@ -18065,7 +18330,7 @@
    "ad": "uyu-",
    "alt": "sleep",
    "yol": "sozluk/temel/uyu.md",
-   "ozet": "Ortak dil: udu · Ana Türkçe tahmini: udı · En çok kişinin anladığı: uyu",
+   "ozet": "En çok topluluğun kullandığı: udu · Ana Türkçe tahmini: udı · En çok kişinin anladığı: uyu",
    "anahtar": [
     "cukla",
     "udu",
@@ -18093,7 +18358,7 @@
    "ad": "uzak",
    "alt": "far",
    "yol": "sozluk/temel/uzak.md",
-   "ozet": "Ortak dil: ırak · Ana Türkçe tahmini: ırak · En çok kişinin anladığı: uzak",
+   "ozet": "En çok topluluğun kullandığı: ırak · Ana Türkçe tahmini: ırak · En çok kişinin anladığı: uzak",
    "anahtar": [
     "hıraak",
     "inşe",
@@ -18114,7 +18379,7 @@
    "ad": "üzüm",
    "alt": "grape",
    "yol": "sozluk/temel/uzum.md",
-   "ozet": "Ortak dil: üzüm · Ana Türkçe tahmini: üzüm · En çok kişinin anladığı: üzüm",
+   "ozet": "En çok topluluğun kullandığı: üzüm · Ana Türkçe tahmini: üzüm · En çok kişinin anladığı: üzüm",
    "anahtar": [
     "añgur",
     "borla",
@@ -18143,7 +18408,7 @@
    "ad": "uzun",
    "alt": "long",
    "yol": "sozluk/temel/uzun.md",
-   "ozet": "Ortak dil: uzun · Ana Türkçe tahmini: uzun · En çok kişinin anladığı: uzun",
+   "ozet": "En çok topluluğun kullandığı: uzun · Ana Türkçe tahmini: uzun · En çok kişinin anladığı: uzun",
    "anahtar": [
     "ozon",
     "ozın",
@@ -18159,7 +18424,7 @@
    "ad": "var",
    "alt": "existent, there is",
    "yol": "sozluk/temel/var.md",
-   "ozet": "Ortak dil: bar · Ana Türkçe tahmini: bar · En çok kişinin anladığı: bar",
+   "ozet": "En çok topluluğun kullandığı: bar · Ana Türkçe tahmini: bar · En çok kişinin anladığı: bar",
    "anahtar": [
     "baar",
     "bar",
@@ -18176,7 +18441,7 @@
    "ad": "ver-",
    "alt": "give",
    "yol": "sozluk/temel/ver.md",
-   "ozet": "Ortak dil: ber · Ana Türkçe tahmini: ber · En çok kişinin anladığı: ber",
+   "ozet": "En çok topluluğun kullandığı: ber · Ana Türkçe tahmini: ber · En çok kişinin anladığı: ber",
    "anahtar": [
     "ber",
     "bier",
@@ -18195,7 +18460,7 @@
    "ad": "vur-",
    "alt": "hit, beat",
    "yol": "sozluk/temel/vur.md",
-   "ozet": "Ortak dil: ur · Ana Türkçe tahmini: şap · En çok kişinin anladığı: ur",
+   "ozet": "En çok topluluğun kullandığı: ur · Ana Türkçe tahmini: şap · En çok kişinin anladığı: ur",
    "anahtar": [
     "döv",
     "huğ",
@@ -18218,7 +18483,7 @@
    "ad": "yağ",
    "alt": "fat, grease",
    "yol": "sozluk/temel/yag.md",
-   "ozet": "Ortak dil: yağ · Ana Türkçe tahmini: yağ · En çok kişinin anladığı: yağ",
+   "ozet": "En çok topluluğun kullandığı: yağ · Ana Türkçe tahmini: yağ · En çok kişinin anladığı: yağ",
    "anahtar": [
     "hıa",
     "jaw",
@@ -18241,7 +18506,7 @@
    "ad": "yağmur",
    "alt": "rain",
    "yol": "sozluk/temel/yagmur.md",
-   "ozet": "Ortak dil: yağmır · Ana Türkçe tahmini: yağmur · En çok kişinin anladığı: yağmur",
+   "ozet": "En çok topluluğun kullandığı: yağmır · Ana Türkçe tahmini: yağmur · En çok kişinin anladığı: yağmur",
    "anahtar": [
     "dañmır",
     "hamıır",
@@ -18270,7 +18535,7 @@
    "ad": "yakın",
    "alt": "near",
    "yol": "sozluk/temel/yakin.md",
-   "ozet": "Ortak dil: yakın · Ana Türkçe tahmini: yağuk · En çok kişinin anladığı: yakın",
+   "ozet": "En çok topluluğun kullandığı: yakın · Ana Türkçe tahmini: yağuk · En çok kişinin anladığı: yakın",
    "anahtar": [
     "cuwuk",
     "jakın",
@@ -18299,7 +18564,7 @@
    "ad": "yala-",
    "alt": "lick",
    "yol": "sozluk/temel/yala.md",
-   "ozet": "Ortak dil: yala · Ana Türkçe tahmini: yalğa · En çok kişinin anladığı: yala",
+   "ozet": "En çok topluluğun kullandığı: yala · Ana Türkçe tahmini: yalğa · En çok kişinin anladığı: yala",
    "anahtar": [
     "cala",
     "dala",
@@ -18319,7 +18584,7 @@
    "ad": "yan-",
    "alt": "burn (intr.)",
    "yol": "sozluk/temel/yan.md",
-   "ozet": "Ortak dil: yan · Ana Türkçe tahmini: yan · En çok kişinin anladığı: yan",
+   "ozet": "En çok topluluğun kullandığı: yan · Ana Türkçe tahmini: yan · En çok kişinin anladığı: yan",
    "anahtar": [
     "can",
     "güdeeriy",
@@ -18339,7 +18604,7 @@
    "ad": "yanak",
    "alt": "cheek",
    "yol": "sozluk/temel/yanak.md",
-   "ozet": "Ortak dil: yanak · Ana Türkçe tahmini: yanak · En çok kişinin anladığı: yanak",
+   "ozet": "En çok topluluğun kullandığı: yanak · Ana Türkçe tahmini: yanak · En çok kişinin anladığı: yanak",
    "anahtar": [
     "bet",
     "cayak",
@@ -18365,7 +18630,7 @@
    "ad": "yap-",
    "alt": "make",
    "yol": "sozluk/temel/yap.md",
-   "ozet": "Ortak dil: yasa · Ana Türkçe tahmini: kil · En çok kişinin anladığı: yap",
+   "ozet": "En çok topluluğun kullandığı: yasa · Ana Türkçe tahmini: kil · En çok kişinin anladığı: yap",
    "anahtar": [
     "et",
     "eşlä",
@@ -18386,7 +18651,7 @@
    "ad": "yaprak",
    "alt": "leaf",
    "yol": "sozluk/temel/yaprak.md",
-   "ozet": "Ortak dil: yapırak · Ana Türkçe tahmini: yapırğak · En çok kişinin anladığı: yaprak",
+   "ozet": "En çok topluluğun kullandığı: yapırak · Ana Türkçe tahmini: yapırğak · En çok kişinin anladığı: yaprak",
    "anahtar": [
     "bür",
     "bürü",
@@ -18414,7 +18679,7 @@
    "ad": "yarın",
    "alt": "tomorrow",
    "yol": "sozluk/temel/yarin.md",
-   "ozet": "Ortak dil: erten · Ana Türkçe tahmini: yarın · En çok kişinin anladığı: yarın",
+   "ozet": "En çok topluluğun kullandığı: erten · Ana Türkçe tahmini: yarın · En çok kişinin anladığı: yarın",
    "anahtar": [
     "daarta",
     "eetä",
@@ -18442,7 +18707,7 @@
    "ad": "yaşa-",
    "alt": "live",
    "yol": "sozluk/temel/yasa.md",
-   "ozet": "Ortak dil: yaşa · Ana Türkçe tahmini: yaşa · En çok kişinin anladığı: yaşa",
+   "ozet": "En çok topluluğun kullandığı: yaşa · Ana Türkçe tahmini: yaşa · En çok kişinin anladığı: yaşa",
    "anahtar": [
     "caşa",
     "dat",
@@ -18467,7 +18732,7 @@
    "ad": "yastık",
    "alt": "pillow",
    "yol": "sozluk/temel/yastik.md",
-   "ozet": "Ortak dil: yastık · Ana Türkçe tahmini: yastuk · En çok kişinin anladığı: yastık",
+   "ozet": "En çok topluluğun kullandığı: yastık · Ana Türkçe tahmini: yastuk · En çok kişinin anladığı: yastık",
    "anahtar": [
     "balıs",
     "balış",
@@ -18501,7 +18766,7 @@
    "ad": "yat-",
    "alt": "lie down",
    "yol": "sozluk/temel/yat.md",
-   "ozet": "Ortak dil: yat · Ana Türkçe tahmini: yat · En çok kişinin anladığı: yat",
+   "ozet": "En çok topluluğun kullandığı: yat · Ana Türkçe tahmini: yat · En çok kişinin anladığı: yat",
    "anahtar": [
     "cat",
     "dat",
@@ -18524,7 +18789,7 @@
    "ad": "yay (silah)",
    "alt": "bow (weapon)",
    "yol": "sozluk/temel/yay-silah.md",
-   "ozet": "Ortak dil: ya · Ana Türkçe tahmini: ya · En çok kişinin anladığı: yay",
+   "ozet": "En çok topluluğun kullandığı: ya · Ana Türkçe tahmini: ya · En çok kişinin anladığı: yay",
    "anahtar": [
     "aya",
     "ca",
@@ -18563,7 +18828,7 @@
    "ad": "yaz",
    "alt": "summer",
    "yol": "sozluk/temel/yaz-mevsim.md",
-   "ozet": "Ortak dil: yay · Ana Türkçe tahmini: yay · En çok kişinin anladığı: yaz",
+   "ozet": "En çok topluluğun kullandığı: yay · Ana Türkçe tahmini: yay · En çok kişinin anladığı: yaz",
    "anahtar": [
     "cay",
     "cäy",
@@ -18590,7 +18855,7 @@
    "ad": "yaz-",
    "alt": "write",
    "yol": "sozluk/temel/yaz.md",
-   "ozet": "Ortak dil: yaz · Ana Türkçe tahmini: yaz · En çok kişinin anladığı: yaz",
+   "ozet": "En çok topluluğun kullandığı: yaz · Ana Türkçe tahmini: yaz · En çok kişinin anladığı: yaz",
    "anahtar": [
     "biji",
     "biti",
@@ -18615,7 +18880,7 @@
    "ad": "ye-",
    "alt": "eat",
    "yol": "sozluk/temel/ye.md",
-   "ozet": "Ortak dil: ye · Ana Türkçe tahmini: ye · En çok kişinin anladığı: ye",
+   "ozet": "En çok topluluğun kullandığı: ye · Ana Türkçe tahmini: ye · En çok kişinin anladığı: ye",
    "anahtar": [
     "ahaa",
     "ajan",
@@ -18637,7 +18902,7 @@
    "ad": "yedi",
    "alt": "seven",
    "yol": "sozluk/temel/yedi.md",
-   "ozet": "Ortak dil: yeti · Ana Türkçe tahmini: yeti · En çok kişinin anladığı: yeti",
+   "ozet": "En çok topluluğun kullandığı: yeti · Ana Türkçe tahmini: yeti · En çok kişinin anladığı: yeti",
    "anahtar": [
     "ceti",
     "cetä",
@@ -18666,7 +18931,7 @@
    "ad": "yel",
    "alt": "wind",
    "yol": "sozluk/temel/yel.md",
-   "ozet": "Ortak dil: yel · Ana Türkçe tahmini: yel · En çok kişinin anladığı: yel",
+   "ozet": "En çok topluluğun kullandığı: yel · Ana Türkçe tahmini: yel · En çok kişinin anladığı: yel",
    "anahtar": [
     "cel",
     "cil",
@@ -18686,7 +18951,7 @@
    "ad": "yele",
    "alt": "mane",
    "yol": "sozluk/temel/yele.md",
-   "ozet": "Ortak dil: yal · Ana Türkçe tahmini: yalıg · En çok kişinin anladığı: yal",
+   "ozet": "En çok topluluğun kullandığı: yal · Ana Türkçe tahmini: yalıg · En çok kişinin anladığı: yal",
    "anahtar": [
     "cal",
     "elä",
@@ -18716,7 +18981,7 @@
    "ad": "yeni",
    "alt": "new",
    "yol": "sozluk/temel/yeni.md",
-   "ozet": "Ortak dil: yañı · Ana Türkçe tahmini: yañı · En çok kişinin anladığı: yeñi",
+   "ozet": "En çok topluluğun kullandığı: yañı · Ana Türkçe tahmini: yañı · En çok kişinin anladığı: yeñi",
    "anahtar": [
     "dañı",
     "haña",
@@ -18740,7 +19005,7 @@
    "ad": "yer",
    "alt": "earth, ground, place",
    "yol": "sozluk/temel/yer.md",
-   "ozet": "Ortak dil: yer · Ana Türkçe tahmini: yer · En çok kişinin anladığı: yer",
+   "ozet": "En çok topluluğun kullandığı: yer · Ana Türkçe tahmini: yer · En çok kişinin anladığı: yer",
    "anahtar": [
     "cer",
     "cir",
@@ -18763,7 +19028,7 @@
    "ad": "yeşil",
    "alt": "green",
    "yol": "sozluk/temel/yesil.md",
-   "ozet": "Ortak dil: yaşıl · Ana Türkçe tahmini: yaşıl · En çok kişinin anladığı: yaşıl",
+   "ozet": "En çok topluluğun kullandığı: yaşıl · Ana Türkçe tahmini: yaşıl · En çok kişinin anladığı: yaşıl",
    "anahtar": [
     "dajıl",
     "jasıl",
@@ -18790,7 +19055,7 @@
    "ad": "yıka-",
    "alt": "wash",
    "yol": "sozluk/temel/yika.md",
-   "ozet": "Ortak dil: yu · Ana Türkçe tahmini: yu · En çok kişinin anladığı: yu",
+   "ozet": "En çok topluluğun kullandığı: yu · Ana Türkçe tahmini: yu · En çok kişinin anladığı: yu",
    "anahtar": [
     "dun",
     "huuy",
@@ -18817,7 +19082,7 @@
    "ad": "yıl",
    "alt": "year",
    "yol": "sozluk/temel/yil.md",
-   "ozet": "Ortak dil: yıl · Ana Türkçe tahmini: yıl · En çok kişinin anladığı: yıl",
+   "ozet": "En çok topluluğun kullandığı: yıl · Ana Türkçe tahmini: yıl · En çok kişinin anladığı: yıl",
    "anahtar": [
     "cıl",
     "dıl",
@@ -18837,7 +19102,7 @@
    "ad": "yılan",
    "alt": "snake",
    "yol": "sozluk/temel/yilan.md",
-   "ozet": "Ortak dil: yılan · Ana Türkçe tahmini: yılan · En çok kişinin anladığı: yılan",
+   "ozet": "En çok topluluğun kullandığı: yılan · Ana Türkçe tahmini: yılan · En çok kişinin anladığı: yılan",
    "anahtar": [
     "dılan",
     "ilan",
@@ -18856,7 +19121,7 @@
    "ad": "yıldız",
    "alt": "star",
    "yol": "sozluk/temel/yildiz.md",
-   "ozet": "Ortak dil: yultuz · Ana Türkçe tahmini: yultuz · En çok kişinin anladığı: yulduz",
+   "ozet": "En çok topluluğun kullandığı: yultuz · Ana Türkçe tahmini: yultuz · En çok kişinin anladığı: yulduz",
    "anahtar": [
     "dıldıs",
     "hulus",
@@ -18885,7 +19150,7 @@
    "ad": "yirmi",
    "alt": "twenty",
    "yol": "sozluk/temel/yirmi.md",
-   "ozet": "Ortak dil: yigirmi · Ana Türkçe tahmini: yegirmi · En çok kişinin anladığı: yigirmi",
+   "ozet": "En çok topluluğun kullandığı: yigirmi · Ana Türkçe tahmini: yegirmi · En çok kişinin anladığı: yigirmi",
    "anahtar": [
     "cıyırma",
     "hüürbe",
@@ -18915,7 +19180,7 @@
    "ad": "yok",
    "alt": "nonexistent, there is not",
    "yol": "sozluk/temel/yok.md",
-   "ozet": "Ortak dil: yok · Ana Türkçe tahmini: yok · En çok kişinin anladığı: yok",
+   "ozet": "En çok topluluğun kullandığı: yok · Ana Türkçe tahmini: yok · En çok kişinin anladığı: yok",
    "anahtar": [
     "cok",
     "huok",
@@ -18936,7 +19201,7 @@
    "ad": "yol",
    "alt": "road, way",
    "yol": "sozluk/temel/yol.md",
-   "ozet": "Ortak dil: yol · Ana Türkçe tahmini: yol · En çok kişinin anladığı: yol",
+   "ozet": "En çok topluluğun kullandığı: yol · Ana Türkçe tahmini: yol · En çok kişinin anladığı: yol",
    "anahtar": [
     "col",
     "huol",
@@ -18956,7 +19221,7 @@
    "ad": "yorgan",
    "alt": "blanket, quilt",
    "yol": "sozluk/temel/yorgan.md",
-   "ozet": "Ortak dil: yorğan · Ana Türkçe tahmini: yogurkan · En çok kişinin anladığı: yorgan",
+   "ozet": "En çok topluluğun kullandığı: yorğan · Ana Türkçe tahmini: yogurkan · En çok kişinin anladığı: yorgan",
    "anahtar": [
     "adiyal",
     "adyol",
@@ -18994,7 +19259,7 @@
    "ad": "yumurta",
    "alt": "egg",
    "yol": "sozluk/temel/yumurta.md",
-   "ozet": "Ortak dil: yumurtğa · Ana Türkçe tahmini: yumurtğa · En çok kişinin anladığı: yumurta",
+   "ozet": "En çok topluluğun kullandığı: yumurtğa · Ana Türkçe tahmini: yumurtğa · En çok kişinin anladığı: yumurta",
    "anahtar": [
     "dımırtxa",
     "hımııt",
@@ -19026,7 +19291,7 @@
    "ad": "yumuşak",
    "alt": "soft",
    "yol": "sozluk/temel/yumusak.md",
-   "ozet": "Ortak dil: yumşak · Ana Türkçe tahmini: yumşak · En çok kişinin anladığı: yumşak",
+   "ozet": "En çok topluluğun kullandığı: yumşak · Ana Türkçe tahmini: yumşak · En çok kişinin anladığı: yumşak",
    "anahtar": [
     "cumuşak",
     "dımşax",
@@ -19055,7 +19320,7 @@
    "ad": "yün",
    "alt": "wool",
    "yol": "sozluk/temel/yun.md",
-   "ozet": "Ortak dil: yuñ · Ana Türkçe tahmini: yuñ · En çok kişinin anladığı: yun",
+   "ozet": "En çok topluluğun kullandığı: yuñ · Ana Türkçe tahmini: yuñ · En çok kişinin anladığı: yun",
    "anahtar": [
     "cün",
     "dük",
@@ -19086,7 +19351,7 @@
    "ad": "yürek",
    "alt": "heart",
    "yol": "sozluk/temel/yurek.md",
-   "ozet": "Ortak dil: yürek · Ana Türkçe tahmini: yürek · En çok kişinin anladığı: yürek",
+   "ozet": "En çok topluluğun kullandığı: yürek · Ana Türkçe tahmini: yürek · En çok kişinin anladığı: yürek",
    "anahtar": [
     "cürek",
     "dürek",
@@ -19111,7 +19376,7 @@
    "ad": "yürü-",
    "alt": "walk",
    "yol": "sozluk/temel/yuru.md",
-   "ozet": "Ortak dil: yorı · Ana Türkçe tahmini: yorı · En çok kişinin anladığı: yürü",
+   "ozet": "En çok topluluğun kullandığı: yorı · Ana Türkçe tahmini: yorı · En çok kişinin anladığı: yürü",
    "anahtar": [
     "bas",
     "cürü",
@@ -19137,7 +19402,7 @@
    "ad": "yut-",
    "alt": "swallow",
    "yol": "sozluk/temel/yut.md",
-   "ozet": "Ortak dil: yut · Ana Türkçe tahmini: yut · En çok kişinin anladığı: yut",
+   "ozet": "En çok topluluğun kullandığı: yut · Ana Türkçe tahmini: yut · En çok kişinin anladığı: yut",
    "anahtar": [
     "ajır",
     "azır",
@@ -19164,7 +19429,7 @@
    "ad": "yuva",
    "alt": "nest",
    "yol": "sozluk/temel/yuva.md",
-   "ozet": "Ortak dil: uya · Ana Türkçe tahmini: uya · En çok kişinin anladığı: uya",
+   "ozet": "En çok topluluğun kullandığı: uya · Ana Türkçe tahmini: uya · En çok kişinin anladığı: uya",
    "anahtar": [
     "filla",
     "höwürtge",
@@ -19186,7 +19451,7 @@
    "ad": "yüz-",
    "alt": "swim",
    "yol": "sozluk/temel/yuz-fiil.md",
-   "ozet": "Ortak dil: yüz · Ana Türkçe tahmini: yüz · En çok kişinin anladığı: yüz",
+   "ozet": "En çok topluluğun kullandığı: yüz · Ana Türkçe tahmini: yüz · En çok kişinin anladığı: yüz",
    "anahtar": [
     "cüz",
     "düs",
@@ -19209,7 +19474,7 @@
    "ad": "yüz (sayı)",
    "alt": "hundred",
    "yol": "sozluk/temel/yuz-sayi.md",
-   "ozet": "Ortak dil: yüz · Ana Türkçe tahmini: yüz · En çok kişinin anladığı: yüz",
+   "ozet": "En çok topluluğun kullandığı: yüz · Ana Türkçe tahmini: yüz · En çok kişinin anladığı: yüz",
    "anahtar": [
     "cüz",
     "hüüs",
@@ -19231,7 +19496,7 @@
    "ad": "yüz (surat)",
    "alt": "face",
    "yol": "sozluk/temel/yuz.md",
-   "ozet": "Ortak dil: yüz · Ana Türkçe tahmini: yüz · En çok kişinin anladığı: yüz",
+   "ozet": "En çok topluluğun kullandığı: yüz · Ana Türkçe tahmini: yüz · En çok kişinin anladığı: yüz",
    "anahtar": [
     "alın",
     "arın",
@@ -19277,7 +19542,7 @@
    "ad": "zengin",
    "alt": "rich",
    "yol": "sozluk/temel/zengin.md",
-   "ozet": "Ortak dil: bay · Ana Türkçe tahmini: bay · En çok kişinin anladığı: bay",
+   "ozet": "En çok topluluğun kullandığı: bay · Ana Türkçe tahmini: bay · En çok kişinin anladığı: bay",
    "anahtar": [
     "baay",
     "badavlat",
@@ -20516,6 +20781,32 @@
   },
   {
    "t": "kok",
+   "ad": "añla",
+   "alt": "anlamak",
+   "yol": "sozluk/kok/añla.md",
+   "ozet": "23 tanık, en eski 8. yy",
+   "anahtar": [
+    "angla",
+    "anla",
+    "anna",
+    "añla",
+    "añlaa",
+    "añna",
+    "añıla",
+    "aňla",
+    "oñdo",
+    "ănlan",
+    "англа",
+    "ангыла",
+    "анъла",
+    "аңла",
+    "оҥдоор",
+    "ӑнлан",
+    "ئاڭلا"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "añnal",
    "alt": "Çulımcada \"düşmek\"",
    "yol": "sozluk/kok/añnal.md",
@@ -21648,7 +21939,7 @@
    "ad": "bil",
    "alt": "bilmek",
    "yol": "sozluk/kok/bil.md",
-   "ozet": "34 tanık, en eski 8. yy",
+   "ozet": "35 tanık, en eski 8. yy",
    "anahtar": [
     "bel",
     "bil",
@@ -21658,6 +21949,7 @@
     "бел-",
     "бил",
     "билин",
+    "билир",
     "пiл-",
     "пӗл-",
     "بلمك"
@@ -21873,6 +22165,17 @@
   },
   {
    "t": "kok",
+   "ad": "bodun",
+   "alt": "halk, kavim",
+   "yol": "sozluk/kok/bodun.md",
+   "ozet": "5 tanık, en eski 8. yy",
+   "anahtar": [
+    "bodun",
+    "budun"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "bol",
    "alt": "olmak",
    "yol": "sozluk/kok/bol.md",
@@ -21914,6 +22217,21 @@
     "بل",
     "بولماق",
     "𐰉𐰆𐰞"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "bolja",
+   "alt": "tahmin etmek, önceden kestirmek",
+   "yol": "sozluk/kok/bolja.md",
+   "ozet": "4 tanık, en eski günümüz",
+   "anahtar": [
+    "bojomol",
+    "bolja",
+    "molco",
+    "божомол",
+    "болжа",
+    "молјо"
    ]
   },
   {
@@ -23258,9 +23576,22 @@
    "ad": "düşün",
    "alt": "\"düşünmek\"",
    "yol": "sozluk/kok/düşün.md",
-   "ozet": "3 tanık, en eski günümüz",
+   "ozet": "11 tanık, en eski günümüz",
    "anahtar": [
-    "düşün"
+    "düşün",
+    "tushun",
+    "tuşun",
+    "töşen",
+    "töşön",
+    "túsin",
+    "tüsin",
+    "tüşün",
+    "çüşän",
+    "түсін",
+    "түшүн",
+    "төшен",
+    "төшөн",
+    "چۈشەن"
    ]
   },
   {
@@ -24244,6 +24575,23 @@
   },
   {
    "t": "kok",
+   "ad": "el",
+   "alt": "ülke; halk, topluluk",
+   "yol": "sozluk/kok/el.md",
+   "ozet": "27 tanık, en eski 8. yy",
+   "anahtar": [
+    "el",
+    "il",
+    "yal",
+    "ел",
+    "ил",
+    "эл",
+    "ял",
+    "ئەل"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "elcigen",
    "alt": "eşek",
    "yol": "sozluk/kok/elcigen.md",
@@ -24755,6 +25103,39 @@
   },
   {
    "t": "kok",
+   "ad": "eñ",
+   "alt": "üstünlük bildiren söz: en (çok)",
+   "yol": "sozluk/kok/eñ.md",
+   "ozet": "28 tanık, en eski 8. yy",
+   "anahtar": [
+    "em",
+    "en",
+    "eng",
+    "enk",
+    "eñ",
+    "eń",
+    "iñ",
+    "iň",
+    "än",
+    "äñ",
+    "ĕm",
+    "ėnk",
+    "ən",
+    "ең",
+    "инг",
+    "иң",
+    "эм",
+    "эн",
+    "энъ",
+    "эң",
+    "эҥ",
+    "эӈ",
+    "ӗм-",
+    "ئەڭ"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "eñek",
    "alt": "\"çene\"",
    "yol": "sozluk/kok/eñek.md",
@@ -24913,6 +25294,19 @@
    "anahtar": [
     "eşt",
     "эшт-"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "faraz",
+   "alt": "varsayım, tahmin",
+   "yol": "sozluk/kok/faraz.md",
+   "ozet": "3 tanık, en eski günümüz",
+   "anahtar": [
+    "farazla",
+    "päräz",
+    "фаразла",
+    "پەرەز"
    ]
   },
   {
@@ -25212,6 +25606,34 @@
     "xal",
     "гьали",
     "халь"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "halk",
+   "alt": "halk",
+   "yol": "sozluk/kok/halk.md",
+   "ozet": "17 tanık, en eski günümüz",
+   "anahtar": [
+    "halk",
+    "halq",
+    "kalk",
+    "kalık",
+    "xalk",
+    "xalq",
+    "xalăx",
+    "xalık",
+    "xalıq",
+    "xälk",
+    "калк",
+    "калык",
+    "халк",
+    "халкъ",
+    "халык",
+    "халық",
+    "халыҡ",
+    "халӑх",
+    "خەلق"
    ]
   },
   {
@@ -25734,6 +26156,17 @@
   },
   {
    "t": "kok",
+   "ad": "istifadä",
+   "alt": "kullanma",
+   "yol": "sozluk/kok/istifadä.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "istifadä",
+    "istifadə"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "it",
    "alt": "\"itmek\"",
    "yol": "sozluk/kok/it.md",
@@ -25952,6 +26385,21 @@
     "эшлә",
     "эшлә-",
     "істе"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "işlet",
+   "alt": "çalıştırmak; kullanmak",
+   "yol": "sozluk/kok/işlet.md",
+   "ozet": "9 tanık, en eski 9. yy",
+   "anahtar": [
+    "ishlat",
+    "işlat",
+    "işlet",
+    "işlät",
+    "ишлет",
+    "ئىشلەت"
    ]
   },
   {
@@ -28516,6 +28964,28 @@
     "ҡолаҡ",
     "قلاق",
     "قولاق"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "kullan",
+   "alt": "kullanmak",
+   "yol": "sozluk/kok/kullan.md",
+   "ozet": "11 tanık, en eski günümüz",
+   "anahtar": [
+    "koldan",
+    "koldon",
+    "kollan",
+    "kullan",
+    "köllan",
+    "qollan",
+    "qoʻllan",
+    "qullan",
+    "колдон",
+    "куллан",
+    "қолдан",
+    "ҡуллан",
+    "قوللان"
    ]
   },
   {
@@ -31594,6 +32064,17 @@
   },
   {
    "t": "kok",
+   "ad": "orduk",
+   "alt": "daha çok, fazla",
+   "yol": "sozluk/kok/orduk.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "orduk",
+    "ордук"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "orman",
    "alt": "\"orman\"",
    "yol": "sozluk/kok/orman.md",
@@ -31964,6 +32445,23 @@
   },
   {
    "t": "kok",
+   "ad": "paydalan",
+   "alt": "faydalanmak, kullanmak",
+   "yol": "sozluk/kok/paydalan.md",
+   "ozet": "6 tanık, en eski günümüz",
+   "anahtar": [
+    "faydalan",
+    "fayzalan",
+    "paydalan",
+    "paydilan",
+    "пайдалан",
+    "файдалан",
+    "файҙалан",
+    "پايدىلان"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "payız",
    "alt": "güz, sonbahar",
    "yol": "sozluk/kok/payız.md",
@@ -32324,6 +32822,17 @@
   },
   {
    "t": "kok",
+   "ad": "saamay",
+   "alt": "üstünlük bildiren söz",
+   "yol": "sozluk/kok/saamay.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "saamay",
+    "саамай"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "sabah",
    "alt": "sabah",
    "yol": "sozluk/kok/sabah.md",
@@ -32507,6 +33016,17 @@
    "anahtar": [
     "sallancak",
     "sallançak"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "san",
+   "alt": "sanmak, tahmin etmek",
+   "yol": "sozluk/kok/san.md",
+   "ozet": "9 tanık, en eski 9. yy",
+   "anahtar": [
+    "san",
+    "сан"
    ]
   },
   {
@@ -34150,6 +34670,20 @@
   },
   {
    "t": "kok",
+   "ad": "tahmin",
+   "alt": "tahmin",
+   "yol": "sozluk/kok/tahmin.md",
+   "ozet": "5 tanık, en eski günümüz",
+   "anahtar": [
+    "tahmin",
+    "taxmin",
+    "täxmin",
+    "təxmin",
+    "تەخمىن"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "taki",
    "alt": "gaga",
    "yol": "sozluk/kok/taki.md",
@@ -35597,6 +36131,18 @@
   },
   {
    "t": "kok",
+   "ad": "topluluk",
+   "alt": "topluluk",
+   "yol": "sozluk/kok/topluluk.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "topluluk",
+    "toplulık",
+    "toplulıq"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "toprak",
    "alt": "\"toprak; toz\"",
    "yol": "sozluk/kok/toprak.md",
@@ -35859,6 +36405,17 @@
   },
   {
    "t": "kok",
+   "ad": "tuolkulaa",
+   "alt": "anlamak",
+   "yol": "sozluk/kok/tuolkulaa.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "tuolkulaa",
+    "туолкулаа"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "tur",
    "alt": "\"durmak, kalkmak\"",
    "yol": "sozluk/kok/tur.md",
@@ -35999,6 +36556,19 @@
     "tuta",
     "дудах",
     "тута"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "tutun",
+   "alt": "tutunmak; kullanmak",
+   "yol": "sozluk/kok/tutun.md",
+   "ozet": "3 tanık, en eski günümüz",
+   "anahtar": [
+    "tutun",
+    "tutın",
+    "тутун",
+    "тұтын"
    ]
   },
   {
@@ -36743,10 +37313,16 @@
    "ad": "uk",
    "alt": "\"işitmek, anlamak\"",
    "yol": "sozluk/kok/uk.md",
-   "ozet": "4 tanık, en eski günümüz",
+   "ozet": "15 tanık, en eski 9. yy",
    "anahtar": [
     "uk",
-    "ук-"
+    "uq",
+    "ux",
+    "uğ",
+    "угаар",
+    "ук-",
+    "ұқ",
+    "ئۇق"
    ]
   },
   {
@@ -36769,6 +37345,27 @@
    "anahtar": [
     "uktaa",
     "уктаа"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "ulan",
+   "alt": "kullanmak",
+   "yol": "sozluk/kok/ulan.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "ulan"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "ulus",
+   "alt": "halk, millet",
+   "yol": "sozluk/kok/ulus.md",
+   "ozet": "5 tanık, en eski 15. yy",
+   "anahtar": [
+    "ulus",
+    "улус"
    ]
   },
   {
@@ -40260,6 +40857,21 @@
   },
   {
    "t": "kok",
+   "ad": "çamala",
+   "alt": "tahmin etmek, ölçüp biçmek",
+   "yol": "sozluk/kok/çamala.md",
+   "ozet": "3 tanık, en eski günümüz",
+   "anahtar": [
+    "çamala",
+    "çamila",
+    "şamala",
+    "чамала",
+    "шамала",
+    "چامىلا"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "çamdık",
    "alt": "bazı",
    "yol": "sozluk/kok/çamdık.md",
@@ -40584,6 +41196,17 @@
   },
   {
    "t": "kok",
+   "ad": "çi",
+   "alt": "üstünlük bildiren söz",
+   "yol": "sozluk/kok/çi.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "çi",
+    "чи"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "çimçirik",
    "alt": "şimşek",
    "yol": "sozluk/kok/çimçirik.md",
@@ -40717,6 +41340,19 @@
    "ozet": "1 tanık, en eski günümüz",
    "anahtar": [
     "çomak"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "çon",
+   "alt": "halk, insanlar",
+   "yol": "sozluk/kok/çon.md",
+   "ozet": "4 tanık, en eski günümüz",
+   "anahtar": [
+    "con",
+    "çon",
+    "дьон",
+    "чон"
    ]
   },
   {
@@ -41748,6 +42384,17 @@
    "anahtar": [
     "ötüye",
     "өтүйэ"
+   ]
+  },
+  {
+   "t": "kok",
+   "ad": "öydöö",
+   "alt": "anlamak",
+   "yol": "sozluk/kok/öydöö.md",
+   "ozet": "1 tanık, en eski günümüz",
+   "anahtar": [
+    "öydöö",
+    "өйдөө"
    ]
   },
   {

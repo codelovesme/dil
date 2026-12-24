@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **oyla** | [oyla](../kok/oyla.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sakın** | [sakın](../kok/sakın.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **düşün** | [düşün](../kok/düşün.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [oyla](../kok/oyla.md) (seviye 0), [sakın](../kok/sakın.md) (seviye 0), [düşün](../kok/düşün.md) (seviye 0), [sana](../kok/sana.md) (seviye 0), [pögün](../kok/pögün.md) (seviye 0), [boda](../kok/boda.md) (seviye 0), [şuxăşla](../kok/şuxăşla.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **oyla** | oyla | [oyla](../kok/oyla.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sakın** | sakın | [sakın](../kok/sakın.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **düşün** | tüşün | [düşün](../kok/düşün.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [oyla](../kok/oyla.md) (seviye 0), [sakın](../kok/sakın.md) (seviye 0), [düşün](../kok/düşün.md) (seviye 0), [sana](../kok/sana.md) (seviye 0), [pögün](../kok/pögün.md) (seviye 0), [boda](../kok/boda.md) (seviye 0), [şuxăşla](../kok/şuxăşla.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -38,7 +38,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | oyla | sakın | düşün |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şuxăşla* (şuxăşla) | *şuxăşla* (şuxăşla) | *şuxăşla* (şuxăşla) |  |

@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bodun
+anlam: halk, kavim
+koken: türkçe
+ana_turkce: '*bodun'
+kavramlar:
+- halk
+etimoloji: bod 'boy, kabile' + çokluk eki -(u)n (Clauson). Eski Türkçenin asıl 'halk' sözü; Karahanlıcadan
+  sonra yerini el aldı. Bugünkü Türkçe ve Azerbaycanca budun yazı dilinde canlandırılmıştır, kesintisiz
+  devam değildir.
+kaynak: clauson; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; starling
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: bodun, atif: 'Wilkens 2021, madde 1bodun', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: bodun, atif: 'Clauson 1972, s. 306', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: bodun, atif: DLT 201, not: Kâşgarlı kelimeyi Çiğillerden verir; yazmada boδun., denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: tur, bicim: budun, kaynak: apertium, atif: 'apertium-tur.tur.lexc: "tribe"', not: Yazı dilinde canlandırma., kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: aze, bicim: budun, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: "tribe"; Wiktionary, ''people'' maddesinin çeviri tablosu', not: Yazı dilinde canlandırma., kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  kum: yerine el (el)
+  kir: yerine el (el)
+  kaz: yerine xalık (halk)
+  uzb: yerine xalk (halk)
+  tuk: yerine xalk (halk)
+  alt: yerine kalık (halk)
+  uig: yerine xälk (halk)
+  kaa: yerine xalık (halk)
+  nog: yerine xalk (halk)
+  crh: yerine xalk (halk)
+  gag: yerine halk (halk)
+  kjh: yerine çon (çon)
+  tyv: yerine çon (çon)
+  sah: yerine con (çon)
+  dlg: yerine con (çon)
+  tat: yerine xalık (halk)
+  bak: yerine xalık (halk)
+  krc: yerine xalk (halk)
+  chv: yerine xalăx (halk)
+tarihi_yok: {}

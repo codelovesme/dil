@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yal** | [yal](../kok/yal.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yalıg** | [yal](../kok/yal.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yal** | [yal](../kok/yal.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yal](../kok/yal.md) (seviye 0), [yayla-yele](../kok/yayla-yele.md) (seviye 0), [griva](../kok/griva.md) (seviye 0), [töñ-yele](../kok/töñ-yele.md) (seviye 0), [çitkä](../kok/çitkä.md) (seviye 0), [kıl-yele](../kok/kıl-yele.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yal** | yal | [yal](../kok/yal.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yalıg** | yalığ | [yal](../kok/yal.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yal** | yal | [yal](../kok/yal.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yal](../kok/yal.md) (seviye 0), [yayla-yele](../kok/yayla-yele.md) (seviye 0), [griva](../kok/griva.md) (seviye 0), [töñ-yele](../kok/töñ-yele.md) (seviye 0), [çitkä](../kok/çitkä.md) (seviye 0), [kıl-yele](../kok/kıl-yele.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -37,7 +37,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yal | yalıg | yal |  |
 | &nbsp;&nbsp;**Oğur kolu** | şilxe | şilxe | şilxe |  |

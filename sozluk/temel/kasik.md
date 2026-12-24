@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaşuk** | [kaşuk](../kok/kaşuk.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaşuk** | [kaşuk](../kok/kaşuk.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kaşık** | [kaşuk](../kok/kaşuk.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kaşuk](../kok/kaşuk.md) (seviye 0), [kalak](../kok/kalak.md) (seviye 0), [kalbak](../kok/kalbak.md) (seviye 0), [omaaş](../kok/omaaş.md) (seviye 0), [luoska](../kok/luoska.md) (seviye 0), [çömüç](../kok/çömüç.md) (seviye 0), [çemçe](../kok/çemçe.md) (seviye 0), [şabala](../kok/şabala.md) (seviye 0), [şoplak](../kok/şoplak.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaşuk** | kaşık | [kaşuk](../kok/kaşuk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaşuk** | kaşık | [kaşuk](../kok/kaşuk.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kaşık** | kaşık | [kaşuk](../kok/kaşuk.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kaşuk](../kok/kaşuk.md) (seviye 0), [kalak](../kok/kalak.md) (seviye 0), [kalbak](../kok/kalbak.md) (seviye 0), [omaaş](../kok/omaaş.md) (seviye 0), [luoska](../kok/luoska.md) (seviye 0), [çömüç](../kok/çömüç.md) (seviye 0), [çemçe](../kok/çemçe.md) (seviye 0), [şabala](../kok/şabala.md) (seviye 0), [şoplak](../kok/şoplak.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -41,7 +41,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kaşuk | kaşuk | kaşık |  |
 | &nbsp;&nbsp;**Oğur kolu** | kaşăk | kaşuk ↑ | kaşăk |  |

@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: işlet
+anlam: çalıştırmak; kullanmak
+koken: türkçe
+kavramlar:
+- kullan
+etimoloji: işle- + ettirgen -t-. Eski Uygurcada 'kullanmak, uygulamak' (Wilkens); Karahanlıcada 'çalıştırmak,
+  kullanmak' (ista'mala). Kumukça, Özbekçe ve Uygurcada 'kullanmak'; başka dillerde 'çalıştırmak'.
+kaynak: wilkens-eski-uygurca; clauson; dankoff-kelly; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: işlät, atif: 'Wilkens 2021, madde išlät-', anlam: 'kullanmak, uygulamak', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: işlet, atif: DLT 136, anlam: 'çalıştırmak, kullanmak (ista''mala)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: işlet, atif: 'Clauson 1972, madde işlet-; Senglah', anlam: çalıştırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: işlet, atif: 'Clauson 1972, madde işlet-; TTS', anlam: çalıştırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kum, bicim: işlet, kaynak: apertium, atif: 'apertium-kum.kum.lexc: "употребить"', yazi: ишлет, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: işlat, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc; apertium-tur-uzb: kullan-', yazi: ishlat, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: işlät, kaynak: apertium, atif: 'apertium-uig-tur: kullan-', yazi: ئىشلەت, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: krc, bicim: işlet, kaynak: apertium, atif: 'apertium-krc.krc.lexc: sözlükte var', yazi: ишлет, anlam: çalıştırmak, kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: gag, bicim: işlet, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', anlam: çalıştırmak, kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine kullan (kullan)
+  crh: yerine kullan (kullan)
+  tat: yerine kullan (kullan)
+  bak: yerine kullan (kullan)
+  nog: yerine kullan (kullan)
+  kaz: yerine koldan (kullan)
+  kaa: yerine kollan (kullan)
+  kir: yerine koldon (kullan)
+  sah: yerine tutun (tutun)
+  tuk: yerine ulan (ulan)
+  aze: yerine istifadä (istifadä)
+tarihi_yok: {}

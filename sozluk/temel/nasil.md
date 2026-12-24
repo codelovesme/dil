@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **neçuk** | [neçük](../kok/neçük.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neçük** | [neçük](../kok/neçük.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **necä** | [neçük](../kok/neçük.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [neçük](../kok/neçük.md) (seviye 0), [kalay](../kok/kalay.md) (seviye 0), [kanday](../kok/kanday.md) (seviye 0), [kaydı](../kok/kaydı.md) (seviye 0), [netäg](../kok/netäg.md) (seviye 0), [mĕnle](../kok/mĕnle.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **neçuk** | neçik | [neçük](../kok/neçük.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neçük** | neçik | [neçük](../kok/neçük.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **necä** | nece | [neçük](../kok/neçük.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [neçük](../kok/neçük.md) (seviye 0), [kalay](../kok/kalay.md) (seviye 0), [kanday](../kok/kanday.md) (seviye 0), [kaydı](../kok/kaydı.md) (seviye 0), [netäg](../kok/netäg.md) (seviye 0), [mĕnle](../kok/mĕnle.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -39,7 +39,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | neçuk | neçük | necä |  |
 | &nbsp;&nbsp;**Oğur kolu** | *mĕnle* (mĕnle) | *mĕnle* (mĕnle) | *mĕnle* (mĕnle) |  |

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **talak** | [dalak](../kok/dalak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **solak** | [solak](../kok/solak.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **talak** | [dalak](../kok/dalak.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [dalak](../kok/dalak.md) (seviye 0), [solak](../kok/solak.md) (seviye 0), [kök-bağır](../kok/kök-bağır.md) (seviye 0), [delün](../kok/delün.md) (seviye 0), [ṭiḥāl](../kok/ṭiḥāl.md) (seviye 0), [sipurz](../kok/sipurz.md) (seviye 0), [kora-jigar](../kok/kora-jigar.md) (seviye 0), [çıhal](../kok/çıhal.md) (seviye 0), [pasır](../kok/pasır.md) (seviye 0), [zad](../kok/zad.md) (seviye 0), [temey](../kok/temey.md) (seviye 0), [çavana](../kok/çavana.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **talak** | talak | [dalak](../kok/dalak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **solak** | solak | [solak](../kok/solak.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **talak** | talak | [dalak](../kok/dalak.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [dalak](../kok/dalak.md) (seviye 0), [solak](../kok/solak.md) (seviye 0), [kök-bağır](../kok/kök-bağır.md) (seviye 0), [delün](../kok/delün.md) (seviye 0), [ṭiḥāl](../kok/ṭiḥāl.md) (seviye 0), [sipurz](../kok/sipurz.md) (seviye 0), [kora-jigar](../kok/kora-jigar.md) (seviye 0), [çıhal](../kok/çıhal.md) (seviye 0), [pasır](../kok/pasır.md) (seviye 0), [zad](../kok/zad.md) (seviye 0), [temey](../kok/temey.md) (seviye 0), [çavana](../kok/çavana.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -44,7 +44,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | talak | solak | talak |  |
 | &nbsp;&nbsp;**Oğur kolu** | *sula* (solak) | sula | *sula* (solak) |  |

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **arı** | [arı](../kok/arı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **arı** | [arı](../kok/arı.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **arı** | [arı](../kok/arı.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [arı](../kok/arı.md) (seviye 0), [bal-kurt](../kok/bal-kurt.md) (seviye 0), [pıl-xurt](../kok/pıl-xurt.md) (seviye 0), [bal-çıbın](../kok/bal-çıbın.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **arı** | arı | [arı](../kok/arı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **arı** | arı | [arı](../kok/arı.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **arı** | arı | [arı](../kok/arı.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [arı](../kok/arı.md) (seviye 0), [bal-kurt](../kok/bal-kurt.md) (seviye 0), [pıl-xurt](../kok/pıl-xurt.md) (seviye 0), [bal-çıbın](../kok/bal-çıbın.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -33,7 +33,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | arı | arı | arı |  |
 | &nbsp;&nbsp;**Oğur kolu** | *pıl xurçĕ* (pıl-xurt) | *pıl xurçĕ* (pıl-xurt) | *pıl xurçĕ* (pıl-xurt) |  |

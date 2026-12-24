@@ -1,0 +1,77 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|politics}} [[realm]], [[country]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Descendants====
+* {{desc|trk-ogr|'''*ǟl'''}}
+** {{desc|trk-bul-pro|*ĭel}}<ref>{{R:cv:Agyagasi:2019|page=105, 174}}</ref>
+*** {{desc|xbo-vol|يَال|t=tribe, clan|tr=yǟl}}
+**** {{desc|cv|ял}}
+* {{desc|trk-cmn-pro|[[*ǟl|*ẹ̄l]]}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|ایل|tr=ẹl}}
+***{{desc|az|el}}, {{qualifier|dialectally}} {{l|az|il}}
+*** {{desc|gag|el}}
+***{{desc|ota|ایل|tr=il}}
+**** {{desc|tr|il|el|t1=province|t2=foreign person}}
+** {{desc|tk|-}}
+***{{desc|tk|ил|tr=īl|sclang=1}}
+***{{desc|tk|īl|sclang=1}}
+* Karluk:
+** {{desc|xqa|ايل|tr=é̄l}}
+*** {{desc|chg|ایل|ts=el|ال|ts2=el, äl}}
+**** {{desc|ug|ئەل}}
+**** {{desc|uz|el}}
+*Kipchak:
+**{{desc|qwm|el}}
+**North Kipchak:
+***{{desc|ba|ил}}
+***{{desc|tt|-}}
+****{{desc|tt|ил|sclang=1}}
+****{{desc|tt|il|sclang=1}}
+**West Kipchak:
+***{{desc|crh|el}}
+***{{desc|krc|эл}}
+***{{desc|kdr|-}}:
+****{{desc|kdr|эл|sclang=1}}
+****{{desc|kdr|el|sclang=1}}
+***{{desc|kum|эл}}
+** South Kipchak:
+*** Kipchak-Nogai:
+**** {{desc|kaa|el}}
+**** {{desc|kk|ел}}
+**** {{desc|nog|эл}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|эл}}
+**** {{desc|alt|эл}}
+*Siberian:
+**{{desc|otk|𐰃𐰠|tr=é̄l}}, {{qualifier|Yenisei}} {{l|otk|𐰅𐰠|tr=é̄l}}
+**{{desctree|oui|𐽰𐽶𐾁|tr=él|t=realm}}
+*** {{desctree|oui|𐽰𐽶𐾁𐽶𐽷|tr=élig|t=ruler, khan}}
+**South Siberian:
+***{{desc|atv|эл}}
+***Yenissei Turkic:
+****{{desc|kjh|ил}}
+****{{desc|cjs|эл}}
+** North Siberian:
+***{{desc|sah|ил|gloss=[[peace]]}} {{qualifier|if not re-borrowed from Mongolic}}, {{l|sah|ил|gloss=[[state]]}}
+*{{desc|xgn-pro|*el|bor=1}}
+** {{desc|cmg|ᠡᠯ}}
+*** {{desc|mn|ил}}
+** {{desc|xal|эл}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=121|entry=él:}}
+* {{R:trk:ESTJa|vol=1|page=339<!--|entry=и:л-->}}
+
+{{top|trk-pro|Places}}

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yu** | [yu](../kok/yu.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yu** | [yu](../kok/yu.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yu** | [yu](../kok/yu.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yu](../kok/yu.md) (seviye 0), [yıka](../kok/yıka.md) (seviye 0), [yayka](../kok/yayka.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yu** | yu | [yu](../kok/yu.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yu** | yu | [yu](../kok/yu.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yu** | yu | [yu](../kok/yu.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yu](../kok/yu.md) (seviye 0), [yıka](../kok/yıka.md) (seviye 0), [yayka](../kok/yayka.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yu | yu | yu |  |
 | &nbsp;&nbsp;**Oğur kolu** | şu | şu | şu |  |

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kabuk** | [kabuk](../kok/kabuk.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kabuk** | [kabuk](../kok/kabuk.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kabuk** | [kabuk](../kok/kabuk.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kabuk](../kok/kabuk.md) (seviye 0), [kakpaş](../kok/kakpaş.md) (seviye 0), [kadız](../kok/kadız.md) (seviye 0), [çobra](../kok/çobra.md) (seviye 0), [xatırık](../kok/xatırık.md) (seviye 0), [kovzak](../kok/kovzak.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kabuk** | kabık | [kabuk](../kok/kabuk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kabuk** | kabık | [kabuk](../kok/kabuk.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kabuk** | kabuk | [kabuk](../kok/kabuk.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kabuk](../kok/kabuk.md) (seviye 0), [kakpaş](../kok/kakpaş.md) (seviye 0), [kadız](../kok/kadız.md) (seviye 0), [çobra](../kok/çobra.md) (seviye 0), [xatırık](../kok/xatırık.md) (seviye 0), [kovzak](../kok/kovzak.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kabuk | kabuk | kabuk |  |
 | &nbsp;&nbsp;**Oğur kolu** | xupă | xupă | xupă |  |

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **karı** | [karı](../kok/karı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eş** | [eş](../kok/eş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **karı** | [karı](../kok/karı.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [karı](../kok/karı.md) (seviye 0), [katun](../kok/katun.md) (seviye 0), [ipçi](../kok/ipçi.md) (seviye 0), [üy](../kok/üy.md) (seviye 0), [ayāl](../kok/ayāl.md) (seviye 0), [ˁavrat](../kok/ˁavrat.md) (seviye 0), [abakay](../kok/abakay.md) (seviye 0), [eş](../kok/eş.md) (seviye 0), [kelin](../kok/kelin.md) (seviye 0), [oyox](../kok/oyox.md) (seviye 0), [arăm](../kok/arăm.md) (seviye 0), [bisä](../kok/bisä.md) (seviye 0), [rafīqa](../kok/rafīqa.md) (seviye 0), [zaˁīfa](../kok/zaˁīfa.md) (seviye 0), [xanım](../kok/xanım.md) (seviye 0), [emegen](../kok/emegen.md) (seviye 0), [kergen-karı](../kok/kergen-karı.md) (seviye 0), [kurhayak](../kok/kurhayak.md) (seviye 0), [apay](../kok/apay.md) (seviye 0), [kişi](../kok/kişi.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **karı** | karı | [karı](../kok/karı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eş** | eş | [eş](../kok/eş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **karı** | karı | [karı](../kok/karı.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [karı](../kok/karı.md) (seviye 0), [katun](../kok/katun.md) (seviye 0), [ipçi](../kok/ipçi.md) (seviye 0), [üy](../kok/üy.md) (seviye 0), [ayāl](../kok/ayāl.md) (seviye 0), [ˁavrat](../kok/ˁavrat.md) (seviye 0), [abakay](../kok/abakay.md) (seviye 0), [eş](../kok/eş.md) (seviye 0), [kelin](../kok/kelin.md) (seviye 0), [oyox](../kok/oyox.md) (seviye 0), [arăm](../kok/arăm.md) (seviye 0), [bisä](../kok/bisä.md) (seviye 0), [rafīqa](../kok/rafīqa.md) (seviye 0), [zaˁīfa](../kok/zaˁīfa.md) (seviye 0), [xanım](../kok/xanım.md) (seviye 0), [emegen](../kok/emegen.md) (seviye 0), [kergen-karı](../kok/kergen-karı.md) (seviye 0), [kurhayak](../kok/kurhayak.md) (seviye 0), [apay](../kok/apay.md) (seviye 0), [kişi](../kok/kişi.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -53,7 +53,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | karı | eş | karı |  |
 | &nbsp;&nbsp;**Oğur kolu** | *arăm* (arăm) | *arăm* (arăm) | *arăm* (arăm) |  |

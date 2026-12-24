@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **mı** | [ek-mı](../kok/ek-mı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **mı** | [ek-mı](../kok/ek-mı.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **mı** | [ek-mı](../kok/ek-mı.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-mı](../kok/ek-mı.md) (seviye 0), [ek-duo](../kok/ek-duo.md) (seviye 0), [ek-i-soru](../kok/ek-i-soru.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **mı** | mı / mi / mu / mü | [ek-mı](../kok/ek-mı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **mı** | mı / mi / mu / mü | [ek-mı](../kok/ek-mı.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **mı** | mı / mi / mu / mü | [ek-mı](../kok/ek-mı.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ek-mı](../kok/ek-mı.md) (seviye 0), [ek-duo](../kok/ek-duo.md) (seviye 0), [ek-i-soru](../kok/ek-i-soru.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | mı | mı | mı |  |
 | &nbsp;&nbsp;**Oğur kolu** | *i* (ek-i-soru) | *i* (ek-i-soru) | *i* (ek-i-soru) |  |

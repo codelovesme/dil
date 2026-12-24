@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **çibin** | [çıbın](../kok/çıbın.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **çibin** | [çıbın](../kok/çıbın.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sinek** | [siñek](../kok/siñek.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [çıbın](../kok/çıbın.md) (seviye 0), [siñek](../kok/siñek.md) (seviye 0), [kodğu](../kok/kodğu.md) (seviye 0), [saxsırga](../kok/saxsırga.md) (seviye 0), [kögen](../kok/kögen.md) (seviye 0), [pohçüin](../kok/pohçüin.md) (seviye 0), [çergäy](../kok/çergäy.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **çibin** | çibin | [çıbın](../kok/çıbın.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **çibin** | çibin | [çıbın](../kok/çıbın.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sinek** | sinek | [siñek](../kok/siñek.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [çıbın](../kok/çıbın.md) (seviye 0), [siñek](../kok/siñek.md) (seviye 0), [kodğu](../kok/kodğu.md) (seviye 0), [saxsırga](../kok/saxsırga.md) (seviye 0), [kögen](../kok/kögen.md) (seviye 0), [pohçüin](../kok/pohçüin.md) (seviye 0), [çergäy](../kok/çergäy.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -38,7 +38,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | çibin | çibin | sinek |  |
 | &nbsp;&nbsp;**Oğur kolu** | şăna | şăna | *şăna* (çıbın) |  |

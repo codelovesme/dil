@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bürküt** | [bürküt](../kok/bürküt.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karakuş** | [karakuş](../kok/karakuş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kartal** | [kartal](../kok/kartal.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [karakuş](../kok/karakuş.md) (seviye 0), [kartal](../kok/kartal.md) (seviye 0), [bürküt](../kok/bürküt.md) (seviye 0), [ezir](../kok/ezir.md) (seviye 0), [kıran](../kok/kıran.md) (seviye 0), [xotoy](../kok/xotoy.md) (seviye 0), [ămărt](../kok/ămărt.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bürküt** | bürküt | [bürküt](../kok/bürküt.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karakuş** | karakuş | [karakuş](../kok/karakuş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kartal** | kartal | [kartal](../kok/kartal.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [karakuş](../kok/karakuş.md) (seviye 0), [kartal](../kok/kartal.md) (seviye 0), [bürküt](../kok/bürküt.md) (seviye 0), [ezir](../kok/ezir.md) (seviye 0), [kıran](../kok/kıran.md) (seviye 0), [xotoy](../kok/xotoy.md) (seviye 0), [ămărt](../kok/ămărt.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | bürküt | karakuş | kartal |  |
 | &nbsp;&nbsp;**Oğur kolu** | bürküt ↑ | karakuş ↑ | kartal ↑ |  |

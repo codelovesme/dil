@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **küz** | [küz](../kok/küz.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **küz** | [küz](../kok/küz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **küz** | [küz](../kok/küz.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [küz](../kok/küz.md) (seviye 0), [payız](../kok/payız.md) (seviye 0), [sonbahar](../kok/sonbahar.md) (seviye 0), [xazan](../kok/xazan.md) (seviye 0), [kaç-güz](../kok/kaç-güz.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **küz** | küz | [küz](../kok/küz.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **küz** | küz | [küz](../kok/küz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **küz** | küz | [küz](../kok/küz.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [küz](../kok/küz.md) (seviye 0), [payız](../kok/payız.md) (seviye 0), [sonbahar](../kok/sonbahar.md) (seviye 0), [xazan](../kok/xazan.md) (seviye 0), [kaç-güz](../kok/kaç-güz.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -34,7 +34,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | küz | küz | küz |  |
 | &nbsp;&nbsp;**Oğur kolu** | kĕr | kĕr | kĕr |  |

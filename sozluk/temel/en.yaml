@@ -1,0 +1,60 @@
+kavram: en (üstünlük)
+ingilizce: most (superlative)
+anlam: Sıfatın ve zarfın önünde üstünlük bildiren söz (en büyük, en çok).
+dogrulandi: false
+kokler:
+- kok: eñ
+  koken: türkçe
+  ana_turkce: '*äŋ'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; gronbech-kuman; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eñ.yaml).
+  tarihi:
+    otk: eñ
+    xqa: eñ
+    qwm: eñ
+  bicimler:
+    tur: en
+    aze: än
+    gag: en
+    crh: eñ
+    tat: iñ
+    bak: iñ
+    krc: em
+    kum: iñ
+    nog: eñ
+    kaz: eñ
+    kaa: eñ
+    kir: eñ
+    uzb: eñ
+    uig: eñ
+    alt: eñ
+    tyv: eñ
+    tuk: iñ
+    kjh: iñ
+    cjs: eñ
+    kim: eñ
+    atv: eñ
+    uum: en
+    kdr: enk
+- kok: çi
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çi.yaml).
+  bicimler:
+    chv: çi
+- kok: saamay
+  koken: alıntı:ru
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/saamay.yaml).
+  bicimler:
+    sah: saamay
+- kok: orduk
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/orduk.yaml).
+  bicimler:
+    sah:
+      bicim: orduk
+      tercih: 0.5
+yok: []
+tarihi_yok: []

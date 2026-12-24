@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **böri** | [börü](../kok/börü.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **böri** | [börü](../kok/börü.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **böri** | [börü](../kok/börü.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [börü](../kok/börü.md) (seviye 0), [karışkır](../kok/karışkır.md) (seviye 0), [kurt](../kok/kurt.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **böri** | börü | [börü](../kok/börü.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **böri** | börü | [börü](../kok/börü.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **böri** | börü | [börü](../kok/börü.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [börü](../kok/börü.md) (seviye 0), [karışkır](../kok/karışkır.md) (seviye 0), [kurt](../kok/kurt.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -34,7 +34,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | böri | böri | böri |  |
 | &nbsp;&nbsp;**Oğur kolu** | *kaşkăr* (karışkır) | böri ↑ | *kaşkăr* (karışkır) |  |

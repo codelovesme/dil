@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **suw** | [sub](../kok/sub.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **su** | [sub](../kok/sub.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ırmak** | [ırmak](../kok/ırmak.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [özen](../kok/özen.md) (seviye 0), [sub](../kok/sub.md) (seviye 0), [yılğa](../kok/yılğa.md) (seviye 0), [ögüz](../kok/ögüz.md) (seviye 0), [kem](../kok/kem.md) (seviye 0), [çay](../kok/çay.md) (seviye 0), [ırmak](../kok/ırmak.md) (seviye 0), [örüs](../kok/örüs.md) (seviye 0), [ebe](../kok/ebe.md) (seviye 0), [çaaban](../kok/çaaban.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **suw** | suv | [sub](../kok/sub.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **su** | su | [sub](../kok/sub.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ırmak** | ırmak | [ırmak](../kok/ırmak.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [özen](../kok/özen.md) (seviye 0), [sub](../kok/sub.md) (seviye 0), [yılğa](../kok/yılğa.md) (seviye 0), [ögüz](../kok/ögüz.md) (seviye 0), [kem](../kok/kem.md) (seviye 0), [çay](../kok/çay.md) (seviye 0), [ırmak](../kok/ırmak.md) (seviye 0), [örüs](../kok/örüs.md) (seviye 0), [ebe](../kok/ebe.md) (seviye 0), [çaaban](../kok/çaaban.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -41,7 +41,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | suw | su | ırmak |  |
 | &nbsp;&nbsp;**Oğur kolu** | şıv | şıv | *şıv* (sub) |  |

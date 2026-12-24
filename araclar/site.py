@@ -37,7 +37,7 @@ GITHUB = f"https://github.com/{DEPO}"
 
 CEVIRI = "ceviri.html"
 MENU = [(CEVIRI, "Çeviri"), ("sozluk/SOZLUK.md", "Sözlük"), ("sozluk/KAVRAMLAR.md", "Kavramlar"),
-        ("KARSILASTIRMA.md", "Karşılaştırma"), ("kaynaklar/KAYNAKLAR.md", "Kaynaklar"),
+        ("KARSILASTIRMA.md", "Karşılaştırma"), ("SES.md", "Ses kuralları"), ("kaynaklar/KAYNAKLAR.md", "Kaynaklar"),
         ("AGIRLIKLAR.md", "Diller"), ("ILKELER.md", "İlkeler")]
 
 TR = str.maketrans("çğıöşüâîûÇĞİÖŞÜÂÎÛ", "cgiosuaiuCGIOSUAIU")
@@ -158,7 +158,7 @@ def ana_sayfa(site: dict) -> str:
 <section class="hedefler">
   <h2>Beş soru</h2>
   <div class="kartlar">
-    <a class="kart" href="KARSILASTIRMA.html"><b>1. Ortak dil</b><span>Ne kadar çok farklı Türk topluluğu kullanıyor? Asıl ürün.</span></a>
+    <a class="kart" href="KARSILASTIRMA.html"><b>1. En çok topluluğun kullandığı</b><span>Kelime ne kadar çok farklı Türk topluluğunda yaşıyor? Asıl ürün.</span></a>
     <a class="kart" href="KARSILASTIRMA.html"><b>2. Ana Türkçe</b><span>Kök soy ağacının ne kadar derinine iniyor? Türkçenin en eski hâli.</span></a>
     <a class="kart" href="KARSILASTIRMA.html"><b>3. En çok kişinin anladığı</b><span>İkinci dil yoluyla da en çok kim anlıyor?</span></a>
     <a class="kart" href="sozluk/SOZLUK.html"><b>4. Tanıklı sözlük</b><span>Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış?</span></a>

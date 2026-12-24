@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kullan
+anlam: kullanmak
+koken: türkçe
+kavramlar:
+- kullan
+etimoloji: 'Çoğu dilde kol ''el, kol'' + -lan- görünümünde (''ele almak''): Özbekçe köllan-, Uygurca kollan-,
+  Kazakça koldan-. Türkçe, Tatarca ve Başkurtçadaki u''nun açıklaması bu çalışmada araştırılmadı. Clauson''da
+  13. yüzyıl öncesi tanık bulunamadı.'
+kaynak: apertium
+
+taniklar:
+  - {dil: tur, bicim: kullan, kaynak: apertium, atif: 'apertium-tur.tur.lexc: "use"', yazi: kullan, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: gag, bicim: kullan, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', yazi: kullan, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: kullan, kaynak: apertium, atif: 'apertium-crh-tur: kullan-', yazi: qullan, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: kullan, kaynak: apertium, atif: 'apertium-tat.tat.lexc: "употреблять"', yazi: куллан, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: kullan, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak', yazi: ҡуллан, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: kullan, kaynak: apertium, atif: 'apertium-nog.nog.lexc: "применить"', yazi: куллан, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: koldan, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: "употреблять"', yazi: қолдан, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: kollan, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa', yazi: qollan, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: koldon, kaynak: apertium, atif: 'apertium-tur-kir: kullan-', yazi: колдон, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: köllan, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: "to use"', yazi: qoʻllan, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: kollan, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: kullan-', yazi: قوللان, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  kum: yerine işlet (işlet)
+  sah: yerine tutun (tutun)
+  tuk: yerine ulan (ulan)
+  aze: yerine istifadä (istifadä)
+tarihi_yok: {}

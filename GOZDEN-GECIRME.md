@@ -69,7 +69,7 @@ bölüm yalnız kendiliğinden oluşan düzenlilikleri gösterir.
 
 - **Sondaki -ğ.**
   - Bir kısmında korunmuş: açığ, katığ, kuruğ, sarığ, uluğ, uruğ, kıdığ.
-  - Bir kısmında düşmüş: tolu (tolıg), yiti (yitig), tatlı (tatlığ), teri,
+  - Bir kısmında düşmüş: yiti (yitig), tatlı (tatlığ), teri,
     kişi.
   - Aynı ek (-ığ) farklı kelimelerde farklı biçim alıyor.
 - **Ünlüler.**
@@ -159,6 +159,8 @@ Bunlar yöntemi değil, veriyi düzeltir:
 1. **Biçim düzenleme.** Ortak dilin biçimleri tanıklı biçim olarak mı kalsın,
    yoksa çoğunluğun ses düzenine göre (sondaki -ğ, ä/e, -w) düzenlensin mi?
    Düzenlenecekse kurallar önce bu rapordaki düzenliliklerden çıkarılır.
+   **Karar (2026-12-24): düzenlenmez**, tanıklı biçim kalır; düzenli okunuş
+   ayrı sütunda gösterilir ([ILKELER.md §9](ILKELER.md), [SES.md](SES.md)).
 2. **Bilimsel kuruluşun ağırlığı.** Hedef 2'de, yaşayan dillerde Çuvaşça
    karşılığı olmasa da bilim insanlarının Ana Türkçeye götürdüğü bir kök
    (`ana_turkce` alanı dolu) Ana Türkçe düzeyinde sayılsın mı?

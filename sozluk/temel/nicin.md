@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **nege** | [nege](../kok/nege.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neke** | [nege](../kok/nege.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **niçin** | [neçün](../kok/neçün.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [neçün](../kok/neçün.md) (seviye 0), [nege](../kok/nege.md) (seviye 0), [nelük](../kok/nelük.md) (seviye 0), [nek](../kok/nek.md) (seviye 0), [çop](../kok/çop.md) (seviye 0), [nimişka](../kok/nimişka.md) (seviye 0), [toğo](../kok/toğo.md) (seviye 0), [mĕnşĕn](../kok/mĕnşĕn.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **nege** | nege | [nege](../kok/nege.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neke** | neke | [nege](../kok/nege.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **niçin** | niçin | [neçün](../kok/neçün.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [neçün](../kok/neçün.md) (seviye 0), [nege](../kok/nege.md) (seviye 0), [nelük](../kok/nelük.md) (seviye 0), [nek](../kok/nek.md) (seviye 0), [çop](../kok/çop.md) (seviye 0), [nimişka](../kok/nimişka.md) (seviye 0), [toğo](../kok/toğo.md) (seviye 0), [mĕnşĕn](../kok/mĕnşĕn.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -37,7 +37,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | nege | neke | niçin |  |
 | &nbsp;&nbsp;**Oğur kolu** | *mĕnşĕn* (mĕnşĕn) | *mĕnşĕn* (mĕnşĕn) | *mĕnşĕn* (mĕnşĕn) |  |

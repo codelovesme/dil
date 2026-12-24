@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tirsek** | [tirsgek](../kok/tirsgek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tirsgek** | [tirsgek](../kok/tirsgek.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tirsek** | [tirsgek](../kok/tirsgek.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tirsgek](../kok/tirsgek.md) (seviye 0), [çıkanak](../kok/çıkanak.md) (seviye 0), [çavsa](../kok/çavsa.md) (seviye 0), [toñonok](../kok/toñonok.md) (seviye 0), [ārenc](../kok/ārenc.md) (seviye 0), [zäñgiçä](../kok/zäñgiçä.md) (seviye 0), [cäynäk](../kok/cäynäk.md) (seviye 0), [bilek](../kok/bilek.md) (seviye 0), [lokot](../kok/lokot.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tirsek** | tirsek | [tirsgek](../kok/tirsgek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tirsgek** | tirsgek | [tirsgek](../kok/tirsgek.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tirsek** | tirsek | [tirsgek](../kok/tirsgek.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tirsgek](../kok/tirsgek.md) (seviye 0), [çıkanak](../kok/çıkanak.md) (seviye 0), [çavsa](../kok/çavsa.md) (seviye 0), [toñonok](../kok/toñonok.md) (seviye 0), [ārenc](../kok/ārenc.md) (seviye 0), [zäñgiçä](../kok/zäñgiçä.md) (seviye 0), [cäynäk](../kok/cäynäk.md) (seviye 0), [bilek](../kok/bilek.md) (seviye 0), [lokot](../kok/lokot.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -40,7 +40,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | tirsek | tirsgek | tirsek |  |
 | &nbsp;&nbsp;**Oğur kolu** | tirsek ↑ | tirsgek ↑ | tirsek ↑ |  |
