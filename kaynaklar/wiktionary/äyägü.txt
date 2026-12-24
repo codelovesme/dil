@@ -1,0 +1,43 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[side]], [[upper]] [[rib]]
+
+====Declension====
+{{trk-pro-decl-noun|ü}}
+
+====Derived terms====
+* {{l|trk-pro|*ayakuč|*ayaku-č}} {{q|?}}
+** North Siberian:
+*** {{desc|dlg|ойогос|tr=oyogos}}
+*** {{desc|sah|ойоҕос}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|аяк}}
+* Common Turkic:
+{{top3}}
+* {{desc|trk-ogz-pro}}
+** West Oghuz:
+*** {{desc|ota}}
+**** {{desc|tr|eyeği}}
+* Karluk:
+** {{desc|xqa|اَياكُو|tr=eyegü|t=side, sides of tents}}<ref>{{R:xqa:DLT|page=137|vol=1}}</ref>
+* Siberian:
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|ээги}}
+**** {{desc|kim|ээги|tr=eegi}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=272}}
+* {{R:trk:VEWT|page=38}}
+* {{R:trk:SIGTJa|page=275}}
+
+{{c|trk-pro|Anatomy|Bones}}

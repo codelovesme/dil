@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: balgam-öd
+anlam: öd
+koken: alıntı:ar
+kavramlar:
+- od
+etimoloji: 'Uygurca bälğäm: Arapça balgam sözünden; eşleme bizimdir. Alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uig, bicim: bälğäm, yazi: بەلغەم, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bile": بەلغەم', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

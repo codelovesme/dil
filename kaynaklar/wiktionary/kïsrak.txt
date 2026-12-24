@@ -1,0 +1,38 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+{{attention|trk-pro|needs descendants}}
+
+===Etymology===
+From {{af|trk-pro|*kïsïr|t1=unprolific|*-ak|pos2=diminutive suffix}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[young]] [[unprolific]] [[animal]]
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+*Oghuz: 
+** {{desctree|trk-eog|قِسْراقْ|tr=qïsra:q|t=unprolific animal}}
+* Karluk:
+** {{desc|xqa|قِسْراقْ|tr=qïsra:q|t=young unprolific animal}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|qwm-cum|chestrac}}
+**** {{desc|qwm-mam|قسرق|tr=kısrak}}
+**** {{desc|cv|кӗсре|bor=1}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|қысырақ}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|кысырак}}
+**** {{desc|alt|кузарак}}
+* Siberian:
+** North Siberian:
+*** {{desc|sah|кытарах}}
+{{bottom}}
+
+===References===
+* {{R:xqa:DLT|vol=I|page=474}}

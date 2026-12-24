@@ -1,0 +1,117 @@
+{{see also|Reconstruction:Proto-Turkic/kār}}
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Considering the bird’s black feathers, it could be a derivative of the word 'black' (see {{cog|trk-pro|*kara}}), but most data support the hypothesis of an {{onomatopoeic|trk-pro|title=onomatopoeic}} origin.<ref>{{R:trk:ESTJa|vol=V|page=184b}}</ref><ref name="TMN">{{R:TMN|vol=III|section=1389|pages=385–387}}</ref><ref name="Katalin">Czeglédi, Katalin. ''[http://epa.oszk.hu/01500/01521/00016/pdf/EPA01521_EurasianStudies_0412_023-047.pdf The Nature of the Relationship between the Hungarian and Turkish Languages]''. Journal of Eurasian Studies. Volume IV., Issue 4. October-December 2012.</ref> Probably related to the {{cog|hu|-}} onomatopoeic word {{m|hu|gá-gá||sound a goose makes}}.<ref name="Katalin"/> This onomatopoeic formation may serve the same function as other Turkic bird-related words like {{m|tr|karga|t=crow, black bird}} and {{m|tr|kuş|t=bird}}, compare the Hungarian onomatopoeic word ''kár-kár'' ("to croak").<ref name="Katalin"/>
+
+Alternatively, borrowed from some reflex of {{der|trk-pro|ine-pro|*ǵʰh₂éns|t=goose}}, perhaps {{der|trk-pro|ine-toc|-}}.<ref>{{R:trk:Clauson|page=679}}</ref><ref name="HAB">{{R:xcl:HAB|սագ|vol=IV|page=152b}}</ref> Pedersen derived from {{cog|xcl|*գաս}}, the supposed earlier form of {{m|xcl|սագ|t=goose}},<ref>{{R:xcl:Pedersen:1906|pages=453–454}}</ref><ref>{{R:xcl:Pedersen:1907|pages=186–187}}</ref> but this derivation is implausible.<ref name="TMN"></ref><ref name="HAB"></ref> Unlikely to be a direct borrowing from [[Proto-Indo-European]], but perhaps coincidental or a cultural [[Wanderwort]].<ref>The Proto-Bulgaro-Turkic Urheimat based on [http://turkic-languages.scienceontheweb.net/Proto_Turkic_Urheimat.html#12 geolexical analysis] ([https://archive.is/2013.10.30-134138/http://turkic-languages.scienceontheweb.net/Proto_Turkic_Urheimat.html%2312 archived])</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[goose]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Alternative reconstructions====
+* {{alt|trk-pro|alt=*kāz}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|хур}}
+*** {{desc|cv-ana|хур}}
+**** {{desc|cv-vir|хор}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|قاز|tr=qāz, qaz}}
+*** {{desc|az|qaz}}
+*** {{desc|gag|kaaz}}
+*** {{desc|ota|قاز|tr=qaz}}
+**** {{desc|tr|kaz}}
+**** {{desc|zza|qaz|bor=1}}
+**** Kurdish:
+***** {{desc|ckb|قاز|bor=1}}
+***** {{desc|kmr|qaz|bor=1}}
+**** {{desc|bor=1|lzz|კაზი|ღაზი}}
+**** {{desc|axm|ղազ|bor=1}}
+***** {{desc|hy|ղազ}}
+*** {{desc|slr|qaz}}
+*** {{desc|tk|gāz}}
+* Karluk:
+** {{desc|xqa|قازْ|tr=qāz|t=goose, geese (swans, ducks, swallows)}}
+*** {{desc|chg|غاز|tr=ğaz}}<ref>{{cite-web|title=goose|url=http://niko.qalaymiqan.com/eastern_turki_glossary/|author=Schluessel, Eric|work=Digital glossary of Eastern Turki|year=2015}}</ref>
+**** {{desc|uz|gʻoz}}
+**** {{desc|ug|غاز}}
+* Kipchak:
+** {{desc|qwm-arm|խազ}}
+** {{desc|qwm|chax}}
+** {{desc|qwm-mam|قاز|tr=qaz}}
+** North Kipchak:
+*** {{desc|ba|ҡаҙ}}
+*** {{desc|tt|каз}}
+** West Kipchak:
+*** {{desc|crh|qaz}} / {{l|crh|къаз}}
+*** {{desc|krc|къаз|tr=qaz}}
+*** {{desc|kdr|къаз|tr=qaz|каз|tr2=kaz}}
+*** {{desctree|kum|къаз}}
+*** {{desc|uum|хаз}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|g'az}}
+**** {{desc|kk|қаз}}
+**** {{desc|nog|каз}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|каз}}
+**** {{desc|alt|кас}}
+* Siberian:
+** {{desc|oui|q՚z|tr=qaz|t=geese}}
+*** {{desc|ybe|tr=qaz}}
+** North Siberian:
+*** {{desc|dlg|каас|tr=kaas}}
+*** {{desc|sah|хаас}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|кас}}
+**** {{desc|kim|қас|tr=qas}}
+*** Yenisei Turkic:
+**** {{desc|kjh|хас}}
+**** {{desc|cjs|қас|tr=qas}}
+*** Altai Turkic:
+**** {{desc|atv|кас}}
+* {{desc|ab|аҟыз|alt=а-ҟыз|bor=1}}
+* {{desc|ady|къаз|bor=1}}
+* → Alanic:
+** {{desc|ysc|caz}}
+** {{desc|os|хъаз}}
+* {{desc|aqc|хъаз|bor=1}}
+* {{desc|av|хъаз|bor=1}}
+* {{desc|ce|гӏаз|bor=1}}
+* {{desc|dar|къаз|bor=1}}
+* {{desc|inh|гӏаж|bor=1}}
+* {{desc|kbd|къаз|bor=1}}
+* {{desc|lez|къаз|bor=1}}
+* {{desc|khw|qoz|bor=1}} ‘crane’
+* {{desc|bor=1|fa|غاز|tr=ġâz|قاز|tr2=qâz}}
+** {{desc|tg|ғоз}}
+** {{desc|ur|قاز|tr=qāz|bor=1}}
+* {{desc|ps|قازه|tr=qā́za|bor=1}}
+* {{desc|sgr|غاز|tr=qāz|bor=1}}
+{{bottom}}
+
+====See also====
+{{table:animals/trk-pro}}
+
+====Further reading====
+* {{R:os:Abaev|vol=II|page=272|qaz}}
+* {{R:trk:Budagov|vol=II|page=13}}
+* {{R:trk:Radloff|vol=II|column=360f}}
+* {{R:trk:Radloff|vol=II|column=346}}
+
+===References===
+{{reflist}}
+
+{{C|trk-pro|Anatids}}
+{{cln|trk-pro|onomatopoeias}}

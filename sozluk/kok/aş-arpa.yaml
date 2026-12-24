@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: aş-arpa
+anlam: aş, tahıl; arpa
+koken: türkçe
+kavramlar:
+- arpa
+etimoloji: 'Şorca aş ve Sibirya Tatarcası aşlık ''arpa'': aş ''yiyecek'' ve aşlık ''tahıl'' sözlerinden
+  daralma görünür; eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: cjs, bicim: aş, yazi: аш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "barley": аш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: aşlık, yazi: ашлыҡ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "barley": ашлыҡ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: aşlık, yazi: ашлық, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "barley": ашлық', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

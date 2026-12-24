@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sum-toynak
+anlam: toynak
+koken: alıntı:fa
+kavramlar:
+- toynak
+etimoloji: 'Halaçça sim ve İran''daki bir Oğuz ağzında sum: Farsça sum ''toynak'' sözüyle uyuşur;
+  eşleme bizimdir. Alıntı olduğu için seçilmez.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: sim, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": sim', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: sum, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hoof": sum', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

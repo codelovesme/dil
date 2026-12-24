@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: oyoğos
+anlam: kaburga
+koken: türkçe
+kavramlar:
+- kaburga
+etimoloji: Sahaca oyoğos, Dolganca oyogos 'kaburga; yan'. Wiktionary eyegü sayfasında sayar, Sahaca
+  maddesinde ise oy ile oğos sözlerinden de açıklar; Räsänen (s. 38) soru işaretiyle eyegü ile birleştirir.
+  Kaynaklar Türkçe kökte birleşip yapıda ayrıldığı için ayrı madde yazıldı.
+kaynak: elegant-lexicon; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: dlg, bicim: oyogos, yazi: ojogos, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "rib": ojogos; Wiktionary Reconstruction:Proto-Turkic/äyägü; sayfanın kaynakları: clauson, dlt, rasanen, tenishev', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: oyoğos, yazi: ойоҕос, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "rib": ойоҕос; apertium-sah.sah.lexc: anlamı "rib;  side"; Wiktionary Reconstruction:Proto-Turkic/äyägü; sayfanın kaynakları: clauson, dlt, rasanen, tenishev', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

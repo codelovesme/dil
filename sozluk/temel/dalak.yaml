@@ -1,0 +1,129 @@
+kavram: dalak
+ingilizce: spleen
+anlam: Midenin solundaki kan organı.
+dogrulandi: false
+kokler:
+- kok: dalak
+  koken: türkçe
+  ana_turkce: '*tālak'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; tdk-portal;
+    nisanyan; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dalak.yaml).
+  tarihi:
+    otk: talak
+    xqa: talak
+    chg: talak
+  bicimler:
+    aze: dalak
+    bak: talak
+    crh: talak
+    gag: dalak
+    kaa: talak
+    kaz: talak
+    kdr: talax
+    klj: taᵃlak
+    kmz: dolağ
+    krc: talak
+    kum: talak
+    nog: talak
+    sah: taal
+    sty: talak
+    tat: talak
+    tuk: dalak
+    tur: dalak
+    uig: tal
+    uum: talax
+    uzb: talok
+    chv:
+      bicim: talak
+      tercih: 0.5
+      odunc: tat
+- kok: solak
+  koken: türkçe
+  ana_turkce: '*solak'
+  kaynak: clauson; dankoff-kelly; elegant-lexicon; cuvasca-etimoloji; wiktionary-madde; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/solak.yaml).
+  tarihi:
+    xqa: solak
+  bicimler:
+    chv:
+      bicim: sula
+      miras: true
+- kok: kök-bağır
+  koken: türkçe
+  kaynak: wilkens-eski-uygurca; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kök-bağır.yaml).
+  bicimler:
+    kaz:
+      bicim: kökbauır
+      tercih: 0.5
+    kir: kök boor
+- kok: delün
+  koken: alıntı:mn
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/delün.yaml).
+  bicimler:
+    alt: telüün
+    atv: teelın
+    cjs: telene
+    kjh: tölön
+- kok: ṭiḥāl
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ṭiḥāl.yaml).
+  bicimler:
+    klj:
+      bicim: tahal
+      tercih: 0.5
+- kok: sipurz
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sipurz.yaml).
+  bicimler:
+    kmz:
+      bicim: sipurz
+      tercih: 0.5
+- kok: kora-jigar
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kora-jigar.yaml).
+  bicimler:
+    uzb:
+      bicim: korajigar
+      tercih: 0.5
+- kok: çıhal
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çıhal.yaml).
+  bicimler:
+    soyot: çıhal
+- kok: pasır
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pasır.yaml).
+  bicimler:
+    ybe: pasır
+- kok: zad
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zad.yaml).
+  bicimler:
+    kmz:
+      bicim: zad
+      tercih: 0.5
+- kok: temey
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/temey.yaml).
+  bicimler:
+    atv:
+      bicim: temey
+      tercih: 0.5
+- kok: çavana
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çavana.yaml).
+  bicimler:
+    tyv: çavana
+yok: []
+tarihi_yok: []

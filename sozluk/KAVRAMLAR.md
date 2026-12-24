@@ -60,6 +60,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [ana](temel/ana.md) | mother | **ana** | **ana** | **ana** | uyuşuyor |
 | [ara-](temel/ara.md) | seek, look for | **izle** | **iste** | **ara** | ayrişiyor |
 | [arı](temel/ari.md) | bee | **arı** | **arı** | **arı** | uyuşuyor |
+| [arpa](temel/arpa.md) | barley | **arpa** | **arpa** | **arpa** | uyuşuyor |
 | [aslan](temel/aslan.md) | lion | **arslan** | **arslan** | **arslan** | uyuşuyor |
 | [at](temel/at-hayvan.md) | horse | **at** | **at** | **at** | uyuşuyor |
 | [at-](temel/at.md) | throw | **taşla** | **părax** | **at** | ayrişiyor |
@@ -67,6 +68,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [ateş](temel/ates.md) | fire | **ot** | **ot** | **ot** | uyuşuyor |
 | [ay](temel/ay.md) | moon; month | **ay** | **ay** | **ay** | uyuşuyor |
 | [ayak](temel/ayak.md) | leg, foot | **ayak** | **adak** | **ayak** | uyuşuyor |
+| [aygır](temel/aygir.md) | stallion | **aygır** | **adgır** | **aygır** | uyuşuyor |
 | [ayı](temel/ayi.md) | bear | **adıg** | **apa** | **ayı** | ayrişiyor |
 | [az](temel/az.md) | few, little (quantity) | **az** | **az** | **az** | uyuşuyor |
 | [bağla-](temel/bagla.md) | tie | **bağla** | **ba** | **bağla** | uyuşuyor |
@@ -122,6 +124,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [dağ](temel/dag.md) | mountain | **tağ** | **tağ** | **tağ** | uyuşuyor |
 | [da / de (dahi)](temel/dahi.md) | also, too | **da** | **takı** | **da** | uyuşuyor |
 | [dal](temel/dal.md) | branch | **butak** | **butık** | **butak** | uyuşuyor |
+| [dalak](temel/dalak.md) | spleen | **talak** | **solak** | **talak** | ayrişiyor |
 | [dar](temel/dar.md) | narrow | **tar** | **tar** | **tar** | uyuşuyor |
 | [darı](temel/dari.md) | millet | **tarı** | **üyür** | **tarı** | ayrişiyor |
 | [de-/ayt-](temel/de.md) | say | **ayt** | **te** | **de** | ayrişiyor |
@@ -149,6 +152,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [düğüm](temel/dugum.md) | knot | **tüyün** | **tügün** | **tügüm** | uyuşuyor |
 | [duman](temel/duman.md) | smoke | **tütün** | **tütün** | **tütün** | uyuşuyor |
 | [dün](temel/dun.md) | yesterday | **tünegün** | **tünekün** | **tünegün** | uyuşuyor |
+| [düş (rüya)](temel/dus-ruya.md) | dream | **tüş** | **tül** | **tüş** | uyuşuyor |
 | [düş-](temel/dus.md) | fall | **yığıl** | **tüş** | **düş** | ayrişiyor |
 | [düşman](temel/dusman.md) | enemy | **yağı** | **yağı** | **yağı** | uyuşuyor |
 | [düşün-](temel/dusun.md) | think | **oyla** | **sakın** | **düşün** | ayrişiyor |
@@ -166,6 +170,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [et-/kıl-](temel/et.md) | do, make | **et** | **et** | **et** | uyuşuyor |
 | [ev](temel/ev.md) | house | **ev** | **ev** | **ev** | uyuşuyor |
 | [evet](temel/evet.md) | yes | **äye** | **evet** | **evet** | ayrişiyor |
+| [eyer](temel/eyer.md) | saddle | **eyer** | **yĕner** | **eyer** | ayrişiyor |
 | [fare](temel/fare.md) | mouse | **sıçan** | **sıçgan** | **sıçan** | uyuşuyor |
 | [gaga](temel/gaga.md) | beak | **tumşuk** | **tumşuk** | **tumşuk** | uyuşuyor |
 | [geç-](temel/gec.md) | pass, cross | **keç** | **käç** | **käç** | uyuşuyor |
@@ -199,6 +204,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [iğne](temel/igne.md) | needle | **ignä** | **yignä** | **igne** | uyuşuyor |
 | [iki](temel/iki.md) | two | **iki** | **iki** | **iki** | uyuşuyor |
 | [ile](temel/ile.md) | with | **bile** | **birle** | **bile** | uyuşuyor |
+| [ilik](temel/ilik.md) | marrow | **yilik** | **yilik** | **ilik** | uyuşuyor |
 | [ilkbahar](temel/ilkbahar.md) | spring (season) | **yaz** | **yaz** | **yaz** | uyuşuyor |
 | [ince](temel/ince.md) | thin | **yuka** | **yuka** | **yuka** | uyuşuyor |
 | [inek](temel/inek.md) | cow | **inek** | **ingek** | **inek** | uyuşuyor |
@@ -212,6 +218,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [it](temel/it.md) | dog | **it** | **ıt** | **it** | uyuşuyor |
 | [iyi](temel/iyi.md) | good | **yakşı** | **yakşı** | **yaxşı** | uyuşuyor |
 | [kabuk](temel/kabuk.md) | bark | **kabuk** | **kabuk** | **kabuk** | uyuşuyor |
+| [kaburga](temel/kaburga.md) | rib | **eegi** | **eyegü** | **iyä** | uyuşuyor |
 | [kaç-](temel/kac-fiil.md) | flee, run away | **kaç** | **täz** | **kaç** | ayrişiyor |
 | [kaç](temel/kac.md) | how many | **neçe** | **neçe** | **neçe** | uyuşuyor |
 | [kadar](temel/kadar.md) | until, up to | **değin** | **tegi** | **deyim** | uyuşuyor |
@@ -230,9 +237,11 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [karın](temel/karin.md) | belly | **iç** | **karın** | **karın** | ayrişiyor |
 | [karınca](temel/karinca.md) | ant | **kumurska** | **kumursğa** | **kumurska** | uyuşuyor |
 | [kartal](temel/kartal.md) | eagle | **bürküt** | **karakuş** | **kartal** | ayrişiyor |
+| [kaş](temel/kas.md) | eyebrow | **kaş** | **kaş** | **kaş** | uyuşuyor |
 | [kaşı-](temel/kasi.md) | scratch | **kaşı** | **kaşı** | **kaşı** | uyuşuyor |
 | [kaşık](temel/kasik.md) | spoon | **kaşuk** | **kaşuk** | **kaşık** | uyuşuyor |
 | [katı](temel/kati.md) | hard | **katığ** | **katığ** | **katı** | uyuşuyor |
+| [kaz (kuş)](temel/kaz-kus.md) | goose | **kaz** | **kaz** | **kaz** | uyuşuyor |
 | [kaz-](temel/kaz.md) | dig | **kaz** | **kaz** | **kaz** | uyuşuyor |
 | [keçi](temel/keci.md) | goat | **äçki** | **käçi** | **eçki** | ayrişiyor |
 | [kelebek](temel/kelebek.md) | butterfly | **kübäläk** | **käläpi** | **kelebek** | uyuşuyor |
@@ -248,6 +257,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [kış](temel/kis.md) | winter | **kış** | **kış** | **kış** | uyuşuyor |
 | [kısa](temel/kisa.md) | short | **kıska** | **kısga** | **kısa** | uyuşuyor |
 | [kişi](temel/kisi.md) | person | **kişi** | **kişi** | **kişi** | uyuşuyor |
+| [kısrak](temel/kisrak.md) | mare | **be** | **kısrak** | **kısrak** | ayrişiyor |
 | [kız](temel/kiz.md) | girl, daughter | **kız** | **kız** | **kız** | uyuşuyor |
 | [kızıl](temel/kizil.md) | red | **kızıl** | **kızıl** | **kızıl** | uyuşuyor |
 | [koca](temel/koca.md) | husband | **er** | **aşşak** | **er** | ayrişiyor |
@@ -279,6 +289,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [nere](temel/nere.md) | where | **kayda** | **kayuda** | **kayda** | uyuşuyor |
 | [niçin](temel/nicin.md) | why | **nege** | **neke** | **niçin** | ayrişiyor |
 | [o](temel/o.md) | he / she / it | **ol** | **ol** | **o** | uyuşuyor |
+| [öd](temel/od.md) | bile | **öt** | **öt** | **öt** | uyuşuyor |
 | [odun](temel/odun.md) | wood (firewood) | **ağaç** | **otuñ** | **ağaç** | ayrişiyor |
 | [öğren-](temel/ogren.md) | learn | **ögren** | **ögrän** | **ögren** | uyuşuyor |
 | [oğul](temel/ogul.md) | son | **oğul** | **oğul** | **oğul** | uyuşuyor |
@@ -310,6 +321,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [sakal](temel/sakal.md) | beard | **sakal** | **sakal** | **sakal** | uyuşuyor |
 | [sakla-](temel/sakla.md) | hide | **yaşır** | **yaşur** | **yaşır** | uyuşuyor |
 | [sarı](temel/sari.md) | yellow | **sarığ** | **sarığ** | **sarı** | uyuşuyor |
+| [sarımsak](temel/sarimsak.md) | garlic | **sarımsak** | **sarumsak** | **sarımsak** | uyuşuyor |
 | [sat-](temel/sat.md) | sell | **sat** | **sat** | **sat** | uyuşuyor |
 | [say-](temel/say.md) | count | **sana** | **sana** | **say** | ayrişiyor |
 | [sekiz](temel/sekiz.md) | eight | **sekiz** | **sekiz** | **sekiz** | uyuşuyor |
@@ -344,9 +356,11 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [tilki](temel/tilki.md) | fox | **tilki** | **tilkü** | **tilki** | uyuşuyor |
 | [tırnak](temel/tirnak.md) | fingernail | **tırnak** | **tırñak** | **tırnak** | uyuşuyor |
 | [tohum](temel/tohum.md) | seed | **uruğ** | **uruğ** | **uruğ** | uyuşuyor |
+| [toynak](temel/toynak.md) | hoof | **tuyak** | **tuyug** | **tuyak** | uyuşuyor |
 | [toz](temel/toz.md) | dust | **toz** | **toz** | **toz** | uyuşuyor |
 | [tükür-](temel/tukur.md) | spit | **tükür** | **tükür** | **tükür** | uyuşuyor |
 | [dur-/tur-](temel/tur.md) | stand | **tur** | **tur** | **tur** | uyuşuyor |
+| [turna](temel/turna.md) | crane | **turna** | **turya** | **turna** | uyuşuyor |
 | [tut-](temel/tut.md) | hold, grasp | **tut** | **tut** | **tut** | uyuşuyor |
 | [tüy](temel/tuy.md) | feather | **tük** | **tü** | **tüy** | uyuşuyor |
 | [tuz](temel/tuz.md) | salt | **tuz** | **tuz** | **tuz** | uyuşuyor |
@@ -380,6 +394,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [ye-](temel/ye.md) | eat | **ye** | **ye** | **ye** | uyuşuyor |
 | [yedi](temel/yedi.md) | seven | **yeti** | **yeti** | **yeti** | uyuşuyor |
 | [yel](temel/yel.md) | wind | **yel** | **yel** | **yel** | uyuşuyor |
+| [yele](temel/yele.md) | mane | **yal** | **yalıg** | **yal** | uyuşuyor |
 | [yeni](temel/yeni.md) | new | **yañı** | **yañı** | **yeñi** | uyuşuyor |
 | [yer](temel/yer.md) | earth, ground, place | **yer** | **yer** | **yer** | uyuşuyor |
 | [yeşil](temel/yesil.md) | green | **yaşıl** | **yaşıl** | **yaşıl** | uyuşuyor |
@@ -400,4 +415,5 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [yuva](temel/yuva.md) | nest | **uya** | **uya** | **uya** | uyuşuyor |
 | [yüz-](temel/yuz-fiil.md) | swim | **yüz** | **yüz** | **yüz** | uyuşuyor |
 | [yüz (sayı)](temel/yuz-sayi.md) | hundred | **yüz** | **yüz** | **yüz** | uyuşuyor |
+| [yüz (surat)](temel/yuz.md) | face | **yüz** | **yüz** | **yüz** | uyuşuyor |
 | [zengin](temel/zengin.md) | rich | **bay** | **bay** | **bay** | uyuşuyor |

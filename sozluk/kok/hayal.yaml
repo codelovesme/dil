@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hayal
+anlam: düş (rüya)
+koken: alıntı:ar
+kavramlar:
+- dus-ruya
+etimoloji: Arapça xayāl 'hayal, düş' sözünden (Räsänen s. 152). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: crh, bicim: hayal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "dream": hayal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

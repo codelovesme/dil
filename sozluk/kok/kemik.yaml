@@ -1,17 +1,20 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: kemik
-anlam: '"kemik"'
+anlam: kemik; ilik
 koken: türkçe
 kavramlar:
 - kemik
+- ilik
 etimoloji: kemik; Türkiye Türkçesi, Gagavuzca ve Kırım Tatarcasında 'kemik'. Kökeni bu çalışmada
-  araştırılmadı.
-kaynak: savelyev-turkic
+  araştırılmadı. Nogaycada kaynağımız 'ilik' için de verir. Räsänen (s. 251) Moğolca kemi 'ilikli
+  kemik, ilik' sözünü karşılaştırır.
+kaynak: savelyev-turkic; elegant-lexicon
 
 taniklar:
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var; ASJP CRIMEAN_TURKISH: kemik', bicim: kemik, dil: crh, kaynak: savelyev-turkic; apertium; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'baskakov1973, radova-karanastas2016; ASJP GAGAUZ: kemik', bicim: kemik, dil: gag, kaynak: savelyev-turkic; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'baskakov1977, iz1992; tatoeba tur_sentences: 53 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP IRAN_TURKIC: simik', bicim: kemik, dil: tur, kaynak: savelyev-turkic; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: nog, bicim: kemik, yazi: кемик., kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "marrow": кемик.', anlam: ilik, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok:
   sty-baraba: yerine söök (süñük)
@@ -29,7 +32,6 @@ yok:
   kir: yerine söök (süñük)
   kum: yerine süyek (süñük)
   clw: yerine söök (süñük)
-  nog: yerine süyek (süñük)
   slr: yerine senix (süñük)
   ybe: yerine sımık (süñük)
   cjs: yerine söök (süñük)

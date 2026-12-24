@@ -1,0 +1,84 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[stallion]]
+
+====Declension====
+{{trk-pro-decl-noun|ï}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ӑйӑр}}
+* {{desc|xgn-pro|*ajïrga|t=stallion|bor=1}}<ref>{{R:Nugteren 2011|page=266}}</ref><ref>{{R:xgn:ESMJa|vol=I|page=43}}</ref>
+* {{desc|trk-cmn-pro|*adgïr}} 
+{{top3}}
+* {{desc|trk-ogz}}
+** West Oghuz:
+*** {{desc|trk-oat|tr=ayğır}}
+**** {{desc|az|ayğır}} {{see desc}}
+**** {{desc|gag|haygır|alts=2}}
+**** {{desc|ota|آیغر|tr=ayğır}} {{see desc}}
+***** {{desc|tr|aygır}}
+** East Oghuz:
+*** {{desc|tk|aýgyr}}
+* Karluk:
+** {{desc|xqa|اَذْغِرْ|ts=aḏġïr|tr=ʾaḏġir}}
+*** {{desc|zkh|اذغیر|ts=aḏġïr|tr=ʾḏġyr}}
+**** {{desc|chg|ایغیر|ts=ayġïr}}
+***** {{desc|uz|aygʻir}}
+***** {{desc|ug|ئايغىر}}
+* Kipchak:
+** {{desc|qwm|ايغر|tr=ayğır}}
+*** North Kipchak:
+**** {{desc|ba|айғыр}}
+**** {{desc|tt|айгыр}}
+**** {{desc|sty|айғыр|tr=ayğır}}
+*** West Kipchak:
+**** {{desc|crh|ayğır}}
+**** {{desc|krc|аджир|ажир}}
+**** {{desc|kum|айгъыр}} {{see desc}}
+*** South Kipchak:
+**** {{desc|kk|айғыр}}
+**** {{desc|kaa|айғыр|tr=ayğır}}
+*** East Kipchak:
+**** {{desc|ky|айгыр}}
+**** {{desc|alt|айгыр}}
+*** {{desc|pl|ogier|bor=1}} {{see desc}}
+*** {{desc|uk|огир|bor=1}}
+* Siberian:
+** {{desc|otk}}
+*** {{desc|otk-ork|𐰑𐰍𐰺|ts=adɣïr}}
+*** {{desctree|oui|𐽰𐽰𐽸𐽲𐽶𐽾|ts=adġïr}}
+** North Siberian:
+*** {{desc|sah|атыыр}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|асқыр}}
+**** {{desc|tyv|аскыр}}
+*** Yeniseian Turkic:
+**** {{desc|kjh|асхыр}}
+**** {{desc|cjs|асқыр}}
+**** {{desc|clw|асқыр|tr=asqır}}
+**** {{desc|qfa-yen}}
+***** {{desc|xrn|askɨr|bor=1}} <ref name="yen">{{R:yen:Khabtagaeva:2019|page=67}}</ref>
+***** {{desc|xss|askir|bor=1}} <ref name="yen"/>
+***** {{desc|zko|askar|bor=1}} <ref name="yen"/>
+*** {{desc|atv|айгыр}}
+{{bottom}}
+
+====See also====
+{{table:animals/trk-pro}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|adğır|page=47}}
+* {{R:tr:Nishanyan|aygır}}
+* {{R:trk:Rasanen|page=6}}
+* {{R:trk:ESTJa|page=107|vol=I}}
+* {{R:trk:SIGTJa|page=64}}
+
+{{c|trk-pro|Horses|Male animals}}

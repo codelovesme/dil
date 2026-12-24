@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: dalak
+anlam: dalak
+koken: türkçe
+ana_turkce: '*tālak'
+kavramlar:
+- dalak
+etimoloji: Ana Türkçe *tālak 'dalak' (Clauson s. 495; Räsänen s. 457; Wiktionary, dalak maddesi).
+  Eski Uygurca tal ve Sahaca taal ekin düşmüş ya da hiç eklenmemiş biçimidir (Nişanyan). Çuvaşça
+  talak'ı Räsänen Tatarcadan alıntı sayar.
+kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; tdk-portal;
+  nisanyan; cuvasca-etimoloji
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: talak, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde talak; Elegant Lexicon, "spleen": talak', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: talak, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 495; Dankoff & Kelly 1985, dizin, madde talāq 207; Elegant Lexicon, "spleen": talāq', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: talak, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde talak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: aze, bicim: dalak, yazi: dalaq, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": dalaq', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: talak, yazi: талаҡ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spleen": талаҡ; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: talak, yazi: talaq, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spleen": talaq; apertium-crh.crh.lexc: anlamı "1)  селезёнка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: dalak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": dalak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: talak, yazi: талақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": талақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: talak, yazi: талақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": талақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: talax, yazi: талах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": талах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: taᵃlak, yazi: tāᵃlāq, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": tāᵃlāq', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: dolağ, yazi: dola̮ɣ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": dola̮ɣ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: talak, yazi: талакъ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": талакъ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: talak, yazi: талакъ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spleen": талакъ; apertium-kum.kum.lexc: anlamı "селезенка"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: talak, yazi: талак, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": талак', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: taal, yazi: таал, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spleen": таал; apertium-sah.sah.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: talak, yazi: талаҡ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": талаҡ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: talak, yazi: талак, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "spleen": талак; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: dalak, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": dalak', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: dalak, kaynak: elegant-lexicon; tdk-portal; nisanyan; universal-dependencies, atif: 'Elegant Lexicon, "spleen": dalak; TDK Güncel Türkçe Sözlük, madde dalak; Nişanyan Sözlük, madde dalak; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan]}}
+  - {dil: uig, bicim: tal, yazi: تلا, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "spleen": تلا; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: talax, yazi: талах, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": талах', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: talok, yazi: taloq, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spleen": taloq; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: chv, bicim: talak, yazi: талак, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'Elegant Lexicon, "spleen": талак; Fedotov, madde ТАЛАК; apertium-chv.chv.lexc: anlamı "название болезни лошади; селезенка; фам"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [elegant-lexicon, cuvasca-etimoloji, apertium]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yal
+anlam: yele
+koken: türkçe
+ana_turkce: '*yāl'
+kavramlar:
+- yele
+etimoloji: Ana Türkçe *yāl 'at yelesi' (Clauson s. 916; Räsänen s. 181 ve 196; Wiktionary, yal, жал
+  ve ҫилхе maddeleri). Sahaca siel ve Çuvaşça şilxe ince ünlülü bir biçime gider (Fedotov, СИЛХЕ
+  maddesi). Nişanyan Farsça yāl'dan alıntı olabileceğini söyler ama kesin bulmaz.
+kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; tdk-portal;
+  nisanyan; cuvasca-etimoloji
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: yalıg, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde yalıg; Elegant Lexicon, "mane": yalıg', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: yal, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 916; Dankoff & Kelly 1985, dizin, madde yāl 515', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: yalı, kaynak: clauson; gronbech-kuman, atif: 'Clauson s. 916; Grønbech, Kuman sözlüğü, madde yalı', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson, gronbech-kuman], anlam: [clauson, gronbech-kuman]}}
+  - {dil: alt, bicim: yal, yazi: јал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": јал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: yal, yazi: јал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": јал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: yal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": yal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: yal, yazi: ял, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mane": ял; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: çäläk, yazi: čäläk, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": čäläk', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: crh, bicim: yalın, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": yalın', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: elä, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": elä', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: jal, yazi: жал, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mane": жал; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: jal, yazi: жал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": жал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: çel, yazi: чел, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": чел', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: jal, yazi: жал, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mane": жал; apertium-kir.kir.lexc: anlamı "mane"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kjh, bicim: çilin, yazi: чилін, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": чилін', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: yaᵃl, yazi: yāᵃl, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": yāᵃl', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: cal, yazi: джал, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mane": джал; apertium-krc.krc.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: yal, yazi: ял, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mane": ял; apertium-kum.kum.lexc: anlamı "грива"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: yal, yazi: ял, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": ял', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: siel, yazi: сиэл, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mane": сиэл; apertium-sah.sah.lexc: anlamı "mane"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: soyot, bicim: çal, yazi: чал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": чал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: yal, yazi: йал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": йал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: yal, yazi: ял, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "mane": ял; apertium-tat.tat.lexc: sözlükte var; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: yal, yazi: ýal, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": ýal', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: yele, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'Elegant Lexicon, "mane": yele; TDK Güncel Türkçe Sözlük, madde yele; Nişanyan Sözlük, madde yele; apertium-tur.tur.lexc: sözlükte var; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan]}}
+  - {dil: tyv, bicim: çel, yazi: чел, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mane": чел; apertium-tyv.tyv.lexc: anlamı "грива"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: yal, yazi: йал, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": йал', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: yol, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mane": yol; apertium-uzb.uzb.lexc: anlamı "line/mane"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: chv, bicim: şilxe, yazi: ҫилхе, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium, atif: 'Elegant Lexicon, "mane": ҫилхе; Fedotov, madde СИЛХЕ; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium], anlam: [elegant-lexicon, cuvasca-etimoloji]}}
+
+yok: {}
+tarihi_yok: {}

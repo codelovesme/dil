@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: jurov
+anlam: turna
+koken: alıntı:ru
+kavramlar:
+- turna
+etimoloji: Rusça журавль 'turna' sözünden; ya da komşu bir Slav dilindeki karşılığından; eşleme bizimdir.
+  Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kdr, bicim: jurov, yazi: журов, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "crane": журов', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: acir
+anlam: aygır
+koken: alıntı:mn
+kavramlar:
+- aygir
+etimoloji: Moğolca acirga 'aygır' sözünden (Räsänen s. 6); Moğolca sözün kendisi Türkçe adgır'dan
+  gelir (Clauson s. 47). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: krc, bicim: acir, yazi: аджир, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "stallion": аджир', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

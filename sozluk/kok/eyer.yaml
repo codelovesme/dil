@@ -1,0 +1,49 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: eyer
+anlam: eyer
+koken: türkçe
+ana_turkce: '*ēder'
+kavramlar:
+- eyer
+etimoloji: Ana Türkçe *ēder 'eyer' (Räsänen s. 36; Wiktionary). Sahaca ve Çuvaşçadaki ıñır ayrı sözdür
+  (Räsänen s. 166; Wiktionary). Anadolu Türkçesinde eyer, Kıpçak dillerinde er ~ iyer, Sibirya'da
+  ezer.
+kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+  tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: eder, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde ädär; Elegant Lexicon, "saddle": ädär', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: eder, kaynak: dankoff-kelly, atif: 'Dankoff & Kelly 1985, dizin, madde äδär 379', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: eyer, kaynak: gronbech-kuman; elegant-lexicon, atif: 'Grønbech, Kuman sözlüğü, madde eyer yabogı; Elegant Lexicon, "saddle": eyar', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: dogrulandi, bicim: [gronbech-kuman, elegant-lexicon], anlam: [gronbech-kuman, elegant-lexicon]}}
+  - {dil: alt, bicim: eer, yazi: ээр, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": ээр; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: eer, yazi: ээр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": ээр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: yähär, yazi: yəhər, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": yəhər; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: eyär, yazi: эйәр, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": эйәр; apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: ezer, yazi: эзер, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": эзер; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: eger, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": eger; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: duha, bicim: eser, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": eser', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: fuyu, bicim: izır, yazi: izïr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": izïr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: gag, bicim: er, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: er, yazi: ер, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "saddle": ер; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: er, yazi: ер, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": ер', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kdr, bicim: er, yazi: эр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": эр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: ezer, yazi: эзер, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": эзер', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: eer, yazi: ээр, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": ээр; apertium-kir.kir.lexc: anlamı "saddle"; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: izer, yazi: изер, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": изер; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: ier, yazi: иер, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: yer, yazi: ер, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "saddle": ер; apertium-kum.kum.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: ier, yazi: иер, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": иер', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: soyot, bicim: ezer, yazi: эзер, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": эзер', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty, bicim: eyär, yazi: эйәр, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": эйәр', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: iyer, yazi: iyér, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": iyér', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: iyar, yazi: ияр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "saddle": ияр; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: eyer, yazi: eýer, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": eýer; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: eyer, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": eyer; TDK Güncel Türkçe Sözlük, madde eyer; Nişanyan Sözlük, madde eyer; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 6 kez; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, tdk-portal, nisanyan, wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: ezer, yazi: эзер, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": эзер; apertium-tyv.tyv.lexc: anlamı "седло"; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: egär, yazi: ئېگەر, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "saddle": ئېگەر; apertium-uig.uig.lexc: anlamı "saddle"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: uum, bicim: eger, yazi: эгер, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": эгер', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: egar, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": egar; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: ybe, bicim: ezer, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": ezer; Wiktionary Reconstruction:Proto-Turkic/ǟdär; sayfanın kaynakları: clauson, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

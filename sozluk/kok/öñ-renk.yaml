@@ -1,13 +1,14 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: öñ-renk
-anlam: renk; yüz rengi, görünüş
+anlam: renk; yüz rengi, görünüş; yüz
 koken: türkçe
 ana_turkce: '*öŋ'
 kavramlar:
 - renk
+- yuz
 etimoloji: Eski Türkçe öŋ 'renk; dış görünüş' (Clauson s. 167; Wilkens öŋ). Tatarintsev ile Sevortyan
   sözü öŋ 'ön, yüz' ile aynı kökten sayar. Moğolca öngge 'renk' ile benzerliği bilinir; yönü tartışmalıdır
-  (Tatarintsev, өң I maddesi).
+  (Tatarintsev, өң I maddesi). Karakalpakçada 'yüz' için de kullanılır.
 kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; tatarintsev-tuvaca
 
 taniklar:
@@ -23,6 +24,7 @@ taniklar:
   - {dil: sah, bicim: öñ, yazi: өҥ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": өҥ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: soyot, bicim: öñ, yazi: өң, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": өң', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: tyv, bicim: öñ, yazi: өң, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "color": өң; Tatarintsev, madde өң I; apertium-tyv.tyv.lexc: anlamı "цвет"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+  - {dil: kaa, bicim: öñ, yazi: өң, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "face": өң; apertium-kaa.kaa.lexc: sözlükte var', anlam: 'yüz, surat', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
 
 yok: {}
 tarihi_yok: {}

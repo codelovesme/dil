@@ -1,0 +1,102 @@
+kavram: kısrak
+ingilizce: mare
+anlam: Dişi at.
+dogrulandi: false
+kokler:
+- kok: be
+  koken: türkçe
+  ana_turkce: '*bē'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/be.yaml).
+  tarihi:
+    otk: be
+    xqa: be
+    chg: biye
+  bicimler:
+    alt: bee
+    atv: pee
+    bak: beyä
+    cjs: pey
+    clw: pey
+    fuyu: bii at
+    kaa: biye
+    kaz: bie
+    kim: be
+    kir: bee
+    kjh: pii
+    sah: bie
+    soyot: bee
+    sty: peyä
+    sty-baraba: piyä
+    tat: biya
+    uig: biyä
+    uum: biye
+    uzb: biya
+    ybe: pi
+    tyv: be
+- kok: kısrak
+  koken: türkçe
+  ana_turkce: '*kïsrak'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kısrak.yaml).
+  tarihi:
+    otk: kısrak
+    xqa: kısrak
+    qwm: kıstrak
+  bicimler:
+    alt:
+      bicim: kuzarak
+      tercih: 0.25
+    chv: kĕsre
+    jct:
+      bicim: kısrax
+      tercih: 0.5
+    kaz:
+      bicim: kısırak
+      tercih: 0.25
+    kerkuk: kısrağ
+    kir:
+      bicim: kısırak
+      tercih: 0.25
+    sah:
+      bicim: kıtarax
+      tercih: 0.25
+    tur: kısrak
+    tyv:
+      bicim: kızırak
+      tercih: 0.5
+- kok: baytal
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baytal.yaml).
+  bicimler:
+    crh: baytal
+    gag: baytal
+    jct: baytal
+    kaa:
+      bicim: baytal
+      tercih: 0.5
+    kdr: baytal
+    krc: baytal
+    kum: baytal
+    nog: baytal
+    tat:
+      bicim: baytal
+      tercih: 0.5
+    tuk: baytal
+    uig:
+      bicim: baytla
+      tercih: 0.5
+    uum: baytal
+    uzb:
+      bicim: baytal
+      tercih: 0.5
+- kok: madyan
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/madyan.yaml).
+  bicimler:
+    aze: madyan
+yok: []
+tarihi_yok: []

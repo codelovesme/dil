@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kömiske
+anlam: kaş
+koken: belirsiz
+kavramlar:
+- kas
+etimoloji: Hakasça kömiske 'kaş' (Räsänen s. 290). Moğolca kömüske 'kaş' ile aynı görünür; alıntı
+  olduğunu açıkça söyleyen bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kjh, bicim: kömiske, yazi: кӧмiске, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": кӧмiске', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

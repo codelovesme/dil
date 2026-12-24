@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: delün
+anlam: dalak
+koken: alıntı:mn
+kavramlar:
+- dalak
+etimoloji: Moğolca deligün 'dalak' sözünden (Räsänen s. 457 ve 471). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: telüün, yazi: телÿÿн, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": телÿÿн', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: atv, bicim: teelın, yazi: тээлын, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": тээлын', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: telene, yazi: телене, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": телене', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kjh, bicim: tölön, yazi: тӧлӧн, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": тӧлӧн', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

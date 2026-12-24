@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: solak
+anlam: dalak
+koken: türkçe
+ana_turkce: '*solak'
+kavramlar:
+- dalak
+etimoloji: Kaşgarlı'nın Kıpçakça saydığı solak 'dalak' ile Çuvaşça sula aynı sözdür (Clauson s. 826;
+  Fedotov, СУЛА maddesi; Wiktionary). Clauson sol 'sol yan' sözünden türetir; talak ile bağ kuran
+  görüş de vardır (Räsänen s. 427). Kaynağımız Çuvaşça biçimi 'суда' diye yazar; Fedotov ve Wiktionary
+  'сула' verdiği için bu bir yazım yanlışı görünür.
+kaynak: clauson; dankoff-kelly; elegant-lexicon; cuvasca-etimoloji; wiktionary-madde; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: solak, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 826; Dankoff & Kelly 1985, dizin, madde solāq 207; Elegant Lexicon, "spleen": solāq', anlam: dalak (Kıpçakça), denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: chv, bicim: sula, yazi: сула, kaynak: cuvasca-etimoloji; wiktionary-madde; wiktionary-ana-turkce, atif: 'Fedotov, madde СУЛА II; Wiktionary, сула: *solak; Wiktionary Reconstruction:Proto-Turkic/solak; sayfanın kaynakları: clauson, dlt, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [cuvasca-etimoloji, wiktionary-madde, wiktionary-ana-turkce], anlam: [cuvasca-etimoloji, wiktionary-madde, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

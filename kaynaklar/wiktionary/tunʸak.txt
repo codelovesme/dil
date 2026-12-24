@@ -1,0 +1,59 @@
+{{reconstructed}}
+==Proto-Turkic==
+{{attention|trk-pro|needs descendants}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic}} [[hoof]]
+
+====Descendants====
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-ogz-pro|*toynak}}
+*** {{desc|trk-oat|}}
+**** {{desc|ota|tr=dıynak, duynak, tıynak, tuynak}}
+***** {{desc|tr|toynak}}
+*** {{desc|tk|toýnak}}
+* Karluk:
+** {{desc|xqa||tr=tuyağ}}
+**** {{desc|chg|}}
+***** {{desc|uz|tuyoq}}
+***** {{desc|ug|تۇياق|تووق|tr=tuyaq|tr2=tuwaq}}
+* Kipchak:
+** {{desc|qwm|}}
+*** North Kipchak:
+**** {{desc|ba|тояҡ}}
+**** {{desc|tt|тояк}}
+*** West Kipchak:
+**** {{desc|crh|}}
+**** {{desc|krc|}}
+**** {{desc|kdr|}}
+**** {{desc|kum|}}
+*** South Kipchak:
+**** Caspian:
+***** {{desc|kaa|}}
+***** {{desc|kk|тұяқ}}
+***** {{desc|nog|}}
+**** Kyrgyz-Kipchak:
+***** {{desc|ky|туяк}}
+***** {{desc|alt|туйгак}}
+* Siberian:
+** Late {{desctree|oui|𐾀𐽳𐽶𐽳𐽲|ts=tuyuġ}}
+** North Siberian:
+*** {{desc|dlg|туньак|tr=tuńak}}
+*** {{desc|sah|туйах}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|}}
+**** {{desc|tyv|дуюг}}
+*** Yenisei Turkic:
+**** {{desc|kjh|туйғах}}
+**** {{desc|cjs|туйғақ}}
+{{bottom}}
+
+===References===
+* Solak Sağlam, M. (2021). Ń (Ny) Sesinin Saha (Yakut) Türkçesindeki Kullanımı . Journal of Turkology , 31 (1) , 323-340 . Retrieved from 
+* {{R:trk:Clauson|*tuña:ğ}}
+* Yıldırım, Fikret, (2007). Kaşgar ve Yarkend Ağzı Sözlüğü, (Thesis), pp. 154, 174-175.

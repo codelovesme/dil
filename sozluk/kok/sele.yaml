@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sele
+anlam: eyer
+koken: alıntı:fr
+kavramlar:
+- eyer
+etimoloji: Fransızca selle 'eyer' sözünden (Wiktionary, sele maddesi); bugün bisiklet oturağı için
+  kullanılır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: tur, bicim: sele, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": sele', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

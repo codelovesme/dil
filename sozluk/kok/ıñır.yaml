@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ıñır
+anlam: eyer; yük eyeri
+koken: türkçe
+ana_turkce: '*ïŋïr'
+kavramlar:
+- eyer
+etimoloji: Ana Türkçe *ïŋïr 'eyer, yük eyeri' (Wiktionary; Räsänen s. 166 bunu eyer sözünden ayırır).
+  Sahaca ıñıır ile Çuvaşça yĕner'de asıl 'eyer' sözüdür; başka dillerde yalnız türevi ıñırçak 'yük
+  eyeri' kalmıştır. Fedotov Çuvaşça biçimi eyer sözüyle birlikte de anar.
+kaynak: elegant-lexicon; wiktionary-ana-turkce; cuvasca-etimoloji
+
+taniklar:
+  - {dil: dlg, bicim: ıñır, yazi: yŋȳr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": yŋȳr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: ıñıır, yazi: ыҥыыр, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": ыҥыыр; apertium-sah.sah.lexc: anlamı "saddle"; tatoeba sah_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/ïŋïr; sayfanın kaynakları: rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: yĕner, yazi: йӗнер, kaynak: elegant-lexicon; cuvasca-etimoloji; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "saddle": йӗнер; Fedotov, madde ЙЁНЕР; apertium-chv.chv.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/ïŋïr; sayfanın kaynakları: rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, cuvasca-etimoloji, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, cuvasca-etimoloji, wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

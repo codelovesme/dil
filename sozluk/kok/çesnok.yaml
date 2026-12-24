@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çesnok
+anlam: sarımsak
+koken: alıntı:ru
+kavramlar:
+- sarimsak
+etimoloji: Rusça чеснок 'sarımsak' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: alt, bicim: çesnok, yazi: чеснок, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "garlic": чеснок', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: clw, bicim: çesnok, yazi: česnok, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "garlic": česnok', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: çesnok, yazi: чеснок, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "garlic": чеснок; apertium-tyv.tyv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

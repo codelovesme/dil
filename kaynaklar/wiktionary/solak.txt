@@ -1,0 +1,30 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Clauson derives the word from {{m|trk-pro|*sōl|t=left}} and proposes the original meaning "organ on the left side of the body"; if so, the word could be considered the same as {{m|trk-pro|*sōlak|t=left handed}} however note that such a word only survives in Turkish and may ultimately be a borrowing from {{noncog|xgn-pro|*solugai|t=left handed}}, itself a derivation of {{noncog|trk-pro|*sōl}}.<ref>{{R:tr:Eren|solak|page=373}}</ref><ref>{{R:tr:Nishanyan|solak}}</ref><ref>{{R:Nugteren 2011|page=500}}</ref><ref>{{R:xgn:ESMJa|vol=III|page=124}}</ref>
+
+The DLT's attempt at connecting it to {{m|trk-pro|*tālak|t=spleen}} is an error made by Kashgari.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Oghur|anatomy}} [[spleen]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Descendants====
+* Oghur:
+** {{desc|xbo-vol|}}
+*** {{desc|cv-mid}}
+**** {{desc|cv-ana|сула}}
+**** {{desc|cv-vir|сола}}
+** {{desc|qwm|سُلاقْ|bor=1|tr=solāq}}
+
+===References===
+{{reflist}}
+* {{R:xqa:DLT|vol=I|pages=411}}
+* {{R:trk:Clauson|page=826}}
+* {{R:trk:VEWT|page=427}}

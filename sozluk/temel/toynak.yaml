@@ -1,0 +1,83 @@
+kavram: toynak
+ingilizce: hoof
+anlam: At, sığır gibi hayvanların tırnağı.
+dogrulandi: false
+kokler:
+- kok: tuyug
+  koken: türkçe
+  ana_turkce: '*tuńak'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    tdk-portal; nisanyan; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tuyug.yaml).
+  tarihi:
+    otk: tuyug
+    xqa: tuyag
+    chg: tuynak
+  bicimler:
+    alt: tuygak
+    atv: tuyak
+    bak: toyak
+    cjs: tuyğak
+    clw: tuyak
+    crh: tuyak
+    dlg: tunak
+    duha: toỹäğ
+    fuyu: durax
+    ili: tu̇yak
+    kaa: tuyak
+    kaz: tuyak
+    kdr: tuyax
+    kim: tuyuğ
+    kir: tuyak
+    kjh: tuyğax
+    krc: tuyak
+    kum: tuyak
+    nog: tuyak
+    sah: tuyax
+    soyot: tuyığ
+    sty: toyak
+    sty-baraba: toyak
+    tat: toyak
+    tuk: toynak
+    tur: toynak
+    uig: tuyak
+    uum: tuyax
+    uzb: tuyok
+    ybe: tuyığ
+    tyv: duyug
+- kok: tırnak
+  koken: türkçe
+  ana_turkce: '*tïrŋak'
+  kayma: "asıl anlamı insan ya da hayvan 'tırnağı, pençesi'; toynak için ayrı söz tuyug'dur (Clauson s. 551; Räsänen s. 479; Wilkens)."
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tırnak.yaml).
+  bicimler:
+    aze: dırnak
+    gag: tırnak
+    uzb: tirnok
+    chv:
+      bicim: çĕrne
+      miras: true
+- kok: kopıta
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kopıta.yaml).
+  bicimler:
+    kdr: kopıta
+- kok: sum-toynak
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sum-toynak.yaml).
+  bicimler:
+    klj: sim
+    kmz: sum
+- kok: çäñgul
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çäñgul.yaml).
+  bicimler:
+    kmz:
+      bicim: çäñgul
+      tercih: 0.5
+yok: []
+tarihi_yok: []

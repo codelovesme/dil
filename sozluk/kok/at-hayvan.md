@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`at-hayvan.yaml`](at-hayvan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** at (hayvan)
+- **Anlam:** at (hayvan); aygır
 - **Ana Türkçe:** *at
 - **Köken:** türkçe
-- **Kavramlar:** [at-hayvan](../temel/at-hayvan.yaml)
-- **Etimoloji:** Ana Türkçe *at 'at', asıl olarak binek atı (Clauson). Halaçça hat başta *h- gösterdiği için *hat biçimi de önerilir. Tofa ve Tuvacada ünlü gırtlaksılaşmıştır (аът). Bazı dillerde 'iğdiş at' anlamına daralmıştır.
+- **Kavramlar:** [at-hayvan](../temel/at-hayvan.yaml), [aygir](../temel/aygir.yaml)
+- **Etimoloji:** Ana Türkçe *at 'at', asıl olarak binek atı (Clauson). Halaçça hat başta *h- gösterdiği için *hat biçimi de önerilir. Tofa ve Tuvacada ünlü gırtlaksılaşmıştır (аът). Bazı dillerde 'iğdiş at' anlamına daralmıştır. Karaycada kaynağımız 'aygır' için de verir; Uygurca ärkäk at 'erkek at' demektir.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 6/7 · tanık 32 (kaynaklı %100) · kaynak 11 · yabancı kayıt 0 · denetim ✓22 ◐10**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 6/7 · tanık 33 (kaynaklı %100) · kaynak 12 · yabancı kayıt 0 · denetim ✓22 ◐11**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -23,7 +23,7 @@
 - ✓ Osmanlıca, 16-19. yy (1 tanık)
 - ✓ 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy (1 tanık)
 
-Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Karayca, Kırımçakça, Urumca, Karaçay-Malkarca, Sibirya Tatarcası, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Çulımca, Fuyu Kırgızcası.
+Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Kırımçakça, Urumca, Karaçay-Malkarca, Sibirya Tatarcası, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Çulımca, Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -59,6 +59,7 @@ Notlar:
 | Kıpçak kolu | Tatarca |  | **at** | ат |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Başkurtça |  | **at** | ат |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **at** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Karayca |  | **at** | ат | aygır | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kumukça |  | **at** | ат |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kazakça |  | **at** | ат |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karakalpakça |  | **at** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
@@ -89,3 +90,4 @@ Notlar:
 - [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
 - [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık

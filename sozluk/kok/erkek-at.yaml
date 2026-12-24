@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: erkek-at
+anlam: aygır
+koken: türkçe
+kavramlar:
+- aygir
+etimoloji: 'Uygurca ärkäk at ''erkek at'': erkek ve at sözlerinden; eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uig, bicim: ärkäk at, yazi: ئەركەك ئات, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "stallion": ئەركەك ئات', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

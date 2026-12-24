@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sıfat
+anlam: yüz (surat)
+koken: alıntı:ar
+kavramlar:
+- yuz
+etimoloji: Arapça ṣifa 'nitelik' sözünden (Wiktionary, sıfat maddesi). Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: krc, bicim: sıfat, yazi: сыфат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": сыфат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: sıpat, yazi: сыпат, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "face": сыпат; apertium-kum.kum.lexc: anlamı "анат. лицо"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: sıpat, yazi: сыпат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": сыпат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,84 @@
+kavram: öd
+ingilizce: bile
+anlam: Karaciğerin salgıladığı acı sıvı; safra.
+dogrulandi: false
+kokler:
+- kok: öd
+  koken: türkçe
+  ana_turkce: '*ȫt'
+  kaynak: clauson; elegant-lexicon; dankoff-kelly; wiktionary-ana-turkce; tdk-portal; cuvasca-etimoloji;
+    tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öd.yaml).
+  tarihi:
+    otk: öt
+    xqa: öt
+  bicimler:
+    alt: öt
+    atv: öt
+    aze: öd
+    bak: üt
+    cjs: öt
+    crh: öt
+    gag: öt
+    kaa: öt
+    kaz: öt
+    kdr: öt
+    kir: öt
+    kjh: ööt
+    krc: öt
+    kum: öt
+    nog: öt
+    sah: üös
+    slr: öd
+    soyot: öt
+    sty: üt
+    sty-baraba: ot
+    tat: üt
+    tuk: öt
+    tur: öd
+    uig: öt
+    uum: öt
+    uzb: öt
+    ybe: yüt
+    chv:
+      bicim: vat
+      miras: true
+    tyv: öt
+- kok: safra
+  koken: alıntı:ar
+  kaynak: elegant-lexicon; tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/safra.yaml).
+  bicimler:
+    crh:
+      bicim: zafra
+      tercih: 0.5
+    gag: safra
+    tur: safra
+    uig:
+      bicim: säpra
+      tercih: 0.5
+    uzb:
+      bicim: safro
+      tercih: 0.5
+- kok: zarda
+  koken: alıntı:fa
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zarda.yaml).
+  bicimler:
+    klj: zälä
+    uig:
+      bicim: zärdä
+      tercih: 0.5
+    uzb:
+      bicim: zarda
+      tercih: 0.5
+- kok: balgam-öd
+  koken: alıntı:ar
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/balgam-öd.yaml).
+  bicimler:
+    uig:
+      bicim: bälğäm
+      tercih: 0.25
+yok: []
+tarihi_yok: []

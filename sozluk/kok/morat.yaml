@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: morat
+anlam: düş (rüya)
+koken: belirsiz
+kavramlar:
+- dus-ruya
+etimoloji: Sibirya Tatarcası morat 'düş'. Arapça murād 'dilek' ile benzerliği dikkat çeker, bağ kuran
+  bir kaynağa ulaşılamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: sty, bicim: morat, yazi: морат, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "dream": морат', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

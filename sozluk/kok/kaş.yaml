@@ -1,0 +1,52 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kaş
+anlam: kaş; kenar
+koken: türkçe
+ana_turkce: '*kāĺ'
+kavramlar:
+- kas
+etimoloji: Ana Türkçe *kāĺ 'kaş; kenar' (Clauson s. 669; Räsänen s. 240; Wiktionary). Çuvaşçanın
+  bugünkü sözünde bu kök görünmez; Fedotov eski bir *хул 'kaş' biçimini anar. Dağ kenarı, eyer kaşı
+  gibi anlamlar da eskidir.
+kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+  tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: kaş, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde kaš; Elegant Lexicon, "brow": kaš', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kaş, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 669; Dankoff & Kelly 1985, dizin, madde qāš 511; Elegant Lexicon, "brow": qāš', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: kaş, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": cas', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: kaş, kaynak: seyh-suleyman-durgut; elegant-lexicon, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde kaş; Elegant Lexicon, "brow": قاش', denetim: {durum: dogrulandi, bicim: [seyh-suleyman-durgut, elegant-lexicon], anlam: [seyh-suleyman-durgut, elegant-lexicon]}}
+  - {dil: atv, bicim: kaşç, yazi: қащ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": қащ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: aze, bicim: kaş, yazi: qaş, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "brow": qaş; apertium-aze.aze.lexc: anlamı "eyebrow"; tatoeba aze_sentences: 6 kez; Wiktionary Reconstruction:Proto-Turkic/kāš; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: kaş, yazi: ҡаш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "brow": ҡаш; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: cjs, bicim: kaş, yazi: қаш, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kāš; sayfanın kaynakları: clauson', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: kaş, yazi: qaş, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": qaş', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: dlg, bicim: kaas, yazi: kās, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "brow": kās; Wiktionary Reconstruction:Proto-Turkic/kāš; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: kaş, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": kaş', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: jct, bicim: kaş, yazi: kaš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": kaš', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaa, bicim: kas, yazi: қас, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "brow": қас; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: kas, yazi: қас, kaynak: elegant-lexicon; apertium; universal-dependencies, atif: 'Elegant Lexicon, "brow": қас; apertium-kaz.kaz.lexc: anlamı "enemy,eyebrow,nearby"; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kdr, bicim: kaş, yazi: каш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": каш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kerkuk, bicim: kaş, yazi: ḳaş, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": ḳaş', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kim, bicim: xaş, yazi: хаш, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kāš; sayfanın kaynakları: clauson', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: kaş, yazi: каш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "brow": каш; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: klj, bicim: kaş, yazi: qāš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": qāš', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kmz, bicim: ğaş, yazi: ġa̮š, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": ġa̮š', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: kaş, yazi: къаш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": къаш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kum, bicim: kaş, yazi: къаш, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "brow": къаш; apertium-kum.kum.lexc: anlamı "бровь"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: nog, bicim: kas, yazi: кас, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "brow": кас; apertium-nog.nog.lexc: anlamı "eyebrow"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: qxq, bicim: kaş, yazi: qaš, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": qaš', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: xaas, yazi: хаас, kaynak: elegant-lexicon; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "brow": хаас; Wiktionary Reconstruction:Proto-Turkic/kāš; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: sty, bicim: küs kaş, yazi: күс ҡаш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": күс ҡаш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: kaş, yazi: қаш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": қаш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: kaş, yazi: каш, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "brow": каш; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 8 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: tuk, bicim: gaş, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "brow": gaş; apertium-tuk.tuk.lexc: anlamı "eyebrow"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: tur, bicim: kaş, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "brow": kaş; TDK Güncel Türkçe Sözlük, madde kaş; Nişanyan Sözlük, madde kaş; apertium-tur.tur.lexc: anlamı "eyebrow"; tatoeba tur_sentences: 6 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: tyv, bicim: kaş, yazi: каш, kaynak: tatoeba; wiktionary-ana-turkce, atif: 'tatoeba tyv_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/kāš; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: kaş, yazi: قاش, kaynak: elegant-lexicon; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "brow": قاش; tatoeba uig_sentences: 1 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba, universal-dependencies], anlam: [elegant-lexicon]}}
+  - {dil: uum, bicim: xaş, yazi: хаш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": хаш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: koş, yazi: qosh, kaynak: elegant-lexicon; apertium; tatoeba; universal-dependencies, atif: 'Elegant Lexicon, "brow": qosh; apertium-uzb.uzb.lexc: anlamı "eyebrow"; tatoeba uzb_sentences: 1 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, universal-dependencies], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kjh, bicim: xas, yazi: хас, kaynak: tatoeba; wiktionary-ana-turkce, atif: 'tatoeba kjh_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/kāš; sayfanın kaynakları: clauson', denetim: {durum: dogrulandi, bicim: [tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yayla-yele
+anlam: yele
+koken: belirsiz
+kavramlar:
+- yele
+etimoloji: Uygurca yayla 'yele'. Yal ile ilgisi baktığımız kaynaklarda açıklanmıyor.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: uig, bicim: yayla, yazi: يايلا, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mane": يايلا', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

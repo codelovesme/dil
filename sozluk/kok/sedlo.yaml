@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sedlo
+anlam: eyer
+koken: alıntı:ru
+kavramlar:
+- eyer
+etimoloji: Rusça седло 'eyer' sözünden; biçim ve anlam aynıdır. Alıntı olduğu için seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: clw, bicim: sedlo, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": sedlo', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

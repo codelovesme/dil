@@ -1,0 +1,102 @@
+kavram: kaş
+ingilizce: eyebrow
+anlam: Gözün üstündeki kıl şeridi.
+dogrulandi: false
+kokler:
+- kok: kaş
+  koken: türkçe
+  ana_turkce: '*kāĺ'
+  kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; seyh-suleyman-durgut; wiktionary-ana-turkce;
+    tdk-portal; nisanyan
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaş.yaml).
+  tarihi:
+    otk: kaş
+    xqa: kaş
+    qwm: kaş
+    chg: kaş
+  bicimler:
+    atv: kaşç
+    aze: kaş
+    bak: kaş
+    cjs: kaş
+    crh: kaş
+    dlg: kaas
+    gag: kaş
+    jct: kaş
+    kaa: kas
+    kaz: kas
+    kdr: kaş
+    kerkuk: kaş
+    kim: xaş
+    kir: kaş
+    klj: kaş
+    kmz: ğaş
+    krc: kaş
+    kum: kaş
+    nog: kas
+    qxq: kaş
+    sah: xaas
+    sty: küs kaş
+    sty-baraba: kaş
+    tat: kaş
+    tuk: gaş
+    tur: kaş
+    tyv: kaş
+    uig: kaş
+    uum: xaş
+    uzb: koş
+    kjh: xas
+- kok: kuş-xarşi
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuş-xarşi.yaml).
+  bicimler:
+    chv: kuş xarşi
+- kok: kabak
+  koken: türkçe
+  kaynak: savelyev-turkic; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kabak.yaml).
+  bicimler:
+    alt: kabak
+    atv: kavak
+    kim: habak
+    soyot: havak
+    tyv: xavak kirbii
+- kok: karak-kaajı
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karak-kaajı.yaml).
+  bicimler:
+    clw: karak ka jı
+- kok: kömiske
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kömiske.yaml).
+  bicimler:
+    kjh: kömiske
+- kok: kurlüx
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kurlüx.yaml).
+  bicimler:
+    slr: kurlüx
+- kok: kayrı
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kayrı.yaml).
+  bicimler:
+    cjs: kayrı
+- kok: gımsıx
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gımsıx.yaml).
+  bicimler:
+    fuyu: gımsıx
+- kok: kırmık
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kırmık.yaml).
+  bicimler:
+    ybe: kırmık
+yok: []
+tarihi_yok: []

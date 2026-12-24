@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şămă-mimi
+anlam: ilik
+koken: türkçe
+kavramlar:
+- ilik
+etimoloji: 'Çuvaşça şămă mimi ''kemik beyni'': şămă ''kemik'' (Türkçe süñük, sümük) ve mime ''beyin''
+  (Türkçe beyin) sözlerinden; eşleme bizimdir. Aynı yapı Kıpçak dillerinde de vardır ama iki kolda
+  ayrı kurulmuş olabilir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: chv, bicim: şămă mimi, yazi: шӑмӑ мими, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "marrow": шӑмӑ мими', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

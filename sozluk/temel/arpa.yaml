@@ -1,0 +1,83 @@
+kavram: arpa
+ingilizce: barley
+anlam: Ekmek, yem ve içki yapımında kullanılan tahıl.
+dogrulandi: false
+kokler:
+- kok: arpa
+  koken: türkçe
+  ana_turkce: '*arpa'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; wiktionary-ana-turkce; tdk-portal;
+    nisanyan; cuvasca-etimoloji; tatarintsev-tuvaca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/arpa.yaml).
+  tarihi:
+    otk: arpa
+    xqa: arpa
+  bicimler:
+    alt: arba
+    atv: arva
+    aze: arpa
+    bak: arpa
+    chv-viryal: orpa
+    cjs: arba
+    clw: arbä
+    crh: arpa
+    gag: arpa
+    kaa: arpa
+    kaz: arpa
+    kdr: arpa
+    kerkuk: arpa
+    kir: arpa
+    klj: arpa
+    kmz: aˊrffa
+    krc: arpa
+    kum: arpa
+    nog: arpa
+    slr: arfa
+    sty: arpa
+    tat: arpa
+    tuk: arpa
+    tur: arpa
+    uig: arpa
+    uum: arpa
+    uzb: arpa
+    ybe: harwa
+    chv:
+      bicim: urpa
+      miras: true
+    tyv: arbay
+- kok: aş-arpa
+  koken: türkçe
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aş-arpa.yaml).
+  bicimler:
+    cjs: aş
+    sty:
+      bicim: aşlık
+      tercih: 0.5
+    sty-baraba: aşlık
+- kok: keltehe
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/keltehe.yaml).
+  bicimler:
+    sah: keltehe
+- kok: köçe
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/köçe.yaml).
+  bicimler:
+    kjh: köçe
+- kok: pezık-sokpa
+  koken: belirsiz
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pezık-sokpa.yaml).
+  bicimler:
+    ybe: pezık sokpa
+- kok: yaçmen
+  koken: alıntı:ru
+  kaynak: elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yaçmen.yaml).
+  bicimler:
+    kim: yaçmen
+yok: []
+tarihi_yok: []

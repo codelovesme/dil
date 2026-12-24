@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: temey
+anlam: dalak
+koken: belirsiz
+kavramlar:
+- dalak
+etimoloji: Kuzey Altayca temey 'dalak'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: atv, bicim: temey, yazi: темей, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": темей', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

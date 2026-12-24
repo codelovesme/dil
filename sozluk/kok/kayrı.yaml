@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kayrı
+anlam: kaş
+koken: belirsiz
+kavramlar:
+- kas
+etimoloji: Şorca kayrı 'kaş'. Räsänen (s. 222) Şorca kajry 'kaş' biçimini verir. Kökeni baktığımız
+  kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: cjs, bicim: kayrı, yazi: қайры, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "brow": қайры', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

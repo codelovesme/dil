@@ -1,0 +1,15 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: zin
+anlam: eyer
+koken: alıntı:fa
+kavramlar:
+- eyer
+etimoloji: Farsça zīn 'eyer' sözünden; biçim ve anlam uyuyor; eşleme bizimdir. Alıntı olduğu için
+  seçilmez.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: klj, bicim: zin, yazi: zị̄n, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "saddle": zị̄n', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

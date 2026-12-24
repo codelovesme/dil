@@ -1,0 +1,83 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology 1===
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# [[bile]]
+
+=====Declension=====
+{{trk-pro-decl-noun|ö}}
+
+=====Descendants=====
+* Oghur
+** {{desc|cv|ват}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|اود|tr=öd}}
+*** {{desc|az|öd}}
+*** {{desc|ota|اود|tr=öd}}
+**** {{desc|tr|öd}}
+**** {{desc|gag|öt}}
+*** {{desc|slr|öd}}
+*** {{desc|tk|ȫt}}
+* Karluk:
+** {{desc|xqa|}}
+*** {{desc|chg|اوت|tr=ȫt}}
+**** {{desc|ug|ئۆت}}
+**** {{desc|uz|oʻt}} / {{l|uz|ўт}}
+* Kypchak:
+** North Kipchak:
+*** {{desc|tt|үт}}
+*** {{desc|ba|үт}}
+** Kypchak-Nogai:
+*** {{desc|kk|өт}}
+*** {{desc|nog|}}
+**Kyrgyz–Kipchak
+*** {{desc|ky|өт}}
+*** {{desc|alt|ӧт}}
+* Siberian:
+** {{desc|otk|𐰇𐰓|ts=öd}}
+*** {{desc|sah|үөс}}
+** {{desc|trk-ssb}}
+*** {{desc|atv|ӧт}}
+{{bottom}}
+
+===Etymology 2===
+From {{suf|trk-pro|*ȫ-|*-t|gloss1=to think, to be aware}}.
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# [[advice]]
+
+=====Declension=====
+{{trk-pro-decl-noun|ö}}
+
+=====Descendants=====
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|öyüd}}
+*** {{desc|ota|}}
+**** {{desc|tr|öğüt}}
+*** {{desc|tk|öwüt}}
+* Karluk:
+** {{desc|xqa|}}
+*** {{desc|chg|}}
+**** {{desc|uz|oʻgit}}
+* Kypchak:
+** North Kipchak:
+*** {{desc|tt|үгет}}
+*** {{desc|ba|өгөт}}
+** Kypchak-Nogai:
+*** {{desc|kk|үгіт}}
+**Kyrgyz–Kipchak
+*** {{desc|ky|үгүт}}
+{{bottom}}
+
+{{top|trk-pro|Bodily fluids}}

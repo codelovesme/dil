@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kök-bağır
+anlam: dalak
+koken: türkçe
+kavramlar:
+- dalak
+etimoloji: '''Gök (mavi) bağır'': kök ''gök, mavi'' ve bağır ''karaciğer'' sözlerinden. Eski Uygurcada
+  da vardır (Wilkens, kök bagır); Kazakça ve Kırgızcada yaşar.'
+kaynak: wilkens-eski-uygurca; elegant-lexicon
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: kök bagır, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde kök bagır; Elegant Lexicon, "spleen": kök bagır', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: kaz, bicim: kökbauır, yazi: көкбауыр, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "spleen": көкбауыр; apertium-kaz.kaz.lexc: anlamı "spleen"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: kir, bicim: kök boor, yazi: көк боор, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": көк боор', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

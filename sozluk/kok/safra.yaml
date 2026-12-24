@@ -1,0 +1,19 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: safra
+anlam: öd, safra
+koken: alıntı:ar
+kavramlar:
+- od
+etimoloji: Arapça ṣafrāʾ 'sarı; öd' sözünden (Nişanyan; Räsänen s. 393; Wiktionary). Alıntı olduğu
+  için seçilmez.
+kaynak: elegant-lexicon; tdk-portal; nisanyan
+
+taniklar:
+  - {dil: crh, bicim: zafra, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "bile": zafra; apertium-crh.crh.lexc: anlamı "желчь"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: gag, bicim: safra, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "bile": safra', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tur, bicim: safra, kaynak: elegant-lexicon; tdk-portal; nisanyan; tatoeba, atif: 'Elegant Lexicon, "bile": safra; TDK Güncel Türkçe Sözlük, madde safra; Nişanyan Sözlük, madde safra; tatoeba tur_sentences: 5 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, tatoeba], anlam: [elegant-lexicon, tdk-portal, nisanyan]}}
+  - {dil: uig, bicim: säpra, yazi: سەپرا, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "bile": سەپرا; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+  - {dil: uzb, bicim: safro, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "bile": safro; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

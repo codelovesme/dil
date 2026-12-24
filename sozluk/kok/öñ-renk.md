@@ -2,16 +2,16 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öñ-renk.yaml`](öñ-renk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** renk; yüz rengi, görünüş
+- **Anlam:** renk; yüz rengi, görünüş; yüz
 - **Ana Türkçe:** *öŋ
 - **Köken:** türkçe
-- **Kavramlar:** [renk](../temel/renk.yaml)
-- **Etimoloji:** Eski Türkçe öŋ 'renk; dış görünüş' (Clauson s. 167; Wilkens öŋ). Tatarintsev ile Sevortyan sözü öŋ 'ön, yüz' ile aynı kökten sayar. Moğolca öngge 'renk' ile benzerliği bilinir; yönü tartışmalıdır (Tatarintsev, өң I maddesi).
+- **Kavramlar:** [renk](../temel/renk.yaml), [yuz](../temel/yuz.yaml)
+- **Etimoloji:** Eski Türkçe öŋ 'renk; dış görünüş' (Clauson s. 167; Wilkens öŋ). Tatarintsev ile Sevortyan sözü öŋ 'ön, yüz' ile aynı kökten sayar. Moğolca öngge 'renk' ile benzerliği bilinir; yönü tartışmalıdır (Tatarintsev, өң I maddesi). Karakalpakçada 'yüz' için de kullanılır.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 10/40 · ağızlar 0/89 · duraklar 2/7 · tanık 12 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓5 ◐7**
+**seviye 0 · diller 11/40 · ağızlar 0/89 · duraklar 2/7 · tanık 13 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓6 ◐7**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -23,7 +23,7 @@
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
-Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gagavuz Türkçesi, Azerbaycan Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Türkmence, Horasan Türkçesi, Salarca, Tatarca, Başkurtça, Kırım Tatarcası, Karayca, Kırımçakça, Urumca, Kumukça, Karaçay-Malkarca, Karakalpakça, Nogayca, Sibirya Tatarcası, Özbekçe, Uygurca, İli Türkçesi, Sarı Uygurca, Tofaca, Duhaca (Tsaatan), Çulımca, Fuyu Kırgızcası.
+Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gagavuz Türkçesi, Azerbaycan Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Türkmence, Horasan Türkçesi, Salarca, Tatarca, Başkurtça, Kırım Tatarcası, Karayca, Kırımçakça, Urumca, Kumukça, Karaçay-Malkarca, Nogayca, Sibirya Tatarcası, Özbekçe, Uygurca, İli Türkçesi, Sarı Uygurca, Tofaca, Duhaca (Tsaatan), Çulımca, Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -41,6 +41,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Kıpçak kolu | Kazakça |  | **öñ** | өң |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Kıpçak kolu | Karakalpakça |  | **öñ** | өң | yüz, surat | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırgızca |  | **öñ** | өң |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Güney Altayca |  | **öñ** | ӧҥ |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | **öñ** | өҥ |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
@@ -53,9 +54,9 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 
 ## Kaynakça
 
-- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 12 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 13 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 3 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Tatarintsev — Tuvacanın etimolojik sözlüğü (2000-)](../../kaynaklar/KAYNAKLAR.md#tatarintsev-tuvaca) — 1 tanık

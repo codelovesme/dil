@@ -2,15 +2,15 @@
 
 > Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kemik.yaml`](kemik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
-- **Anlam:** "kemik"
+- **Anlam:** kemik; ilik
 - **Köken:** türkçe
-- **Kavramlar:** [kemik](../temel/kemik.yaml)
-- **Etimoloji:** kemik; Türkiye Türkçesi, Gagavuzca ve Kırım Tatarcasında 'kemik'. Kökeni bu çalışmada araştırılmadı.
+- **Kavramlar:** [kemik](../temel/kemik.yaml), [ilik](../temel/ilik.yaml)
+- **Etimoloji:** kemik; Türkiye Türkçesi, Gagavuzca ve Kırım Tatarcasında 'kemik'. Kökeni bu çalışmada araştırılmadı. Nogaycada kaynağımız 'ilik' için de verir. Räsänen (s. 251) Moğolca kemi 'ilikli kemik, ilik' sözünü karşılaştırır.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓3**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 4 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓3 ◐1**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -33,6 +33,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | Oğuz kolu | Türkiye Türkçesi |  | **kemik** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **kemik** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **kemik** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
+| Kıpçak kolu | Nogayca |  | **kemik** | кемик. | ilik | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine söök (süñük) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine söök (süñük) |
 | | Güney Altayca | | — | | | | | kök yok: yerine söök (süñük) |
@@ -48,7 +49,6 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 | | Kırgızca | | — | | | | | kök yok: yerine söök (süñük) |
 | | Kumukça | | — | | | | | kök yok: yerine süyek (süñük) |
 | | Çulımca | | — | | | | | kök yok: yerine söök (süñük) |
-| | Nogayca | | — | | | | | kök yok: yerine süyek (süñük) |
 | | Salarca | | — | | | | | kök yok: yerine senix (süñük) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine sımık (süñük) |
 | | Şorca | | — | | | | | kök yok: yerine söök (süñük) |
@@ -67,3 +67,4 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 1 tanık

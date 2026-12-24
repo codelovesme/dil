@@ -1,0 +1,79 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[dream]] ''(seen while sleeping)''
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*tǖl|qq=Based on Old Turkic and Salar}}
+
+====Derived terms====
+* {{l|trk-pro|*tǖlᶴe-|*tǖlᶴ-e-|t=to dream}}
+* {{l|trk-pro|*tǖlᶴün-|*tǖlᶴ-ün-|t=to think, understand}}
+
+====Related terms====
+* {{l|trk-pro|*tǖlek|t=supernatural power}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|cv|тӗлӗк|der=1}}
+* {{desc|trk-cmn-pro|*tǖl|unc=1}}
+** {{desc|trk-ogz}}
+*** {{desc|slr|tr=tel|unc=1}}
+** {{desc|trk-sib}}
+*** {{desc|oui|𐾀𐽳𐽶𐾁|ts=tül}}
+* {{desc|trk-cmn-pro|*tǖš}}
+{{top3}}
+* Arghu
+** {{desc|klj|tîiş}}
+* Oghuz
+** {{desc|trk-oat|دوش|tr=düş}}
+*** {{desc|az|düş}} {{qualifier|dialectal}}
+*** {{desctree|ota|دوش|tr=düş}}
+** {{desc|tk|düýş}}
+** {{desc|zkh|tr=düš}}
+* Karluk
+** {{desc|xqa|تُوشْ|tr=tǖš}}
+*** {{desc|chg|tr=tüš}}
+**** {{desc|uz|tush}}
+**** {{desc|ug|چۈش}}
+* Kipchak
+** {{desc|qwm|tr=tüš}}
+** {{desc|qwm-mam|tr=tüš|sc=Arab}}
+** West Kipchak
+*** {{desc|crh|tüş}}
+*** {{desc|krc|тюш}}
+*** {{desc|kum|тюш}}
+** North Kipchak
+*** {{desc|ba|төш}}
+*** {{desc|tt|төш}}
+** South Kipchak
+*** Caspian
+**** {{desc|kk|түс}}
+**** {{desc|kaa|tu's}}
+**** {{desc|nog|туьс}}
+***Kyrgyz-Kipchak
+**** {{desc|ky|түш}}
+**** {{desc|alt|тӱш}}
+* Siberian
+** North Siberian
+*** {{desc|dlg|түүл|tr=tüül}} {{qualifier|<*dǖl}}
+*** {{desc|sah|түүл}} {{qualifier|<*dǖl}}
+** South Siberian
+*** Yenisei Turkic
+**** {{desc|kjh|тӱс}}
+**** {{desc|cjs|тӱш|tr=tüš}}
+*** Sayan Turkic
+**** {{desc|kim|дүш|tr=düš}}
+**** {{desc|tyv|дүш}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|entry=tü:ş|page=559}}
+
+{{top|trk-pro|Sleep|Thinking}}

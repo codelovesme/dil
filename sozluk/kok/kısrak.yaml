@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kısrak
+anlam: kısrak; genç kısrak
+koken: türkçe
+ana_turkce: '*kïsrak'
+kavramlar:
+- kisrak
+etimoloji: Ana Türkçe *kïsrak, kısır sözünden (Nişanyan; Wiktionary). Kaşgarlı 'genç kısrak' diye
+  verir, Oğuzlarda her kısrak için kullanıldığını ekler (Dankoff ve Kelly, madde 238; Räsänen s.
+  268). Clauson (s. 668-669) metinlerde çoğu kez 'kısrak' anlamı bulur.
+kaynak: wilkens-eski-uygurca; elegant-lexicon; clauson; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce;
+  tdk-portal; nisanyan
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: kısrak, kaynak: wilkens-eski-uygurca; elegant-lexicon, atif: 'Wilkens 2021, madde kısrak; Elegant Lexicon, "mare": kısrak', denetim: {durum: dogrulandi, bicim: [wilkens-eski-uygurca, elegant-lexicon], anlam: [wilkens-eski-uygurca, elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: kısrak, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 669; Dankoff & Kelly 1985, dizin, madde qisrāq 238; Elegant Lexicon, "mare": qisrāq', anlam: genç kısrak; Oğuzca kısrak, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
+  - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: kıstrak, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde kıstrak', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: alt, bicim: kuzarak, yazi: кузарак, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kïsrak; sayfanın kaynakları: dlt', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: kĕsre, yazi: кӗсре, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "mare": кӗсре; apertium-chv.chv.lexc: anlamı "кобыла"; tatoeba chv_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/kïsrak; sayfanın kaynakları: dlt', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, apertium, wiktionary-ana-turkce]}}
+  - {dil: jct, bicim: kısrax, yazi: qïsrax, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": qïsrax', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: kısırak, yazi: қысырақ, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kïsrak; sayfanın kaynakları: dlt', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kerkuk, bicim: kısrağ, yazi: ḳısraġ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "mare": ḳısraġ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kir, bicim: kısırak, yazi: кысырак, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kïsrak; sayfanın kaynakları: dlt', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: kıtarax, yazi: кытарах, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kïsrak; sayfanın kaynakları: dlt', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: kısrak, kaynak: elegant-lexicon; tdk-portal; nisanyan; apertium; tatoeba, atif: 'Elegant Lexicon, "mare": kısrak; TDK Güncel Türkçe Sözlük, madde kısrak; Nişanyan Sözlük, madde kısrak; apertium-tur.tur.lexc: anlamı "mare"; tatoeba tur_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tdk-portal, nisanyan, apertium, tatoeba], anlam: [elegant-lexicon, tdk-portal, nisanyan, apertium]}}
+  - {dil: tyv, bicim: kızırak, yazi: кызырак, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "mare": кызырак; apertium-tyv.tyv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

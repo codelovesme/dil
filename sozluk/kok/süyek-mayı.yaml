@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: süyek-mayı
+anlam: ilik
+koken: türkçe
+kavramlar:
+- ilik
+etimoloji: '''Kemik yağı'' ya da ''kemik beyni'': süyek ''kemik'' (süñük) ile may ''yağ'' veya miy
+  ''beyin'' sözlerinden (Kazakça, Karakalpakça, Nogayca, Karaçay-Balkarca). Eşleme bizimdir.'
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: kaa, bicim: süyek miyi, yazi: сүйек мийи, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "marrow": сүйек мийи', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: kaz, bicim: süyek mayı, yazi: сүйек майы, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "marrow": сүйек майы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: krc, bicim: süekni ciligi, yazi: сюекни джилиги, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "marrow": сюекни джилиги', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: nog, bicim: süek mıyı, yazi: суьек мыйы, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "marrow": суьек мыйы', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: pasır
+anlam: dalak
+koken: belirsiz
+kavramlar:
+- dalak
+etimoloji: Sarı Uygurca pasır 'dalak'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: elegant-lexicon
+
+taniklar:
+  - {dil: ybe, bicim: pasır, yazi: paʰsïr, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spleen": paʰsïr', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+
+yok: {}
+tarihi_yok: {}
