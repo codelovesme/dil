@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **açığ** | [açığ](../kok/açığ.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **açığ** | [açığ](../kok/açığ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ekşig** | [ekşi](../kok/ekşi.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ekşi** | [ekşi](../kok/ekşi.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [açığ](../kok/açığ.md) (seviye 0), [ekşi](../kok/ekşi.md) (seviye 0), [yüşĕ](../kok/yüşĕ.md) (seviye 0), [kıçkıl](../kok/kıçkıl.md) (seviye 0), [mıstı](../kok/mıstı.md) (seviye 0), [kucur](../kok/kucur.md) (seviye 0) |
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | açığ | ekşig | ekşi |  |
 | &nbsp;&nbsp;**Oğur kolu** | *yüşĕ* (yüşĕ) | *yüşĕ* (yüşĕ) | *yüşĕ* (yüşĕ) |  |

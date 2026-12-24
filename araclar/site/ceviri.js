@@ -24,7 +24,7 @@
     var h = Object.keys(veri.diller).sort(function (a, b) { return dilAdi(a).localeCompare(dilAdi(b), 'tr'); })
       .map(function (k) { return '<option value="' + k + '">' + esc(dilAdi(k)) + '</option>'; }).join('');
     kaynak.innerHTML = h;
-    hedef.innerHTML = '<option value="ortak">Ortak dil (taslak)</option>' + h;
+    hedef.innerHTML = '<option value="ortak">Ortak dil: en çok topluluğun kullandığı (taslak)</option>' + h;
     var k = oku('bitig-cv-kaynak'), d = oku('bitig-cv-hedef');
     kaynak.value = veri.diller[k] ? k : 'tur';
     hedef.value = d === 'ortak' || veri.diller[d] ? d : 'kaz';
@@ -35,7 +35,7 @@
     if (k === h) { etiket = ''; s = 'Kaynak ve hedef dil aynı.'; }
     else if (h === 'ortak') {
       etiket = 'Taslak';
-      s = 'Kökler ve ekler ortak dil hedefinin seçimidir; ses ve yazım kuralları henüz kesinleşmedi.';
+      s = 'Kökler ve ekler "En çok topluluğun kullandığı" hedefinin seçimidir; ses ve yazım kuralları henüz kesinleşmedi.';
     } else {
       var q = veri.kalite[k + '-' + h];
       etiket = q ? 'Deneysel' : 'Ölçülmedi';

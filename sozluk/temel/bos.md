@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boş** | [boş](../kok/boş.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boş** | [boş](../kok/boş.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **boş** | [boş](../kok/boş.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **boş** | [boş](../kok/boş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [boş](../kok/boş.md) (seviye 0), [kuruğ](../kok/kuruğ.md) (seviye 0), [koğuş](../kok/koğuş.md) (seviye 0), [een](../kok/een.md) (seviye 0), [içtex](../kok/içtex.md) (seviye 0), [puç](../kok/puç.md) (seviye 0) |
@@ -38,7 +38,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | boş | boş | boş |  |
 | &nbsp;&nbsp;**Oğur kolu** | puşă | boş ↑ | puşă |  |

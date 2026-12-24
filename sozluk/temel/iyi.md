@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yakşı** | [yakşı](../kok/yakşı.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yakşı** | [yakşı](../kok/yakşı.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yakşı** | [yakşı](../kok/yakşı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaxşı** | [yakşı](../kok/yakşı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yakşı](../kok/yakşı.md) (seviye 0), [edgü](../kok/edgü.md) (seviye 0), [üçügey](../kok/üçügey.md) (seviye 0) |
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yakşı | yakşı | yaxşı |  |
 | &nbsp;&nbsp;**Oğur kolu** | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |

@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yumşak** | [yımşak](../kok/yımşak.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yumşak** | [yımşak](../kok/yımşak.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yumşak** | [yımşak](../kok/yımşak.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yumşak** | [yımşak](../kok/yımşak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yımşak](../kok/yımşak.md) (seviye 0), [sımnağas](../kok/sımnağas.md) (seviye 0), [imiges](../kok/imiges.md) (seviye 0), [miçex](../kok/miçex.md) (seviye 0) |
@@ -33,7 +33,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yumşak | yumşak | yumşak |  |
 | &nbsp;&nbsp;**Oğur kolu** | şemşe | şemşe | şemşe |  |

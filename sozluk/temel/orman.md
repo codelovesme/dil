@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **orman** | [orman](../kok/orman.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **orman** | [orman](../kok/orman.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **orman** | [orman](../kok/orman.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **orman** | [orman](../kok/orman.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [orman](../kok/orman.md) (seviye 0), [ığaç](../kok/ığaç.md) (seviye 0), [arığ](../kok/arığ.md) (seviye 0), [tağ](../kok/tağ.md) (seviye 0), [mas](../kok/mas.md) (seviye 0), [neş](../kok/neş.md) (seviye 0), [tıa](../kok/tıa.md) (seviye 0) |
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | orman | orman | orman |  |
 | &nbsp;&nbsp;**Oğur kolu** | vărman | vărman | vărman |  |

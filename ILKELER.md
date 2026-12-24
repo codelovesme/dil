@@ -9,13 +9,17 @@ Türk topluluklarını öz Türkçe kelimelerle birbirine bağlamak. Aynı verid
 **üç ayrı soruya** cevap aranır. Bunlar farklı sorulardır ve her biri kendi
 ölçüsünü ister. Ayarlar [`hedefler.yaml`](hedefler.yaml) dosyasındadır.
 
+**Ad:** "Ortak dil" bu üç hedefin üst adıdır; üçü de bir ortak dil önerir, yalnız
+ölçüleri farklıdır. Her hedefin adı kendi ölçüsünü söyler. Asıl ürün 1.
+hedeftir: yanında hedef belirtilmeden "ortak dil" denirse o kastedilir (ör. çeviride).
+
 Bunlara iki hedef daha eşlik eder. **Beşinci hedef** çeviridir (§16): verinin
 kullanımıdır, kelime seçmez. **Dördüncü hedef**: **tanıklı sözlük** (§14). İlk üç hedef
 bir kelime *seçer*; sözlük hiçbir şey seçmez, her kökün bütün hayatını *belgeler*:
 hangi dilde, ağızda ve boyda, nerede, kaçıncı yüzyılda, hangi biçim ve anlamla
 kullanılmış, kim kaydetmiş. Üç hedefin dayandığı kanıt budur; ölçüsü kapsamdır.
 
-| | 1. Ortak dil **(asıl ürün)** | 2. Ana Türkçe tahmini | 3. En çok kişinin anladığı |
+| | 1. En çok topluluğun kullandığı **(asıl ürün)** | 2. Ana Türkçe tahmini | 3. En çok kişinin anladığı |
 |---|---|---|---|
 | **Soru** | Ortak kelime: ne kadar çok farklı grup kullanıyorsa o kadar iyi | Türkçenin en eski hâli neydi? | En fazla insan anlasın |
 | **Ölçü** | Yaygınlık: kaç farklı grup kullanıyor (gruplar örgüdeki benzerlikle belirlenir), kimse geride kalmasın | Kök yaşı: kök soy ağacının hangi düğümüne kadar gidiyor | Anlayan kişi sayısı |
@@ -145,7 +149,7 @@ yerine kendiliğinden geçmez; yalnız boşlukları doldurur ve denetim sağlar.
 Örgü her kelimede değil, yalnız büyük gözden geçirmelerde yeniden hesaplanır
 (§15). Böylece sonuçlar kelime ekledikçe kendi kendine kaymaz.
 
-## 3. Hedef 1: Ortak dil
+## 3. Hedef 1: En çok topluluğun kullandığı
 
 Hedef 1'in sorusu **ortak kelimedir**: bir kelimeyi ne kadar çok **farklı grup**
 kullanıyorsa o kadar iyidir. Nüfusun önceliği Hedef 3'ün, eskilik Hedef 2'nin
@@ -550,7 +554,7 @@ Parametreler her hedef için ayrı ayrı [`hedefler.yaml`](hedefler.yaml)
 dosyasında tutulur. Komut satırından seçili hedef için değiştirilebilir
 (`--hedef nufus --beta 0.5` gibi).
 
-| Parametre | 1. Ortak dil | 2. Ana Türkçe | 3. En çok kişinin anladığı | Anlamı |
+| Parametre | 1. En çok topluluğun kullandığı | 2. Ana Türkçe | 3. En çok kişinin anladığı | Anlamı |
 |---|---|---|---|---|
 | yöntem | köprü | yaş | kişi | Ölçünün türü |
 | benzerlik eşiği | 0.5 | — | — | Bu anlaşılırlığın altındaki komşular "aynı grup" sayılmaz |

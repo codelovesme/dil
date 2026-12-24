@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **garındaş** | [karındaş](../kok/karındaş.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **garındaş** | [karındaş](../kok/karındaş.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karındaş** | [karındaş](../kok/karındaş.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kardaş** | [karındaş](../kok/karındaş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [karındaş](../kok/karındaş.md) (seviye 0), [tuğan](../kok/tuğan.md) (seviye 0), [ini](../kok/ini.md) (seviye 0), [bağır](../kok/bağır.md) (seviye 0), [uka](../kok/uka.md) (seviye 0), [tuñma](../kok/tuñma.md) (seviye 0), [ubay](../kok/ubay.md) (seviye 0) |
@@ -39,7 +39,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | garındaş | karındaş | kardaş |  |
 | &nbsp;&nbsp;**Oğur kolu** | *tăvan* (tuğan) | karındaş ↑ | *tăvan* (tuğan) |  |

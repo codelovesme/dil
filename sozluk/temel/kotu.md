@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaman** | [yaman](../kok/yaman.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaman** | [yaman](../kok/yaman.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaman** | [yaman](../kok/yaman.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaman** | [yaman](../kok/yaman.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yaman](../kok/yaman.md) (seviye 0), [kötü](../kok/kötü.md) (seviye 0), [yaramay](../kok/yaramay.md) (seviye 0), [alama](../kok/alama.md) (seviye 0), [kuhağan](../kok/kuhağan.md) (seviye 0), [çabal](../kok/çabal.md) (seviye 0), [çüvür](../kok/çüvür.md) (seviye 0), [yus](../kok/yus.md) (seviye 0), [çoraanda](../kok/çoraanda.md) (seviye 0), [bagay](../kok/bagay.md) (seviye 0) |
@@ -39,7 +39,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yaman | yaman | yaman |  |
 | &nbsp;&nbsp;**Oğur kolu** | yaman ↑ | yaman ↑ | yaman ↑ |  |

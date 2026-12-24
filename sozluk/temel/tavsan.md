@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kuyan** | [koyan](../kok/koyan.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kuyan** | [koyan](../kok/koyan.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tavışgan** | [tavışgan](../kok/tavışgan.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tavşan** | [tavışgan](../kok/tavışgan.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [koyan](../kok/koyan.md) (seviye 0), [tavışgan](../kok/tavışgan.md) (seviye 0), [kuobax](../kok/kuobax.md) (seviye 0), [mulkaç](../kok/mulkaç.md) (seviye 0), [xärguş](../kok/xärguş.md) (seviye 0) |
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kuyan | tavışgan | tavşan |  |
 | &nbsp;&nbsp;**Oğur kolu** | kuyan | tavışgan ↑ | *kuyan* (koyan) |  |

@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **alın** | [alın](../kok/alın.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **alın** | [alın](../kok/alın.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **alın** | [alın](../kok/alın.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **alın** | [alın](../kok/alın.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [alın](../kok/alın.md) (seviye 0), [kabak](../kok/kabak.md) (seviye 0), [süüs](../kok/süüs.md) (seviye 0), [çeke](../kok/çeke.md) (seviye 0), [şamka](../kok/şamka.md) (seviye 0), [dostak](../kok/dostak.md) (seviye 0), [menzi](../kok/menzi.md) (seviye 0) |
@@ -38,7 +38,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | alın | alın | alın |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şamka* (şamka) | *şamka* (şamka) | *şamka* (şamka) |  |

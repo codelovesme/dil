@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **oñ** | [oñ](../kok/oñ.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **oñ** | [oñ](../kok/oñ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **oñ** | [oñ](../kok/oñ.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **oñ** | [oñ](../kok/oñ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [oñ](../kok/oñ.md) (seviye 0), [sağ](../kok/sağ.md) (seviye 0), [bod](../kok/bod.md) (seviye 0), [sıltăm](../kok/sıltăm.md) (seviye 0) |
@@ -33,7 +33,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | oñ | oñ | oñ |  |
 | &nbsp;&nbsp;**Oğur kolu** | *sıltăm* (sıltăm) | *sıltăm* (sıltăm) | *sıltăm* (sıltăm) |  |

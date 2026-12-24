@@ -6,7 +6,7 @@
 
 Toplam 411 kavram, 68 tanesi ayrışıyor.
 
-| Kavram | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Durum |
+| Kavram | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Durum |
 |---|---|---|---|---|
 | ayrılma hâli eki | dan *(ek-dan)* | dan *(ek-dan)* | dan *(ek-dan)* | UYUŞUYOR |
 | belirtme hâli eki | nı *(ek-nı)* | nı *(ek-nı)* | nı *(ek-nı)* | UYUŞUYOR |

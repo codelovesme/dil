@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yağı** | [yağı](../kok/yağı.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yağı** | [yağı](../kok/yağı.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yağı** | [yağı](../kok/yağı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yağı** | [yağı](../kok/yağı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yağı](../kok/yağı.md) (seviye 0), [duşman](../kok/duşman.md) (seviye 0), [dayzın](../kok/dayzın.md) (seviye 0), [öçlüg](../kok/öçlüg.md) (seviye 0), [ırçı](../kok/ırçı.md) (seviye 0), [vrag](../kok/vrag.md) (seviye 0), [kas-düşman](../kok/kas-düşman.md) (seviye 0) |
@@ -39,7 +39,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yağı | yağı | yağı |  |
 | &nbsp;&nbsp;**Oğur kolu** | yağı ↑ | yağı ↑ | yağı ↑ |  |

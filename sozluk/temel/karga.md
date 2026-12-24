@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **karga** | [karga](../kok/karga.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **karga** | [karga](../kok/karga.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karga** | [karga](../kok/karga.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **karga** | [karga](../kok/karga.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [karga](../kok/karga.md) (seviye 0), [kuzgun](../kok/kuzgun.md) (seviye 0), [korak](../kok/korak.md) (seviye 0), [turaax](../kok/turaax.md) (seviye 0), [kalāğ](../kok/kalāğ.md) (seviye 0), [huor](../kok/huor.md) (seviye 0) |
@@ -37,7 +37,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | karga | karga | karga |  |
 | &nbsp;&nbsp;**Oğur kolu** | *ula kurak* (korak) | *ula kurak* (korak) | *ula kurak* (korak) |  |

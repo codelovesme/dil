@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşıl** | [yaşıl](../kok/yaşıl.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşıl** | [yaşıl](../kok/yaşıl.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşıl** | [yaşıl](../kok/yaşıl.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaşıl** | [yaşıl](../kok/yaşıl.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yaşıl](../kok/yaşıl.md) (seviye 0), [kök](../kok/kök.md) (seviye 0), [simĕs](../kok/simĕs.md) (seviye 0) |
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yaşıl | yaşıl | yaşıl |  |
 | &nbsp;&nbsp;**Oğur kolu** | *simĕs* (simĕs) | *simĕs* (simĕs) | *simĕs* (simĕs) |  |

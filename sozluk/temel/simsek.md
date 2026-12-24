@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşın** | [yaşın](../kok/yaşın.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşın** | [yaşın](../kok/yaşın.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşın** | [yaşın](../kok/yaşın.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **şimşek** | [şimşek](../kok/şimşek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yaşın](../kok/yaşın.md) (seviye 0), [şimşek](../kok/şimşek.md) (seviye 0), [yıldırım](../kok/yıldırım.md) (seviye 0), [çakın](../kok/çakın.md) (seviye 0), [şişĕm](../kok/şişĕm.md) (seviye 0), [yalın-şimşek](../kok/yalın-şimşek.md) (seviye 0), [nayza-ğay](../kok/nayza-ğay.md) (seviye 0), [çakılğan](../kok/çakılğan.md) (seviye 0), [ätiñ-uota](../kok/ätiñ-uota.md) (seviye 0), [kızañnaaş](../kok/kızañnaaş.md) (seviye 0), [çajınak](../kok/çajınak.md) (seviye 0), [çimçirik](../kok/çimçirik.md) (seviye 0), [şıbıla](../kok/şıbıla.md) (seviye 0) |
@@ -44,7 +44,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | yaşın | yaşın | şimşek |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şişĕm* (şişĕm) | *şişĕm* (şişĕm) | *şişĕm* (şişĕm) |  |

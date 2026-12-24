@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **äye** | [äye](../kok/äye.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **äye** | [äye](../kok/äye.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **evet** | [evet](../kok/evet.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **evet** | [evet](../kok/evet.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [evet](../kok/evet.md) (seviye 0), [äye](../kok/äye.md) (seviye 0), [hä](../kok/hä.md) (seviye 0), [bäli](../kok/bäli.md) (seviye 0), [hawa](../kok/hawa.md) (seviye 0), [ooba](../kok/ooba.md) (seviye 0), [dür-evet](../kok/dür-evet.md) (seviye 0), [aşe](../kok/aşe.md) (seviye 0), [söp](../kok/söp.md) (seviye 0) |
@@ -40,7 +40,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | äye | evet | evet |  |
 | &nbsp;&nbsp;**Oğur kolu** | äye ↑ | evet ↑ | evet ↑ |  |

@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bal** | [bal](../kok/bal.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bal** | [bal](../kok/bal.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bal** | [bal](../kok/bal.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **bal** | [bal](../kok/bal.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [bal](../kok/bal.md) (seviye 0), [möt](../kok/möt.md) (seviye 0), [asal](../kok/asal.md) (seviye 0) |
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | bal | bal | bal |  |
 | &nbsp;&nbsp;**Oğur kolu** | pıl | pıl | pıl |  |

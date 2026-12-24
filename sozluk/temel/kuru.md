@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kuruğ** | [kuruğ](../kok/kuruğ.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kuruğ** | [kuruğ](../kok/kuruğ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kuruğ** | [kuruğ](../kok/kuruğ.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kuru** | [kuruğ](../kok/kuruğ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kuruğ](../kok/kuruğ.md) (seviye 0), [kak-kuru](../kok/kak-kuru.md) (seviye 0), [keebiğ](../kok/keebiğ.md) (seviye 0), [tipĕ](../kok/tipĕ.md) (seviye 0) |
@@ -33,7 +33,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kuruğ | kuruğ | kuru |  |
 | &nbsp;&nbsp;**Oğur kolu** | *tipĕ* (tipĕ) | *tipĕ* (tipĕ) | *tipĕ* (tipĕ) |  |

@@ -4,7 +4,7 @@
 
 Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç üzerindeki seçimler ve dillerdeki biçimler var. Çalışma sırası: [SIRA.md](SIRA.md).
 
-| Kavram | İngilizce | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Durum |
+| Kavram | İngilizce | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Durum |
 |---|---|---|---|---|---|
 | [ayrılma hâli eki](ek/ayrilma.md) | ablative suffix | **dan** | **dan** | **dan** | uyuşuyor |
 | [belirtme hâli eki](ek/belirtme.md) | accusative suffix | **nı** | **nı** | **nı** | uyuşuyor |

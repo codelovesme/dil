@@ -2,7 +2,7 @@
 """Ortak Türk dili — kelime puanlama ve seçim (üç hedef).
 
 Kullanım:
-    python3 araclar/puanla.py                     # tüm kavramlar, asıl hedef (ortak dil)
+    python3 araclar/puanla.py                     # tüm kavramlar, asıl hedef (1: en çok topluluğun kullandığı)
     python3 araclar/puanla.py tas dag             # sadece belirtilen kavram dosyaları
     python3 araclar/puanla.py --hedef ana         # başka bir hedef: ortak | ana | nufus
     python3 araclar/puanla.py --karsilastir       # üç hedefin seçimlerini yan yana göster

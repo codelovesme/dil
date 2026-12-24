@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **jügür** | [yügür](../kok/yügür.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **jügür** | [yügür](../kok/yügür.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yügür** | [yügür](../kok/yügür.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **koş** | [koş](../kok/koş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yügür](../kok/yügür.md) (seviye 0), [çap](../kok/çap.md) (seviye 0), [kaç](../kok/kaç.md) (seviye 0), [koş](../kok/koş.md) (seviye 0), [ılga](../kok/ılga.md) (seviye 0), [sun](../kok/sun.md) (seviye 0), [mañna](../kok/mañna.md) (seviye 0) |
@@ -38,7 +38,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | jügür | yügür | koş |  |
 | &nbsp;&nbsp;**Oğur kolu** | *çup* (çap) | *çup* (çap) | *çup* (çap) |  |

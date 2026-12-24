@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bağ** | [bağ](../kok/bağ.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bağ** | [bağ](../kok/bağ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **pağ** | [bağ](../kok/bağ.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ip** | [yip](../kok/yip.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yip](../kok/yip.md) (seviye 0), [bağ](../kok/bağ.md) (seviye 0), [arkan](../kok/arkan.md) (seviye 0), [uruk](../kok/uruk.md) (seviye 0), [örken](../kok/örken.md) (seviye 0), [xendir](../kok/xendir.md) (seviye 0) |
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | bağ | pağ | ip |  |
 | &nbsp;&nbsp;**Oğur kolu** | păyav | păyav | *păyav* (bağ) |  |

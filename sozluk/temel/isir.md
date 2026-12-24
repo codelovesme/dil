@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tişle** | [tişle](../kok/tişle.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tişle** | [tişle](../kok/tişle.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tişle** | [tişle](../kok/tişle.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tişle** | [tişle](../kok/tişle.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ısır](../kok/ısır.md) (seviye 0), [tişle](../kok/tişle.md) (seviye 0), [kap](../kok/kap.md) (seviye 0), [tala](../kok/tala.md) (seviye 0), [şırt](../kok/şırt.md) (seviye 0) |
@@ -34,7 +34,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | tişle | tişle | tişle |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şırt* (şırt) | *şırt* (şırt) | *şırt* (şırt) |  |

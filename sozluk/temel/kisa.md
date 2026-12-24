@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kıska** | [kısga](../kok/kısga.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kıska** | [kısga](../kok/kısga.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kısga** | [kısga](../kok/kısga.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kısa** | [kısga](../kok/kısga.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kısga](../kok/kısga.md) (seviye 0), [kılgas](../kok/kılgas.md) (seviye 0), [karsak](../kok/karsak.md) (seviye 0) |
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kıska | kısga | kısa |  |
 | &nbsp;&nbsp;**Oğur kolu** | kĕske | kĕske | kĕske |  |

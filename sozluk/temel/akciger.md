@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öpke** | [öpke](../kok/öpke.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öpke** | [öpke](../kok/öpke.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öpke** | [öpke](../kok/öpke.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **öpke** | [öpke](../kok/öpke.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [öpke](../kok/öpke.md) (seviye 0), [ak-ciğer](../kok/ak-ciğer.md) (seviye 0), [hürün-cigär](../kok/hürün-cigär.md) (seviye 0), [tıña](../kok/tıña.md) (seviye 0), [uxu](../kok/uxu.md) (seviye 0), [çepçeki](../kok/çepçeki.md) (seviye 0) |
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | öpke | öpke | öpke |  |
 | &nbsp;&nbsp;**Oğur kolu** | üpke | üpke | üpke |  |

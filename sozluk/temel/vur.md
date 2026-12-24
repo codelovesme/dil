@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ur** | [ur](../kok/ur.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ur** | [ur](../kok/ur.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **şap** | [çap](../kok/çap.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ur** | [ur](../kok/ur.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ur](../kok/ur.md) (seviye 0), [sok](../kok/sok.md) (seviye 0), [çap](../kok/çap.md) (seviye 0), [tokı](../kok/tokı.md) (seviye 0), [oğus](../kok/oğus.md) (seviye 0), [yanç](../kok/yanç.md) (seviye 0), [döv](../kok/döv.md) (seviye 0), [per](../kok/per.md) (seviye 0), [kak](../kok/kak.md) (seviye 0) |
@@ -40,7 +40,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | ur | şap | ur |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şap* (çap) | şap | *şap* (çap) |  |

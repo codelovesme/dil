@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **adıg** | [ayığ](../kok/ayığ.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **adıg** | [ayığ](../kok/ayığ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **apa** | [apa-ayı](../kok/apa-ayı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ayı** | [ayığ](../kok/ayığ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ayığ](../kok/ayığ.md) (seviye 0), [apa-ayı](../kok/apa-ayı.md) (seviye 0), [ehe](../kok/ehe.md) (seviye 0), [hayrakan](../kok/hayrakan.md) (seviye 0), [xirs](../kok/xirs.md) (seviye 0), [moğalak](../kok/moğalak.md) (seviye 0) |
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | adıg | apa | ayı |  |
 | &nbsp;&nbsp;**Oğur kolu** | *upa* (apa-ayı) | upa | *upa* (apa-ayı) |  |

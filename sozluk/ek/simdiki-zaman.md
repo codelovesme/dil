@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **a** | [ek-a-simdi](../kok/ek-a-simdi.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **a** | [ek-a-simdi](../kok/ek-a-simdi.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **a** | [ek-a-simdi](../kok/ek-a-simdi.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ıyor** | [ek-yor](../kok/ek-yor.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-yor](../kok/ek-yor.md) (seviye 0), [ek-ır-aze](../kok/ek-ır-aze.md) (seviye 0), [ek-yar-tuk](../kok/ek-yar-tuk.md) (seviye 0), [ek-er-gag](../kok/ek-er-gag.md) (seviye 0), [ek-a-simdi](../kok/ek-a-simdi.md) (seviye 0), [ek-yap](../kok/ek-yap.md) (seviye 0), [ek-ivat](../kok/ek-ivat.md) (seviye 0), [ek-at-chv](../kok/ek-at-chv.md) (seviye 0) |
@@ -37,7 +37,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | a | a | ıyor |  |
 | &nbsp;&nbsp;**Oğur kolu** | *at* (ek-at-chv) | *at* (ek-at-chv) | *at* (ek-at-chv) |  |

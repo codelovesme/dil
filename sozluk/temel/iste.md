@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **istä** | [iste](../kok/iste.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **istä** | [iste](../kok/iste.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tile** | [tile](../kok/tile.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **iste** | [iste](../kok/iste.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [iste](../kok/iste.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [izle](../kok/izle.md) (seviye 0), [kala-iste](../kok/kala-iste.md) (seviye 0), [küse](../kok/küse.md) (seviye 0), [bağar](../kok/bağar.md) (seviye 0), [xohla](../kok/xohla.md) (seviye 0) |
@@ -38,7 +38,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | istä | tile | iste |  |
 | &nbsp;&nbsp;**Oğur kolu** | istä ↑ | tile ↑ | iste ↑ |  |

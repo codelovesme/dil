@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **toñ** | [toñ](../kok/toñ.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **toñ** | [toñ](../kok/toñ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **toñ** | [toñ](../kok/toñ.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **toñ** | [toñ](../kok/toñ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [toñ](../kok/toñ.md) (seviye 0), [buzla](../kok/buzla.md) (seviye 0), [şăn](../kok/şăn.md) (seviye 0) |
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | toñ | toñ | toñ |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şăn* (şăn) | *şăn* (şăn) | *şăn* (şăn) |  |

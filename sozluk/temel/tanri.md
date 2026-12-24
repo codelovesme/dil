@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **täñri** | [teñri](../kok/teñri.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **täñri** | [teñri](../kok/teñri.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **teñri** | [teñri](../kok/teñri.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tenri** | [teñri](../kok/teñri.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [teñri](../kok/teñri.md) (seviye 0), [allāh](../kok/allāh.md) (seviye 0), [xudāy](../kok/xudāy.md) (seviye 0), [burkan](../kok/burkan.md) (seviye 0), [rab](../kok/rab.md) (seviye 0), [hak](../kok/hak.md) (seviye 0) |
@@ -37,7 +37,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | täñri | teñri | tenri |  |
 | &nbsp;&nbsp;**Oğur kolu** | tură | tură | tură |  |

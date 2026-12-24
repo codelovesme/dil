@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sekir** | [sekir](../kok/sekir.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sekir** | [sekir](../kok/sekir.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sekri** | [sekir](../kok/sekir.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **sekir** | [sekir](../kok/sekir.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sekir](../kok/sekir.md) (seviye 0), [atla](../kok/atla.md) (seviye 0), [bök](../kok/bök.md) (seviye 0), [karğı](../kok/karğı.md) (seviye 0), [xalı](../kok/xalı.md) (seviye 0), [şura](../kok/şura.md) (seviye 0), [oy-sıçra](../kok/oy-sıçra.md) (seviye 0) |
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | sekir | sekri | sekir |  |
 | &nbsp;&nbsp;**Oğur kolu** | sik | sik | sik |  |

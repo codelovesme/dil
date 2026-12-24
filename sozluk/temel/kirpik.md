@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kirpik** | [kirpik](../kok/kirpik.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kirpik** | [kirpik](../kok/kirpik.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kirpik** | [kirpik](../kok/kirpik.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kirpik** | [kirpik](../kok/kirpik.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kirpik](../kok/kirpik.md) (seviye 0), [kuş-tĕkĕ](../kok/kuş-tĕkĕ.md) (seviye 0), [karak-tügü](../kok/karak-tügü.md) (seviye 0), [kılaman](../kok/kılaman.md) (seviye 0), [pilik](../kok/pilik.md) (seviye 0), [micä](../kok/micä.md) (seviye 0), [silek](../kok/silek.md) (seviye 0) |
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kirpik | kirpik | kirpik |  |
 | &nbsp;&nbsp;**Oğur kolu** | *kuş tĕkĕ* (kuş-tĕkĕ) | *kuş tĕkĕ* (kuş-tĕkĕ) | *kuş tĕkĕ* (kuş-tĕkĕ) |  |

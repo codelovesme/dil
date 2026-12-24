@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ötmek** | [etmek](../kok/etmek.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ötmek** | [etmek](../kok/etmek.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ötmäk** | [etmek](../kok/etmek.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ekmek** | [etmek](../kok/etmek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [etmek](../kok/etmek.md) (seviye 0), [çörek](../kok/çörek.md) (seviye 0), [nan-ekmek](../kok/nan-ekmek.md) (seviye 0), [kalaş](../kok/kalaş.md) (seviye 0), [kiliep](../kok/kiliep.md) (seviye 0), [şăkăr](../kok/şăkăr.md) (seviye 0), [ipi](../kok/ipi.md) (seviye 0) |
@@ -38,7 +38,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | ötmek | ötmäk | ekmek |  |
 | &nbsp;&nbsp;**Oğur kolu** | ötmek ↑ | ötmäk ↑ | ekmek ↑ |  |

@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **mın** | [ek-mın](../kok/ek-mın.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **mın** | [ek-mın](../kok/ek-mın.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **man** | [ek-mın](../kok/ek-mın.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yım** | [ek-mın](../kok/ek-mın.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-mın](../kok/ek-mın.md) (seviye 0) |
@@ -30,7 +30,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | mın | man | yım |  |
 | &nbsp;&nbsp;**Oğur kolu** | ăp | ăp | ăp |  |

@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kayda** | [kayda](../kok/kayda.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kayda** | [kayda](../kok/kayda.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kayuda** | [kayda](../kok/kayda.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kayda** | [kayda](../kok/kayda.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kayda](../kok/kayda.md) (seviye 0), [nerede](../kok/nerede.md) (seviye 0), [kanda](../kok/kanda.md) (seviye 0), [hara](../kok/hara.md) (seviye 0), [ăşta](../kok/ăşta.md) (seviye 0) |
@@ -34,7 +34,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kayda | kayuda | kayda |  |
 | &nbsp;&nbsp;**Oğur kolu** | *ăşta* (ăşta) | *ăşta* (ăşta) | *ăşta* (ăşta) |  |

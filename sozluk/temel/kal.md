@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kal** | [kal](../kok/kal.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kal** | [kal](../kok/kal.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kal** | [kal](../kok/kal.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kal** | [kal](../kok/kal.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kal](../kok/kal.md) (seviye 0), [art](../kok/art.md) (seviye 0), [yul](../kok/yul.md) (seviye 0) |
@@ -32,7 +32,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | kal | kal | kal |  |
 | &nbsp;&nbsp;**Oğur kolu** | *yul* (yul) | *yul* (yul) | *yul* (yul) |  |

@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boz** | [boz](../kok/boz.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boz** | [boz](../kok/boz.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sur** | [sur-renk](../kok/sur-renk.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **boz** | [boz](../kok/boz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [boz](../kok/boz.md) (seviye 0), [sur-renk](../kok/sur-renk.md) (seviye 0), [çal](../kok/çal.md) (seviye 0), [kök](../kok/kök.md) (seviye 0), [boro](../kok/boro.md) (seviye 0), [kuu](../kok/kuu.md) (seviye 0), [gri](../kok/gri.md) (seviye 0) |
@@ -36,7 +36,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | boz | sur | boz |  |
 | &nbsp;&nbsp;**Oğur kolu** | *kăvak* (kök) | *kăvak* (kök) | *kăvak* (kök) |  |

@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sora** | [sora](../kok/sora.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sora** | [sora](../kok/sora.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sora** | [sora](../kok/sora.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **sor** | [sora](../kok/sora.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sora](../kok/sora.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [iste](../kok/iste.md) (seviye 0), [kol](../kok/kol.md) (seviye 0), [kördöö](../kok/kördöö.md) (seviye 0), [ıyt](../kok/ıyt.md) (seviye 0) |
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | sora | sora | sor |  |
 | &nbsp;&nbsp;**Oğur kolu** | *ıyt* (ıyt) | *ıyt* (ıyt) | *ıyt* (ıyt) |  |

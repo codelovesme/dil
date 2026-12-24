@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | Kök |
 |---|---|---|---|
-| 1. Ortak dil | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ırak** | [ırak](../kok/ırak.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ırak** | [ırak](../kok/ırak.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ırak** | [ırak](../kok/ırak.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **uzak** | [uzak](../kok/uzak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [uzak](../kok/uzak.md) (seviye 0), [ırak](../kok/ırak.md) (seviye 0), [kaşık-uzak](../kok/kaşık-uzak.md) (seviye 0), [inşe](../kok/inşe.md) (seviye 0) |
@@ -35,7 +35,7 @@
 
 Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **↑**: bu düğümde Türkçe aday yok, üstten alındı (canlandırma).
 
-| Düğüm | Ortak dil | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
+| Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | ırak | ırak | uzak |  |
 | &nbsp;&nbsp;**Oğur kolu** | *inşe* (inşe) | *inşe* (inşe) | *inşe* (inşe) |  |
