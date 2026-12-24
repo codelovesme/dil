@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **neçuk** | neçik | [neçük](../kok/neçük.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neçük** | neçik | [neçük](../kok/neçük.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neçük** | neçük | [neçük](../kok/neçük.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **necä** | nece | [neçük](../kok/neçük.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [neçük](../kok/neçük.md) (seviye 0), [kalay](../kok/kalay.md) (seviye 0), [kanday](../kok/kanday.md) (seviye 0), [kaydı](../kok/kaydı.md) (seviye 0), [netäg](../kok/netäg.md) (seviye 0), [mĕnle](../kok/mĕnle.md) (seviye 0) |
 

@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tereñ** | tereñ | [teriñ](../kok/teriñ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **teriñ** | teriñ | [teriñ](../kok/teriñ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **derin** | terin | [teriñ](../kok/teriñ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **derin** | derin | [teriñ](../kok/teriñ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [teriñ](../kok/teriñ.md) (seviye 0), [çuñkur](../kok/çuñkur.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.

@@ -1,6 +1,6 @@
 # şāparak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şāparak.yaml`](şāparak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şāparak.yaml`](şāparak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kelebek
 - **Köken:** alıntı:fa

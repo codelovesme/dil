@@ -1,6 +1,6 @@
 # ölür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ölür.yaml`](ölür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ölür.yaml`](ölür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "öldürmek"
 - **Ana Türkçe:** *ölür-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [oldur](../temel/oldur.yaml)
 - **Etimoloji:** Ana Türkçe *öl- 'ölmek' fiilinin ettirgeni *ölür-; Eski Türkçe ölür-. Sonradan -tür ekiyle öltür-, öldür-; Sayan ve Sahacada ölür-/ölör- eski biçim; Çuvaşça vĕler-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öldür-](../temel/oldur.md) | En çok topluluğun kullandığı | ölür | ölür |
+| [öldür-](../temel/oldur.md) | Ana Türkçe tahmini | ölür | ölür |
+| [öldür-](../temel/oldur.md) | En çok kişinin anladığı | öldür | öldür |
 
 ## Kapsam
 

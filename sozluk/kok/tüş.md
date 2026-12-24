@@ -1,6 +1,6 @@
 # tüş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tüş.yaml`](tüş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tüş.yaml`](tüş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "düşmek, inmek"
 - **Ana Türkçe:** *tüš-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [dus](../temel/dus.yaml)
 - **Etimoloji:** Ana Türkçe *tüš-. Oğuz'da t- > d- (düş-), Sibirya'da ş > s (tüs-). Kıpçak dillerinde 'inmek' anlamına kaymış, 'düşmek' için yıkıl- kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düş-](../temel/dus.md) | Ana Türkçe tahmini | tüş | tüş |
+| [düş-](../temel/dus.md) | En çok kişinin anladığı | düş | düş |
 
 ## Kapsam
 

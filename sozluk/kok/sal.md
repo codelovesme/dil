@@ -1,6 +1,6 @@
 # sal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sal.yaml`](sal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sal.yaml`](sal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** salmak, atmak; koymak
 - **Ana Türkçe:** *sal-

@@ -1,6 +1,6 @@
 # tümük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tümük.yaml`](tümük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tümük.yaml`](tümük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düğüm
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # kak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kak.yaml`](kak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kak.yaml`](kak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "vurmak"
 - **Köken:** türkçe

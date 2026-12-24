@@ -1,6 +1,6 @@
 # xaraltı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xaraltı.yaml`](xaraltı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xaraltı.yaml`](xaraltı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karaltı; gölge
 - **Köken:** türkçe

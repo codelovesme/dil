@@ -1,6 +1,6 @@
 # olar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`olar.yaml`](olar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`olar.yaml`](olar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** üçüncü çoğul şahıs zamiri ("onlar"); ol + çokluk eki
 - **Ana Türkçe:** *ol + *-lAr (eğik gövde *an-)
@@ -8,6 +8,14 @@
 - **Kavramlar:** [onlar](../temel/onlar.yaml)
 - **Etimoloji:** Ol zamirinin çokluğu. İki gövdeden kurulur: yalın gövde ol- (olar) ve eğik gövde an- (anlar > onlar, alar). Eski Türkçe ve Karahanlıcada olar; Harezm, Kuman, Memlük Kıpçakçası ve Çağatayca anlar; Türkiye Türkçesi ve Azerbaycan Türkçesi onlar (eğik gövde ve -n-), Kırgız, Tatar, Karay ve Kuman alar. Çuvaşçada ol kökü vĕl'e, çoğulu Çuvaşçaya özgü -sem ekiyle vĕsem'e dönüşür.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [onlar](../temel/onlar.md) | En çok topluluğun kullandığı | olar | olar |
+| [onlar](../temel/onlar.md) | Ana Türkçe tahmini | olar | olar |
+| [onlar](../temel/onlar.md) | En çok kişinin anladığı | olar | olar |
 
 ## Kapsam
 

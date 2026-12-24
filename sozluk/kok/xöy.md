@@ -1,6 +1,6 @@
 # xöy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xöy.yaml`](xöy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xöy.yaml`](xöy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "çok"
 - **Köken:** türkçe

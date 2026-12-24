@@ -1,6 +1,6 @@
 # şulşă
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şulşă.yaml`](şulşă.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şulşă.yaml`](şulşă.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "yaprak"
 - **Köken:** türkçe

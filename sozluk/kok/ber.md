@@ -1,6 +1,6 @@
 # ber
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ber.yaml`](ber.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ber.yaml`](ber.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "vermek"
 - **Ana Türkçe:** *bēr-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ver](../temel/ver.yaml)
 - **Etimoloji:** Ana Türkçe *bēr- (uzun ē: Sahaca, Dolganca ve Halaççada ie). Oğuz dillerinde b- > v- (ver-), Kıpçak-Bulgar'da e > i (bir-), Güney Sibirya'da p-, Çuvaşça par-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ver-](../temel/ver.md) | En çok topluluğun kullandığı | ber | ber |
+| [ver-](../temel/ver.md) | Ana Türkçe tahmini | ber | ber |
+| [ver-](../temel/ver.md) | En çok kişinin anladığı | ber | ber |
 
 ## Kapsam
 

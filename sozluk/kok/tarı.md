@@ -1,6 +1,6 @@
 # tarı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tarı.yaml`](tarı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tarı.yaml`](tarı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** darı; tahıl, ekin
 - **Ana Türkçe:** *tarïg
@@ -8,6 +8,13 @@
 - **Kavramlar:** [dari](../temel/dari.yaml)
 - **Etimoloji:** Ana Türkçe *tarï- 'ekin ekmek' fiilinden *tarïg 'ekin, tahıl' (Clauson s. 537-538; Nişanyan; Wiktionary). Çoğu dilde 'darı', Tuvaca ve Sarı Uygurcada 'buğday' olmuştur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [darı](../temel/dari.md) | En çok topluluğun kullandığı | tarı | **tarığ** |
+| [darı](../temel/dari.md) | En çok kişinin anladığı | tarı | tarı |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # ince
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ince.yaml`](ince.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ince.yaml`](ince.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ince (uzun şey)"
 - **Ana Türkçe:** *inčge

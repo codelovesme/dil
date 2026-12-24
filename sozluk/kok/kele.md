@@ -1,6 +1,6 @@
 # kele
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kele.yaml`](kele.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kele.yaml`](kele.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuşmak, söylemek
 - **Ana Türkçe:** *kälä-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [soyle](../temel/soyle.yaml)
 - **Etimoloji:** Ana Türkçe *kälä- 'konuşmak' (Wiktionary). Çuvaşçada ve Salarcada günlük kelimedir; öbür dillerde keleçi gibi türevlerde kalmıştır.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [söyle-, konuş-](../temel/soyle.md) | Ana Türkçe tahmini | kele | kele |
 
 ## Kapsam
 

@@ -1,12 +1,20 @@
 # ek-mı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-mı.yaml`](ek-mı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-mı.yaml`](ek-mı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "soru eki mI"
 - **Köken:** türkçe
 - **Kavramlar:** [soru](../temel/soru.yaml)
 - **Etimoloji:** Oğuz, Karluk ve Kıpçak'ın bir kısmında mı (ünlüsü uyuma girer); Kırgızcada ünlüden sonra bı; Kazak, Karakalpak ve Nogayda ma; Altay ba; Tuva be. Kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [soru eki](../ek/soru.md) | En çok topluluğun kullandığı | mı | **mı / mi / mu / mü** |
+| [soru eki](../ek/soru.md) | Ana Türkçe tahmini | mı | **mı / mi / mu / mü** |
+| [soru eki](../ek/soru.md) | En çok kişinin anladığı | mı | **mı / mi / mu / mü** |
 
 ## Kapsam
 

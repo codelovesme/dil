@@ -1,6 +1,6 @@
 # sallançak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sallançak.yaml`](sallançak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sallançak.yaml`](sallançak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beşik; salıncak
 - **Köken:** türkçe

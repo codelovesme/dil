@@ -1,6 +1,6 @@
 # barça
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`barça.yaml`](barça.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`barça.yaml`](barça.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** hep, hepsi
 - **Köken:** türkçe

@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kökräk** | kökrek | [kökrek](../kok/kökrek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kökräk** | kökrek | [kökrek](../kok/kökrek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kökräk** | kökräk | [kökrek](../kok/kökrek.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kögüs** | kögüs | [kögüz](../kok/kögüz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kögüz](../kok/kögüz.md) (seviye 0), [kökrek](../kok/kökrek.md) (seviye 0), [töş](../kok/töş.md) (seviye 0) |
 

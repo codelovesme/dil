@@ -1,6 +1,6 @@
 # çay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çay.yaml`](çay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çay.yaml`](çay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çay, dere"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # akay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`akay.yaml`](akay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`akay.yaml`](akay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** koca
 - **Köken:** belirsiz

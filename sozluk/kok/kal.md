@@ -1,6 +1,6 @@
 # kal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kal.yaml`](kal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kal.yaml`](kal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kalmak"
 - **Ana Türkçe:** *kāl-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kal](../temel/kal.yaml)
 - **Etimoloji:** Ana Türkçe *kāl- (uzun a: Halaçça, Sahaca, Dolganca). Oğuz'da k- > g- yazımda (Türkmence gal-), Sahaca haal-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kal-](../temel/kal.md) | En çok topluluğun kullandığı | kal | kal |
+| [kal-](../temel/kal.md) | Ana Türkçe tahmini | kal | kal |
+| [kal-](../temel/kal.md) | En çok kişinin anladığı | kal | kal |
 
 ## Kapsam
 

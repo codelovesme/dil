@@ -1,6 +1,6 @@
 # te
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`te.yaml`](te.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`te.yaml`](te.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "demek"
 - **Ana Türkçe:** *tē-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [de](../temel/de.yaml)
 - **Etimoloji:** Ana Türkçe *tē- 'demek' (uzun ē: Sahaca die-). Oğuz'da t- > d- (de-); Çuvaşça te-. Eski Türkçede söz aktarma fiili.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [de-/ayt-](../temel/de.md) | Ana Türkçe tahmini | te | te |
+| [de-/ayt-](../temel/de.md) | En çok kişinin anladığı | de | de |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # koyn
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`koyn.yaml`](koyn.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`koyn.yaml`](koyn.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** koyun
 - **Ana Türkçe:** *koń
@@ -8,6 +8,13 @@
 - **Kavramlar:** [koyun](../temel/koyun.yaml)
 - **Etimoloji:** Ana Türkçe *koń (Wiktionary *kōnʸ). Göktürkçe koń; sondaki ń Oğuz'da -yun, öbür kollarda -y olmuştur (koy); Kâşgarlı Arguların kōn dediğini yazar, Halaçça kôn bunun devamıdır. Ermenice xoy 'koç' ile ilişkisi tartışmalıdır. Moğolca *konin alıntıdır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [koyun](../temel/koyun.md) | En çok topluluğun kullandığı | koy | koy |
+| [koyun](../temel/koyun.md) | En çok kişinin anladığı | koyun | koyun |
 
 ## Kapsam
 

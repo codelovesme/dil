@@ -1,6 +1,6 @@
 # kögüz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kögüz.yaml`](kögüz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kögüz.yaml`](kögüz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "göğüs"
 - **Ana Türkçe:** *kȫküŕ
@@ -8,6 +8,12 @@
 - **Kavramlar:** [gogus](../temel/gogus.yaml), [sirt](../temel/sirt.yaml)
 - **Etimoloji:** Ana Türkçe *kȫküz 'göğüs'. Eski Uygurca kögüz; Oğuz dillerinde (göğüs, köks), Altay, Hakas ve Halaç dillerinde.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [göğüs](../temel/gogus.md) | En çok kişinin anladığı | kögüs | kögüs |
 
 ## Kapsam
 

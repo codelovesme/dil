@@ -1,6 +1,6 @@
 # çiyin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çiyin.yaml`](çiyin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çiyin.yaml`](çiyin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Azerbaycan Türkçesinde "omuz"
 - **Köken:** türkçe

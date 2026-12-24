@@ -1,6 +1,6 @@
 # xataa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xataa.yaml`](xataa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xataa.yaml`](xataa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kilitlemek, kapamak
 - **Köken:** alıntı:mn

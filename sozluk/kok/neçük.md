@@ -1,6 +1,6 @@
 # neçük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`neçük.yaml`](neçük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`neçük.yaml`](neçük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "nasıl?"; ne + küçültme/benzerlik eki
 - **Ana Türkçe:** *ne-čük
@@ -8,6 +8,14 @@
 - **Kavramlar:** [nasil](../temel/nasil.yaml)
 - **Etimoloji:** ne soru zamirinin -çük ekli türevi. Eski Türkçeden beri "nasıl" ve "niçin" anlamında; Kâşgarlı'da Yabaku ağzında "niçin". Kıpçak-Bulgar (niçek, nisek), Kuman (neçik), Kumuk, Karay, Salar ve Uygurca biçimler bu kökten.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [nasıl](../temel/nasil.md) | En çok topluluğun kullandığı | neçuk | **neçik** |
+| [nasıl](../temel/nasil.md) | Ana Türkçe tahmini | neçük | neçük |
+| [nasıl](../temel/nasil.md) | En çok kişinin anladığı | necä | **nece** |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # nayza-ğay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nayza-ğay.yaml`](nayza-ğay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nayza-ğay.yaml`](nayza-ğay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** alıntı:fa

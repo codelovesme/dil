@@ -1,6 +1,6 @@
 # ek-jak-tuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-jak-tuk.yaml`](ek-jak-tuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-jak-tuk.yaml`](ek-jak-tuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Türkmencede "gelecek zaman eki -jAk"
 - **Köken:** türkçe

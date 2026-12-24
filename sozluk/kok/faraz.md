@@ -1,6 +1,6 @@
 # faraz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`faraz.yaml`](faraz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`faraz.yaml`](faraz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** varsayım, tahmin
 - **Köken:** alıntı:ar

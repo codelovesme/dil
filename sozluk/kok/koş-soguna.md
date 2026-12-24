@@ -1,6 +1,6 @@
 # koş-soguna
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`koş-soguna.yaml`](koş-soguna.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`koş-soguna.yaml`](koş-soguna.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sarımsak
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # katun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`katun.yaml`](katun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`katun.yaml`](katun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** hanım; karı, eş; kadın
 - **Köken:** alıntı:sogd

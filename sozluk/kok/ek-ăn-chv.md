@@ -1,6 +1,6 @@
 # ek-ăn-chv
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ăn-chv.yaml`](ek-ăn-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ăn-chv.yaml`](ek-ăn-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "2. tekil kişi eki"
 - **Köken:** türkçe

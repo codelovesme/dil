@@ -1,6 +1,6 @@
 # murnay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`murnay.yaml`](murnay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`murnay.yaml`](murnay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** önce
 - **Köken:** türkçe

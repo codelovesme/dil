@@ -1,6 +1,6 @@
 # uk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uk.yaml`](uk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uk.yaml`](uk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "işitmek, anlamak"
 - **Ana Türkçe:** *uk-

@@ -1,6 +1,6 @@
 # ek-ar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ar.yaml`](ek-ar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ar.yaml`](ek-ar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "geniş zaman eki -Ar"
 - **Ana Türkçe:** *-Ar
@@ -8,6 +8,14 @@
 - **Kavramlar:** [genis-zaman](../temel/genis-zaman.yaml)
 - **Etimoloji:** Oğuz, Tuva ve Sahada geniş zaman; Kıpçak dillerinde, Kırgız ve Özbekte gelecek ve sıfat-fiil. Tatar, Başkurt ve Karaçay-Malkarda ünlüsü ı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [geniş zaman eki](../ek/genis-zaman.md) | En çok topluluğun kullandığı | ar | **ar / er** |
+| [geniş zaman eki](../ek/genis-zaman.md) | Ana Türkçe tahmini | ar | **ar / er** |
+| [geniş zaman eki](../ek/genis-zaman.md) | En çok kişinin anladığı | ar | **ar / er** |
 
 ## Kapsam
 

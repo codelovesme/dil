@@ -1,6 +1,6 @@
 # kohrhınak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kohrhınak.yaml`](kohrhınak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kohrhınak.yaml`](kohrhınak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "kadın"
 - **Köken:** türkçe

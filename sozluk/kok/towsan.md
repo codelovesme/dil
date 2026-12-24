@@ -1,6 +1,6 @@
 # towsan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`towsan.yaml`](towsan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`towsan.yaml`](towsan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yaz mevsimi
 - **Köken:** belirsiz

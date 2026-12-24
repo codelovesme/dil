@@ -1,6 +1,6 @@
 # ek-u
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-u.yaml`](ek-u.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-u.yaml`](ek-u.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "2. tekil iyelik eki"
 - **Köken:** türkçe

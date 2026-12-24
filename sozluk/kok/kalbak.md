@@ -1,6 +1,6 @@
 # kalbak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kalbak.yaml`](kalbak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kalbak.yaml`](kalbak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaşık
 - **Köken:** belirsiz

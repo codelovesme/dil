@@ -1,6 +1,6 @@
 # mulkaç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mulkaç.yaml`](mulkaç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mulkaç.yaml`](mulkaç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tavşan
 - **Köken:** belirsiz

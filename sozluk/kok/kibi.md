@@ -1,6 +1,6 @@
 # kibi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kibi.yaml`](kibi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kibi.yaml`](kibi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gibi
 - **Ana Türkçe:** *kǟpi
@@ -8,6 +8,13 @@
 - **Kavramlar:** [gibi](../temel/gibi.yaml)
 - **Etimoloji:** kib 'kalıp, örnek' + iyelik eki: 'onun kalıbında' (Clauson s. 686). Aynı yerde Azerbaycanca kimi ve Tatarca kebek de verilir.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gibi](../temel/gibi.md) | En çok topluluğun kullandığı | kibi | kibi |
+| [gibi](../temel/gibi.md) | En çok kişinin anladığı | kibi | kibi |
 
 ## Kapsam
 

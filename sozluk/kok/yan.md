@@ -1,6 +1,6 @@
 # yan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yan.yaml`](yan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yan.yaml`](yan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yanmak"
 - **Ana Türkçe:** *yan-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yan](../temel/yan.yaml)
 - **Etimoloji:** Ana Türkçe *yan-. Oğuz, Kıpçak ve Karluk dillerinde; Kazak ve Karakalpak jan-; Çuvaşça şun-.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yan-](../temel/yan.md) | En çok topluluğun kullandığı | yan | yan |
+| [yan-](../temel/yan.md) | Ana Türkçe tahmini | yan | yan |
+| [yan-](../temel/yan.md) | En çok kişinin anladığı | yan | yan |
 
 ## Kapsam
 

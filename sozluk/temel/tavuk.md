@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tavık** | tavık | [takıgu](../kok/takıgu.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **takıgu** | takığı | [takıgu](../kok/takıgu.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **takıgu** | takığu | [takıgu](../kok/takıgu.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tavuk** | tavuk | [takıgu](../kok/takıgu.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [takıgu](../kok/takıgu.md) (seviye 0), [cücä](../kok/cücä.md) (seviye 0), [mākiyān](../kok/mākiyān.md) (seviye 0), [kuurussa](../kok/kuurussa.md) (seviye 0), [kuş](../kok/kuş.md) (seviye 0), [gigırğa](../kok/gigırğa.md) (seviye 0) |
 

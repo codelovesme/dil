@@ -1,6 +1,6 @@
 # çüvür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çüvür.yaml`](çüvür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çüvür.yaml`](çüvür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çulımcada "kötü"
 - **Köken:** türkçe

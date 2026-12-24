@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **doñuz** | toñuz | [toñuz](../kok/toñuz.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **toñuz** | toñuz | [toñuz](../kok/toñuz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **doñuz** | toñuz | [toñuz](../kok/toñuz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **doñuz** | doñuz | [toñuz](../kok/toñuz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [toñuz](../kok/toñuz.md) (seviye 0), [çoçka](../kok/çoçka.md) (seviye 0), [sısna](../kok/sısna.md) (seviye 0), [haban](../kok/haban.md) (seviye 0), [gakay](../kok/gakay.md) (seviye 0), [svinya](../kok/svinya.md) (seviye 0), [xūk](../kok/xūk.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.

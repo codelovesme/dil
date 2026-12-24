@@ -1,6 +1,6 @@
 # odeyal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`odeyal.yaml`](odeyal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`odeyal.yaml`](odeyal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yorgan, battaniye
 - **Köken:** alıntı:ru

@@ -1,6 +1,6 @@
 # buzla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`buzla.yaml`](buzla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`buzla.yaml`](buzla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "buzlanmak, donmak"
 - **Köken:** türkçe

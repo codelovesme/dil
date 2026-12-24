@@ -1,6 +1,6 @@
 # sözle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sözle.yaml`](sözle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sözle.yaml`](sözle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** söylemek, konuşmak
 - **Ana Türkçe:** *sörᶻlä-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [soyle](../temel/soyle.yaml)
 - **Etimoloji:** söz + -le-. Bazı dillerde 13. yüzyıl dolayında, belki s ile z yan yana gelmesin diye söyle- olmuştur (Clauson s. 863). Clauson'a göre bugün Tuvaca sögle-, Kırgızca süylö-, Kazakça söyle-, Özbekçe sözla-, Türkmence sözle-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [söyle-, konuş-](../temel/soyle.md) | En çok topluluğun kullandığı | sözle | sözle |
+| [söyle-, konuş-](../temel/soyle.md) | En çok kişinin anladığı | söyle | söyle |
 
 ## Kapsam
 

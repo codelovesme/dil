@@ -1,6 +1,6 @@
 # köktem
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köktem.yaml`](köktem.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köktem.yaml`](köktem.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ilkbahar
 - **Köken:** türkçe

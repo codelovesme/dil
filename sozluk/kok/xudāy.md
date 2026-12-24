@@ -1,6 +1,6 @@
 # xudāy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xudāy.yaml`](xudāy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xudāy.yaml`](xudāy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tanrı
 - **Köken:** alıntı:fa

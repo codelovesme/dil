@@ -1,6 +1,6 @@
 # döv
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`döv.yaml`](döv.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`döv.yaml`](döv.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dövmek"
 - **Köken:** türkçe

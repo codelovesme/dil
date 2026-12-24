@@ -1,6 +1,6 @@
 # sevin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sevin.yaml`](sevin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sevin.yaml`](sevin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sevinmek
 - **Ana Türkçe:** *säbin-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sevin](../temel/sevin.yaml)
 - **Etimoloji:** Ana Türkçe *säb- 'sevmek' fiilinden *säbin- 'sevinmek' (Clauson s. 790; Wilkens sävin-; Wiktionary). Kıpçak ve Altay dillerinde süyün-, süün-. Çuvaşça savăn- da sav- 'sevmek'tendir (Fedotov, сав- maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sevin-](../temel/sevin.md) | En çok topluluğun kullandığı | sevin | sevin |
+| [sevin-](../temel/sevin.md) | Ana Türkçe tahmini | sävin | sävin |
+| [sevin-](../temel/sevin.md) | En çok kişinin anladığı | sevin | sevin |
 
 ## Kapsam
 

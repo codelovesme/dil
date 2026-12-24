@@ -1,6 +1,6 @@
 # kirpik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kirpik.yaml`](kirpik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kirpik.yaml`](kirpik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kirpik
 - **Ana Türkçe:** *kirpik
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kirpik](../temel/kirpik.yaml)
 - **Etimoloji:** Ana Türkçe *kirpik 'kirpik' (Clauson s. 737; Räsänen s. 272; Wiktionary). Clauson kirpi sözünün küçültmesi sayar; Nişanyan kırp- 'göz kırpmak' ile eş köklü görür. Tuvaca kirbik 'kaş' için de kullanılır (Tatarintsev).
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kirpik](../temel/kirpik.md) | En çok topluluğun kullandığı | kirpik | kirpik |
+| [kirpik](../temel/kirpik.md) | Ana Türkçe tahmini | kirpik | kirpik |
+| [kirpik](../temel/kirpik.md) | En çok kişinin anladığı | kirpik | kirpik |
 
 ## Kapsam
 

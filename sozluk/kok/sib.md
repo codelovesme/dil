@@ -1,6 +1,6 @@
 # sib
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sib.yaml`](sib.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sib.yaml`](sib.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** elma
 - **Köken:** alıntı:fa

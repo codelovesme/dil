@@ -1,6 +1,6 @@
 # konat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`konat.yaml`](konat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`konat.yaml`](konat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kelebek
 - **Köken:** belirsiz

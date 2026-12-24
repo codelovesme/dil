@@ -1,6 +1,6 @@
 # yogurgan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yogurgan.yaml`](yogurgan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yogurgan.yaml`](yogurgan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yorgan
 - **Ana Türkçe:** *yogurgan
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yorgan](../temel/yorgan.yaml)
 - **Etimoloji:** Ortak Türkçe *yogurkan 'yorgan' (Clauson s. 907; Wiktionary). yogur- 'yoğurmak' fiilinden türemiş olabilir; Clauson anlam bağını açık bulmaz, yogun 'kalın' ile ilgisini de anar.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yorgan](../temel/yorgan.md) | En çok topluluğun kullandığı | yorğan | yorğan |
+| [yorgan](../temel/yorgan.md) | Ana Türkçe tahmini | yogurkan | **yoğurkan** |
+| [yorgan](../temel/yorgan.md) | En çok kişinin anladığı | yorgan | **yorğan** |
 
 ## Kapsam
 

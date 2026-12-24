@@ -1,6 +1,6 @@
 # bit
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bit.yaml`](bit.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bit.yaml`](bit.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bit"
 - **Ana Türkçe:** *bït
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bit](../temel/bit.yaml)
 - **Etimoloji:** Ana Türkçe *bït. Bütün kollarda; Kıpçak-Bulgar bet, Güney Sibirya pit, Salar ve Sarı Uygur piçt/pışt, Çuvaşça pıytă.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bit](../temel/bit.md) | En çok topluluğun kullandığı | bit | bit |
+| [bit](../temel/bit.md) | Ana Türkçe tahmini | bit | bit |
+| [bit](../temel/bit.md) | En çok kişinin anladığı | bit | bit |
 
 ## Kapsam
 

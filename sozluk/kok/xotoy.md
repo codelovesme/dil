@@ -1,6 +1,6 @@
 # xotoy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xotoy.yaml`](xotoy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xotoy.yaml`](xotoy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kartal
 - **Köken:** belirsiz

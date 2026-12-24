@@ -1,6 +1,6 @@
 # bögür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bögür.yaml`](bögür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bögür.yaml`](bögür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** böbrek; böğür
 - **Ana Türkçe:** *bögür
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bobrek](../temel/bobrek.yaml)
 - **Etimoloji:** Ana Türkçe *bögür 'böbrek' ve küçültme ekli *bögrek (Nişanyan; Wiktionary, böbrek ve бүөр maddeleri; Räsänen s. 91). Çuvaşça püre aynı köktendir (Fedotov, ПУРЕ maddesi). Moğolca bögere 'böbrek' ile ortaktır.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [böbrek](../temel/bobrek.md) | En çok topluluğun kullandığı | böörek | **börek** |
+| [böbrek](../temel/bobrek.md) | Ana Türkçe tahmini | bögür | bögür |
+| [böbrek](../temel/bobrek.md) | En çok kişinin anladığı | böbrek | böbrek |
 
 ## Kapsam
 

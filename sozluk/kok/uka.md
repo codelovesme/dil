@@ -1,6 +1,6 @@
 # uka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uka.yaml`](uka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uka.yaml`](uka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** küçük kardeş
 - **Köken:** belirsiz

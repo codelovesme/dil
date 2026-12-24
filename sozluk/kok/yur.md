@@ -1,6 +1,6 @@
 # yur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yur.yaml`](yur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yur.yaml`](yur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "kar"
 - **Köken:** türkçe

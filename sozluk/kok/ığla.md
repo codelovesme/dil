@@ -1,6 +1,6 @@
 # ığla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ığla.yaml`](ığla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ığla.yaml`](ığla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ağlamak"
 - **Ana Türkçe:** *ïgla-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [agla](../temel/agla.yaml)
 - **Etimoloji:** Ana Türkçe *ïgla-; Eski Türkçe ığla-. Oğuz'da ağla-, Kıpçak'ta yıla-, jıla-, Başkurtça ila-, Halaçça hığla-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ağla-](../temel/agla.md) | En çok topluluğun kullandığı | ığla | ığla |
+| [ağla-](../temel/agla.md) | Ana Türkçe tahmini | ığla | ığla |
+| [ağla-](../temel/agla.md) | En çok kişinin anladığı | ağla | ağla |
 
 ## Kapsam
 

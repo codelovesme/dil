@@ -1,6 +1,6 @@
 # sakla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sakla.yaml`](sakla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sakla.yaml`](sakla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "saklamak, korumak"
 - **Köken:** türkçe

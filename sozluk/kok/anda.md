@@ -1,6 +1,6 @@
 # anda
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`anda.yaml`](anda.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`anda.yaml`](anda.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "orada"
 - **Ana Türkçe:** *anda
@@ -8,6 +8,14 @@
 - **Kavramlar:** [orada](../temel/orada.yaml)
 - **Etimoloji:** ol zamirinin eğik gövdesi an- ile bulunma durumu (anda). Kıpçak, Sibirya ve Eski Türkçede 'orada'; Sahaca onno, Çuvaşça unta.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [orada](../temel/orada.md) | En çok topluluğun kullandığı | anta | anta |
+| [orada](../temel/orada.md) | Ana Türkçe tahmini | anta | anta |
+| [orada](../temel/orada.md) | En çok kişinin anladığı | anda | anda |
 
 ## Kapsam
 

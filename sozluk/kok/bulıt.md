@@ -1,6 +1,6 @@
 # bulıt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bulıt.yaml`](bulıt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bulıt.yaml`](bulıt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bulut"
 - **Ana Türkçe:** *bulït
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bulut](../temel/bulut.yaml)
 - **Etimoloji:** Ana Türkçe *bulït. Bütün kollarda; Kıpçak-Bulgar bolot, Kazakça bult, Güney Sibirya pulut, Sahaca bılıt, Çuvaşça pĕlĕt.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bulut](../temel/bulut.md) | En çok topluluğun kullandığı | bulut | bulut |
+| [bulut](../temel/bulut.md) | Ana Türkçe tahmini | bulıt | bulıt |
+| [bulut](../temel/bulut.md) | En çok kişinin anladığı | bulut | bulut |
 
 ## Kapsam
 

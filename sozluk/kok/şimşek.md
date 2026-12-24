@@ -1,12 +1,18 @@
 # şimşek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şimşek.yaml`](şimşek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şimşek.yaml`](şimşek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** türkçe
 - **Kavramlar:** [simsek](../temel/simsek.yaml)
 - **Etimoloji:** Eski Anadolu Türkçesi süñşek ~ süñüşek biçiminden, süñü 'mızrak' ailesinden (Nişanyan, Yavuzarslan 2013'e dayanarak; Wiktionary, şimşek maddesi).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [şimşek](../temel/simsek.md) | En çok kişinin anladığı | şimşek | şimşek |
 
 ## Kapsam
 

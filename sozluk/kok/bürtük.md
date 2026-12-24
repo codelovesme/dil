@@ -1,6 +1,6 @@
 # bürtük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bürtük.yaml`](bürtük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bürtük.yaml`](bürtük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tane, tahıl; un
 - **Ana Türkçe:** *bürtük

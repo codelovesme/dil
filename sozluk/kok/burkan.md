@@ -1,6 +1,6 @@
 # burkan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`burkan.yaml`](burkan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`burkan.yaml`](burkan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Buda; Tanrı
 - **Köken:** alıntı:mn

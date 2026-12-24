@@ -1,12 +1,18 @@
 # sopa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sopa.yaml`](sopa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sopa.yaml`](sopa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sopa"
 - **Köken:** türkçe
 - **Kavramlar:** [degnek](../temel/degnek.yaml)
 - **Etimoloji:** sopa; Türkiye Türkçesi ve Gagavuzcada. Kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [değnek](../temel/degnek.md) | En çok kişinin anladığı | sopa | sopa |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # çetin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çetin.yaml`](çetin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çetin.yaml`](çetin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çetin, zor; sert"
 - **Köken:** türkçe

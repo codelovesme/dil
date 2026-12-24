@@ -1,6 +1,6 @@
 # arslan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`arslan.yaml`](arslan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`arslan.yaml`](arslan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aslan
 - **Ana Türkçe:** *arsïlan
@@ -8,6 +8,14 @@
 - **Kavramlar:** [aslan](../temel/aslan.yaml)
 - **Etimoloji:** Ana Türkçe *arsïlan 'aslan' (Clauson s. 238). Wiktionary arsıl 'kızıl, alaca' sözü ile hayvan adlarındaki -lan ekinden türetir; Tatarintsev önerilen kökenlerin hiçbirini yaygın kabul görmüş saymaz. Moğolca arslan ile geçiş yönü açık değildir (Nişanyan). Çuvaşça arăslan alıntıdır (Wiktionary); yerli uslan kayăk biçimi de vardır (Räsänen s. 27).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [aslan](../temel/aslan.md) | En çok topluluğun kullandığı | arslan | arslan |
+| [aslan](../temel/aslan.md) | Ana Türkçe tahmini | arslan | arslan |
+| [aslan](../temel/aslan.md) | En çok kişinin anladığı | arslan | arslan |
 
 ## Kapsam
 

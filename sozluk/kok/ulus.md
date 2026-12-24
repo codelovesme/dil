@@ -1,6 +1,6 @@
 # ulus
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ulus.yaml`](ulus.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ulus.yaml`](ulus.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** halk, millet
 - **Köken:** alıntı:mn

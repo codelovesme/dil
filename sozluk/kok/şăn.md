@@ -1,6 +1,6 @@
 # şăn
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şăn.yaml`](şăn.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şăn.yaml`](şăn.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "donmak"
 - **Köken:** türkçe

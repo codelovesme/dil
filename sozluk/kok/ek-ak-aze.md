@@ -1,6 +1,6 @@
 # ek-ak-aze
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ak-aze.yaml`](ek-ak-aze.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ak-aze.yaml`](ek-ak-aze.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Azerbaycan Türkçesinde "1. çoğul istek eki -(y)Aq"
 - **Köken:** türkçe

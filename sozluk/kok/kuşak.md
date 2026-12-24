@@ -1,6 +1,6 @@
 # kuşak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuşak.yaml`](kuşak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuşak.yaml`](kuşak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kuşak
 - **Ana Türkçe:** *kuršak
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kusak](../temel/kusak.yaml)
 - **Etimoloji:** kur 'kuşak' sözünden kurşa- 'kuşatmak' fiili, ondan kurşak (Nişanyan; Fedotov, КАШКАР- maddesi; Wiktionary).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kuşak](../temel/kusak.md) | En çok kişinin anladığı | kuşak | kuşak |
 
 ## Kapsam
 

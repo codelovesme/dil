@@ -1,6 +1,6 @@
 # iieza
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iieza.yaml`](iieza.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iieza.yaml`](iieza.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Halaççada "başka"
 - **Köken:** türkçe

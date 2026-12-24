@@ -1,6 +1,6 @@
 # koyan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`koyan.yaml`](koyan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`koyan.yaml`](koyan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tavşan
 - **Ana Türkçe:** *kodan
@@ -8,6 +8,12 @@
 - **Kavramlar:** [tavsan](../temel/tavsan.yaml)
 - **Etimoloji:** Ana Türkçe *kodan 'tavşan' (Wiktionary); Clauson (s. 678) koyan ~ kodan biçiminin Orta Çağ'dan önce geçmediğini yazar. Tuvaca kodan, Hakasça xozan ve Kıpçakça koyan düzenli d/z/y denkliğini gösterir. Çuvaşça kuyan Tatarcadan alıntıdır (Fedotov; Wiktionary).
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tavşan](../temel/tavsan.md) | En çok topluluğun kullandığı | kuyan | kuyan |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # sabar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sabar.yaml`](sabar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sabar.yaml`](sabar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** parmak
 - **Köken:** alıntı:mn

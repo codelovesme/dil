@@ -1,6 +1,6 @@
 # sarsın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sarsın.yaml`](sarsın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sarsın.yaml`](sarsın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "yarın; sabah"
 - **Köken:** türkçe

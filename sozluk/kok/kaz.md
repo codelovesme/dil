@@ -1,6 +1,6 @@
 # kaz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaz.yaml`](kaz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaz.yaml`](kaz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kazmak"
 - **Ana Türkçe:** *kāz-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kaz](../temel/kaz.yaml)
 - **Etimoloji:** Ana Türkçe *kāz-. Bütün kollarda; Sibirya'da kas-, Saha xas-, Azerbaycan ve Özbek kazı-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaz-](../temel/kaz.md) | En çok topluluğun kullandığı | kaz | kaz |
+| [kaz-](../temel/kaz.md) | Ana Türkçe tahmini | kaz | kaz |
+| [kaz-](../temel/kaz.md) | En çok kişinin anladığı | kaz | kaz |
 
 ## Kapsam
 

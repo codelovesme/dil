@@ -1,6 +1,6 @@
 # xañas
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xañas.yaml`](xañas.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xañas.yaml`](xañas.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "sol"
 - **Köken:** türkçe

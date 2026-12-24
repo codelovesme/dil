@@ -1,6 +1,6 @@
 # ek-tăr
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-tăr.yaml`](ek-tăr.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-tăr.yaml`](ek-tăr.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "3. kişi emir eki -tăr"
 - **Köken:** türkçe

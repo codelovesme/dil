@@ -1,6 +1,6 @@
 # pol-köprü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pol-köprü.yaml`](pol-köprü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pol-köprü.yaml`](pol-köprü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** köprü
 - **Köken:** alıntı:fa

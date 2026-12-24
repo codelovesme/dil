@@ -11,8 +11,8 @@
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kabuk** | kabık | [kabuk](../kok/kabuk.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kabuk** | kabık | [kabuk](../kok/kabuk.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kabuk** | kabuk | [kabuk](../kok/kabuk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kabuk** | kabuk | [kabuk](../kok/kabuk.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kabuk** | kabuk | [kabuk](../kok/kabuk.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kabuk](../kok/kabuk.md) (seviye 0), [kakpaş](../kok/kakpaş.md) (seviye 0), [kadız](../kok/kadız.md) (seviye 0), [çobra](../kok/çobra.md) (seviye 0), [xatırık](../kok/xatırık.md) (seviye 0), [kovzak](../kok/kovzak.md) (seviye 0) |
 

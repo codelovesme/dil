@@ -1,6 +1,6 @@
 # barabıay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`barabıay.yaml`](barabıay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`barabıay.yaml`](barabıay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** serçe
 - **Köken:** alıntı:ru

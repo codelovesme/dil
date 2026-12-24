@@ -1,6 +1,6 @@
 # añgur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`añgur.yaml`](añgur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`añgur.yaml`](añgur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** üzüm
 - **Köken:** alıntı:fa

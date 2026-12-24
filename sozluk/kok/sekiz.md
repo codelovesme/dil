@@ -1,6 +1,6 @@
 # sekiz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sekiz.yaml`](sekiz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sekiz.yaml`](sekiz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sekiz (sayı)"
 - **Ana Türkçe:** *säkiŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sekiz](../temel/sekiz.yaml)
 - **Etimoloji:** Ana Türkçe *säkiz. Bütün kollarda (sekiz, segiz, sigez, ses; Saha ağıs); Çuvaşça sakkăr.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sekiz](../temel/sekiz.md) | En çok topluluğun kullandığı | sekiz | sekiz |
+| [sekiz](../temel/sekiz.md) | Ana Türkçe tahmini | sekiz | sekiz |
+| [sekiz](../temel/sekiz.md) | En çok kişinin anladığı | sekiz | sekiz |
 
 ## Kapsam
 

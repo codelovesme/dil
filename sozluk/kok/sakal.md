@@ -1,6 +1,6 @@
 # sakal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sakal.yaml`](sakal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sakal.yaml`](sakal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sakal
 - **Ana Türkçe:** *sakal
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sakal](../temel/sakal.yaml)
 - **Etimoloji:** Ana Türkçe *sakal 'sakal' (Clauson s. 808; Räsänen s. 396; Wiktionary). Çuvaşça suxal aynı köktendir (Fedotov). sakak 'çene altı' ile ilişkili görünür, ama yapı bağı açık değildir (Nişanyan). Moğolca sagal 'sakal' ile ortaktır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sakal](../temel/sakal.md) | En çok topluluğun kullandığı | sakal | sakal |
+| [sakal](../temel/sakal.md) | Ana Türkçe tahmini | sakal | sakal |
+| [sakal](../temel/sakal.md) | En çok kişinin anladığı | sakal | sakal |
 
 ## Kapsam
 

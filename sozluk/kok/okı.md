@@ -1,6 +1,6 @@
 # okı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`okı.yaml`](okı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`okı.yaml`](okı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** okumak
 - **Ana Türkçe:** *okï-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [oku](../temel/oku.yaml), [ogren](../temel/ogren.yaml)
 - **Etimoloji:** Ana Türkçe *okï- 'çağırmak, okumak' (Clauson s. 79; Wilkens okı-; Wiktionary). Kuzey ve Orta Asya dillerinde 'öğrenim görmek' anlamı da vardır. Sahaca aax başka köktendir (say-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [oku-](../temel/oku.md) | En çok topluluğun kullandığı | okı | **oku** |
+| [oku-](../temel/oku.md) | Ana Türkçe tahmini | okı | okı |
+| [oku-](../temel/oku.md) | En çok kişinin anladığı | oku | oku |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # abuçka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`abuçka.yaml`](abuçka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`abuçka.yaml`](abuçka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yaşlı adam; koca
 - **Ana Türkçe:** *abučka
@@ -8,6 +8,12 @@
 - **Kavramlar:** [koca](../temel/koca.yaml)
 - **Etimoloji:** Ana Türkçe *abučka 'koca, yaşlı adam' (Wiktionary, упӑшка ve ашак maddeleri). Tatarintsev (ашак maddesi) Tuvaca aşak ile Kırgızca abışka gibi biçimleri aba sözüne bağlar.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [koca](../temel/koca.md) | Ana Türkçe tahmini | aşşak | aşşak |
 
 ## Kapsam
 

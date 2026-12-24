@@ -1,6 +1,6 @@
 # papi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`papi.yaml`](papi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`papi.yaml`](papi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ördek
 - **Köken:** belirsiz

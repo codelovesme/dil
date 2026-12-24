@@ -1,6 +1,6 @@
 # bili
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bili.yaml`](bili.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bili.yaml`](bili.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "o, bilinen"
 - **Köken:** belirsiz

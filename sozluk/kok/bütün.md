@@ -1,6 +1,6 @@
 # bütün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bütün.yaml`](bütün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bütün.yaml`](bütün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bütün, tam; hep
 - **Ana Türkçe:** *bütün
@@ -8,6 +8,14 @@
 - **Kavramlar:** [butun](../temel/butun.yaml)
 - **Etimoloji:** büt- 'bitmek, tamamlanmak' + -ün (Wiktionary; Nişanyan). Asıl anlam 'tam, eksiksiz'dir (Clauson s. 306); 'hepsi' anlamı sonradan gelişmiştir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bütün, hep](../temel/butun.md) | En çok topluluğun kullandığı | bütün | bütün |
+| [bütün, hep](../temel/butun.md) | Ana Türkçe tahmini | bütün | bütün |
+| [bütün, hep](../temel/butun.md) | En çok kişinin anladığı | bütün | bütün |
 
 ## Kapsam
 

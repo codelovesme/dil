@@ -1,6 +1,6 @@
 # kursak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kursak.yaml`](kursak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kursak.yaml`](kursak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "mide, karın"
 - **Köken:** türkçe

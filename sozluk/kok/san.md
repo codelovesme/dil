@@ -1,12 +1,20 @@
 # san
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`san.yaml`](san.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`san.yaml`](san.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sanmak, tahmin etmek
 - **Köken:** türkçe
 - **Kavramlar:** [tahmin](../temel/tahmin.yaml)
 - **Etimoloji:** sa- 'saymak' fiilinin dönüşlüsü: 'sayılmak' > 'saymak, sanmak' (Clauson). Eski Uygurca ve Karahanlıcada daha 'sayılmak'; 'sanmak' anlamı 13. yüzyıldan sonra.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [san-, tahmin et-](../temel/tahmin.md) | En çok topluluğun kullandığı | san | san |
+| [san-, tahmin et-](../temel/tahmin.md) | Ana Türkçe tahmini | san | san |
+| [san-, tahmin et-](../temel/tahmin.md) | En çok kişinin anladığı | san | san |
 
 ## Kapsam
 

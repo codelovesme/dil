@@ -1,6 +1,6 @@
 # erkeç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`erkeç.yaml`](erkeç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`erkeç.yaml`](erkeç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** erkek keçi; keçi
 - **Köken:** türkçe

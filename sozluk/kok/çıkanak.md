@@ -1,6 +1,6 @@
 # çıkanak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çıkanak.yaml`](çıkanak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çıkanak.yaml`](çıkanak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dirsek
 - **Ana Türkçe:** *čïkanak

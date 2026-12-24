@@ -1,6 +1,6 @@
 # kir-üfle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kir-üfle.yaml`](kir-üfle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kir-üfle.yaml`](kir-üfle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Kuzey Altaycada "üflemek"
 - **Köken:** türkçe

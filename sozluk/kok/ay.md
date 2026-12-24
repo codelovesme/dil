@@ -1,6 +1,6 @@
 # ay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ay.yaml`](ay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ay.yaml`](ay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ay"
 - **Ana Türkçe:** *āy
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ay](../temel/ay.yaml)
 - **Etimoloji:** Ana Türkçe *āy (uzun a: Halaççada h- ön sesi ve uzun ünlü). Sahaca ıy, Çuvaşça uyăx.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ay](../temel/ay.md) | En çok topluluğun kullandığı | ay | ay |
+| [ay](../temel/ay.md) | Ana Türkçe tahmini | ay | ay |
+| [ay](../temel/ay.md) | En çok kişinin anladığı | ay | ay |
 
 ## Kapsam
 

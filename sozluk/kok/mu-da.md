@@ -1,6 +1,6 @@
 # mu-da
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mu-da.yaml`](mu-da.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mu-da.yaml`](mu-da.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** de
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # kap
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kap.yaml`](kap.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kap.yaml`](kap.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kapmak, ısırmak"
 - **Köken:** türkçe

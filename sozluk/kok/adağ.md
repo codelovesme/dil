@@ -1,6 +1,6 @@
 # adağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`adağ.yaml`](adağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`adağ.yaml`](adağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ada
 - **Ana Türkçe:** *ātag
@@ -8,6 +8,12 @@
 - **Kavramlar:** [ada](../temel/ada.yaml)
 - **Etimoloji:** Ana Türkçe *ātag 'ada' (Wiktionary, Türkmence ada, Kazakça атау ve Azerbaycanca ada maddeleri). Räsänen (s. 31) Kumanca atov ile Oğuzca ada'yı birleştirir. Nişanyan ise bunu Eski Türkçe otrug sözünün gelişmesi sayar; ses değişimi gösterilemediği için iki kök ayrı tutuldu.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ada](../temel/ada.md) | En çok kişinin anladığı | ada | ada |
 
 ## Kapsam
 

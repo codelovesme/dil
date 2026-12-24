@@ -1,6 +1,6 @@
 # kötü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kötü.yaml`](kötü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kötü.yaml`](kötü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kötü"
 - **Köken:** türkçe

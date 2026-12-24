@@ -1,6 +1,6 @@
 # kül-ad
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kül-ad.yaml`](kül-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kül-ad.yaml`](kül-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kül"
 - **Ana Türkçe:** *kül
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kul](../temel/kul.yaml)
 - **Etimoloji:** Ana Türkçe *kül. Bütün kollarda; Kıpçak-Bulgar köl, Sayan xül/hül, Çuvaşça kĕl. Kök kimliği gül- fiilinden ayrılsın diye kül-ad.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kül](../temel/kul.md) | En çok topluluğun kullandığı | kül | kül |
+| [kül](../temel/kul.md) | Ana Türkçe tahmini | kül | kül |
+| [kül](../temel/kul.md) | En çok kişinin anladığı | kül | kül |
 
 ## Kapsam
 

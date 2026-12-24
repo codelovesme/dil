@@ -1,6 +1,6 @@
 # oksum
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oksum.yaml`](oksum.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oksum.yaml`](oksum.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** soğan
 - **Köken:** belirsiz

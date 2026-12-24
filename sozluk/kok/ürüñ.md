@@ -1,6 +1,6 @@
 # ürüñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ürüñ.yaml`](ürüñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ürüñ.yaml`](ürüñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "beyaz"
 - **Ana Türkçe:** *ürüŋ

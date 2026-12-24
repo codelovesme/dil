@@ -1,6 +1,6 @@
 # xotuolaa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xotuolaa.yaml`](xotuolaa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xotuolaa.yaml`](xotuolaa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "kusmak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # şīr
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şīr.yaml`](şīr.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şīr.yaml`](şīr.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aslan
 - **Köken:** alıntı:fa

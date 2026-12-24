@@ -1,6 +1,6 @@
 # imiges
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`imiges.yaml`](imiges.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`imiges.yaml`](imiges.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Dolgancada "yumuşak"
 - **Köken:** türkçe

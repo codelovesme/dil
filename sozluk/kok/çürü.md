@@ -1,6 +1,6 @@
 # çürü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çürü.yaml`](çürü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çürü.yaml`](çürü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çürümek"
 - **Ana Türkçe:** *čïrï-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [curu](../temel/curu.yaml)
 - **Etimoloji:** çürü-/çiri- 'çürümek'. Oğuz, Kıpçak, Kırgız, Karluk dillerinde ve Halaççada (çürü-, şiri-, çer-); Çuvaşça şĕr-.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çürü-](../temel/curu.md) | En çok topluluğun kullandığı | çiri | çiri |
+| [çürü-](../temel/curu.md) | Ana Türkçe tahmini | çürü | çürü |
+| [çürü-](../temel/curu.md) | En çok kişinin anladığı | çürü | çürü |
 
 ## Kapsam
 

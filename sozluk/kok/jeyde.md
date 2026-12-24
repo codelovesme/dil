@@ -1,6 +1,6 @@
 # jeyde
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`jeyde.yaml`](jeyde.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`jeyde.yaml`](jeyde.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gömlek
 - **Köken:** alıntı:mn

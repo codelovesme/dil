@@ -1,6 +1,6 @@
 # temey
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`temey.yaml`](temey.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`temey.yaml`](temey.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dalak
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # yasa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yasa.yaml`](yasa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yasa.yaml`](yasa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yapmak, düzenlemek
 - **Ana Türkçe:** *yasa-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [et](../temel/et.yaml), [yap](../temel/yap.yaml)
 - **Etimoloji:** yasa- 'düzenlemek, yapmak'; Kıpçak, Kırgız ve Sayan dillerinde ve Türkmencede asıl 'yapmak' fiili (jasa-, çaasa-).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yap-](../temel/yap.md) | En çok topluluğun kullandığı | yasa | yasa |
 
 ## Kapsam
 

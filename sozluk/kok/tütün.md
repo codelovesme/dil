@@ -1,6 +1,6 @@
 # tütün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tütün.yaml`](tütün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tütün.yaml`](tütün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "duman"
 - **Ana Türkçe:** *tütün
@@ -8,6 +8,14 @@
 - **Kavramlar:** [duman](../temel/duman.yaml)
 - **Etimoloji:** Ana Türkçe *tütün (tüt- 'tütmek' fiilinden). Kıpçak'ta tütin, Kıpçak-Bulgar tötön, Güney Sibirya tüdün; Azerbaycan tüstü ve Türkmence tüsse aynı fiilden; Çuvaşça tĕtĕm. Türkiye Türkçesinde 'tütün' bitki adına kaymış.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [duman](../temel/duman.md) | En çok topluluğun kullandığı | tütün | tütün |
+| [duman](../temel/duman.md) | Ana Türkçe tahmini | tütün | tütün |
+| [duman](../temel/duman.md) | En çok kişinin anladığı | tütün | tütün |
 
 ## Kapsam
 

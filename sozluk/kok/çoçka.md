@@ -1,6 +1,6 @@
 # çoçka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çoçka.yaml`](çoçka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çoçka.yaml`](çoçka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** domuz; domuz yavrusu
 - **Ana Türkçe:** *čōčka

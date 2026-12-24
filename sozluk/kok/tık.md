@@ -1,6 +1,6 @@
 # tık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tık.yaml`](tık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tık.yaml`](tık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sokmak, tıkmak"
 - **Köken:** türkçe

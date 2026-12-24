@@ -1,6 +1,6 @@
 # üküş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üküş.yaml`](üküş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üküş.yaml`](üküş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çok"
 - **Ana Türkçe:** *üküš

@@ -1,6 +1,6 @@
 # öz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öz.yaml`](öz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öz.yaml`](öz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öz, iç; ilik
 - **Ana Türkçe:** *ȫŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kendi](../temel/kendi.yaml), [ilik](../temel/ilik.yaml)
 - **Etimoloji:** Ana Türkçe *ȫŕ 'öz, kendi; iç'. Clauson'a göre asıl anlam insanın elle tutulmayan yanı, 'ruh'tur; buradan 'kendi' gelişmiştir. Oğuz (doğu), Kıpçak ve Karluk dillerinde iyelik ekiyle dönüşlülük zamiridir (özüm, özi). Sahaca ve Dolganca üös, Çuvaşça var 'iç, orta' anlamında kaldığı için bu kavrama yazılmadı. Gagavuzcada 'ilik' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kendi](../temel/kendi.md) | En çok topluluğun kullandığı | öz | öz |
+| [kendi](../temel/kendi.md) | Ana Türkçe tahmini | öz | öz |
+| [kendi](../temel/kendi.md) | En çok kişinin anladığı | öz | öz |
 
 ## Kapsam
 

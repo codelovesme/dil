@@ -1,6 +1,6 @@
 # yotkan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yotkan.yaml`](yotkan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yotkan.yaml`](yotkan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yorgan
 - **Köken:** belirsiz

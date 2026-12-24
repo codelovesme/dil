@@ -1,6 +1,6 @@
 # eder
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eder.yaml`](eder.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eder.yaml`](eder.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** genç
 - **Köken:** belirsiz

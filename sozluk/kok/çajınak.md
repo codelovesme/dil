@@ -1,6 +1,6 @@
 # çajınak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çajınak.yaml`](çajınak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çajınak.yaml`](çajınak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** belirsiz

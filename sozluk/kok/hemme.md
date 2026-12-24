@@ -1,6 +1,6 @@
 # hemme
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`hemme.yaml`](hemme.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`hemme.yaml`](hemme.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** hepsi
 - **Köken:** alıntı:fa

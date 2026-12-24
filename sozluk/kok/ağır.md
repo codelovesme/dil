@@ -1,6 +1,6 @@
 # ağır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ağır.yaml`](ağır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ağır.yaml`](ağır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ağır"
 - **Ana Türkçe:** *agïr
@@ -8,6 +8,14 @@
 - **Kavramlar:** [agir](../temel/agir.yaml)
 - **Etimoloji:** Ana Türkçe *agïr. Bütün kollarda; Kıpçak awır, Sibirya aar, Kırgız oor, Saha ıarahan, Çuvaşça yıvăr. Göktürkçeden beri 'önemli, saygın' mecazı da var.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ağır](../temel/agir.md) | En çok topluluğun kullandığı | ağır | ağır |
+| [ağır](../temel/agir.md) | Ana Türkçe tahmini | ağır | ağır |
+| [ağır](../temel/agir.md) | En çok kişinin anladığı | ağır | ağır |
 
 ## Kapsam
 

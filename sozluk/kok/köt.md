@@ -1,6 +1,6 @@
 # köt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köt.yaml`](köt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köt.yaml`](köt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "uçmak"
 - **Köken:** türkçe

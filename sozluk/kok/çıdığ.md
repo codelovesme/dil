@@ -1,6 +1,6 @@
 # çıdığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çıdığ.yaml`](çıdığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çıdığ.yaml`](çıdığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "köpek"
 - **Köken:** türkçe

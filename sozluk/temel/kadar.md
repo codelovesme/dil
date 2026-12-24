@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **değin** | tegin | [tegi](../kok/tegi.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tegi** | tegi | [tegi](../kok/tegi.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deyim** | teyim | [tegi](../kok/tegi.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deyim** | deyim | [tegi](../kok/tegi.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kadar](../kok/kadar.md) (seviye 0), [tegi](../kok/tegi.md) (seviye 0), [tegrü](../kok/tegrü.md) (seviye 0), [yetire](../kok/yetire.md) (seviye 0), [gaça](../kok/gaça.md) (seviye 0), [çaklı](../kok/çaklı.md) (seviye 0), [çenli](../kok/çenli.md) (seviye 0), [çeyin](../kok/çeyin.md) (seviye 0), [tiklem](../kok/tiklem.md) (seviye 0), [taran](../kok/taran.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.

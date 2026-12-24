@@ -1,6 +1,6 @@
 # konuş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`konuş.yaml`](konuş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`konuş.yaml`](konuş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuşmak
 - **Köken:** türkçe

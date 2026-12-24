@@ -1,6 +1,6 @@
 # bak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bak.yaml`](bak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bak.yaml`](bak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bakmak"
 - **Ana Türkçe:** *bak-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [bak](../temel/bak.yaml)
 - **Etimoloji:** Ana Türkçe *bak-. Oğuz dillerinde ve Kuman'da asıl 'bakmak' fiili; Halaçça vak-, Salarca pax-, Çuvaşça păx-.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bak-](../temel/bak.md) | Ana Türkçe tahmini | bak | bak |
+| [bak-](../temel/bak.md) | En çok kişinin anladığı | bak | bak |
 
 ## Kapsam
 

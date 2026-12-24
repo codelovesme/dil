@@ -1,6 +1,6 @@
 # çamça
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çamça.yaml`](çamça.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çamça.yaml`](çamça.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gömlek
 - **Köken:** belirsiz

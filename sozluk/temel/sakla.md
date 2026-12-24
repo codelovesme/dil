@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşır** | yaşır | [yaşır](../kok/yaşır.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşur** | yaşır | [yaşır](../kok/yaşır.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşur** | yaşur | [yaşır](../kok/yaşır.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaşır** | yaşır | [yaşır](../kok/yaşır.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yaşır](../kok/yaşır.md) (seviye 0), [sakla](../kok/sakla.md) (seviye 0), [gizle](../kok/gizle.md) (seviye 0), [tık](../kok/tık.md) (seviye 0), [sok](../kok/sok.md) (seviye 0), [kistee](../kok/kistee.md) (seviye 0), [küöşü](../kok/küöşü.md) (seviye 0), [pıtar](../kok/pıtar.md) (seviye 0) |
 

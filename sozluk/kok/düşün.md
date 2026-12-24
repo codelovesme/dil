@@ -1,12 +1,18 @@
 # düşün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`düşün.yaml`](düşün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`düşün.yaml`](düşün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "düşünmek"
 - **Köken:** türkçe
 - **Kavramlar:** [dusun](../temel/dusun.yaml), [anla](../temel/anla.yaml)
 - **Etimoloji:** düşün- 'düşünmek' (düş 'rüya' ile ilgili olabilir); Oğuz dillerinde.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düşün-](../temel/dusun.md) | En çok kişinin anladığı | düşün | düşün |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # köp-fiil
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köp-fiil.yaml`](köp-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köp-fiil.yaml`](köp-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kabarmak, şişmek"
 - **Köken:** türkçe

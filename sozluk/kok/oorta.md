@@ -1,6 +1,6 @@
 # oorta
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oorta.yaml`](oorta.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oorta.yaml`](oorta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Şorcada "yutmak"
 - **Köken:** türkçe

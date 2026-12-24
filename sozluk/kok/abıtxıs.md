@@ -1,6 +1,6 @@
 # abıtxıs
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`abıtxıs.yaml`](abıtxıs.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`abıtxıs.yaml`](abıtxıs.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beşik
 - **Köken:** belirsiz

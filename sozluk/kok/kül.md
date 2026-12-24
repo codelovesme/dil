@@ -1,6 +1,6 @@
 # kül
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kül.yaml`](kül.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kül.yaml`](kül.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gülmek"
 - **Ana Türkçe:** *kül-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gul](../temel/gul.yaml)
 - **Etimoloji:** Ana Türkçe *kül-. Oğuz'da gül-, Kıpçak-Bulgar köl-, Çuvaşça kul-.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gül-](../temel/gul.md) | En çok topluluğun kullandığı | kül | kül |
+| [gül-](../temel/gul.md) | Ana Türkçe tahmini | kül | kül |
+| [gül-](../temel/gul.md) | En çok kişinin anladığı | kül | kül |
 
 ## Kapsam
 

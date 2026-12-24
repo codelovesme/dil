@@ -1,6 +1,6 @@
 # yötel
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yötel.yaml`](yötel.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yötel.yaml`](yötel.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "öksürük; öksürmek"
 - **Ana Türkçe:** *yötel
@@ -8,6 +8,12 @@
 - **Kavramlar:** [oksur](../temel/oksur.yaml)
 - **Etimoloji:** yötel 'öksürük' ve yötkür- 'öksürmek'. Kıpçak, Karluk, Kırgız, Sibirya dillerinde ve Sahada (jötel, yötkir-, çödür-, sötölün-).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öksür-](../temel/oksur.md) | En çok topluluğun kullandığı | yötäl | **yötel** |
 
 ## Kapsam
 

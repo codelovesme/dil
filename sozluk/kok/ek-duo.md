@@ -1,6 +1,6 @@
 # ek-duo
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-duo.yaml`](ek-duo.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-duo.yaml`](ek-duo.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "soru eki"
 - **Köken:** türkçe

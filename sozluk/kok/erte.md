@@ -1,6 +1,6 @@
 # erte
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`erte.yaml`](erte.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`erte.yaml`](erte.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** erken, sabah; yarın
 - **Ana Türkçe:** *ẹrte
@@ -8,6 +8,15 @@
 - **Kavramlar:** [yarin](../temel/yarin.yaml), [sabah](../temel/sabah.yaml)
 - **Etimoloji:** ẹrte 'erken, sabah'; Kıpçak ve Karluk dillerinde ve Türkmencede 'yarın' (erteñ, irtägä, ertir, ätä). Wiktionary *ēr 'erken' sözünden türetir. Asıl anlam 'sabahın erken vakti'dir (Clauson s. 202); 'yarın' ve 'eskiden' anlamları sonradan gelişmiştir. Çuvaşça ir 'sabah, erken' türemiş biçimin değil kökün (*ēr) devamı olabilir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sabah](../temel/sabah.md) | En çok topluluğun kullandığı | erten | erten |
+| [yarın](../temel/yarin.md) | En çok topluluğun kullandığı | erten | erten |
+| [sabah](../temel/sabah.md) | Ana Türkçe tahmini | erte | erte |
+| [sabah](../temel/sabah.md) | En çok kişinin anladığı | erten | erten |
 
 ## Kapsam
 

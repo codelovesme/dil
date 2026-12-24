@@ -1,6 +1,6 @@
 # tog
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tog.yaml`](tog.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tog.yaml`](tog.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** doğmak
 - **Ana Türkçe:** *tog-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dog](../temel/dog.yaml)
 - **Etimoloji:** Ana Türkçe *tog- 'yükselmek; (güneş) doğmak; dünyaya gelmek' (Clauson s. 465; Nişanyan; Wiktionary). Bazı dillerde günlük biçim edilgen -ul ekini almıştır (kir tuul-, uzb tuğil-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [doğ-](../temel/dog.md) | En çok topluluğun kullandığı | tug | **tuğ** |
+| [doğ-](../temel/dog.md) | Ana Türkçe tahmini | tug | **tuğ** |
+| [doğ-](../temel/dog.md) | En çok kişinin anladığı | tuğ | tuğ |
 
 ## Kapsam
 

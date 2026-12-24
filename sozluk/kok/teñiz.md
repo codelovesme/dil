@@ -1,6 +1,6 @@
 # teñiz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teñiz.yaml`](teñiz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teñiz.yaml`](teñiz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "deniz"
 - **Ana Türkçe:** *teŋiŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [deniz](../temel/deniz.yaml)
 - **Etimoloji:** Ana Türkçe *teŋiŕ. Oğuz'da deñiz > deniz, Kıpçak'ta teñiz, Kıpçak-Bulgar diñgez.
 - **En eski tanık:** 13. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [deniz](../temel/deniz.md) | En çok topluluğun kullandığı | teñiz | teñiz |
+| [deniz](../temel/deniz.md) | Ana Türkçe tahmini | teñiz | teñiz |
+| [deniz](../temel/deniz.md) | En çok kişinin anladığı | deñiz | deñiz |
 
 ## Kapsam
 

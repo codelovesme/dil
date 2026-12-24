@@ -1,6 +1,6 @@
 # ermez
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ermez.yaml`](ermez.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ermez.yaml`](ermez.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** değil
 - **Ana Türkçe:** *ärmärᶻ
@@ -8,6 +8,13 @@
 - **Kavramlar:** [degil](../temel/degil.yaml)
 - **Etimoloji:** er- 'olmak, imek' fiilinin olumsuz geniş zamanı: er-mez 'olmaz, değil'. Çuvaşça mar aynı biçimin düzenli karşılığıdır (z > r).
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [değil](../temel/degil.md) | En çok topluluğun kullandığı | emes | emes |
+| [değil](../temel/degil.md) | Ana Türkçe tahmini | ermez | ermez |
 
 ## Kapsam
 

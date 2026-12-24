@@ -1,6 +1,6 @@
 # töş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`töş.yaml`](töş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`töş.yaml`](töş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "göğüs, döş"
 - **Ana Türkçe:** *töš

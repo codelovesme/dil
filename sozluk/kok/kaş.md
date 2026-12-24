@@ -1,6 +1,6 @@
 # kaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaş.yaml`](kaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaş.yaml`](kaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaş; kenar
 - **Ana Türkçe:** *kāĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kas](../temel/kas.yaml)
 - **Etimoloji:** Ana Türkçe *kāĺ 'kaş; kenar' (Clauson s. 669; Räsänen s. 240; Wiktionary). Çuvaşçanın bugünkü sözünde bu kök görünmez; Fedotov eski bir *хул 'kaş' biçimini anar. Dağ kenarı, eyer kaşı gibi anlamlar da eskidir.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaş](../temel/kas.md) | En çok topluluğun kullandığı | kaş | kaş |
+| [kaş](../temel/kas.md) | Ana Türkçe tahmini | kaş | kaş |
+| [kaş](../temel/kas.md) | En çok kişinin anladığı | kaş | kaş |
 
 ## Kapsam
 

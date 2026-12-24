@@ -5,8 +5,8 @@ Kullanım:
     python3 araclar/sozluk.py                 # bütün köklerin kapsam özeti
     python3 araclar/sozluk.py ben             # tek kök: kapsam ve eksikler
     python3 araclar/sozluk.py --denetle       # kök dosyaları ile kavram dosyalarını karşılaştır
-    python3 araclar/sozluk.py --yaz           # sozluk/kok/<kök>.md ve sozluk/SOZLUK.md üret
 
+Markdown sayfalarını araclar/yayinla.py üretir.
 Veri: sozluk/kok/<kök>.yaml (sözlük maddesi). Her madde kökün bütün tanıklarını tutar:
 hangi dilde, ağızda ya da boyda; nerede; kaçıncı yüzyılda; hangi biçim ve anlamla;
 hangi metinde; kim kaydetmiş; hangi kaynaktan okunmuş. Kurallar ILKELER.md §14'te.
@@ -328,12 +328,13 @@ def _denetim_hucre(t) -> str:
     return s
 
 
-def madde_md(m: Madde, b: Baglam) -> str:
+def madde_md(m: Madde, b: Baglam, okunuslar: list) -> str:
+    """okunuslar: ses.kok_okunuslari()'nın bu köke ait satırları (kök seçilmediyse boş)."""
     k = Kapsam(m, b)
     v = m.v
     y: list[str] = []
     y.append(f"# {m.kok}\n")
-    y.append(f"> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`{m.yol.name}`]({m.yol.name}) "
+    y.append(f"> Bu sayfa `python3 araclar/yayinla.py` ile [`{m.yol.name}`]({m.yol.name}) "
              "dosyasından üretilir; elle düzenlemeyin.\n")
     y.append(f"- **Anlam:** {v.get('anlam', '')}")
     if v.get("ana_turkce"):
@@ -346,6 +347,15 @@ def madde_md(m: Madde, b: Baglam) -> str:
     if k.ilk is not None:
         y.append(f"- **En eski tanık:** {yuzyil_yaz((k.ilk, k.ilk))}")
     y.append("")
+
+    if okunuslar:
+        y.append("## Üç dilde\n")
+        y.append("| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |")
+        y.append("|---|---|---|---|")
+        for kv, h, bicim, okunus in okunuslar:
+            y.append(f"| [{_hucre(kv.ad)}](../{kv.yol.parent.name}/{kv.yol.stem}.md) | {h.ad} | {bicim} | "
+                     + (okunus if okunus == bicim else f"**{okunus}**") + " |")
+        y.append("")
 
     y.append("## Kapsam\n")
     y.append(f"**{k.ozet()}**\n")
@@ -404,20 +414,26 @@ def madde_md(m: Madde, b: Baglam) -> str:
     return "\n".join(y) + "\n"
 
 
-def dizin_md(maddeler: list[Madde], b: Baglam) -> str:
+def dizin_md(maddeler: list[Madde], b: Baglam, okunuslar: dict[str, list], hedefler) -> str:
+    def hucre(kok: str, h) -> str:
+        l = dict.fromkeys((bicim, o) for _, x, bicim, o in okunuslar.get(kok, []) if x is h)
+        return ", ".join(a if a == o else f"{a} → **{o}**" for a, o in l) or "—"
     y = ["# Tanıklı sözlük (Hedef 4)\n",
-         "> Bu dosya `python3 araclar/sozluk.py --yaz` ile üretilir; elle düzenlemeyin. "
+         "> Bu dosya `python3 araclar/yayinla.py` ile üretilir; elle düzenlemeyin. "
          "Her kök için tanıklar `sozluk/kok/<kök>.yaml` dosyasındadır. Seviyeler ve duraklar "
          "`hedefler.yaml`'da, kurallar ILKELER.md §14'te.\n",
          "Seviye 1: bütün yaşayan diller · Seviye 2: + tarihî duraklar · Seviye 3: + yabancıların kayıtları\n",
          "Denetim: ✓ doğrulandı · ◑ kısmen · ◐ tek kaynak · ✗ çelişki · ⚠ doğrulanmadı (ILKELER §12)\n",
-         "| Kök | Anlam | Seviye | Diller | Ağızlar | Duraklar | Tanık | Kaynaklı | Denetim | Kaynak | En eski | Eksik duraklar |",
-         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+         "Üç dil sütunu, kök o dilde seçildiyse seçilen biçimi gösterir. Okun sağındaki kalın biçim, kelimenin "
+         "o dilin [ses kurallarıyla](../SES.md) okunuşudur; ok yoksa ikisi aynıdır.\n",
+         "| Kök | Anlam | " + " | ".join(h.ad for h in hedefler.values()) + " | Seviye | Diller | Ağızlar | Duraklar | Tanık | Kaynaklı | Denetim | Kaynak | En eski | Eksik duraklar |",
+         "|" + "---|" * (12 + len(hedefler))]
     for m in maddeler:
         k = Kapsam(m, b)
         zorunlu = [x for x in k.duraklar if x[0].get("zorunlu", True)]
         eksik = ", ".join(d["ad"].split(" (")[0] for d in k.eksik_duraklar if d.get("zorunlu", True))
-        y.append(f"| [{m.kok}](kok/{m.yol.stem}.md) | {_hucre(m.v.get('anlam'))} | {k.seviye} | "
+        y.append(f"| [{m.kok}](kok/{m.yol.stem}.md) | {_hucre(m.v.get('anlam'))} | "
+                 + "".join(f"{hucre(m.kok, h)} | " for h in hedefler.values()) + f"{k.seviye} | "
                  f"{len(k.diller) - len(k.eksik_diller)}/{len(k.diller)} | {k.agiz_dolu}/{k.agiz_toplam} | "
                  f"{sum(1 for _, d, _ in zorunlu if d)}/{len(zorunlu)} | {k.tanik} | "
                  f"%{100 * k.kaynakli / max(k.tanik, 1):.0f} | {k.denetim_ozet()} | {len(k.kaynaklar)} | "
@@ -545,7 +561,6 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("kokler", nargs="*", help="kök dosya adları (uzantısız)")
     ap.add_argument("--denetle", action="store_true", help="kavram dosyalarıyla uyumu denetle")
-    ap.add_argument("--yaz", action="store_true", help="Markdown sayfalarını üret")
     ap.add_argument("--denetim-doldur", action="store_true", help="eksik 'denetim' alanlarını kurallarla doldur")
     ap.add_argument("--yeniden", action="store_true", help="--denetim-doldur ile: var olanları da yeniden hesapla")
     ap.add_argument("--etki", metavar="KAYNAK", help="bu kaynak hatalıysa hangi tanıklar etkilenir")
@@ -561,13 +576,6 @@ def main():
     maddeler = maddeleri_yukle(b, args.kokler)
     if args.denetle:
         sys.exit(1 if denetle(maddeler, b) else 0)
-    if args.yaz:
-        for m in maddeler:
-            m.yol.with_suffix(".md").write_text(madde_md(m, b), encoding="utf-8")
-        if not args.kokler:
-            DIZIN_DOSYASI.write_text(dizin_md(maddeleri_yukle(b, []), b), encoding="utf-8")
-        print(f"{len(maddeler)} madde yazıldı.")
-        return
     for m in maddeler:
         k = Kapsam(m, b)
         print(f"{m.kok:<12} {k.ozet()}")

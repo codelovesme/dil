@@ -1,12 +1,20 @@
 # kaybir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaybir.yaml`](kaybir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaybir.yaml`](kaybir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bazı, kimi
 - **Köken:** türkçe
 - **Kavramlar:** [bazi](../temel/bazi.yaml)
 - **Etimoloji:** kay 'hangi' + bir 'bir'. Türkiye Türkçesindeki kimi ile aynı mantıkla kurulmuştur. Çözümleme bizimdir.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bazı](../temel/bazi.md) | En çok topluluğun kullandığı | kaybir | kaybir |
+| [bazı](../temel/bazi.md) | Ana Türkçe tahmini | keybir | keybir |
+| [bazı](../temel/bazi.md) | En çok kişinin anladığı | käbir | **kebir** |
 
 ## Kapsam
 

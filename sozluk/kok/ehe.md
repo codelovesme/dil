@@ -1,6 +1,6 @@
 # ehe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ehe.yaml`](ehe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ehe.yaml`](ehe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ayı; dede
 - **Köken:** türkçe

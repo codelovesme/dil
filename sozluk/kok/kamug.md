@@ -1,6 +1,6 @@
 # kamug
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kamug.yaml`](kamug.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kamug.yaml`](kamug.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** hep, bütün
 - **Ana Türkçe:** *kamug

@@ -1,6 +1,6 @@
 # az
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`az.yaml`](az.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`az.yaml`](az.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** az
 - **Ana Türkçe:** *āŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [az](../temel/az.yaml)
 - **Etimoloji:** Ana Türkçe *āŕ 'az, biraz' (Wiktionary *ārᶻ; Halaçça hâz yüzünden *hārᶻ de önerilir). Türkmencede uzun ünlü korunur (āz), Gagavuzcada aaz. Çuvaşçada devamı yoktur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [az](../temel/az.md) | En çok topluluğun kullandığı | az | az |
+| [az](../temel/az.md) | Ana Türkçe tahmini | az | az |
+| [az](../temel/az.md) | En çok kişinin anladığı | az | az |
 
 ## Kapsam
 

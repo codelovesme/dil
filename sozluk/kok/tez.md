@@ -1,6 +1,6 @@
 # tez
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tez.yaml`](tez.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tez.yaml`](tez.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaçmak
 - **Ana Türkçe:** *täŕ-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kac-fiil](../temel/kac-fiil.yaml)
 - **Etimoloji:** Eski Türkçe täz- 'kaçmak' (Clauson s. 572; Wilkens täz-). Fedotov Çuvaşça tar-'ı Şorca, Sagayca tes- ve Eski Türkçe tez- ile bir sayar; r ~ z denkliği düzenlidir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaç-](../temel/kac-fiil.md) | Ana Türkçe tahmini | täz | täz |
 
 ## Kapsam
 

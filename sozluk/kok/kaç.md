@@ -1,6 +1,6 @@
 # kaç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaç.yaml`](kaç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaç.yaml`](kaç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kaçmak, koşmak"
 - **Ana Türkçe:** *kač-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [kos](../temel/kos.yaml), [kac-fiil](../temel/kac-fiil.yaml)
 - **Etimoloji:** kaç- 'kaçmak'; Azerbaycan Türkçesi ve Gagavuzcada 'koşmak'. Asıl anlamı 'kaçmak'tır (Clauson s. 589; Wilkens kač-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaç-](../temel/kac-fiil.md) | En çok topluluğun kullandığı | kaç | kaç |
+| [kaç-](../temel/kac-fiil.md) | En çok kişinin anladığı | kaç | kaç |
 
 ## Kapsam
 

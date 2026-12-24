@@ -1,6 +1,6 @@
 # başka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`başka.yaml`](başka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`başka.yaml`](başka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "başka"
 - **Ana Türkçe:** *baĺka
@@ -8,6 +8,14 @@
 - **Kavramlar:** [baska](../temel/baska.yaml)
 - **Etimoloji:** baş 'baş' adından başka 'ayrı, başka'; Oğuz, Kıpçak ve Karluk dillerinde asıl kelime.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [başka](../temel/baska.md) | En çok topluluğun kullandığı | başka | başka |
+| [başka](../temel/baska.md) | Ana Türkçe tahmini | başka | başka |
+| [başka](../temel/baska.md) | En çok kişinin anladığı | başka | başka |
 
 ## Kapsam
 

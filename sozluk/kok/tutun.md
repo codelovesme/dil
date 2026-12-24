@@ -1,6 +1,6 @@
 # tutun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tutun.yaml`](tutun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tutun.yaml`](tutun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tutunmak; kullanmak
 - **Köken:** türkçe

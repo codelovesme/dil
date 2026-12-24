@@ -1,6 +1,6 @@
 # kırağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kırağ.yaml`](kırağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kırağ.yaml`](kırağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kenar"
 - **Köken:** türkçe

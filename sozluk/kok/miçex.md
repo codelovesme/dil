@@ -1,6 +1,6 @@
 # miçex
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`miçex.yaml`](miçex.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`miçex.yaml`](miçex.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Salarcada "yumuşak"
 - **Köken:** türkçe

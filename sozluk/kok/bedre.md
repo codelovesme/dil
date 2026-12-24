@@ -1,6 +1,6 @@
 # bedre
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bedre.yaml`](bedre.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bedre.yaml`](bedre.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aramak
 - **Köken:** belirsiz

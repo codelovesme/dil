@@ -1,6 +1,6 @@
 # asal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`asal.yaml`](asal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`asal.yaml`](asal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bal
 - **Köken:** alıntı:ar

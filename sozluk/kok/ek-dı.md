@@ -1,6 +1,6 @@
 # ek-dı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-dı.yaml`](ek-dı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-dı.yaml`](ek-dı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "görülen geçmiş zaman eki -DI"
 - **Ana Türkçe:** *-DI
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gecmis](../temel/gecmis.yaml)
 - **Etimoloji:** Ana Türkçe *-DI. Bütün Ortak Türkçe dillerinde; Başkurtça ünlüden sonra nı; Uygur ve Özbek di; Çuvaşça -r-/-t-.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [görülen geçmiş zaman eki](../ek/gecmis.md) | En çok topluluğun kullandığı | dı | **dı / di / du / dü / tı / ti / tu / tü** |
+| [görülen geçmiş zaman eki](../ek/gecmis.md) | Ana Türkçe tahmini | dı | **dı / di / du / dü / tı / ti / tu / tü** |
+| [görülen geçmiş zaman eki](../ek/gecmis.md) | En çok kişinin anladığı | dı | **dı / di / du / dü / tı / ti / tu / tü** |
 
 ## Kapsam
 

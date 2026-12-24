@@ -1,6 +1,6 @@
 # yarat-sev
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yarat-sev.yaml`](yarat-sev.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yarat-sev.yaml`](yarat-sev.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Başkurt, Tatar ve Çuvaşçada "sevmek"
 - **Köken:** türkçe

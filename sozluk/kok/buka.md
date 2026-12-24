@@ -1,6 +1,6 @@
 # buka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`buka.yaml`](buka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`buka.yaml`](buka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boğa; öküz
 - **Ana Türkçe:** *buka

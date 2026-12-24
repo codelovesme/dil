@@ -1,12 +1,18 @@
 # kuşgaç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuşgaç.yaml`](kuşgaç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuşgaç.yaml`](kuşgaç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** serçe; küçük kuş
 - **Köken:** türkçe
 - **Kavramlar:** [serce](../temel/serce.yaml)
 - **Etimoloji:** kuş sözünün küçültmesi: Eski Türkçe kuşgaç 'serçe' (Clauson s. 672; Dankoff ve Kelly, madde 229). Altay ve Sayan dillerinde boro/bora 'boz' ile birlikte kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [serçe](../temel/serce.md) | Ana Türkçe tahmini | kuşgaç | **kuşğaç** |
 
 ## Kapsam
 

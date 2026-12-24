@@ -1,6 +1,6 @@
 # kem
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kem.yaml`](kem.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kem.yaml`](kem.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ırmak" (Sayan)
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # may
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`may.yaml`](may.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`may.yaml`](may.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yağ, tereyağı"
 - **Ana Türkçe:** *may

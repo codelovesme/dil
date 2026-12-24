@@ -1,6 +1,6 @@
 # tuoh
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuoh.yaml`](tuoh.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tuoh.yaml`](tuoh.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "ne"
 - **Köken:** türkçe

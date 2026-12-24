@@ -1,6 +1,6 @@
 # tuğın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuğın.yaml`](tuğın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tuğın.yaml`](tuğın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sarı Uygurcada "dün"
 - **Köken:** türkçe

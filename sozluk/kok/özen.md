@@ -1,6 +1,6 @@
 # özen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`özen.yaml`](özen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`özen.yaml`](özen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ırmak, dere"
 - **Köken:** türkçe

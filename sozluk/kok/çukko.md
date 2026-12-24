@@ -1,6 +1,6 @@
 # çukko
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çukko.yaml`](çukko.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çukko.yaml`](çukko.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sarı Uygurcada "dal"
 - **Köken:** türkçe

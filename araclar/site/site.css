@@ -71,7 +71,8 @@ code { background: var(--yuzey-2); padding: 1px 5px; border-radius: 5px; font-si
 pre { background: var(--yuzey-2); padding: 12px 14px; border-radius: 10px; overflow-x: auto; }
 pre code { background: none; padding: 0; }
 ul, ol { padding-left: 1.3em; }
-p, li, td { overflow-wrap: anywhere; }
+p, li { overflow-wrap: anywhere; }
+td { overflow-wrap: break-word; }
 
 .tablo { overflow-x: auto; margin: 1em 0 1.4em; border: 1px solid var(--cizgi); border-radius: 12px; background: var(--yuzey); }
 table { border-collapse: collapse; width: 100%; font-size: .92rem; }
@@ -79,6 +80,9 @@ th, td { padding: 7px 10px; text-align: left; vertical-align: top; border-bottom
 th { background: var(--yuzey-2); font-weight: 600; white-space: nowrap; position: sticky; top: 0; }
 tr:last-child td { border-bottom: 0; }
 td strong { color: var(--vurgu); }
+/* sözlük dizini (15 sütun): uzun metinli sütunlar daralıp satırı uzatmasın */
+td:nth-child(2):nth-last-child(14) { min-width: 12em; }
+td:nth-child(15) { min-width: 32em; }
 
 /* ana sayfa */
 .giris { padding: 24px 0 8px; }

@@ -1,6 +1,6 @@
 # tiril
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tiril.yaml`](tiril.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tiril.yaml`](tiril.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dirilmek, yaşamak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # takıgu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`takıgu.yaml`](takıgu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`takıgu.yaml`](takıgu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tavuk; kümes kuşu
 - **Ana Türkçe:** *takïgu
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tavuk](../temel/tavuk.yaml)
 - **Etimoloji:** Ana Türkçe *takïgu 'tavuk' (Clauson s. 468; Wiktionary); İdil Bulgarcası ve Çuvaşça biçimleri de vardır. Moğolca takiya Türkçeden alıntı sayılır (Nişanyan). Tatarintsev Tuvaca dagaa biçiminin Moğolcadan geri alındığını düşünür; Altayca takaa için de aynı olasılık vardır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tavuk](../temel/tavuk.md) | En çok topluluğun kullandığı | tavık | tavık |
+| [tavuk](../temel/tavuk.md) | Ana Türkçe tahmini | takıgu | **takığu** |
+| [tavuk](../temel/tavuk.md) | En çok kişinin anladığı | tavuk | tavuk |
 
 ## Kapsam
 

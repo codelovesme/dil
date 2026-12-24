@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaysı** | kaysı | [kayu](../kok/kayu.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kayım** | kayım | [kayu](../kok/kayu.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **hangi** | kanğı | [kañı](../kok/kañı.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **hangi** | hangi | [kañı](../kok/kañı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kayu](../kok/kayu.md) (seviye 0), [kañı](../kok/kañı.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.

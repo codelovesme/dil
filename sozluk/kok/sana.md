@@ -1,6 +1,6 @@
 # sana
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sana.yaml`](sana.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sana.yaml`](sana.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "saymak"
 - **Ana Türkçe:** *sana-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [say](../temel/say.yaml), [dusun](../temel/dusun.yaml), [oku](../temel/oku.yaml)
 - **Etimoloji:** sana- 'saymak' (*sā- 'saymak' tabanından). Kıpçak, Karluk, Kırgız, Sibirya dillerinde; Eski Türkçe sana-; Başkurtça hana-. Orta Çulımca ve Tofacada 'okumak' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [say-](../temel/say.md) | En çok topluluğun kullandığı | sana | sana |
+| [say-](../temel/say.md) | Ana Türkçe tahmini | sana | sana |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # bür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bür.yaml`](bür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bür.yaml`](bür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tomurcuk; yaprak"
 - **Ana Türkçe:** *bür

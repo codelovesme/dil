@@ -1,6 +1,6 @@
 # kaşı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaşı.yaml`](kaşı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaşı.yaml`](kaşı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kaşımak"
 - **Ana Türkçe:** *kašï-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kasi](../temel/kasi.yaml)
 - **Etimoloji:** Ana Türkçe *kašï- 'kaşımak'. Oğuz, Kıpçak, Karluk ve Kırgız dillerinde (kaşı-, kası-, xaşı-, gaşa-).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaşı-](../temel/kasi.md) | En çok topluluğun kullandığı | kaşı | kaşı |
+| [kaşı-](../temel/kasi.md) | Ana Türkçe tahmini | kaşı | kaşı |
+| [kaşı-](../temel/kasi.md) | En çok kişinin anladığı | kaşı | kaşı |
 
 ## Kapsam
 

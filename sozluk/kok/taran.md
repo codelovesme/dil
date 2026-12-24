@@ -1,6 +1,6 @@
 # taran
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`taran.yaml`](taran.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`taran.yaml`](taran.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kadar
 - **Köken:** belirsiz

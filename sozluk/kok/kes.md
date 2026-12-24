@@ -1,6 +1,6 @@
 # kes
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kes.yaml`](kes.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kes.yaml`](kes.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kesmek"
 - **Ana Türkçe:** *kẹs-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kes](../temel/kes.yaml)
 - **Etimoloji:** Ana Türkçe *kẹs-. Bütün kollarda; Kıpçak-Bulgar kis-, Çuvaşça kas-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kes-](../temel/kes.md) | En çok topluluğun kullandığı | kes | kes |
+| [kes-](../temel/kes.md) | Ana Türkçe tahmini | kes | kes |
+| [kes-](../temel/kes.md) | En çok kişinin anladığı | kes | kes |
 
 ## Kapsam
 

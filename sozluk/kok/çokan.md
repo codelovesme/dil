@@ -1,6 +1,6 @@
 # çokan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çokan.yaml`](çokan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çokan.yaml`](çokan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çekiç
 - **Köken:** belirsiz

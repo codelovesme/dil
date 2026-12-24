@@ -1,6 +1,6 @@
 # katığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`katığ.yaml`](katığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`katığ.yaml`](katığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "katı, sert"
 - **Ana Türkçe:** *katïg
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kati](../temel/kati.yaml)
 - **Etimoloji:** Ana Türkçe *katïg (kat- 'katılaşmak'). Bütün kollarda (katı, kattı, katuu, kadığ, xıtă); Sahaca kıtaanax.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [katı](../temel/kati.md) | En çok topluluğun kullandığı | katığ | katığ |
+| [katı](../temel/kati.md) | Ana Türkçe tahmini | katığ | katığ |
+| [katı](../temel/kati.md) | En çok kişinin anladığı | katı | katı |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # mendär
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mendär.yaml`](mendär.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mendär.yaml`](mendär.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yastık, minder
 - **Köken:** belirsiz

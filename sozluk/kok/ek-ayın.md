@@ -1,6 +1,6 @@
 # ek-ayın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ayın.yaml`](ek-ayın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ayın.yaml`](ek-ayın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "1. tekil istek eki -AyIn"
 - **Ana Türkçe:** *-AyIn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [istek-1t](../temel/istek-1t.yaml)
 - **Etimoloji:** Kıpçak -ayın, -ayım; Türkiye ve Gagauz -ayım; Özbek ve Uygur -ay.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [istek eki (1. tekil)](../ek/istek-1t.md) | En çok topluluğun kullandığı | ayım | **ayım / eyim** |
+| [istek eki (1. tekil)](../ek/istek-1t.md) | Ana Türkçe tahmini | ayım | **ayım / eyim** |
+| [istek eki (1. tekil)](../ek/istek-1t.md) | En çok kişinin anladığı | ayım | **ayım / eyim** |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # adın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`adın.yaml`](adın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`adın.yaml`](adın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "başka"
 - **Ana Türkçe:** *adïn

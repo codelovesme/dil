@@ -1,6 +1,6 @@
 # sıcak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sıcak.yaml`](sıcak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sıcak.yaml`](sıcak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sıcak"
 - **Köken:** türkçe

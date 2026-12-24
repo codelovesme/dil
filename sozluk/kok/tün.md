@@ -1,6 +1,6 @@
 # tün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tün.yaml`](tün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tün.yaml`](tün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gece"
 - **Ana Türkçe:** *tün
@@ -8,6 +8,12 @@
 - **Kavramlar:** [gece](../temel/gece.yaml)
 - **Etimoloji:** Ana Türkçe *tün 'gece'. Kıpçak ve Sibirya dillerinin asıl 'gece' kelimesi; Oğuz'da 'dün' kelimesine (tün + kün) kaynaklık etmiş.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gece](../temel/gece.md) | En çok topluluğun kullandığı | tün | tün |
 
 ## Kapsam
 

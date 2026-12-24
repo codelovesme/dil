@@ -1,6 +1,6 @@
 # tişi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tişi.yaml`](tişi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tişi.yaml`](tişi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dişi, kadın"
 - **Ana Türkçe:** *tiĺi
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kadin](../temel/kadin.yaml)
 - **Etimoloji:** Ana Türkçe *tiĺi 'dişi'. Eski Türkçede 'kadın'; bugün Karaçay-Malkarca tişiriw ve Şorca tiji kiji 'kadın', Türkiye Türkçesinde dişi.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kadın](../temel/kadin.md) | En çok topluluğun kullandığı | tişiriw | tişiriw |
+| [kadın](../temel/kadin.md) | Ana Türkçe tahmini | tişi | tişi |
+| [kadın](../temel/kadin.md) | En çok kişinin anladığı | tişiriw | **tişiriv** |
 
 ## Kapsam
 

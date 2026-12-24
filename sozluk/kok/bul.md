@@ -1,6 +1,6 @@
 # bul
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bul.yaml`](bul.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bul.yaml`](bul.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bulmak"
 - **Ana Türkçe:** *bul-

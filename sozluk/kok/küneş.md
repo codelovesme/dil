@@ -1,6 +1,6 @@
 # küneş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`küneş.yaml`](küneş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`küneş.yaml`](küneş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "güneş"
 - **Köken:** türkçe

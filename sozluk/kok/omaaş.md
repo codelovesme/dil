@@ -1,6 +1,6 @@
 # omaaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`omaaş.yaml`](omaaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`omaaş.yaml`](omaaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tahta kaşık
 - **Ana Türkçe:** *omač

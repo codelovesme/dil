@@ -1,6 +1,6 @@
 # kalaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kalaş.yaml`](kalaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kalaş.yaml`](kalaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ekmek
 - **Köken:** alıntı:ru

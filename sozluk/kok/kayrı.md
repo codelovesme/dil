@@ -1,6 +1,6 @@
 # kayrı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kayrı.yaml`](kayrı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kayrı.yaml`](kayrı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaş
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # et-ad
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`et-ad.yaml`](et-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`et-ad.yaml`](et-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "et"
 - **Ana Türkçe:** *ẹt
@@ -8,6 +8,14 @@
 - **Kavramlar:** [et-ad](../temel/et-ad.yaml)
 - **Etimoloji:** Ana Türkçe *ẹt 'et'. Bütün kollarda; Kıpçak-Bulgar ve Hakasçada it. Kök kimliği 'et-' fiiliyle karışmasın diye et-ad.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [et](../temel/et-ad.md) | En çok topluluğun kullandığı | et | et |
+| [et](../temel/et-ad.md) | Ana Türkçe tahmini | et | et |
+| [et](../temel/et-ad.md) | En çok kişinin anladığı | et | et |
 
 ## Kapsam
 

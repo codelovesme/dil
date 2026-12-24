@@ -1,6 +1,6 @@
 # aağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aağ.yaml`](aağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aağ.yaml`](aağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "saymak, okumak"
 - **Köken:** türkçe

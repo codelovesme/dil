@@ -1,6 +1,6 @@
 # aga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aga.yaml`](aga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aga.yaml`](aga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ağabey; baba"
 - **Ana Türkçe:** *aka

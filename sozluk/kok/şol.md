@@ -1,6 +1,6 @@
 # şol
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şol.yaml`](şol.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şol.yaml`](şol.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şu, o
 - **Ana Türkçe:** *oš ol

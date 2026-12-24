@@ -1,6 +1,6 @@
 # emegen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`emegen.yaml`](emegen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`emegen.yaml`](emegen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
 - **Köken:** belirsiz

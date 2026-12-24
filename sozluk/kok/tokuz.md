@@ -1,6 +1,6 @@
 # tokuz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tokuz.yaml`](tokuz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tokuz.yaml`](tokuz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dokuz (sayı)"
 - **Ana Türkçe:** *tokuŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dokuz](../temel/dokuz.yaml)
 - **Etimoloji:** Ana Türkçe *tokuz. Bütün kollarda (dokuz, toğız, tuğız, tos; Saha toğus); Çuvaşça tăxxăr.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dokuz](../temel/dokuz.md) | En çok topluluğun kullandığı | toğuz | toğuz |
+| [dokuz](../temel/dokuz.md) | Ana Türkçe tahmini | tokuz | tokuz |
+| [dokuz](../temel/dokuz.md) | En çok kişinin anladığı | dokuz | dokuz |
 
 ## Kapsam
 

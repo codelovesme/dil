@@ -1,6 +1,6 @@
 # svinya
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`svinya.yaml`](svinya.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`svinya.yaml`](svinya.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** domuz
 - **Köken:** alıntı:ru

@@ -1,6 +1,6 @@
 # öd
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öd.yaml`](öd.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öd.yaml`](öd.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öd, safra
 - **Ana Türkçe:** *ȫt
@@ -8,6 +8,14 @@
 - **Kavramlar:** [od](../temel/od.yaml)
 - **Etimoloji:** Ana Türkçe *ȫt 'öd, safra' (Clauson s. 35; Räsänen s. 376; Wiktionary). Çuvaşça vat aynı köktendir (Fedotov, ВАТ maddesi). Tatarintsev (өт maddesi) türetme önerilerini kanıtlanmış bulmaz.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öd](../temel/od.md) | En çok topluluğun kullandığı | öt | öt |
+| [öd](../temel/od.md) | Ana Türkçe tahmini | öt | öt |
+| [öd](../temel/od.md) | En çok kişinin anladığı | öt | öt |
 
 ## Kapsam
 

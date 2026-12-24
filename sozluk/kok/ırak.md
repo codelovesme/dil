@@ -1,6 +1,6 @@
 # ırak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ırak.yaml`](ırak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ırak.yaml`](ırak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "uzak"
 - **Ana Türkçe:** *ïrak
@@ -8,6 +8,13 @@
 - **Kavramlar:** [uzak](../temel/uzak.yaml)
 - **Etimoloji:** Ana Türkçe *ïrak 'uzak'. Göktürkçeden beri; Kıpçak-Bulgar, Kırgız, Sibirya dillerinde ve Sahada (ırak, ıraak, ıraax); Türkiye Türkçesinde eskicil ırak.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [uzak](../temel/uzak.md) | En çok topluluğun kullandığı | ırak | ırak |
+| [uzak](../temel/uzak.md) | Ana Türkçe tahmini | ırak | ırak |
 
 ## Kapsam
 

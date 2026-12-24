@@ -1,6 +1,6 @@
 # şıra
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şıra.yaml`](şıra.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şıra.yaml`](şıra.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aramak
 - **Köken:** belirsiz

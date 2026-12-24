@@ -1,6 +1,6 @@
 # ek-sınız
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-sınız.yaml`](ek-sınız.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-sınız.yaml`](ek-sınız.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "2. çoğul kişi eki -sInIz, -sIz"
 - **Ana Türkçe:** *-sIz
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kisi-2c](../temel/kisi-2c.yaml)
 - **Etimoloji:** Siz zamirinden. Türkiye, Azerbaycan, Gagauz sınız; Kıpçak sız; Başkurt hığız; Saha ğıt.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kişi eki (2. çoğul)](../ek/kisi-2c.md) | En çok topluluğun kullandığı | sız | **sız / siz / suz / süz** |
+| [kişi eki (2. çoğul)](../ek/kisi-2c.md) | Ana Türkçe tahmini | sız | **sız / siz / suz / süz** |
+| [kişi eki (2. çoğul)](../ek/kisi-2c.md) | En çok kişinin anladığı | sınız | **sınız / siniz / sunuz / sünüz** |
 
 ## Kapsam
 

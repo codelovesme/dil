@@ -1,6 +1,6 @@
 # ye
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ye.yaml`](ye.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ye.yaml`](ye.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yemek"
 - **Ana Türkçe:** *yē-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ye](../temel/ye.yaml)
 - **Etimoloji:** Ana Türkçe *yē- (uzun ē: Halaççada iz). Baştaki y- dillere göre j-, c-, ç-, t- ve Çuvaşçada ş- olur (je-, çi-, ti-, şi-).
 - **En eski tanık:** 16. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ye-](../temel/ye.md) | En çok topluluğun kullandığı | ye | ye |
+| [ye-](../temel/ye.md) | Ana Türkçe tahmini | ye | ye |
+| [ye-](../temel/ye.md) | En çok kişinin anladığı | ye | ye |
 
 ## Kapsam
 

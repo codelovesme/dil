@@ -1,6 +1,6 @@
 # el
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`el.yaml`](el.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`el.yaml`](el.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ülke; halk, topluluk
 - **Ana Türkçe:** *ẹ̄l
@@ -8,6 +8,14 @@
 - **Kavramlar:** [halk](../temel/halk.yaml)
 - **Etimoloji:** Eski Türkçede 'bağımsız bir hükümdarın yönettiği ülke'; Karahanlıcadan sonra 'ülkenin halkı, topluluk' (Clauson). Çuvaşça yal 'köy' mirastır; kök Ana Türkçeye gider.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [halk, topluluk](../temel/halk.md) | En çok topluluğun kullandığı | el | el |
+| [halk, topluluk](../temel/halk.md) | Ana Türkçe tahmini | el | el |
+| [halk, topluluk](../temel/halk.md) | En çok kişinin anladığı | el | el |
 
 ## Kapsam
 

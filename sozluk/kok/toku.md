@@ -1,6 +1,6 @@
 # toku
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`toku.yaml`](toku.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`toku.yaml`](toku.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dokumak"
 - **Ana Türkçe:** *tokï-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [doku](../temel/doku.yaml)
 - **Etimoloji:** tok- 'vurmak' + -ı-; 'dokumak' (tezgâhta atkıyı vurarak). Eski Uygurca tokı-; Oğuz, Karluk ve Kazak-Karakalpak dillerinde (toku-, toxu-, doku-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [doku-](../temel/doku.md) | En çok topluluğun kullandığı | tokı | **toku** |
+| [doku-](../temel/doku.md) | Ana Türkçe tahmini | tokı | tokı |
+| [doku-](../temel/doku.md) | En çok kişinin anladığı | toku | toku |
 
 ## Kapsam
 

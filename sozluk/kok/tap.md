@@ -1,6 +1,6 @@
 # tap
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tap.yaml`](tap.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tap.yaml`](tap.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bulmak"
 - **Ana Türkçe:** *tap-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bul](../temel/bul.yaml)
 - **Etimoloji:** Ana Türkçe *tap- 'bulmak'. Kıpçak, Karluk, Kırgız, Sibirya dillerinde, Türkmen ve Azerbaycan Türkçesinde; Çuvaşça tup-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bul-](../temel/bul.md) | En çok topluluğun kullandığı | tap | tap |
+| [bul-](../temel/bul.md) | Ana Türkçe tahmini | tap | tap |
+| [bul-](../temel/bul.md) | En çok kişinin anladığı | tap | tap |
 
 ## Kapsam
 

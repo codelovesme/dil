@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yağmır** | yağmır | [yağmur](../kok/yağmur.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yağmur** | yağmır | [yağmur](../kok/yağmur.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yağmur** | yağmur | [yağmur](../kok/yağmur.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yağmur** | yağmur | [yağmur](../kok/yağmur.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yağmur](../kok/yağmur.md) (seviye 0), [yağış](../kok/yağış.md) (seviye 0), [öskin](../kok/öskin.md) (seviye 0) |
 

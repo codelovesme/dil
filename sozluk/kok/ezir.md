@@ -1,6 +1,6 @@
 # ezir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ezir.yaml`](ezir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ezir.yaml`](ezir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kartal
 - **Köken:** belirsiz

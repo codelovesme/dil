@@ -1,12 +1,20 @@
 # tişle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tişle.yaml`](tişle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tişle.yaml`](tişle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dişlemek"
 - **Köken:** türkçe
 - **Kavramlar:** [isir](../temel/isir.yaml)
 - **Etimoloji:** tiş 'diş' + -le-. Kıpçak, Karluk, Kırgız, Altay ve Türkmen-Azerbaycan dillerinde asıl 'ısırmak' fiili.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ısır-](../temel/isir.md) | En çok topluluğun kullandığı | tişle | tişle |
+| [ısır-](../temel/isir.md) | Ana Türkçe tahmini | tişle | tişle |
+| [ısır-](../temel/isir.md) | En çok kişinin anladığı | tişle | tişle |
 
 ## Kapsam
 

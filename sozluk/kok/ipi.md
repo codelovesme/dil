@@ -1,6 +1,6 @@
 # ipi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ipi.yaml`](ipi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ipi.yaml`](ipi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ekmek
 - **Köken:** belirsiz

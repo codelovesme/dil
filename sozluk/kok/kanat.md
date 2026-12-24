@@ -1,6 +1,6 @@
 # kanat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kanat.yaml`](kanat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kanat.yaml`](kanat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kanat; kanatlı"
 - **Ana Türkçe:** *kanat
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kus](../temel/kus.yaml), [tuy](../temel/tuy.yaml), [kanat](../temel/kanat.yaml)
 - **Etimoloji:** kanat 'kanat'tan kanatlı 'kuş'; Karaçay-Malkarca ve Kırgızcada 'kuş'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kanat](../temel/kanat.md) | En çok topluluğun kullandığı | kanat | kanat |
+| [kanat](../temel/kanat.md) | Ana Türkçe tahmini | kanat | kanat |
+| [kanat](../temel/kanat.md) | En çok kişinin anladığı | kanat | kanat |
 
 ## Kapsam
 

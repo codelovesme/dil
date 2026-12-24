@@ -1,6 +1,6 @@
 # nakıs
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nakıs.yaml`](nakıs.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nakıs.yaml`](nakıs.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kör
 - **Köken:** alıntı:ar

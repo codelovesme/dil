@@ -1,6 +1,6 @@
 # takı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`takı.yaml`](takı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`takı.yaml`](takı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** da, dahi, ve
 - **Ana Türkçe:** *takï
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dahi](../temel/dahi.yaml)
 - **Etimoloji:** Clauson: biçimce tak- 'takmak' fiilinin zarf-fiili görünür, ama baştaki d- ile uyuşmaz (s. 466); kısalmış biçimi ta/te/da/de eki gibi kullanılır. Nişanyan da da'yı dahi'nin kısalması sayar (17. yüzyıl).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [da / de (dahi)](../temel/dahi.md) | En çok topluluğun kullandığı | da | da |
+| [da / de (dahi)](../temel/dahi.md) | Ana Türkçe tahmini | takı | takı |
+| [da / de (dahi)](../temel/dahi.md) | En çok kişinin anladığı | da | da |
 
 ## Kapsam
 

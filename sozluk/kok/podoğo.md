@@ -1,6 +1,6 @@
 # podoğo
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`podoğo.yaml`](podoğo.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`podoğo.yaml`](podoğo.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** deve
 - **Köken:** belirsiz

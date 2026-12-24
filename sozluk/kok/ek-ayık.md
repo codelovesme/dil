@@ -1,12 +1,18 @@
 # ek-ayık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ayık.yaml`](ek-ayık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ayık.yaml`](ek-ayık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "1. çoğul istek eki -AyIk"
 - **Köken:** türkçe
 - **Kavramlar:** [istek-1c](../temel/istek-1c.yaml)
 - **Etimoloji:** Kıpçak -ayık (Kazak, Karakalpak, Tatar, Başkurt, Kırım Tatar, Kumuk, Karaçay-Malkar).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [istek eki (1. çoğul)](../ek/istek-1c.md) | En çok topluluğun kullandığı | ayık | **ayık / eyik** |
 
 ## Kapsam
 

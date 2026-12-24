@@ -1,6 +1,6 @@
 # kaltak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaltak.yaml`](kaltak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaltak.yaml`](kaltak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eyer ağacı; eyer
 - **Köken:** türkçe

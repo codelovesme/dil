@@ -1,6 +1,6 @@
 # sorox
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sorox.yaml`](sorox.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sorox.yaml`](sorox.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bazı
 - **Köken:** belirsiz

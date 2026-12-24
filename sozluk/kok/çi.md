@@ -1,6 +1,6 @@
 # çi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çi.yaml`](çi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çi.yaml`](çi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** üstünlük bildiren söz
 - **Köken:** belirsiz

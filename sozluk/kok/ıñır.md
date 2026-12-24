@@ -1,6 +1,6 @@
 # ıñır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıñır.yaml`](ıñır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıñır.yaml`](ıñır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eyer; yük eyeri
 - **Ana Türkçe:** *ïŋïr
@@ -8,6 +8,12 @@
 - **Kavramlar:** [eyer](../temel/eyer.yaml)
 - **Etimoloji:** Ana Türkçe *ïŋïr 'eyer, yük eyeri' (Wiktionary; Räsänen s. 166 bunu eyer sözünden ayırır). Sahaca ıñıır ile Çuvaşça yĕner'de asıl 'eyer' sözüdür; başka dillerde yalnız türevi ıñırçak 'yük eyeri' kalmıştır. Fedotov Çuvaşça biçimi eyer sözüyle birlikte de anar.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [eyer](../temel/eyer.md) | Ana Türkçe tahmini | yĕner | **yener** |
 
 ## Kapsam
 

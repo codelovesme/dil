@@ -1,6 +1,6 @@
 # kartal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kartal.yaml`](kartal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kartal.yaml`](kartal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kartal
 - **Ana Türkçe:** *kartal
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kartal](../temel/kartal.yaml)
 - **Etimoloji:** Eski Türkçe kartal 'aklı karalı, alaca' (Clauson s. 648); Nişanyan kara sözüyle kurulmuş bir birleşikten getirir. Kuş adı olarak Oğuz dillerinde ve Kırım Tatarcasında yaşar.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kartal](../temel/kartal.md) | En çok kişinin anladığı | kartal | kartal |
 
 ## Kapsam
 

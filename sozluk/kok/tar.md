@@ -1,6 +1,6 @@
 # tar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tar.yaml`](tar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tar.yaml`](tar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dar"
 - **Ana Türkçe:** *tar
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dar](../temel/dar.yaml)
 - **Etimoloji:** Ana Türkçe *tar 'dar'. Bütün kollarda; Oğuz'da dar, Özbekçe tor.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dar](../temel/dar.md) | En çok topluluğun kullandığı | tar | tar |
+| [dar](../temel/dar.md) | Ana Türkçe tahmini | tar | tar |
+| [dar](../temel/dar.md) | En çok kişinin anladığı | tar | tar |
 
 ## Kapsam
 

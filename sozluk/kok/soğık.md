@@ -1,6 +1,6 @@
 # soğık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`soğık.yaml`](soğık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`soğık.yaml`](soğık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "soğuk"
 - **Ana Türkçe:** *sōgïk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [soguk](../temel/soguk.yaml)
 - **Etimoloji:** Ana Türkçe *sōgïk; Eski Türkçe soğık. Oğuz'da soğuk, soyuk; Kıpçak'ta suwık, suık; Kırgız suuk; Sibirya sook; Başkurtça hıwık.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [soğuk](../temel/soguk.md) | En çok topluluğun kullandığı | soğuk | soğuk |
+| [soğuk](../temel/soguk.md) | Ana Türkçe tahmini | soğık | soğık |
+| [soğuk](../temel/soguk.md) | En çok kişinin anladığı | soğuk | soğuk |
 
 ## Kapsam
 

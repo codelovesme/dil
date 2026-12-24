@@ -1,6 +1,6 @@
 # elcigen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`elcigen.yaml`](elcigen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`elcigen.yaml`](elcigen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eşek
 - **Köken:** alıntı:mn

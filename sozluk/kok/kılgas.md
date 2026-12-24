@@ -1,6 +1,6 @@
 # kılgas
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kılgas.yaml`](kılgas.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kılgas.yaml`](kılgas.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "kısa"
 - **Köken:** türkçe

@@ -42,7 +42,7 @@ ag.yaml             örgü: anlaşılırlık, ikinci dil ve temas bağları (tah
 tarihi.yaml         tarihî tanıklar (Eski Türkçe, Karahanlıca, Kuman-Kıpçakça…)
 AGIRLIKLAR.md       üç hedefin ağırlık tabloları (üretilir)
 KARSILASTIRMA.md    her kavram için üç hedefin seçimi (üretilir)
-SES.md              üç dilin kendi ses kuralları ve farklı okunuşlar (üretilir)
+SES.md              üç dilin kendi ses kuralları (üretilir)
 ORGU.md             örgünün veriden denetimi (araclar/orgu.py --yaz ile üretilir)
 GOZDEN-GECIRME.md   büyük gözden geçirme raporu (yöntem sürüm 1)
 kaynaklar/          kaynak sözlüğü: ~170 kaynak, ihtiyaca ve dile göre (KAYNAKLAR.md)
@@ -87,7 +87,6 @@ python3 araclar/puanla.py --agirliklar --hedef nufus   # bir hedefin ağırlıkl
 python3 araclar/sozluk.py                     # sözlük: bütün köklerin kapsamı
 python3 araclar/sozluk.py ben                 # tek kök: eksik duraklar ve diller
 python3 araclar/sozluk.py --denetle           # kök dosyaları ile kavram dosyaları uyumlu mu
-python3 araclar/sozluk.py --yaz               # sozluk/kok/*.md ve sozluk/SOZLUK.md üret
 
 python3 araclar/yayinla.py                    # bütün okunur çıktıları üret (sayfalar + cikti/site.json)
 python3 araclar/yayinla.py --denetle          # çıktılar güncel mi (CI de bunu çalıştırır)

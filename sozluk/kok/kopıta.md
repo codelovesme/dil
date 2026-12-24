@@ -1,6 +1,6 @@
 # kopıta
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kopıta.yaml`](kopıta.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kopıta.yaml`](kopıta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** toynak
 - **Köken:** alıntı:ru

@@ -1,6 +1,6 @@
 # sas
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sas.yaml`](sas.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sas.yaml`](sas.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kokmak, çürümek"
 - **Köken:** türkçe

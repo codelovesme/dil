@@ -1,6 +1,6 @@
 # sub
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sub.yaml`](sub.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sub.yaml`](sub.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "su"
 - **Ana Türkçe:** *sub
@@ -8,6 +8,16 @@
 - **Kavramlar:** [su](../temel/su.yaml), [irmak](../temel/irmak.yaml)
 - **Etimoloji:** Ana Türkçe *sub; Eski Türkçe sub/suv. -b dillere göre -w, -v, -ğ ya da uzun ünlü olur (suw, suv, suğ, suu); Başkurtça hıw, Sahaca uu (s- düşer), Çuvaşça şıv.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ırmak](../temel/irmak.md) | En çok topluluğun kullandığı | suw | suw |
+| [su](../temel/su.md) | En çok topluluğun kullandığı | suw | suw |
+| [ırmak](../temel/irmak.md) | Ana Türkçe tahmini | su | su |
+| [su](../temel/su.md) | Ana Türkçe tahmini | sub | sub |
+| [su](../temel/su.md) | En çok kişinin anladığı | su | su |
 
 ## Kapsam
 

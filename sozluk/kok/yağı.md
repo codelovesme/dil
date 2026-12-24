@@ -1,6 +1,6 @@
 # yağı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yağı.yaml`](yağı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yağı.yaml`](yağı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düşman; savaş
 - **Ana Türkçe:** *yagï
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dusman](../temel/dusman.yaml)
 - **Etimoloji:** Ana Türkçe *yagï 'düşman' (Clauson s. 898; Räsänen s. 178; Wiktionary). Farsça yāgī Türkçeden alıntıdır (Nişanyan). Tatarca ve Başkurtçada daha çok 'savaş, ordu' anlamındadır. Wiktionary Çuvaşça şu 'putperest' sözünü de buraya bağlar.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düşman](../temel/dusman.md) | En çok topluluğun kullandığı | yağı | yağı |
+| [düşman](../temel/dusman.md) | Ana Türkçe tahmini | yağı | yağı |
+| [düşman](../temel/dusman.md) | En çok kişinin anladığı | yağı | yağı |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # kıçkıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıçkıl.yaml`](kıçkıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıçkıl.yaml`](kıçkıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Kazak ve Kırgızcada "ekşi"
 - **Köken:** türkçe

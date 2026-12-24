@@ -1,6 +1,6 @@
 # açığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`açığ.yaml`](açığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`açığ.yaml`](açığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "acı"
 - **Ana Türkçe:** *ačïg
@@ -8,6 +8,15 @@
 - **Kavramlar:** [aci](../temel/aci.yaml), [eksi](../temel/eksi.yaml)
 - **Etimoloji:** Ana Türkçe *ačïg 'acı' (*ač- 'acımak' fiilinden). Bütün kollarda; Kıpçak aşşı, Karluk aççik, Saha ahıı. Mecazî 'acı, keder' anlamı Eski Uygurcadan beri var.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [acı](../temel/aci.md) | En çok topluluğun kullandığı | açığ | açığ |
+| [ekşi](../temel/eksi.md) | En çok topluluğun kullandığı | açığ | açığ |
+| [acı](../temel/aci.md) | Ana Türkçe tahmini | açığ | açığ |
+| [acı](../temel/aci.md) | En çok kişinin anladığı | acı | acı |
 
 ## Kapsam
 

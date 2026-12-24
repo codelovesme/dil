@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ayt** | ayt | [ayt](../kok/ayt.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **te** | te | [te](../kok/te.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **de** | te | [te](../kok/te.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **de** | de | [te](../kok/te.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ayt](../kok/ayt.md) (seviye 0), [te](../kok/te.md) (seviye 0), [çooxta](../kok/çooxta.md) (seviye 0), [çugaala](../kok/çugaala.md) (seviye 0), [haay](../kok/haay.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.

@@ -1,6 +1,6 @@
 # sabah
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sabah.yaml`](sabah.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sabah.yaml`](sabah.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sabah
 - **Köken:** alıntı:ar

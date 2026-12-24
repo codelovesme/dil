@@ -1,6 +1,6 @@
 # sakın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sakın.yaml`](sakın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sakın.yaml`](sakın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "düşünmek; sakınmak"
 - **Ana Türkçe:** *sakïn-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [dusun](../temel/dusun.yaml)
 - **Etimoloji:** sakın- 'düşünmek, özlemek' (sak 'uyanık' ile). Eski Uygurcadan beri; Karay, Hakas, Tofa, Sarı Uygur dillerinde 'düşünmek'; Türkiye Türkçesinde 'sakınmak'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düşün-](../temel/dusun.md) | Ana Türkçe tahmini | sakın | sakın |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # karınca
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karınca.yaml`](karınca.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karınca.yaml`](karınca.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "karınca"
 - **Köken:** türkçe

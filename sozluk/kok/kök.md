@@ -1,6 +1,6 @@
 # kök
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kök.yaml`](kök.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kök.yaml`](kök.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gök; mavi
 - **Ana Türkçe:** *kȫk
@@ -8,6 +8,17 @@
 - **Kavramlar:** [gok](../temel/gok.yaml), [yesil](../temel/yesil.yaml), [gok-mavi](../temel/gok-mavi.yaml), [boz](../temel/boz.yaml)
 - **Etimoloji:** Ana Türkçe *kȫk 'gök; mavi, yeşilimsi'. Oğuz'da gök, göy; Kıpçak-Bulgar'da kük. Renk adı olarak mavi ile yeşili birlikte karşılar; Saha ve Hakas gibi dillerde bugün de 'yeşil' anlamı vardır. Çuvaşça kăvak. Macarca kék 'mavi' eski bir Oğur alıntısıdır. Karaçay-Balkarca, Urumca ve Çuvaşçada 'gri' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [mavi (gök)](../temel/gok-mavi.md) | En çok topluluğun kullandığı | kök | kök |
+| [gök](../temel/gok.md) | En çok topluluğun kullandığı | kök | kök |
+| [mavi (gök)](../temel/gok-mavi.md) | Ana Türkçe tahmini | kök | kök |
+| [gök](../temel/gok.md) | Ana Türkçe tahmini | kök | kök |
+| [mavi (gök)](../temel/gok-mavi.md) | En çok kişinin anladığı | kök | kök |
+| [gök](../temel/gok.md) | En çok kişinin anladığı | kök | kök |
 
 ## Kapsam
 

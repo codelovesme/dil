@@ -1,6 +1,6 @@
 # kuruğ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuruğ.yaml`](kuruğ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuruğ.yaml`](kuruğ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kuru"
 - **Ana Türkçe:** *kurïg
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kuru](../temel/kuru.yaml), [bos](../temel/bos.yaml)
 - **Etimoloji:** Ana Türkçe kur- 'kurumak' + -ïg. Bütün kollarda (kuru, koro, xuruğ, kuruk); Kıpçak ve Sayan dillerinde kur- + -gak > kurğak; Saha kuraanax. Birçok dilde 'boş' anlamı da vardır; Karahanlıcada da böyledir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kuru](../temel/kuru.md) | En çok topluluğun kullandığı | kuruğ | kuruğ |
+| [kuru](../temel/kuru.md) | Ana Türkçe tahmini | kuruğ | kuruğ |
+| [kuru](../temel/kuru.md) | En çok kişinin anladığı | kuru | kuru |
 
 ## Kapsam
 

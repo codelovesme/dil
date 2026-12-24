@@ -1,6 +1,6 @@
 # süür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`süür.yaml`](süür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`süür.yaml`](süür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "koşmak; akmak"
 - **Köken:** türkçe

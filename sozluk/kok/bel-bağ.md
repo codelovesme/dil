@@ -1,6 +1,6 @@
 # bel-bağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bel-bağ.yaml`](bel-bağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bel-bağ.yaml`](bel-bağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kuşak, kemer
 - **Köken:** türkçe

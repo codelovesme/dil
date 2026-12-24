@@ -1,6 +1,6 @@
 # balgam-öd
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`balgam-öd.yaml`](balgam-öd.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`balgam-öd.yaml`](balgam-öd.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öd
 - **Köken:** alıntı:ar

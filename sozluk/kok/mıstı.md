@@ -1,6 +1,6 @@
 # mıstı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mıstı.yaml`](mıstı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mıstı.yaml`](mıstı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Karaçay-Malkarcada "ekşi"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # ümä
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ümä.yaml`](ümä.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ümä.yaml`](ümä.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuk
 - **Köken:** türkçe

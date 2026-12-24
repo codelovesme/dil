@@ -1,12 +1,18 @@
 # çok
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çok.yaml`](çok.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çok.yaml`](çok.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çok"
 - **Köken:** türkçe
 - **Kavramlar:** [cok](../temel/cok.yaml)
 - **Etimoloji:** çok; Oğuz dillerinde (Türkiye, Azerbaycan, Gagavuz) ve Kırım Tatarcasında asıl kelime. Kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çok](../temel/cok.md) | En çok kişinin anladığı | çok | çok |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # egin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`egin.yaml`](egin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`egin.yaml`](egin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "omuz"
 - **Ana Türkçe:** *egin
@@ -8,6 +8,13 @@
 - **Kavramlar:** [omuz](../temel/omuz.yaml)
 - **Etimoloji:** Ana Türkçe *egin 'omuz'. Eski Uygurca egin; Kıpçak ve Kırgız iyin, Tuva ve Türkmen egin.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [omuz](../temel/omuz.md) | En çok topluluğun kullandığı | egin | egin |
+| [omuz](../temel/omuz.md) | Ana Türkçe tahmini | egin | egin |
 
 ## Kapsam
 

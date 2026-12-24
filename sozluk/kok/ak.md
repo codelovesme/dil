@@ -1,6 +1,6 @@
 # ak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ak.yaml`](ak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ak.yaml`](ak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ak, beyaz"
 - **Ana Türkçe:** *āk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ak](../temel/ak.yaml)
 - **Etimoloji:** Ana Türkçe *āk. Neredeyse bütün dillerde; Azerbaycan ağ, Özbek ok, Hakas ax. Türkiye Türkçesinde Arapça beyaz yaygınlaşmış.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ak](../temel/ak.md) | En çok topluluğun kullandığı | ak | ak |
+| [ak](../temel/ak.md) | Ana Türkçe tahmini | ak | ak |
+| [ak](../temel/ak.md) | En çok kişinin anladığı | ak | ak |
 
 ## Kapsam
 

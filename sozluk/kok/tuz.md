@@ -1,6 +1,6 @@
 # tuz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuz.yaml`](tuz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tuz.yaml`](tuz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tuz"
 - **Ana Türkçe:** *tuŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tuz](../temel/tuz.yaml)
 - **Etimoloji:** Ana Türkçe *tuŕ. Oğuz'da duz/tuz, Kıpçak-Bulgar toz, Sibirya tus, Sahaca tuus; Çuvaşça tăvar (Oğur -r).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tuz](../temel/tuz.md) | En çok topluluğun kullandığı | tuz | tuz |
+| [tuz](../temel/tuz.md) | Ana Türkçe tahmini | tuz | tuz |
+| [tuz](../temel/tuz.md) | En çok kişinin anladığı | tuz | tuz |
 
 ## Kapsam
 

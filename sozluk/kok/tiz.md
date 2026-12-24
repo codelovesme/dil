@@ -1,6 +1,6 @@
 # tiz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tiz.yaml`](tiz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tiz.yaml`](tiz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "diz"
 - **Ana Türkçe:** *tiŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [diz](../temel/diz.yaml)
 - **Etimoloji:** Ana Türkçe *tiŕ. Oğuz'da diz, Kıpçak'ta tize, Kıpçak-Bulgar tez, Sayan tizek/diskek; Çuvaşça çĕr-kuşşi (Oğur -r).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [diz](../temel/diz.md) | En çok topluluğun kullandığı | tiz | tiz |
+| [diz](../temel/diz.md) | Ana Türkçe tahmini | tiz | tiz |
+| [diz](../temel/diz.md) | En çok kişinin anladığı | tiz | tiz |
 
 ## Kapsam
 

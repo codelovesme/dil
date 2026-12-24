@@ -1,6 +1,6 @@
 # tırma
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tırma.yaml`](tırma.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tırma.yaml`](tırma.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tırmalamak"
 - **Köken:** türkçe

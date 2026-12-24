@@ -1,6 +1,6 @@
 # kölige
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kölige.yaml`](kölige.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kölige.yaml`](kölige.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gölge
 - **Ana Türkçe:** *köli-ge
@@ -8,6 +8,14 @@
 - **Kavramlar:** [golge](../temel/golge.yaml)
 - **Etimoloji:** Eski Türkçe köli- 'gölgelemek' fiilinden kölige (Clauson s. 717-718; Nişanyan; Wiktionary, Sahaca күлүк maddesi). Sibirya'da kölek ve külük, Kıpçakçada köletki ve köleñke gibi öbür türevler de aynı köktendir. Kaşgarlı köşige biçimini de verir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gölge](../temel/golge.md) | En çok topluluğun kullandığı | kölege | kölege |
+| [gölge](../temel/golge.md) | Ana Türkçe tahmini | köligä | köligä |
+| [gölge](../temel/golge.md) | En çok kişinin anladığı | kölgä | **kölge** |
 
 ## Kapsam
 

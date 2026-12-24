@@ -1,6 +1,6 @@
 # çumalı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çumalı.yaml`](çumalı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çumalı.yaml`](çumalı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "karınca"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # ek-nı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-nı.yaml`](ek-nı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-nı.yaml`](ek-nı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "belirtme hâli eki -(n)I"
 - **Ana Türkçe:** *-(n)I
@@ -8,6 +8,14 @@
 - **Kavramlar:** [belirtme](../temel/belirtme.yaml)
 - **Etimoloji:** Ünlüden sonra Kıpçak, Karluk ve Sibirya dillerinde, Türkmen ve Azerbaycan Türkçesinde -nı; Türkiye ve Gagauz Türkçesinde -yı. Çuvaşçada belirtme, yönelme ekiyle karşılanır.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [belirtme hâli eki](../ek/belirtme.md) | En çok topluluğun kullandığı | nı | **nı / ni / nu / nü** |
+| [belirtme hâli eki](../ek/belirtme.md) | Ana Türkçe tahmini | nı | **nı / ni / nu / nü** |
+| [belirtme hâli eki](../ek/belirtme.md) | En çok kişinin anladığı | nı | **nı / ni / nu / nü** |
 
 ## Kapsam
 

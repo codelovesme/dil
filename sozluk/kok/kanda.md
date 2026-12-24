@@ -1,6 +1,6 @@
 # kanda
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kanda.yaml`](kanda.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kanda.yaml`](kanda.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "nerede?"; kanı "hani, nerede" gövdesinden
 - **Köken:** türkçe

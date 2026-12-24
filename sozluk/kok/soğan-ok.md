@@ -1,6 +1,6 @@
 # soğan-ok
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`soğan-ok.yaml`](soğan-ok.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`soğan-ok.yaml`](soğan-ok.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ok
 - **Ana Türkçe:** *sagun

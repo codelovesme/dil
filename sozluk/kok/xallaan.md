@@ -1,6 +1,6 @@
 # xallaan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xallaan.yaml`](xallaan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xallaan.yaml`](xallaan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "gök"
 - **Köken:** türkçe

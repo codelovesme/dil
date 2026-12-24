@@ -1,6 +1,6 @@
 # çon
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çon.yaml`](çon.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çon.yaml`](çon.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** halk, insanlar
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # küse
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`küse.yaml`](küse.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`küse.yaml`](küse.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** istemek, arzulamak
 - **Ana Türkçe:** *küse-

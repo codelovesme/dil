@@ -1,6 +1,6 @@
 # oğus
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oğus.yaml`](oğus.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oğus.yaml`](oğus.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "vurmak"
 - **Köken:** türkçe

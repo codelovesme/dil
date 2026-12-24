@@ -1,6 +1,6 @@
 # süyek-mayı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`süyek-mayı.yaml`](süyek-mayı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`süyek-mayı.yaml`](süyek-mayı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ilik
 - **Köken:** türkçe

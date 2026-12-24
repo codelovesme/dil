@@ -1,6 +1,6 @@
 # uxu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uxu.yaml`](uxu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uxu.yaml`](uxu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** akciğer
 - **Köken:** belirsiz

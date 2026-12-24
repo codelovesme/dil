@@ -1,12 +1,18 @@
 # çet
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çet.yaml`](çet.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çet.yaml`](çet.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kenar, uç"
 - **Köken:** türkçe
 - **Kavramlar:** [kenar](../temel/kenar.yaml)
 - **Etimoloji:** çet 'kenar, uç'; Kıpçak, Karluk dillerinde ve Türkmencede 'kenar' (çet, şet, çit).
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kenar](../temel/kenar.md) | En çok kişinin anladığı | çet | çet |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # okşa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`okşa.yaml`](okşa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`okşa.yaml`](okşa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öpmek; okşamak
 - **Ana Türkçe:** *ogša-

@@ -1,6 +1,6 @@
 # bu yerde
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bu yerde.yaml`](bu yerde.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bu yerde.yaml`](bu yerde.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bu yerde"
 - **Köken:** türkçe

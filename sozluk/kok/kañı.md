@@ -1,6 +1,6 @@
 # kañı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kañı.yaml`](kañı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kañı.yaml`](kañı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "hangi"
 - **Ana Türkçe:** *kaŋu
@@ -8,6 +8,12 @@
 - **Kavramlar:** [hangi](../temel/hangi.yaml)
 - **Etimoloji:** kañı/kañu 'hangi'; Eski Türkçe kañ, Türkiye Türkçesi hangi (< kangı), Gagavuzca angısı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [hangi](../temel/hangi.md) | En çok kişinin anladığı | hangi | hangi |
 
 ## Kapsam
 

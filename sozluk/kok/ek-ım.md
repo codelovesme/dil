@@ -1,6 +1,6 @@
 # ek-ım
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ım.yaml`](ek-ım.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ım.yaml`](ek-ım.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "1. tekil iyelik eki -(I)m"
 - **Ana Türkçe:** *-(I)m
@@ -8,6 +8,14 @@
 - **Kavramlar:** [iyelik-1t](../temel/iyelik-1t.yaml)
 - **Etimoloji:** Ana Türkçe *-(I)m. Bütün kollarda; ünlüden sonra -m.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iyelik eki (1. tekil)](../ek/iyelik-1t.md) | En çok topluluğun kullandığı | m | m |
+| [iyelik eki (1. tekil)](../ek/iyelik-1t.md) | Ana Türkçe tahmini | m | m |
+| [iyelik eki (1. tekil)](../ek/iyelik-1t.md) | En çok kişinin anladığı | m | m |
 
 ## Kapsam
 

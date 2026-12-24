@@ -1,6 +1,6 @@
 # maska
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`maska.yaml`](maska.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`maska.yaml`](maska.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** büyük çekiç
 - **Ana Türkçe:** *baska

@@ -1,6 +1,6 @@
 # säjdığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`säjdığ.yaml`](säjdığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`säjdığ.yaml`](säjdığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sarı Uygurcada "kadın"
 - **Köken:** türkçe

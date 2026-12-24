@@ -1,6 +1,6 @@
 # çimçirik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çimçirik.yaml`](çimçirik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çimçirik.yaml`](çimçirik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** belirsiz

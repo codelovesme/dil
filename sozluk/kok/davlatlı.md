@@ -1,6 +1,6 @@
 # davlatlı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`davlatlı.yaml`](davlatlı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`davlatlı.yaml`](davlatlı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** zengin, varlıklı
 - **Köken:** alıntı:ar

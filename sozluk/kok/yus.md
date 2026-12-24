@@ -1,6 +1,6 @@
 # yus
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yus.yaml`](yus.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yus.yaml`](yus.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sarı Uygurcada "kötü"
 - **Köken:** türkçe

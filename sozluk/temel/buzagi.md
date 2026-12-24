@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **buzau** | buzav | [buzağu](../kok/buzağu.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **buzağu** | buzağı | [buzağu](../kok/buzağu.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **buzağu** | buzağu | [buzağu](../kok/buzağu.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **buzağı** | buzağı | [buzağu](../kok/buzağu.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [buzağu](../kok/buzağu.md) (seviye 0), [tugul](../kok/tugul.md) (seviye 0), [tana](../kok/tana.md) (seviye 0), [torpı](../kok/torpı.md) (seviye 0), [gūsāla](../kok/gūsāla.md) (seviye 0), [göle](../kok/göle.md) (seviye 0), [baspak](../kok/baspak.md) (seviye 0), [nyirey](../kok/nyirey.md) (seviye 0) |
 

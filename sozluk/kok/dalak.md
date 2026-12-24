@@ -1,6 +1,6 @@
 # dalak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`dalak.yaml`](dalak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`dalak.yaml`](dalak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dalak
 - **Ana Türkçe:** *tālak
@@ -8,6 +8,13 @@
 - **Kavramlar:** [dalak](../temel/dalak.yaml)
 - **Etimoloji:** Ana Türkçe *tālak 'dalak' (Clauson s. 495; Räsänen s. 457; Wiktionary, dalak maddesi). Eski Uygurca tal ve Sahaca taal ekin düşmüş ya da hiç eklenmemiş biçimidir (Nişanyan). Çuvaşça talak'ı Räsänen Tatarcadan alıntı sayar.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dalak](../temel/dalak.md) | En çok topluluğun kullandığı | talak | talak |
+| [dalak](../temel/dalak.md) | En çok kişinin anladığı | talak | talak |
 
 ## Kapsam
 

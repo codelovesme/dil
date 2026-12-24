@@ -1,6 +1,6 @@
 # eyer
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eyer.yaml`](eyer.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eyer.yaml`](eyer.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eyer
 - **Ana Türkçe:** *ēder
@@ -8,6 +8,13 @@
 - **Kavramlar:** [eyer](../temel/eyer.yaml)
 - **Etimoloji:** Ana Türkçe *ēder 'eyer' (Räsänen s. 36; Wiktionary). Sahaca ve Çuvaşçadaki ıñır ayrı sözdür (Räsänen s. 166; Wiktionary). Anadolu Türkçesinde eyer, Kıpçak dillerinde er ~ iyer, Sibirya'da ezer.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [eyer](../temel/eyer.md) | En çok topluluğun kullandığı | eyer | eyer |
+| [eyer](../temel/eyer.md) | En çok kişinin anladığı | eyer | eyer |
 
 ## Kapsam
 

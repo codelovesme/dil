@@ -1,6 +1,6 @@
 # at-cer
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`at-cer.yaml`](at-cer.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`at-cer.yaml`](at-cer.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eyer
 - **Köken:** türkçe

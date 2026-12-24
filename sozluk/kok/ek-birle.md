@@ -1,6 +1,6 @@
 # ek-birle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-birle.yaml`](ek-birle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-birle.yaml`](ek-birle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "vasıta edatı ve eki ile < birle"
 - **Ana Türkçe:** *birle
@@ -8,6 +8,14 @@
 - **Kavramlar:** [vasita](../temel/vasita.yaml)
 - **Etimoloji:** Eski Türkçe birle (ile). Oğuz ve Altayda ekleşmiş -(y)lA; Kıpçak dillerinde men, menen, menän; Karluk ve Tatar bilan, bilän, belän; Türkmen bilen. Bu biçimlerin tek köke bağlanması yaygın görüştür; bu çalışmada ayrı bir kaynakla denetlenmedi.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [vasıta eki](../ek/vasita.md) | En çok topluluğun kullandığı | bilan | **bılan / bilen / bulan / bülen** |
+| [vasıta eki](../ek/vasita.md) | Ana Türkçe tahmini | yla | **la / le** |
+| [vasıta eki](../ek/vasita.md) | En çok kişinin anladığı | yla | **la / le** |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # ben
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ben.yaml`](ben.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ben.yaml`](ben.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** birinci tekil şahıs zamiri ("ben")
 - **Ana Türkçe:** *bẹ, eğik gövde *bẹn-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ben](../temel/ben.yaml)
 - **Etimoloji:** Ortak Türkçe *ben, eğik durum gövdesi *bẹn- (zamir -n'si) üzerinden geriye oluşumdur (Róna-Tas 1999). Moğolca ve Tunguzca *bi ile karşılaştırılır. Yönelme durumu her dönemde kalın ünlülüdür (baŋa, maŋa). Başta b- > m- değişimi (genizsil ünsüzden önce) çok erken başlamıştır; Oğuz dışındaki dillerde men/min olmuştur. Çuvaşça epĕ b-'nin düştüğü ayrı bir gelişmedir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ben](../temel/ben.md) | En çok topluluğun kullandığı | män | **men** |
+| [ben](../temel/ben.md) | Ana Türkçe tahmini | bän | bän |
+| [ben](../temel/ben.md) | En çok kişinin anladığı | ben | ben |
 
 ## Kapsam
 

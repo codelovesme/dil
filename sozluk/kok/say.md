@@ -1,6 +1,6 @@
 # say
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`say.yaml`](say.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`say.yaml`](say.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "saymak"
 - **Ana Türkçe:** *sā-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [say](../temel/say.yaml), [oku](../temel/oku.yaml)
 - **Etimoloji:** say- 'saymak' (*sā- tabanından); Oğuz dillerinde ve Kırım Tatarcasında, Uygur ağızlarında. Sahaca aax ve Dolganca aak 'okumak' (ve 'saymak') *sā-k- biçiminden gelir (Wiktionary, Sahaca аах maddesi).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [say-](../temel/say.md) | En çok kişinin anladığı | say | say |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # yüz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yüz.yaml`](yüz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yüz.yaml`](yüz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yüzmek"
 - **Ana Türkçe:** *yüŕ-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yuz-fiil](../temel/yuz-fiil.yaml)
 - **Etimoloji:** Ana Türkçe *yüz- 'yüzmek'. Bütün kollarda (üz-, yöz-, jüz-, çüs-, düs-); Kırgızca ve Özbekçe süz-/suz-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yüz-](../temel/yuz-fiil.md) | En çok topluluğun kullandığı | yüz | yüz |
+| [yüz-](../temel/yuz-fiil.md) | Ana Türkçe tahmini | yüz | yüz |
+| [yüz-](../temel/yuz-fiil.md) | En çok kişinin anladığı | yüz | yüz |
 
 ## Kapsam
 

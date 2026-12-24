@@ -1,6 +1,6 @@
 # kudruk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kudruk.yaml`](kudruk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kudruk.yaml`](kudruk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kuyruk"
 - **Ana Türkçe:** *kudruk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kuyruk](../temel/kuyruk.yaml)
 - **Etimoloji:** Ana Türkçe *kudruk; Eski Türkçe kudruk. -d- dillere göre y (kuyruk), z (kuzuruk), d (kuduruk), t (Sahaca kuturuk) olur; Çuvaşça xüre.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kuyruk](../temel/kuyruk.md) | En çok topluluğun kullandığı | kuyruk | kuyruk |
+| [kuyruk](../temel/kuyruk.md) | Ana Türkçe tahmini | kudruk | kudruk |
+| [kuyruk](../temel/kuyruk.md) | En çok kişinin anladığı | kuyruk | kuyruk |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # ür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ür.yaml`](ür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ür.yaml`](ür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "üflemek"
 - **Ana Türkçe:** *ür-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [ufle](../temel/ufle.yaml)
 - **Etimoloji:** Ana Türkçe *ür- 'üflemek'. Eski Türkçe ve Sibirya dillerinde, Karaçay-Malkarcada; Kazakça ürle-; Çuvaşça vĕr- (ön ses v- ile).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [üfle-](../temel/ufle.md) | Ana Türkçe tahmini | ür | ür |
 
 ## Kapsam
 

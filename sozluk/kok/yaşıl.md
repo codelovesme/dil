@@ -1,6 +1,6 @@
 # yaşıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaşıl.yaml`](yaşıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaşıl.yaml`](yaşıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yeşil"
 - **Ana Türkçe:** *yāĺïl
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yesil](../temel/yesil.yaml)
 - **Etimoloji:** Ana Türkçe *yāĺïl (yaş 'taze, yeşil' ile ilgili). Oğuz'da yeşil, yaşıl; Kıpçak'ta jasıl, jaşıl; Kıpçak-Bulgar yäşel; Altay tajıl, dajıl.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yeşil](../temel/yesil.md) | En çok topluluğun kullandığı | yaşıl | yaşıl |
+| [yeşil](../temel/yesil.md) | Ana Türkçe tahmini | yaşıl | yaşıl |
+| [yeşil](../temel/yesil.md) | En çok kişinin anladığı | yaşıl | yaşıl |
 
 ## Kapsam
 

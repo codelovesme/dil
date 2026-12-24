@@ -1,6 +1,6 @@
 # kayış
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kayış.yaml`](kayış.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kayış.yaml`](kayış.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kayış; kemer
 - **Ana Türkçe:** *kadïš

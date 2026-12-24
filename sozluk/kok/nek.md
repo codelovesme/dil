@@ -1,6 +1,6 @@
 # nek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nek.yaml`](nek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nek.yaml`](nek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin
 - **Köken:** belirsiz

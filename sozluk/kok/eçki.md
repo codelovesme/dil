@@ -1,6 +1,6 @@
 # eçki
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eçki.yaml`](eçki.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eçki.yaml`](eçki.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** keçi
 - **Ana Türkçe:** *äčkü
@@ -8,6 +8,13 @@
 - **Kavramlar:** [keci](../temel/keci.yaml)
 - **Etimoloji:** Ana Türkçe *äčkü 'keçi' (Wiktionary; Eski Uygurca äčkü, Wilkens). Keçi sözüyle eş kökenli sayılır (Nişanyan); ikisi de Ana Türkçeye kurulduğu için ayrı madde yapıldı. Güneybatı Oğuzcası dışındaki dillerin çoğunda bu biçim yaşar.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [keçi](../temel/keci.md) | En çok topluluğun kullandığı | äçki | **eçki** |
+| [keçi](../temel/keci.md) | En çok kişinin anladığı | eçki | eçki |
 
 ## Kapsam
 

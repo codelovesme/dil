@@ -1,6 +1,6 @@
 # ıstaa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıstaa.yaml`](ıstaa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıstaa.yaml`](ıstaa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "çiğnemek"
 - **Köken:** türkçe

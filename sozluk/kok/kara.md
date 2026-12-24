@@ -1,6 +1,6 @@
 # kara
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kara.yaml`](kara.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kara.yaml`](kara.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bakmak"
 - **Ana Türkçe:** *kara-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [bak](../temel/bak.yaml)
 - **Etimoloji:** kara- 'bakmak'; Kıpçak, Kırgız ve Karluk dillerinde asıl 'bakmak' fiili.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bak-](../temel/bak.md) | En çok topluluğun kullandığı | kara | kara |
 
 ## Kapsam
 

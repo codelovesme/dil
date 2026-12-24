@@ -1,6 +1,6 @@
 # gurda
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`gurda.yaml`](gurda.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`gurda.yaml`](gurda.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** böbrek
 - **Köken:** alıntı:fa

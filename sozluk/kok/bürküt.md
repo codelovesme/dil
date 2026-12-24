@@ -1,6 +1,6 @@
 # bürküt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bürküt.yaml`](bürküt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bürküt.yaml`](bürküt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kartal, altın kartal
 - **Ana Türkçe:** *bürküt
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kartal](../temel/kartal.yaml)
 - **Etimoloji:** Ana Türkçe *bürküt 'kartal' (Wiktionary, ilk kökün *bür- olabileceğini de anar; Räsänen s. 92). Rusça беркут Türkçeden alıntıdır.
 - **En eski tanık:** 15. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kartal](../temel/kartal.md) | En çok topluluğun kullandığı | bürküt | bürküt |
 
 ## Kapsam
 

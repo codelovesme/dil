@@ -1,6 +1,6 @@
 # teñri
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teñri.yaml`](teñri.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teñri.yaml`](teñri.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gök; Tanrı"
 - **Ana Türkçe:** *teŋri
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gok](../temel/gok.yaml), [tanri](../temel/tanri.yaml)
 - **Etimoloji:** Ana Türkçe *täŋri 'gök; gök tanrısı' (Clauson s. 523). Wiktionary köken üzerinde görüş birliği olmadığını yazar; Vovin'in Yenisey dilleri açıklamasını yalnız öneri olarak anar. Moğolca teŋri ~ tenger ile ortaktır (Nişanyan). Güney Sibirya dillerinde ve Sarı Uygurcada 'gök' (tiger, tegri, teñeri, deer); öteki dillerde 'Tanrı'. Çuvaşça tură düzenli gelişmedir (Wiktionary).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [Tanrı](../temel/tanri.md) | En çok topluluğun kullandığı | täñri | **teñri** |
+| [Tanrı](../temel/tanri.md) | Ana Türkçe tahmini | teñri | teñri |
+| [Tanrı](../temel/tanri.md) | En çok kişinin anladığı | tenri | tenri |
 
 ## Kapsam
 

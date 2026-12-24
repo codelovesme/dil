@@ -1,6 +1,6 @@
 # bar-var
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bar-var.yaml`](bar-var.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bar-var.yaml`](bar-var.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "var (bulunan)"
 - **Ana Türkçe:** *bār
@@ -8,6 +8,14 @@
 - **Kavramlar:** [var](../temel/var.yaml)
 - **Etimoloji:** Ana Türkçe *bār 'var'. Bütün kollarda (bar, var, bor, par; Saha baar); Oğuz'da v- ile var; Çuvaşça pur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [var](../temel/var.md) | En çok topluluğun kullandığı | bar | bar |
+| [var](../temel/var.md) | Ana Türkçe tahmini | bar | bar |
+| [var](../temel/var.md) | En çok kişinin anladığı | bar | bar |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # dür-evet
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`dür-evet.yaml`](dür-evet.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`dür-evet.yaml`](dür-evet.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** evet
 - **Köken:** belirsiz

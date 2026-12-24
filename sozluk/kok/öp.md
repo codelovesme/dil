@@ -1,6 +1,6 @@
 # öp
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öp.yaml`](öp.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öp.yaml`](öp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öpmek
 - **Ana Türkçe:** *öp-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [op](../temel/op.yaml)
 - **Etimoloji:** Ana Türkçe *öp- 'öpmek' (Clauson s. 5; Wiktionary). Ses yansıması olabilir; öp- 'yudumlamak' ile ilgisi tartışılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öp-](../temel/op.md) | En çok topluluğun kullandığı | öp | öp |
+| [öp-](../temel/op.md) | Ana Türkçe tahmini | öp | öp |
+| [öp-](../temel/op.md) | En çok kişinin anladığı | öp | öp |
 
 ## Kapsam
 

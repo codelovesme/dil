@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ignä** | igne | [yigne](../kok/yigne.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yignä** | yigne | [yigne](../kok/yigne.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yignä** | yignä | [yigne](../kok/yigne.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **igne** | igne | [yigne](../kok/yigne.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yigne](../kok/yigne.md) (seviye 0), [yĕp](../kok/yĕp.md) (seviye 0), [temen](../kok/temen.md) (seviye 0) |
 

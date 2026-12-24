@@ -1,6 +1,6 @@
 # üyür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üyür.yaml`](üyür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üyür.yaml`](üyür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** darı
 - **Ana Türkçe:** *ügür
@@ -8,6 +8,12 @@
 - **Kavramlar:** [dari](../temel/dari.yaml)
 - **Etimoloji:** Eski Türkçe ügür ~ üyür 'darı' (Clauson s. 276). Çuvaşça vir bu kökün devamıdır (Wiktionary, вир maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [darı](../temel/dari.md) | Ana Türkçe tahmini | üyür | üyür |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # kezik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kezik.yaml`](kezik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kezik.yaml`](kezik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bazı
 - **Köken:** türkçe

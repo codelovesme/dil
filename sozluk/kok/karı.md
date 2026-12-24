@@ -1,6 +1,6 @@
 # karı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karı.yaml`](karı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karı.yaml`](karı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yaşlı; karı, eş
 - **Ana Türkçe:** *karï
@@ -8,6 +8,13 @@
 - **Kavramlar:** [kadin](../temel/kadin.yaml), [kari](../temel/kari.yaml)
 - **Etimoloji:** Ana Türkçe *karï 'yaşlı' (Clauson s. 644; Wiktionary, karı maddesi); karı- 'yaşlanmak' fiilindendir (Nişanyan). 15. yüzyıldan sonra Oğuzcada 'yaşlı kadın' ve 'evli kadın' anlamına geçmiştir (Nişanyan). Gagavuzcada 'kadın'.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [karı](../temel/kari.md) | En çok topluluğun kullandığı | karı | karı |
+| [karı](../temel/kari.md) | En çok kişinin anladığı | karı | karı |
 
 ## Kapsam
 

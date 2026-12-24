@@ -1,6 +1,6 @@
 # keç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`keç.yaml`](keç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`keç.yaml`](keç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** geçmek
 - **Ana Türkçe:** *käč-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gec](../temel/gec.yaml)
 - **Etimoloji:** Ana Türkçe *käč- 'geçmek', eski metinlerde özellikle 'ırmak geçmek' (Clauson s. 693; Wilkens käč-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [geç-](../temel/gec.md) | En çok topluluğun kullandığı | keç | keç |
+| [geç-](../temel/gec.md) | Ana Türkçe tahmini | käç | käç |
+| [geç-](../temel/gec.md) | En çok kişinin anladığı | käç | **keç** |
 
 ## Kapsam
 

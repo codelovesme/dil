@@ -1,12 +1,20 @@
 # ek-acak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-acak.yaml`](ek-acak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-acak.yaml`](ek-acak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gelecek zaman eki -AcAk"
 - **Köken:** türkçe
 - **Kavramlar:** [gelecek](../temel/gelecek.yaml)
 - **Etimoloji:** Türkiye, Azerbaycan, Gagauz -AcAk; Tatar -açak; Kumuk ve Özbek yazı dili -ajak. Kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gelecek zaman eki](../ek/gelecek.md) | En çok topluluğun kullandığı | acak | **acak / ecek** |
+| [gelecek zaman eki](../ek/gelecek.md) | Ana Türkçe tahmini | acak | **acak / ecek** |
+| [gelecek zaman eki](../ek/gelecek.md) | En çok kişinin anladığı | acak | **acak / ecek** |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # adgır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`adgır.yaml`](adgır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`adgır.yaml`](adgır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aygır
 - **Ana Türkçe:** *adgïr
@@ -8,6 +8,14 @@
 - **Kavramlar:** [aygir](../temel/aygir.yaml)
 - **Etimoloji:** Ana Türkçe *adgïr 'aygır' (Clauson s. 47; Räsänen s. 6; Tatarintsev, аскыр maddesi; Wiktionary). Moğolca acirga buradan erken bir alıntıdır (Clauson). Çuvaşça ăyăr'ı Räsänen Kıpçakçadan alıntı sayar; Oğur ses gelişmesinde -d- yerine -r- beklenirdi.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [aygır](../temel/aygir.md) | En çok topluluğun kullandığı | aygır | **ayğır** |
+| [aygır](../temel/aygir.md) | Ana Türkçe tahmini | adgır | **adğır** |
+| [aygır](../temel/aygir.md) | En çok kişinin anladığı | aygır | **ayğır** |
 
 ## Kapsam
 

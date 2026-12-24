@@ -459,8 +459,12 @@ eklenirken gereken ses uyumu bu kararın dışındadır.
 **Ses kurallarıyla okunuş (2026-12-24):** Her dili bir bütün olarak görmek için
 seçilen biçimin yanına ikinci bir sütun yazılır: o dil kendi içinde tek bir ses
 düzenine uysaydı kelime nasıl okunurdu? Kurallar üç hedef için **ayrı ayrı** ve
-yalnız o hedefin kendi kelimelerindeki çoğunluktan çıkar (`araclar/ses.py`,
-sonuç [SES.md](SES.md)). Bu okunuş tanık değildir; seçimi ve sözlüğü etkilemez.
+yalnız o hedefin kendi kelimelerindeki açık çoğunluktan çıkar (en az 8 örnek ve
+üçte iki; `araclar/ses.py`, sonuç [SES.md](SES.md)). Hedefin amacıyla çelişen
+kural uygulanmaz: Hedef 2'de sonradan gelişen yuvarlaklık uyumu ve *ä* → *e*,
+Hedef 3'te anlaşılırlığı azaltan *d-* → *t-*, *g-* → *k-* ve *h-* → *k-*. Okunuş
+tanık değildir, seçimi etkilemez; sözlük, kavram ve karşılaştırma sayfalarında
+kelimenin yanında ayrı gösterilir.
 
 ## 10. Çalışma sırası
 

@@ -1,6 +1,6 @@
 # çap
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çap.yaml`](çap.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çap.yaml`](çap.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "koşmak, dörtnala gitmek"
 - **Ana Türkçe:** *čap-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kos](../temel/kos.yaml), [vur](../temel/vur.yaml)
 - **Etimoloji:** Eski Uygurca çap- 'vurmak, dövmek' (Wilkens; Clauson s. 394). 'Dörtnala koşmak' anlamı Clauson'da ilk kez 15. yüzyıldan verilir; Kırım, Kafkas, Nogay ve Karluk dillerinde 'koşmak'. Çuvaşça şap- 'vurmak' ve çup- 'koşmak' iki ayrı biçimdir; aradaki ilişki denetlenmedi.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [vur-](../temel/vur.md) | Ana Türkçe tahmini | şap | şap |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # aluka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aluka.yaml`](aluka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aluka.yaml`](aluka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çekiç
 - **Köken:** alıntı:mn

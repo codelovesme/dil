@@ -1,6 +1,6 @@
 # kola
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kola.yaml`](kola.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kola.yaml`](kola.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tunç; bakır
 - **Ana Türkçe:** *kōla

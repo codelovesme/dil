@@ -1,6 +1,6 @@
 # bağır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bağır.yaml`](bağır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bağır.yaml`](bağır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karaciğer; (Kazakça) kardeş
 - **Ana Türkçe:** *bagïr
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ciger](../temel/ciger.yaml), [kardes](../temel/kardes.yaml)
 - **Etimoloji:** Ana Türkçe *bagïr 'karaciğer'. Neredeyse bütün dillerde (bawır, boor, paar, bıar; Çuvaşça pĕvĕr). Türkiye Türkçesinde anlamı 'göğüs'e kaymış. Kazakçada bawır 'ciğer' aynı zamanda yakın akraba ve kardeş demektir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ciğer (karaciğer)](../temel/ciger.md) | En çok topluluğun kullandığı | bağır | bağır |
+| [ciğer (karaciğer)](../temel/ciger.md) | Ana Türkçe tahmini | bağır | bağır |
+| [ciğer (karaciğer)](../temel/ciger.md) | En çok kişinin anladığı | bağır | bağır |
 
 ## Kapsam
 

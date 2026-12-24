@@ -1,12 +1,18 @@
 # taşla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`taşla.yaml`](taşla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`taşla.yaml`](taşla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "atmak, bırakmak"
 - **Köken:** türkçe
 - **Kavramlar:** [at](../temel/at.yaml)
 - **Etimoloji:** taş 'taş' adından taşla- 'taş atmak, atmak'; Kıpçak-Bulgar, Kırgız-Altay, Karluk dillerinde ve Türkmencede 'atmak'.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [at-](../temel/at.md) | En çok topluluğun kullandığı | taşla | taşla |
 
 ## Kapsam
 

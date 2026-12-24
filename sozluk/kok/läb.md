@@ -1,6 +1,6 @@
 # läb
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`läb.yaml`](läb.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`läb.yaml`](läb.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dudak
 - **Köken:** alıntı:fa

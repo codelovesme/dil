@@ -1,6 +1,6 @@
 # uruğ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uruğ.yaml`](uruğ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uruğ.yaml`](uruğ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tohum, soy; çocuk"
 - **Ana Türkçe:** *urug

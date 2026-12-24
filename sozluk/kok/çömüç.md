@@ -1,6 +1,6 @@
 # çömüç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çömüç.yaml`](çömüç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çömüç.yaml`](çömüç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaşık; kepçe
 - **Köken:** belirsiz

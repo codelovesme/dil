@@ -1,6 +1,6 @@
 # karsak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karsak.yaml`](karsak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karsak.yaml`](karsak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Baraba ağzında "kısa"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # ek-silär
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-silär.yaml`](ek-silär.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-silär.yaml`](ek-silär.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "2. çoğul kişi eki -silAr"
 - **Köken:** türkçe

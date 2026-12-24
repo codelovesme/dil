@@ -1,6 +1,6 @@
 # küy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`küy.yaml`](küy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`küy.yaml`](küy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yanmak, kavrulmak"
 - **Ana Türkçe:** *küy-

@@ -1,6 +1,6 @@
 # pögün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pögün.yaml`](pögün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pögün.yaml`](pögün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Şor ve Orta Çulımcada "düşünmek"
 - **Köken:** türkçe

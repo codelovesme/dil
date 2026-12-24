@@ -1,6 +1,6 @@
 # arka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`arka.yaml`](arka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`arka.yaml`](arka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sırt, arka"
 - **Ana Türkçe:** *arka
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sirt](../temel/sirt.yaml)
 - **Etimoloji:** Ana Türkçe *arka 'sırt; destek'. Bütün kollarda (arka, arxa, arğa, Tuva oorğa).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sırt](../temel/sirt.md) | En çok topluluğun kullandığı | arka | arka |
+| [sırt](../temel/sirt.md) | Ana Türkçe tahmini | arka | arka |
+| [sırt](../temel/sirt.md) | En çok kişinin anladığı | arka | arka |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # netäg
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`netäg.yaml`](netäg.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`netäg.yaml`](netäg.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Halaççada "nasıl"
 - **Köken:** türkçe

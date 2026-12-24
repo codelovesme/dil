@@ -1,6 +1,6 @@
 # çaarın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çaarın.yaml`](çaarın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çaarın.yaml`](çaarın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kürek kemiği, sırt"
 - **Köken:** türkçe

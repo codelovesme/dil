@@ -1,6 +1,6 @@
 # bakır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bakır.yaml`](bakır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bakır.yaml`](bakır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bakır
 - **Ana Türkçe:** *bakïr
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bakir](../temel/bakir.yaml)
 - **Etimoloji:** Ana Türkçe *bakïr 'bakır' (Clauson s. 317; Wiktionary); Çuvaşça păxăr aynı köktendir (Fedotov, ПАХАР maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bakır](../temel/bakir.md) | En çok topluluğun kullandığı | bakır | bakır |
+| [bakır](../temel/bakir.md) | Ana Türkçe tahmini | bakır | bakır |
+| [bakır](../temel/bakir.md) | En çok kişinin anladığı | bakır | bakır |
 
 ## Kapsam
 

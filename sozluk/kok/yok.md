@@ -1,6 +1,6 @@
 # yok
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yok.yaml`](yok.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yok.yaml`](yok.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yok (bulunmayan); hayır
 - **Ana Türkçe:** *yōk
@@ -8,6 +8,17 @@
 - **Kavramlar:** [yok](../temel/yok.yaml), [hayir](../temel/hayir.yaml)
 - **Etimoloji:** Ana Türkçe *yōk 'yok'. Bütün kollarda (yok, yox, jok, yuk, çok; Saha suox); Çuvaşça şuk. Birçok dilde olumsuz cevap ('hayır') olarak da kullanılır.
 - **En eski tanık:** 16. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [hayır](../temel/hayir.md) | En çok topluluğun kullandığı | yok | yok |
+| [yok](../temel/yok.md) | En çok topluluğun kullandığı | yok | yok |
+| [hayır](../temel/hayir.md) | Ana Türkçe tahmini | yok | yok |
+| [yok](../temel/yok.md) | Ana Türkçe tahmini | yok | yok |
+| [hayır](../temel/hayir.md) | En çok kişinin anladığı | yok | yok |
+| [yok](../temel/yok.md) | En çok kişinin anladığı | yok | yok |
 
 ## Kapsam
 

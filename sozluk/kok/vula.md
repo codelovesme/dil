@@ -1,6 +1,6 @@
 # vula
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`vula.yaml`](vula.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`vula.yaml`](vula.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** okumak
 - **Köken:** belirsiz

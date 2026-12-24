@@ -1,6 +1,6 @@
 # kıdığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıdığ.yaml`](kıdığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıdığ.yaml`](kıdığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kenar, kıyı"
 - **Ana Türkçe:** *kïdïg
@@ -8,6 +8,13 @@
 - **Kavramlar:** [kenar](../temel/kenar.yaml)
 - **Etimoloji:** Ana Türkçe *kïdïg; Eski Türkçe kıdığ. -d- dillere göre y (kıyı, kıyır), z (Sarı Uygur kızığ), r (Hakas xırı, Kırgız-Altay kırı), t (Sahaca kıtıı) olur; Çuvaşça xĕrĕ.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kenar](../temel/kenar.md) | En çok topluluğun kullandığı | kıdığ | kıdığ |
+| [kenar](../temel/kenar.md) | Ana Türkçe tahmini | kıdığ | kıdığ |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # eşgek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eşgek.yaml`](eşgek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eşgek.yaml`](eşgek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eşek
 - **Ana Türkçe:** *eĺčgek
@@ -8,6 +8,14 @@
 - **Kavramlar:** [esek](../temel/esek.yaml)
 - **Etimoloji:** Eski Türkçe eşgek 'eşek' (Clauson s. 260). Nişanyan eş- 'yorga yürümek' fiilinden türetir; Wiktionary Ana Türkçe *eĺčgek kurar (Kırgızca эшек ve Özbekçe eshak maddeleri). Çuvaşça aşak Fedotov'a göre doğrudan mirastır, Eren'e göre Tatarcadan alıntıdır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [eşek](../temel/esek.md) | En çok topluluğun kullandığı | eşek | eşek |
+| [eşek](../temel/esek.md) | Ana Türkçe tahmini | eşgek | eşgek |
+| [eşek](../temel/esek.md) | En çok kişinin anladığı | eşek | eşek |
 
 ## Kapsam
 

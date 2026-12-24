@@ -1,6 +1,6 @@
 # tiş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tiş.yaml`](tiş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tiş.yaml`](tiş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "diş"
 - **Ana Türkçe:** *tiĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dis](../temel/dis.yaml)
 - **Etimoloji:** Ana Türkçe *tiĺ (uzun i: Sahaca, Dolganca, Halaçça). Oğuz'da diş, Kıpçak'ta tis, Kıpçak-Bulgar teş; Çuvaşça şăl (Oğur ĺ > l).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [diş](../temel/dis.md) | En çok topluluğun kullandığı | tiş | tiş |
+| [diş](../temel/dis.md) | Ana Türkçe tahmini | tiş | tiş |
+| [diş](../temel/dis.md) | En çok kişinin anladığı | tiş | tiş |
 
 ## Kapsam
 

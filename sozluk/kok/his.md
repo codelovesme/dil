@@ -1,6 +1,6 @@
 # his
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`his.yaml`](his.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`his.yaml`](his.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Dolgancada "sırt"
 - **Köken:** türkçe

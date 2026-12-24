@@ -1,6 +1,6 @@
 # xalı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xalı.yaml`](xalı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xalı.yaml`](xalı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "sıçramak"
 - **Köken:** türkçe

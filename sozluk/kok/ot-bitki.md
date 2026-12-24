@@ -1,6 +1,6 @@
 # ot-bitki
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ot-bitki.yaml`](ot-bitki.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ot-bitki.yaml`](ot-bitki.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ot, çimen"
 - **Ana Türkçe:** *ōt
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ot](../temel/ot.yaml)
 - **Etimoloji:** Ana Türkçe *ōt 'ot, bitki' (ateş anlamlı ot ile eşsesli; kimlik ot-bitki). Oğuz, Karluk, Sibirya dillerinde ve Sahacada 'ot'.
 - **En eski tanık:** 16. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ot](../temel/ot.md) | En çok topluluğun kullandığı | ot | ot |
+| [ot](../temel/ot.md) | Ana Türkçe tahmini | ot | ot |
+| [ot](../temel/ot.md) | En çok kişinin anladığı | ot | ot |
 
 ## Kapsam
 

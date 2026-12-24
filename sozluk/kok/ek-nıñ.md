@@ -1,6 +1,6 @@
 # ek-nıñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-nıñ.yaml`](ek-nıñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-nıñ.yaml`](ek-nıñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ilgi hâli eki -nIñ"
 - **Ana Türkçe:** *-nIŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ilgi](../temel/ilgi.yaml)
 - **Etimoloji:** Ana Türkçe *-nIŋ. Oğuz'da (Türkmence hariç) ve Kırgızcada ñ > n; Kumuk ve Karaçay-Malkarcada ñ düşer; Çuvaşça -(ă)n. Sahacada ilgi hâli yoktur.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ilgi hâli eki](../ek/ilgi.md) | En çok topluluğun kullandığı | nıñ | **nıñ / niñ / nuñ / nüñ** |
+| [ilgi hâli eki](../ek/ilgi.md) | Ana Türkçe tahmini | nıñ | **nıñ / niñ / nuñ / nüñ** |
+| [ilgi hâli eki](../ek/ilgi.md) | En çok kişinin anladığı | nın | **nın / nin / nun / nün** |
 
 ## Kapsam
 

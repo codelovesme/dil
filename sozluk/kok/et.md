@@ -1,6 +1,6 @@
 # et
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`et.yaml`](et.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`et.yaml`](et.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** etmek, yapmak
 - **Ana Türkçe:** *ẹt-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [et](../temel/et.yaml), [yap](../temel/yap.yaml)
 - **Etimoloji:** Ana Türkçe *ẹt- 'yapmak, düzenlemek'. Oğuz, Kafkas Kıpçak ve Karluk dillerinde yardımcı ve asıl fiil.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [et-/kıl-](../temel/et.md) | En çok topluluğun kullandığı | et | et |
+| [et-/kıl-](../temel/et.md) | Ana Türkçe tahmini | et | et |
+| [et-/kıl-](../temel/et.md) | En çok kişinin anladığı | et | et |
 
 ## Kapsam
 

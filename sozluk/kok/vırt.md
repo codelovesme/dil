@@ -1,6 +1,6 @@
 # vırt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`vırt.yaml`](vırt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`vırt.yaml`](vırt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "yatmak"
 - **Köken:** türkçe

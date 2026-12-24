@@ -1,6 +1,6 @@
 # äke
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`äke.yaml`](äke.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`äke.yaml`](äke.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Kazakçada "baba"
 - **Köken:** türkçe

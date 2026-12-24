@@ -1,6 +1,6 @@
 # nyirey
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nyirey.yaml`](nyirey.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nyirey.yaml`](nyirey.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buzağı
 - **Köken:** belirsiz

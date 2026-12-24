@@ -1,6 +1,6 @@
 # sıkta
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sıkta.yaml`](sıkta.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sıkta.yaml`](sıkta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "hıçkırarak ağlamak"
 - **Köken:** türkçe

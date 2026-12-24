@@ -1,6 +1,6 @@
 # karındaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karındaş.yaml`](karındaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karındaş.yaml`](karındaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kardeş
 - **Ana Türkçe:** *karïndaš
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kardes](../temel/kardes.yaml)
 - **Etimoloji:** karın + -daş: 'aynı karnı paylaşan'; asıl anlamı aynı anadan doğan kardeş, erkek kız ayrımı yok (Clauson s. 662; Wiktionary *karïn sayfasında türev olarak). Güneybatıda ve bazı Kıpçak dillerinde kardaş olmuştur. Kazakçada anlamı 'küçük kız kardeş'e daralmıştır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kardeş](../temel/kardes.md) | En çok topluluğun kullandığı | garındaş | **karındaş** |
+| [kardeş](../temel/kardes.md) | Ana Türkçe tahmini | karındaş | karındaş |
+| [kardeş](../temel/kardes.md) | En çok kişinin anladığı | kardaş | kardaş |
 
 ## Kapsam
 

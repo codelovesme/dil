@@ -1,6 +1,6 @@
 # gaylek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`gaylek.yaml`](gaylek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`gaylek.yaml`](gaylek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beşik
 - **Köken:** belirsiz

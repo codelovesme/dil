@@ -1,6 +1,6 @@
 # sıyaktı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sıyaktı.yaml`](sıyaktı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sıyaktı.yaml`](sıyaktı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gibi
 - **Köken:** alıntı:ar

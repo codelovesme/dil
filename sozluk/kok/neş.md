@@ -1,6 +1,6 @@
 # neş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`neş.yaml`](neş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`neş.yaml`](neş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "ağaç"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # ek-lar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-lar.yaml`](ek-lar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-lar.yaml`](ek-lar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çoğul eki -lAr"
 - **Ana Türkçe:** *-lAr
@@ -8,6 +8,14 @@
 - **Kavramlar:** [cogul](../temel/cogul.yaml)
 - **Etimoloji:** Ana Türkçe *-lAr. Bütün Ortak Türkçe dillerinde; Kıpçak ve Sibirya dillerinde önceki sese göre l, d, t, n, z. Çuvaşçada -sem.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çoğul eki](../ek/cogul.md) | En çok topluluğun kullandığı | lar | **lar / ler** |
+| [çoğul eki](../ek/cogul.md) | Ana Türkçe tahmini | lar | **lar / ler** |
+| [çoğul eki](../ek/cogul.md) | En çok kişinin anladığı | lar | **lar / ler** |
 
 ## Kapsam
 

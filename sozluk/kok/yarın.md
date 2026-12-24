@@ -1,6 +1,6 @@
 # yarın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yarın.yaml`](yarın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yarın.yaml`](yarın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yarın; sabah"
 - **Ana Türkçe:** *yārïn
@@ -8,6 +8,13 @@
 - **Kavramlar:** [yarin](../temel/yarin.yaml)
 - **Etimoloji:** Ana Türkçe *yārïn 'sabah, yarın'. Oğuz dillerinde ve Kırım Tatarcasında 'yarın'; Çuvaşça ıran.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yarın](../temel/yarin.md) | Ana Türkçe tahmini | yarın | yarın |
+| [yarın](../temel/yarin.md) | En çok kişinin anladığı | yarın | yarın |
 
 ## Kapsam
 

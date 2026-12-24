@@ -1,6 +1,6 @@
 # mĕnle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mĕnle.yaml`](mĕnle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mĕnle.yaml`](mĕnle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "nasıl"
 - **Köken:** türkçe

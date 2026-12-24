@@ -1,6 +1,6 @@
 # payan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`payan.yaml`](payan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`payan.yaml`](payan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "bugün"
 - **Köken:** türkçe

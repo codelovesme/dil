@@ -1,6 +1,6 @@
 # in-yuva
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`in-yuva.yaml`](in-yuva.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`in-yuva.yaml`](in-yuva.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** in; yuva
 - **Ana Türkçe:** *īn

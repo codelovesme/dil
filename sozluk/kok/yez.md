@@ -1,6 +1,6 @@
 # yez
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yez.yaml`](yez.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yez.yaml`](yez.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** pirinç (maden); bakır
 - **Ana Türkçe:** *yeŕ

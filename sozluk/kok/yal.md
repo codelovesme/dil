@@ -1,6 +1,6 @@
 # yal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yal.yaml`](yal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yal.yaml`](yal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yele
 - **Ana Türkçe:** *yāl
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yele](../temel/yele.yaml)
 - **Etimoloji:** Ana Türkçe *yāl 'at yelesi' (Clauson s. 916; Räsänen s. 181 ve 196; Wiktionary, yal, жал ve ҫилхе maddeleri). Sahaca siel ve Çuvaşça şilxe ince ünlülü bir biçime gider (Fedotov, СИЛХЕ maddesi). Nişanyan Farsça yāl'dan alıntı olabileceğini söyler ama kesin bulmaz.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yele](../temel/yele.md) | En çok topluluğun kullandığı | yal | yal |
+| [yele](../temel/yele.md) | Ana Türkçe tahmini | yalıg | **yalığ** |
+| [yele](../temel/yele.md) | En çok kişinin anladığı | yal | yal |
 
 ## Kapsam
 

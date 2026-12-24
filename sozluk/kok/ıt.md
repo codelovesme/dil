@@ -1,6 +1,6 @@
 # ıt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıt.yaml`](ıt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıt.yaml`](ıt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "it, köpek"
 - **Ana Türkçe:** *ït
@@ -8,6 +8,14 @@
 - **Kavramlar:** [it](../temel/it.yaml)
 - **Etimoloji:** Ana Türkçe *ït. Kıpçak-Bulgar'da et, Uygurca ve Salarcada işt; Çuvaşça yıtă. Türkiye Türkçesinde it ikincil, asıl kelime köpek.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [it](../temel/it.md) | En çok topluluğun kullandığı | it | it |
+| [it](../temel/it.md) | Ana Türkçe tahmini | ıt | ıt |
+| [it](../temel/it.md) | En çok kişinin anladığı | it | it |
 
 ## Kapsam
 

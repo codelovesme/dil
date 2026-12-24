@@ -1,6 +1,6 @@
 # temür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`temür.yaml`](temür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`temür.yaml`](temür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** demir
 - **Ana Türkçe:** *tämür
@@ -8,6 +8,14 @@
 - **Kavramlar:** [demir](../temel/demir.yaml)
 - **Etimoloji:** Ana Türkçe *tämür 'demir' (Clauson s. 508; Wiktionary). Moğolca temür ile eş kökenlidir ya da Moğolcaya geçmiştir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [demir](../temel/demir.md) | En çok topluluğun kullandığı | temir | temir |
+| [demir](../temel/demir.md) | Ana Türkçe tahmini | tämir | tämir |
+| [demir](../temel/demir.md) | En çok kişinin anladığı | temir | temir |
 
 ## Kapsam
 

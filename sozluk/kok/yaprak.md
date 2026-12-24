@@ -1,6 +1,6 @@
 # yaprak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaprak.yaml`](yaprak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaprak.yaml`](yaprak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yaprak"
 - **Ana Türkçe:** *yapïrgak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yaprak](../temel/yaprak.yaml)
 - **Etimoloji:** Ana Türkçe *yapïrgak; Eski Türkçe yapırğak. Oğuz ve Kıpçak'ta yaprak, japırak; Kırgız ve Altay'da jalbırak, talbırak (-l- ile).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yaprak](../temel/yaprak.md) | En çok topluluğun kullandığı | yapırak | yapırak |
+| [yaprak](../temel/yaprak.md) | Ana Türkçe tahmini | yapırğak | yapırğak |
+| [yaprak](../temel/yaprak.md) | En çok kişinin anladığı | yaprak | yaprak |
 
 ## Kapsam
 

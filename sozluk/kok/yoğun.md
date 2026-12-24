@@ -1,6 +1,6 @@
 # yoğun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yoğun.yaml`](yoğun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yoğun.yaml`](yoğun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kalın, iri"
 - **Köken:** türkçe

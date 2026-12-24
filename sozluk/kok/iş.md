@@ -1,6 +1,6 @@
 # iş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iş.yaml`](iş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iş.yaml`](iş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** iş, çalışma
 - **Ana Türkçe:** *īĺč
@@ -8,6 +8,14 @@
 - **Kavramlar:** [is](../temel/is.yaml)
 - **Etimoloji:** Ana Türkçe *īĺč (> *īš) 'iş' (Clauson s. 254; Wiktionary).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iş](../temel/is.md) | En çok topluluğun kullandığı | iş | iş |
+| [iş](../temel/is.md) | Ana Türkçe tahmini | iş | iş |
+| [iş](../temel/is.md) | En çok kişinin anladığı | iş | iş |
 
 ## Kapsam
 

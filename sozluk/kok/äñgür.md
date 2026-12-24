@@ -1,6 +1,6 @@
 # äñgür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`äñgür.yaml`](äñgür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`äñgür.yaml`](äñgür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Halaççada "dün"
 - **Köken:** türkçe

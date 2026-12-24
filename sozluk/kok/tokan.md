@@ -1,6 +1,6 @@
 # tokan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tokan.yaml`](tokan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tokan.yaml`](tokan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düğüm
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # çom
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çom.yaml`](çom.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çom.yaml`](çom.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dalmak, yüzmek"
 - **Köken:** türkçe

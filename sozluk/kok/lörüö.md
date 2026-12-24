@@ -1,6 +1,6 @@
 # lörüö
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`lörüö.yaml`](lörüö.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`lörüö.yaml`](lörüö.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kelebek
 - **Köken:** belirsiz

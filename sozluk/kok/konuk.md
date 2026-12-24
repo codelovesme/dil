@@ -1,6 +1,6 @@
 # konuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`konuk.yaml`](konuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`konuk.yaml`](konuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuk, misafir
 - **Ana Türkçe:** *konuk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [konuk](../temel/konuk.yaml)
 - **Etimoloji:** Eski Türkçe kon- 'konmak, gecelemek' fiilinden konuk (Clauson s. 637; Nişanyan); konak biçimi de aynı fiildendir ve çoğu dilde 'konuk' anlamını taşır (Wiktionary, Kazakça қонақ maddesi). Çuvaşça xăna Fedotov'a göre de aynı köktendir. Darı adı konak ayrı bir köktür.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [konuk](../temel/konuk.md) | En çok topluluğun kullandığı | konuk | konuk |
+| [konuk](../temel/konuk.md) | Ana Türkçe tahmini | konuk | konuk |
+| [konuk](../temel/konuk.md) | En çok kişinin anladığı | konuk | konuk |
 
 ## Kapsam
 

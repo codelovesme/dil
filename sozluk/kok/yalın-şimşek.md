@@ -1,6 +1,6 @@
 # yalın-şimşek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yalın-şimşek.yaml`](yalın-şimşek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yalın-şimşek.yaml`](yalın-şimşek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** alev; şimşek
 - **Ana Türkçe:** *yalïn

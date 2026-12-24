@@ -1,6 +1,6 @@
 # buz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`buz.yaml`](buz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`buz.yaml`](buz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "buz"
 - **Ana Türkçe:** *buŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [buz](../temel/buz.yaml)
 - **Etimoloji:** Ana Türkçe *buŕ. Oğuz'da buz, Kıpçak'ta muz (b > m), Kıpçak-Bulgar boz, Sibirya bus/pus/muus; Çuvaşça păr (Oğur -r).
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [buz](../temel/buz.md) | En çok topluluğun kullandığı | buz | buz |
+| [buz](../temel/buz.md) | Ana Türkçe tahmini | buz | buz |
+| [buz](../temel/buz.md) | En çok kişinin anladığı | buz | buz |
 
 ## Kapsam
 

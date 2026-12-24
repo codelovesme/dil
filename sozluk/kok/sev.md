@@ -1,6 +1,6 @@
 # sev
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sev.yaml`](sev.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sev.yaml`](sev.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sevmek
 - **Ana Türkçe:** *säb-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sev](../temel/sev.yaml), [op](../temel/op.yaml)
 - **Etimoloji:** Ana Türkçe *säb- 'sevmek, hoşlanmak'. Sondaki -b Oğuz (batı) ve Özbekçede -v, Kıpçak dillerinde ünlüyle birleşip -y olmuştur (süy-, söy-). Wiktionary Sahaca иэй- biçimini de buraya koyar; Sahacada 'sevmek' taptaa-'dır ve иэй-'in anlamını doğrulayan kaynak bulunamadığı için tanık olarak alınmadı. Kazakça, Karakalpakça ve Uygurcada 'öpmek' anlamı da vardır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sev-](../temel/sev.md) | En çok topluluğun kullandığı | sav | sav |
+| [sev-](../temel/sev.md) | Ana Türkçe tahmini | sev | sev |
+| [sev-](../temel/sev.md) | En çok kişinin anladığı | sev | sev |
 
 ## Kapsam
 

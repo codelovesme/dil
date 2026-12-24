@@ -1,6 +1,6 @@
 # oruk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oruk.yaml`](oruk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oruk.yaml`](oruk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yol, patika
 - **Köken:** türkçe

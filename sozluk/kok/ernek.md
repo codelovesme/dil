@@ -1,6 +1,6 @@
 # ernek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ernek.yaml`](ernek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ernek.yaml`](ernek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** parmak
 - **Ana Türkçe:** *erŋek

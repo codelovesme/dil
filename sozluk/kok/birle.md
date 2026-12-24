@@ -1,6 +1,6 @@
 # birle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`birle.yaml`](birle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`birle.yaml`](birle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ile, birlikte"
 - **Ana Türkçe:** *birle
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ile](../temel/ile.yaml)
 - **Etimoloji:** bir 'bir' sayısından birle 'birlikte'; Eski Türkçe birle. Bütün kollarda edat ya da ek olarak: bilen, bilan, belän, bile, bla, Kıpçak'ta menen/men (b > m), Türkiye Türkçesi ve Azerbaycan Türkçesinde ile/ilä ve -la; Çuvaşça -pa/-pala.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ile](../temel/ile.md) | En çok topluluğun kullandığı | bile | bile |
+| [ile](../temel/ile.md) | Ana Türkçe tahmini | birle | birle |
+| [ile](../temel/ile.md) | En çok kişinin anladığı | bile | bile |
 
 ## Kapsam
 

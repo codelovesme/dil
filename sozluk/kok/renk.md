@@ -1,6 +1,6 @@
 # renk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`renk.yaml`](renk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`renk.yaml`](renk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** renk
 - **Köken:** alıntı:fa

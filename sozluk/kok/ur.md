@@ -1,6 +1,6 @@
 # ur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ur.yaml`](ur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ur.yaml`](ur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "vurmak"
 - **Ana Türkçe:** *ur-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [vur](../temel/vur.yaml)
 - **Etimoloji:** Ana Türkçe *ur-. Oğuz'da v- ön sesiyle vur-, Kıpçak ve Karluk'ta ur-.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [vur-](../temel/vur.md) | En çok topluluğun kullandığı | ur | ur |
+| [vur-](../temel/vur.md) | En çok kişinin anladığı | ur | ur |
 
 ## Kapsam
 

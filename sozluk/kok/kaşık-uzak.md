@@ -1,6 +1,6 @@
 # kaşık-uzak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaşık-uzak.yaml`](kaşık-uzak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaşık-uzak.yaml`](kaşık-uzak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Kazakçada "uzak"
 - **Köken:** türkçe

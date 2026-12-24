@@ -1,6 +1,6 @@
 # dük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`dük.yaml`](dük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`dük.yaml`](dük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kıl, tüy"
 - **Ana Türkçe:** *tük

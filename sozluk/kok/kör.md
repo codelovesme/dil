@@ -1,6 +1,6 @@
 # kör
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kör.yaml`](kör.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kör.yaml`](kör.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "görmek"
 - **Ana Türkçe:** *kȫr-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gor](../temel/gor.yaml), [bak](../temel/bak.yaml)
 - **Etimoloji:** Ana Türkçe *kȫr- (uzun ö). Oğuz'da k- > g- (gör-), Kıpçak-Bulgar'da ö > ü (kür-), Çuvaşça kur-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gör-](../temel/gor.md) | En çok topluluğun kullandığı | kör | kör |
+| [gör-](../temel/gor.md) | Ana Türkçe tahmini | kör | kör |
+| [gör-](../temel/gor.md) | En çok kişinin anladığı | kör | kör |
 
 ## Kapsam
 

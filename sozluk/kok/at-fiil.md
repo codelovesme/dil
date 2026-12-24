@@ -1,6 +1,6 @@
 # at-fiil
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`at-fiil.yaml`](at-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`at-fiil.yaml`](at-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "atmak"
 - **Ana Türkçe:** *at-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [at](../temel/at.yaml)
 - **Etimoloji:** Ana Türkçe *at-. Oğuz dillerinde, Kırım ve Kafkas Kıpçakçasında 'atmak'; Halaçça hat-.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [at-](../temel/at.md) | En çok kişinin anladığı | at | at |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # çene
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çene.yaml`](çene.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çene.yaml`](çene.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çene"
 - **Köken:** türkçe

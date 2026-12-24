@@ -1,6 +1,6 @@
 # ellig
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ellig.yaml`](ellig.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ellig.yaml`](ellig.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "elli (sayı)"
 - **Ana Türkçe:** *ällig
@@ -8,6 +8,14 @@
 - **Kavramlar:** [elli](../temel/elli.yaml)
 - **Etimoloji:** Ana Türkçe *ällig. Bütün kollarda (elli, ellik, ille, elüü, elig); Çuvaşça allă.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [elli](../temel/elli.md) | En çok topluluğun kullandığı | elli | **ellig** |
+| [elli](../temel/elli.md) | Ana Türkçe tahmini | ellig | ellig |
+| [elli](../temel/elli.md) | En çok kişinin anladığı | elli | elli |
 
 ## Kapsam
 

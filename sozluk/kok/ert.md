@@ -1,6 +1,6 @@
 # ert
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ert.yaml`](ert.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ert.yaml`](ert.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** geçmek
 - **Ana Türkçe:** *ẹrt-

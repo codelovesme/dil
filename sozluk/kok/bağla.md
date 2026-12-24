@@ -1,6 +1,6 @@
 # bağla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bağla.yaml`](bağla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bağla.yaml`](bağla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bağlamak"
 - **Ana Türkçe:** *bā-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bagla](../temel/bagla.yaml), [kapa](../temel/kapa.yaml)
 - **Etimoloji:** Ana Türkçe *bā- 'bağlamak' ve ondan *bāg 'bağ' + -la-. Eski Türkçe ba-; 13. yüzyıldan sonra bağla- yayılır. Saha baay-, Halaç vaa- eski fiilin devamı. Azerbaycancada ve Horasan Türkçesinde 'kapamak' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bağla-](../temel/bagla.md) | En çok topluluğun kullandığı | bağla | bağla |
+| [bağla-](../temel/bagla.md) | Ana Türkçe tahmini | ba | ba |
+| [bağla-](../temel/bagla.md) | En çok kişinin anladığı | bağla | bağla |
 
 ## Kapsam
 

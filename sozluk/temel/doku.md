@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tokı** | toku | [toku](../kok/toku.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tokı** | toku | [toku](../kok/toku.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tokı** | tokı | [toku](../kok/toku.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **toku** | toku | [toku](../kok/toku.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [toku](../kok/toku.md) (seviye 0), [sok](../kok/sok.md) (seviye 0), [ör](../kok/ör.md) (seviye 0), [arğı](../kok/arğı.md) (seviye 0), [tĕrt](../kok/tĕrt.md) (seviye 0) |
 

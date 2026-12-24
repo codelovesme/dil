@@ -1,6 +1,6 @@
 # ek-mış
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-mış.yaml`](ek-mış.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-mış.yaml`](ek-mış.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "öğrenilen geçmiş zaman eki -mIş"
 - **Ana Türkçe:** *-mIš
@@ -8,6 +8,12 @@
 - **Kavramlar:** [ogrenilen-gecmis](../temel/ogrenilen-gecmis.yaml)
 - **Etimoloji:** Oğuz dillerinde (Türkiye, Azerbaycan, Gagauz) öğrenilen geçmiş; Özbek yazı dilinde de var.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öğrenilen geçmiş zaman eki](../ek/ogrenilen-gecmis.md) | En çok kişinin anladığı | mış | **mış / miş / muş / müş** |
 
 ## Kapsam
 

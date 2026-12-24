@@ -1,6 +1,6 @@
 # bedük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bedük.yaml`](bedük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bedük.yaml`](bedük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "büyük"
 - **Ana Türkçe:** *bedük
@@ -8,6 +8,13 @@
 - **Kavramlar:** [buyuk](../temel/buyuk.yaml)
 - **Etimoloji:** bedük 'büyük'; Oğuz dillerinde (büyük, böyük, büük), Halaççada büdük; Çuvaşça pısăk ve Sarı Uygurca pezik'in bu köke bağlanması tartışmalı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [büyük](../temel/buyuk.md) | Ana Türkçe tahmini | büyük | büyük |
+| [büyük](../temel/buyuk.md) | En çok kişinin anladığı | büyük | büyük |
 
 ## Kapsam
 

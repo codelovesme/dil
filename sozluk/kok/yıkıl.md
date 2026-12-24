@@ -1,6 +1,6 @@
 # yıkıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yıkıl.yaml`](yıkıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yıkıl.yaml`](yıkıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yıkılmak, düşmek"
 - **Ana Türkçe:** *yïkïl-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [dus](../temel/dus.yaml)
 - **Etimoloji:** yık- 'yıkmak' fiilinin edilgeni; Kıpçak ve Karluk dillerinde ve Türkmencede asıl 'düşmek' fiili (yığıl-, jığıl-, cığıl-, çığıl-).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düş-](../temel/dus.md) | En çok topluluğun kullandığı | yığıl | yığıl |
 
 ## Kapsam
 

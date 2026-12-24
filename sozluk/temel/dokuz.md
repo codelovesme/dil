@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **toğuz** | toğuz | [tokuz](../kok/tokuz.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tokuz** | tokuz | [tokuz](../kok/tokuz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dokuz** | tokuz | [tokuz](../kok/tokuz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dokuz** | dokuz | [tokuz](../kok/tokuz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tokuz](../kok/tokuz.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.

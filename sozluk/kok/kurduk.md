@@ -1,6 +1,6 @@
 # kurduk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kurduk.yaml`](kurduk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kurduk.yaml`](kurduk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gibi
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # mişe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mişe.yaml`](mişe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mişe.yaml`](mişe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "kaç"
 - **Köken:** türkçe

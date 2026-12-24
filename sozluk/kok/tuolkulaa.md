@@ -1,6 +1,6 @@
 # tuolkulaa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuolkulaa.yaml`](tuolkulaa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tuolkulaa.yaml`](tuolkulaa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** anlamak
 - **Köken:** alıntı:ru

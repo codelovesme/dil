@@ -1,6 +1,6 @@
 # iri
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iri.yaml`](iri.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iri.yaml`](iri.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çürümek"
 - **Köken:** türkçe

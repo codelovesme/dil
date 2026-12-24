@@ -1,6 +1,6 @@
 # koyaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`koyaş.yaml`](koyaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`koyaş.yaml`](koyaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "güneş"
 - **Ana Türkçe:** *kujaĺ
@@ -8,6 +8,12 @@
 - **Kavramlar:** [gunes](../temel/gunes.yaml)
 - **Etimoloji:** Ana Türkçe *kujaĺ 'güneş'. Kıpçak-Bulgar (koyaş), Karay, Özbekçe ve Çuvaşçada (xĕvel) 'güneş'; Eski Türkçe kuyaş 'güneş ışığı, sıcaklık'.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [güneş](../temel/gunes.md) | Ana Türkçe tahmini | koyaş | koyaş |
 
 ## Kapsam
 

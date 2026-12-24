@@ -1,6 +1,6 @@
 # tüs
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tüs.yaml`](tüs.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tüs.yaml`](tüs.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** renk
 - **Ana Türkçe:** *tǖs

@@ -1,6 +1,6 @@
 # edgü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`edgü.yaml`](edgü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`edgü.yaml`](edgü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "iyi"
 - **Ana Türkçe:** *edgü

@@ -1,6 +1,6 @@
 # apa-ayı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`apa-ayı.yaml`](apa-ayı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`apa-ayı.yaml`](apa-ayı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ayı
 - **Ana Türkçe:** *apa
@@ -8,6 +8,12 @@
 - **Kavramlar:** [ayi](../temel/ayi.yaml)
 - **Etimoloji:** Çuvaşça upa, Hakasça aba ve Karahanlıca apa 'ayı' aynı sözdür (Wiktionary, упа maddesi; Fedotov, УПА maddesi; Räsänen s. 1). Asıl anlamı 'ata, baba' olan sözün örtmece kullanımı sayılır.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ayı](../temel/ayi.md) | Ana Türkçe tahmini | apa | apa |
 
 ## Kapsam
 

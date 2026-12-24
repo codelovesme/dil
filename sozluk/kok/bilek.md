@@ -1,6 +1,6 @@
 # bilek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bilek.yaml`](bilek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bilek.yaml`](bilek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bilek; dirsek
 - **Köken:** türkçe

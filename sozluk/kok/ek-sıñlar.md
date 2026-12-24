@@ -1,6 +1,6 @@
 # ek-sıñlar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-sıñlar.yaml`](ek-sıñlar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-sıñlar.yaml`](ek-sıñlar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "2. çoğul kişi eki -sIñlAr (senli çoğul)"
 - **Köken:** türkçe

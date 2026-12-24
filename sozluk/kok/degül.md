@@ -1,12 +1,18 @@
 # degül
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`degül.yaml`](degül.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`degül.yaml`](degül.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** değil
 - **Köken:** türkçe
 - **Kavramlar:** [degil](../temel/degil.yaml)
 - **Etimoloji:** Kâşgarlı'ya göre Oğuzca tegül, Argu dilindeki dāġ ol 'değil o' sözünden alınmıştır (Kaş. III 153). Clauson bunu halk etimolojisine benzetir ama doğru olabileceğini söyler; kelimeyi 'Batılı' sayar (s. 480).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [değil](../temel/degil.md) | En çok kişinin anladığı | degil | degil |
 
 ## Kapsam
 

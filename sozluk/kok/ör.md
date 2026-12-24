@@ -1,6 +1,6 @@
 # ör
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ör.yaml`](ör.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ör.yaml`](ör.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "örmek"
 - **Ana Türkçe:** *ȫr-

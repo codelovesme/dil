@@ -1,6 +1,6 @@
 # tur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tur.yaml`](tur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tur.yaml`](tur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "durmak, kalkmak"
 - **Ana Türkçe:** *tur-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tur](../temel/tur.yaml)
 - **Etimoloji:** Ana Türkçe *tur-. Oğuz'da t- > d- (dur-), Kıpçak-Bulgar'da u > o (tor-), Çuvaşça tăr-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dur-/tur-](../temel/tur.md) | En çok topluluğun kullandığı | tur | tur |
+| [dur-/tur-](../temel/tur.md) | Ana Türkçe tahmini | tur | tur |
+| [dur-/tur-](../temel/tur.md) | En çok kişinin anladığı | tur | tur |
 
 ## Kapsam
 

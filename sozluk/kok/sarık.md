@@ -1,6 +1,6 @@
 # sarık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sarık.yaml`](sarık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sarık.yaml`](sarık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** koyun
 - **Ana Türkçe:** *sarïk
@@ -8,6 +8,12 @@
 - **Kavramlar:** [koyun](../temel/koyun.yaml)
 - **Etimoloji:** Wiktionary Ana Türkçe *sarïk 'koyun' kurar. Volga-Ural dillerinde (Çuvaş, Tatar, Başkurt) günlük kelimedir; Karakalpakçada bir koyun cinsinin adıdır. Clauson'da ve Wilkens'te tanığı bulunamadı; yalnız Volga-Ural'da yaygın olduğu için bölge içinde yayılmış (Bulgarca-Çuvaşça ile Tatarca-Başkurtça arasında ödünç) olabilir. Bu yüzden Çuvaşça biçim kesin miras diye işaretlenmedi.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [koyun](../temel/koyun.md) | Ana Türkçe tahmini | sarık | sarık |
 
 ## Kapsam
 

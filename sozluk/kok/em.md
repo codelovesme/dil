@@ -1,6 +1,6 @@
 # em
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`em.yaml`](em.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`em.yaml`](em.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "emmek (meme)"
 - **Ana Türkçe:** *em-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [em](../temel/em.yaml)
 - **Etimoloji:** Ana Türkçe *em- 'emmek (çocuk memeyi)'. DLT'den beri; bugün Oğuz, Karaçay, Karay, Kırım Tatar, Sarı Uygur dillerinde ve Sahada asıl 'emmek' fiili; Çuvaşça ĕm-.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [em-](../temel/em.md) | Ana Türkçe tahmini | em | em |
+| [em-](../temel/em.md) | En çok kişinin anladığı | em | em |
 
 ## Kapsam
 

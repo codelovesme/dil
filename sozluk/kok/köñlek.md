@@ -1,6 +1,6 @@
 # köñlek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köñlek.yaml`](köñlek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köñlek.yaml`](köñlek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gömlek
 - **Ana Türkçe:** *köŋläk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gomlek](../temel/gomlek.yaml)
 - **Etimoloji:** Eski Türkçe köŋül 'gönül, göğüs' adından *köŋläk 'göğsü örten giysi, gömlek' (Clauson s. 732; Nişanyan; Wiktionary).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gömlek](../temel/gomlek.md) | En çok topluluğun kullandığı | köylek | köylek |
+| [gömlek](../temel/gomlek.md) | Ana Türkçe tahmini | köñlek | köñlek |
+| [gömlek](../temel/gomlek.md) | En çok kişinin anladığı | gömlek | gömlek |
 
 ## Kapsam
 

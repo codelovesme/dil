@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **böri** | börü | [börü](../kok/börü.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **böri** | börü | [börü](../kok/börü.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **böri** | böri | [börü](../kok/börü.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **böri** | börü | [börü](../kok/börü.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [börü](../kok/börü.md) (seviye 0), [karışkır](../kok/karışkır.md) (seviye 0), [kurt](../kok/kurt.md) (seviye 0) |
 

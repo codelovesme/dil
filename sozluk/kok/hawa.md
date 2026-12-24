@@ -1,6 +1,6 @@
 # hawa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`hawa.yaml`](hawa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`hawa.yaml`](hawa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** evet
 - **Köken:** belirsiz

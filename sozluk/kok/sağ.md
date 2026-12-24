@@ -1,6 +1,6 @@
 # sağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sağ.yaml`](sağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sağ.yaml`](sağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sağ (yön); sağlam"
 - **Ana Türkçe:** *sāg

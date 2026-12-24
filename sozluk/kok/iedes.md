@@ -1,6 +1,6 @@
 # iedes
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iedes.yaml`](iedes.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iedes.yaml`](iedes.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "yanak"
 - **Köken:** türkçe

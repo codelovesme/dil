@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yığıl** | yığıl | [yıkıl](../kok/yıkıl.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tüş** | tüş | [tüş](../kok/tüş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **düş** | tüş | [tüş](../kok/tüş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **düş** | düş | [tüş](../kok/tüş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tüş](../kok/tüş.md) (seviye 0), [yıkıl](../kok/yıkıl.md) (seviye 0), [ük](../kok/ük.md) (seviye 0), [añnal](../kok/añnal.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.

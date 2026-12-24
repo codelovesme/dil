@@ -1,6 +1,6 @@
 # yañı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yañı.yaml`](yañı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yañı.yaml`](yañı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yeni"
 - **Ana Türkçe:** *yaŋï
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yeni](../temel/yeni.yaml)
 - **Etimoloji:** Ana Türkçe *yaŋï. Oğuz'da ñ > n (yeni), Kıpçak'ta jaña, Güney Sibirya'da naa/ñaa, Sahaca saña, Çuvaşça şĕnĕ.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yeni](../temel/yeni.md) | En çok topluluğun kullandığı | yañı | yañı |
+| [yeni](../temel/yeni.md) | Ana Türkçe tahmini | yañı | yañı |
+| [yeni](../temel/yeni.md) | En çok kişinin anladığı | yeñi | yeñi |
 
 ## Kapsam
 

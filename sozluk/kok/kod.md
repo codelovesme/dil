@@ -1,6 +1,6 @@
 # kod
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kod.yaml`](kod.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kod.yaml`](kod.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** koymak, bırakmak
 - **Ana Türkçe:** *kōd-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [koy](../temel/koy.yaml)
 - **Etimoloji:** Eski Türkçe kod- 'aşağı koymak, bırakmak, vazgeçmek' (Clauson s. 595; Wiktionary *ko- + -d diye çözümler). Bugün hemen her yerde koy-; Çuvaşça xur- (d > r), Sarı Uygurca kuz- eski -d-'yi gösterir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [koy-](../temel/koy.md) | En çok topluluğun kullandığı | koy | koy |
+| [koy-](../temel/koy.md) | Ana Türkçe tahmini | kod | kod |
+| [koy-](../temel/koy.md) | En çok kişinin anladığı | koy | koy |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # yel
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yel.yaml`](yel.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yel.yaml`](yel.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yel, rüzgâr"
 - **Ana Türkçe:** *yẹl
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yel](../temel/yel.yaml)
 - **Etimoloji:** Ana Türkçe *yẹl. Kıpçak'ta jel, cel; Güney Sibirya'da çil; Çuvaşça şil. Türkiye Türkçesinde Farsça rüzgâr yaygınlaşmış.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yel](../temel/yel.md) | En çok topluluğun kullandığı | yel | yel |
+| [yel](../temel/yel.md) | Ana Türkçe tahmini | yel | yel |
+| [yel](../temel/yel.md) | En çok kişinin anladığı | yel | yel |
 
 ## Kapsam
 

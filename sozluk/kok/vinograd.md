@@ -1,6 +1,6 @@
 # vinograd
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`vinograd.yaml`](vinograd.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`vinograd.yaml`](vinograd.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** üzüm
 - **Köken:** alıntı:ru

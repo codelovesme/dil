@@ -1,6 +1,6 @@
 # ek-sa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-sa.yaml`](ek-sa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-sa.yaml`](ek-sa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "şart eki -sA"
 - **Ana Türkçe:** *-sA
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sart](../temel/sart.yaml)
 - **Etimoloji:** Ana Türkçe *-sA. Bütün kollarda; Başkurtça ha, Altay ve Tuva za; Çuvaşça -san.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [şart eki](../ek/sart.md) | En çok topluluğun kullandığı | sa | **sa / se** |
+| [şart eki](../ek/sart.md) | Ana Türkçe tahmini | sa | **sa / se** |
+| [şart eki](../ek/sart.md) | En çok kişinin anladığı | sa | **sa / se** |
 
 ## Kapsam
 

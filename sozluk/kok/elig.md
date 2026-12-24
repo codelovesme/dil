@@ -1,6 +1,6 @@
 # elig
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`elig.yaml`](elig.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`elig.yaml`](elig.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "el"
 - **Ana Türkçe:** *ẹlig
@@ -8,6 +8,12 @@
 - **Kavramlar:** [el](../temel/el.yaml)
 - **Etimoloji:** Ana Türkçe *ẹlig 'el'; Eski Türkçe elig. Oğuz dillerinde el, Kuman el, Sahaca ve Dolganca ilii, Çuvaşça ală.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [el](../temel/el.md) | Ana Türkçe tahmini | el | el |
 
 ## Kapsam
 

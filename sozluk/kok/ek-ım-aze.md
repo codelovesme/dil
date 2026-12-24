@@ -1,6 +1,6 @@
 # ek-ım-aze
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ım-aze.yaml`](ek-ım-aze.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ım-aze.yaml`](ek-ım-aze.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Azerbaycan Türkçesinde "1. tekil istek eki -(y)Im"
 - **Köken:** türkçe

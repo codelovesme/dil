@@ -1,6 +1,6 @@
 # buolbatax
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`buolbatax.yaml`](buolbatax.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`buolbatax.yaml`](buolbatax.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "değil"
 - **Köken:** türkçe

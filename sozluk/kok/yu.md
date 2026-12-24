@@ -1,6 +1,6 @@
 # yu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yu.yaml`](yu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yu.yaml`](yu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yıkamak"
 - **Ana Türkçe:** *yū-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yika](../temel/yika.yaml)
 - **Etimoloji:** Ana Türkçe *yū- (uzun u). Baştaki y- dillere göre j-, ç-, d-, Sahacada s-, Çuvaşçada ş- olur; Türkiye Türkçesinde yu- 'yıkamak' (yunmak) ağızlarda.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yıka-](../temel/yika.md) | En çok topluluğun kullandığı | yu | yu |
+| [yıka-](../temel/yika.md) | Ana Türkçe tahmini | yu | yu |
+| [yıka-](../temel/yika.md) | En çok kişinin anladığı | yu | yu |
 
 ## Kapsam
 

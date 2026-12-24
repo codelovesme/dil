@@ -1,6 +1,6 @@
 # sıtıy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sıtıy.yaml`](sıtıy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sıtıy.yaml`](sıtıy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çürümek, kokmak"
 - **Köken:** türkçe

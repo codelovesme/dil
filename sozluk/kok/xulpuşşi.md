@@ -1,6 +1,6 @@
 # xulpuşşi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xulpuşşi.yaml`](xulpuşşi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xulpuşşi.yaml`](xulpuşşi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "omuz"
 - **Köken:** türkçe

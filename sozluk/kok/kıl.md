@@ -1,6 +1,6 @@
 # kıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıl.yaml`](kıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıl.yaml`](kıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kılmak, yapmak
 - **Ana Türkçe:** *kïl-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [et](../temel/et.yaml), [yap](../temel/yap.yaml)
 - **Etimoloji:** Ana Türkçe *kïl-; Eski Türkçenin asıl 'yapmak' fiili. Bugün Özbekçe ve Tuvacada asıl, öteki dillerde yardımcı fiil.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yap-](../temel/yap.md) | Ana Türkçe tahmini | kil | kil |
 
 ## Kapsam
 

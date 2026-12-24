@@ -1,6 +1,6 @@
 # çaaban
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çaaban.yaml`](çaaban.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çaaban.yaml`](çaaban.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Halaççada "ırmak"
 - **Köken:** türkçe

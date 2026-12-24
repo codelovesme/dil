@@ -1,6 +1,6 @@
 # ek-a-simdi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-a-simdi.yaml`](ek-a-simdi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-a-simdi.yaml`](ek-a-simdi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "şimdiki-geniş zaman eki -A"
 - **Ana Türkçe:** *-A
@@ -8,6 +8,13 @@
 - **Kavramlar:** [simdiki-zaman](../temel/simdiki-zaman.yaml)
 - **Etimoloji:** Zarf-fiil -A ile kişi eki: Kıpçak, Karluk ve Saha dillerinde şimdiki ve geniş zaman. Uygurcada a > i.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [şimdiki zaman eki](../ek/simdiki-zaman.md) | En çok topluluğun kullandığı | a | **a / e** |
+| [şimdiki zaman eki](../ek/simdiki-zaman.md) | Ana Türkçe tahmini | a | **a / e** |
 
 ## Kapsam
 

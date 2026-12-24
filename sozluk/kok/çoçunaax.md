@@ -1,6 +1,6 @@
 # çoçunaax
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çoçunaax.yaml`](çoçunaax.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çoçunaax.yaml`](çoçunaax.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sarımsak
 - **Köken:** belirsiz

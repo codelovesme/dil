@@ -1,6 +1,6 @@
 # geme
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`geme.yaml`](geme.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`geme.yaml`](geme.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** fare
 - **Köken:** belirsiz

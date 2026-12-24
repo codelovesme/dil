@@ -1,6 +1,6 @@
 # yüñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yüñ.yaml`](yüñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yüñ.yaml`](yüñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yün, ince tüy"
 - **Ana Türkçe:** *yüŋ

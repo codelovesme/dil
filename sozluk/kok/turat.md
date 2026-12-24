@@ -1,6 +1,6 @@
 # turat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`turat.yaml`](turat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`turat.yaml`](turat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "dal"
 - **Köken:** türkçe

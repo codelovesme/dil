@@ -1,6 +1,6 @@
 # micä
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`micä.yaml`](micä.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`micä.yaml`](micä.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kirpik
 - **Köken:** alıntı:fa

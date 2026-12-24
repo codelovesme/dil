@@ -1,6 +1,6 @@
 # rüya
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`rüya.yaml`](rüya.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`rüya.yaml`](rüya.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düş, rüya
 - **Köken:** alıntı:ar

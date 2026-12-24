@@ -1,6 +1,6 @@
 # zahmat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`zahmat.yaml`](zahmat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`zahmat.yaml`](zahmat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** iş, emek
 - **Köken:** alıntı:ar

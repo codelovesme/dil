@@ -1,6 +1,6 @@
 # as-it
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`as-it.yaml`](as-it.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`as-it.yaml`](as-it.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "itmek"
 - **Köken:** türkçe

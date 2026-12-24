@@ -1,6 +1,6 @@
 # kança
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kança.yaml`](kança.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kança.yaml`](kança.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ne kadar, kaç
 - **Köken:** türkçe

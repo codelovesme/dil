@@ -1,6 +1,6 @@
 # üör
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üör.yaml`](üör.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üör.yaml`](üör.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sevinmek
 - **Köken:** belirsiz

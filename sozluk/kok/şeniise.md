@@ -1,6 +1,6 @@
 # şeniise
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şeniise.yaml`](şeniise.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şeniise.yaml`](şeniise.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buğday
 - **Köken:** alıntı:ru

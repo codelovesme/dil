@@ -1,6 +1,6 @@
 # alama
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`alama.yaml`](alama.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`alama.yaml`](alama.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Başkurtçada "kötü"
 - **Köken:** türkçe

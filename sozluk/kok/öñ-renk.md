@@ -1,6 +1,6 @@
 # öñ-renk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öñ-renk.yaml`](öñ-renk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öñ-renk.yaml`](öñ-renk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** renk; yüz rengi, görünüş; yüz
 - **Ana Türkçe:** *öŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [renk](../temel/renk.yaml), [yuz](../temel/yuz.yaml)
 - **Etimoloji:** Eski Türkçe öŋ 'renk; dış görünüş' (Clauson s. 167; Wilkens öŋ). Tatarintsev ile Sevortyan sözü öŋ 'ön, yüz' ile aynı kökten sayar. Moğolca öngge 'renk' ile benzerliği bilinir; yönü tartışmalıdır (Tatarintsev, өң I maddesi). Karakalpakçada 'yüz' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [renk](../temel/renk.md) | En çok topluluğun kullandığı | öñ | öñ |
+| [renk](../temel/renk.md) | Ana Türkçe tahmini | öñ | öñ |
+| [renk](../temel/renk.md) | En çok kişinin anladığı | öñ | öñ |
 
 ## Kapsam
 

@@ -1,12 +1,19 @@
 # kökrek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kökrek.yaml`](kökrek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kökrek.yaml`](kökrek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "göğüs"
 - **Köken:** türkçe
 - **Kavramlar:** [gogus](../temel/gogus.yaml)
 - **Etimoloji:** kökrek/kökürek 'göğüs'; Kıpçak, Karluk ve Türkmen dillerinde asıl kelime. kögüz ile ilişkisi bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [göğüs](../temel/gogus.md) | En çok topluluğun kullandığı | kökräk | **kökrek** |
+| [göğüs](../temel/gogus.md) | Ana Türkçe tahmini | kökräk | kökräk |
 
 ## Kapsam
 

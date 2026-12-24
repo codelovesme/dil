@@ -1,6 +1,6 @@
 # toz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`toz.yaml`](toz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`toz.yaml`](toz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "toz"
 - **Ana Türkçe:** *tōŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [toz](../temel/toz.yaml)
 - **Etimoloji:** Ana Türkçe *tōŕ; çoğu dilde -An ekli türevle tozan, tuzan, tozın. Oğuz'da toz.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [toz](../temel/toz.md) | En çok topluluğun kullandığı | toz | toz |
+| [toz](../temel/toz.md) | Ana Türkçe tahmini | toz | toz |
+| [toz](../temel/toz.md) | En çok kişinin anladığı | toz | toz |
 
 ## Kapsam
 

@@ -1,12 +1,18 @@
 # odun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`odun.yaml`](odun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`odun.yaml`](odun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "odun"
 - **Köken:** türkçe
 - **Kavramlar:** [odun](../temel/odun.yaml)
 - **Etimoloji:** Eski Türkçe otuñ 'yakacak odun' (Clauson s. 60; Wilkens; Dankoff ve Kelly, madde 79). Yapısı bu çalışmada araştırılmadı.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [odun](../temel/odun.md) | Ana Türkçe tahmini | otuñ | otuñ |
 
 ## Kapsam
 

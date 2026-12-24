@@ -1,6 +1,6 @@
 # körpe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`körpe.yaml`](körpe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`körpe.yaml`](körpe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yorgan; (kuzu derisinden) örtü
 - **Ana Türkçe:** *körpe

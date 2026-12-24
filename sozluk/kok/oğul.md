@@ -1,6 +1,6 @@
 # oğul
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oğul.yaml`](oğul.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oğul.yaml`](oğul.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** oğul, çocuk
 - **Ana Türkçe:** *ogul
@@ -8,6 +8,14 @@
 - **Kavramlar:** [cocuk](../temel/cocuk.yaml), [ogul](../temel/ogul.yaml)
 - **Etimoloji:** Ana Türkçe *ogul 'çocuk', özellikle erkek çocuk. Tekilde 'oğul', çoğulda (oğlan) 'çocuklar' anlamı eskidir (Clauson). Kıpçak ve Sibirya dillerinde -ğ- erimiştir: ul, uul, ool, Sahaca uol. Çuvaşça ıvăl. Kumukça ulan, çokluk/küçültme biçimi oğlan'dandır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [oğul](../temel/ogul.md) | En çok topluluğun kullandığı | oğul | oğul |
+| [oğul](../temel/ogul.md) | Ana Türkçe tahmini | oğul | oğul |
+| [oğul](../temel/ogul.md) | En çok kişinin anladığı | oğul | oğul |
 
 ## Kapsam
 

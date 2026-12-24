@@ -1,6 +1,6 @@
 # tazıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tazıl.yaml`](tazıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tazıl.yaml`](tazıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kök" (Altay-Sayan)
 - **Köken:** türkçe

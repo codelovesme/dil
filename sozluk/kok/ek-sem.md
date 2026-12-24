@@ -1,6 +1,6 @@
 # ek-sem
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-sem.yaml`](ek-sem.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-sem.yaml`](ek-sem.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "çoğul eki"
 - **Köken:** türkçe

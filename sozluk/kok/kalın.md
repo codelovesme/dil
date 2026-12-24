@@ -1,6 +1,6 @@
 # kalın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kalın.yaml`](kalın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kalın.yaml`](kalın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kalın"
 - **Ana Türkçe:** *kalïŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kalin](../temel/kalin.yaml)
 - **Etimoloji:** Ana Türkçe *kalïŋ. Göktürkçeden beri; bütün kollarda (kalıñ, xalın, kılın); Çuvaşça xulăn.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kalın](../temel/kalin.md) | En çok topluluğun kullandığı | kalın | kalın |
+| [kalın](../temel/kalin.md) | Ana Türkçe tahmini | kalın | kalın |
+| [kalın](../temel/kalin.md) | En çok kişinin anladığı | kalın | kalın |
 
 ## Kapsam
 

@@ -1,12 +1,18 @@
 # ek-yor
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-yor.yaml`](ek-yor.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-yor.yaml`](ek-yor.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Türkiye Türkçesinde "şimdiki zaman eki -(I)yor"
 - **Köken:** türkçe
 - **Kavramlar:** [simdiki-zaman](../temel/simdiki-zaman.yaml)
 - **Etimoloji:** Türkiye Türkçesi -(I)yor; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [şimdiki zaman eki](../ek/simdiki-zaman.md) | En çok kişinin anladığı | ıyor | **ıyor / iyor / uyor / üyor** |
 
 ## Kapsam
 

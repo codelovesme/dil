@@ -1,6 +1,6 @@
 # öpke
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öpke.yaml`](öpke.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öpke.yaml`](öpke.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** akciğer; öfke
 - **Ana Türkçe:** *öpke
@@ -8,6 +8,14 @@
 - **Kavramlar:** [akciger](../temel/akciger.yaml)
 - **Etimoloji:** Ana Türkçe *öpke 'akciğer; öfke' (Räsänen s. 373; Wiktionary). Türkçe öfke aynı sözdür. Türkmence öyken, Salarca öxen ve eski Osmanlıca öyken de Räsänen ile Wiktionary'ye göre buradandır.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [akciğer](../temel/akciger.md) | En çok topluluğun kullandığı | öpke | öpke |
+| [akciğer](../temel/akciger.md) | Ana Türkçe tahmini | öpke | öpke |
+| [akciğer](../temel/akciger.md) | En çok kişinin anladığı | öpke | öpke |
 
 ## Kapsam
 

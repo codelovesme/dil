@@ -1,6 +1,6 @@
 # tik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tik.yaml`](tik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tik.yaml`](tik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dikmek"
 - **Ana Türkçe:** *tik-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dik](../temel/dik.yaml)
 - **Etimoloji:** Ana Türkçe *tik- 'dikmek'. Bütün kollarda (tik-, tek-, tĕk-, dik-); Sahaca tik-.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dik- (dikiş)](../temel/dik.md) | En çok topluluğun kullandığı | tik | tik |
+| [dik- (dikiş)](../temel/dik.md) | Ana Türkçe tahmini | tik | tik |
+| [dik- (dikiş)](../temel/dik.md) | En çok kişinin anladığı | tik | tik |
 
 ## Kapsam
 

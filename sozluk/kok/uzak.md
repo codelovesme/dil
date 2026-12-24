@@ -1,12 +1,18 @@
 # uzak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uzak.yaml`](uzak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uzak.yaml`](uzak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "uzak"
 - **Köken:** türkçe
 - **Kavramlar:** [uzak](../temel/uzak.yaml)
 - **Etimoloji:** uzak (uza- 'uzamak' + -k; uzun ile aynı kökten). Oğuz, Karluk, Kıpçak ve Altay dillerinde.
 - **En eski tanık:** 13. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [uzak](../temel/uzak.md) | En çok kişinin anladığı | uzak | uzak |
 
 ## Kapsam
 

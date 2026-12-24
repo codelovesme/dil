@@ -1,6 +1,6 @@
 # olur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`olur.yaml`](olur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`olur.yaml`](olur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "oturmak"
 - **Ana Türkçe:** *olur-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [otur](../temel/otur.yaml), [yasa](../temel/yasa.yaml)
 - **Etimoloji:** Ana Türkçe *olur-; Eski Türkçe olur-. Birçok dilde tur- ile birleşerek oltur-, otur- olmuştur. Sayan ve Sahaca olur-/olor- eski biçimi korur; Çuvaşça lar-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [otur-](../temel/otur.md) | En çok topluluğun kullandığı | olur | olur |
+| [otur-](../temel/otur.md) | Ana Türkçe tahmini | olur | olur |
+| [otur-](../temel/otur.md) | En çok kişinin anladığı | otur | otur |
 
 ## Kapsam
 

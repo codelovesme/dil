@@ -1,6 +1,6 @@
 # kuş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuş.yaml`](kuş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuş.yaml`](kuş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kuş"
 - **Ana Türkçe:** *kuĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kus](../temel/kus.yaml), [tavuk](../temel/tavuk.yaml), [ordek](../temel/ordek.yaml), [serce](../temel/serce.yaml)
 - **Etimoloji:** Ana Türkçe *kuĺ. Kıpçak'ta kus, Kıpçak-Bulgar koş, Hakasça xus. Altayca ve Şorcada 'tavuk' için de kullanılır. Sahaca ve Dolgancada kus 'ördek' anlamına daralmıştır (Wiktionary, кус maddeleri). Halaçça ve komşu bir Oğuz ağzında kaynağımız 'serçe' için de verir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kuş](../temel/kus.md) | En çok topluluğun kullandığı | kuş | kuş |
+| [kuş](../temel/kus.md) | Ana Türkçe tahmini | kuş | kuş |
+| [kuş](../temel/kus.md) | En çok kişinin anladığı | kuş | kuş |
 
 ## Kapsam
 

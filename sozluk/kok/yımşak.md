@@ -1,6 +1,6 @@
 # yımşak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yımşak.yaml`](yımşak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yımşak.yaml`](yımşak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yumuşak"
 - **Ana Türkçe:** *yïmšak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yumusak](../temel/yumusak.yaml)
 - **Etimoloji:** Ana Türkçe *yïmšak. Bütün kollarda (yumşak, jumsak, çımçak, nımzax).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yumuşak](../temel/yumusak.md) | En çok topluluğun kullandığı | yumşak | yumşak |
+| [yumuşak](../temel/yumusak.md) | Ana Türkçe tahmini | yumşak | yumşak |
+| [yumuşak](../temel/yumusak.md) | En çok kişinin anladığı | yumşak | yumşak |
 
 ## Kapsam
 

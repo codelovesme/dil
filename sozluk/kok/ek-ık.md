@@ -1,6 +1,6 @@
 # ek-ık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ık.yaml`](ek-ık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ık.yaml`](ek-ık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Azerbaycan Türkçesinde "1. çoğul kişi eki -(y)Iq"
 - **Köken:** türkçe

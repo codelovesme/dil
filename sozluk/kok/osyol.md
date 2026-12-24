@@ -1,6 +1,6 @@
 # osyol
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`osyol.yaml`](osyol.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`osyol.yaml`](osyol.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eşek
 - **Köken:** alıntı:ru

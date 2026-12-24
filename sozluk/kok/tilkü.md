@@ -1,6 +1,6 @@
 # tilkü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tilkü.yaml`](tilkü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tilkü.yaml`](tilkü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tilki
 - **Ana Türkçe:** *tilkü
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tilki](../temel/tilki.yaml)
 - **Etimoloji:** Ana Türkçe *tilkü 'tilki' (Clauson s. 498; Nişanyan; Wiktionary). Çuvaşça tilĕ, Fedotov'un da gösterdiği gibi aynı köktendir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tilki](../temel/tilki.md) | En çok topluluğun kullandığı | tilki | tilki |
+| [tilki](../temel/tilki.md) | Ana Türkçe tahmini | tilkü | tilkü |
+| [tilki](../temel/tilki.md) | En çok kişinin anladığı | tilki | tilki |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # çomak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çomak.yaml`](çomak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çomak.yaml`](çomak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çomak, sopa"
 - **Köken:** türkçe

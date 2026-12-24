@@ -1,6 +1,6 @@
 # aşa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aşa.yaml`](aşa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aşa.yaml`](aşa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yemek (yemek yemek)"
 - **Ana Türkçe:** *aša-

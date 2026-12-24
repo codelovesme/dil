@@ -1,6 +1,6 @@
 # ük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ük.yaml`](ük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ük.yaml`](ük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "düşmek"
 - **Köken:** türkçe

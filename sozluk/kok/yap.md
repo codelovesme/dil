@@ -1,6 +1,6 @@
 # yap
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yap.yaml`](yap.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yap.yaml`](yap.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yapmak; (asıl) kapamak, örtmek
 - **Ana Türkçe:** *yap-
@@ -8,6 +8,17 @@
 - **Kavramlar:** [et](../temel/et.yaml), [ort](../temel/ort.yaml), [yap](../temel/yap.yaml), [kapa](../temel/kapa.yaml)
 - **Etimoloji:** yap- 'yapmak, örtmek'; Kırım Tatarcasında ve Türkiye Türkçesinde 'yapmak'. Asıl anlamı 'kapamak, örtmek, inşa etmek'; 'yapmak, etmek' anlamına genişlemesi 13. yüzyıldan sonradır ve Oğuzcaya özgüdür (Nişanyan). Öbür dillerde hâlâ 'örtmek'tir. Türkçe ve Azerbaycanca dışındaki dillerin çoğunda 'kapamak' için bugün de asıl fiildir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kapa-](../temel/kapa.md) | En çok topluluğun kullandığı | yap | yap |
+| [ört-](../temel/ort.md) | En çok topluluğun kullandığı | yap | yap |
+| [ört-](../temel/ort.md) | Ana Türkçe tahmini | yap | yap |
+| [kapa-](../temel/kapa.md) | En çok kişinin anladığı | yap | yap |
+| [ört-](../temel/ort.md) | En çok kişinin anladığı | yap | yap |
+| [yap-](../temel/yap.md) | En çok kişinin anladığı | yap | yap |
 
 ## Kapsam
 

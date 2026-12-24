@@ -1,6 +1,6 @@
 # topluluk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`topluluk.yaml`](topluluk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`topluluk.yaml`](topluluk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** topluluk
 - **Köken:** türkçe

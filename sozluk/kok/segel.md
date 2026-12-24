@@ -1,6 +1,6 @@
 # segel
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`segel.yaml`](segel.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`segel.yaml`](segel.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "çene"
 - **Köken:** türkçe

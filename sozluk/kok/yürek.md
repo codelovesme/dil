@@ -1,6 +1,6 @@
 # yürek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yürek.yaml`](yürek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yürek.yaml`](yürek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yürek"
 - **Ana Türkçe:** *yürek
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yurek](../temel/yurek.yaml)
 - **Etimoloji:** Ana Türkçe *yürek. Baştaki y- dillere göre j-, c-, ç-, d-, Sahacada s-, Dolgancada h-, Çuvaşçada ç- olur; Oğuz'da (Azerbaycan, Gagavuz) düşer.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yürek](../temel/yurek.md) | En çok topluluğun kullandığı | yürek | yürek |
+| [yürek](../temel/yurek.md) | Ana Türkçe tahmini | yürek | yürek |
+| [yürek](../temel/yurek.md) | En çok kişinin anladığı | yürek | yürek |
 
 ## Kapsam
 

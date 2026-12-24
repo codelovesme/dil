@@ -1,6 +1,6 @@
 # yoldaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yoldaş.yaml`](yoldaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yoldaş.yaml`](yoldaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yol arkadaşı; koca
 - **Köken:** türkçe

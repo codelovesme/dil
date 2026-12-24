@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **emes** | emes | [ermez](../kok/ermez.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ermez** | ermez | [ermez](../kok/ermez.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **degil** | tegil | [degül](../kok/degül.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **degil** | degil | [degül](../kok/degül.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [degül](../kok/degül.md) (seviye 0), [ermez](../kok/ermez.md) (seviye 0), [buolbatax](../kok/buolbatax.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.

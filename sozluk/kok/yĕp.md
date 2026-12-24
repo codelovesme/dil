@@ -1,6 +1,6 @@
 # yĕp
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yĕp.yaml`](yĕp.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yĕp.yaml`](yĕp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** iğne
 - **Köken:** belirsiz

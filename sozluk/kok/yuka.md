@@ -1,6 +1,6 @@
 # yuka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yuka.yaml`](yuka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yuka.yaml`](yuka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ince (yassı şey)"
 - **Ana Türkçe:** *yuka
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ince](../temel/ince.yaml)
 - **Etimoloji:** Ana Türkçe *yuka 'ince (kâğıt, kumaş gibi)'; bazı dillerde yupka. Kıpçak, Karluk, Kırgız, Sibirya dillerinde; Çuvaşça şuğa.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ince](../temel/ince.md) | En çok topluluğun kullandığı | yuka | yuka |
+| [ince](../temel/ince.md) | Ana Türkçe tahmini | yuka | yuka |
+| [ince](../temel/ince.md) | En çok kişinin anladığı | yuka | yuka |
 
 ## Kapsam
 

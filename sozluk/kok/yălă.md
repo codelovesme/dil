@@ -1,6 +1,6 @@
 # yălă
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yălă.yaml`](yălă.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yălă.yaml`](yălă.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düğüm; ilmek
 - **Köken:** türkçe

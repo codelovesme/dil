@@ -1,6 +1,6 @@
 # oñna
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oñna.yaml`](oñna.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oñna.yaml`](oñna.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "anlamak, bilmek"
 - **Köken:** türkçe

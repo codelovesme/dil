@@ -1,6 +1,6 @@
 # ket
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ket.yaml`](ket.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ket.yaml`](ket.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gitmek, ayrılmak"
 - **Ana Türkçe:** *ket-

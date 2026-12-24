@@ -1,6 +1,6 @@
 # cahil
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`cahil.yaml`](cahil.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`cahil.yaml`](cahil.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** genç
 - **Köken:** alıntı:ar

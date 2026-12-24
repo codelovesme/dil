@@ -1,6 +1,6 @@
 # ek-ıp
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ıp.yaml`](ek-ıp.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ıp.yaml`](ek-ıp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "zarf-fiil eki -(I)p"
 - **Ana Türkçe:** *-(I)p
@@ -8,6 +8,14 @@
 - **Kavramlar:** [zarf-fiil-ip](../temel/zarf-fiil-ip.yaml)
 - **Etimoloji:** Bütün Ortak Türkçe dillerinde; Azerbaycan ve Özbekte sonda b.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [zarf-fiil eki -(I)p](../ek/zarf-fiil-ip.md) | En çok topluluğun kullandığı | ıp | **ıp / ip / up / üp** |
+| [zarf-fiil eki -(I)p](../ek/zarf-fiil-ip.md) | Ana Türkçe tahmini | ıp | **ıp / ip / up / üp** |
+| [zarf-fiil eki -(I)p](../ek/zarf-fiil-ip.md) | En çok kişinin anladığı | ıp | **ıp / ip / up / üp** |
 
 ## Kapsam
 

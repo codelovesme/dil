@@ -1,6 +1,6 @@
 # kelin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kelin.yaml`](kelin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kelin.yaml`](kelin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gelin; karı
 - **Ana Türkçe:** *kẹlin

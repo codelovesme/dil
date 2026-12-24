@@ -1,6 +1,6 @@
 # en-gir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`en-gir.yaml`](en-gir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`en-gir.yaml`](en-gir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Başkurt, Tatar ve Kazak Türkçesinde "girmek"
 - **Köken:** türkçe

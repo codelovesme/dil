@@ -1,6 +1,6 @@
 # on
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`on.yaml`](on.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`on.yaml`](on.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "on (sayı)"
 - **Ana Türkçe:** *ōn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [on](../temel/on.yaml)
 - **Etimoloji:** Ana Türkçe *ōn. Bütün kollarda (on, un; Saha uon); Çuvaşça vunnă.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [on](../temel/on.md) | En çok topluluğun kullandığı | on | on |
+| [on](../temel/on.md) | Ana Türkçe tahmini | on | on |
+| [on](../temel/on.md) | En çok kişinin anladığı | on | on |
 
 ## Kapsam
 

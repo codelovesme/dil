@@ -1,6 +1,6 @@
 # duşman
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`duşman.yaml`](duşman.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`duşman.yaml`](duşman.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düşman
 - **Köken:** alıntı:fa

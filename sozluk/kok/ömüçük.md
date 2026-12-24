@@ -1,6 +1,6 @@
 # ömüçük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ömüçük.yaml`](ömüçük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ömüçük.yaml`](ömüçük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** örümcek
 - **Köken:** belirsiz

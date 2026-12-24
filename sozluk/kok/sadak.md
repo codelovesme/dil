@@ -1,6 +1,6 @@
 # sadak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sadak.yaml`](sadak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sadak.yaml`](sadak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sadak; yay; ok
 - **Köken:** alıntı:mn

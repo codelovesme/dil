@@ -1,6 +1,6 @@
 # ipçi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ipçi.yaml`](ipçi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ipçi.yaml`](ipçi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eş, karı, kadın
 - **Köken:** türkçe

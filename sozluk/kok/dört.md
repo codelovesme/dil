@@ -1,6 +1,6 @@
 # dört
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`dört.yaml`](dört.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`dört.yaml`](dört.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dört sayısı (dört)
 - **Ana Türkçe:** *tȫrt
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dort](../temel/dort.yaml)
 - **Etimoloji:** Ana Türkçe *tȫrt (uzun ö: Halaççada ve Sahacada iz bırakır). Oğuz ve bazı Kıpçak dillerinde t- > d- (dört), öteki dillerde tört.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dört](../temel/dort.md) | En çok topluluğun kullandığı | dört | **tört** |
+| [dört](../temel/dort.md) | Ana Türkçe tahmini | dört | **tört** |
+| [dört](../temel/dort.md) | En çok kişinin anladığı | dört | dört |
 
 ## Kapsam
 

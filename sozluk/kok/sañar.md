@@ -1,6 +1,6 @@
 # sañar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sañar.yaml`](sañar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sañar.yaml`](sañar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuşmak
 - **Köken:** belirsiz

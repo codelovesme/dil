@@ -1,6 +1,6 @@
 # tavışgan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tavışgan.yaml`](tavışgan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tavışgan.yaml`](tavışgan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tavşan
 - **Ana Türkçe:** *tabïĺgan
@@ -8,6 +8,13 @@
 - **Kavramlar:** [tavsan](../temel/tavsan.yaml)
 - **Etimoloji:** Ana Türkçe *tabïĺgan 'tavşan' (Clauson s. 447; Wiktionary). Ramstedt ve Nişanyan 'seğirtmek, koşmak' anlamlı bir fiilden -gan ekiyle türetir; Clauson *tabïĺ 'tavşan' ile hayvan adlarındaki -gan ekini ayırır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tavşan](../temel/tavsan.md) | Ana Türkçe tahmini | tavışgan | **tavışğan** |
+| [tavşan](../temel/tavsan.md) | En çok kişinin anladığı | tavşan | tavşan |
 
 ## Kapsam
 

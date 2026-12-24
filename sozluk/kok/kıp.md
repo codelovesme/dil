@@ -1,6 +1,6 @@
 # kıp
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıp.yaml`](kıp.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıp.yaml`](kıp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuva ve Tofacada "yanmak"
 - **Köken:** türkçe

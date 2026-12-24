@@ -1,6 +1,6 @@
 # geple
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`geple.yaml`](geple.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`geple.yaml`](geple.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuşmak
 - **Köken:** alıntı:fa

@@ -1,12 +1,20 @@
 # orman
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`orman.yaml`](orman.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`orman.yaml`](orman.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "orman"
 - **Köken:** türkçe
 - **Kavramlar:** [orman](../temel/orman.yaml)
 - **Etimoloji:** orman 'orman'; Oğuz, Kıpçak ve Karluk dillerinde; Çuvaşça vărman. Kökeni tartışmalı, bu çalışmada araştırılmadı.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [orman](../temel/orman.md) | En çok topluluğun kullandığı | orman | orman |
+| [orman](../temel/orman.md) | Ana Türkçe tahmini | orman | orman |
+| [orman](../temel/orman.md) | En çok kişinin anladığı | orman | orman |
 
 ## Kapsam
 

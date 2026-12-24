@@ -1,6 +1,6 @@
 # berk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`berk.yaml`](berk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`berk.yaml`](berk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sağlam, sert"
 - **Köken:** türkçe

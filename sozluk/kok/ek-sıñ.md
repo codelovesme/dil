@@ -1,6 +1,6 @@
 # ek-sıñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-sıñ.yaml`](ek-sıñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-sıñ.yaml`](ek-sıñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "2. tekil kişi eki -sIn, -sIñ"
 - **Ana Türkçe:** *-sIŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kisi-2t](../temel/kisi-2t.yaml)
 - **Etimoloji:** Sen zamirinden. Türkiye ve Gagauz sın, Azerbaycan san; Kıpçak sıñ; Karluk san, sän; Başkurt hıñ; Saha ğın.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kişi eki (2. tekil)](../ek/kisi-2t.md) | En çok topluluğun kullandığı | sın | **sın / sin / sun / sün** |
+| [kişi eki (2. tekil)](../ek/kisi-2t.md) | Ana Türkçe tahmini | sıñ | **sıñ / siñ / suñ / süñ** |
+| [kişi eki (2. tekil)](../ek/kisi-2t.md) | En çok kişinin anladığı | sın | **sın / sin / sun / sün** |
 
 ## Kapsam
 

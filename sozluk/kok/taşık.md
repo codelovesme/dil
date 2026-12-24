@@ -1,12 +1,18 @@
 # taşık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`taşık.yaml`](taşık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`taşık.yaml`](taşık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çıkmak
 - **Köken:** türkçe
 - **Kavramlar:** [cik](../temel/cik.yaml)
 - **Etimoloji:** taş 'dış' + -ık-: 'dışarı çıkmak'. Göktürk ve Uygur metinlerinde 'çıkmak' anlamının asıl kelimesi. Çuvaşça tux- ve Sahaca tağıs- (taxs-) bu kökle birleştirilir; Çuvaşça için Wiktionary Yegorov ve Fedotov'u gösterir, Sahaca bağlantısı bizim bilgimizdir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çık-](../temel/cik.md) | Ana Türkçe tahmini | taşık | taşık |
 
 ## Kapsam
 

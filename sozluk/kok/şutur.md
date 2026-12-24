@@ -1,6 +1,6 @@
 # şutur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şutur.yaml`](şutur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şutur.yaml`](şutur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** deve
 - **Köken:** alıntı:fa

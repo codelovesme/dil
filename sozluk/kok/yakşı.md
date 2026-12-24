@@ -1,6 +1,6 @@
 # yakşı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yakşı.yaml`](yakşı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yakşı.yaml`](yakşı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "iyi, güzel"
 - **Ana Türkçe:** *yakšï
@@ -8,6 +8,14 @@
 - **Kavramlar:** [iyi](../temel/iyi.yaml)
 - **Etimoloji:** yakşı 'iyi'; Kıpçak, Karluk, Altay ve Hakas dillerinde ve Azerbaycan Türkçesinde asıl 'iyi' kelimesi (jakşı, çaxsı, daxşı).
 - **En eski tanık:** 13. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iyi](../temel/iyi.md) | En çok topluluğun kullandığı | yakşı | yakşı |
+| [iyi](../temel/iyi.md) | Ana Türkçe tahmini | yakşı | yakşı |
+| [iyi](../temel/iyi.md) | En çok kişinin anladığı | yaxşı | **yakşı** |
 
 ## Kapsam
 

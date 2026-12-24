@@ -1,6 +1,6 @@
 # yörgemiş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yörgemiş.yaml`](yörgemiş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yörgemiş.yaml`](yörgemiş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** örümcek
 - **Köken:** türkçe

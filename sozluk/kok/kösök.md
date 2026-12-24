@@ -1,6 +1,6 @@
 # kösök
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kösök.yaml`](kösök.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kösök.yaml`](kösök.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** böbrek
 - **Köken:** belirsiz

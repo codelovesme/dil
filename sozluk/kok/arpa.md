@@ -1,6 +1,6 @@
 # arpa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`arpa.yaml`](arpa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`arpa.yaml`](arpa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arpa
 - **Ana Türkçe:** *arpa
@@ -8,6 +8,14 @@
 - **Kavramlar:** [arpa](../temel/arpa.yaml)
 - **Etimoloji:** Ana Türkçe *arpa 'arpa' (Clauson s. 198; Räsänen s. 27; Wiktionary); Çuvaşça urpa aynı köktendir (Fedotov, УРПА maddesi). Çok eski bir gezgin sözdür: İranî bir dilden ya da Toharcadan alıntı olabileceği düşünülür, veren dil kanıtlanmamıştır (Wiktionary; Clauson). Moğolca arbay ile ortaktır; Tuvaca arbay Moğolca üzerinden gelmiş görünür (Tatarintsev).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [arpa](../temel/arpa.md) | En çok topluluğun kullandığı | arpa | arpa |
+| [arpa](../temel/arpa.md) | Ana Türkçe tahmini | arpa | arpa |
+| [arpa](../temel/arpa.md) | En çok kişinin anladığı | arpa | arpa |
 
 ## Kapsam
 

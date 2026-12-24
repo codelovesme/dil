@@ -1,6 +1,6 @@
 # yol
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yol.yaml`](yol.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yol.yaml`](yol.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yol
 - **Ana Türkçe:** *yōl
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yol](../temel/yol.yaml)
 - **Etimoloji:** Ana Türkçe *yōl. Türkmencede uzun ünlü korunur (ýōl); Sahaca ve Dolganca suol/huol, Çuvaşça śul. Moğolca *jol 'talih' Türkçeden alıntıdır; Sahaca dʹol 'talih' Moğolcadan geri dönmüştür (Wiktionary). Tuvaca çol da bugün 'talih' anlamındadır (Apertium); bunun da Moğolca etkisi olması olasıdır, denetlenmedi. Tuvacada 'yol' için oruk kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yol](../temel/yol.md) | En çok topluluğun kullandığı | yol | yol |
+| [yol](../temel/yol.md) | Ana Türkçe tahmini | yol | yol |
+| [yol](../temel/yol.md) | En çok kişinin anladığı | yol | yol |
 
 ## Kapsam
 

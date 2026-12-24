@@ -1,6 +1,6 @@
 # griva
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`griva.yaml`](griva.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`griva.yaml`](griva.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yele
 - **Köken:** alıntı:ru

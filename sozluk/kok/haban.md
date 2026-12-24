@@ -1,6 +1,6 @@
 # haban
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`haban.yaml`](haban.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`haban.yaml`](haban.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** domuz; yaban domuzu
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # adak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`adak.yaml`](adak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`adak.yaml`](adak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ayak"
 - **Ana Türkçe:** *adak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ayak](../temel/ayak.yaml)
 - **Etimoloji:** Ana Türkçe *adak; Eski Türkçe adak. -d- dillere göre y (ayak), z (azak, Hakas, Şor, Çulım, Sarı Uygur), t (Sahaca atax), d (Halaçça hadak) olur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ayak](../temel/ayak.md) | En çok topluluğun kullandığı | ayak | ayak |
+| [ayak](../temel/ayak.md) | Ana Türkçe tahmini | adak | adak |
+| [ayak](../temel/ayak.md) | En çok kişinin anladığı | ayak | ayak |
 
 ## Kapsam
 

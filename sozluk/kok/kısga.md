@@ -1,6 +1,6 @@
 # kısga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kısga.yaml`](kısga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kısga.yaml`](kısga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kısa"
 - **Ana Türkçe:** *kïsga
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kisa](../temel/kisa.yaml)
 - **Etimoloji:** Ana Türkçe *kïsga; Eski Türkçe kısga. Oğuz'da kısa, Kıpçak'ta kıska; Çuvaşça kĕske.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kısa](../temel/kisa.md) | En çok topluluğun kullandığı | kıska | kıska |
+| [kısa](../temel/kisa.md) | Ana Türkçe tahmini | kısga | **kısğa** |
+| [kısa](../temel/kisa.md) | En çok kişinin anladığı | kısa | kısa |
 
 ## Kapsam
 

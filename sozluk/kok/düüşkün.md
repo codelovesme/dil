@@ -1,6 +1,6 @@
 # düüşkün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`düüşkün.yaml`](düüşkün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`düüşkün.yaml`](düüşkün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düğüm
 - **Köken:** belirsiz

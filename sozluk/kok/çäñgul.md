@@ -1,6 +1,6 @@
 # çäñgul
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çäñgul.yaml`](çäñgul.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çäñgul.yaml`](çäñgul.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** toynak
 - **Köken:** belirsiz

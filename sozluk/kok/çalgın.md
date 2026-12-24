@@ -1,6 +1,6 @@
 # çalgın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çalgın.yaml`](çalgın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çalgın.yaml`](çalgın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "kanat"
 - **Köken:** türkçe

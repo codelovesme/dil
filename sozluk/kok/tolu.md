@@ -1,6 +1,6 @@
 # tolu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tolu.yaml`](tolu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tolu.yaml`](tolu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dolu"
 - **Ana Türkçe:** *tolu
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dolu](../temel/dolu.yaml)
 - **Etimoloji:** Ana Türkçe *tolu (tol- 'dolmak' fiilinden). Oğuz'da dolu, Kıpçak-Bulgar tulı; birçok dilde ettirgen türevden toldura 'dolu', Sahaca toloru; Çuvaşça tulli.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dolu](../temel/dolu.md) | En çok topluluğun kullandığı | tolu | tolu |
+| [dolu](../temel/dolu.md) | Ana Türkçe tahmini | tolu | tolu |
+| [dolu](../temel/dolu.md) | En çok kişinin anladığı | tolu | tolu |
 
 ## Kapsam
 

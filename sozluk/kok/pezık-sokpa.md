@@ -1,6 +1,6 @@
 # pezık-sokpa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pezık-sokpa.yaml`](pezık-sokpa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pezık-sokpa.yaml`](pezık-sokpa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arpa
 - **Köken:** belirsiz

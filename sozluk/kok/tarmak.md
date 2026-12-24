@@ -1,6 +1,6 @@
 # tarmak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tarmak.yaml`](tarmak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tarmak.yaml`](tarmak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** parmak; dal, pençe
 - **Ana Türkçe:** *tarmak

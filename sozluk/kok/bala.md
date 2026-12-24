@@ -1,6 +1,6 @@
 # bala
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bala.yaml`](bala.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bala.yaml`](bala.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çocuk, yavru"
 - **Ana Türkçe:** *bāla
@@ -8,6 +8,13 @@
 - **Kavramlar:** [cocuk](../temel/cocuk.yaml)
 - **Etimoloji:** Ana Türkçe *bāla. Kıpçak, Karluk, Altay ve Halaç dillerinde 'çocuk'; Güney Sibirya'da pala.
 - **En eski tanık:** 16. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çocuk](../temel/cocuk.md) | En çok topluluğun kullandığı | bala | bala |
+| [çocuk](../temel/cocuk.md) | Ana Türkçe tahmini | bala | bala |
 
 ## Kapsam
 

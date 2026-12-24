@@ -1,6 +1,6 @@
 # biz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`biz.yaml`](biz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`biz.yaml`](biz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** birinci çoğul şahıs zamiri ("biz")
 - **Ana Türkçe:** *biŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [biz](../temel/biz.yaml)
 - **Etimoloji:** Ana Türkçe *biŕ, *be-/*bi- zamir gövdesine çokluk bildiren *-ŕ ekinin gelmesiyle oluşmuştur (krş. *siŕ "siz"). Ortak Türkçede -z, Oğur'da (Çuvaşça) -r: epir. Ünlü ince i'dir ve ben'deki b- > m- değişimi biz'de görülmez. Başta b- ~ p- Güney Sibirya dillerinde (pis, pız), -z > -s Sayan ve Altay'da (bis), Sahaca ve Dolgancada genişlemiş bir biçim (bihigi). Eski Türkçede hem özne hem de cümle sonunda bağ (koşaç) olarak kullanılır; bugünkü 1. çoğul kişi ekleri (-ız, -mız) buradan gelir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [biz](../temel/biz.md) | En çok topluluğun kullandığı | biz | biz |
+| [biz](../temel/biz.md) | Ana Türkçe tahmini | biz | biz |
+| [biz](../temel/biz.md) | En çok kişinin anladığı | biz | biz |
 
 ## Kapsam
 

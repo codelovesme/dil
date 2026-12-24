@@ -1,6 +1,6 @@
 # ıs
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıs.yaml`](ıs.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıs.yaml`](ıs.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "is, duman"
 - **Ana Türkçe:** *ïš

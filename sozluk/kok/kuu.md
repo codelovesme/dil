@@ -1,6 +1,6 @@
 # kuu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuu.yaml`](kuu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuu.yaml`](kuu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** açık gri, soluk
 - **Köken:** belirsiz

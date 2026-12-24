@@ -1,12 +1,18 @@
 # ırmak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ırmak.yaml`](ırmak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ırmak.yaml`](ırmak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ırmak"
 - **Köken:** türkçe
 - **Kavramlar:** [irmak](../temel/irmak.yaml)
 - **Etimoloji:** Türkiye Türkçesi ırmak; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ırmak](../temel/irmak.md) | En çok kişinin anladığı | ırmak | ırmak |
 
 ## Kapsam
 

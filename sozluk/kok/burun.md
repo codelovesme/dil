@@ -1,6 +1,6 @@
 # burun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`burun.yaml`](burun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`burun.yaml`](burun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** burun; ön; önce
 - **Ana Türkçe:** *burun
@@ -8,6 +8,16 @@
 - **Kavramlar:** [burun](../temel/burun.yaml), [once](../temel/once.yaml), [gaga](../temel/gaga.yaml)
 - **Etimoloji:** Ana Türkçe *burun. Oğuz ve Karluk'ta burun, Kıpçak ve Sahacada murun/murın (b > m), Güney Sibirya purun. Clauson'a göre 'burun'dan 'öndeki', oradan 'önceki, önce' anlamı gelişmiştir (s. 366-367); Kutadgu Bilig'de bu künde burun 'bugünden önce'. Karaçay-Balkarca, Karayca, Kumukça ve Nogaycada (kuş burnu) 'gaga' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [burun](../temel/burun.md) | En çok topluluğun kullandığı | burun | burun |
+| [önce](../temel/once.md) | En çok topluluğun kullandığı | burun | burun |
+| [burun](../temel/burun.md) | Ana Türkçe tahmini | burun | burun |
+| [önce](../temel/once.md) | Ana Türkçe tahmini | burun | burun |
+| [burun](../temel/burun.md) | En çok kişinin anladığı | burun | burun |
 
 ## Kapsam
 

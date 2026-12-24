@@ -1,6 +1,6 @@
 # küz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`küz.yaml`](küz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`küz.yaml`](küz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** güz, sonbahar
 - **Ana Türkçe:** *kǖŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [guz](../temel/guz.yaml)
 - **Etimoloji:** Ana Türkçe *kǖŕ 'güz' (Clauson s. 757; Wiktionary, Tuvaca күс ve Sahaca күһүн maddeleri); Çuvaşça kĕr düzenli r taşır. Sahacada ve Dolgancada kühün eski araç hâli 'güzün' biçiminden kalmadır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [güz](../temel/guz.md) | En çok topluluğun kullandığı | küz | küz |
+| [güz](../temel/guz.md) | Ana Türkçe tahmini | küz | küz |
+| [güz](../temel/guz.md) | En çok kişinin anladığı | küz | küz |
 
 ## Kapsam
 

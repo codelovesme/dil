@@ -1,6 +1,6 @@
 # bar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bar.yaml`](bar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bar.yaml`](bar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gitmek, varmak"
 - **Ana Türkçe:** *bar-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [git](../temel/git.yaml)
 - **Etimoloji:** Ana Türkçe *bar- 'gitmek'. Oğuz dışındaki bütün dillerde temel 'gitmek' fiili; Türkiye Türkçesinde 'varmak' anlamında kalmış. Güney Sibirya'da p- (par-), Çuvaşça pır-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [git-/bar-](../temel/git.md) | En çok topluluğun kullandığı | bar | bar |
+| [git-/bar-](../temel/git.md) | Ana Türkçe tahmini | bar | bar |
+| [git-/bar-](../temel/git.md) | En çok kişinin anladığı | bar | bar |
 
 ## Kapsam
 

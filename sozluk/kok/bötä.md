@@ -1,6 +1,6 @@
 # bötä
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bötä.yaml`](bötä.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bötä.yaml`](bötä.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Başkurt ve Tatarcada "hep"
 - **Köken:** türkçe

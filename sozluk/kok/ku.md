@@ -1,6 +1,6 @@
 # ku
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ku.yaml`](ku.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ku.yaml`](ku.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "bu"
 - **Köken:** türkçe

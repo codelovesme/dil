@@ -1,6 +1,6 @@
 # ol
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ol.yaml`](ol.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ol.yaml`](ol.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** o; şu (uzaktaki)
 - **Ana Türkçe:** *ol
@@ -8,6 +8,17 @@
 - **Kavramlar:** [o](../temel/o.yaml), [su-isaret](../temel/su-isaret.yaml)
 - **Etimoloji:** Ana Türkçe *ol 'o'; hem işaret zamiri hem üçüncü kişi zamiri (Clauson s. 123; eğik gövdesi an-). Oğuz ve Karluk dillerinde sondaki -l düşmüştür (o, u); Clauson bu düşmeyi geç bir gelişme sayar. Çuvaşça văl başta v- almıştır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [o](../temel/o.md) | En çok topluluğun kullandığı | ol | ol |
+| [şu, o (işaret)](../temel/su-isaret.md) | En çok topluluğun kullandığı | ol | ol |
+| [o](../temel/o.md) | Ana Türkçe tahmini | ol | ol |
+| [şu, o (işaret)](../temel/su-isaret.md) | Ana Türkçe tahmini | ol | ol |
+| [o](../temel/o.md) | En çok kişinin anladığı | o | o |
+| [şu, o (işaret)](../temel/su-isaret.md) | En çok kişinin anladığı | o | o |
 
 ## Kapsam
 

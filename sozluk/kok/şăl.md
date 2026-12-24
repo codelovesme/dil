@@ -1,6 +1,6 @@
 # şăl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şăl.yaml`](şăl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şăl.yaml`](şăl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** silmek, süpürmek
 - **Ana Türkçe:** *sīl-

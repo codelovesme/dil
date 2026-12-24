@@ -1,6 +1,6 @@
 # ek-ar-chv
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ar-chv.yaml`](ek-ar-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ar-chv.yaml`](ek-ar-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "1. çoğul istek eki -Ar"
 - **Köken:** türkçe

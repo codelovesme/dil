@@ -1,6 +1,6 @@
 # tomus
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tomus.yaml`](tomus.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tomus.yaml`](tomus.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yaz mevsimi
 - **Köken:** belirsiz

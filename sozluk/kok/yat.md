@@ -1,6 +1,6 @@
 # yat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yat.yaml`](yat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yat.yaml`](yat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yatmak"
 - **Ana Türkçe:** *yat-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yat](../temel/yat.yaml), [yasa](../temel/yasa.yaml)
 - **Etimoloji:** Ana Türkçe *yat-. Baştaki y- dillere göre j-, c-, ç-, t-, d- ve Sahacada s- olur; uzun ünlü Halaççada korunur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yat-](../temel/yat.md) | En çok topluluğun kullandığı | yat | yat |
+| [yat-](../temel/yat.md) | Ana Türkçe tahmini | yat | yat |
+| [yat-](../temel/yat.md) | En çok kişinin anladığı | yat | yat |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # kaz-kuş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaz-kuş.yaml`](kaz-kuş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaz-kuş.yaml`](kaz-kuş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaz (kuş)
 - **Ana Türkçe:** *kāŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kaz-kus](../temel/kaz-kus.yaml)
 - **Etimoloji:** Ana Türkçe *kāŕ 'kaz' (Räsänen s. 243; Wiktionary); Çuvaşça xur düzenli r taşır (Fedotov, ХУР maddesi). Clauson (s. 679) çok eski bir Hint-Avrupa alıntısı olduğunu düşünür, Wiktionary ses taklidini daha olası bulur; veren dil gösterilemez.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaz (kuş)](../temel/kaz-kus.md) | En çok topluluğun kullandığı | kaz | kaz |
+| [kaz (kuş)](../temel/kaz-kus.md) | Ana Türkçe tahmini | kaz | kaz |
+| [kaz (kuş)](../temel/kaz-kus.md) | En çok kişinin anladığı | kaz | kaz |
 
 ## Kapsam
 

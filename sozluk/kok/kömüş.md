@@ -1,6 +1,6 @@
 # kömüş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kömüş.yaml`](kömüş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kömüş.yaml`](kömüş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gümüş; Sahacada altın da
 - **Ana Türkçe:** *kümüĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [altin](../temel/altin.yaml), [gumus](../temel/gumus.yaml)
 - **Etimoloji:** Ana Türkçe *kümüĺ 'gümüş' (Clauson s. 723; Wiktionary); Çuvaşça kĕmĕl düzenli l taşır. Çince bir sözden geldiği (Räsänen s. 308), gezgin söz olduğu ve Türkçe kün 'gün' ile ilgili olduğu (Nişanyan) öne sürülmüştür; hiçbiri gösterilememiştir. Söz Ana Türkçeye yeniden kurulduğu için Türkçe sayıldı. Sahacada kıhıl kömüs 'kızıl gümüş' ve tek başına kömüs 'altın' demektir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gümüş](../temel/gumus.md) | En çok topluluğun kullandığı | kümüş | kümüş |
+| [gümüş](../temel/gumus.md) | Ana Türkçe tahmini | kümüş | kümüş |
+| [gümüş](../temel/gumus.md) | En çok kişinin anladığı | kümüş | kümüş |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # tura
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tura.yaml`](tura.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tura.yaml`](tura.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ev; kale"
 - **Köken:** türkçe

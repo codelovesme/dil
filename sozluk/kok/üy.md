@@ -1,6 +1,6 @@
 # üy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üy.yaml`](üy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üy.yaml`](üy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ev; (türevlerinde) eş, karı
 - **Köken:** türkçe

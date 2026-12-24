@@ -1,6 +1,6 @@
 # yaçmen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaçmen.yaml`](yaçmen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaçmen.yaml`](yaçmen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arpa
 - **Köken:** alıntı:ru

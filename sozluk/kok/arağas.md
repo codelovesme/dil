@@ -1,6 +1,6 @@
 # arağas
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`arağas.yaml`](arağas.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`arağas.yaml`](arağas.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "sarı"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # cäynäk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`cäynäk.yaml`](cäynäk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`cäynäk.yaml`](cäynäk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dirsek
 - **Köken:** belirsiz

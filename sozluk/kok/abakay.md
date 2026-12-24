@@ -1,6 +1,6 @@
 # abakay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`abakay.yaml`](abakay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`abakay.yaml`](abakay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
 - **Köken:** belirsiz

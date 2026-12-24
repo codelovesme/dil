@@ -1,6 +1,6 @@
 # boğaz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`boğaz.yaml`](boğaz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`boğaz.yaml`](boğaz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "boğaz"
 - **Ana Türkçe:** *bogaŕ
@@ -8,6 +8,13 @@
 - **Kavramlar:** [bogaz](../temel/bogaz.yaml)
 - **Etimoloji:** Ana Türkçe *bogaz 'boğaz'. Oğuz dillerinde ve Halaççada; Sarı Uygur poğıs, Tuva boostaa, Tofa boos.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [boğaz](../temel/bogaz.md) | Ana Türkçe tahmini | boğuz | boğuz |
+| [boğaz](../temel/bogaz.md) | En çok kişinin anladığı | boğaz | boğaz |
 
 ## Kapsam
 

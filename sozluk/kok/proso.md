@@ -1,6 +1,6 @@
 # proso
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`proso.yaml`](proso.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`proso.yaml`](proso.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** darı
 - **Köken:** alıntı:ru

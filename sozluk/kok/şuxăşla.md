@@ -1,6 +1,6 @@
 # şuxăşla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şuxăşla.yaml`](şuxăşla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şuxăşla.yaml`](şuxăşla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "düşünmek"
 - **Köken:** türkçe

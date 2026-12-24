@@ -1,6 +1,6 @@
 # mas
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mas.yaml`](mas.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mas.yaml`](mas.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "ağaç"
 - **Köken:** türkçe

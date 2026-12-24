@@ -1,6 +1,6 @@
 # mis
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mis.yaml`](mis.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mis.yaml`](mis.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bakır
 - **Köken:** alıntı:fa

@@ -1,6 +1,6 @@
 # mākiyān
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mākiyān.yaml`](mākiyān.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mākiyān.yaml`](mākiyān.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tavuk
 - **Köken:** alıntı:fa

@@ -1,6 +1,6 @@
 # keçi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`keçi.yaml`](keçi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`keçi.yaml`](keçi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** keçi
 - **Ana Türkçe:** *käči
@@ -8,6 +8,12 @@
 - **Kavramlar:** [keci](../temel/keci.yaml)
 - **Etimoloji:** Ana Türkçe *käči ~ *äčkü 'keçi' (Wiktionary; Räsänen s. 246). Kaşgarlı keçi biçimini Oğuzca sayar (Dankoff ve Kelly, dizin; Nişanyan). Macarca kecske eski Çuvaşçadan alıntıdır (Fedotov).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [keçi](../temel/keci.md) | Ana Türkçe tahmini | käçi | käçi |
 
 ## Kapsam
 

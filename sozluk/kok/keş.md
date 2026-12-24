@@ -1,6 +1,6 @@
 # keş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`keş.yaml`](keş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`keş.yaml`](keş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "deri, post"
 - **Ana Türkçe:** *kä̂ĺ

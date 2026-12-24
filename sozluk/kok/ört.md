@@ -1,6 +1,6 @@
 # ört
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ört.yaml`](ört.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ört.yaml`](ört.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "örtmek"
 - **Ana Türkçe:** *ört-

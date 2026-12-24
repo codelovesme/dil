@@ -1,12 +1,19 @@
 # evet
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`evet.yaml`](evet.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`evet.yaml`](evet.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** evet
 - **Köken:** türkçe
 - **Kavramlar:** [evet](../temel/evet.yaml)
 - **Etimoloji:** Kâşgarlı üç biçim verir: Yağma, Tuhsı, Kıpçak ve Oğuzlarda evet; öbür Türklerde emet ve yemet (Kaş. I 51; Clauson s. 935). Clauson'a göre bugün yalnız Türkiye Türkçesinde ve belki Türkmencede yaşar. Yapısı açık değildir (Nişanyan).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [evet](../temel/evet.md) | Ana Türkçe tahmini | evet | evet |
+| [evet](../temel/evet.md) | En çok kişinin anladığı | evet | evet |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # ek-i-soru
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-i-soru.yaml`](ek-i-soru.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-i-soru.yaml`](ek-i-soru.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "soru eki"
 - **Köken:** türkçe

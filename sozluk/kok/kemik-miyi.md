@@ -1,6 +1,6 @@
 # kemik-miyi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kemik-miyi.yaml`](kemik-miyi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kemik-miyi.yaml`](kemik-miyi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ilik
 - **Köken:** belirsiz

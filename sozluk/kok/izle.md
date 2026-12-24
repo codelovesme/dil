@@ -1,12 +1,18 @@
 # izle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`izle.yaml`](izle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`izle.yaml`](izle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** izlemek, aramak; istemek
 - **Köken:** türkçe
 - **Kavramlar:** [iste](../temel/iste.yaml), [ara](../temel/ara.yaml)
 - **Etimoloji:** iz 'iz' adından izle- (izde-) 'izini sürmek, aramak' (Wiktionary, Türkçe izlemek maddesi). Kıpçak ve Karluk dillerinde 'aramak' için günlük kelimedir. Türkmencede isle- 'istemek' olmuştur.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ara-](../temel/ara.md) | En çok topluluğun kullandığı | izle | izle |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # uruk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uruk.yaml`](uruk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uruk.yaml`](uruk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ip" (Eski Türkçe)
 - **Köken:** türkçe

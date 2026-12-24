@@ -1,6 +1,6 @@
 # şura
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şura.yaml`](şura.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şura.yaml`](şura.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "sıçramak"
 - **Köken:** türkçe

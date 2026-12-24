@@ -1,6 +1,6 @@
 # yağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yağ.yaml`](yağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yağ.yaml`](yağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yağ"
 - **Ana Türkçe:** *yāg
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yag](../temel/yag.yaml)
 - **Etimoloji:** Ana Türkçe *yāg. Oğuz'da yağ, Kafkas Kıpçak'ta jaw/yav, Güney Sibirya çağ, Sahaca sıa, Çuvaşça şu. Kıpçak-Bulgar ve Kıpçak dillerinin çoğunda may 'tereyağı, yağ' yaygın.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yağ](../temel/yag.md) | En çok topluluğun kullandığı | yağ | yağ |
+| [yağ](../temel/yag.md) | Ana Türkçe tahmini | yağ | yağ |
+| [yağ](../temel/yag.md) | En çok kişinin anladığı | yağ | yağ |
 
 ## Kapsam
 

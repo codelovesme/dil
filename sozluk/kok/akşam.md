@@ -1,6 +1,6 @@
 # akşam
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`akşam.yaml`](akşam.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`akşam.yaml`](akşam.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** akşam
 - **Köken:** alıntı:sogd

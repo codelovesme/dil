@@ -1,6 +1,6 @@
 # eşit
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eşit.yaml`](eşit.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eşit.yaml`](eşit.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "işitmek"
 - **Ana Türkçe:** *ešit-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [isit](../temel/isit.yaml)
 - **Etimoloji:** Ana Türkçe *ešit-. Oğuz ve Karluk'ta eşit-/işit-, Kıpçak'ta esit-, Sahaca ihit-, Çuvaşça ilt- (Oğur ş > l).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [işit-/duy-](../temel/isit.md) | En çok topluluğun kullandığı | eşit | eşit |
+| [işit-/duy-](../temel/isit.md) | Ana Türkçe tahmini | eşit | eşit |
+| [işit-/duy-](../temel/isit.md) | En çok kişinin anladığı | eşit | eşit |
 
 ## Kapsam
 

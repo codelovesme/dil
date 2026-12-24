@@ -1,6 +1,6 @@
 # çugaala
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çugaala.yaml`](çugaala.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çugaala.yaml`](çugaala.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "söylemek"
 - **Köken:** türkçe

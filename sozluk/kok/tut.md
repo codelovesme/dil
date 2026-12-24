@@ -1,6 +1,6 @@
 # tut
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tut.yaml`](tut.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tut.yaml`](tut.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tutmak"
 - **Ana Türkçe:** *tut-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tut](../temel/tut.yaml)
 - **Etimoloji:** Ana Türkçe *tut-. Neredeyse bütün dillerde aynı; Kıpçak-Bulgar tot-, Çuvaşça tıt-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tut-](../temel/tut.md) | En çok topluluğun kullandığı | tut | tut |
+| [tut-](../temel/tut.md) | Ana Türkçe tahmini | tut | tut |
+| [tut-](../temel/tut.md) | En çok kişinin anladığı | tut | tut |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # solak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`solak.yaml`](solak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`solak.yaml`](solak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dalak
 - **Ana Türkçe:** *solak
@@ -8,6 +8,12 @@
 - **Kavramlar:** [dalak](../temel/dalak.yaml)
 - **Etimoloji:** Kaşgarlı'nın Kıpçakça saydığı solak 'dalak' ile Çuvaşça sula aynı sözdür (Clauson s. 826; Fedotov, СУЛА maddesi; Wiktionary). Clauson sol 'sol yan' sözünden türetir; talak ile bağ kuran görüş de vardır (Räsänen s. 427). Kaynağımız Çuvaşça biçimi 'суда' diye yazar; Fedotov ve Wiktionary 'сула' verdiği için bu bir yazım yanlışı görünür.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dalak](../temel/dalak.md) | Ana Türkçe tahmini | solak | solak |
 
 ## Kapsam
 

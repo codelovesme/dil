@@ -1,6 +1,6 @@
 # iç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iç.yaml`](iç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iç.yaml`](iç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "içmek"
 - **Ana Türkçe:** *ič-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ic](../temel/ic.yaml)
 - **Etimoloji:** Ana Türkçe *ič-. Kıpçak'ta ç > ş (iş-), Sibirya'da ş/s (is-), Kıpçak-Bulgar'da i > e (eç-, es-), Çuvaşça ĕş-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iç-](../temel/ic.md) | En çok topluluğun kullandığı | iç | iç |
+| [iç-](../temel/ic.md) | Ana Türkçe tahmini | iç | iç |
+| [iç-](../temel/ic.md) | En çok kişinin anladığı | iç | iç |
 
 ## Kapsam
 

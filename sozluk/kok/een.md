@@ -1,6 +1,6 @@
 # een
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`een.yaml`](een.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`een.yaml`](een.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boş, ıssız
 - **Köken:** belirsiz

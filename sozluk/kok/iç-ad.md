@@ -1,6 +1,6 @@
 # iç-ad
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iç-ad.yaml`](iç-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iç-ad.yaml`](iç-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "iç; karın"
 - **Ana Türkçe:** *ič
@@ -8,6 +8,12 @@
 - **Kavramlar:** [karin](../temel/karin.yaml)
 - **Etimoloji:** Ana Türkçe *ič 'iç'; Kıpçak, Kırgız, Altay, Karluk dillerinde, Türkmencede ve Sibirya'da 'karın' (iç, iş, is, ijin). Kök kimliği iç- fiilinden ayrılsın diye iç-ad.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [karın](../temel/karin.md) | En çok topluluğun kullandığı | iç | iç |
 
 ## Kapsam
 

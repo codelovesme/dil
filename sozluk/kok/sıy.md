@@ -1,6 +1,6 @@
 # sıy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sıy.yaml`](sıy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sıy.yaml`](sıy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yazmak
 - **Köken:** belirsiz

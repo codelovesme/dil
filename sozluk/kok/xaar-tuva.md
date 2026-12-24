@@ -1,6 +1,6 @@
 # xaar-tuva
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xaar-tuva.yaml`](xaar-tuva.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xaar-tuva.yaml`](xaar-tuva.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kapamak
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # yorı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yorı.yaml`](yorı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yorı.yaml`](yorı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yürümek"
 - **Ana Türkçe:** *yorï-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yuru](../temel/yuru.yaml)
 - **Etimoloji:** Ana Türkçe *yorï-; Eski Türkçe yorı-. Ünlü uyumuyla yürü-, yöre-, jür-, çör-, çoru-; Çuvaşça şüre-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yürü-](../temel/yuru.md) | En çok topluluğun kullandığı | yorı | **yoru** |
+| [yürü-](../temel/yuru.md) | Ana Türkçe tahmini | yorı | yorı |
+| [yürü-](../temel/yuru.md) | En çok kişinin anladığı | yürü | yürü |
 
 ## Kapsam
 

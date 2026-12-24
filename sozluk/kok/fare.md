@@ -1,6 +1,6 @@
 # fare
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`fare.yaml`](fare.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`fare.yaml`](fare.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** fare
 - **Köken:** alıntı:ar

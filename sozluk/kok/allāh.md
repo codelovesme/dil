@@ -1,6 +1,6 @@
 # allāh
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`allāh.yaml`](allāh.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`allāh.yaml`](allāh.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Allah, Tanrı
 - **Köken:** alıntı:ar

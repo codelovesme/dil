@@ -1,6 +1,6 @@
 # çamdık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çamdık.yaml`](çamdık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çamdık.yaml`](çamdık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bazı
 - **Köken:** belirsiz

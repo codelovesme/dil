@@ -1,6 +1,6 @@
 # yügür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yügür.yaml`](yügür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yügür.yaml`](yügür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "koşmak"
 - **Ana Türkçe:** *yügür-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [kos](../temel/kos.yaml)
 - **Etimoloji:** Ana Türkçe *yügür-. Kıpçak ve Sibirya dillerinin asıl 'koşmak' fiili (jügür-, çügür-, süür-); Türkiye Türkçesinde 'yügürmek' ağızlarda ve eski dilde.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [koş-](../temel/kos.md) | En çok topluluğun kullandığı | jügür | **yügür** |
+| [koş-](../temel/kos.md) | Ana Türkçe tahmini | yügür | yügür |
 
 ## Kapsam
 

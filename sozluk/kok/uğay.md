@@ -1,6 +1,6 @@
 # uğay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uğay.yaml`](uğay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uğay.yaml`](uğay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** hayır
 - **Köken:** belirsiz

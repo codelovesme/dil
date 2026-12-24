@@ -1,6 +1,6 @@
 # kar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kar.yaml`](kar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kar.yaml`](kar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kar"
 - **Ana Türkçe:** *kār
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kar](../temel/kar.yaml)
 - **Etimoloji:** Ana Türkçe *kār (uzun a: Sahaca, Dolganca, Gagavuzca, Halaçça). Sayan ve Hakasçada x- (xar).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kar](../temel/kar.md) | En çok topluluğun kullandığı | kar | kar |
+| [kar](../temel/kar.md) | Ana Türkçe tahmini | kar | kar |
+| [kar](../temel/kar.md) | En çok kişinin anladığı | kar | kar |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # sığır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sığır.yaml`](sığır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sığır.yaml`](sığır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** inek, sığır
 - **Ana Türkçe:** *sïgïr

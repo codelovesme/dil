@@ -1,6 +1,6 @@
 # kara-ad
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kara-ad.yaml`](kara-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kara-ad.yaml`](kara-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kara"
 - **Ana Türkçe:** *kara
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kara](../temel/kara.yaml)
 - **Etimoloji:** Ana Türkçe *kara. Bütün kollarda; Hakas ve Sahaca xara, Çuvaşça xura.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kara](../temel/kara.md) | En çok topluluğun kullandığı | kara | kara |
+| [kara](../temel/kara.md) | Ana Türkçe tahmini | kara | kara |
+| [kara](../temel/kara.md) | En çok kişinin anladığı | kara | kara |
 
 ## Kapsam
 

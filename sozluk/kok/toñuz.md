@@ -1,6 +1,6 @@
 # toñuz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`toñuz.yaml`](toñuz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`toñuz.yaml`](toñuz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** domuz
 - **Ana Türkçe:** *toŋuŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [domuz](../temel/domuz.yaml)
 - **Etimoloji:** Ana Türkçe *toŋuŕ 'domuz' (Clauson s. 527; Nişanyan). Oğur kolunda tanığı yoktur, bu yüzden Wiktionary yalnız Ortak Türkçe *toŋuz biçimini kesin sayar; aynı madde Vovin'in Eski Çince ve Korece benzerlerle kurduğu bağı kurgusal olarak anar.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [domuz](../temel/domuz.md) | En çok topluluğun kullandığı | doñuz | **toñuz** |
+| [domuz](../temel/domuz.md) | Ana Türkçe tahmini | toñuz | toñuz |
+| [domuz](../temel/domuz.md) | En çok kişinin anladığı | doñuz | doñuz |
 
 ## Kapsam
 

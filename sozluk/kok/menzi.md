@@ -1,6 +1,6 @@
 # menzi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`menzi.yaml`](menzi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`menzi.yaml`](menzi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Salarcada "alın"
 - **Köken:** türkçe

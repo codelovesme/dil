@@ -1,6 +1,6 @@
 # madyan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`madyan.yaml`](madyan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`madyan.yaml`](madyan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kısrak
 - **Köken:** alıntı:fa

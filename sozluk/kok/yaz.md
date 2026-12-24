@@ -1,6 +1,6 @@
 # yaz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaz.yaml`](yaz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaz.yaml`](yaz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yazmak
 - **Ana Türkçe:** *yaŕ-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yaz](../temel/yaz.yaml)
 - **Etimoloji:** Ana Türkçe *yaŕ- 'yazmak' (Clauson s. 984; Wiktionary). Çuvaşça şır- düzenli r taşır; Macarca ír 'yazmak' eski bir Oğur alıntısıdır (Clauson).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yaz-](../temel/yaz.md) | En çok topluluğun kullandığı | yaz | yaz |
+| [yaz-](../temel/yaz.md) | Ana Türkçe tahmini | yaz | yaz |
+| [yaz-](../temel/yaz.md) | En çok kişinin anladığı | yaz | yaz |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # sor
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sor.yaml`](sor.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sor.yaml`](sor.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "emmek, sormak (dudakla)"
 - **Ana Türkçe:** *sor-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [em](../temel/em.yaml)
 - **Etimoloji:** Ana Türkçe *sor- 'emmek (dudakla çekmek)'. Kıpçak, Karluk, Kırgız, Sibirya dillerinde ve Eski Uygurcada (sor-, hur-, şora-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [em-](../temel/em.md) | En çok topluluğun kullandığı | sor | sor |
 
 ## Kapsam
 

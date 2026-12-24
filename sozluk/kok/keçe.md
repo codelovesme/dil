@@ -1,6 +1,6 @@
 # keçe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`keçe.yaml`](keçe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`keçe.yaml`](keçe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** akşam, gece; dün
 - **Ana Türkçe:** *kēčä
@@ -8,6 +8,16 @@
 - **Kavramlar:** [gece](../temel/gece.yaml), [dun](../temel/dun.yaml), [aksam](../temel/aksam.yaml)
 - **Etimoloji:** Ana Türkçe *kēčä 'akşam'. Oğuz dillerinde 'gece' (gece, giçe), Kıpçak-Bulgar, Kıpçak ve Sibirya dillerinde 'dün' (kiçä, keşe, keçe) anlamına kaymış. 'Akşam' anlamı Clauson'a göre en eskisidir ('akşam geç vakit'); Kıpçak dillerinde kısa biçim (keç, kis, kiç) 'akşam', uzun biçim (keçe, kisä) 'dün' olarak ayrışmıştır. Sahaca kiehe ve Tuvaca kejee 'akşam'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [akşam](../temel/aksam.md) | En çok topluluğun kullandığı | keç | keç |
+| [akşam](../temel/aksam.md) | Ana Türkçe tahmini | keçe | keçe |
+| [gece](../temel/gece.md) | Ana Türkçe tahmini | gece | **kece** |
+| [akşam](../temel/aksam.md) | En çok kişinin anladığı | keç | keç |
+| [gece](../temel/gece.md) | En çok kişinin anladığı | gece | gece |
 
 ## Kapsam
 

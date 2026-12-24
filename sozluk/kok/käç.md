@@ -1,6 +1,6 @@
 # käç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`käç.yaml`](käç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`käç.yaml`](käç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çulımcada "çocuk"
 - **Köken:** türkçe

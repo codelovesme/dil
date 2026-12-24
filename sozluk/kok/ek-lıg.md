@@ -1,6 +1,6 @@
 # ek-lıg
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-lıg.yaml`](ek-lıg.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-lıg.yaml`](ek-lıg.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sahiplik sıfatı eki -lI"
 - **Ana Türkçe:** *-lIg
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sahiplik](../temel/sahiplik.yaml)
 - **Etimoloji:** Eski Türkçe -lIG. Ünlüden sonra Oğuz ve Kıpçak lı, Özbek li, Kırgız luu, Tuva lıg, Saha laax, Çuvaş llă. Biçimlerin bu tek köke bağlanması yaygın görüştür; bu çalışmada ayrı bir kaynakla denetlenmedi.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [-lI eki (sahiplik sıfatı)](../ek/sahiplik.md) | En çok topluluğun kullandığı | lı | **lı / li / lu / lü** |
+| [-lI eki (sahiplik sıfatı)](../ek/sahiplik.md) | Ana Türkçe tahmini | lı | **lı / li / lu / lü** |
+| [-lI eki (sahiplik sıfatı)](../ek/sahiplik.md) | En çok kişinin anladığı | lı | **lı / li / lu / lü** |
 
 ## Kapsam
 

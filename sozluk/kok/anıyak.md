@@ -1,6 +1,6 @@
 # anıyak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`anıyak.yaml`](anıyak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`anıyak.yaml`](anıyak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** genç
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # sillee
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sillee.yaml`](sillee.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sillee.yaml`](sillee.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "tükürmek"
 - **Köken:** türkçe

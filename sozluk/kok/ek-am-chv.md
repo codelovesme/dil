@@ -1,6 +1,6 @@
 # ek-am-chv
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-am-chv.yaml`](ek-am-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-am-chv.yaml`](ek-am-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "1. tekil istek eki -Am"
 - **Köken:** türkçe

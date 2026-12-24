@@ -1,6 +1,6 @@
 # göle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`göle.yaml`](göle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`göle.yaml`](göle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buzağı
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # şapa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şapa.yaml`](şapa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şapa.yaml`](şapa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kurbağa
 - **Köken:** alıntı:ru

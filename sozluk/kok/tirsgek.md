@@ -1,6 +1,6 @@
 # tirsgek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tirsgek.yaml`](tirsgek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tirsgek.yaml`](tirsgek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dirsek
 - **Ana Türkçe:** *tīrsgäk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dirsek](../temel/dirsek.yaml)
 - **Etimoloji:** Ana Türkçe *tīŕ 'diz' sözünden *tirsgäk 'dirsek' (Clauson s. 553; Nişanyan; Wiktionary).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dirsek](../temel/dirsek.md) | En çok topluluğun kullandığı | tirsek | tirsek |
+| [dirsek](../temel/dirsek.md) | Ana Türkçe tahmini | tirsgek | tirsgek |
+| [dirsek](../temel/dirsek.md) | En çok kişinin anladığı | tirsek | tirsek |
 
 ## Kapsam
 

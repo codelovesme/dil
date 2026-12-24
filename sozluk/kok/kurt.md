@@ -1,6 +1,6 @@
 # kurt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kurt.yaml`](kurt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kurt.yaml`](kurt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kurt, böcek; (Oğuz) kurt (hayvan)
 - **Ana Türkçe:** *kurt
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kurt-bocek](../temel/kurt-bocek.yaml), [kurt](../temel/kurt.yaml)
 - **Etimoloji:** Ana Türkçe *kurt 'kurt, böcek'. Bütün kollarda; Kıpçak-Bulgar kort, Hakas xurt, Çuvaşça xurt. 'Kurt (hayvan)' anlamı yalnız Oğuzcadadır; börü adını anmama (tabu) sonucu gelişmiş olması muhtemeldir (Wiktionary; Nişanyan).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kurt (böcek)](../temel/kurt-bocek.md) | En çok topluluğun kullandığı | kurt | kurt |
+| [kurt (böcek)](../temel/kurt-bocek.md) | Ana Türkçe tahmini | kurt | kurt |
+| [kurt (böcek)](../temel/kurt-bocek.md) | En çok kişinin anladığı | kurt | kurt |
 
 ## Kapsam
 

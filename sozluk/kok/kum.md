@@ -1,6 +1,6 @@
 # kum
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kum.yaml`](kum.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kum.yaml`](kum.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kum"
 - **Ana Türkçe:** *kum
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kum](../temel/kum.yaml)
 - **Etimoloji:** Ana Türkçe *kum. Bütün kollarda; Kıpçak-Bulgar kom, Hakas xum, Sahaca ve Şorca kumak.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kum](../temel/kum.md) | En çok topluluğun kullandığı | kum | kum |
+| [kum](../temel/kum.md) | Ana Türkçe tahmini | kum | kum |
+| [kum](../temel/kum.md) | En çok kişinin anladığı | kum | kum |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # çüñk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çüñk.yaml`](çüñk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çüñk.yaml`](çüñk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gaga
 - **Köken:** belirsiz

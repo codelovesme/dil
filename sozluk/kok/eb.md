@@ -1,6 +1,6 @@
 # eb
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eb.yaml`](eb.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eb.yaml`](eb.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ev"
 - **Ana Türkçe:** *eb
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ev](../temel/ev.yaml)
 - **Etimoloji:** Ana Türkçe *eb; Eski Türkçe ev. -b dillere göre v (ev, üv), y (üy, öy), ğ (öğ), m (em), p (äp) olur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ev](../temel/ev.md) | En çok topluluğun kullandığı | ev | ev |
+| [ev](../temel/ev.md) | Ana Türkçe tahmini | ev | ev |
+| [ev](../temel/ev.md) | En çok kişinin anladığı | ev | ev |
 
 ## Kapsam
 

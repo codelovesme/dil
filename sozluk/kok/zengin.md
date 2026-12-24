@@ -1,6 +1,6 @@
 # zengin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`zengin.yaml`](zengin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`zengin.yaml`](zengin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** zengin
 - **Köken:** alıntı:fa

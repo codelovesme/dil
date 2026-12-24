@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ötmek** | ötmek | [etmek](../kok/etmek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ötmäk** | ötmek | [etmek](../kok/etmek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ötmäk** | ötmäk | [etmek](../kok/etmek.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ekmek** | ekmek | [etmek](../kok/etmek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [etmek](../kok/etmek.md) (seviye 0), [çörek](../kok/çörek.md) (seviye 0), [nan-ekmek](../kok/nan-ekmek.md) (seviye 0), [kalaş](../kok/kalaş.md) (seviye 0), [kiliep](../kok/kiliep.md) (seviye 0), [şăkăr](../kok/şăkăr.md) (seviye 0), [ipi](../kok/ipi.md) (seviye 0) |
 

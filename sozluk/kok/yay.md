@@ -1,6 +1,6 @@
 # yay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yay.yaml`](yay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yay.yaml`](yay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yaz mevsimi; ilkbahar
 - **Ana Türkçe:** *yāy
@@ -8,6 +8,13 @@
 - **Kavramlar:** [yaz-mevsim](../temel/yaz-mevsim.yaml), [ilkbahar](../temel/ilkbahar.yaml)
 - **Etimoloji:** Ana Türkçe *yāy 'yaz' (Clauson s. 980; Wiktionary). Türkçede yayla ve yaylamak sözlerinde yaşar. Ünal Moğolca *naǰïr 'yaz' sözünü Türkçeden alıntı sayar (Wiktionary, *yāy sayfası). yaz ile anlam karışması için yaz-mevsim maddesine bakınız. Nogaycada kaynağımız yay için hem 'yaz' hem 'ilkbahar' verir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yaz](../temel/yaz-mevsim.md) | En çok topluluğun kullandığı | yay | yay |
+| [yaz](../temel/yaz-mevsim.md) | Ana Türkçe tahmini | yay | yay |
 
 ## Kapsam
 

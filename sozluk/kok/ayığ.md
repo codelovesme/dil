@@ -1,6 +1,6 @@
 # ayığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ayığ.yaml`](ayığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ayığ.yaml`](ayığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ayı
 - **Ana Türkçe:** *adïg
@@ -8,6 +8,13 @@
 - **Kavramlar:** [ayi](../temel/ayi.yaml)
 - **Etimoloji:** Ana Türkçe *adïg 'ayı' (Clauson s. 45-46; Wiktionary). Nişanyan 'uyanık' anlamındaki adıg ile birleştirir ve Moğolca ötege ile eş kökenli sayar; Wiktionary Moğolca sözün ayrı bir kökten geldiğini yazar. Tatarintsev Sevortyan'ın *ay- fiili açıklamasını inandırıcı bulmaz.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ayı](../temel/ayi.md) | En çok topluluğun kullandığı | adıg | **adığ** |
+| [ayı](../temel/ayi.md) | En çok kişinin anladığı | ayı | ayı |
 
 ## Kapsam
 

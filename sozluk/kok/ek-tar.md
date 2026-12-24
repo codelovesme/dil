@@ -1,6 +1,6 @@
 # ek-tar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-tar.yaml`](ek-tar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-tar.yaml`](ek-tar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "şart eki"
 - **Köken:** türkçe

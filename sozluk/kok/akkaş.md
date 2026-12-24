@@ -1,6 +1,6 @@
 # akkaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`akkaş.yaml`](akkaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`akkaş.yaml`](akkaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "çiçek"
 - **Köken:** türkçe

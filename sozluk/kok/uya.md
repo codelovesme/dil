@@ -1,6 +1,6 @@
 # uya
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uya.yaml`](uya.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uya.yaml`](uya.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yuva
 - **Ana Türkçe:** *uya
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yuva](../temel/yuva.yaml)
 - **Etimoloji:** Ana Türkçe *uya 'yuva' (Clauson s. 267; Räsänen s. 511; Wiktionary). Sevortyan 'yığmak, toplamak' anlamlı ük-/üy- fiilinden, Nişanyan kesin bulmadan yuw- 'yuvarlamak' fiilinden türetir. Wiktionary'nin *uya sayfası ise Orta Çince 窩 ʔwa 'yuva' sözünden alıntı sayar, ama bir kaynak göstermez. Alıntı olduğu gösterilemediği için Türkçe sayıldı.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yuva](../temel/yuva.md) | En çok topluluğun kullandığı | uya | uya |
+| [yuva](../temel/yuva.md) | Ana Türkçe tahmini | uya | uya |
+| [yuva](../temel/yuva.md) | En çok kişinin anladığı | uya | uya |
 
 ## Kapsam
 

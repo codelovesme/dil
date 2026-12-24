@@ -1,6 +1,6 @@
 # kök-bitki
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kök-bitki.yaml`](kök-bitki.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kök-bitki.yaml`](kök-bitki.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kök (bitki)"
 - **Ana Türkçe:** *kȫk
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kok-bitki](../temel/kok-bitki.yaml)
 - **Etimoloji:** kök 'bitki kökü; soy'; Oğuz dillerinde 'kök'. Kök kimliği gök/mavi anlamlı kök'ten ayrılsın diye kök-bitki.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kök](../temel/kok-bitki.md) | En çok kişinin anladığı | kök | kök |
 
 ## Kapsam
 

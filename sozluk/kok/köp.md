@@ -1,6 +1,6 @@
 # köp
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köp.yaml`](köp.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köp.yaml`](köp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çok"
 - **Ana Türkçe:** *köp
@@ -8,6 +8,13 @@
 - **Kavramlar:** [cok](../temel/cok.yaml)
 - **Etimoloji:** Ana Türkçe *köp. Kıpçak, Karluk ve Sibirya dillerinde ve Türkmencede asıl 'çok' kelimesi; Kıpçak-Bulgar küp.
 - **En eski tanık:** 13. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çok](../temel/cok.md) | En çok topluluğun kullandığı | köp | köp |
+| [çok](../temel/cok.md) | Ana Türkçe tahmini | köp | köp |
 
 ## Kapsam
 

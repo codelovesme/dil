@@ -1,6 +1,6 @@
 # boz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`boz.yaml`](boz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`boz.yaml`](boz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boz, gri
 - **Ana Türkçe:** *bōŕ
@@ -8,6 +8,13 @@
 - **Kavramlar:** [boz](../temel/boz.yaml)
 - **Etimoloji:** Ana Türkçe *bōŕ 'gri, bulanık renkli' (Nişanyan; Wiktionary; Clauson s. 389). Moğolca boro 'gri' ile eş kökenlidir; Sibirya dillerindeki bora, boro biçimleri Moğolcadan geri alınmıştır (Tatarintsev).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [boz](../temel/boz.md) | En çok topluluğun kullandığı | boz | boz |
+| [boz](../temel/boz.md) | En çok kişinin anladığı | boz | boz |
 
 ## Kapsam
 

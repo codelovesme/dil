@@ -1,6 +1,6 @@
 # çop
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çop.yaml`](çop.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çop.yaml`](çop.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin
 - **Köken:** belirsiz

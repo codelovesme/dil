@@ -1,6 +1,6 @@
 # tañ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tañ.yaml`](tañ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tañ.yaml`](tañ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tan, şafak; sabah; yarın
 - **Ana Türkçe:** *tāŋ

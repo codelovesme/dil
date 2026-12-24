@@ -1,6 +1,6 @@
 # uluğ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uluğ.yaml`](uluğ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uluğ.yaml`](uluğ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "büyük, ulu"
 - **Ana Türkçe:** *uluɣ
@@ -8,6 +8,12 @@
 - **Kavramlar:** [buyuk](../temel/buyuk.yaml)
 - **Etimoloji:** Ana Türkçe *uluɣ; Eski Türkçe uluğ. Kıpçak'ta ullu, ulı; Sahaca ulaxan; Güney Sibirya uluğ. Oğuz dillerinde 'ulu' anlamında kalmış.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [büyük](../temel/buyuk.md) | En çok topluluğun kullandığı | uluğ | uluğ |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # unut
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`unut.yaml`](unut.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`unut.yaml`](unut.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** unutmak
 - **Ana Türkçe:** *umnït-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [unut](../temel/unut.yaml)
 - **Etimoloji:** Ana Türkçe *umnït- 'unutmak' (Wiktionary; Clauson s. 179 unıt-). Bazı dillerde -n-, bazılarında -m- kalmıştır. Çuvaşça man- da bu köktendir (Fedotov, ман- maddesi; Wiktionary).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [unut-](../temel/unut.md) | En çok topluluğun kullandığı | unıt | **unut** |
+| [unut-](../temel/unut.md) | Ana Türkçe tahmini | unıt | unıt |
+| [unut-](../temel/unut.md) | En çok kişinin anladığı | unut | unut |
 
 ## Kapsam
 

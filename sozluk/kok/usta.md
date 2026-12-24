@@ -1,6 +1,6 @@
 # usta
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`usta.yaml`](usta.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`usta.yaml`](usta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tutmak, yakalamak"
 - **Köken:** türkçe

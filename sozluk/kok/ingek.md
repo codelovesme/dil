@@ -1,6 +1,6 @@
 # ingek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ingek.yaml`](ingek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ingek.yaml`](ingek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** inek
 - **Ana Türkçe:** *ingek
@@ -8,6 +8,14 @@
 - **Kavramlar:** [inek](../temel/inek.yaml)
 - **Etimoloji:** Ana Türkçe *ingek 'inek'; ingen 'dişi deve' ile aynı kökten (Clauson). -ng- sesi Tonyukuk yazıtında ve Uygurcada korunur; sonraki dillerde -n- ya da -yn- olmuştur. Sahaca ınax, Çuvaşça ĕne.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [inek](../temel/inek.md) | En çok topluluğun kullandığı | inek | inek |
+| [inek](../temel/inek.md) | Ana Türkçe tahmini | ingek | ingek |
+| [inek](../temel/inek.md) | En çok kişinin anladığı | inek | inek |
 
 ## Kapsam
 

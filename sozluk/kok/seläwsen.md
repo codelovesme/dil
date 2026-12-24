@@ -1,6 +1,6 @@
 # seläwsen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`seläwsen.yaml`](seläwsen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`seläwsen.yaml`](seläwsen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Başkurtçada "solucan"
 - **Köken:** türkçe

@@ -1,12 +1,20 @@
 # tünegün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tünegün.yaml`](tünegün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tünegün.yaml`](tünegün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dün"; tün "gece" + kün "gün"
 - **Köken:** türkçe
 - **Kavramlar:** [dun](../temel/dun.yaml)
 - **Etimoloji:** tün 'gece' ile kün 'gün' birleşimi (tünegün > tünügün > dün). Oğuz, Kafkas Kıpçak, Kırım, Nogay, Uygur ve Sayan dillerinde 'dün'.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dün](../temel/dun.md) | En çok topluluğun kullandığı | tünegün | tünegün |
+| [dün](../temel/dun.md) | Ana Türkçe tahmini | tünekün | tünekün |
+| [dün](../temel/dun.md) | En çok kişinin anladığı | tünegün | tünegün |
 
 ## Kapsam
 

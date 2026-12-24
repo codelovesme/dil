@@ -1,6 +1,6 @@
 # ek-da
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-da.yaml`](ek-da.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-da.yaml`](ek-da.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bulunma hâli eki -DA"
 - **Ana Türkçe:** *-DA
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bulunma](../temel/bulunma.yaml)
 - **Etimoloji:** Ana Türkçe *-DA. Bütün Ortak Türkçe dillerinde (Başkurtça ünlüden sonra la); Çuvaşça -ra/-ta. Sahacada ayrı bir bulunma hâli yoktur.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bulunma hâli eki](../ek/bulunma.md) | En çok topluluğun kullandığı | da | **da / de / ta / te** |
+| [bulunma hâli eki](../ek/bulunma.md) | Ana Türkçe tahmini | da | **da / de / ta / te** |
+| [bulunma hâli eki](../ek/bulunma.md) | En çok kişinin anladığı | da | **da / de / ta / te** |
 
 ## Kapsam
 

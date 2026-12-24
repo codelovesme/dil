@@ -1,6 +1,6 @@
 # mehman
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mehman.yaml`](mehman.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mehman.yaml`](mehman.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuk, misafir
 - **Köken:** alıntı:fa

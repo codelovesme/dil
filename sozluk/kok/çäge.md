@@ -1,6 +1,6 @@
 # çäge
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çäge.yaml`](çäge.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çäge.yaml`](çäge.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Türkmencede "kum"
 - **Köken:** türkçe

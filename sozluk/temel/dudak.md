@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **erin** | erin | [erin](../kok/erin.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **erin** | erin | [erin](../kok/erin.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dudak** | tudak | [tutak](../kok/tutak.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dudak** | dudak | [tutak](../kok/tutak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [erin](../kok/erin.md) (seviye 0), [tutak](../kok/tutak.md) (seviye 0), [läb](../kok/läb.md) (seviye 0), [ağız](../kok/ağız.md) (seviye 0), [kalpuk](../kok/kalpuk.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.

@@ -1,6 +1,6 @@
 # ek-ıñız
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ıñız.yaml`](ek-ıñız.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ıñız.yaml`](ek-ıñız.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "2. çoğul iyelik eki -(I)ñIz"
 - **Ana Türkçe:** *-(I)ŋIz
@@ -8,6 +8,14 @@
 - **Kavramlar:** [iyelik-2c](../temel/iyelik-2c.yaml)
 - **Etimoloji:** 2. tekil -(I)ñ + çokluk -Iz. Oğuz'da nız/ñız; Tatar, Başkurt, Karaçay-Malkar, Kumuk ve Sahada ñ > g, ğ. Kazak, Kırgız, Uygurda saygı biçimidir.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iyelik eki (2. çoğul)](../ek/iyelik-2c.md) | En çok topluluğun kullandığı | ñız | **ñız / ñiz / ñuz / ñüz** |
+| [iyelik eki (2. çoğul)](../ek/iyelik-2c.md) | Ana Türkçe tahmini | nız | **nız / niz / nuz / nüz** |
+| [iyelik eki (2. çoğul)](../ek/iyelik-2c.md) | En çok kişinin anladığı | nız | **nız / niz / nuz / nüz** |
 
 ## Kapsam
 

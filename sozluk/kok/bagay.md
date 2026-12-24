@@ -1,6 +1,6 @@
 # bagay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bagay.yaml`](bagay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bagay.yaml`](bagay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "kötü"
 - **Köken:** türkçe

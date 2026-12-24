@@ -1,12 +1,20 @@
 # soñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`soñ.yaml`](soñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`soñ.yaml`](soñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** son; sonra
 - **Köken:** türkçe
 - **Kavramlar:** [sonra](../temel/sonra.yaml)
 - **Etimoloji:** Eski Türkçe soñ 'son, arka; sonra' (Clauson s. 832). Oğuz ve Karluk dillerinde yön ekiyle soñra (soñ + -ra; Nişanyan).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sonra](../temel/sonra.md) | En çok topluluğun kullandığı | soñ | soñ |
+| [sonra](../temel/sonra.md) | Ana Türkçe tahmini | soñ | soñ |
+| [sonra](../temel/sonra.md) | En çok kişinin anladığı | soñra | soñra |
 
 ## Kapsam
 

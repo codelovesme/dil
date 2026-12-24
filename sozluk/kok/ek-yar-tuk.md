@@ -1,6 +1,6 @@
 # ek-yar-tuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-yar-tuk.yaml`](ek-yar-tuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-yar-tuk.yaml`](ek-yar-tuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Türkmencede "şimdiki zaman eki -yAr"
 - **Köken:** türkçe

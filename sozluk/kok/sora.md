@@ -1,6 +1,6 @@
 # sora
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sora.yaml`](sora.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sora.yaml`](sora.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sormak"
 - **Ana Türkçe:** *sora-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sor](../temel/sor.yaml)
 - **Etimoloji:** Ana Türkçe *sora- (Türkiye Türkçesi sor-). Kıpçak ve Altay'da sura-, Başkurtça hora-.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sor-](../temel/sor.md) | En çok topluluğun kullandığı | sora | sora |
+| [sor-](../temel/sor.md) | Ana Türkçe tahmini | sora | sora |
+| [sor-](../temel/sor.md) | En çok kişinin anladığı | sor | sor |
 
 ## Kapsam
 

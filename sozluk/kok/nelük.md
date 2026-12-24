@@ -1,6 +1,6 @@
 # nelük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nelük.yaml`](nelük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nelük.yaml`](nelük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin
 - **Köken:** türkçe

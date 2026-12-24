@@ -1,6 +1,6 @@
 # siz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`siz.yaml`](siz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`siz.yaml`](siz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ikinci çoğul şahıs zamiri ("siz"); birçok dilde saygı için tekil de
 - **Ana Türkçe:** *siŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [siz](../temel/siz.yaml)
 - **Etimoloji:** Ana Türkçe *siŕ, *se- zamir gövdesine çokluk *-ŕ ekinin gelmesiyle oluşmuştur (krş. *biŕ "biz"). Ortak Türkçede -z, Oğur'da (Çuvaşça) -r: esir. Sibirya, Kırgız ve Altay dillerinde çokluk eki -lAr eklenmiş türev yaygındır (siler, sler, sirer); Sahaca ve Dolgancada genişlemiş biçim (ehigi). Saygı tekili olarak kullanımı 11. yüzyılda Kâşgarlı'da kayıtlıdır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [siz](../temel/siz.md) | En çok topluluğun kullandığı | siz | siz |
+| [siz](../temel/siz.md) | Ana Türkçe tahmini | siz | siz |
+| [siz](../temel/siz.md) | En çok kişinin anladığı | siz | siz |
 
 ## Kapsam
 

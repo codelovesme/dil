@@ -1,6 +1,6 @@
 # çek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çek.yaml`](çek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çek.yaml`](çek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çekmek"
 - **Ana Türkçe:** *ček-

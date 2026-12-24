@@ -1,6 +1,6 @@
 # bolja
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bolja.yaml`](bolja.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bolja.yaml`](bolja.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tahmin etmek, önceden kestirmek
 - **Köken:** belirsiz

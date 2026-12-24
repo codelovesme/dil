@@ -1,6 +1,6 @@
 # yılğa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yılğa.yaml`](yılğa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yılğa.yaml`](yılğa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ırmak"
 - **Ana Türkçe:** *yïlga

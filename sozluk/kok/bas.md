@@ -1,6 +1,6 @@
 # bas
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bas.yaml`](bas.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bas.yaml`](bas.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "basmak, adım atmak"
 - **Köken:** türkçe

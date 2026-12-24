@@ -1,6 +1,6 @@
 # pıl-xurt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pıl-xurt.yaml`](pıl-xurt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pıl-xurt.yaml`](pıl-xurt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arı
 - **Köken:** türkçe

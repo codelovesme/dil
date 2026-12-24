@@ -1,6 +1,6 @@
 # yağış
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yağış.yaml`](yağış.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yağış.yaml`](yağış.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yağış; yağmur"
 - **Köken:** türkçe

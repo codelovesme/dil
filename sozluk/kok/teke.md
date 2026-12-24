@@ -1,6 +1,6 @@
 # teke
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teke.yaml`](teke.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teke.yaml`](teke.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** erkek keçi, teke; keçi
 - **Ana Türkçe:** *teke

@@ -1,6 +1,6 @@
 # tobık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tobık.yaml`](tobık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tobık.yaml`](tobık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "aşık kemiği; diz"
 - **Ana Türkçe:** *tobïk

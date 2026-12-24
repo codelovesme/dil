@@ -1,6 +1,6 @@
 # mīs
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mīs.yaml`](mīs.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mīs.yaml`](mīs.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yüz (surat)
 - **Köken:** belirsiz

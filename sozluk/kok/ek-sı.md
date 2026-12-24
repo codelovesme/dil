@@ -1,6 +1,6 @@
 # ek-sı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-sı.yaml`](ek-sı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-sı.yaml`](ek-sı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "3. kişi iyelik eki -(s)I"
 - **Ana Türkçe:** *-(s)I
@@ -8,6 +8,14 @@
 - **Kavramlar:** [iyelik-3](../temel/iyelik-3.yaml)
 - **Etimoloji:** Ana Türkçe *-(s)I. Ünlüden sonra -sı; Başkurtça hı, Altay, Tuva ve Hakas zı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iyelik eki (3. kişi)](../ek/iyelik-3.md) | En çok topluluğun kullandığı | sı | **sı / si / su / sü** |
+| [iyelik eki (3. kişi)](../ek/iyelik-3.md) | Ana Türkçe tahmini | sı | **sı / si / su / sü** |
+| [iyelik eki (3. kişi)](../ek/iyelik-3.md) | En çok kişinin anladığı | sı | **sı / si / su / sü** |
 
 ## Kapsam
 

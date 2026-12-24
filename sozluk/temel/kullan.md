@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kullan** | kullan | [kullan](../kok/kullan.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **işlät** | işlet | [işlet](../kok/işlet.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **işlät** | işlät | [işlet](../kok/işlet.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kullan** | kullan | [kullan](../kok/kullan.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kullan](../kok/kullan.md) (seviye 0), [işlet](../kok/işlet.md) (seviye 0), [tutun](../kok/tutun.md) (seviye 0), [ulan](../kok/ulan.md) (seviye 0), [istifadä](../kok/istifadä.md) (seviye 0), [paydalan](../kok/paydalan.md) (seviye 0) |
 

@@ -1,6 +1,6 @@
 # yurt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yurt.yaml`](yurt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yurt.yaml`](yurt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yurt; ev"
 - **Köken:** türkçe

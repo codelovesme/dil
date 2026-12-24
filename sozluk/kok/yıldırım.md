@@ -1,6 +1,6 @@
 # yıldırım
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yıldırım.yaml`](yıldırım.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yıldırım.yaml`](yıldırım.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yıldırım, şimşek
 - **Köken:** türkçe

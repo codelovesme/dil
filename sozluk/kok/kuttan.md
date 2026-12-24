@@ -1,6 +1,6 @@
 # kuttan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuttan.yaml`](kuttan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuttan.yaml`](kuttan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "korkmak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # uç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uç.yaml`](uç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uç.yaml`](uç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "uçmak"
 - **Ana Türkçe:** *uč-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [uc-fiil](../temel/uc-fiil.yaml)
 - **Etimoloji:** Ana Türkçe *uč-. Bütün kollarda (uç-, uş-, oç-, os-); Çuvaşça vĕş- (ön ses v- ile).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [uç-](../temel/uc-fiil.md) | En çok topluluğun kullandığı | uç | uç |
+| [uç-](../temel/uc-fiil.md) | Ana Türkçe tahmini | uç | uç |
+| [uç-](../temel/uc-fiil.md) | En çok kişinin anladığı | uç | uç |
 
 ## Kapsam
 

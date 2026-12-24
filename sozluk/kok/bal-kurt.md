@@ -1,6 +1,6 @@
 # bal-kurt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bal-kurt.yaml`](bal-kurt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bal-kurt.yaml`](bal-kurt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arı
 - **Köken:** türkçe

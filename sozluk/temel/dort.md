@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **dört** | tört | [dört](../kok/dört.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **dört** | tört | [dört](../kok/dört.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dört** | tört | [dört](../kok/dört.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dört** | dört | [dört](../kok/dört.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [dört](../kok/dört.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.

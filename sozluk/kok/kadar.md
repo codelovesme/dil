@@ -1,6 +1,6 @@
 # kadar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kadar.yaml`](kadar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kadar.yaml`](kadar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kadar
 - **Köken:** alıntı:ar

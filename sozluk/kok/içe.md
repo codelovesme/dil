@@ -1,6 +1,6 @@
 # içe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`içe.yaml`](içe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`içe.yaml`](içe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "anne; abla"
 - **Ana Türkçe:** *ẹčä

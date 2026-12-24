@@ -1,6 +1,6 @@
 # sebirdek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sebirdek.yaml`](sebirdek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sebirdek.yaml`](sebirdek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "yaprak"
 - **Köken:** türkçe

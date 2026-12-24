@@ -1,6 +1,6 @@
 # tıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tıl.yaml`](tıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tıl.yaml`](tıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dil (organ); dil, söz"
 - **Ana Türkçe:** *tïl
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dil](../temel/dil.yaml)
 - **Etimoloji:** Ana Türkçe *tïl. Oğuz'da t- > d- (dil), Kıpçak-Bulgar'da tel, Sayan'da dıl; Çuvaşça çĕlxe.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dil](../temel/dil.md) | En çok topluluğun kullandığı | til | til |
+| [dil](../temel/dil.md) | Ana Türkçe tahmini | tıl | tıl |
+| [dil](../temel/dil.md) | En çok kişinin anladığı | til | til |
 
 ## Kapsam
 

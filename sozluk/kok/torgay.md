@@ -1,6 +1,6 @@
 # torgay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`torgay.yaml`](torgay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`torgay.yaml`](torgay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** serçe; tarla kuşu
 - **Ana Türkçe:** *torgay

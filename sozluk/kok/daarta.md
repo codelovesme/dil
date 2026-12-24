@@ -1,6 +1,6 @@
 # daarta
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`daarta.yaml`](daarta.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`daarta.yaml`](daarta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "yarın"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # piyaz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`piyaz.yaml`](piyaz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`piyaz.yaml`](piyaz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** soğan
 - **Köken:** alıntı:fa

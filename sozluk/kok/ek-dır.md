@@ -1,6 +1,6 @@
 # ek-dır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-dır.yaml`](ek-dır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-dır.yaml`](ek-dır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bildirme eki -DIr"
 - **Ana Türkçe:** *turur
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bildirme](../temel/bildirme.yaml)
 - **Etimoloji:** Wiktionary'ye göre Ana Türkçe *tur- 'durmak' fiilinin *turur biçiminden (ESTJa III 296-301); Eski Anadolu Türkçesinde durur. Oğuz ve Karluk dillerinde bildirme (ek-fiil), Kıpçak dillerinde ve Tuvacada olasılık bildirir.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bildirme eki](../ek/bildirme.md) | En çok topluluğun kullandığı | dır | **dır / dir / dur / dür / tır / tir / tur / tür** |
+| [bildirme eki](../ek/bildirme.md) | Ana Türkçe tahmini | dır | **dır / dir / dur / dür / tır / tir / tur / tür** |
+| [bildirme eki](../ek/bildirme.md) | En çok kişinin anladığı | dır | **dır / dir / dur / dür / tır / tir / tur / tür** |
 
 ## Kapsam
 

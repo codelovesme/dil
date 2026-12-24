@@ -1,6 +1,6 @@
 # uzun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uzun.yaml`](uzun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uzun.yaml`](uzun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "uzun"
 - **Ana Türkçe:** *uŕun
@@ -8,6 +8,14 @@
 - **Kavramlar:** [uzun](../temel/uzun.yaml)
 - **Etimoloji:** Ana Türkçe *uŕun. Bütün kollarda; Kıpçak-Bulgar ozın/ozon, Sahaca uhun, Çuvaşça vărăm (Oğur -r-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [uzun](../temel/uzun.md) | En çok topluluğun kullandığı | uzun | uzun |
+| [uzun](../temel/uzun.md) | Ana Türkçe tahmini | uzun | uzun |
+| [uzun](../temel/uzun.md) | En çok kişinin anladığı | uzun | uzun |
 
 ## Kapsam
 

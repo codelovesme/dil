@@ -1,6 +1,6 @@
 # duman
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`duman.yaml`](duman.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`duman.yaml`](duman.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sis, duman"
 - **Ana Türkçe:** *tuman

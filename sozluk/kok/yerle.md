@@ -1,6 +1,6 @@
 # yerle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yerle.yaml`](yerle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yerle.yaml`](yerle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "yaşamak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # kayu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kayu.yaml`](kayu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kayu.yaml`](kayu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "hangi"
 - **Ana Türkçe:** *kayu
@@ -8,6 +8,13 @@
 - **Kavramlar:** [hangi](../temel/hangi.yaml)
 - **Etimoloji:** Ana Türkçe *kayu 'hangi', soru gövdesi *ka- ile; çoğu dilde iyelik ekiyle kaysı. Sahaca xaya, Çuvaşça xăşĕ.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [hangi](../temel/hangi.md) | En çok topluluğun kullandığı | kaysı | kaysı |
+| [hangi](../temel/hangi.md) | Ana Türkçe tahmini | kayım | kayım |
 
 ## Kapsam
 

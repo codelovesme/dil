@@ -1,6 +1,6 @@
 # itii
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`itii.yaml`](itii.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`itii.yaml`](itii.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "sıcak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # kapa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kapa.yaml`](kapa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kapa.yaml`](kapa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kapamak, kapatmak
 - **Ana Türkçe:** *kap-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kapa](../temel/kapa.yaml)
 - **Etimoloji:** Wiktionary Ana Türkçe *kap- 'kapamak' fiilini kurar; Çuvaşça xup- Fedotov'a (ХУП- maddesi) göre Türkçe kapa- ve kapak ile aynı köktendir. Nişanyan ise kapa- fiilini kapı sözünden türetir. İki görüşte de kök Türkçedir. Türkçe kapat- ettirgen biçimdir.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kapa-](../temel/kapa.md) | Ana Türkçe tahmini | kapat | kapat |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # alma
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`alma.yaml`](alma.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`alma.yaml`](alma.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** elma
 - **Ana Türkçe:** *alma
@@ -8,6 +8,14 @@
 - **Kavramlar:** [elma](../temel/elma.yaml)
 - **Etimoloji:** Ortak Türkçe *alma ~ alımla 'elma' (Clauson s. 146; Wilkens alımla). Meyvenin adı Avrasya'da çok eski bir gezgin söz olabilir: Clauson ve Wilkens alıntı olasılığını yazar, Nişanyan Yunanca mēlon ile ortak bir kaynaktan söz eder. Hangi dilden geldiği gösterilemediği ve söz ortak Türkçeye yeniden kurulduğu için Türkçe sayıldı.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [elma](../temel/elma.md) | En çok topluluğun kullandığı | alma | alma |
+| [elma](../temel/elma.md) | Ana Türkçe tahmini | alımla | alımla |
+| [elma](../temel/elma.md) | En çok kişinin anladığı | alma | alma |
 
 ## Kapsam
 

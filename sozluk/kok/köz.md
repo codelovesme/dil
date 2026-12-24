@@ -1,6 +1,6 @@
 # köz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köz.yaml`](köz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köz.yaml`](köz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "göz"
 - **Ana Türkçe:** *köŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [goz](../temel/goz.yaml)
 - **Etimoloji:** Ana Türkçe *köŕ. Oğuz'da göz, Kıpçak-Bulgar'da küz, Altay'da kös; Çuvaşça kuş (Oğur ŕ > ş). Sibirya dillerinin çoğunda 'göz' için karak kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [göz](../temel/goz.md) | En çok topluluğun kullandığı | köz | köz |
+| [göz](../temel/goz.md) | Ana Türkçe tahmini | köz | köz |
+| [göz](../temel/goz.md) | En çok kişinin anladığı | köz | köz |
 
 ## Kapsam
 

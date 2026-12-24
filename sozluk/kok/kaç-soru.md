@@ -1,6 +1,6 @@
 # kaç-soru
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaç-soru.yaml`](kaç-soru.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaç-soru.yaml`](kaç-soru.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaç, ne kadar
 - **Köken:** türkçe

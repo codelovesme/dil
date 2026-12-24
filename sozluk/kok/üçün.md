@@ -1,6 +1,6 @@
 # üçün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üçün.yaml`](üçün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üçün.yaml`](üçün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** için
 - **Ana Türkçe:** *üčün
@@ -8,6 +8,14 @@
 - **Kavramlar:** [icin](../temel/icin.yaml)
 - **Etimoloji:** Ana Türkçe *üčün 'için, yüzünden'; Wiktionary *üč- + -n diye çözümler. Batı Oğuz'da dudaksıllık çözülmüştür (için). Kazak ve Nogaycada üşin, Başkurtçada ösön, Tatarcada öçen. Volga Bulgarcası weçin; Çuvaşçada ekleşmiştir (-şăn/-şĕn). NorthEuraLex 'yüzünden' (because of) kavramını sorduğu için bazı dillerde başka kelime verir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [için](../temel/icin.md) | En çok topluluğun kullandığı | üçün | üçün |
+| [için](../temel/icin.md) | Ana Türkçe tahmini | üçün | üçün |
+| [için](../temel/icin.md) | En çok kişinin anladığı | üçün | üçün |
 
 ## Kapsam
 

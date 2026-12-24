@@ -1,6 +1,6 @@
 # arkan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`arkan.yaml`](arkan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`arkan.yaml`](arkan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "urgan, kalın ip"
 - **Köken:** türkçe

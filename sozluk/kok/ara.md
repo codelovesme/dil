@@ -1,6 +1,6 @@
 # ara
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ara.yaml`](ara.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ara.yaml`](ara.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aramak
 - **Ana Türkçe:** *ārka-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [ara](../temel/ara.yaml)
 - **Etimoloji:** Eski Türkçe arka- 'aramak, araştırmak' fiilinden (Clauson s. 217; Wiktionary, Türkçe aramak maddesi). Oğuz dillerinde ve Kırım çevresinde günlük kelimedir.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ara-](../temel/ara.md) | En çok kişinin anladığı | ara | ara |
 
 ## Kapsam
 

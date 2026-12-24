@@ -1,6 +1,6 @@
 # çaga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çaga.yaml`](çaga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çaga.yaml`](çaga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çocuk"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # çabak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çabak.yaml`](çabak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çabak.yaml`](çabak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bir tür balık; balık"
 - **Köken:** türkçe

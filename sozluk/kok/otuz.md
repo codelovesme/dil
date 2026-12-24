@@ -1,6 +1,6 @@
 # otuz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`otuz.yaml`](otuz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`otuz.yaml`](otuz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "otuz (sayı)"
 - **Ana Türkçe:** *otuŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [otuz](../temel/otuz.yaml)
 - **Etimoloji:** Ana Türkçe *otuz (Clauson'a göre aslı ottuz). Bütün kollarda (otuz, otız, utız, odus; Saha otut); Çuvaşça vătăr.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [otuz](../temel/otuz.md) | En çok topluluğun kullandığı | otuz | otuz |
+| [otuz](../temel/otuz.md) | Ana Türkçe tahmini | otuz | otuz |
+| [otuz](../temel/otuz.md) | En çok kişinin anladığı | otuz | otuz |
 
 ## Kapsam
 

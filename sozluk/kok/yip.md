@@ -1,6 +1,6 @@
 # yip
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yip.yaml`](yip.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yip.yaml`](yip.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ip"
 - **Ana Türkçe:** *yip
@@ -8,6 +8,12 @@
 - **Kavramlar:** [ip](../temel/ip.yaml)
 - **Etimoloji:** Ana Türkçe *yip. Oğuz'da ip, Türkmence yüp, Kırgızca jip.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ip](../temel/ip.md) | En çok kişinin anladığı | ip | ip |
 
 ## Kapsam
 

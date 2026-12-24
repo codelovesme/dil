@@ -1,6 +1,6 @@
 # bet
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bet.yaml`](bet.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bet.yaml`](bet.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yüz; yanak
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # kistee
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kistee.yaml`](kistee.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kistee.yaml`](kistee.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "saklamak"
 - **Köken:** türkçe

@@ -1,12 +1,18 @@
 # oyla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oyla.yaml`](oyla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oyla.yaml`](oyla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "düşünmek"
 - **Köken:** türkçe
 - **Kavramlar:** [dusun](../temel/dusun.yaml)
 - **Etimoloji:** oy 'düşünce' + -la-. Kıpçak, Karluk ve Kırgız dillerinde asıl 'düşünmek' fiili.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düşün-](../temel/dusun.md) | En çok topluluğun kullandığı | oyla | oyla |
 
 ## Kapsam
 

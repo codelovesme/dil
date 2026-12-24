@@ -11,7 +11,7 @@ Kullanım:
     sozluk/SOZLUK.md           sözlük dizini ve kapsam
     sozluk/KAVRAMLAR.md        kavram dizini
     KARSILASTIRMA.md           hedeflerin karşılaştırması
-    SES.md                     üç dilin kendi ses kuralları ve farklı okunuşlar
+    SES.md                     üç dilin kendi ses kuralları
     AGIRLIKLAR.md              dil ağırlıkları
     kaynaklar/KAYNAKLAR.md     kaynak sözlüğü
     cikti/site.json            sayfa listesi ve arama dizini
@@ -189,18 +189,18 @@ def kavram_md(kv, agac, hedefler, b: S.Baglam, kok_dosyalari: set[str], diller) 
     return "\n".join(y) + "\n"
 
 
-def kavramlar_md(kavramlar, agac, hedefler) -> str:
+def kavramlar_md(kavramlar, agac, hedefler, diller) -> str:
     y = ["# Kavramlar\n", URETILDI + "\n",
          "Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç üzerindeki "
          "seçimler ve dillerdeki biçimler var. Çalışma sırası: [SIRA.md](SIRA.md).\n"]
     sutunlar = [h for h in hedefler.values()]
-    y.append("| Kavram | İngilizce | " + " | ".join(h.ad for h in sutunlar) + " | Durum |")
-    y.append("|---|---|" + "---|" * len(sutunlar) + "---|")
+    y.append("| Kavram | İngilizce | " + " | ".join(f"{h.ad} | [Ses kurallarıyla](../SES.md)" for h in sutunlar) + " | Durum |")
+    y.append("|---|---|" + "---|---|" * len(sutunlar) + "---|")
     for kv in kavramlar:
         s = P.hedef_secimleri(kv, agac, hedefler)
         yol = kv.yol.relative_to(KOK / "sozluk").with_suffix(".md").as_posix()
         y.append(f"| [{kv.ad}]({yol}) | {kv.ingilizce} | "
-                 + " | ".join(f"**{s[h.kod].bicim}**" for h in sutunlar) + f" | {P.uyum(s).lower()} |")
+                 + " | ".join(f"**{s[h.kod].bicim}** | {diller[h.kod].oku(kv, s[h.kod])}" for h in sutunlar) + f" | {P.uyum(s).lower()} |")
     return "\n".join(y) + "\n"
 
 
@@ -286,14 +286,15 @@ def uret() -> dict[Path, str]:
     kok_dosyalari = {m.kok for m in maddeler}
 
     diller = ses.diller(kavramlar, agac, hedefler)
+    okunuslar = ses.kok_okunuslari(diller)
 
     c: dict[Path, str] = {}
     for kv in kavramlar:
         c[kv.yol.with_suffix(".md")] = kavram_md(kv, agac, hedefler, b, kok_dosyalari, diller)
-    c[KOK / "sozluk" / "KAVRAMLAR.md"] = kavramlar_md(kavramlar, agac, hedefler)
+    c[KOK / "sozluk" / "KAVRAMLAR.md"] = kavramlar_md(kavramlar, agac, hedefler, diller)
     for m in maddeler:
-        c[m.yol.with_suffix(".md")] = S.madde_md(m, b)
-    c[S.DIZIN_DOSYASI] = S.dizin_md(maddeler, b)
+        c[m.yol.with_suffix(".md")] = S.madde_md(m, b, okunuslar.get(m.kok, []))
+    c[S.DIZIN_DOSYASI] = S.dizin_md(maddeler, b, okunuslar, hedefler)
 
     c[KOK / "KARSILASTIRMA.md"] = _yakala(P.karsilastirma_raporu, kavramlar, agac, hedefler, True)
     c[KOK / "SES.md"] = ses.ses_md(kavramlar, agac, hedefler)

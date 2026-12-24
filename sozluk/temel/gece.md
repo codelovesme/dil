@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tün** | tün | [tün](../kok/tün.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **gece** | kece | [keçe](../kok/keçe.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **gece** | kece | [keçe](../kok/keçe.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **gece** | gece | [keçe](../kok/keçe.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tün](../kok/tün.md) (seviye 0), [keçe](../kok/keçe.md) (seviye 0), [şĕr](../kok/şĕr.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.

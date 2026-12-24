@@ -1,6 +1,6 @@
 # çeküç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çeküç.yaml`](çeküç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çeküç.yaml`](çeküç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çekiç
 - **Köken:** belirsiz

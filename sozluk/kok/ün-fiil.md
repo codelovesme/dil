@@ -1,6 +1,6 @@
 # ün-fiil
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ün-fiil.yaml`](ün-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ün-fiil.yaml`](ün-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çıkmak, yetişmek
 - **Ana Türkçe:** *ün-

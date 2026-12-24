@@ -1,6 +1,6 @@
 # tīr
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tīr.yaml`](tīr.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tīr.yaml`](tīr.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ok
 - **Köken:** alıntı:fa

@@ -1,6 +1,6 @@
 # sañsirik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sañsirik.yaml`](sañsirik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sañsirik.yaml`](sañsirik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sarımsak
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # at
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`at.yaml`](at.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`at.yaml`](at.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ad"
 - **Ana Türkçe:** *āt
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ad](../temel/ad.yaml)
 - **Etimoloji:** Ana Türkçe *āt (uzun a: Sahaca, Dolganca, Halaçça aat). Oğuz'da ad, öteki dillerde at; Çuvaşça yat.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ad](../temel/ad.md) | En çok topluluğun kullandığı | at | at |
+| [ad](../temel/ad.md) | Ana Türkçe tahmini | at | at |
+| [ad](../temel/ad.md) | En çok kişinin anladığı | at | at |
 
 ## Kapsam
 

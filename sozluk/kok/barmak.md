@@ -1,6 +1,6 @@
 # barmak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`barmak.yaml`](barmak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`barmak.yaml`](barmak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** parmak
 - **Ana Türkçe:** *barmak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [parmak](../temel/parmak.yaml)
 - **Etimoloji:** Ana Türkçe *barmak 'parmak' (Wiktionary; Räsänen s. 63). Räsänen ve Nişanyan bar- fiiline bağlar, ama Nişanyan kesin bulmaz; Yegorov Moğolca bari- 'tutmak' ile karşılaştırır. Çuvaşça pürne aynı köktendir; sondaki -ne Doerfer'e göre çĕrne 'tırnak' sözüne benzetmedir (Fedotov).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [parmak](../temel/parmak.md) | En çok topluluğun kullandığı | barmak | barmak |
+| [parmak](../temel/parmak.md) | Ana Türkçe tahmini | barmak | barmak |
+| [parmak](../temel/parmak.md) | En çok kişinin anladığı | barmak | barmak |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # tigi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tigi.yaml`](tigi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tigi.yaml`](tigi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şu, o (öte yandaki)
 - **Ana Türkçe:** *te

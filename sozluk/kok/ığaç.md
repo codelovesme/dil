@@ -1,6 +1,6 @@
 # ığaç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ığaç.yaml`](ığaç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ığaç.yaml`](ığaç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ağaç"
 - **Ana Türkçe:** *ïgač
@@ -8,6 +8,16 @@
 - **Kavramlar:** [agac](../temel/agac.yaml), [odun](../temel/odun.yaml), [orman](../temel/orman.yaml)
 - **Etimoloji:** Ana Türkçe *ïgač (Halaççada h- ön sesiyle hağaç). Oğuz ve Karluk'ta ağaç, Kıpçak'ta ağaş, ağas; Kırgızca jığaç, Tuvaca ıyaş, Çuvaşça yıvăş.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ağaç](../temel/agac.md) | En çok topluluğun kullandığı | ağaç | ağaç |
+| [odun](../temel/odun.md) | En çok topluluğun kullandığı | ağaç | ağaç |
+| [ağaç](../temel/agac.md) | Ana Türkçe tahmini | ığaç | ığaç |
+| [ağaç](../temel/agac.md) | En çok kişinin anladığı | ağaç | ağaç |
+| [odun](../temel/odun.md) | En çok kişinin anladığı | ağaç | ağaç |
 
 ## Kapsam
 

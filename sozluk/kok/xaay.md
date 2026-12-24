@@ -1,6 +1,6 @@
 # xaay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xaay.yaml`](xaay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xaay.yaml`](xaay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sayan dillerinde "burun; gaga"
 - **Köken:** türkçe

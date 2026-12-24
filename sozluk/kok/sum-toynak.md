@@ -1,6 +1,6 @@
 # sum-toynak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sum-toynak.yaml`](sum-toynak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sum-toynak.yaml`](sum-toynak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** toynak
 - **Köken:** alıntı:fa

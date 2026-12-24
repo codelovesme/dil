@@ -1,6 +1,6 @@
 # ilk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ilk.yaml`](ilk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ilk.yaml`](ilk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ilk; önce
 - **Köken:** türkçe

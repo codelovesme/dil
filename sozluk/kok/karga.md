@@ -1,6 +1,6 @@
 # karga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karga.yaml`](karga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karga.yaml`](karga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karga
 - **Ana Türkçe:** *karga
@@ -8,6 +8,14 @@
 - **Kavramlar:** [karga](../temel/karga.yaml)
 - **Etimoloji:** Ana Türkçe *karga 'karga' (Clauson s. 653; Räsänen s. 237; Nişanyan; Wiktionary). Tekin Gagavuzca ve Tuvaca biçimlerden uzun ünlülü *kārga kurar.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [karga](../temel/karga.md) | En çok topluluğun kullandığı | karga | **karğa** |
+| [karga](../temel/karga.md) | Ana Türkçe tahmini | karga | **karğa** |
+| [karga](../temel/karga.md) | En çok kişinin anladığı | karga | **karğa** |
 
 ## Kapsam
 

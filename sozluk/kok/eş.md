@@ -1,6 +1,6 @@
 # eş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eş.yaml`](eş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eş.yaml`](eş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eş, arkadaş; karı
 - **Ana Türkçe:** *ẹ̄ĺ
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kari](../temel/kari.yaml)
 - **Etimoloji:** Ana Türkçe *ẹ̄ĺ 'arkadaş, eş' (Clauson s. 253; Wiktionary, eş maddesi). Altayca eji 'eşi' iyelik ekli biçimdir; o eşleme bizimdir.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [karı](../temel/kari.md) | Ana Türkçe tahmini | eş | eş |
 
 ## Kapsam
 

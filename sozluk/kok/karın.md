@@ -1,6 +1,6 @@
 # karın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karın.yaml`](karın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karın.yaml`](karın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "karın"
 - **Ana Türkçe:** *karïn
@@ -8,6 +8,13 @@
 - **Kavramlar:** [karin](../temel/karin.yaml)
 - **Etimoloji:** Ana Türkçe *karïn; Eski Türkçe karın. Oğuz dillerinde, Kuman, Halaç ve Özbekçede 'karın'; Çuvaşça xırăm.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [karın](../temel/karin.md) | Ana Türkçe tahmini | karın | karın |
+| [karın](../temel/karin.md) | En çok kişinin anladığı | karın | karın |
 
 ## Kapsam
 

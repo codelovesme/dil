@@ -1,6 +1,6 @@
 # üt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üt.yaml`](üt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üt.yaml`](üt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "delik"
 - **Ana Türkçe:** *üt

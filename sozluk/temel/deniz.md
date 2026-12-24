@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **teñiz** | teñiz | [teñiz](../kok/teñiz.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **teñiz** | teñiz | [teñiz](../kok/teñiz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deñiz** | teñiz | [teñiz](../kok/teñiz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deñiz** | deñiz | [teñiz](../kok/teñiz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [teñiz](../kok/teñiz.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.

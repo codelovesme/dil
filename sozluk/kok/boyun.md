@@ -1,6 +1,6 @@
 # boyun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`boyun.yaml`](boyun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`boyun.yaml`](boyun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "boyun"
 - **Ana Türkçe:** *boyun
@@ -8,6 +8,14 @@
 - **Kavramlar:** [boyun](../temel/boyun.yaml)
 - **Etimoloji:** Ana Türkçe *boyun. Oğuz'da boyun, Kıpçak ve Sibirya'da moyın/moyun (b > m), Sahaca mooy, Çuvaşça măy.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [boyun](../temel/boyun.md) | En çok topluluğun kullandığı | boyun | boyun |
+| [boyun](../temel/boyun.md) | Ana Türkçe tahmini | boyın | boyın |
+| [boyun](../temel/boyun.md) | En çok kişinin anladığı | boyun | boyun |
 
 ## Kapsam
 

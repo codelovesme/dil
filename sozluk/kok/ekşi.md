@@ -1,6 +1,6 @@
 # ekşi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ekşi.yaml`](ekşi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ekşi.yaml`](ekşi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ekşi"
 - **Ana Türkçe:** *ekšig
@@ -8,6 +8,13 @@
 - **Kavramlar:** [eksi](../temel/eksi.yaml)
 - **Etimoloji:** Ana Türkçe *ekšig 'ekşi' (ekşi- 'ekşimek' fiilinden). Clauson'a göre DLT'den beri; bugün Oğuz dillerinde ve Kırım Tatarcasında, öbür dillerde yerini açığ almış.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ekşi](../temel/eksi.md) | Ana Türkçe tahmini | ekşig | ekşig |
+| [ekşi](../temel/eksi.md) | En çok kişinin anladığı | ekşi | ekşi |
 
 ## Kapsam
 

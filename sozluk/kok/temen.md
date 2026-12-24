@@ -1,6 +1,6 @@
 # temen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`temen.yaml`](temen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`temen.yaml`](temen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** iri iğne, çuvaldız; iğne
 - **Köken:** türkçe

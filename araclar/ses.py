@@ -7,8 +7,10 @@ Kullanım:
 
 Seçilen (tanıklı) biçim değişmez; bu araç onun YANINA ikinci bir okunuş yazar.
 Her kural iki seçenekli bir sorudur ("u'dan sonra u mu, ı mı?"). Cevabı her hedef
-için ayrı, o hedefin kendi seçtiği kelimelerdeki çoğunluk verir. Eşitlikte ya da
-örnek yoksa kural işlemez. Okunuşlar hiçbir zaman sözlüğe tanık olarak girmez.
+için ayrı, o hedefin kendi seçtiği kelimelerdeki açık çoğunluk verir (EN_AZ, ORAN);
+az örnekte ya da kararsız sayıda kural işlemez. Hedefin amacıyla çelişen sorular o
+hedefte hiç uygulanmaz (MUAF). Okunuşlar hiçbir zaman tanık olmaz; sözlük
+sayfalarında kelimenin yanında ayrı gösterilir.
 """
 from __future__ import annotations
 
@@ -27,8 +29,8 @@ YUVARLAK = "ouöü"
 ONE = str.maketrans("aıouă", "eiöüĕ")
 ARKAYA = str.maketrans("eäiöüĕ", "aaıouă")
 
-# Birleşik kelimeler: içinde ayrı bir kelime yaşar (bu+gün, kara+kuş), ünlü uyumu bölmez.
-BIRLESIK = {"bazi", "bugun", "dun", "kartal"}
+# Birleşik kelimeler: içinde ayrı bir kelime yaşar (bu+gün, kara+kuş, kan+ki > hangi), ünlü uyumu bölmez.
+BIRLESIK = {"bazi", "bugun", "dun", "hangi", "kartal"}
 # Kendinden önceki kelimeye yaslananlar: kelime başı kuralı işlemez.
 YASLANAN = {"dahi"}
 
@@ -188,10 +190,35 @@ KURALLAR = [
 ]
 
 
+# Kural için en az örnek sayısı ve kazananın en az payı
+EN_AZ, ORAN = 8, 2 / 3
+
+# Hedef → (kural adlarının başı, neden). Çoğunluk burada yanlış cevap verir.
+MUAF = {
+    "ana": (("Geniş ön ünlü", "o, u, ö, ü'den", "a, ı, e, i'den", "a'dan sonra"),
+            "Bu dil en eski biçimi arar. *Altun, kaşuk, bulıt, kuzı, okı-* Eski Türkçede böyledir; "
+            "*altın, kaşık, bulut* sonraki gelişmedir. *ä* ile *e* de eskiden iki ayrı ses olabilir. "
+            "Çoğunluğa uydurmak eski sesi siler."),
+    "nufus": (("Kelime başında t- / d-", "Kelime başında k- / g-", "Kelime başında k- / h-"),
+              "Bu dil en çok kişinin anladığı biçimi arar. *Deniz, düşün-, gece, hangi* kelimelerini t-/k- ile "
+              "başlatmak düzeni artırır ama anlayan kişiyi azaltır."),
+}
+
+
+def karar(hedef_kod: str, kural: Kural, a: int, b: int) -> int | None:
+    """Kazanan seçenek (0, 1) ya da None: kural işlemez."""
+    if any(kural.ad.startswith(x) for x in MUAF.get(hedef_kod, ((), ""))[0]):
+        return None
+    if a + b < EN_AZ or max(a, b) < ORAN * (a + b):
+        return None
+    return int(b > a)
+
+
 class Dil:
     """Bir hedefin seçtiği kelimelerin bütünü ve ondan çıkan kurallar."""
     def __init__(self, hedef, secimler):
         self.hedef = hedef
+        self.secimler = list(secimler)            # ekler dahil
         self.kelimeler = [(kv, s) for kv, s in secimler if not ek_mi(kv)]
         self.kararlar = []                       # (kural, sayı1, sayı2, yön ya da None)
         for k in KURALLAR:
@@ -200,7 +227,7 @@ class Dil:
                 x = k.say(s.bicim, kv, s.kok)
                 n[0] += x[0]
                 n[1] += x[1]
-            self.kararlar.append((k, *n, None if n[0] == n[1] else int(n[1] > n[0])))
+            self.kararlar.append((k, *n, karar(hedef.kod, k, *n)))
 
     def adimlar(self, kv, secim) -> tuple[str, list[int]]:
         w, iz = secim.bicim, []
@@ -248,36 +275,48 @@ def diller(kavramlar, agac, hedefler) -> dict[str, Dil]:
     return _onbellek[a]
 
 
+def kok_okunuslari(diller: dict[str, Dil]) -> dict[str, list]:
+    """Kök → [(kavram, hedef, seçilen biçim, okunuş)]; yalnız üç dilden birinin seçtiği kökler."""
+    c: dict[str, list] = {}
+    for d in diller.values():
+        for kv, s in d.secimler:
+            c.setdefault(s.kok.kimlik, []).append((kv, d.hedef, s.bicim, d.oku(kv, s)))
+    return c
+
+
 def ses_md(kavramlar, agac, hedefler) -> str:
     d = list(diller(kavramlar, agac, hedefler).values())
     y = ["# Ses kuralları\n",
          "> Bu dosya `python3 araclar/yayinla.py` ile üretilir; elle düzenlemeyin.\n",
          "Üç hedefin her biri kelimeleri tanıklı biçimiyle seçer; seçim değişmez, okunuş yanına yazılır. Bu sayfa, her dil "
          "**kendi içinde** tek bir ses düzenine uysaydı kelimelerin nasıl okunacağını gösterir. Kural elle "
-         "konmaz: her soruda o dilin kendi kelimelerinde çoğunlukta olan seçenek kazanır (ILKELER §9). "
-         "Okunuşlar tanık değildir, sözlüğe girmez.\n",
+         "konmaz: her soruda o dilin kendi kelimelerinde açık çoğunlukta olan seçenek kazanır (ILKELER §9). "
+         "Okunuşlar tanık değildir. Her kelimenin okunuşu kelimenin yanında yazılıdır: "
+         "[Sözlük](sozluk/SOZLUK.md), [Kavramlar](sozluk/KAVRAMLAR.md), [Karşılaştırma](KARSILASTIRMA.md).\n",
          "## Kurallar ve sayımlar\n",
-         "Parantezde o dildeki örnek sayısı var.\n",
+         f"Parantezde o dildeki örnek sayısı var. Kural için en az {EN_AZ} örnek ve üçte iki çoğunluk gerekir; "
+         "yoksa seçilen biçim olduğu gibi okunur.\n",
          "| Soru | " + " | ".join(x.hedef.ad for x in d) + " |", "|---|" + "---|" * len(d)]
     for i, k in enumerate(KURALLAR):
         h = []
         for x in d:
             _, a, b, yon = x.kararlar[i]
-            h.append(f"kural yok ({k.a} {a}, {k.b} {b})" if yon is None else
+            h.append(f"kural yok: {k.a} ({a}), {k.b} ({b})" if yon is None else
                      f"**{(k.a, k.b)[yon]}** ({(a, b)[yon]}), {(k.b, k.a)[yon]} ({(b, a)[yon]})")
         y.append(f"| {k.ad} | " + " | ".join(h) + " |")
-    y.append("\nBirleşik kelimelerde (bugün, karakuş…) ünlü uyumu aranmaz. Ekler geldikleri kelimeye uyar; "
+    y.append("\nBirleşik kelimelerde (bugün, hangi, karakuş…) ünlü uyumu aranmaz. Ekler geldikleri kelimeye uyar; "
              "karşılaştırma tablosunda bütün okunuşları yazılıdır.\n")
+    y.append("## Uygulanmayan kurallar\n")
     for x in d:
-        deg = []
-        for kv, s in x.kelimeler:
-            w, iz = x.adimlar(kv, s)
-            if w != s.bicim:
-                deg.append((kv.ad, s.bicim, w, iz))
-        y += [f"## {x.hedef.ad}\n", f"{len(x.kelimeler)} kelimenin {len(deg)} tanesinde okunuş seçilen biçimden farklı; "
-              "kalanlarda ikisi aynı. Seçilen biçimler yerinde durur.\n",
-              "| Kavram | Seçilen biçim | Ses kurallarıyla | Kural |", "|---|---|---|---|"]
-        y += [f"| {ad} | {a} | **{w}** | {'; '.join(KURALLAR[i].ad for i in iz)} |" for ad, a, w, iz in deg]
+        if x.hedef.kod in MUAF:
+            bas, neden = MUAF[x.hedef.kod]
+            adlar = "; ".join(k.ad for k in KURALLAR if any(k.ad.startswith(b) for b in bas))
+            y.append(f"- **{x.hedef.ad}:** {adlar}. {neden}")
+    y.append("")
+    for x in d:
+        fark = sum(x.oku(kv, s) != s.bicim for kv, s in x.kelimeler)
+        y += [f"## {x.hedef.ad}\n", f"{len(x.kelimeler)} kelimenin {fark} tanesinde okunuş seçilen biçimden farklı; "
+              "kalanlarda ikisi aynı. Seçilen biçimler yerinde durur."]
         es = x.yeni_esler()
         if es:
             y.append("\nBu okunuşla yeni eş sesli olanlar: " + "; ".join(

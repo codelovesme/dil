@@ -1,6 +1,6 @@
 # istifadä
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`istifadä.yaml`](istifadä.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`istifadä.yaml`](istifadä.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kullanma
 - **Köken:** alıntı:ar

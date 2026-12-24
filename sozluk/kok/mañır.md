@@ -1,6 +1,6 @@
 # mañır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mañır.yaml`](mañır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mañır.yaml`](mañır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sarımsak
 - **Köken:** alıntı:mn

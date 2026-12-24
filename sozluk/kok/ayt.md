@@ -1,6 +1,6 @@
 # ayt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ayt.yaml`](ayt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ayt.yaml`](ayt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "söylemek"
 - **Ana Türkçe:** *ayt-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [de](../temel/de.yaml)
 - **Etimoloji:** Ana Türkçe *ay- 'söylemek' ve ettirgeni *ayt-; Kıpçak, Karluk ve Altay dillerinde asıl 'söylemek' fiili.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [de-/ayt-](../temel/de.md) | En çok topluluğun kullandığı | ayt | ayt |
 
 ## Kapsam
 

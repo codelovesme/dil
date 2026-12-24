@@ -1,6 +1,6 @@
 # surelçı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`surelçı.yaml`](surelçı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`surelçı.yaml`](surelçı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** turna
 - **Köken:** belirsiz

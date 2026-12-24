@@ -1,6 +1,6 @@
 # kuşsăr
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuşsăr.yaml`](kuşsăr.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuşsăr.yaml`](kuşsăr.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kör
 - **Köken:** türkçe

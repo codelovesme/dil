@@ -1,6 +1,6 @@
 # sol
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sol.yaml`](sol.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sol.yaml`](sol.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sol (yön)"
 - **Ana Türkçe:** *sol
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sol](../temel/sol.yaml)
 - **Etimoloji:** Ana Türkçe *sol. Neredeyse bütün dillerde; Başkurtça hul, Tatarca sul.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sol](../temel/sol.md) | En çok topluluğun kullandığı | sol | sol |
+| [sol](../temel/sol.md) | Ana Türkçe tahmini | sol | sol |
+| [sol](../temel/sol.md) | En çok kişinin anladığı | sol | sol |
 
 ## Kapsam
 

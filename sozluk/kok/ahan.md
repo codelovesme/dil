@@ -1,6 +1,6 @@
 # ahan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ahan.yaml`](ahan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ahan.yaml`](ahan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** demir
 - **Köken:** alıntı:fa

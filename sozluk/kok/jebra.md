@@ -1,6 +1,6 @@
 # jebra
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`jebra.yaml`](jebra.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`jebra.yaml`](jebra.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaburga
 - **Köken:** alıntı:ru

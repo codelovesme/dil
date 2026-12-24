@@ -1,6 +1,6 @@
 # mavi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mavi.yaml`](mavi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mavi.yaml`](mavi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** mavi
 - **Köken:** alıntı:ar

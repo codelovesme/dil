@@ -1,12 +1,20 @@
 # iste
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iste.yaml`](iste.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iste.yaml`](iste.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** istemek; aramak; sormak
 - **Köken:** türkçe
 - **Kavramlar:** [sor](../temel/sor.yaml), [iste](../temel/iste.yaml), [ara](../temel/ara.yaml)
 - **Etimoloji:** iste- 'istemek, aramak'; Gagavuzcada 'sormak'. Eski anlamı 'aramak, izlemek'; 'istemek' anlamı Oğuz ve Karluk dillerinde gelişmiştir (Clauson s. 243). iz 'iz' ile bağı (izde-) Clauson'a göre çekici ama kanıtlanmış değildir. Hakasça ve Sibirya Tatarcasında 'aramak' anlamı korunmuştur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iste-](../temel/iste.md) | En çok topluluğun kullandığı | istä | **iste** |
+| [ara-](../temel/ara.md) | Ana Türkçe tahmini | iste | iste |
+| [iste-](../temel/iste.md) | En çok kişinin anladığı | iste | iste |
 
 ## Kapsam
 

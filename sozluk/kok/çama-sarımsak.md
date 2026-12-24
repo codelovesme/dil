@@ -1,6 +1,6 @@
 # çama-sarımsak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çama-sarımsak.yaml`](çama-sarımsak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çama-sarımsak.yaml`](çama-sarımsak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sarımsak
 - **Köken:** belirsiz

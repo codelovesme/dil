@@ -1,6 +1,6 @@
 # yastuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yastuk.yaml`](yastuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yastuk.yaml`](yastuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yastık
 - **Ana Türkçe:** *yaŕtuk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yastik](../temel/yastik.yaml)
 - **Etimoloji:** Eski Türkçe yastuk 'yastık' (Clauson s. 974). Wiktionary *yaŕtuk kurar; Nişanyan yas- 'yaymak, yassıltmak' fiiline bağlar. Çuvaşça şıtar aynı köktendir (Wiktionary, Türkçe yastık maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yastık](../temel/yastik.md) | En çok topluluğun kullandığı | yastık | yastık |
+| [yastık](../temel/yastik.md) | Ana Türkçe tahmini | yastuk | yastuk |
+| [yastık](../temel/yastik.md) | En çok kişinin anladığı | yastık | yastık |
 
 ## Kapsam
 

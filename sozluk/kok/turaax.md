@@ -1,6 +1,6 @@
 # turaax
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`turaax.yaml`](turaax.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`turaax.yaml`](turaax.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karga
 - **Köken:** alıntı:tunguz

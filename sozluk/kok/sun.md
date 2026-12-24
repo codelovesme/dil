@@ -1,6 +1,6 @@
 # sun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sun.yaml`](sun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sun.yaml`](sun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "koşmak"
 - **Köken:** türkçe

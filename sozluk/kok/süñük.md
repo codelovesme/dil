@@ -1,6 +1,6 @@
 # süñük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`süñük.yaml`](süñük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`süñük.yaml`](süñük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kemik"
 - **Ana Türkçe:** *süŋük
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kemik](../temel/kemik.yaml)
 - **Etimoloji:** Ana Türkçe *süŋük; Eski Türkçe süñük. Kıpçak'ta süyek, Kırgız-Altay ve Sayan'da söök, Başkurtça höyäk, Sahaca uñuox (s- düşmüş), Çuvaşça şămă.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kemik](../temel/kemik.md) | En çok topluluğun kullandığı | sümük | sümük |
+| [kemik](../temel/kemik.md) | Ana Türkçe tahmini | süñük | süñük |
+| [kemik](../temel/kemik.md) | En çok kişinin anladığı | sümük | sümük |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # pohçüin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pohçüin.yaml`](pohçüin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pohçüin.yaml`](pohçüin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Salarcada "sinek"
 - **Köken:** türkçe

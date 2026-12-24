@@ -1,6 +1,6 @@
 # höwürtge
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`höwürtge.yaml`](höwürtge.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`höwürtge.yaml`](höwürtge.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yuva
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # salaa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`salaa.yaml`](salaa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`salaa.yaml`](salaa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** parmak; dal
 - **Köken:** alıntı:mn

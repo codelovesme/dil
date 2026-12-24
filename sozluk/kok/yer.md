@@ -1,6 +1,6 @@
 # yer
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yer.yaml`](yer.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yer.yaml`](yer.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yer, toprak"
 - **Ana Türkçe:** *yẹr
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yer](../temel/yer.yaml)
 - **Etimoloji:** Ana Türkçe *yẹr. Baştaki y- dillere göre j-, c-, ç-, t-, d-, Sahacada s-, Dolgancada h-, Çuvaşçada ş- olur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yer](../temel/yer.md) | En çok topluluğun kullandığı | yer | yer |
+| [yer](../temel/yer.md) | Ana Türkçe tahmini | yer | yer |
+| [yer](../temel/yer.md) | En çok kişinin anladığı | yer | yer |
 
 ## Kapsam
 

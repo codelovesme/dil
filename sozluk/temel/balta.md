@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **balta** | balta | [baltu](../kok/baltu.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **baltu** | baltı | [baltu](../kok/baltu.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **baltu** | baltu | [baltu](../kok/baltu.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **balta** | balta | [baltu](../kok/baltu.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [baltu](../kok/baltu.md) (seviye 0), [süge](../kok/süge.md) (seviye 0), [täbär](../kok/täbär.md) (seviye 0) |
 

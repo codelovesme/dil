@@ -1,6 +1,6 @@
 # küree
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`küree.yaml`](küree.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`küree.yaml`](küree.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaçmak
 - **Köken:** alıntı:mn

@@ -1,6 +1,6 @@
 # ak-fiil
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ak-fiil.yaml`](ak-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ak-fiil.yaml`](ak-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "akmak"
 - **Ana Türkçe:** *āk-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ak-fiil](../temel/ak-fiil.yaml)
 - **Etimoloji:** Ana Türkçe *ak- 'akmak'. Bütün kollarda (ak-, ax-, ok-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ak- (sıvı)](../temel/ak-fiil.md) | En çok topluluğun kullandığı | ak | ak |
+| [ak- (sıvı)](../temel/ak-fiil.md) | Ana Türkçe tahmini | ak | ak |
+| [ak- (sıvı)](../temel/ak-fiil.md) | En çok kişinin anladığı | ak | ak |
 
 ## Kapsam
 

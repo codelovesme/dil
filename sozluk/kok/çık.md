@@ -1,6 +1,6 @@
 # çık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çık.yaml`](çık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çık.yaml`](çık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çıkmak
 - **Ana Türkçe:** *čïk-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [cik](../temel/cik.yaml), [dog](../temel/dog.yaml)
 - **Etimoloji:** Ortak Türkçe *čïk- 'çıkmak'. 11. yüzyıldan önce tanıklanmamıştır; Eski Türkçede yerine tašık- (taş 'dış') kullanılır. čïk-'ın tašık-'tan kısaldığı öne sürülmüştür, Clauson (s. 405) bunu rastlantı sayar. Kazak, Karakalpak ve Nogaycada şık-, Başkurtçada sık-. Altayca ve Kumukçada 'doğmak' için de kullanılır.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çık-](../temel/cik.md) | En çok topluluğun kullandığı | çık | çık |
+| [çık-](../temel/cik.md) | En çok kişinin anladığı | çık | çık |
 
 ## Kapsam
 

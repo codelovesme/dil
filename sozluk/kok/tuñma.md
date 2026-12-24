@@ -1,6 +1,6 @@
 # tuñma
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuñma.yaml`](tuñma.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tuñma.yaml`](tuñma.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** küçük kardeş
 - **Köken:** türkçe

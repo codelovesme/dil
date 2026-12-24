@@ -1,6 +1,6 @@
 # ek-an-sah
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-an-sah.yaml`](ek-an-sah.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-an-sah.yaml`](ek-an-sah.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "zarf-fiil eki -An"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # çămla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çămla.yaml`](çămla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çămla.yaml`](çămla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "çiğnemek"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # kergen-karı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kergen-karı.yaml`](kergen-karı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kergen-karı.yaml`](kergen-karı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
 - **Köken:** alıntı:mn

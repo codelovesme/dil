@@ -1,12 +1,19 @@
 # ek-alım
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-alım.yaml`](ek-alım.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-alım.yaml`](ek-alım.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "1. çoğul istek eki -AlIm"
 - **Köken:** türkçe
 - **Kavramlar:** [istek-1c](../temel/istek-1c.yaml)
 - **Etimoloji:** Türkiye, Gagauz -AlIm; Kırgız ve Türkmen -AlI.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [istek eki (1. çoğul)](../ek/istek-1c.md) | Ana Türkçe tahmini | alım | **alım / elim** |
+| [istek eki (1. çoğul)](../ek/istek-1c.md) | En çok kişinin anladığı | alım | **alım / elim** |
 
 ## Kapsam
 

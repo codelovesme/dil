@@ -1,6 +1,6 @@
 # sogan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sogan.yaml`](sogan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sogan.yaml`](sogan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** soğan
 - **Ana Türkçe:** *sōgun
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sogan](../temel/sogan.yaml)
 - **Etimoloji:** Ana Türkçe *sōgun ~ *sogan 'soğan' (Clauson s. 812; Wiktionary). Moğolca songgina ve Orta Farsça sōx ile benzerliği bilinir; Nişanyan son kökeni belirsiz bulur. Söz Ana Türkçeye yeniden kurulduğu için Türkçe sayıldı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [soğan](../temel/sogan.md) | En çok topluluğun kullandığı | sogan | **soğan** |
+| [soğan](../temel/sogan.md) | Ana Türkçe tahmini | sogun | **soğun** |
+| [soğan](../temel/sogan.md) | En çok kişinin anladığı | soğan | soğan |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # tüş-rüya
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tüş-rüya.yaml`](tüş-rüya.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tüş-rüya.yaml`](tüş-rüya.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düş, rüya
 - **Ana Türkçe:** *tǖĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dus-ruya](../temel/dus-ruya.yaml)
 - **Etimoloji:** Ana Türkçe *tǖĺ 'düş, rüya' (Räsänen s. 507; Nişanyan; Wiktionary). Eski Uygurca tül, Sahaca tüül ve Çuvaşça tĕlĕk l'li, öteki diller ş'li biçimi taşır. Düşmek fiiliyle bağı Nişanyan'ın önerisidir.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düş (rüya)](../temel/dus-ruya.md) | En çok topluluğun kullandığı | tüş | tüş |
+| [düş (rüya)](../temel/dus-ruya.md) | Ana Türkçe tahmini | tül | tül |
+| [düş (rüya)](../temel/dus-ruya.md) | En çok kişinin anladığı | tüş | tüş |
 
 ## Kapsam
 

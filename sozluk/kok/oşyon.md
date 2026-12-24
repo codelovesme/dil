@@ -1,6 +1,6 @@
 # oşyon
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oşyon.yaml`](oşyon.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oşyon.yaml`](oşyon.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yuva
 - **Köken:** alıntı:fa

@@ -1,6 +1,6 @@
 # at-hayvan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`at-hayvan.yaml`](at-hayvan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`at-hayvan.yaml`](at-hayvan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** at (hayvan); aygır
 - **Ana Türkçe:** *at
@@ -8,6 +8,14 @@
 - **Kavramlar:** [at-hayvan](../temel/at-hayvan.yaml), [aygir](../temel/aygir.yaml)
 - **Etimoloji:** Ana Türkçe *at 'at', asıl olarak binek atı (Clauson). Halaçça hat başta *h- gösterdiği için *hat biçimi de önerilir. Tofa ve Tuvacada ünlü gırtlaksılaşmıştır (аът). Bazı dillerde 'iğdiş at' anlamına daralmıştır. Karaycada kaynağımız 'aygır' için de verir; Uygurca ärkäk at 'erkek at' demektir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [at](../temel/at-hayvan.md) | En çok topluluğun kullandığı | at | at |
+| [at](../temel/at-hayvan.md) | Ana Türkçe tahmini | at | at |
+| [at](../temel/at-hayvan.md) | En çok kişinin anladığı | at | at |
 
 ## Kapsam
 

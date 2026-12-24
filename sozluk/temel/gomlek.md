@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **köylek** | köylek | [köñlek](../kok/köñlek.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köñlek** | köñlek | [köñlek](../kok/köñlek.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **gömlek** | kömlek | [köñlek](../kok/köñlek.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **gömlek** | gömlek | [köñlek](../kok/köñlek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [köñlek](../kok/köñlek.md) (seviye 0), [kĕpe](../kok/kĕpe.md) (seviye 0), [ırbaaxı](../kok/ırbaaxı.md) (seviye 0), [çamça](../kok/çamça.md) (seviye 0), [pirän](../kok/pirän.md) (seviye 0), [jeyde](../kok/jeyde.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.

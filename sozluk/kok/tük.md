@@ -1,6 +1,6 @@
 # tük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tük.yaml`](tük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tük.yaml`](tük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kıl, tüy"
 - **Ana Türkçe:** *tüŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tuy](../temel/tuy.yaml), [yun](../temel/yun.yaml)
 - **Etimoloji:** tük/tü 'kıl, tüy'. Oğuz'da tüy, öteki dillerde tük; Sahaca tüü, Çuvaşça tĕk. Sibirya dillerinin çoğunda 'yün' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tüy](../temel/tuy.md) | En çok topluluğun kullandığı | tük | tük |
+| [tüy](../temel/tuy.md) | Ana Türkçe tahmini | tü | tü |
+| [tüy](../temel/tuy.md) | En çok kişinin anladığı | tüy | tüy |
 
 ## Kapsam
 

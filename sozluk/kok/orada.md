@@ -1,6 +1,6 @@
 # orada
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`orada.yaml`](orada.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`orada.yaml`](orada.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "orada"
 - **Köken:** türkçe

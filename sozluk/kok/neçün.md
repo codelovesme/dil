@@ -1,12 +1,18 @@
 # neçün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`neçün.yaml`](neçün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`neçün.yaml`](neçün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin, neden
 - **Köken:** türkçe
 - **Kavramlar:** [nicin](../temel/nicin.yaml)
 - **Etimoloji:** ne + üçün 'için' birleşmesi. Ayrı yazılmış biçimi ne üçün Eski Türkçeden beri var (Clauson s. 774).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [niçin](../temel/nicin.md) | En çok kişinin anladığı | niçin | niçin |
 
 ## Kapsam
 

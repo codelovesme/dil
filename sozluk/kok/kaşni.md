@@ -1,6 +1,6 @@
 # kaşni
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaşni.yaml`](kaşni.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaşni.yaml`](kaşni.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** her
 - **Köken:** alıntı:ru

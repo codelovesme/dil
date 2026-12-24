@@ -1,6 +1,6 @@
 # tayak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tayak.yaml`](tayak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tayak.yaml`](tayak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "değnek, asa"
 - **Ana Türkçe:** *tayak
@@ -8,6 +8,13 @@
 - **Kavramlar:** [degnek](../temel/degnek.yaml)
 - **Etimoloji:** tayak 'değnek' (tay- 'dayanmak' gövdesinden); Kıpçak, Karluk, Sibirya dillerinde ve Türkmencede asıl kelime. Türkiye Türkçesinde dayak 'dövme' anlamına kaymış.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [değnek](../temel/degnek.md) | En çok topluluğun kullandığı | tayak | tayak |
+| [değnek](../temel/degnek.md) | Ana Türkçe tahmini | tayak | tayak |
 
 ## Kapsam
 

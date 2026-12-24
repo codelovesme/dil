@@ -1,6 +1,6 @@
 # onoğos
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`onoğos.yaml`](onoğos.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`onoğos.yaml`](onoğos.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ok
 - **Köken:** belirsiz

@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kuzı** | kuzu | [kuzı](../kok/kuzı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kuzı** | kuzu | [kuzı](../kok/kuzı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kuzı** | kuzı | [kuzı](../kok/kuzı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kuzı** | kuzu | [kuzı](../kok/kuzı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kuzı](../kok/kuzı.md) (seviye 0), [kurağan](../kok/kurağan.md) (seviye 0), [toktı](../kok/toktı.md) (seviye 0), [barra](../kok/barra.md) (seviye 0), [bärän](../kok/bärän.md) (seviye 0), [baraan](../kok/baraan.md) (seviye 0), [baglan](../kok/baglan.md) (seviye 0), [bäti](../kok/bäti.md) (seviye 0) |
 

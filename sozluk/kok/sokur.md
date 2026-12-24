@@ -1,12 +1,20 @@
 # sokur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sokur.yaml`](sokur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sokur.yaml`](sokur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kör; tek gözlü
 - **Köken:** türkçe
 - **Kavramlar:** [kor](../temel/kor.yaml)
 - **Etimoloji:** Ortak Türkçe sokur 'kör, tek gözlü' (Räsänen s. 426; Fedotov, СУККАР maddesi; Wiktionary, sokur maddesi). Moğolca sogur ~ sokor 'kör' ile ortaktır; Räsänen ve Fedotov yalnız Sahaca soxxor biçimini Moğolcadan alıntı sayar. Hiçbir kaynağımız Türkçe sözün kendisi için veren bir dil göstermez.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kör](../temel/kor.md) | En çok topluluğun kullandığı | sokur | sokur |
+| [kör](../temel/kor.md) | Ana Türkçe tahmini | sokur | sokur |
+| [kör](../temel/kor.md) | En çok kişinin anladığı | sokur | sokur |
 
 ## Kapsam
 

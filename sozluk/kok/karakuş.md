@@ -1,12 +1,18 @@
 # karakuş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karakuş.yaml`](karakuş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karakuş.yaml`](karakuş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kartal
 - **Köken:** türkçe
 - **Kavramlar:** [kartal](../temel/kartal.yaml)
 - **Etimoloji:** kara ile kuş sözlerinden bileşik (Clauson s. 644, 670; Wiktionary). Türkçede 17. yüzyıla kadar kartal için asıl söz budur (Nişanyan).
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kartal](../temel/kartal.md) | Ana Türkçe tahmini | karakuş | karakuş |
 
 ## Kapsam
 

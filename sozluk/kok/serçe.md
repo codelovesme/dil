@@ -1,6 +1,6 @@
 # serçe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`serçe.yaml`](serçe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`serçe.yaml`](serçe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** serçe
 - **Köken:** belirsiz

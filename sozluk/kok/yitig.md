@@ -1,6 +1,6 @@
 # yitig
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yitig.yaml`](yitig.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yitig.yaml`](yitig.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "keskin"
 - **Ana Türkçe:** *yitig
@@ -8,6 +8,14 @@
 - **Kavramlar:** [keskin](../temel/keskin.yaml)
 - **Etimoloji:** Ana Türkçe *yitig (yiti- 'keskin olmak'). Oğuz'da iti/yiti, Sibirya'da çidig, Saha sıtıı; Clauson'a göre Eski Türkçede yiti, Harezm'de yitig.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [keskin](../temel/keskin.md) | En çok topluluğun kullandığı | yiti | **yitig** |
+| [keskin](../temel/keskin.md) | Ana Türkçe tahmini | yiti | **yitig** |
+| [keskin](../temel/keskin.md) | En çok kişinin anladığı | iti | iti |
 
 ## Kapsam
 

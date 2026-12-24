@@ -1,6 +1,6 @@
 # turvek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`turvek.yaml`](turvek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`turvek.yaml`](turvek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düğüm
 - **Köken:** belirsiz

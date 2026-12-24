@@ -1,6 +1,6 @@
 # kol-ad
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kol-ad.yaml`](kol-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kol-ad.yaml`](kol-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kol; el"
 - **Ana Türkçe:** *kol
@@ -8,6 +8,13 @@
 - **Kavramlar:** [el](../temel/el.yaml)
 - **Etimoloji:** Ana Türkçe *kol 'kol'. Kıpçak, Karluk ve Sibirya dillerinde hem 'kol' hem 'el'; Oğuz dillerinde yalnız 'kol'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [el](../temel/el.md) | En çok topluluğun kullandığı | kol | kol |
+| [el](../temel/el.md) | En çok kişinin anladığı | kol | kol |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # bırak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bırak.yaml`](bırak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bırak.yaml`](bırak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bırakmak; atmak"
 - **Ana Türkçe:** *bïrak-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [at](../temel/at.yaml)
 - **Etimoloji:** bırak- 'bırakmak'; Sahaca, Dolganca ve Çuvaşçada (părax-) 'atmak'.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [at-](../temel/at.md) | Ana Türkçe tahmini | părax | **barak** |
 
 ## Kapsam
 

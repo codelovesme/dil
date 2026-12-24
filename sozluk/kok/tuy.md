@@ -1,6 +1,6 @@
 # tuy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuy.yaml`](tuy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tuy.yaml`](tuy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** duymak, hissetmek, fark etmek
 - **Ana Türkçe:** *tuy-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [duy](../temel/duy.yaml)
 - **Etimoloji:** Clauson: tuy- 'fark etmek, hissetmek'; kuzeydoğu dışında bütün büyük öbeklerde, güneybatıda duy- olarak yaşar (s. 567). Türkiye Türkçesinde anlamı 'işitmek'e de genişlemiştir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [duy- (hisset-)](../temel/duy.md) | En çok topluluğun kullandığı | tuy | tuy |
+| [duy- (hisset-)](../temel/duy.md) | Ana Türkçe tahmini | tuy | tuy |
+| [duy- (hisset-)](../temel/duy.md) | En çok kişinin anladığı | tuy | tuy |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # balık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`balık.yaml`](balık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`balık.yaml`](balık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "balık"
 - **Ana Türkçe:** *balïk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [balik](../temel/balik.yaml)
 - **Etimoloji:** Ana Türkçe *balïk. Güney Sibirya'da palık, palıx; Çuvaşça pulă.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [balık](../temel/balik.md) | En çok topluluğun kullandığı | balık | balık |
+| [balık](../temel/balik.md) | Ana Türkçe tahmini | balık | balık |
+| [balık](../temel/balik.md) | En çok kişinin anladığı | balık | balık |
 
 ## Kapsam
 

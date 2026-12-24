@@ -1,6 +1,6 @@
 # ata
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ata.yaml`](ata.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ata.yaml`](ata.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "baba"
 - **Ana Türkçe:** *ata
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ata](../temel/ata.yaml)
 - **Etimoloji:** Ana Türkçe *ata. Kıpçak, Karluk, Oğuz (Azerbaycan, Türkmen) ve Altay dillerinde 'baba'; Güney Sibirya'da ada, Çuvaşça atte. Türkiye Türkçesinde 'ata, cet' anlamında.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ata](../temel/ata.md) | En çok topluluğun kullandığı | ata | ata |
+| [ata](../temel/ata.md) | Ana Türkçe tahmini | ata | ata |
+| [ata](../temel/ata.md) | En çok kişinin anladığı | ata | ata |
 
 ## Kapsam
 

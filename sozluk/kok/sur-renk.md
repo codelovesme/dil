@@ -1,6 +1,6 @@
 # sur-renk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sur-renk.yaml`](sur-renk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sur-renk.yaml`](sur-renk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gri; açık kahverengi
 - **Ana Türkçe:** *sūr
@@ -8,6 +8,12 @@
 - **Kavramlar:** [boz](../temel/boz.yaml)
 - **Etimoloji:** Ana Türkçe *sūr 'gri, boz' (Wiktionary: Kazakça сұр, Tatarca соры). Fedotov Çuvaşça sără'yı Radloff'taki sur, Tatarca sorı ve Başkurtça horo ile bir sayar. Çuvaşça sur- 'tükürmek' başka köktür.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [boz](../temel/boz.md) | Ana Türkçe tahmini | sur | sur |
 
 ## Kapsam
 

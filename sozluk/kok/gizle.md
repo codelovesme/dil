@@ -1,6 +1,6 @@
 # gizle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`gizle.yaml`](gizle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`gizle.yaml`](gizle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gizlemek"
 - **Köken:** türkçe

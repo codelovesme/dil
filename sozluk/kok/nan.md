@@ -1,6 +1,6 @@
 # nan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nan.yaml`](nan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nan.yaml`](nan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ile" (ek)
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # ek-ma
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ma.yaml`](ek-ma.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ma.yaml`](ek-ma.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "olumsuzluk eki -mA"
 - **Ana Türkçe:** *-mA
@@ -8,6 +8,14 @@
 - **Kavramlar:** [olumsuzluk](../temel/olumsuzluk.yaml)
 - **Etimoloji:** Ana Türkçe *-mA. Bütün kollarda; Kazak, Karakalpak ve Nogay dillerinde önceki sese göre ba, pa; Kırgız, Altay, Tuva ve Sahada -BA.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [olumsuzluk eki](../ek/olumsuzluk.md) | En çok topluluğun kullandığı | ma | **ma / me** |
+| [olumsuzluk eki](../ek/olumsuzluk.md) | Ana Türkçe tahmini | ma | **ma / me** |
+| [olumsuzluk eki](../ek/olumsuzluk.md) | En çok kişinin anladığı | ma | **ma / me** |
 
 ## Kapsam
 

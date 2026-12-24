@@ -1,6 +1,6 @@
 # teber
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teber.yaml`](teber.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teber.yaml`](teber.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "itmek"
 - **Köken:** türkçe

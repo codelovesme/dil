@@ -1,6 +1,6 @@
 # ek-er-gag
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-er-gag.yaml`](ek-er-gag.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-er-gag.yaml`](ek-er-gag.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Gagauzcada "şimdiki zaman eki -Er"
 - **Köken:** türkçe
