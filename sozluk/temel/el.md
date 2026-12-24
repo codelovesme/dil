@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kol** | [kol-ad](../kok/kol-ad.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **el** | [elig](../kok/elig.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kol** | [kol-ad](../kok/kol-ad.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kol-ad](../kok/kol-ad.md) (seviye 0), [elig](../kok/elig.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kol** | kol | [kol-ad](../kok/kol-ad.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **el** | el | [elig](../kok/elig.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kol** | kol | [kol-ad](../kok/kol-ad.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kol-ad](../kok/kol-ad.md) (seviye 0), [elig](../kok/elig.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tişiriw** | [tişi](../kok/tişi.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tişi** | [tişi](../kok/tişi.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tişiriw** | [tişi](../kok/tişi.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tişi](../kok/tişi.md) (seviye 0), [katun](../kok/katun.md) (seviye 0), [karı](../kok/karı.md) (seviye 0), [ipçi](../kok/ipçi.md) (seviye 0), [üy](../kok/üy.md) (seviye 0), [xĕrarăm](../kok/xĕrarăm.md) (seviye 0), [xereejen](../kok/xereejen.md) (seviye 0), [kohrhınak](../kok/kohrhınak.md) (seviye 0), [säjdığ](../kok/säjdığ.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tişiriw** | tişiriv | [tişi](../kok/tişi.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tişi** | tişi | [tişi](../kok/tişi.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tişiriw** | tişiriv | [tişi](../kok/tişi.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tişi](../kok/tişi.md) (seviye 0), [katun](../kok/katun.md) (seviye 0), [karı](../kok/karı.md) (seviye 0), [ipçi](../kok/ipçi.md) (seviye 0), [üy](../kok/üy.md) (seviye 0), [xĕrarăm](../kok/xĕrarăm.md) (seviye 0), [xereejen](../kok/xereejen.md) (seviye 0), [kohrhınak](../kok/kohrhınak.md) (seviye 0), [säjdığ](../kok/säjdığ.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

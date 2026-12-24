@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kış** | [kış](../kok/kış.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kış** | [kış](../kok/kış.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kış** | [kış](../kok/kış.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kış](../kok/kış.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kış** | kış | [kış](../kok/kış.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kış** | kış | [kış](../kok/kış.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kış** | kış | [kış](../kok/kış.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kış](../kok/kış.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

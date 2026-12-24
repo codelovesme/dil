@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sa** | [ek-sa](../kok/ek-sa.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sa** | [ek-sa](../kok/ek-sa.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sa** | [ek-sa](../kok/ek-sa.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-sa](../kok/ek-sa.md) (seviye 0), [ek-tar](../kok/ek-tar.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sa** | sa / se | [ek-sa](../kok/ek-sa.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sa** | sa / se | [ek-sa](../kok/ek-sa.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sa** | sa / se | [ek-sa](../kok/ek-sa.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ek-sa](../kok/ek-sa.md) (seviye 0), [ek-tar](../kok/ek-tar.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

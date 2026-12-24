@@ -9,11 +9,11 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sen** | sen |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sän** | sen |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sen** | sen |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sen** | sen | sen |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sän** | sen | sen |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sen** | sen | sen |
 
 İlk üç hedef **uyuşuyor**.
 

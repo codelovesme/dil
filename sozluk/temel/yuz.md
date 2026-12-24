@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yüz** | [yüz-ad](../kok/yüz-ad.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yüz** | [yüz-ad](../kok/yüz-ad.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yüz** | [yüz-ad](../kok/yüz-ad.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yüz-ad](../kok/yüz-ad.md) (seviye 0), [bet](../kok/bet.md) (seviye 0), [çıray](../kok/çıray.md) (seviye 0), [mäñiz](../kok/mäñiz.md) (seviye 0), [alın](../kok/alın.md) (seviye 0), [öñ-renk](../kok/öñ-renk.md) (seviye 0), [surat](../kok/surat.md) (seviye 0), [sıfat](../kok/sıfat.md) (seviye 0), [sıma](../kok/sıma.md) (seviye 0), [çehre](../kok/çehre.md) (seviye 0), [tös-yüz](../kok/tös-yüz.md) (seviye 0), [türsün](../kok/türsün.md) (seviye 0), [mīs](../kok/mīs.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yüz** | yüz | [yüz-ad](../kok/yüz-ad.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yüz** | yüz | [yüz-ad](../kok/yüz-ad.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yüz** | yüz | [yüz-ad](../kok/yüz-ad.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yüz-ad](../kok/yüz-ad.md) (seviye 0), [bet](../kok/bet.md) (seviye 0), [çıray](../kok/çıray.md) (seviye 0), [mäñiz](../kok/mäñiz.md) (seviye 0), [alın](../kok/alın.md) (seviye 0), [öñ-renk](../kok/öñ-renk.md) (seviye 0), [surat](../kok/surat.md) (seviye 0), [sıfat](../kok/sıfat.md) (seviye 0), [sıma](../kok/sıma.md) (seviye 0), [çehre](../kok/çehre.md) (seviye 0), [tös-yüz](../kok/tös-yüz.md) (seviye 0), [türsün](../kok/türsün.md) (seviye 0), [mīs](../kok/mīs.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

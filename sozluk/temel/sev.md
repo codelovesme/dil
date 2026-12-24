@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sav** | [sev](../kok/sev.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sev** | [sev](../kok/sev.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sev** | [sev](../kok/sev.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sev](../kok/sev.md) (seviye 0), [yarat-sev](../kok/yarat-sev.md) (seviye 0), [tapta](../kok/tapta.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sav** | sav | [sev](../kok/sev.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sev** | sev | [sev](../kok/sev.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sev** | sev | [sev](../kok/sev.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sev](../kok/sev.md) (seviye 0), [yarat-sev](../kok/yarat-sev.md) (seviye 0), [tapta](../kok/tapta.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

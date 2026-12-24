@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **buğday** | [bugday](../kok/bugday.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bugday** | [bugday](../kok/bugday.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **buğday** | [bugday](../kok/bugday.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [bugday](../kok/bugday.md) (seviye 0), [tarı](../kok/tarı.md) (seviye 0), [tulă](../kok/tulă.md) (seviye 0), [seliehiney](../kok/seliehiney.md) (seviye 0), [şeniise](../kok/şeniise.md) (seviye 0), [meyzı](../kok/meyzı.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **buğday** | buğday | [bugday](../kok/bugday.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bugday** | buğday | [bugday](../kok/bugday.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **buğday** | buğday | [bugday](../kok/bugday.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [bugday](../kok/bugday.md) (seviye 0), [tarı](../kok/tarı.md) (seviye 0), [tulă](../kok/tulă.md) (seviye 0), [seliehiney](../kok/seliehiney.md) (seviye 0), [şeniise](../kok/şeniise.md) (seviye 0), [meyzı](../kok/meyzı.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

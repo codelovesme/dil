@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ne** | [ne](../kok/ne.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ne** | [ne](../kok/ne.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ne** | [ne](../kok/ne.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ne](../kok/ne.md) (seviye 0), [mĕn](../kok/mĕn.md) (seviye 0), [çü](../kok/çü.md) (seviye 0), [tuoh](../kok/tuoh.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ne** | ne | [ne](../kok/ne.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ne** | ne | [ne](../kok/ne.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ne** | ne | [ne](../kok/ne.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ne](../kok/ne.md) (seviye 0), [mĕn](../kok/mĕn.md) (seviye 0), [çü](../kok/çü.md) (seviye 0), [tuoh](../kok/tuoh.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

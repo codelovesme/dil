@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ata** | [ata](../kok/ata.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ata** | [ata](../kok/ata.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ata** | [ata](../kok/ata.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ata](../kok/ata.md) (seviye 0), [aga](../kok/aga.md) (seviye 0), [äke](../kok/äke.md) (seviye 0), [apa](../kok/apa.md) (seviye 0), [ača](../kok/ača.md) (seviye 0), [kañ](../kok/kañ.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ata** | ata | [ata](../kok/ata.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ata** | ata | [ata](../kok/ata.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ata** | ata | [ata](../kok/ata.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ata](../kok/ata.md) (seviye 0), [aga](../kok/aga.md) (seviye 0), [äke](../kok/äke.md) (seviye 0), [apa](../kok/apa.md) (seviye 0), [ača](../kok/ača.md) (seviye 0), [kañ](../kok/kañ.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

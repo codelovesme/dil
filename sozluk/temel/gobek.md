@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kindik** | [kindik](../kok/kindik.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kindik** | [kindik](../kok/kindik.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kindik** | [kindik](../kok/kindik.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kindik](../kok/kindik.md) (seviye 0), [kin](../kok/kin.md) (seviye 0), [göbek](../kok/göbek.md) (seviye 0), [kăvapa](../kok/kăvapa.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kindik** | kindik | [kindik](../kok/kindik.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kindik** | kindik | [kindik](../kok/kindik.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kindik** | kindik | [kindik](../kok/kindik.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kindik](../kok/kindik.md) (seviye 0), [kin](../kok/kin.md) (seviye 0), [göbek](../kok/göbek.md) (seviye 0), [kăvapa](../kok/kăvapa.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

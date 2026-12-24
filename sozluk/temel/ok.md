@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ok** | [ok](../kok/ok.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ok** | [ok](../kok/ok.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ok** | [ok](../kok/ok.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ok](../kok/ok.md) (seviye 0), [soğan-ok](../kok/soğan-ok.md) (seviye 0), [cebe](../kok/cebe.md) (seviye 0), [onoğos](../kok/onoğos.md) (seviye 0), [sadak](../kok/sadak.md) (seviye 0), [şĕmren](../kok/şĕmren.md) (seviye 0), [tīr](../kok/tīr.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ok** | ok | [ok](../kok/ok.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ok** | ok | [ok](../kok/ok.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ok** | ok | [ok](../kok/ok.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ok](../kok/ok.md) (seviye 0), [soğan-ok](../kok/soğan-ok.md) (seviye 0), [cebe](../kok/cebe.md) (seviye 0), [onoğos](../kok/onoğos.md) (seviye 0), [sadak](../kok/sadak.md) (seviye 0), [şĕmren](../kok/şĕmren.md) (seviye 0), [tīr](../kok/tīr.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

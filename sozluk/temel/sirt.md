@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **arka** | [arka](../kok/arka.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **arka** | [arka](../kok/arka.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **arka** | [arka](../kok/arka.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [arka](../kok/arka.md) (seviye 0), [sırt](../kok/sırt.md) (seviye 0), [kögüz](../kok/kögüz.md) (seviye 0), [bel](../kok/bel.md) (seviye 0), [çaarın](../kok/çaarın.md) (seviye 0), [his](../kok/his.md) (seviye 0), [şurăm](../kok/şurăm.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **arka** | arka | [arka](../kok/arka.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **arka** | arka | [arka](../kok/arka.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **arka** | arka | [arka](../kok/arka.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [arka](../kok/arka.md) (seviye 0), [sırt](../kok/sırt.md) (seviye 0), [kögüz](../kok/kögüz.md) (seviye 0), [bel](../kok/bel.md) (seviye 0), [çaarın](../kok/çaarın.md) (seviye 0), [his](../kok/his.md) (seviye 0), [şurăm](../kok/şurăm.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

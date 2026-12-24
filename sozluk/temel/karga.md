@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **karga** | [karga](../kok/karga.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karga** | [karga](../kok/karga.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **karga** | [karga](../kok/karga.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [karga](../kok/karga.md) (seviye 0), [kuzgun](../kok/kuzgun.md) (seviye 0), [korak](../kok/korak.md) (seviye 0), [turaax](../kok/turaax.md) (seviye 0), [kalāğ](../kok/kalāğ.md) (seviye 0), [huor](../kok/huor.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **karga** | karğa | [karga](../kok/karga.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karga** | karğa | [karga](../kok/karga.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **karga** | karğa | [karga](../kok/karga.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [karga](../kok/karga.md) (seviye 0), [kuzgun](../kok/kuzgun.md) (seviye 0), [korak](../kok/korak.md) (seviye 0), [turaax](../kok/turaax.md) (seviye 0), [kalāğ](../kok/kalāğ.md) (seviye 0), [huor](../kok/huor.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

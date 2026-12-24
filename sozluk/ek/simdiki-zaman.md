@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **a** | [ek-a-simdi](../kok/ek-a-simdi.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **a** | [ek-a-simdi](../kok/ek-a-simdi.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ıyor** | [ek-yor](../kok/ek-yor.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-yor](../kok/ek-yor.md) (seviye 0), [ek-ır-aze](../kok/ek-ır-aze.md) (seviye 0), [ek-yar-tuk](../kok/ek-yar-tuk.md) (seviye 0), [ek-er-gag](../kok/ek-er-gag.md) (seviye 0), [ek-a-simdi](../kok/ek-a-simdi.md) (seviye 0), [ek-yap](../kok/ek-yap.md) (seviye 0), [ek-ivat](../kok/ek-ivat.md) (seviye 0), [ek-at-chv](../kok/ek-at-chv.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **a** | a / e | [ek-a-simdi](../kok/ek-a-simdi.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **a** | a / e | [ek-a-simdi](../kok/ek-a-simdi.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ıyor** | ıyor / iyor / uyor / üyor | [ek-yor](../kok/ek-yor.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ek-yor](../kok/ek-yor.md) (seviye 0), [ek-ır-aze](../kok/ek-ır-aze.md) (seviye 0), [ek-yar-tuk](../kok/ek-yar-tuk.md) (seviye 0), [ek-er-gag](../kok/ek-er-gag.md) (seviye 0), [ek-a-simdi](../kok/ek-a-simdi.md) (seviye 0), [ek-yap](../kok/ek-yap.md) (seviye 0), [ek-ivat](../kok/ek-ivat.md) (seviye 0), [ek-at-chv](../kok/ek-at-chv.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sokur** | [sokur](../kok/sokur.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sokur** | [sokur](../kok/sokur.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sokur** | [sokur](../kok/sokur.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sokur](../kok/sokur.md) (seviye 0), [kōr](../kok/kōr.md) (seviye 0), [balay](../kok/balay.md) (seviye 0), [aˁmā](../kok/aˁmā.md) (seviye 0), [karak-yok](../kok/karak-yok.md) (seviye 0), [közsüz](../kok/közsüz.md) (seviye 0), [kuşsăr](../kok/kuşsăr.md) (seviye 0), [teglük](../kok/teglük.md) (seviye 0), [nakıs](../kok/nakıs.md) (seviye 0), [zayıf-kör](../kok/zayıf-kör.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sokur** | sokur | [sokur](../kok/sokur.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sokur** | sokur | [sokur](../kok/sokur.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sokur** | sokur | [sokur](../kok/sokur.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sokur](../kok/sokur.md) (seviye 0), [kōr](../kok/kōr.md) (seviye 0), [balay](../kok/balay.md) (seviye 0), [aˁmā](../kok/aˁmā.md) (seviye 0), [karak-yok](../kok/karak-yok.md) (seviye 0), [közsüz](../kok/közsüz.md) (seviye 0), [kuşsăr](../kok/kuşsăr.md) (seviye 0), [teglük](../kok/teglük.md) (seviye 0), [nakıs](../kok/nakıs.md) (seviye 0), [zayıf-kör](../kok/zayıf-kör.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

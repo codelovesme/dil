@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sın** | [ek-sıñ](../kok/ek-sıñ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sıñ** | [ek-sıñ](../kok/ek-sıñ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sın** | [ek-sıñ](../kok/ek-sıñ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-sıñ](../kok/ek-sıñ.md) (seviye 0), [ek-ăn-chv](../kok/ek-ăn-chv.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sın** | sın / sin / sun / sün | [ek-sıñ](../kok/ek-sıñ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sıñ** | sıñ / siñ / suñ / süñ | [ek-sıñ](../kok/ek-sıñ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sın** | sın / sin / sun / sün | [ek-sıñ](../kok/ek-sıñ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ek-sıñ](../kok/ek-sıñ.md) (seviye 0), [ek-ăn-chv](../kok/ek-ăn-chv.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

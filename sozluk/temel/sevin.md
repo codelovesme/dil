@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sevin** | [sevin](../kok/sevin.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sävin** | [sevin](../kok/sevin.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sevin** | [sevin](../kok/sevin.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sevin](../kok/sevin.md) (seviye 0), [kuvan](../kok/kuvan.md) (seviye 0), [üör](../kok/üör.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sevin** | sevin | [sevin](../kok/sevin.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sävin** | sevin | [sevin](../kok/sevin.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sevin** | sevin | [sevin](../kok/sevin.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sevin](../kok/sevin.md) (seviye 0), [kuvan](../kok/kuvan.md) (seviye 0), [üör](../kok/üör.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

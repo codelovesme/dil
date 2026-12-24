@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eegi** | [eyegü](../kok/eyegü.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eyegü** | [eyegü](../kok/eyegü.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **iyä** | [eyegü](../kok/eyegü.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [eyegü](../kok/eyegü.md) (seviye 0), [kabırga](../kok/kabırga.md) (seviye 0), [oyoğos](../kok/oyoğos.md) (seviye 0), [ayak-pĕrçi](../kok/ayak-pĕrçi.md) (seviye 0), [jebra](../kok/jebra.md) (seviye 0), [ğoxğa](../kok/ğoxğa.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eegi** | egi | [eyegü](../kok/eyegü.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eyegü** | eyegi | [eyegü](../kok/eyegü.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **iyä** | iye | [eyegü](../kok/eyegü.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [eyegü](../kok/eyegü.md) (seviye 0), [kabırga](../kok/kabırga.md) (seviye 0), [oyoğos](../kok/oyoğos.md) (seviye 0), [ayak-pĕrçi](../kok/ayak-pĕrçi.md) (seviye 0), [jebra](../kok/jebra.md) (seviye 0), [ğoxğa](../kok/ğoxğa.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

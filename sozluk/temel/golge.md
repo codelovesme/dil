@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kölege** | [kölige](../kok/kölige.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köligä** | [kölige](../kok/kölige.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kölgä** | [kölige](../kok/kölige.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kölige](../kok/kölige.md) (seviye 0), [saya](../kok/saya.md) (seviye 0), [sulxăn](../kok/sulxăn.md) (seviye 0), [talda](../kok/talda.md) (seviye 0), [xaraltı](../kok/xaraltı.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kölege** | kölege | [kölige](../kok/kölige.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köligä** | kölüge | [kölige](../kok/kölige.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kölgä** | kölge | [kölige](../kok/kölige.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kölige](../kok/kölige.md) (seviye 0), [saya](../kok/saya.md) (seviye 0), [sulxăn](../kok/sulxăn.md) (seviye 0), [talda](../kok/talda.md) (seviye 0), [xaraltı](../kok/xaraltı.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

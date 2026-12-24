@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **äye** | [äye](../kok/äye.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **evet** | [evet](../kok/evet.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **evet** | [evet](../kok/evet.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [evet](../kok/evet.md) (seviye 0), [äye](../kok/äye.md) (seviye 0), [hä](../kok/hä.md) (seviye 0), [bäli](../kok/bäli.md) (seviye 0), [hawa](../kok/hawa.md) (seviye 0), [ooba](../kok/ooba.md) (seviye 0), [dür-evet](../kok/dür-evet.md) (seviye 0), [aşe](../kok/aşe.md) (seviye 0), [söp](../kok/söp.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **äye** | eye | [äye](../kok/äye.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **evet** | evet | [evet](../kok/evet.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **evet** | evet | [evet](../kok/evet.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [evet](../kok/evet.md) (seviye 0), [äye](../kok/äye.md) (seviye 0), [hä](../kok/hä.md) (seviye 0), [bäli](../kok/bäli.md) (seviye 0), [hawa](../kok/hawa.md) (seviye 0), [ooba](../kok/ooba.md) (seviye 0), [dür-evet](../kok/dür-evet.md) (seviye 0), [aşe](../kok/aşe.md) (seviye 0), [söp](../kok/söp.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

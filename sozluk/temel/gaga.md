@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tumşuk** | [tumşuk](../kok/tumşuk.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tumşuk** | [tumşuk](../kok/tumşuk.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tumşuk** | [tumşuk](../kok/tumşuk.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tumşuk](../kok/tumşuk.md) (seviye 0), [gaga](../kok/gaga.md) (seviye 0), [burun](../kok/burun.md) (seviye 0), [dimdik](../kok/dimdik.md) (seviye 0), [xaay](../kok/xaay.md) (seviye 0), [sămsa](../kok/sămsa.md) (seviye 0), [sukış](../kok/sukış.md) (seviye 0), [çüñk](../kok/çüñk.md) (seviye 0), [çokuç](../kok/çokuç.md) (seviye 0), [xarıx](../kok/xarıx.md) (seviye 0), [tek](../kok/tek.md) (seviye 0), [taki](../kok/taki.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tumşuk** | tumşuk | [tumşuk](../kok/tumşuk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tumşuk** | tumşuk | [tumşuk](../kok/tumşuk.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tumşuk** | tumşuk | [tumşuk](../kok/tumşuk.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tumşuk](../kok/tumşuk.md) (seviye 0), [gaga](../kok/gaga.md) (seviye 0), [burun](../kok/burun.md) (seviye 0), [dimdik](../kok/dimdik.md) (seviye 0), [xaay](../kok/xaay.md) (seviye 0), [sămsa](../kok/sămsa.md) (seviye 0), [sukış](../kok/sukış.md) (seviye 0), [çüñk](../kok/çüñk.md) (seviye 0), [çokuç](../kok/çokuç.md) (seviye 0), [xarıx](../kok/xarıx.md) (seviye 0), [tek](../kok/tek.md) (seviye 0), [taki](../kok/taki.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

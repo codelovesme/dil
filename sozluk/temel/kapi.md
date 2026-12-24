@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eşik** | [eşik](../kok/eşik.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eşik** | [eşik](../kok/eşik.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kapı** | [kapığ](../kok/kapığ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kapığ](../kok/kapığ.md) (seviye 0), [eşik](../kok/eşik.md) (seviye 0), [aan](../kok/aan.md) (seviye 0), [kaalga](../kok/kaalga.md) (seviye 0), [där](../kok/där.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eşik** | eşik | [eşik](../kok/eşik.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eşik** | eşik | [eşik](../kok/eşik.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kapı** | kapu | [kapığ](../kok/kapığ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kapığ](../kok/kapığ.md) (seviye 0), [eşik](../kok/eşik.md) (seviye 0), [aan](../kok/aan.md) (seviye 0), [kaalga](../kok/kaalga.md) (seviye 0), [där](../kok/där.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

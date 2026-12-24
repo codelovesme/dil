@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yakşı** | [yakşı](../kok/yakşı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yakşı** | [yakşı](../kok/yakşı.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaxşı** | [yakşı](../kok/yakşı.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yakşı](../kok/yakşı.md) (seviye 0), [edgü](../kok/edgü.md) (seviye 0), [üçügey](../kok/üçügey.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yakşı** | yakşı | [yakşı](../kok/yakşı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yakşı** | yakşı | [yakşı](../kok/yakşı.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaxşı** | yakşı | [yakşı](../kok/yakşı.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yakşı](../kok/yakşı.md) (seviye 0), [edgü](../kok/edgü.md) (seviye 0), [üçügey](../kok/üçügey.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

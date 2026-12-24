@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşa** | [yaşa](../kok/yaşa.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşa** | [yaşa](../kok/yaşa.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaşa** | [yaşa](../kok/yaşa.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yaşa](../kok/yaşa.md) (seviye 0), [yurtta](../kok/yurtta.md) (seviye 0), [tiril](../kok/tiril.md) (seviye 0), [yerle](../kok/yerle.md) (seviye 0), [purăn](../kok/purăn.md) (seviye 0), [olur](../kok/olur.md) (seviye 0), [yat](../kok/yat.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşa** | yaşa | [yaşa](../kok/yaşa.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşa** | yaşa | [yaşa](../kok/yaşa.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaşa** | yaşa | [yaşa](../kok/yaşa.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yaşa](../kok/yaşa.md) (seviye 0), [yurtta](../kok/yurtta.md) (seviye 0), [tiril](../kok/tiril.md) (seviye 0), [yerle](../kok/yerle.md) (seviye 0), [purăn](../kok/purăn.md) (seviye 0), [olur](../kok/olur.md) (seviye 0), [yat](../kok/yat.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

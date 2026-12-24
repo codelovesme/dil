@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tuy** | [tuy](../kok/tuy.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tuy** | [tuy](../kok/tuy.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tuy** | [tuy](../kok/tuy.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tuy](../kok/tuy.md) (seviye 0), [sez](../kok/sez.md) (seviye 0), [bil](../kok/bil.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tuy** | tuy | [tuy](../kok/tuy.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tuy** | tuy | [tuy](../kok/tuy.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tuy** | tuy | [tuy](../kok/tuy.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tuy](../kok/tuy.md) (seviye 0), [sez](../kok/sez.md) (seviye 0), [bil](../kok/bil.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

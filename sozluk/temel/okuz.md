@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öküz** | [öküz](../kok/öküz.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öküz** | [öküz](../kok/öküz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **öküz** | [öküz](../kok/öküz.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [öküz](../kok/öküz.md) (seviye 0), [buka](../kok/buka.md) (seviye 0), [kala](../kok/kala.md) (seviye 0), [şarı](../kok/şarı.md) (seviye 0), [atır](../kok/atır.md) (seviye 0), [kunan](../kok/kunan.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öküz** | öküz | [öküz](../kok/öküz.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öküz** | öküz | [öküz](../kok/öküz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **öküz** | öküz | [öküz](../kok/öküz.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [öküz](../kok/öküz.md) (seviye 0), [buka](../kok/buka.md) (seviye 0), [kala](../kok/kala.md) (seviye 0), [şarı](../kok/şarı.md) (seviye 0), [atır](../kok/atır.md) (seviye 0), [kunan](../kok/kunan.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bala** | [bala](../kok/bala.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bala** | [bala](../kok/bala.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **çocuk** | [çocuk](../kok/çocuk.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [bala](../kok/bala.md) (seviye 0), [uşak](../kok/uşak.md) (seviye 0), [çocuk](../kok/çocuk.md) (seviye 0), [çaga](../kok/çaga.md) (seviye 0), [oğul](../kok/oğul.md) (seviye 0), [uruğ](../kok/uruğ.md) (seviye 0), [aça](../kok/aça.md) (seviye 0), [käç](../kok/käç.md) (seviye 0), [mula](../kok/mula.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bala** | bala | [bala](../kok/bala.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bala** | bala | [bala](../kok/bala.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **çocuk** | çocuk | [çocuk](../kok/çocuk.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [bala](../kok/bala.md) (seviye 0), [uşak](../kok/uşak.md) (seviye 0), [çocuk](../kok/çocuk.md) (seviye 0), [çaga](../kok/çaga.md) (seviye 0), [oğul](../kok/oğul.md) (seviye 0), [uruğ](../kok/uruğ.md) (seviye 0), [aça](../kok/aça.md) (seviye 0), [käç](../kok/käç.md) (seviye 0), [mula](../kok/mula.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

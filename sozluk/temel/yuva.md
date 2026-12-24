@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **uya** | [uya](../kok/uya.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **uya** | [uya](../kok/uya.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **uya** | [uya](../kok/uya.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [uya](../kok/uya.md) (seviye 0), [höwürtge](../kok/höwürtge.md) (seviye 0), [in-yuva](../kok/in-yuva.md) (seviye 0), [oşyon](../kok/oşyon.md) (seviye 0), [filla](../kok/filla.md) (seviye 0), [kufa](../kok/kufa.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **uya** | uya | [uya](../kok/uya.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **uya** | uya | [uya](../kok/uya.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **uya** | uya | [uya](../kok/uya.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [uya](../kok/uya.md) (seviye 0), [höwürtge](../kok/höwürtge.md) (seviye 0), [in-yuva](../kok/in-yuva.md) (seviye 0), [oşyon](../kok/oşyon.md) (seviye 0), [filla](../kok/filla.md) (seviye 0), [kufa](../kok/kufa.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

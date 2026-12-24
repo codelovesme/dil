@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaş** | [yaş](../kok/yaş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaş** | [yaş](../kok/yaş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaş** | [yaş](../kok/yaş.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yaş](../kok/yaş.md) (seviye 0), [genç](../kok/genç.md) (seviye 0), [yigit](../kok/yigit.md) (seviye 0), [cavan](../kok/cavan.md) (seviye 0), [cahil](../kok/cahil.md) (seviye 0), [eder](../kok/eder.md) (seviye 0), [şamrăk](../kok/şamrăk.md) (seviye 0), [anıyak](../kok/anıyak.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaş** | yaş | [yaş](../kok/yaş.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaş** | yaş | [yaş](../kok/yaş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaş** | yaş | [yaş](../kok/yaş.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yaş](../kok/yaş.md) (seviye 0), [genç](../kok/genç.md) (seviye 0), [yigit](../kok/yigit.md) (seviye 0), [cavan](../kok/cavan.md) (seviye 0), [cahil](../kok/cahil.md) (seviye 0), [eder](../kok/eder.md) (seviye 0), [şamrăk](../kok/şamrăk.md) (seviye 0), [anıyak](../kok/anıyak.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

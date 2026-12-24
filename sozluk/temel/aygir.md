@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **aygır** | [adgır](../kok/adgır.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **adgır** | [adgır](../kok/adgır.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **aygır** | [adgır](../kok/adgır.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [adgır](../kok/adgır.md) (seviye 0), [acir](../kok/acir.md) (seviye 0), [at-hayvan](../kok/at-hayvan.md) (seviye 0), [erkek-at](../kok/erkek-at.md) (seviye 0), [hergele](../kok/hergele.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **aygır** | ayğır | [adgır](../kok/adgır.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **adgır** | adğır | [adgır](../kok/adgır.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **aygır** | ayğır | [adgır](../kok/adgır.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [adgır](../kok/adgır.md) (seviye 0), [acir](../kok/acir.md) (seviye 0), [at-hayvan](../kok/at-hayvan.md) (seviye 0), [erkek-at](../kok/erkek-at.md) (seviye 0), [hergele](../kok/hergele.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

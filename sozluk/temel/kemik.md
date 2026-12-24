@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sümük** | [süñük](../kok/süñük.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **süñük** | [süñük](../kok/süñük.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sümük** | [süñük](../kok/süñük.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [süñük](../kok/süñük.md) (seviye 0), [kemik](../kok/kemik.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sümük** | sümük | [süñük](../kok/süñük.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **süñük** | süñük | [süñük](../kok/süñük.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sümük** | sümük | [süñük](../kok/süñük.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [süñük](../kok/süñük.md) (seviye 0), [kemik](../kok/kemik.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yigirmi** | [yegirmi](../kok/yegirmi.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yegirmi** | [yegirmi](../kok/yegirmi.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yigirmi** | [yegirmi](../kok/yegirmi.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yegirmi](../kok/yegirmi.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yigirmi** | yigirmi | [yegirmi](../kok/yegirmi.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yegirmi** | yegirmi | [yegirmi](../kok/yegirmi.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yigirmi** | yigirmi | [yegirmi](../kok/yegirmi.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yegirmi](../kok/yegirmi.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

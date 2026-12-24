@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **turna** | [turna](../kok/turna.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **turya** | [turna](../kok/turna.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **turna** | [turna](../kok/turna.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [turna](../kok/turna.md) (seviye 0), [jurov](../kok/jurov.md) (seviye 0), [kırlu](../kok/kırlu.md) (seviye 0), [surelçı](../kok/surelçı.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **turna** | turna | [turna](../kok/turna.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **turya** | turya | [turna](../kok/turna.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **turna** | turna | [turna](../kok/turna.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [turna](../kok/turna.md) (seviye 0), [jurov](../kok/jurov.md) (seviye 0), [kırlu](../kok/kırlu.md) (seviye 0), [surelçı](../kok/surelçı.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

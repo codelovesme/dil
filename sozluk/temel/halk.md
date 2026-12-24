@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **el** | [el](../kok/el.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **el** | [el](../kok/el.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **el** | [el](../kok/el.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [el](../kok/el.md) (seviye 0), [bodun](../kok/bodun.md) (seviye 0), [topluluk](../kok/topluluk.md) (seviye 0), [ulus](../kok/ulus.md) (seviye 0), [çon](../kok/çon.md) (seviye 0), [halk](../kok/halk.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **el** | el | [el](../kok/el.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **el** | el | [el](../kok/el.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **el** | el | [el](../kok/el.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [el](../kok/el.md) (seviye 0), [bodun](../kok/bodun.md) (seviye 0), [topluluk](../kok/topluluk.md) (seviye 0), [ulus](../kok/ulus.md) (seviye 0), [çon](../kok/çon.md) (seviye 0), [halk](../kok/halk.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

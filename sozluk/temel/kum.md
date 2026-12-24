@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kum** | [kum](../kok/kum.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kum** | [kum](../kok/kum.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kum** | [kum](../kok/kum.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kum](../kok/kum.md) (seviye 0), [çäge](../kok/çäge.md) (seviye 0), [xăyăr](../kok/xăyăr.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kum** | kum | [kum](../kok/kum.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kum** | kum | [kum](../kok/kum.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kum** | kum | [kum](../kok/kum.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kum](../kok/kum.md) (seviye 0), [çäge](../kok/çäge.md) (seviye 0), [xăyăr](../kok/xăyăr.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

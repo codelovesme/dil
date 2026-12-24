@@ -456,6 +456,12 @@ vardır. Bu yüzden:
 *tatlı*). Hedef 2 ve 3 biçimi düzenlemediği için Hedef 1 de düzenlemez. Ek
 eklenirken gereken ses uyumu bu kararın dışındadır.
 
+**Ses kurallarıyla okunuş (2026-12-24):** Her dili bir bütün olarak görmek için
+seçilen biçimin yanına ikinci bir sütun yazılır: o dil kendi içinde tek bir ses
+düzenine uysaydı kelime nasıl okunurdu? Kurallar üç hedef için **ayrı ayrı** ve
+yalnız o hedefin kendi kelimelerindeki çoğunluktan çıkar (`araclar/ses.py`,
+sonuç [SES.md](SES.md)). Bu okunuş tanık değildir; seçimi ve sözlüğü etkilemez.
+
 ## 10. Çalışma sırası
 
 Kelimeler **kullanım sıklığına** göre ele alınır. Önce zamirler, sayılar,

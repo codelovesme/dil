@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **nim** | [neñ](../kok/neñ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neñ** | [neñ](../kok/neñ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **nañ** | [neñ](../kok/neñ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [hiç](../kok/hiç.md) (seviye 0), [neñ](../kok/neñ.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **nim** | nim | [neñ](../kok/neñ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neñ** | neñ | [neñ](../kok/neñ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **nañ** | nañ | [neñ](../kok/neñ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [hiç](../kok/hiç.md) (seviye 0), [neñ](../kok/neñ.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **er** | [er](../kok/er.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **aşşak** | [abuçka](../kok/abuçka.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **er** | [er](../kok/er.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [er](../kok/er.md) (seviye 0), [koca](../kok/koca.md) (seviye 0), [abuçka](../kok/abuçka.md) (seviye 0), [öbögön](../kok/öbögön.md) (seviye 0), [kişi](../kok/kişi.md) (seviye 0), [küdegü](../kok/küdegü.md) (seviye 0), [kergen](../kok/kergen.md) (seviye 0), [akay](../kok/akay.md) (seviye 0), [bay](../kok/bay.md) (seviye 0), [ādam-koca](../kok/ādam-koca.md) (seviye 0), [yoldaş](../kok/yoldaş.md) (seviye 0), [refik](../kok/refik.md) (seviye 0), [mard](../kok/mard.md) (seviye 0), [kuziğı](../kok/kuziğı.md) (seviye 0), [xarsı](../kok/xarsı.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **er** | er | [er](../kok/er.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **aşşak** | aşşak | [abuçka](../kok/abuçka.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **er** | er | [er](../kok/er.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [er](../kok/er.md) (seviye 0), [koca](../kok/koca.md) (seviye 0), [abuçka](../kok/abuçka.md) (seviye 0), [öbögön](../kok/öbögön.md) (seviye 0), [kişi](../kok/kişi.md) (seviye 0), [küdegü](../kok/küdegü.md) (seviye 0), [kergen](../kok/kergen.md) (seviye 0), [akay](../kok/akay.md) (seviye 0), [bay](../kok/bay.md) (seviye 0), [ādam-koca](../kok/ādam-koca.md) (seviye 0), [yoldaş](../kok/yoldaş.md) (seviye 0), [refik](../kok/refik.md) (seviye 0), [mard](../kok/mard.md) (seviye 0), [kuziğı](../kok/kuziğı.md) (seviye 0), [xarsı](../kok/xarsı.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

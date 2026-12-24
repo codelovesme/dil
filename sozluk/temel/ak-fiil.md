@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ak** | [ak-fiil](../kok/ak-fiil.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ak** | [ak-fiil](../kok/ak-fiil.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ak** | [ak-fiil](../kok/ak-fiil.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ak-fiil](../kok/ak-fiil.md) (seviye 0), [süür](../kok/süür.md) (seviye 0), [yux](../kok/yux.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ak** | ak | [ak-fiil](../kok/ak-fiil.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ak** | ak | [ak-fiil](../kok/ak-fiil.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ak** | ak | [ak-fiil](../kok/ak-fiil.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ak-fiil](../kok/ak-fiil.md) (seviye 0), [süür](../kok/süür.md) (seviye 0), [yux](../kok/yux.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

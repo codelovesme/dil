@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **endi** | [amtı](../kok/amtı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **amtı** | [amtı](../kok/amtı.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **şimdi** | [amtı](../kok/amtı.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [amtı](../kok/amtı.md) (seviye 0), [hazır](../kok/hazır.md) (seviye 0), [hali](../kok/hali.md) (seviye 0), [biligin](../kok/biligin.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **endi** | endi | [amtı](../kok/amtı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **amtı** | amtı | [amtı](../kok/amtı.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **şimdi** | şimdi | [amtı](../kok/amtı.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [amtı](../kok/amtı.md) (seviye 0), [hazır](../kok/hazır.md) (seviye 0), [hali](../kok/hali.md) (seviye 0), [biligin](../kok/biligin.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

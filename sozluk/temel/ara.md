@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **izle** | [izle](../kok/izle.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **iste** | [iste](../kok/iste.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ara** | [ara](../kok/ara.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ara](../kok/ara.md) (seviye 0), [izle](../kok/izle.md) (seviye 0), [iste](../kok/iste.md) (seviye 0), [aktar](../kok/aktar.md) (seviye 0), [kıdır](../kok/kıdır.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [kördöö](../kok/kördöö.md) (seviye 0), [gözle](../kok/gözle.md) (seviye 0), [bedre](../kok/bedre.md) (seviye 0), [şıra](../kok/şıra.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **izle** | izle | [izle](../kok/izle.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **iste** | iste | [iste](../kok/iste.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ara** | ara | [ara](../kok/ara.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ara](../kok/ara.md) (seviye 0), [izle](../kok/izle.md) (seviye 0), [iste](../kok/iste.md) (seviye 0), [aktar](../kok/aktar.md) (seviye 0), [kıdır](../kok/kıdır.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [kördöö](../kok/kördöö.md) (seviye 0), [gözle](../kok/gözle.md) (seviye 0), [bedre](../kok/bedre.md) (seviye 0), [şıra](../kok/şıra.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

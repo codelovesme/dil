@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaybir** | [kaybir](../kok/kaybir.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **keybir** | [kaybir](../kok/kaybir.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **käbir** | [kaybir](../kok/kaybir.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [bazı](../kok/bazı.md) (seviye 0), [kaybir](../kok/kaybir.md) (seviye 0), [kezik](../kok/kezik.md) (seviye 0), [çamdık](../kok/çamdık.md) (seviye 0), [sorox](../kok/sorox.md) (seviye 0), [xăş](../kok/xăş.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaybir** | kaybir | [kaybir](../kok/kaybir.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **keybir** | keybir | [kaybir](../kok/kaybir.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **käbir** | kebir | [kaybir](../kok/kaybir.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [bazı](../kok/bazı.md) (seviye 0), [kaybir](../kok/kaybir.md) (seviye 0), [kezik](../kok/kezik.md) (seviye 0), [çamdık](../kok/çamdık.md) (seviye 0), [sorox](../kok/sorox.md) (seviye 0), [xăş](../kok/xăş.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eşit** | [eşit](../kok/eşit.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eşit** | [eşit](../kok/eşit.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **eşit** | [eşit](../kok/eşit.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [eşit](../kok/eşit.md) (seviye 0), [uk](../kok/uk.md) (seviye 0), [tıñla](../kok/tıñla.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eşit** | eşit | [eşit](../kok/eşit.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eşit** | eşit | [eşit](../kok/eşit.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **eşit** | eşit | [eşit](../kok/eşit.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [eşit](../kok/eşit.md) (seviye 0), [uk](../kok/uk.md) (seviye 0), [tıñla](../kok/tıñla.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

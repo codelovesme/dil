@@ -37,7 +37,7 @@ GITHUB = f"https://github.com/{DEPO}"
 
 CEVIRI = "ceviri.html"
 MENU = [(CEVIRI, "Çeviri"), ("sozluk/SOZLUK.md", "Sözlük"), ("sozluk/KAVRAMLAR.md", "Kavramlar"),
-        ("KARSILASTIRMA.md", "Karşılaştırma"), ("kaynaklar/KAYNAKLAR.md", "Kaynaklar"),
+        ("KARSILASTIRMA.md", "Karşılaştırma"), ("SES.md", "Ses kuralları"), ("kaynaklar/KAYNAKLAR.md", "Kaynaklar"),
         ("AGIRLIKLAR.md", "Diller"), ("ILKELER.md", "İlkeler")]
 
 TR = str.maketrans("çğıöşüâîûÇĞİÖŞÜÂÎÛ", "cgiosuaiuCGIOSUAIU")

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **saç** | [saç](../kok/saç.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **saç** | [saç](../kok/saç.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **saç** | [saç](../kok/saç.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [saç](../kok/saç.md) (seviye 0), [dük](../kok/dük.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **saç** | saç | [saç](../kok/saç.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **saç** | saç | [saç](../kok/saç.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **saç** | saç | [saç](../kok/saç.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [saç](../kok/saç.md) (seviye 0), [dük](../kok/dük.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

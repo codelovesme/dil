@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **erten** | [erte](../kok/erte.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yarın** | [yarın](../kok/yarın.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yarın** | [yarın](../kok/yarın.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yarın](../kok/yarın.md) (seviye 0), [erte](../kok/erte.md) (seviye 0), [tañ](../kok/tañ.md) (seviye 0), [sarsın](../kok/sarsın.md) (seviye 0), [turay](../kok/turay.md) (seviye 0), [daarta](../kok/daarta.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **erten** | erten | [erte](../kok/erte.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yarın** | yarın | [yarın](../kok/yarın.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yarın** | yarın | [yarın](../kok/yarın.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yarın](../kok/yarın.md) (seviye 0), [erte](../kok/erte.md) (seviye 0), [tañ](../kok/tañ.md) (seviye 0), [sarsın](../kok/sarsın.md) (seviye 0), [turay](../kok/turay.md) (seviye 0), [daarta](../kok/daarta.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

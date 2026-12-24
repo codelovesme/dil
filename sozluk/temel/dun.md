@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tünegün** | [tünegün](../kok/tünegün.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tünekün** | [tünegün](../kok/tünegün.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tünegün** | [tünegün](../kok/tünegün.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tünegün](../kok/tünegün.md) (seviye 0), [keçe](../kok/keçe.md) (seviye 0), [begehee](../kok/begehee.md) (seviye 0), [äñgür](../kok/äñgür.md) (seviye 0), [ĕner](../kok/ĕner.md) (seviye 0), [tuğın](../kok/tuğın.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tünegün** | tünegün | [tünegün](../kok/tünegün.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tünekün** | tünekün | [tünegün](../kok/tünegün.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tünegün** | tünegün | [tünegün](../kok/tünegün.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tünegün](../kok/tünegün.md) (seviye 0), [keçe](../kok/keçe.md) (seviye 0), [begehee](../kok/begehee.md) (seviye 0), [äñgür](../kok/äñgür.md) (seviye 0), [ĕner](../kok/ĕner.md) (seviye 0), [tuğın](../kok/tuğın.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

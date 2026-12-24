@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boz** | [boz](../kok/boz.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sur** | [sur-renk](../kok/sur-renk.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **boz** | [boz](../kok/boz.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [boz](../kok/boz.md) (seviye 0), [sur-renk](../kok/sur-renk.md) (seviye 0), [çal](../kok/çal.md) (seviye 0), [kök](../kok/kök.md) (seviye 0), [boro](../kok/boro.md) (seviye 0), [kuu](../kok/kuu.md) (seviye 0), [gri](../kok/gri.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boz** | boz | [boz](../kok/boz.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sur** | sur | [sur-renk](../kok/sur-renk.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **boz** | boz | [boz](../kok/boz.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [boz](../kok/boz.md) (seviye 0), [sur-renk](../kok/sur-renk.md) (seviye 0), [çal](../kok/çal.md) (seviye 0), [kök](../kok/kök.md) (seviye 0), [boro](../kok/boro.md) (seviye 0), [kuu](../kok/kuu.md) (seviye 0), [gri](../kok/gri.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **burun** | [burun](../kok/burun.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **burun** | [burun](../kok/burun.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **önce** | [öñ](../kok/öñ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [öñ](../kok/öñ.md) (seviye 0), [burun](../kok/burun.md) (seviye 0), [ilk](../kok/ilk.md) (seviye 0), [avval](../kok/avval.md) (seviye 0), [ozal](../kok/ozal.md) (seviye 0), [oldin](../kok/oldin.md) (seviye 0), [murnay](../kok/murnay.md) (seviye 0), [urut](../kok/urut.md) (seviye 0), [malta](../kok/malta.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **burun** | burun | [burun](../kok/burun.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **burun** | burun | [burun](../kok/burun.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **önce** | önce | [öñ](../kok/öñ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [öñ](../kok/öñ.md) (seviye 0), [burun](../kok/burun.md) (seviye 0), [ilk](../kok/ilk.md) (seviye 0), [avval](../kok/avval.md) (seviye 0), [ozal](../kok/ozal.md) (seviye 0), [oldin](../kok/oldin.md) (seviye 0), [murnay](../kok/murnay.md) (seviye 0), [urut](../kok/urut.md) (seviye 0), [malta](../kok/malta.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

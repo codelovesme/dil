@@ -812,7 +812,8 @@ def kavram_raporu(kv, agac, hedefler, h, derinlik, agizlar):
     print()
 
 
-def karsilastirma_raporu(kavramlar, agac, hedefler, md):
+def karsilastirma_raporu(kavramlar, agac, hedefler, md, tum=None):
+    """tum: ses kurallarının çıkarılacağı tam kavram listesi (yalnız md; varsayılan kavramlar)."""
     sutunlar = list(hedefler.values())
     satirlar = []
     for kv in kavramlar:
@@ -824,12 +825,21 @@ def karsilastirma_raporu(kavramlar, agac, hedefler, md):
               "üretilir; elle düzenlemeyin.\n")
         print("Üç hedef aynı kökü seçiyorsa **UYUŞUYOR**, farklı kök seçiyorsa **AYRIŞIYOR**. "
               "Ayrışan kavramlar tartışmaya açıktır. Hücrelerde biçim ve *(kök)* yazılıdır.\n")
+        print("**Ses kurallarıyla** sütunu, o dilin kelimeleri kendi içinde tek bir ses düzenine uysaydı "
+              "seçilen biçimin nasıl okunacağını gösterir; değişenler kalındır. Kurallar ve sayımlar: "
+              "[SES.md](SES.md).\n")
         ayrisan = sum(1 for *_, u in satirlar if u == "AYRIŞIYOR")
         print(f"Toplam {len(satirlar)} kavram, {ayrisan} tanesi ayrışıyor.\n")
-        print("| Kavram | " + " | ".join(h.ad for h in sutunlar) + " | Durum |")
-        print("|---|" + "---|" * len(sutunlar) + "---|")
+        import ses   # ses.py bu modülü kullanır; döngü olmasın diye burada
+        diller = ses.diller(tum or kavramlar, agac, hedefler)
+        print("| Kavram | " + " | ".join(f"{h.ad} | Ses kurallarıyla" for h in sutunlar) + " | Durum |")
+        print("|---|" + "---|---|" * len(sutunlar) + "---|")
         for kv, ss, u in satirlar:
-            print(f"| {kv.ad} | " + " | ".join(f"{x.bicim} *({x.kok.kimlik})*" for x in ss) + f" | {u} |")
+            h = []
+            for hd, x in zip(sutunlar, ss):
+                o = diller[hd.kod].oku(kv, x)
+                h.append(f"{x.bicim} *({x.kok.kimlik})* | " + (o if o == x.bicim else f"**{o}**"))
+            print(f"| {kv.ad} | " + " | ".join(h) + f" | {u} |")
         return
     print(f"{'Kavram':<12}" + "".join(f"{h.ad:<26}" for h in sutunlar) + "Durum")
     for kv, ss, u in satirlar:
@@ -912,7 +922,8 @@ def main():
         return
     kavramlar = kavramlari_yukle(args.kavramlar, agac, taniklar)
     if args.karsilastir:
-        karsilastirma_raporu(kavramlar, agac, hedefler, args.md)
+        tum = kavramlari_yukle([], agac, taniklar) if args.kavramlar and args.md else kavramlar
+        karsilastirma_raporu(kavramlar, agac, hedefler, args.md, tum)
         return
     for kv in kavramlar:
         kavram_raporu(kv, agac, hedefler, h, args.derinlik, args.agizlar)

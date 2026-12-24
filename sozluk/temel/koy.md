@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **koy** | [kod](../kok/kod.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kod** | [kod](../kok/kod.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **koy** | [kod](../kok/kod.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kod](../kok/kod.md) (seviye 0), [sal](../kok/sal.md) (seviye 0), [ur-koy](../kok/ur-koy.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **koy** | koy | [kod](../kok/kod.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kod** | kod | [kod](../kok/kod.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **koy** | koy | [kod](../kok/kod.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kod](../kok/kod.md) (seviye 0), [sal](../kok/sal.md) (seviye 0), [ur-koy](../kok/ur-koy.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

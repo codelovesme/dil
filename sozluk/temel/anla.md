@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **añla** | [añla](../kok/añla.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **añla** | [añla](../kok/añla.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **añla** | [añla](../kok/añla.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [añla](../kok/añla.md) (seviye 0), [uk](../kok/uk.md) (seviye 0), [düşün](../kok/düşün.md) (seviye 0), [bil](../kok/bil.md) (seviye 0), [öydöö](../kok/öydöö.md) (seviye 0), [tuolkulaa](../kok/tuolkulaa.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **añla** | añla | [añla](../kok/añla.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **añla** | añla | [añla](../kok/añla.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **añla** | añla | [añla](../kok/añla.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [añla](../kok/añla.md) (seviye 0), [uk](../kok/uk.md) (seviye 0), [düşün](../kok/düşün.md) (seviye 0), [bil](../kok/bil.md) (seviye 0), [öydöö](../kok/öydöö.md) (seviye 0), [tuolkulaa](../kok/tuolkulaa.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

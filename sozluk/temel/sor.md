@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sora** | [sora](../kok/sora.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sora** | [sora](../kok/sora.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sor** | [sora](../kok/sora.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sora](../kok/sora.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [iste](../kok/iste.md) (seviye 0), [kol](../kok/kol.md) (seviye 0), [kördöö](../kok/kördöö.md) (seviye 0), [ıyt](../kok/ıyt.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sora** | sora | [sora](../kok/sora.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sora** | sora | [sora](../kok/sora.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sor** | sor | [sora](../kok/sora.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sora](../kok/sora.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [iste](../kok/iste.md) (seviye 0), [kol](../kok/kol.md) (seviye 0), [kördöö](../kok/kördöö.md) (seviye 0), [ıyt](../kok/ıyt.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

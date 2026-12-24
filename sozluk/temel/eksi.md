@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **açığ** | [açığ](../kok/açığ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ekşig** | [ekşi](../kok/ekşi.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ekşi** | [ekşi](../kok/ekşi.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [açığ](../kok/açığ.md) (seviye 0), [ekşi](../kok/ekşi.md) (seviye 0), [yüşĕ](../kok/yüşĕ.md) (seviye 0), [kıçkıl](../kok/kıçkıl.md) (seviye 0), [mıstı](../kok/mıstı.md) (seviye 0), [kucur](../kok/kucur.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **açığ** | açığ | [açığ](../kok/açığ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ekşig** | ekşig | [ekşi](../kok/ekşi.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ekşi** | ekşi | [ekşi](../kok/ekşi.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [açığ](../kok/açığ.md) (seviye 0), [ekşi](../kok/ekşi.md) (seviye 0), [yüşĕ](../kok/yüşĕ.md) (seviye 0), [kıçkıl](../kok/kıçkıl.md) (seviye 0), [mıstı](../kok/mıstı.md) (seviye 0), [kucur](../kok/kucur.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

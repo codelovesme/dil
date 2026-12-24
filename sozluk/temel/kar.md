@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kar** | [kar](../kok/kar.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kar** | [kar](../kok/kar.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kar** | [kar](../kok/kar.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kar](../kok/kar.md) (seviye 0), [yur](../kok/yur.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kar** | kar | [kar](../kok/kar.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kar** | kar | [kar](../kok/kar.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kar** | kar | [kar](../kok/kar.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kar](../kok/kar.md) (seviye 0), [yur](../kok/yur.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

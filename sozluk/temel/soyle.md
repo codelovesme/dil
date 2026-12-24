@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sözle** | [sözle](../kok/sözle.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kele** | [kele](../kok/kele.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **söyle** | [sözle](../kok/sözle.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sözle](../kok/sözle.md) (seviye 0), [kele](../kok/kele.md) (seviye 0), [çugaala](../kok/çugaala.md) (seviye 0), [çooxta](../kok/çooxta.md) (seviye 0), [sañar](../kok/sañar.md) (seviye 0), [geple](../kok/geple.md) (seviye 0), [konuş](../kok/konuş.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sözle** | sözle | [sözle](../kok/sözle.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kele** | kele | [kele](../kok/kele.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **söyle** | söyle | [sözle](../kok/sözle.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sözle](../kok/sözle.md) (seviye 0), [kele](../kok/kele.md) (seviye 0), [çugaala](../kok/çugaala.md) (seviye 0), [çooxta](../kok/çooxta.md) (seviye 0), [sañar](../kok/sañar.md) (seviye 0), [geple](../kok/geple.md) (seviye 0), [konuş](../kok/konuş.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

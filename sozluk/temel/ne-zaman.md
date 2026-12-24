@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaçan** | [kaçan](../kok/kaçan.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaçan** | [kaçan](../kok/kaçan.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kaçan** | [kaçan](../kok/kaçan.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kaçan](../kok/kaçan.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaçan** | kaçan | [kaçan](../kok/kaçan.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaçan** | kaçan | [kaçan](../kok/kaçan.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kaçan** | kaçan | [kaçan](../kok/kaçan.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kaçan](../kok/kaçan.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

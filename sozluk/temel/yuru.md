@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yorı** | [yorı](../kok/yorı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yorı** | [yorı](../kok/yorı.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yürü** | [yorı](../kok/yorı.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yorı](../kok/yorı.md) (seviye 0), [kez](../kok/kez.md) (seviye 0), [bas](../kok/bas.md) (seviye 0), [haamp](../kok/haamp.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yorı** | yoru | [yorı](../kok/yorı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yorı** | yoru | [yorı](../kok/yorı.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yürü** | yürü | [yorı](../kok/yorı.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yorı](../kok/yorı.md) (seviye 0), [kez](../kok/kez.md) (seviye 0), [bas](../kok/bas.md) (seviye 0), [haamp](../kok/haamp.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

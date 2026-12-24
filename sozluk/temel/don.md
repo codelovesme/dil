@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **toñ** | [toñ](../kok/toñ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **toñ** | [toñ](../kok/toñ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **toñ** | [toñ](../kok/toñ.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [toñ](../kok/toñ.md) (seviye 0), [buzla](../kok/buzla.md) (seviye 0), [şăn](../kok/şăn.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **toñ** | toñ | [toñ](../kok/toñ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **toñ** | toñ | [toñ](../kok/toñ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **toñ** | toñ | [toñ](../kok/toñ.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [toñ](../kok/toñ.md) (seviye 0), [buzla](../kok/buzla.md) (seviye 0), [şăn](../kok/şăn.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

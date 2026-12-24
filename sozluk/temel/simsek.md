@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşın** | [yaşın](../kok/yaşın.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşın** | [yaşın](../kok/yaşın.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **şimşek** | [şimşek](../kok/şimşek.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yaşın](../kok/yaşın.md) (seviye 0), [şimşek](../kok/şimşek.md) (seviye 0), [yıldırım](../kok/yıldırım.md) (seviye 0), [çakın](../kok/çakın.md) (seviye 0), [şişĕm](../kok/şişĕm.md) (seviye 0), [yalın-şimşek](../kok/yalın-şimşek.md) (seviye 0), [nayza-ğay](../kok/nayza-ğay.md) (seviye 0), [çakılğan](../kok/çakılğan.md) (seviye 0), [ätiñ-uota](../kok/ätiñ-uota.md) (seviye 0), [kızañnaaş](../kok/kızañnaaş.md) (seviye 0), [çajınak](../kok/çajınak.md) (seviye 0), [çimçirik](../kok/çimçirik.md) (seviye 0), [şıbıla](../kok/şıbıla.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşın** | yaşın | [yaşın](../kok/yaşın.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşın** | yaşın | [yaşın](../kok/yaşın.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **şimşek** | şimşek | [şimşek](../kok/şimşek.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yaşın](../kok/yaşın.md) (seviye 0), [şimşek](../kok/şimşek.md) (seviye 0), [yıldırım](../kok/yıldırım.md) (seviye 0), [çakın](../kok/çakın.md) (seviye 0), [şişĕm](../kok/şişĕm.md) (seviye 0), [yalın-şimşek](../kok/yalın-şimşek.md) (seviye 0), [nayza-ğay](../kok/nayza-ğay.md) (seviye 0), [çakılğan](../kok/çakılğan.md) (seviye 0), [ätiñ-uota](../kok/ätiñ-uota.md) (seviye 0), [kızañnaaş](../kok/kızañnaaş.md) (seviye 0), [çajınak](../kok/çajınak.md) (seviye 0), [çimçirik](../kok/çimçirik.md) (seviye 0), [şıbıla](../kok/şıbıla.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

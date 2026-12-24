@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **az** | [az](../kok/az.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **az** | [az](../kok/az.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **az** | [az](../kok/az.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [az](../kok/az.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **az** | az | [az](../kok/az.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **az** | az | [az](../kok/az.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **az** | az | [az](../kok/az.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [az](../kok/az.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

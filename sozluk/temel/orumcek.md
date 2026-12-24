@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **örümçek** | [örümçek](../kok/örümçek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **örümçik** | [örümçek](../kok/örümçek.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **örümçek** | [örümçek](../kok/örümçek.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [örümçek](../kok/örümçek.md) (seviye 0), [bög](../kok/bög.md) (seviye 0), [yörgemiş](../kok/yörgemiş.md) (seviye 0), [ömüçük](../kok/ömüçük.md) (seviye 0), [ankabut](../kok/ankabut.md) (seviye 0), [kılavula](../kok/kılavula.md) (seviye 0), [ooğuy](../kok/ooğuy.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **örümçek** | örümçek | [örümçek](../kok/örümçek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **örümçik** | örümçük | [örümçek](../kok/örümçek.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **örümçek** | örümçek | [örümçek](../kok/örümçek.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [örümçek](../kok/örümçek.md) (seviye 0), [bög](../kok/bög.md) (seviye 0), [yörgemiş](../kok/yörgemiş.md) (seviye 0), [ömüçük](../kok/ömüçük.md) (seviye 0), [ankabut](../kok/ankabut.md) (seviye 0), [kılavula](../kok/kılavula.md) (seviye 0), [ooğuy](../kok/ooğuy.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **köpür** | [köprüg](../kok/köprüg.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köprüg** | [köprüg](../kok/köprüg.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **köprü** | [köprüg](../kok/köprüg.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [köprüg](../kok/köprüg.md) (seviye 0), [kürge](../kok/kürge.md) (seviye 0), [mosta](../kok/mosta.md) (seviye 0), [pol-köprü](../kok/pol-köprü.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **köpür** | köpür | [köprüg](../kok/köprüg.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köprüg** | köprüg | [köprüg](../kok/köprüg.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **köprü** | köprü | [köprüg](../kok/köprüg.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [köprüg](../kok/köprüg.md) (seviye 0), [kürge](../kok/kürge.md) (seviye 0), [mosta](../kok/mosta.md) (seviye 0), [pol-köprü](../kok/pol-köprü.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

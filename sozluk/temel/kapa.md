@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yap** | [yap](../kok/yap.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kapat** | [kapa](../kok/kapa.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yap** | [yap](../kok/yap.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yap](../kok/yap.md) (seviye 0), [kapa](../kok/kapa.md) (seviye 0), [bağla](../kok/bağla.md) (seviye 0), [yum](../kok/yum.md) (seviye 0), [ört](../kok/ört.md) (seviye 0), [xataa](../kok/xataa.md) (seviye 0), [xaar-tuva](../kok/xaar-tuva.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yap** | yap | [yap](../kok/yap.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kapat** | kapat | [kapa](../kok/kapa.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yap** | yap | [yap](../kok/yap.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yap](../kok/yap.md) (seviye 0), [kapa](../kok/kapa.md) (seviye 0), [bağla](../kok/bağla.md) (seviye 0), [yum](../kok/yum.md) (seviye 0), [ört](../kok/ört.md) (seviye 0), [xataa](../kok/xataa.md) (seviye 0), [xaar-tuva](../kok/xaar-tuva.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

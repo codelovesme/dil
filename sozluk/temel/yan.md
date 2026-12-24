@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yan** | [yan](../kok/yan.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yan** | [yan](../kok/yan.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yan** | [yan](../kok/yan.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yan](../kok/yan.md) (seviye 0), [küy](../kok/küy.md) (seviye 0), [kıp](../kok/kıp.md) (seviye 0), [umay](../kok/umay.md) (seviye 0), [güdeeriy](../kok/güdeeriy.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yan** | yan | [yan](../kok/yan.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yan** | yan | [yan](../kok/yan.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yan** | yan | [yan](../kok/yan.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yan](../kok/yan.md) (seviye 0), [küy](../kok/küy.md) (seviye 0), [kıp](../kok/kıp.md) (seviye 0), [umay](../kok/umay.md) (seviye 0), [güdeeriy](../kok/güdeeriy.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

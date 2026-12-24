@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ayım** | [ek-ayın](../kok/ek-ayın.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ayım** | [ek-ayın](../kok/ek-ayın.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ayım** | [ek-ayın](../kok/ek-ayın.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-ayın](../kok/ek-ayın.md) (seviye 0), [ek-ım-aze](../kok/ek-ım-aze.md) (seviye 0), [ek-am-chv](../kok/ek-am-chv.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ayım** | ayım / eyim | [ek-ayın](../kok/ek-ayın.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ayım** | ayım / eyim | [ek-ayın](../kok/ek-ayın.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **ayım** | ayım / eyim | [ek-ayın](../kok/ek-ayın.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ek-ayın](../kok/ek-ayın.md) (seviye 0), [ek-ım-aze](../kok/ek-ım-aze.md) (seviye 0), [ek-am-chv](../kok/ek-am-chv.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

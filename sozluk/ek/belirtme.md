@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **nı** | [ek-nı](../kok/ek-nı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **nı** | [ek-nı](../kok/ek-nı.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **nı** | [ek-nı](../kok/ek-nı.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-nı](../kok/ek-nı.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **nı** | nı / ni / nu / nü | [ek-nı](../kok/ek-nı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **nı** | nı / ni / nu / nü | [ek-nı](../kok/ek-nı.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **nı** | nı / ni / nu / nü | [ek-nı](../kok/ek-nı.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ek-nı](../kok/ek-nı.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sıçan** | [sıçgan](../kok/sıçgan.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sıçgan** | [sıçgan](../kok/sıçgan.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sıçan** | [sıçgan](../kok/sıçgan.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [sıçgan](../kok/sıçgan.md) (seviye 0), [küsgü](../kok/küsgü.md) (seviye 0), [fare](../kok/fare.md) (seviye 0), [kutuyax](../kok/kutuyax.md) (seviye 0), [geme](../kok/geme.md) (seviye 0), [çörçä](../kok/çörçä.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sıçan** | sıçan | [sıçgan](../kok/sıçgan.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sıçgan** | sıçğan | [sıçgan](../kok/sıçgan.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sıçan** | sıçan | [sıçgan](../kok/sıçgan.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sıçgan](../kok/sıçgan.md) (seviye 0), [küsgü](../kok/küsgü.md) (seviye 0), [fare](../kok/fare.md) (seviye 0), [kutuyax](../kok/kutuyax.md) (seviye 0), [geme](../kok/geme.md) (seviye 0), [çörçä](../kok/çörçä.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

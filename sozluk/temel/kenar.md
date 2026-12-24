@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kıdığ** | [kıdığ](../kok/kıdığ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kıdığ** | [kıdığ](../kok/kıdığ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **çet** | [çet](../kok/çet.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kıdığ](../kok/kıdığ.md) (seviye 0), [çet](../kok/çet.md) (seviye 0), [kırağ](../kok/kırağ.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kıdığ** | kıdığ | [kıdığ](../kok/kıdığ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kıdığ** | kıdığ | [kıdığ](../kok/kıdığ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **çet** | çet | [çet](../kok/çet.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kıdığ](../kok/kıdığ.md) (seviye 0), [çet](../kok/çet.md) (seviye 0), [kırağ](../kok/kırağ.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

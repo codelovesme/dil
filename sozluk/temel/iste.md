@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **istä** | [iste](../kok/iste.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tile** | [tile](../kok/tile.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **iste** | [iste](../kok/iste.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [iste](../kok/iste.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [izle](../kok/izle.md) (seviye 0), [kala-iste](../kok/kala-iste.md) (seviye 0), [küse](../kok/küse.md) (seviye 0), [bağar](../kok/bağar.md) (seviye 0), [xohla](../kok/xohla.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **istä** | iste | [iste](../kok/iste.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tile** | tile | [tile](../kok/tile.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **iste** | iste | [iste](../kok/iste.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [iste](../kok/iste.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [izle](../kok/izle.md) (seviye 0), [kala-iste](../kok/kala-iste.md) (seviye 0), [küse](../kok/küse.md) (seviye 0), [bağar](../kok/bağar.md) (seviye 0), [xohla](../kok/xohla.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

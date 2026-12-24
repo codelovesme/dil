@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bağla** | [bağla](../kok/bağla.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ba** | [bağla](../kok/bağla.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **bağla** | [bağla](../kok/bağla.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [bağla](../kok/bağla.md) (seviye 0), [şıx](../kok/şıx.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bağla** | bağla | [bağla](../kok/bağla.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ba** | ba | [bağla](../kok/bağla.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **bağla** | bağla | [bağla](../kok/bağla.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [bağla](../kok/bağla.md) (seviye 0), [şıx](../kok/şıx.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

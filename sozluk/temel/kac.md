@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **neçe** | [neçe](../kok/neçe.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neçe** | [neçe](../kok/neçe.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **neçe** | [neçe](../kok/neçe.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kaç-soru](../kok/kaç-soru.md) (seviye 0), [neçe](../kok/neçe.md) (seviye 0), [kança](../kok/kança.md) (seviye 0), [mişe](../kok/mişe.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **neçe** | neçe | [neçe](../kok/neçe.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neçe** | neçe | [neçe](../kok/neçe.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **neçe** | neçe | [neçe](../kok/neçe.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kaç-soru](../kok/kaç-soru.md) (seviye 0), [neçe](../kok/neçe.md) (seviye 0), [kança](../kok/kança.md) (seviye 0), [mişe](../kok/mişe.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kayda** | [kayda](../kok/kayda.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kayuda** | [kayda](../kok/kayda.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kayda** | [kayda](../kok/kayda.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kayda](../kok/kayda.md) (seviye 0), [nerede](../kok/nerede.md) (seviye 0), [kanda](../kok/kanda.md) (seviye 0), [hara](../kok/hara.md) (seviye 0), [ăşta](../kok/ăşta.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kayda** | kayda | [kayda](../kok/kayda.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kayuda** | kayıda | [kayda](../kok/kayda.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kayda** | kayda | [kayda](../kok/kayda.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kayda](../kok/kayda.md) (seviye 0), [nerede](../kok/nerede.md) (seviye 0), [kanda](../kok/kanda.md) (seviye 0), [hara](../kok/hara.md) (seviye 0), [ăşta](../kok/ăşta.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

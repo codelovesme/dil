@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **dır** | [ek-dır](../kok/ek-dır.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **dır** | [ek-dır](../kok/ek-dır.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dır** | [ek-dır](../kok/ek-dır.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-dır](../kok/ek-dır.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **dır** | dır / dir / dur / dür / tır / tir / tur / tür | [ek-dır](../kok/ek-dır.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **dır** | dır / dir / dur / dür / tır / tir / tur / tür | [ek-dır](../kok/ek-dır.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dır** | dır / dir / dur / dür / tır / tir / tur / tür | [ek-dır](../kok/ek-dır.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ek-dır](../kok/ek-dır.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

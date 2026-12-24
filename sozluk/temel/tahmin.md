@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **san** | [san](../kok/san.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **san** | [san](../kok/san.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **san** | [san](../kok/san.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [san](../kok/san.md) (seviye 0), [tahmin](../kok/tahmin.md) (seviye 0), [faraz](../kok/faraz.md) (seviye 0), [bolja](../kok/bolja.md) (seviye 0), [çamala](../kok/çamala.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **san** | san | [san](../kok/san.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **san** | san | [san](../kok/san.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **san** | san | [san](../kok/san.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [san](../kok/san.md) (seviye 0), [tahmin](../kok/tahmin.md) (seviye 0), [faraz](../kok/faraz.md) (seviye 0), [bolja](../kok/bolja.md) (seviye 0), [çamala](../kok/çamala.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

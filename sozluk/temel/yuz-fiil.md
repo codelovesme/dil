@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yüz** | [yüz](../kok/yüz.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yüz** | [yüz](../kok/yüz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yüz** | [yüz](../kok/yüz.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yüz](../kok/yüz.md) (seviye 0), [yalda](../kok/yalda.md) (seviye 0), [çom](../kok/çom.md) (seviye 0), [eşt](../kok/eşt.md) (seviye 0), [kirun](../kok/kirun.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yüz** | yüz | [yüz](../kok/yüz.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yüz** | yüz | [yüz](../kok/yüz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yüz** | yüz | [yüz](../kok/yüz.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yüz](../kok/yüz.md) (seviye 0), [yalda](../kok/yalda.md) (seviye 0), [çom](../kok/çom.md) (seviye 0), [eşt](../kok/eşt.md) (seviye 0), [kirun](../kok/kirun.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

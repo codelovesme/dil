@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşıl** | [yaşıl](../kok/yaşıl.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşıl** | [yaşıl](../kok/yaşıl.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaşıl** | [yaşıl](../kok/yaşıl.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [yaşıl](../kok/yaşıl.md) (seviye 0), [kök](../kok/kök.md) (seviye 0), [simĕs](../kok/simĕs.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşıl** | yaşıl | [yaşıl](../kok/yaşıl.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşıl** | yaşıl | [yaşıl](../kok/yaşıl.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaşıl** | yaşıl | [yaşıl](../kok/yaşıl.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yaşıl](../kok/yaşıl.md) (seviye 0), [kök](../kok/kök.md) (seviye 0), [simĕs](../kok/simĕs.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **köp** | [köp](../kok/köp.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köp** | [köp](../kok/köp.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **çok** | [çok](../kok/çok.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [köp](../kok/köp.md) (seviye 0), [çok](../kok/çok.md) (seviye 0), [üküş](../kok/üküş.md) (seviye 0), [xöy](../kok/xöy.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **köp** | köp | [köp](../kok/köp.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köp** | köp | [köp](../kok/köp.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **çok** | çok | [çok](../kok/çok.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [köp](../kok/köp.md) (seviye 0), [çok](../kok/çok.md) (seviye 0), [üküş](../kok/üküş.md) (seviye 0), [xöy](../kok/xöy.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

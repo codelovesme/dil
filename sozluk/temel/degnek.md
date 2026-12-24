@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tayak** | [tayak](../kok/tayak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tayak** | [tayak](../kok/tayak.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sopa** | [sopa](../kok/sopa.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tayak](../kok/tayak.md) (seviye 0), [sopa](../kok/sopa.md) (seviye 0), [çıbık](../kok/çıbık.md) (seviye 0), [çomak](../kok/çomak.md) (seviye 0), [mas](../kok/mas.md) (seviye 0), [patak](../kok/patak.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tayak** | tayak | [tayak](../kok/tayak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tayak** | tayak | [tayak](../kok/tayak.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **sopa** | sopa | [sopa](../kok/sopa.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tayak](../kok/tayak.md) (seviye 0), [sopa](../kok/sopa.md) (seviye 0), [çıbık](../kok/çıbık.md) (seviye 0), [çomak](../kok/çomak.md) (seviye 0), [mas](../kok/mas.md) (seviye 0), [patak](../kok/patak.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

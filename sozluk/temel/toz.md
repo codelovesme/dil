@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **toz** | [toz](../kok/toz.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **toz** | [toz](../kok/toz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **toz** | [toz](../kok/toz.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [toz](../kok/toz.md) (seviye 0), [çañ](../kok/çañ.md) (seviye 0), [toprak](../kok/toprak.md) (seviye 0), [buku](../kok/buku.md) (seviye 0), [taarıx](../kok/taarıx.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **toz** | toz | [toz](../kok/toz.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **toz** | toz | [toz](../kok/toz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **toz** | toz | [toz](../kok/toz.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [toz](../kok/toz.md) (seviye 0), [çañ](../kok/çañ.md) (seviye 0), [toprak](../kok/toprak.md) (seviye 0), [buku](../kok/buku.md) (seviye 0), [taarıx](../kok/taarıx.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

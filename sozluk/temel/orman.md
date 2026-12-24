@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **orman** | [orman](../kok/orman.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **orman** | [orman](../kok/orman.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **orman** | [orman](../kok/orman.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [orman](../kok/orman.md) (seviye 0), [ığaç](../kok/ığaç.md) (seviye 0), [arığ](../kok/arığ.md) (seviye 0), [tağ](../kok/tağ.md) (seviye 0), [mas](../kok/mas.md) (seviye 0), [neş](../kok/neş.md) (seviye 0), [tıa](../kok/tıa.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **orman** | orman | [orman](../kok/orman.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **orman** | orman | [orman](../kok/orman.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **orman** | orman | [orman](../kok/orman.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [orman](../kok/orman.md) (seviye 0), [ığaç](../kok/ığaç.md) (seviye 0), [arığ](../kok/arığ.md) (seviye 0), [tağ](../kok/tağ.md) (seviye 0), [mas](../kok/mas.md) (seviye 0), [neş](../kok/neş.md) (seviye 0), [tıa](../kok/tıa.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

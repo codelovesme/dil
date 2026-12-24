@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tut** | [tut](../kok/tut.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tut** | [tut](../kok/tut.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tut** | [tut](../kok/tut.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tut](../kok/tut.md) (seviye 0), [usta](../kok/usta.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tut** | tut | [tut](../kok/tut.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tut** | tut | [tut](../kok/tut.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tut** | tut | [tut](../kok/tut.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tut](../kok/tut.md) (seviye 0), [usta](../kok/usta.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

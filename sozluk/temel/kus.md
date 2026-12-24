@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kuş** | [kuş](../kok/kuş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kuş** | [kuş](../kok/kuş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kuş** | [kuş](../kok/kuş.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [kuş](../kok/kuş.md) (seviye 0), [kanat](../kok/kanat.md) (seviye 0), [kötör](../kok/kötör.md) (seviye 0), [kayăk](../kok/kayăk.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kuş** | kuş | [kuş](../kok/kuş.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kuş** | kuş | [kuş](../kok/kuş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kuş** | kuş | [kuş](../kok/kuş.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kuş](../kok/kuş.md) (seviye 0), [kanat](../kok/kanat.md) (seviye 0), [kötör](../kok/kötör.md) (seviye 0), [kayăk](../kok/kayăk.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

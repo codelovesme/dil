@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **konuk** | [konuk](../kok/konuk.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **konuk** | [konuk](../kok/konuk.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **konuk** | [konuk](../kok/konuk.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [konuk](../kok/konuk.md) (seviye 0), [mehman](../kok/mehman.md) (seviye 0), [misafir](../kok/misafir.md) (seviye 0), [ayılçı](../kok/ayılçı.md) (seviye 0), [ümä](../kok/ümä.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **konuk** | konuk | [konuk](../kok/konuk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **konuk** | konuk | [konuk](../kok/konuk.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **konuk** | konuk | [konuk](../kok/konuk.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [konuk](../kok/konuk.md) (seviye 0), [mehman](../kok/mehman.md) (seviye 0), [misafir](../kok/misafir.md) (seviye 0), [ayılçı](../kok/ayılçı.md) (seviye 0), [ümä](../kok/ümä.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

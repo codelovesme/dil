@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boş** | [boş](../kok/boş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **boş** | [boş](../kok/boş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **boş** | [boş](../kok/boş.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [boş](../kok/boş.md) (seviye 0), [kuruğ](../kok/kuruğ.md) (seviye 0), [koğuş](../kok/koğuş.md) (seviye 0), [een](../kok/een.md) (seviye 0), [içtex](../kok/içtex.md) (seviye 0), [puç](../kok/puç.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boş** | boş | [boş](../kok/boş.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **boş** | boş | [boş](../kok/boş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **boş** | boş | [boş](../kok/boş.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [boş](../kok/boş.md) (seviye 0), [kuruğ](../kok/kuruğ.md) (seviye 0), [koğuş](../kok/koğuş.md) (seviye 0), [een](../kok/een.md) (seviye 0), [içtex](../kok/içtex.md) (seviye 0), [puç](../kok/puç.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

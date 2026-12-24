@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ırak** | [ırak](../kok/ırak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ırak** | [ırak](../kok/ırak.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **uzak** | [uzak](../kok/uzak.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [uzak](../kok/uzak.md) (seviye 0), [ırak](../kok/ırak.md) (seviye 0), [kaşık-uzak](../kok/kaşık-uzak.md) (seviye 0), [inşe](../kok/inşe.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ırak** | ırak | [ırak](../kok/ırak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ırak** | ırak | [ırak](../kok/ırak.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **uzak** | uzak | [uzak](../kok/uzak.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [uzak](../kok/uzak.md) (seviye 0), [ırak](../kok/ırak.md) (seviye 0), [kaşık-uzak](../kok/kaşık-uzak.md) (seviye 0), [inşe](../kok/inşe.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

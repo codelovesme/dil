@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öz** | [öz](../kok/öz.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öz** | [öz](../kok/öz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **öz** | [öz](../kok/öz.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [öz](../kok/öz.md) (seviye 0), [kentü](../kok/kentü.md) (seviye 0), [bod-boy](../kok/bod-boy.md) (seviye 0), [xăy](../kok/xăy.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öz** | öz | [öz](../kok/öz.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öz** | öz | [öz](../kok/öz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **öz** | öz | [öz](../kok/öz.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [öz](../kok/öz.md) (seviye 0), [kentü](../kok/kentü.md) (seviye 0), [bod-boy](../kok/bod-boy.md) (seviye 0), [xăy](../kok/xăy.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **arslan** | [arslan](../kok/arslan.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **arslan** | [arslan](../kok/arslan.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **arslan** | [arslan](../kok/arslan.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [arslan](../kok/arslan.md) (seviye 0), [şīr](../kok/şīr.md) (seviye 0), [xaxay](../kok/xaxay.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **arslan** | arslan | [arslan](../kok/arslan.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **arslan** | arslan | [arslan](../kok/arslan.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **arslan** | arslan | [arslan](../kok/arslan.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [arslan](../kok/arslan.md) (seviye 0), [şīr](../kok/şīr.md) (seviye 0), [xaxay](../kok/xaxay.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

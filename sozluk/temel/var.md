@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bar** | [bar-var](../kok/bar-var.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bar** | [bar-var](../kok/bar-var.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **bar** | [bar-var](../kok/bar-var.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [bar-var](../kok/bar-var.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bar** | bar | [bar-var](../kok/bar-var.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bar** | bar | [bar-var](../kok/bar-var.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **bar** | bar | [bar-var](../kok/bar-var.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [bar-var](../kok/bar-var.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

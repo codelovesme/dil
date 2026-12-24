@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ayık** | [ek-ayık](../kok/ek-ayık.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **alım** | [ek-alım](../kok/ek-alım.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **alım** | [ek-alım](../kok/ek-alım.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [ek-alım](../kok/ek-alım.md) (seviye 0), [ek-ayık](../kok/ek-ayık.md) (seviye 0), [ek-aylı](../kok/ek-aylı.md) (seviye 0), [ek-ak-aze](../kok/ek-ak-aze.md) (seviye 0), [ek-ar-chv](../kok/ek-ar-chv.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ayık** | ayık / eyik | [ek-ayık](../kok/ek-ayık.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **alım** | alım / elim | [ek-alım](../kok/ek-alım.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **alım** | alım / elim | [ek-alım](../kok/ek-alım.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ek-alım](../kok/ek-alım.md) (seviye 0), [ek-ayık](../kok/ek-ayık.md) (seviye 0), [ek-aylı](../kok/ek-aylı.md) (seviye 0), [ek-ak-aze](../kok/ek-ak-aze.md) (seviye 0), [ek-ar-chv](../kok/ek-ar-chv.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **garındaş** | [karındaş](../kok/karındaş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karındaş** | [karındaş](../kok/karındaş.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kardaş** | [karındaş](../kok/karındaş.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [karındaş](../kok/karındaş.md) (seviye 0), [tuğan](../kok/tuğan.md) (seviye 0), [ini](../kok/ini.md) (seviye 0), [bağır](../kok/bağır.md) (seviye 0), [uka](../kok/uka.md) (seviye 0), [tuñma](../kok/tuñma.md) (seviye 0), [ubay](../kok/ubay.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **garındaş** | karındaş | [karındaş](../kok/karındaş.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **karındaş** | karındaş | [karındaş](../kok/karındaş.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kardaş** | kardaş | [karındaş](../kok/karındaş.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [karındaş](../kok/karındaş.md) (seviye 0), [tuğan](../kok/tuğan.md) (seviye 0), [ini](../kok/ini.md) (seviye 0), [bağır](../kok/bağır.md) (seviye 0), [uka](../kok/uka.md) (seviye 0), [tuñma](../kok/tuñma.md) (seviye 0), [ubay](../kok/ubay.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

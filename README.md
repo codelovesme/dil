@@ -42,6 +42,7 @@ ag.yaml             örgü: anlaşılırlık, ikinci dil ve temas bağları (tah
 tarihi.yaml         tarihî tanıklar (Eski Türkçe, Karahanlıca, Kuman-Kıpçakça…)
 AGIRLIKLAR.md       üç hedefin ağırlık tabloları (üretilir)
 KARSILASTIRMA.md    her kavram için üç hedefin seçimi (üretilir)
+SES.md              üç dilin kendi ses kuralları ve değişen okunuşlar (üretilir)
 ORGU.md             örgünün veriden denetimi (araclar/orgu.py --yaz ile üretilir)
 GOZDEN-GECIRME.md   büyük gözden geçirme raporu (yöntem sürüm 1)
 kaynaklar/          kaynak sözlüğü: ~170 kaynak, ihtiyaca ve dile göre (KAYNAKLAR.md)

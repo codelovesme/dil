@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öpke** | [öpke](../kok/öpke.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öpke** | [öpke](../kok/öpke.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **öpke** | [öpke](../kok/öpke.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [öpke](../kok/öpke.md) (seviye 0), [ak-ciğer](../kok/ak-ciğer.md) (seviye 0), [hürün-cigär](../kok/hürün-cigär.md) (seviye 0), [tıña](../kok/tıña.md) (seviye 0), [uxu](../kok/uxu.md) (seviye 0), [çepçeki](../kok/çepçeki.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **öpke** | öpke | [öpke](../kok/öpke.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öpke** | öpke | [öpke](../kok/öpke.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **öpke** | öpke | [öpke](../kok/öpke.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [öpke](../kok/öpke.md) (seviye 0), [ak-ciğer](../kok/ak-ciğer.md) (seviye 0), [hürün-cigär](../kok/hürün-cigär.md) (seviye 0), [tıña](../kok/tıña.md) (seviye 0), [uxu](../kok/uxu.md) (seviye 0), [çepçeki](../kok/çepçeki.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

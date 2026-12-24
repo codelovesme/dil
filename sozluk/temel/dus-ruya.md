@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tüş** | [tüş-rüya](../kok/tüş-rüya.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tül** | [tüş-rüya](../kok/tüş-rüya.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tüş** | [tüş-rüya](../kok/tüş-rüya.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tüş-rüya](../kok/tüş-rüya.md) (seviye 0), [rüya](../kok/rüya.md) (seviye 0), [hayal](../kok/hayal.md) (seviye 0), [uyku-düş](../kok/uyku-düş.md) (seviye 0), [morat](../kok/morat.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tüş** | tüş | [tüş-rüya](../kok/tüş-rüya.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tül** | tül | [tüş-rüya](../kok/tüş-rüya.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tüş** | tüş | [tüş-rüya](../kok/tüş-rüya.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tüş-rüya](../kok/tüş-rüya.md) (seviye 0), [rüya](../kok/rüya.md) (seviye 0), [hayal](../kok/hayal.md) (seviye 0), [uyku-düş](../kok/uyku-düş.md) (seviye 0), [morat](../kok/morat.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 

@@ -9,12 +9,12 @@
 
 ## Dört hedef
 
-| Hedef | Soru | Seçim | Kök |
-|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tüyün** | [tügün](../kok/tügün.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tügün** | [tügün](../kok/tügün.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tügüm** | [tügün](../kok/tügün.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | [tügün](../kok/tügün.md) (seviye 0), [tümük](../kok/tümük.md) (seviye 0), [düüşkün](../kok/düüşkün.md) (seviye 0), [yălă](../kok/yălă.md) (seviye 0), [ilmek](../kok/ilmek.md) (seviye 0), [tokan](../kok/tokan.md) (seviye 0), [doñ](../kok/doñ.md) (seviye 0), [çüs](../kok/çüs.md) (seviye 0), [uktaa](../kok/uktaa.md) (seviye 0), [turvek](../kok/turvek.md) (seviye 0), [çıymu](../kok/çıymu.md) (seviye 0) |
+| Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
+|---|---|---|---|---|
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tüyün** | tüyün | [tügün](../kok/tügün.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tügün** | tügün | [tügün](../kok/tügün.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tügüm** | tügüm | [tügün](../kok/tügün.md) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tügün](../kok/tügün.md) (seviye 0), [tümük](../kok/tümük.md) (seviye 0), [düüşkün](../kok/düüşkün.md) (seviye 0), [yălă](../kok/yălă.md) (seviye 0), [ilmek](../kok/ilmek.md) (seviye 0), [tokan](../kok/tokan.md) (seviye 0), [doñ](../kok/doñ.md) (seviye 0), [çüs](../kok/çüs.md) (seviye 0), [uktaa](../kok/uktaa.md) (seviye 0), [turvek](../kok/turvek.md) (seviye 0), [çıymu](../kok/çıymu.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
