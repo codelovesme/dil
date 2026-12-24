@@ -451,6 +451,11 @@ vardır. Bu yüzden:
   çıkarsa ve bir kolun kendine özgü yeniliğini değil, çoğunluğun **ortak ve
   eski** durumunu yansıtıyorsa önerilir.
 
+**Karar (2026-12-24):** Kelimelerin biçimi ses düzenine göre **düzenlenmez**.
+Üç hedefte de seçilen biçim, tanıklı olduğu hâliyle kalır (ör. *açığ* ama
+*tatlı*). Hedef 2 ve 3 biçimi düzenlemediği için Hedef 1 de düzenlemez. Ek
+eklenirken gereken ses uyumu bu kararın dışındadır.
+
 ## 10. Çalışma sırası
 
 Kelimeler **kullanım sıklığına** göre ele alınır. Önce zamirler, sayılar,
