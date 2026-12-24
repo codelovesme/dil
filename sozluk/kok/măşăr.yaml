@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: măşăr
+anlam: çift
+koken: belirsiz
+kavramlar:
+- cift
+etimoloji: Kökeni bu çalışmada bulunamadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: chv, bicim: măşăr, yazi: мӑшӑр, kaynak: apertium, atif: 'apertium-tur-chv: çift; apertium-tat-chv: пар; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine çift (cuft)
+  aze: yerine cüt (cuft)
+  tuk: yerine jübüt (cuft)
+  crh: yerine çift (cuft)
+  kdr: yerine koş (koş-çift)
+  nog: yerine kos (koş-çift)
+  kaz: yerine jup (cuft)
+  kaa: yerine jup (cuft)
+  kir: yerine jup (cuft)
+  tat: yerine par (par)
+  bak: yerine par (par)
+  uzb: yerine juft (cuft)
+  uig: yerine cüp (cuft)
+  alt: yerine koş (koş-çift)
+  kjh: yerine xos (koş-çift)
+  cjs: yerine xos (koş-çift)
+  slr: yerine koş (koş-çift)
+  ybe: yerine kos (koş-çift)
+  gag: yerine çift (cuft)
+  kum: yerine çer (çer-çift)
+  sah: yerine paara (par)
+  atv: yerine töy (töy)
+  tyv: yerine ejeş (ejeş)
+tarihi_yok: {}

@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cuft
+anlam: çift
+koken: alıntı:fa
+kavramlar:
+- cift
+etimoloji: Farsça juft 'çift' (Wiktionary, çift, cüt, жұп ve jübüt maddeleri).
+kaynak: wiktionary-sozluk; apertium; yeni-tarama-sozlugu
+
+taniklar:
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: çift, atif: 'Yeni Tarama Sözlüğü, madde çift: eş', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: çift, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''pair'' maddesinin çeviri tablosu; apertium-tur.tur.lexc: anlamı "couple"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: gag, bicim: çift, kaynak: apertium, atif: 'apertium-gag.gag.lexc: anlamı "couple"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: çift, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "пара"; apertium-tur-crh: çift', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: aze, bicim: cüt, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''pair'' maddesinin çeviri tablosu; Wiktionary, ''cüt'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: jübüt, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''pair'' maddesinin çeviri tablosu; apertium-tuk.tuk.lexc: anlamı "pair"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: uzb, bicim: juft, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''pair'' maddesinin çeviri tablosu; apertium-uzb.uzb.lexc: anlamı "pair"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: uig, bicim: cüp, yazi: جۈپ, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''pair'' maddesinin çeviri tablosu; apertium-uig.uig.lexc: sözlükte var; apertium-tur-uig: çift', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: jup, yazi: жұп, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''pair'' maddesinin çeviri tablosu; apertium-kaz.kaz.lexc: sözlükte var; apertium-rus-kaz: пара', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: jup, yazi: жуп, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''pair'' maddesinin çeviri tablosu; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: jup, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-uzb-kaa: juft', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kum, bicim: jut, yazi: жут, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''pair'' maddesinin çeviri tablosu', not: Sonda -t; tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  kdr: yerine koş (koş-çift)
+  nog: yerine kos (koş-çift)
+  tat: yerine par (par)
+  bak: yerine par (par)
+  alt: yerine koş (koş-çift)
+  kjh: yerine xos (koş-çift)
+  cjs: yerine xos (koş-çift)
+  slr: yerine koş (koş-çift)
+  ybe: yerine kos (koş-çift)
+  chv: yerine măşăr (măşăr)
+  sah: yerine paara (par)
+  atv: yerine töy (töy)
+  tyv: yerine ejeş (ejeş)
+tarihi_yok: {}

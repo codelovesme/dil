@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: pĕrremĕş
+anlam: birinci, ilk
+koken: türkçe
+kavramlar:
+- ilk
+etimoloji: pĕrre 'bir' + Çuvaşça sıra eki -mĕş. Kökü bir ile aynıdır, ama sıra eki Ortak Türkçe -nç değildir;
+  bu yüzden birinç'ten ayrı tutuldu. Wiktionary ikisini aynı sayfada (*bīrinč) verir, ek farkını açıklamaz.
+kaynak: northeuralex; wiktionary-sozluk; apertium; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: chv, bicim: pĕrremĕş, yazi: пӗрремӗш, kaynak: northeuralex; wiktionary-sozluk; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex 579_first; Wiktionary, ''first'' maddesinin çeviri tablosu; apertium-tur-chv: ilk; Reconstruction:Proto-Turkic/bīrinč', not: Ek ayrılığı bizim çözümlememizdir., denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+
+yok:
+  tur: yerine ilk (ilk)
+  aze: yerine birinci (birinç)
+  tuk: yerine birinji (birinç)
+  gag: yerine birinci (birinç)
+  crh: yerine birinci (birinç)
+  uzb: yerine birinçi (birinç)
+  uig: yerine birinçi (birinç)
+  kum: yerine birinçi (birinç)
+  krc: yerine birinçi (birinç)
+  kdr: yerine ilk (ilk)
+  nog: yerine birinşi (birinç)
+  kaz: yerine birinşi (birinç)
+  kaa: yerine birinşi (birinç)
+  kir: yerine birinçi (birinç)
+  tat: yerine berençe (birinç)
+  bak: yerine berense (birinç)
+  alt: yerine birinçi (birinç)
+  atv: yerine pirinçi (birinç)
+  kjh: yerine pastağı (baştınkı)
+  cjs: yerine paştapkı (baştınkı)
+  sah: yerine mañnaygı (mañnay)
+  dlg: yerine mañnaygı (mañnay)
+  tyv: yerine baştaygı (baştınkı)
+tarihi_yok: {}

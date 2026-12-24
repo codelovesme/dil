@@ -5,15 +5,19 @@ koken: türkçe
 ana_turkce: '*ẹ̄ĺ'
 kavramlar:
 - kari
+- cift
 etimoloji: Ana Türkçe *ẹ̄ĺ 'arkadaş, eş' (Clauson s. 253; Wiktionary, eş maddesi). Altayca eji 'eşi'
   iyelik ekli biçimdir; o eşleme bizimdir.
-kaynak: clauson; elegant-lexicon
+kaynak: clauson; elegant-lexicon; apertium
 
 taniklar:
   - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: eş, kaynak: clauson; elegant-lexicon, atif: 'Clauson s. 253; Elegant Lexicon, "wife": eši', anlam: 'eş, arkadaş; karı', denetim: {durum: dogrulandi, bicim: [clauson, elegant-lexicon], anlam: [clauson, elegant-lexicon]}}
   - {dil: atv, bicim: eş, yazi: эш, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": эш', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: uum, bicim: exli, yazi: эхли, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": эхли', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: alt, bicim: eji, yazi: эжи, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "wife": эжи', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tat, bicim: iş, yazi: иш, kaynak: apertium, atif: 'apertium-eng-tat: pair; apertium-tat.tat.lexc: sözlükte var', anlam: çift; denk, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: iş, yazi: иш, kaynak: apertium, atif: 'apertium-tat-bak: иш; apertium-bak.bak.lexc: sözlükte var', anlam: çift; denk, not: Anlam Tatarca karşılığından; ayrı kaynakta doğrulanmadı., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: eş, yazi: ئېش, kaynak: apertium, atif: 'apertium-tur-uig: çift; apertium-uig.uig.lexc: sözlükte var', anlam: çift; eş, denetim: {durum: kismen, bicim: [apertium]}}
 
 yok: {}
 tarihi_yok: {}

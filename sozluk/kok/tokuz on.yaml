@@ -1,0 +1,47 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tokuz on
+anlam: doksan (90)
+koken: türkçe
+ana_turkce: '*tokuŕ ōn'
+kavramlar:
+- doksan
+etimoloji: 'tokuz + on. Ana Türkçe iki kelimelik sayı; Ortak Türkçenin çoğunda 11. yüzyıldan başlayarak
+  kaynaşmış: toksan. Kâşgarlı da kelimenin tokuz on''dan birleştiğini söyler (Clauson, tokso:n). Çuvaşça
+  ve Sibirya dilleri iki parçayı açık tutar.'
+kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: tokuz on, atif: 'Wilkens 2021, madde tokuz (tokuz on)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: tokuz on, atif: 'Clauson 1972, madde tokso:n ve ut-; Irk Bitig 29', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: tokson, atif: 'Dankoff & Kelly 1985, dizin 220; Clauson 1972, madde tokso:n (Kaş. I 437)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Bulgatü'l-Müştâk, kaydeden: Cemâlüddin et-Türkî, yabanci: true, kaynak: clauson, bicim: toksan, atif: 'Clauson 1972, madde tokso:n; Bulgatü''l-Müştâk 12, 14', not: Clauson İdrâk 65'te tokşan yazılışını da verir. Eserin adı ve yazarı kısaltmadan (Bul.) bizim açılımımızdır., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: toksan, atif: 'Şeyh Süleyman (Durgut), giriş: "toksan iki uruğ u tire özbekler içide"', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: xbo, yuzyil: 10-14, metin: Volga Bulgar mezar taşları, bicim: toxur wan, yazi: طوخر وان, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', not: Oğur -r. Sayfa yalnız biçimi verir; metin türü ve yüzyıl tarihi.yaml'daki genel dönemdir., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: doksan, kaynak: wiktionary-ana-turkce; apertium; northeuralex, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-tur.tur.lexc: anlamı "ninety"; NorthEuraLex 672_ninety', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, northeuralex], anlam: [wiktionary-ana-turkce, apertium, northeuralex]}}
+  - {dil: aze, bicim: doxsan, kaynak: wiktionary-ana-turkce; northeuralex, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; NorthEuraLex 672_ninety', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, northeuralex], anlam: [wiktionary-ana-turkce, northeuralex]}}
+  - {dil: tuk, bicim: togsan, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-tuk.tuk.lexc: anlamı "ninety"', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce, apertium]}}
+  - {dil: gag, bicim: doksan, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-gag.gag.lexc: sözlükte var (sayı)', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: doksan, yazi: doqsan, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-crh.crh.lexc: sözlükte var (sayı)', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: toksan, yazi: токъсан, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-kum.kum.lexc: sözlükte var (sayı)', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: toksan, yazi: токъсан, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: toksan, yazi: токсан, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-nog.nog.lexc: sözlükte var (sayı)', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: toksan, yazi: тоқсан, kaynak: wiktionary-ana-turkce; apertium; northeuralex, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-kaz.kaz.lexc: anlamı "ninety"; NorthEuraLex 672_ninety', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, northeuralex], anlam: [wiktionary-ana-turkce, apertium, northeuralex]}}
+  - {dil: kaa, bicim: toksan, yazi: toqsan, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-kaa.kaa.lexc: sözlükte var (sayı)', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: tokson, yazi: токсон, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-kir.kir.lexc: anlamı "ninety"', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce, apertium]}}
+  - {dil: tat, bicim: tuksan, yazi: туксан, kaynak: wiktionary-ana-turkce; apertium; northeuralex, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-tat.tat.lexc: sözlükte var (sayı); NorthEuraLex 672_ninety', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, northeuralex], anlam: [wiktionary-ana-turkce, northeuralex]}}
+  - {dil: bak, bicim: tukhan, yazi: туҡһан, kaynak: wiktionary-ana-turkce; apertium; northeuralex, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-bak.bak.lexc: sözlükte var (sayı); NorthEuraLex 672_ninety', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, northeuralex], anlam: [wiktionary-ana-turkce, northeuralex]}}
+  - {dil: uzb, bicim: tökson, yazi: toʻqson, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-uzb.uzb.lexc: anlamı "ninety"', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce, apertium]}}
+  - {dil: uig, bicim: toksan, yazi: توقسان, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-uig.uig.lexc: anlamı "ninety"', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce, apertium]}}
+  - {dil: chv, bicim: tăxăr vună, yazi: тӑхӑр вунӑ/тӑхӑрвунӑ, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 672_ninety; apertium-tat-chv: тӑхӑрвунӑ', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: sah, bicim: toğus uon, yazi: тоҕус уон, kaynak: wiktionary-ana-turkce; apertium; northeuralex, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-sah.sah.lexc: sözlükte var (sayı); NorthEuraLex 672_ninety', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, northeuralex], anlam: [wiktionary-ana-turkce, northeuralex]}}
+  - {dil: dlg, bicim: toguh uon, yazi: тогуһ уон, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: tozan, yazi: тозан, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn; apertium-tyv.tyv.lexc: sözlükte var (sayı)', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kim, bicim: tohozon, yazi: тоъһозон, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: toğızon, yazi: тоғызон, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: toguzon, yazi: тогузон, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: toguzan, yazi: тогузан, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: klj, bicim: toksan, yazi: toqsan, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: slr, bicim: doxsan, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/tokuŕ_ōn', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok: {}
+tarihi_yok: {}

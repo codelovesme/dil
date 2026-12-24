@@ -1,0 +1,46 @@
+kavram: doksan
+ingilizce: ninety
+anlam: Dokuz kere on; 90 sayısı.
+dogrulandi: false
+kokler:
+- kok: tokuz on
+  koken: türkçe
+  ana_turkce: '*tokuŕ ōn'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tokuz on.yaml).
+  tarihi:
+    otk: tokuz on
+    xqa: tokson
+    qwm: toksan
+    chg: toksan
+    xbo: toxur wan
+  bicimler:
+    tur: doksan
+    aze: doxsan
+    tuk: togsan
+    gag: doksan
+    crh: doksan
+    kum: toksan
+    krc: toksan
+    nog: toksan
+    kaz: toksan
+    kaa: toksan
+    kir: tokson
+    tat: tuksan
+    bak: tukhan
+    uzb: tökson
+    uig: toksan
+    chv:
+      bicim: tăxăr vună
+      miras: true
+    sah: toğus uon
+    dlg: toguh uon
+    tyv: tozan
+    kim: tohozon
+    kjh: toğızon
+    alt: toguzon
+    atv: toguzan
+    klj: toksan
+    slr: doxsan
+yok: []
+tarihi_yok: []

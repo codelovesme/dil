@@ -7,6 +7,7 @@ kavramlar:
 - burun
 - once
 - gaga
+- ilk
 etimoloji: Ana Türkçe *burun. Oğuz ve Karluk'ta burun, Kıpçak ve Sahacada murun/murın (b > m), Güney
   Sibirya purun. Clauson'a göre 'burun'dan 'öndeki', oradan 'önceki, önce' anlamı gelişmiştir (s.
   366-367); Kutadgu Bilig'de bu künde burun 'bugünden önce'. Karaçay-Balkarca, Karayca, Kumukça ve
@@ -83,6 +84,10 @@ taniklar:
   - {dil: krc, bicim: burun, yazi: бурун, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "beak": бурун; apertium-krc.krc.lexc: anlamı "nose"', anlam: gaga, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
   - {dil: kum, bicim: kuş burun, yazi: къуш бурун, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": къуш бурун', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: nog, bicim: kus burnı, yazi: кус бурны, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "beak": кус бурны', anlam: gaga, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: burun, atif: 'Dankoff & Kelly 1985, dizin, madde burun 201 (first part; awwal)', anlam: ilk; ön, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: burun, atif: 'Clauson 1972, madde burun; Kutb 38', anlam: ilk olarak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: burungı, atif: 'Grønbech, Kuman sözlüğü, madde burungı; 74, 6', anlam: 'birinci, ilk', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: burun, atif: 'Clauson 1972, madde burun; Senglah 133r.', anlam: ilk; önce, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   ybe: yerine kañrık (kañrık)

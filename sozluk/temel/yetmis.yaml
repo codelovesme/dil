@@ -1,0 +1,51 @@
+kavram: yetmiş
+ingilizce: seventy
+anlam: Yedi kere on; 70 sayısı.
+dogrulandi: false
+kokler:
+- kok: yetmiş
+  koken: türkçe
+  ana_turkce: '*yẹtmiĺ'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yetmiş.yaml).
+  tarihi:
+    otk: yetmiş
+    chg: yetmiş
+    qwm: yetmiş
+  bicimler:
+    tur: yetmiş
+    aze: yetmiş
+    tuk: yetmiş
+    gag: etmiş
+    crh: yetmiş
+    kum: yetmiş
+    krc: cetmiş
+    nog: yetpis
+    kaz: jetpis
+    kaa: jetpis
+    kir: jetimiş
+    tat: citmeş
+    bak: yetmeş
+    uzb: yetmiş
+    uig: yätmiş
+    chv:
+      bicim: şitmĕl
+      miras: true
+    klj: yetmiş
+    slr: yetmiş
+- kok: yeti on
+  koken: türkçe
+  ana_turkce: '*yẹti ōn'
+  kaynak: wiktionary-ana-turkce; clauson; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yeti on.yaml).
+  bicimler:
+    sah: sette uon
+    dlg: hette uon
+    kim: çedon
+    tyv: çeden
+    kjh: çiton
+    cjs: çetton
+    alt: yeten
+    ybe: yitun
+yok: []
+tarihi_yok: []

@@ -23,6 +23,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -107,8 +108,8 @@ class Kanit:
         self.sav = collections.defaultdict(set)
         for r in A._csv("sav/forms.csv"):
             self.sav[SAV.get(r["Language_ID"])] |= {x.strip() for x in r["Source"].split(";")}
-        self.starling = " ".join(re.sub(r"<[^>]+>", " ", f.read_text(encoding="utf-8"))
-                                 for f in A.ONBELLEK.glob("*.txt") if "turcet" in f.read_text(encoding="utf-8")[:6000])
+        self.starling = unicodedata.normalize("NFC", " ".join(re.sub(r"<[^>]+>", " ", f.read_text(encoding="utf-8"))
+                                 for f in A.ONBELLEK.glob("*.txt") if "turcet" in f.read_text(encoding="utf-8")[:6000]))
 
     def sorun(self, t: dict) -> list[str]:
         """Tanığın gösterdiği kaynaklarda bulunamayan iddialar."""
@@ -153,7 +154,7 @@ class Kanit:
                 o.append(f"wiktionary-ana-turkce: '{yazi}' {m[1]} sayfasında yok")
         if "starling" in kay:
             m = re.search(r"\*[^\s;,]+", atif)
-            if not m or m[0].rstrip("-") not in self.starling:
+            if not m or unicodedata.normalize("NFC", m[0].rstrip("-")) not in self.starling:
                 o.append("starling atfı: StarLing turcet, *<kök> (kelime_ara.py starling ile okunmuş olmalı)")
         return o
 

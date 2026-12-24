@@ -1,0 +1,66 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+{{number box|trk-pro|90}}
+
+===Etymology===
+{{com+|trk-pro|*tokurᶻ|t1=nine|*ōn|t2=ten|lit=nine tens}}.
+
+===Numeral===
+{{head|trk-pro|numeral}}
+
+# [[ninety]]
+
+====Related terms====
+{{col4|trk-pro|*altï ōn|t1=sixty|qq1=Siberian Turkic|*yet(t)i ōn|t2=seventy|qq2=Siberian Turkic|*sekirᶻ ōn|t3=eighty}}
+
+====Descendants====
+* Oghur:
+** {{desctree|xbo-vol|طوخر وان|tr=toxur wân}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* Arghu:
+** {{desc|klj|toqsan}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|trk-oat|طقسان}}
+**** {{desc|az|doxsan}}
+**** {{desc|ota|طقسان}}
+***** {{desc|gag|doksan}}
+***** {{desc|tr|doksan}}
+** East Oghuz:
+*** {{desc|slr|doxsan}}
+*** {{desc|tk|togsan}}
+* Karluk:
+** {{desc|xqa}}
+*** {{desc|chg|توقسان|tr=toqsan}}
+**** {{desc|ug|توقسان}}
+**** {{desc|uz|toʻqson}}
+* Kipchak:
+** Western Kipchak
+*** {{desc|crh|doqsan}}
+*** {{desc|krc|токъсан}}
+*** {{desc|kum|токъсан}}
+** Kipchak-Nogai:
+*** {{desc|kaa|toqsan}}
+*** {{desc|kk|тоқсан}}
+*** {{desc|kk|токсан}}
+*** {{desc|nog|токсан}}
+** Northern Kipchak:
+*** {{desc|ba|туҡһан}}
+*** {{desc|tt|туксан}}
+** Eastern Kipchak:
+*** {{desc|ky|токсон}}
+*** {{desc|alt|тогузон}}
+* Siberian:
+** North Siberian:
+*** {{desc|dlg|тогуһ уон|tr=toguh uon}}
+*** {{desc|sah|тоҕус уон}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|тоъһозон|tr=to`hozon}}
+**** {{desc|tyv|тозан}}
+*** Yeniseian Turkic:
+**** {{desc|kjh|тоғызон}}
+*** {{desc|atv|тогузан|тогусан}}
+{{bottom}}

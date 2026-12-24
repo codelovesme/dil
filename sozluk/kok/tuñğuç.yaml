@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tuñğuç
+anlam: ilk; ilk doğan
+koken: alıntı:mn
+kavramlar:
+- ilk
+etimoloji: Wiktionary'ye göre (Kazakça тұңғыш) Moğolca *tunga-'dan; o da Türkçe *tūn'dan alınmadır, yani
+  geri dönmüş kelimedir. Clauson tu:n 'ilk doğan' (Kaş. III 137).
+kaynak: wiktionary-sozluk; apertium; clauson
+
+taniklar:
+  - {dil: kaz, bicim: tuñğış, yazi: тұңғыш, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''тұңғыш'' maddesi; apertium-kaz.kaz.lexc: anlamı "first"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: kir, bicim: tuñguç, yazi: туңгуч, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "first"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: tunci, yazi: تۇنجى, kaynak: apertium, atif: 'apertium-tur-uig: ilk', not: Kazakça ve Kırgızca biçimle ilişkisi denetlenmedi., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine ilk (ilk)
+  aze: yerine birinci (birinç)
+  tuk: yerine birinji (birinç)
+  gag: yerine birinci (birinç)
+  crh: yerine birinci (birinç)
+  uzb: yerine birinçi (birinç)
+  kum: yerine birinçi (birinç)
+  krc: yerine birinçi (birinç)
+  kdr: yerine ilk (ilk)
+  nog: yerine birinşi (birinç)
+  kaa: yerine birinşi (birinç)
+  tat: yerine berençe (birinç)
+  bak: yerine berense (birinç)
+  alt: yerine birinçi (birinç)
+  atv: yerine pirinçi (birinç)
+  kjh: yerine pastağı (baştınkı)
+  cjs: yerine paştapkı (baştınkı)
+  sah: yerine mañnaygı (mañnay)
+  dlg: yerine mañnaygı (mañnay)
+  chv: yerine pĕrremĕş (pĕrremĕş)
+  tyv: yerine baştaygı (baştınkı)
+tarihi_yok: {}

@@ -97,6 +97,10 @@ bulunamayan dillerin (Karay, Şor, Halaç, Salar, Sibirya Tatar, Dolgan) biçiml
 - **Kişi ekleri:** [x] [1. tekil](ek/kisi-1t.yaml) · [x] [2. tekil](ek/kisi-2t.yaml) · [x] [1. çoğul](ek/kisi-1c.yaml) · [x] [2. çoğul](ek/kisi-2c.yaml) (zamir kökenli; 3. kişi çoğu dilde eksizdir)
 - **Türetme ve diğer:** [x] [soru eki (mI)](ek/soru.yaml) · [x] [bildirme (-DIr)](ek/bildirme.yaml) · [x] [sıfat-fiil (-GAn, -(y)An)](ek/sifat-fiil.yaml) · [x] [zarf-fiil -(I)p](ek/zarf-fiil-ip.yaml) · [x] [zarf-fiil -A](ek/zarf-fiil-a.yaml) · [x] [-lI](ek/sahiplik.yaml) · [x] [-sIz](ek/yoksunluk.yaml) · [x] [-CI](ek/meslek.yaml) · [x] [-lIK](ek/soyut-isim.yaml)
 
+## 13. Konu konu genişletme
+
+- **Sayı ve ölçü:** [x] [altmış](temel/altmis.yaml) · [x] [yetmiş](temel/yetmis.yaml) · [x] [seksen](temel/seksen.yaml) · [x] [doksan](temel/doksan.yaml) · [x] [yarım](temel/yarim.yaml) · [x] [çift (iki tane)](temel/cift.yaml) · [x] [ilk, birinci](temel/ilk.yaml)
+
 > Biçimlerin çoğu Savelyev & Robbeets veri setinden (özgün sözlük künyeleriyle) ve
 > Clauson, DLT, Wiktionary gibi kaynaklardan alındı; `kaynak: bilgi` olanlar henüz
 > kaynakla doğrulanmadı. Kavram dosyalarının hepsi `dogrulandi: false`.

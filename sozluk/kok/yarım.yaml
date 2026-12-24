@@ -1,0 +1,56 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yarım
+anlam: yarım; bir bütünün iki eşit parçasından biri
+koken: türkçe
+ana_turkce: '*yārïm'
+kavramlar:
+- yarim
+etimoloji: 'yar- ''bölmek'' + -ım, ''bir kez bölme''den ''yarı'' (Clauson; StarLing *jārɨm ''half'').
+  Aynı fiilden aynı anlamda başka ekli biçimler de burada toplandı: Kıpçak yartı/jartı (Clauson yartu:
+  ''yonga''), Oğuz yarı, Tuvaca çartık, Çuvaşça şură (Wiktionary: *yāru).'
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; apertium; northeuralex;
+  wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yarım, atif: 'Wilkens 2021, madde yarım', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yarım, atif: 'Clauson 1972, madde yarım; Hüen-ts. 1923; USp. 7, 3', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yarım, atif: 'Dankoff & Kelly 1985, dizin, madde yarım 453; Clauson 1972, madde yarım', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: yarım, atif: 'Grønbech, Kuman sözlüğü, madde yarım; 75, 14', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: yarım, atif: 'Clauson 1972, madde yarım; Kutb, Muhabbetnâme 12, Nehcü''l-Ferâdis 324, 14', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: yarım, atif: 'Clauson 1972, madde yarım; İdrâk 93', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: yarım, atif: 'Clauson 1972, madde yarım; Senglah 329v. 23', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: yarım, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-crh: yarım; Wiktionary, ''half'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: yarı, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 258_half; apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''half'' maddesinin çeviri tablosu', not: -ı ekli kardeş türev; iyelikle kullanılır (yarısı)., denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: yarım, kaynak: northeuralex; wiktionary-sozluk; apertium, atif: 'NorthEuraLex 258_half; Wiktionary, ''half'' maddesinin çeviri tablosu; apertium-aze.aze.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, apertium], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: yarı, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''half'' maddesinin çeviri tablosu; apertium-aze.aze.lexc: sözlükte var', not: 'Yalnız iyelikle kullanılır (Wiktionary, yarı maddesi).', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: yarım, yazi: ýarym, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''half'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: yartı, yazi: ýarty, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "half"', not: -tı ekli kardeş türev., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: gag, bicim: yarım, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: Tek kaynak; sözlük anlamı vermiyor., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: yarım, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "половина"; apertium-tur-crh: yarım', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: yarı, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "половина"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: yartı, yazi: ярты, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "половина"', not: -tı ekli kardeş türev., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: carım, yazi: джарым, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "половина"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: yarım, yazi: ярым, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ярым'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: jartı, yazi: жарты, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 258_half; apertium-kaz.kaz.lexc: anlamı "half"; Wiktionary, ''half'' maddesinin çeviri tablosu', not: -tı ekli kardeş türev., denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, apertium, wiktionary-sozluk]}}
+  - {dil: kaz, bicim: jarım, yazi: жарым, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "half"; Wiktionary, ''half'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: jartı, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: jartı', not: -tı ekli kardeş türev., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: yarım, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: yarım', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: jarım, yazi: жарым, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''half'' maddesinin çeviri tablosu; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: jartı, yazi: жарты, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''half'' maddesinin çeviri tablosu; apertium-kir.kir.lexc: sözlükte var', not: -tı ekli kardeş türev., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: tat, bicim: yartı, yazi: ярты, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''half'' maddesinin çeviri tablosu; apertium-eng-tat: half; apertium-tat.tat.lexc: sözlükte var', not: -tı ekli kardeş türev., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: tat, bicim: yarım, yazi: ярым, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 258_half; apertium-eng-tat: half', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: bak, bicim: yartı, yazi: ярты, kaynak: northeuralex; wiktionary-sozluk; apertium, atif: 'NorthEuraLex 258_half; Wiktionary, ''half'' maddesinin çeviri tablosu; apertium-bak.bak.lexc: sözlükte var', not: -tı ekli kardeş türev., denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, apertium], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: yarım, yazi: ярым, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''half'' maddesinin çeviri tablosu; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: yarim, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 258_half; apertium-uzb.uzb.lexc: anlamı "half"; Wiktionary, ''half'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: yerim, yazi: يېرىم, kaynak: apertium, atif: 'apertium-uig.uig.lexc: anlamı "half"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: yarta, yazi: يارتا, kaynak: apertium, atif: 'apertium-uig.uig.lexc: anlamı "half"', not: yartı ile aynı türev., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: alt, bicim: yarım, yazi: јарым, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-alt.alt.lexc: anlamı "половина"; Wiktionary, ''half'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kjh, bicim: çarım, yazi: чарым, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kjh.kjh.lexc: sözlükte var; Wiktionary, ''ярым'' maddesi', not: Wiktionary Başkurtça ярым maddesinde akraba olarak verilir., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tyv, bicim: çartık, yazi: чартык, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "пол*"', not: yar-tık; kardeş türev., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tyv, bicim: çarım, yazi: чарым, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ярым'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: şură, yazi: ҫурӑ, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 258_half; apertium-chv.chv.lexc: sözlükte var; apertium-tur-chv: yarım; Wiktionary, ''ҫур'' maddesi', not: 'y > ş (ҫ), a > u düzenli Çuvaş gelişmesi; ҫур- ''yarmak'' fiilinin türevi (Wiktionary: *yāru). Eki Ortak Türkçe -ım değildir.', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+
+yok:
+  sah: yerine añar (sıñar)
+  dlg: yerine añar (sıñar)
+tarihi_yok: {}

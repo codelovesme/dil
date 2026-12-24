@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: birinç
+anlam: birinci, ilk
+koken: türkçe
+ana_turkce: '*bīrinč'
+kavramlar:
+- ilk
+etimoloji: 'bir + sıra eki -(i)nç. Clauson''a göre eskiden seyrektir: Kâşgarlı düzenli ama az kullanılan
+  bir biçim sayar, eski dönemde ilk/ilki ve baştınkı yeğlenir; bugünkü -çı''lı uzun biçim 14. yüzyıldan
+  önce birinç''in yerini almıştır.'
+kaynak: wiktionary-ana-turkce; clauson; dankoff-kelly; apertium; northeuralex; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: birinç, yazi: 𐽼𐽶𐽾𐽶𐽺𐽽, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/bīrinč', not: Tek kaynak; Clauson Eski Uygurca tanık vermez., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: birinç, atif: 'Dankoff & Kelly 1985, dizin, sıra sayıları (607); Clauson 1972, madde birinç (Kaş. III 373)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 13, metin: Uygur harfli Oğuz Kağan Destanı, kaynak: clauson, bicim: birinçi, atif: 'Clauson 1972, madde birinç; Oğuz Kağan 66', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: birinçi, atif: 'Clauson 1972, madde birinç; Senglah 17r. 20', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 15, metin: el-Kavânînü'l-Külliyye, yabanci: true, kaynak: clauson, bicim: birinçi, atif: 'Clauson 1972, madde birinç; Kavânîn, sıra sayıları bölümü', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: birinci, kaynak: northeuralex; apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 579_first; apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: birinci, kaynak: northeuralex; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 579_first; Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: birinji, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: birinci, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: birinci, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: birinçi, yazi: биринчи, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''биринчи'' maddesi; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: birinçi, yazi: биринчи, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/bīrinč', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: birinşi, yazi: биринши, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/bīrinč', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: birinşi, yazi: бірінші, kaynak: wiktionary-sozluk; apertium; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; apertium-kaz.kaz.lexc: anlamı "first"; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, apertium, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: birinşi, yazi: birinshi, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/bīrinč; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: birinçi, yazi: биринчи, kaynak: wiktionary-sozluk; apertium; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; apertium-kir.kir.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: berençe, yazi: беренче, kaynak: northeuralex; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 579_first; Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: berense, yazi: беренсе, kaynak: wiktionary-sozluk; apertium; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; apertium-bak.bak.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: birinçi, yazi: birinchi, kaynak: northeuralex; wiktionary-sozluk; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex 579_first; Wiktionary, ''first'' maddesinin çeviri tablosu; apertium-uzb.uzb.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: birinçi, yazi: بىرىنچى, kaynak: wiktionary-sozluk; apertium; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; apertium-uig.uig.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: birinçi, yazi: биринчи, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: pirinçi, yazi: пиринчи, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/bīrinč', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: pirinçi, yazi: пірінӌі, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: pirinçi, yazi: пиринчи, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: sah, bicim: biiris, yazi: биирис, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bīrinč', not: NorthEuraLex asıl kelime olarak maŋnaygı verir. Sıra eki -s < -nç bizim çözümlememizdir., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: biiris, yazi: биирис, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/bīrinč', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok:
+  kdr: yerine ilk (ilk)
+  chv: yerine pĕrremĕş (pĕrremĕş)
+  tyv: yerine baştaygı (baştınkı)
+tarihi_yok: {}

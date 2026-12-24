@@ -1,0 +1,203 @@
+kavram: ilk, birinci
+ingilizce: first
+anlam: Sırada en önde olan.
+dogrulandi: false
+kokler:
+- kok: ilk
+  koken: türkçe
+  kaynak: clauson; northeuralex; wilkens-eski-uygurca; dankoff-kelly; wiktionary-ana-turkce; starling;
+    apertium; yeni-tarama-sozlugu; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ilk.yaml).
+  tarihi:
+    otk: ilki
+    xqa: ilk
+    chg: ilk
+    qwm: ilk
+    eski-anadolu: ilk
+  bicimler:
+    tur: ilk
+    aze:
+      bicim: ilk
+      tercih: 0.5
+    tuk:
+      bicim: ilki
+      tercih: 0.5
+    gag:
+      bicim: ilk
+      tercih: 0.5
+    crh:
+      bicim: ilk
+      tercih: 0.5
+    uzb:
+      bicim: ilk
+      tercih: 0.5
+    uig:
+      bicim: ilk
+      tercih: 0.25
+    kum:
+      bicim: ilk
+      tercih: 0.25
+    krc:
+      bicim: ilk
+      tercih: 0.25
+    kdr: ilk
+- kok: birinç
+  koken: türkçe
+  ana_turkce: '*bīrinč'
+  kaynak: wiktionary-ana-turkce; clauson; dankoff-kelly; apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/birinç.yaml).
+  tarihi:
+    otk: birinç
+    xqa: birinç
+    chg: birinçi
+    qwm: birinçi
+  bicimler:
+    tur: birinci
+    aze: birinci
+    tuk: birinji
+    gag: birinci
+    crh: birinci
+    kum: birinçi
+    krc: birinçi
+    nog: birinşi
+    kaz: birinşi
+    kaa: birinşi
+    kir: birinçi
+    tat: berençe
+    bak: berense
+    uzb: birinçi
+    uig: birinçi
+    alt: birinçi
+    atv: pirinçi
+    kjh:
+      bicim: pirinçi
+      tercih: 0.5
+    cjs:
+      bicim: pirinçi
+      tercih: 0.5
+    sah:
+      bicim: biiris
+      tercih: 0.5
+    dlg:
+      bicim: biiris
+      tercih: 0.5
+- kok: pĕrremĕş
+  koken: türkçe
+  kaynak: northeuralex; wiktionary-sozluk; apertium; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/pĕrremĕş.yaml).
+  bicimler:
+    chv:
+      bicim: pĕrremĕş
+      miras: true
+- kok: birgi
+  koken: türkçe
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/birgi.yaml).
+  bicimler:
+    tyv:
+      bicim: birgi
+      tercih: 0.5
+- kok: baştınkı
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baştınkı.yaml).
+  tarihi:
+    otk: baştınkı
+  bicimler:
+    alt:
+      bicim: baştapkı
+      tercih: 0.5
+    kjh: pastağı
+    cjs: paştapkı
+    tyv: baştaygı
+    sah:
+      bicim: bastakı
+      tercih: 0.5
+    kir:
+      bicim: baştapkı
+      tercih: 0.5
+    kaz:
+      bicim: bastapkı
+      tercih: 0.5
+    uig:
+      bicim: baştiki
+      tercih: 0.25
+- kok: burun
+  koken: türkçe
+  ana_turkce: '*burun'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; northeuralex; gronbech-kuman; wilkens-eski-uygurca;
+    dankoff-kelly; abuska-guzeldir; elegant-lexicon
+  not: Tanıklar sözlük maddesinde (sozluk/kok/burun.yaml).
+  tarihi:
+    xqa: burun
+    chg: burun
+    qwm: burungı
+  bicimler: {}
+- kok: alğaş
+  koken: belirsiz
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/alğaş.yaml).
+  bicimler:
+    kaz:
+      bicim: alğaşkı
+      tercih: 0.5
+    kir:
+      bicim: algaçkı
+      tercih: 0.5
+- kok: tuñğuç
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; apertium; clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tuñğuç.yaml).
+  bicimler:
+    kaz:
+      bicim: tuñğış
+      tercih: 0.5
+    kir:
+      bicim: tuñguç
+      tercih: 0.5
+    uig:
+      bicim: tunci
+      tercih: 0.5
+- kok: mañnay
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mañnay.yaml).
+  bicimler:
+    sah: mañnaygı
+    dlg: mañnaygı
+- kok: täü
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/täü.yaml).
+  bicimler:
+    bak: täüge
+    tat:
+      bicim: täüge
+      tercih: 0.5
+- kok: avval
+  koken: alıntı:ar
+  kaynak: northeuralex; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/avval.yaml).
+  bicimler:
+    tur:
+      bicim: evvel
+      tercih: 0.25
+    tat:
+      bicim: äüväl
+      tercih: 0.25
+- kok: dastlab
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dastlab.yaml).
+  bicimler:
+    uzb:
+      bicim: dastlabki
+      tercih: 0.5
+    kaa:
+      bicim: däslepki
+      tercih: 0.5
+    uig:
+      bicim: däsläpki
+      tercih: 0.5
+yok: []
+tarihi_yok: []

@@ -1,0 +1,71 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{number box|trk-pro|1}}
+{{rfe|trk-pro}}
+
+===Numeral===
+{{head|trk-pro|num|cardinal|*bīr}}
+
+# {{lb|trk-pro|ordinal}} [[first]]
+#: {{syn|trk-pro|*bīrinč}}
+
+===Adnominal===
+{{head|trk-pro|adnominal|adverbial|*ilkin}}
+
+# [[before]], [[earlier]] {{lb|trk-pro|Common Turkic}}
+
+====Descendants====
+* {{desc|trk-ogr|<alt:*il>|<alt:*ilim>}}
+** {{desc|xbo-dan|алемъ<tr:elim>|der=1}}
+** {{desc|xbo-vol|}}
+*** {{desc|cv|ӳлӗм|ӳлӗмӗш}}
+* {{desc|trk-cmn|<alt:*ilki>}}
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|ilgär}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat}}
+*** {{desc|az|ilk|ilki}}
+*** {{desc|gag|ilk}}
+*** {{desc|ota|الك<tr:ʾlk><ts:ilk>}}
+**** {{desc|tr|ilk}}
+** {{desc|tk|ilki}}
+* {{desc|trk-kar}}
+** {{desc|chg|ايلك<tr:ʾylk>}}
+*** {{desc|ug|ئىلك}}
+*** {{desc|uz|ilk}}
+* {{desc|trk-kip}}
+** {{desc|qwm|ilck<tr:ilk>}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|элек}}
+*** {{desc|tt|элэк}}
+*** {{desc|cv|ӗлӗк|unc=1|bor=1}}
+** {{desc|trk-kcu}}
+*** {{desc|krc|илк}}
+*** {{desc|kdr|илк<tr:ilk>}}
+*** {{desc|kum|илк}}
+* {{desc|trk-sib}}
+** {{desc|otk}}
+*** {{desc|otk-ork|𐰃𐰠𐰚𐰃<ts:ilki>}}
+*** {{desc|oui|𐽰𐽶𐾁𐽷𐽶<ts:ilki>}}
+**** {{desc|ybe|ələk<tr:ïlïk>}}
+*** {{desc|xqa|اِلْكْ<tr:ʾil·k·><ts:ilk>}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|илик}}
+** {{desc|trk-ssb}}
+*** {{desc|atv|илиг}}
+*** {{desc|kjh|іліг}}
+*** {{desc|cjs|илиг<tr:ilig>}}
+*** {{desc|tyv|элэк}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:xbo:Tekin1987}}
+* Agyagási, K. (2019). Chuvash Historical Phonetics. Harrassowitz Verlag. (pp. 167, 199)
+* Clauson, G. (1972). An Etymological Dictionary of Pre-Thirteenth-Century Turkish. Oxford University Press. (p. 140)
+* Räsänen, M. (1969). Versuch eines etymologischen Wörterbuchs der Türksprachen. Suomalais-Ugrilainen Seura. (p. 170)
+* Sevortjan, E. V. (1974). Etimologičeskij Slovarʹ Tjurkskix Jazykov. Akademija Nauk. Vol. 1 (pp. 348–350)
+* Ünal, O. (2026). A Compendium of Common Turkic–Chuvash Lexical Correspondences with Proto-Turkic Reconstructions. Universitätsverlag Göttingen. (p. 80)

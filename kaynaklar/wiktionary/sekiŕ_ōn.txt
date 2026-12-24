@@ -1,0 +1,61 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+{{number box|trk-pro|80}}
+
+===Etymology===
+{{com+|trk-pro|*säkirᶻ|t1=eight|*ōn|t2=ten|lit=eight tens}}.
+
+===Numeral===
+{{head|trk-pro|numeral}}
+
+# [[eighty]]
+
+====Related terms====
+{{col4|trk-pro|*altï ōn|t1=sixty|qq1=Siberian Turkic|*yẹt(t)i ōn|t2=seventy|qq2=Siberian Turkic|*tokuŕ ōn|t3=ninety}}
+
+====Descendants====
+* Oghur:
+** {{desctree|xbo-vol|سكر وان|tr=sekir wân}}
+{{top3}}
+* Arghu:
+** {{desc|klj|səksən}}
+* Oghuz:
+** West Oghuz:
+*** {{desc|trk-oat}}
+**** {{desc|az|səksən}}
+**** {{desctree|ota|سكسان|tr=seksan}}
+** East Oghuz:
+*** {{desc|tk|segsen}}
+*** {{desc|slr|seksen}}
+* Karluk:
+** {{desc|xqa}}
+*** {{desc|chg|سکسان|tr=seksen}}
+**** {{desc|ug|سەكسەن}}
+**** {{desc|uz|sakson}}
+* Kipchak:
+** Western Kipchak:
+*** {{desc|crh|seksen}}
+*** {{desc|krc|сексен}}
+*** {{desc|kum|сексен}}
+** Kipchak-Nogai:
+*** {{desc|kaa}}
+*** {{desc|kk|сексен}}
+*** {{desc|nog|сексен}}
+** Northern Kipchak:
+*** {{desc|ba|һикһән}}
+*** {{desc|tt|сиксән}}
+** Eastern Kipchak:
+*** {{desc|ky|сексен}}
+*** {{desc|alt|сегизен}}
+* Siberian:
+** North Siberian:
+*** {{desc|dlg|агыс уон|tr=agıs uon}}
+*** {{desc|sah|аҕыс уон}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|сезен}}
+*** Yeniseian:
+**** {{desc|kjh|сигізон}}
+*** {{desc|atv|сегизен}}
+{{bottom}}

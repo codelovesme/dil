@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yeti on
+anlam: yetmiş (70)
+koken: türkçe
+ana_turkce: '*yẹti ōn'
+kavramlar:
+- yetmis
+etimoloji: 'yeti ''yedi'' + on. Sibirya dillerinin sayı kuruluşu (altı on gibi); Clauson da Hakasça ve
+  Tuvaca biçimleri yétti: o:n kaynaşması sayar.'
+kaynak: wiktionary-ana-turkce; clauson; northeuralex; apertium
+
+taniklar:
+  - {dil: sah, bicim: sette uon, yazi: сэттэ уон, kaynak: wiktionary-ana-turkce; apertium; northeuralex, atif: 'Reconstruction:Proto-Turkic/yẹtmiĺ; apertium-sah.sah.lexc: sözlükte var (sayı); NorthEuraLex 670_seventy', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, northeuralex], anlam: [wiktionary-ana-turkce, northeuralex]}}
+  - {dil: dlg, bicim: hette uon, yazi: һэттэ уон, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yẹtmiĺ', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kim, bicim: çedon, yazi: чедон, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yẹtmiĺ', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: çeden, yazi: чеден, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/yẹtmiĺ; apertium-tyv.tyv.lexc: sözlükte var (sayı)', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: çiton, yazi: читон, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yẹtmiĺ', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: çetton, yazi: четтон, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yẹtmiĺ', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: yeten, yazi: јетен, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yẹtmiĺ', not: Wiktionary Altayca biçimi ödünç sayar (hangi dilden olduğunu yazmaz)., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: ybe, bicim: yitun, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yẹtmiĺ', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok:
+  tur: yerine yetmiş (yetmiş)
+  aze: yerine yetmiş (yetmiş)
+  tuk: yerine yetmiş (yetmiş)
+  gag: yerine etmiş (yetmiş)
+  crh: yerine yetmiş (yetmiş)
+  kum: yerine yetmiş (yetmiş)
+  krc: yerine cetmiş (yetmiş)
+  nog: yerine yetpis (yetmiş)
+  kaz: yerine jetpis (yetmiş)
+  kaa: yerine jetpis (yetmiş)
+  kir: yerine jetimiş (yetmiş)
+  tat: yerine citmeş (yetmiş)
+  bak: yerine yetmeş (yetmiş)
+  uzb: yerine yetmiş (yetmiş)
+  uig: yerine yätmiş (yetmiş)
+  chv: yerine şitmĕl (yetmiş)
+  klj: yerine yetmiş (yetmiş)
+  slr: yerine yetmiş (yetmiş)
+tarihi_yok: {}

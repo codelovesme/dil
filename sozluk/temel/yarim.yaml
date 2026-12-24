@@ -1,0 +1,75 @@
+kavram: yarım
+ingilizce: half
+anlam: Bir bütünün iki eşit parçasından biri.
+dogrulandi: false
+kokler:
+- kok: yarım
+  koken: türkçe
+  ana_turkce: '*yārïm'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; apertium; northeuralex;
+    wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yarım.yaml).
+  tarihi:
+    otk: yarım
+    xqa: yarım
+    qwm: yarım
+    chg: yarım
+  bicimler:
+    tur: yarım
+    aze: yarım
+    tuk: yarım
+    gag: yarım
+    crh: yarım
+    kum: yartı
+    krc: carım
+    nog: yarım
+    kaz: jartı
+    kaa: jartı
+    kir: jarım
+    tat: yartı
+    bak: yartı
+    uzb: yarim
+    uig: yerim
+    alt: yarım
+    kjh: çarım
+    tyv: çartık
+    chv:
+      bicim: şură
+      miras: true
+- kok: bıçuk
+  koken: türkçe
+  ana_turkce: '*bučuk'
+  kaynak: clauson; starling; dankoff-kelly; seyh-suleyman-durgut; yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bıçuk.yaml).
+  tarihi:
+    xqa: bıçuk
+    chg: buçuk
+    qwm: buçuk
+    eski-anadolu: buçuk
+  bicimler:
+    tur:
+      bicim: buçuk
+      tercih: 0.5
+    crh:
+      bicim: buçuk
+      tercih: 0.5
+- kok: sıñar
+  koken: türkçe
+  ana_turkce: '*sïŋar'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; starling; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sıñar.yaml).
+  tarihi:
+    otk: sıñar
+  bicimler:
+    sah: añar
+    dlg: añar
+- kok: nisf
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nisf.yaml).
+  bicimler:
+    uig:
+      bicim: nisp
+      tercih: 0.25
+yok: []
+tarihi_yok: []

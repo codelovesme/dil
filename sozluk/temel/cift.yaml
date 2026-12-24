@@ -1,0 +1,167 @@
+kavram: çift (iki tane)
+ingilizce: pair
+anlam: Birbirine eş iki şey.
+dogrulandi: false
+kokler:
+- kok: koş-çift
+  koken: türkçe
+  ana_turkce: '*koš'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; starling; yeni-tarama-sozlugu;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koş-çift.yaml).
+  tarihi:
+    otk: koş
+    xqa: koş
+    chg: koş
+    eski-anadolu: koşa
+  bicimler:
+    tur:
+      bicim: koşa
+      tercih: 0.25
+    aze:
+      bicim: koşa
+      tercih: 0.5
+    tuk:
+      bicim: goşa
+      tercih: 0.5
+    crh:
+      bicim: koş
+      tercih: 0.25
+    kdr: koş
+    nog: kos
+    kaz:
+      bicim: kos
+      tercih: 0.5
+    kaa:
+      bicim: kos
+      tercih: 0.5
+    kir:
+      bicim: koş
+      tercih: 0.5
+    tat:
+      bicim: kuş
+      tercih: 0.5
+    bak:
+      bicim: kuş
+      tercih: 0.5
+    uzb:
+      bicim: köş
+      tercih: 0.5
+    uig:
+      bicim: koş
+      tercih: 0.5
+    alt: koş
+    kjh: xos
+    cjs: xos
+    slr: koş
+    ybe: kos
+- kok: cuft
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; apertium; yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cuft.yaml).
+  tarihi:
+    eski-anadolu: çift
+  bicimler:
+    tur: çift
+    gag: çift
+    crh: çift
+    aze: cüt
+    tuk: jübüt
+    uzb: juft
+    uig: cüp
+    kaz: jup
+    kir: jup
+    kaa: jup
+    kum:
+      bicim: jut
+      tercih: 0.5
+- kok: par
+  koken: alıntı:ru
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/par.yaml).
+  bicimler:
+    tat: par
+    bak: par
+    chv:
+      bicim: par
+      tercih: 0.5
+    kaz:
+      bicim: par
+      tercih: 0.25
+    uig:
+      bicim: par
+      tercih: 0.5
+    uzb:
+      bicim: par
+      tercih: 0.5
+    sah: paara
+- kok: eş
+  koken: türkçe
+  ana_turkce: '*ẹ̄ĺ'
+  kaynak: clauson; elegant-lexicon; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eş.yaml).
+  bicimler:
+    tat:
+      bicim: iş
+      tercih: 0.5
+    bak:
+      bicim: iş
+      tercih: 0.5
+    uig:
+      bicim: eş
+      tercih: 0.5
+- kok: ikiz
+  koken: türkçe
+  ana_turkce: '*ẹk(k)iŕ'
+  kayma: Asıl anlamı 'ikiz (birlikte doğan)' (Clauson, ekkiz; Grønbech, egiz; Dankoff & Kelly, ekkiz).
+  kaynak: clauson; yeni-tarama-sozlugu; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ikiz.yaml).
+  tarihi:
+    eski-anadolu: ikiz
+  bicimler:
+    chv:
+      bicim: yĕkĕr
+      tercih: 0.5
+      miras: true
+- kok: măşăr
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/măşăr.yaml).
+  bicimler:
+    chv: măşăr
+- kok: tügöy
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tügöy.yaml).
+  bicimler:
+    kir:
+      bicim: tügöy
+      tercih: 0.5
+- kok: töy
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/töy.yaml).
+  bicimler:
+    atv: töy
+- kok: ejeş
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ejeş.yaml).
+  bicimler:
+    tyv: ejeş
+- kok: çer-çift
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çer-çift.yaml).
+  bicimler:
+    kum: çer
+- kok: tay-çift
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tay-çift.yaml).
+  bicimler:
+    tuk:
+      bicim: tay
+      tercih: 0.5
+yok: []
+tarihi_yok: []
