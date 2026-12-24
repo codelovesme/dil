@@ -44,8 +44,8 @@ kokler:
       bicim: kele
       tercih: 0.25
 - kok: çugaala
-  koken: türkçe
-  kaynak: savelyev-turkic
+  koken: alıntı:mn
+  kaynak: savelyev-turkic; wiktionary-sozluk
   not: Tanıklar sözlük maddesinde (sozluk/kok/çugaala.yaml).
   bicimler:
     tyv: çugaala

@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bayke
+anlam: ağabey; amca
+koken: belirsiz
+kavramlar:
+- agabey
+- amca
+etimoloji: Wiktionary бай + аке diye böler. İkinci öge ağa/aka ailesindense Moğolcaya gider; bu yüzden
+  belirsiz.
+kaynak: wiktionary-madde; apertium
+
+taniklar:
+  - {dil: kir, bicim: bayke, yazi: байке, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-kir.kir.lexc: anlamı "elder brother"; apertium-kaz-kir: аға → байке; Wiktionary, байке maddesi', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, apertium, wiktionary-madde]}}
+  - {dil: kir, bicim: bayke, yazi: байке, kaynak: apertium; wiktionary-madde, atif: 'apertium-tur-kir: amca → байке; Wiktionary, байке maddesi', anlam: amca; ağabey, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [wiktionary-madde]}}
+
+yok:
+  kjh: yerine aca (eçi)
+  cjs: yerine aça (eçi)
+  atv: yerine aca (eçi)
+  kim: yerine ağa (aga)
+  chv: yerine piççe (eçi)
+  tur: yerine ağabey (aga)
+  gag: yerine aga (aga)
+  tuk: yerine aga (aga)
+  crh: yerine ağa (aga)
+  kum: yerine ağa (aga)
+  nog: yerine ağa (aga)
+  kaz: yerine ağa (aga)
+  kaa: yerine ajağa (aga)
+  tat: yerine abıy (abıy)
+  bak: yerine ağay (aga)
+  uzb: yerine aka (aga)
+  uig: yerine aka (aga)
+  ybe: yerine aka (aga)
+  alt: yerine aga (aga)
+  tyv: yerine akı (aga)
+  sah: yerine ubay (ubay)
+  dlg: yerine ubay (ubay)
+  aze: yerine böyük kardaş (karındaş)
+tarihi_yok: {}

@@ -1,0 +1,47 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: atlan
+anlam: ata binmek; yola çıkmak
+koken: türkçe
+kavramlar:
+- bin-fiil
+etimoloji: at 'at' + -la-n- (Clauson).
+kaynak: clauson; dankoff-kelly; wilkens-eski-uygurca; gronbech-kuman; yeni-tarama-sozlugu; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: atlan, atif: 'Wilkens 2021, madde atlan-: “(aufs Pferd) steigen”', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: atlan, atif: 'Dankoff & Kelly, dizin atlan-, s. 133', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: atlan, atif: 'Grønbech, Kuman sözlüğü, madde atlan-; 22, 1-3 (''equitare'')', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: atlan, atif: 'Clauson 1972, madde atlan-; İd. 15', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: atlan, atif: 'Clauson 1972, madde atlan-; Qutb 15', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: atlan, atif: 'Clauson 1972, madde atlan-; San. 29v. 28', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: atlan, atif: 'Yeni Tarama Sözlüğü, madde atlanmak: “ata binmek”', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tat, bicim: atlan, yazi: атлан, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "ride"; apertium-tat-eng: mount; apertium-kaz-tat: мін', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: bak, bicim: atlan, yazi: атлан, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: атлан', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: atlan, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', not: Apertium yalnız biçimi gösterir., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: atlan, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: Apertium yalnız biçimi gösterir., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: atlan, yazi: ئاتلان, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: atlan', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tur, bicim: atlan, kaynak: apertium, atif: 'apertium-tur.tur.lexc: sözlükte var', not: Eskimiş; bugün 'atlanmak' başka anlamdadır., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: utlan, yazi: утлан, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: ata bin', not: 'ут ''at'' + -лан-. ут mirastır, ama türemenin Ortak Türkçeyle ortak mı koşut mu olduğu, ya da Tatarca атлан-''a göre mi kurulduğu bilinmiyor.', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  aze: yerine min (bin)
+  gag: yerine pin (bin)
+  tuk: yerine mün (bin)
+  slr: yerine min (bin)
+  kum: yerine min (bin)
+  krc: yerine min (bin)
+  kdr: yerine min (bin)
+  nog: yerine min (bin)
+  kaz: yerine min (bin)
+  kir: yerine min (bin)
+  uzb: yerine min (bin)
+  ybe: yerine min (bin)
+  alt: yerine min (bin)
+  atv: yerine mün (bin)
+  kjh: yerine mün (bin)
+  cjs: yerine mün (bin)
+  tyv: yerine mun (bin)
+  kim: yerine mun (bin)
+  sah: yerine miin (bin)
+  dlg: yerine miin (bin)
+tarihi_yok: {}

@@ -1,0 +1,97 @@
+kavram: abla
+ingilizce: elder sister (older sister)
+anlam: Kişiden büyük kız kardeş.
+dogrulandi: false
+kokler:
+- kok: eke
+  koken: türkçe
+  ana_turkce: '*eke'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-ana-turkce; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eke.yaml).
+  tarihi:
+    otk: eke
+    xqa: eke
+  bicimler:
+    chv:
+      bicim: akka
+      miras: true
+    alt:
+      bicim: eye
+      tercih: 0.5
+    cjs: eye
+    tuk:
+      bicim: eke
+      tercih: 0.25
+- kok: içe
+  koken: türkçe
+  ana_turkce: '*ẹčä'
+  kaynak: savelyev-turkic; clauson; dankoff-kelly; wilkens-eski-uygurca; apertium; wiktionary-madde; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/içe.yaml).
+  tarihi:
+    xqa: eçe
+    otk: eçe
+  bicimler:
+    kir: eje
+    uig: aça
+    tuk:
+      bicim: eje
+      tercih: 0.5
+    alt: eye
+    ybe:
+      bicim: açı
+      tercih: 0.5
+- kok: apa-abla
+  koken: türkçe
+  ana_turkce: '*apa'
+  kaynak: wiktionary-ana-turkce; starling; clauson; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/apa-abla.yaml).
+  tarihi:
+    chg: apa
+  bicimler:
+    tur: abla
+    kaz: äpke
+    kaa: apa
+    tat: apa
+    bak: apay
+    uzb: opa
+    chv:
+      bicim: appa
+      odunc: tat
+- kok: bacı
+  koken: türkçe
+  ana_turkce: '*bāča'
+  kaynak: starling; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bacı.yaml).
+  bicimler:
+    aze: böyük bacı
+    kum: baciw
+    kjh: pice
+    tuk: bacı
+- kok: egeçi
+  koken: alıntı:mn
+  kaynak: clauson; wiktionary-madde; abuska-atalay; seyh-suleyman-durgut; gronbech-kuman; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/egeçi.yaml).
+  tarihi:
+    chg: ekeçi
+  bicimler:
+    sah: ağas
+    krc: egeç
+    tuk:
+      bicim: ekeci
+      tercih: 0.5
+- kok: ugba
+  koken: belirsiz
+  kaynak: apertium; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ugba.yaml).
+  bicimler:
+    tyv: ugba
+- kok: hädä
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hädä.yaml).
+  bicimler:
+    uig:
+      bicim: hädä
+      tercih: 0.5
+yok: []
+tarihi_yok: []

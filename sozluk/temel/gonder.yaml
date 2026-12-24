@@ -1,0 +1,139 @@
+kavram: gönder-
+ingilizce: send
+anlam: Bir yere yollamak.
+dogrulandi: false
+kokler:
+- kok: ıd
+  koken: türkçe
+  ana_turkce: '*ɨ̄d-'
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ıd.yaml).
+  tarihi:
+    otk: ıd
+    xqa: ıd
+    qwm: ıy
+    chg: ıd
+  bicimler:
+    sah: ııt
+    dlg: ııt
+    tyv: ıt
+    kim: ıt
+    kjh: ıs
+    cjs: ıs
+    alt: iy
+    kir:
+      bicim: iy
+      tercih: 0.25
+    krc:
+      bicim: iy
+      tercih: 0.25
+    kdr:
+      bicim: iy
+      tercih: 0.5
+    tuk:
+      bicim: ıy
+      tercih: 0.25
+    chv:
+      bicim: yar
+      miras: true
+- kok: yiber
+  koken: türkçe
+  kaynak: clauson; starling; wiktionary-madde; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yiber.yaml).
+  tarihi:
+    chg: yiber
+  bicimler:
+    kaz: jiber
+    kaa: jiber
+    kir: jiber
+    tat: cibär
+    bak: yebär
+    nog: yiber
+    kum: yiber
+    krc: ciber
+    crh: yiber
+    kdr: yeber
+    uzb: yubor
+    uig:
+      bicim: ebär
+      tercih: 0.25
+    tuk: iber
+    alt:
+      bicim: iye ber
+      tercih: 0.5
+- kok: yolla
+  koken: türkçe
+  kaynak: clauson; yeni-tarama-sozlugu; apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yolla.yaml).
+  bicimler:
+    tur:
+      bicim: yolla
+      tercih: 0.5
+    aze:
+      bicim: yolla
+      tercih: 0.5
+    gag: yolla
+    crh: yolla
+    uig:
+      bicim: yolla
+      tercih: 0.5
+    uzb:
+      bicim: yolla
+      tercih: 0.5
+    kum:
+      bicim: yolla
+      tercih: 0.5
+    kaz:
+      bicim: jolda
+      tercih: 0.5
+    kaa:
+      bicim: jolla
+      tercih: 0.5
+    kir:
+      bicim: joldo
+      tercih: 0.5
+- kok: köndger
+  koken: türkçe
+  kayma: '''doğrultmak, doğru yola iletmek'' (Clauson; DLT).'
+  kaynak: clauson; yeni-tarama-sozlugu; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/köndger.yaml).
+  tarihi:
+    eski-anadolu: göndür
+  bicimler:
+    tur: gönder
+    aze: göndär
+    tuk:
+      bicim: gönder
+      tercih: 0.5
+- kok: viribi
+  koken: türkçe
+  kaynak: clauson; yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/viribi.yaml).
+  tarihi:
+    eski-anadolu: viribi
+  bicimler: {}
+- kok: ävät
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ävät.yaml).
+  bicimler:
+    uig: ävät
+- kok: jönät
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/jönät.yaml).
+  bicimler:
+    kir:
+      bicim: jönöt
+      tercih: 0.5
+    uzb:
+      bicim: jönat
+      tercih: 0.5
+    kaz:
+      bicim: jönelt
+      tercih: 0.5
+    kaa:
+      bicim: jönelt
+      tercih: 0.5
+yok: []
+tarihi_yok: []

@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: abıy
+anlam: ağabey
+koken: belirsiz
+kavramlar:
+- agabey
+- amca
+etimoloji: Okunan kaynaklar kökenini vermiyor. aba + -y (Sahaca ubay gibi) olabilir; kanıtlanmadı.
+kaynak: apertium; wiktionary-madde; wiktionary-sozluk
+
+taniklar:
+  - {dil: tat, bicim: abıy, yazi: абый, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-tat.tat.lexc: sözlükte var; apertium-tat-tur: абый → ağabey; Wiktionary, абый maddesi', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: tat, bicim: abzıy, yazi: абзый, kaynak: wiktionary-madde, atif: 'Wiktionary, абзый maddesi', anlam: ağabey; amca, denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
+  - {dil: bak, bicim: abıy, yazi: абый, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', not: Apertium anlam vermez., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: abzıy, yazi: абзый, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: абзый → uncle', anlam: amca; ağabey, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: abıy, yazi: абый, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-rus: абый → дядя', anlam: amca; ağabey, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  kjh: yerine aca (eçi)
+  cjs: yerine aça (eçi)
+  atv: yerine aca (eçi)
+  kim: yerine ağa (aga)
+  chv: yerine piççe (eçi)
+  tur: yerine ağabey (aga)
+  gag: yerine aga (aga)
+  tuk: yerine aga (aga)
+  crh: yerine ağa (aga)
+  kum: yerine ağa (aga)
+  nog: yerine ağa (aga)
+  kaz: yerine ağa (aga)
+  kaa: yerine ajağa (aga)
+  kir: yerine bayke (bayke)
+  uzb: yerine aka (aga)
+  uig: yerine aka (aga)
+  ybe: yerine aka (aga)
+  alt: yerine aga (aga)
+  tyv: yerine akı (aga)
+  sah: yerine ubay (ubay)
+  dlg: yerine ubay (ubay)
+  aze: yerine böyük kardaş (karındaş)
+tarihi_yok: {}

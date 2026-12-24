@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: er-erken
+anlam: erken
+koken: türkçe
+ana_turkce: '*ẹ̄r'
+kavramlar:
+- erken
+etimoloji: '*ẹ̄r ''erken''; Türkmence ir, Çuvaşça ir ve Eski Anadolu Türkçesi er yalın kökü sürdürür,
+  erte de bu kökten türer. Dankoff & Kelly ve StarLing DLT''deki erkenin ''erkenden'' sözünü buraya koyar.
+  Türkçe erken''i Wiktionary er- ''olmak'' fiilinden (erken ''iken'') getirir; Ana Türkçe *ēr sayfası
+  ise iki kökü birbirinden ayırır.'
+kaynak: starling; wiktionary-ana-turkce; dankoff-kelly; apertium; yeni-tarama-sozlugu
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: erken, atif: 'Dankoff & Kelly 1985, dizin, madde *er: ärkänin 196', not: 'Metinde araç hâliyle: erkenin ''erkenden''; okunuşu Dankoff & Kelly soru işaretiyle verir.', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: er, atif: 'Yeni Tarama Sözlüğü, madde er (II), [ir]', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: ir, atif: 'Abuşka (Atalay), madde ir: "erken demekdir"', denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: tur, bicim: erken, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "early"; Wiktionary, ''early'' maddesinin çeviri tablosu; Wiktionary, ''erken'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: erkän, yazi: erkən, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; apertium-tur-aze: erken; Wiktionary, ''early'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: gag, bicim: erken, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''erken'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: ir, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "early"; Wiktionary, ''early'' maddesinin çeviri tablosu; StarLing turcet, *ẹ̄r', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: slr, bicim: er, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/ēr', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: ir, yazi: ир, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-chv-tur: erken; apertium-tat-chv: иртә; Reconstruction:Proto-Turkic/ēr; StarLing turcet, *ẹ̄r', not: '''Sabah'' anlamı da vardır. Wiktionary Volga Bulgarcası er üzerinden miras sayar; z/ş içermediği için ses ölçütü yok.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: dlg, bicim: erçin, kaynak: starling, atif: 'StarLing turcet, *ẹ̄r', not: Yapısı açıklanmıyor., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  kaz: yerine erte (erte)
+  kir: yerine erte (erte)
+  kaa: yerine erte (erte)
+  nog: yerine erte (erte)
+  kum: yerine erte (erte)
+  krc: yerine ertde (erte)
+  crh: yerine erte (erte)
+  kdr: yerine erte (erte)
+  tat: yerine irtä (erte)
+  bak: yerine irtä (erte)
+  uzb: yerine erta (erte)
+  alt: yerine erte (erte)
+  tyv: yerine erte (erte)
+  ybe: yerine erte (erte)
+  sah: yerine erdä (erte)
+  uig: yerine baldur (baldur)
+tarihi_yok: {}

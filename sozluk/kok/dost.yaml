@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: dost
+anlam: dost, arkadaş
+koken: alıntı:fa
+kavramlar:
+- arkadas
+etimoloji: Farsça dūst 'dost, sevgili' (Wiktionary, dost ve дост maddeleri).
+kaynak: wiktionary-sozluk; gronbech-kuman; northeuralex; apertium
+
+taniklar:
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: dost, atif: 'Grønbech, Kuman sözlüğü, madde dost; 130, 33', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: tur, bicim: dost, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "friend"; apertium-tur-kir: дос; NorthEuraLex 251_friend; Wiktionary, ''friend'' maddesinin çeviri tablosu; Wiktionary, ''dost'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: dost, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: anlamı "friend"; apertium-aze-tur: dost; NorthEuraLex 251_friend; Wiktionary, ''friend'' maddesinin çeviri tablosu; Wiktionary, ''dost'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: dost, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: anlamı "friend"; Wiktionary, ''friend'' maddesinin çeviri tablosu; Wiktionary, ''dost'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: döst, yazi: doʻst, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "friend"; apertium-uzb-tur: arkadaş; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: dost, yazi: دوست, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: anlamı "friend"; apertium-uig-tur: arkadaş; apertium-uig-kaz: дос; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaz, bicim: dos, yazi: дос, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "friend"; apertium-kaz-eng: friend; apertium-kaz-rus: друг; NorthEuraLex 251_friend; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: kir, bicim: dos, yazi: дос, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-kir-tur: arkadaş; apertium-kir-kaz: дос; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: dos, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaa-kaz: дос', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: dos, yazi: дос, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "друг"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: dost, yazi: дост, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: anlamı "друг I, приятель"; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tat, bicim: dus, yazi: дус, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: friend; apertium-tat-rus: друг; NorthEuraLex 251_friend; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: dus, yazi: дуҫ, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-bak-tat: Дус; NorthEuraLex 251_friend; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: chv, bicim: tus, yazi: тус, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-rus: друг; apertium-chv-tur: arkadaş; NorthEuraLex 251_friend; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: crh, bicim: dost, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "друг"; apertium-crh-tur: dost; Wiktionary, ''friend'' maddesinin çeviri tablosu; Wiktionary, ''dost'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: gag, bicim: dost, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tyv: yerine eş (eş)
+  alt: yerine yoldoş (yoldaş)
+  atv: yerine eş (eş)
+  kim: yerine eş (eş)
+  sah: yerine doğor (doğor)
+  dlg: yerine atas (adaş)
+  kjh: yerine arğıs (arkış)
+  cjs: yerine arğış (arkış)
+  krc: yerine nöger (nöker)
+tarihi_yok: {}

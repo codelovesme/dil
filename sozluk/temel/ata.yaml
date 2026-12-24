@@ -47,9 +47,9 @@ kokler:
     klj: baaba
     tur: baba
 - kok: aga
-  koken: türkçe
+  koken: belirsiz
   ana_turkce: '*aka'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk
   not: Tanıklar sözlük maddesinde (sozluk/kok/aga.yaml).
   bicimler:
     dlg: aga

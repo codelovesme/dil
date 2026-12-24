@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: oran
+anlam: ülke, yer
+koken: alıntı:mn
+kavramlar:
+- ulke
+etimoloji: Moğolca oron 'yer' (Wiktionary, оран).
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: tyv, bicim: oran, yazi: оран, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: anlamı "страна"; Wiktionary, ''оран'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  tat: yerine il (el)
+  bak: yerine il (el)
+  kaz: yerine el (el)
+  kaa: yerine el (el)
+  kir: yerine ölkö (ülke)
+  uig: yerine äl (el)
+  kum: yerine ülke (ülke)
+  aze: yerine ölkä (ülke)
+  tur: yerine ülke (ülke)
+  uzb: yerine ölka (ülke)
+  tuk: yerine yurt (yurt)
+  alt: yerine yurt (yurt)
+  krc: yerine curt (yurt)
+  kdr: yerine uluş (uluş)
+  chv: yerine şĕr şıv (yer-sub)
+  crh: yerine memleket (memleket)
+  gag: yerine ülke (ülke)
+  sah: yerine doydu (doydu)
+  dlg: yerine doydu (doydu)
+tarihi_yok: {}

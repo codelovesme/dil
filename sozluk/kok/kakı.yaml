@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kakı
+anlam: öfkelenmek, azarlamak
+koken: türkçe
+ana_turkce: '*KAkɨ-'
+kavramlar:
+- ofkelen
+etimoloji: Eski Türkçe kakı- 'öfkelenmek' (Clauson; StarLing).
+kaynak: clauson; starling; wilkens-eski-uygurca; dankoff-kelly; yeni-tarama-sozlugu; seyh-suleyman-durgut
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kakı, atif: 'Wilkens 2021, madde kakı-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kakı, atif: 'Dankoff & Kelly 1985, dizin, madde qaqi- 563', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: clauson, bicim: kakı, anlam: azarlamak, kavram_disi: true, atif: 'Clauson 1972, madde kakı:- (CCI, CCG)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: kakı, atif: 'Clauson 1972, madde kakı:-; Kutb 131', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: kakı, anlam: 'darılmak, azarlamak', atif: 'Şeyh Süleyman, Lügat-i Çağatay (Durgut 1995), madde kakımak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: kakı, atif: 'Yeni Tarama Sözlüğü, madde kakımak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: kakı, kaynak: starling, atif: 'StarLing turcet, *KAkɨ-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tuk, bicim: kakı, kaynak: starling, atif: 'StarLing turcet, *KAkɨ-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kdr, bicim: kakı, kaynak: starling, atif: 'StarLing turcet, *KAkɨ-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  aze: yerine acıklan (açığ)
+  chv: yerine şillen (şilĕ)
+  gag: yerine kız (kız-fiil)
+  crh: yerine açuvlan (açığ)
+  sah: yerine kııhır (kız-fiil)
+  kaz: yerine aşulan (açığ)
+  kaa: yerine aşıwlan (açığ)
+  tat: yerine açulan (açığ)
+  bak: yerine asıulan (açığ)
+  kir: yerine açuulan (açığ)
+  kum: yerine açuvlan (açığ)
+  uig: yerine aççiklan (açığ)
+  uzb: yerine ğazablan (ğazab)
+  nog: yerine şamlan (çam)
+  alt: yerine açu (açığ)
+  krc: yerine çamlan (çam)
+  tyv: yerine xorada (xorada)
+tarihi_yok: {}

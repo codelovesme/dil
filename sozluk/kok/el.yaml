@@ -5,10 +5,12 @@ koken: türkçe
 ana_turkce: '*ẹ̄l'
 kavramlar:
 - halk
+- koy-yerlesim
+- ulke
 etimoloji: Eski Türkçede 'bağımsız bir hükümdarın yönettiği ülke'; Karahanlıcadan sonra 'ülkenin halkı,
   topluluk' (Clauson). Çuvaşça yal 'köy' mirastır; kök Ana Türkçeye gider.
 kaynak: clauson; starling; wiktionary-ana-turkce; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly;
-  yeni-tarama-sozlugu
+  yeni-tarama-sozlugu; apertium; northeuralex; wiktionary-sozluk
 
 taniklar:
   - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: el, atif: 'Wilkens 2021, madde el', anlam: 'memleket, imparatorluk, devlet', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
@@ -38,6 +40,19 @@ taniklar:
   - {dil: krc, bicim: el, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: "село"; Reconstruction:Proto-Turkic/ǟl', yazi: эл, anlam: köy, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: chv, bicim: yal, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ǟl; StarLing turcet, *ēl', yazi: ял, anlam: köy, not: Miras biçim., kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
   - {dil: tur, bicim: il, kaynak: apertium, atif: 'apertium-tur.tur.lexc: "province"', anlam: 'il, vilayet', kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: el, atif: 'Wilkens 2021, madde el', anlam: 'memleket, devlet', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: el, atif: 'Clauson 1972, madde 1 é:l', anlam: bağımsız ülke, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: el, atif: DLT 36, anlam: 'ülke, il', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: il, atif: 'Yeni Tarama Sözlüğü, madde il', anlam: 'memleket, ülke, yurt', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: chv, bicim: yal, yazi: ял, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''ял'' maddesi; StarLing turcet, *ēl', anlam: 'halk, topluluk', kavram_disi: true, not: 'Miras biçim; Wiktionary ял 2 (Tekin 1988, 190-191).', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kaz, bicim: el, yazi: ел, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "country,nation"; apertium-kaz-eng: country; apertium-kaz-rus: страна; Wiktionary, ''country'' maddesinin çeviri tablosu; Wiktionary, ''ел'' maddesi', anlam: ülke; halk, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: el, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaa-kaz: ел', anlam: ülke; halk, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: el, yazi: эл, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "nation"; apertium-kir-kaz: ел', anlam: ülke; halk, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: äl, yazi: ئەل, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: ülke; apertium-uig-kaz: ел; Wiktionary, ''country'' maddesinin çeviri tablosu', anlam: ülke; halk, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kum, bicim: el, yazi: эл, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: sözlükte var; Wiktionary, ''country'' maddesinin çeviri tablosu', anlam: ülke; halk, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: el, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''country'' maddesinin çeviri tablosu', anlam: ülke; halk, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: il, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''country'' maddesinin çeviri tablosu', anlam: ülke (eski), denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: el, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: anlamı "nation"', anlam: ülke; halk, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
 
 yok:
   tyv: yerine çon (çon)

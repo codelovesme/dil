@@ -4,11 +4,17 @@ anlam: konuşmak
 koken: türkçe
 kavramlar:
 - soyle
+- konus
 etimoloji: 'Türkiye Türkçesinde kon- ''konmak'' + -uş-: ''birlikte konmak, görüşmek''ten. Denetlenmedi.'
-kaynak: northeuralex
+kaynak: northeuralex; apertium; wiktionary-madde; clauson
 
 taniklar:
   - {dil: tur, bicim: konuş, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''speak'': konuşmak; apertium-tur.tur.lexc: anlamı "talk"; tatoeba tur_sentences: 141 kez; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: konuş, atif: 'Clauson 1972, madde künüş- (sonunda); İd. 74', anlam: komşu olmak, kavram_disi: true, not: cāwara. 'Birlikte konmak' kökeniyle uyumlu ara anlam., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: konuş, atif: 'Tarama Sözlüğü, madde konuşmak', anlam: 'birbirinin yakını, arkadaşı olmak', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: crh, bicim: konuş, yazi: qonuş, kaynak: apertium, atif: 'apertium-crh-tur: konuş', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: gag, bicim: konuş, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: Apertium anlamı yazmıyor., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: aze, bicim: konuş, yazi: qonuş, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 225_talk; Wiktionary, ''converse'' maddesinin çeviri tablosu', not: NorthEuraLex qonuşma adını verir; Wiktionary (konuşmak) Türkçeden alınmış şiir ve ağız kelimesi sayar., denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
 
 yok: {}
 tarihi_yok: {}

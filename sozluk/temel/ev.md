@@ -26,6 +26,8 @@
 | [tura](../kok/tura.md) | türkçe | -0.41 (*tura*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%35, *tura*) |  |
 | [yurt](../kok/yurt.md) | türkçe | -0.36 (*şurt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şurt*) |  |
 
+- ⚠ *tura* kökünün anlamı bu kavrama sonradan kaymış: asıl anlam 'siper, kale' (Clauson, 2 tura:); 'ev' anlamı Sibirya'da sonradan. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
+
 **Büyük topluluklarda *ev* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %56, Başkurtça %56, Kumukça %56, Karaçay-Malkarca %56, Kazakça %56, Karakalpakça %56, Sibirya Tatarcası %56, Kırgızca %56, Özbekçe %56, Uygurca %56, Tuvaca %56, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Kırım Tatarcası %100.
 
 ## Ağaç üzerinde seçimler

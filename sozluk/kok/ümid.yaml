@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ümid
+anlam: umut
+koken: alıntı:fa
+kavramlar:
+- um
+etimoloji: Farsça umīd. Clauson ve StarLing um- ile karıştığını söyler; Türkmence, Gagavuzca, Karayca
+  ve Kumukça biçimler StarLing'e göre kesin Farsçadır. Türkçe umut'ta um- kökünün payı tartışmalıdır.
+kaynak: starling; apertium; wiktionary-sozluk; gronbech-kuman
+
+taniklar:
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: ömed, anlam: umut, atif: 'Grønbech, Kuman sözlüğü, madde ömed; 70, 14', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: tur, bicim: umut et, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; apertium-tur.tur.lexc: anlamı "hope"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: aze, bicim: ümid et, yazi: ümid, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; apertium-tur-aze: umut et', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: umıt et, yazi: umyt, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; apertium-tuk.tuk.lexc: anlamı "hope"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: gag, bicim: umutlan, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: ümitten, yazi: үміттен, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; apertium-kaz-rus: надеяться', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: ümitlen, yazi: úmitlen, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: ümüttön, yazi: үмүттөн, kaynak: apertium, atif: 'apertium-tur-kir: um; apertium-kir.kir.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: ömetlän, yazi: өметлән, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "to hope"; apertium-tat-rus: надеяться', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: bak, bicim: ömötlän, yazi: өмөтлән, kaynak: apertium, atif: 'apertium-tat-bak: өметлән; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: ĕmĕtlen, yazi: ӗмӗтлен, kaynak: apertium, atif: 'apertium-chv-tat: өметлән; apertium-chv-tur: um; ümit etmek', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: umid kıl, yazi: umid, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; apertium-tur-uzb: um', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: ümid kıl, yazi: ئۈمىد قىل, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kum, bicim: umut, yazi: умут, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "надежда, мечта"', anlam: umut, not: İsim., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: umut, yazi: умут, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "надежда"', anlam: umut, not: İsim., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  crh: yerine um (um)
+  kdr: yerine um (um)
+  kjh: yerine umzan (um)
+  alt: yerine ijen (ışan)
+  tyv: yerine idege (itege)
+  sah: yerine eren (eren-um)
+  dlg: yerine erebil (eren-um)
+tarihi_yok: {}

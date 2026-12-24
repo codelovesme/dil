@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: eren-um
+anlam: umut bağlamak
+koken: belirsiz
+kavramlar:
+- um
+etimoloji: Wiktionary Sahaca eren-'i erey sözüne bağlar; onun kökeni gösterilmemiş.
+kaynak: wiktionary-madde; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: sah, bicim: eren, yazi: эрэн, kaynak: wiktionary-madde; apertium, atif: 'Wiktionary, эрэн maddesi; apertium-sah.sah.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-madde, apertium], anlam: [wiktionary-madde]}}
+  - {dil: dlg, bicim: erebil, yazi: эрэбил, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu', anlam: umut, not: İsim. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine um (um)
+  aze: yerine ümid et (ümid)
+  crh: yerine um (um)
+  gag: yerine umutlan (ümid)
+  kdr: yerine um (um)
+  kir: yerine ümüttön (ümid)
+  uzb: yerine umid kıl (ümid)
+  tat: yerine ömetlän (ümid)
+  kjh: yerine umzan (um)
+  tuk: yerine umıt et (ümid)
+  kaz: yerine ümitten (ümid)
+  kaa: yerine ümitlen (ümid)
+  bak: yerine ömötlän (ümid)
+  chv: yerine ĕmĕtlen (ümid)
+  uig: yerine ümid kıl (ümid)
+  kum: yerine umut (ümid)
+  krc: yerine ışan (ışan)
+  alt: yerine ijen (ışan)
+  tyv: yerine idege (itege)
+tarihi_yok: {}

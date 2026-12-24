@@ -148,14 +148,17 @@ Kavramları seç: `sozluk/SIRA.md`'de olmayanlar, sık kullanılanlar önce. Anl
 - Her ajana şunlar yazılır: bu skill'in yolu ve "yalnız A bölümü"; kavram listesi (dosya adı, ad,
   İngilizce, Rusça, anlam cümlesi, grup); paket klasörünün tam yolu; "`sozluk/`, `kaynaklar/` ve
   git'e dokunma, alt ajan açma"; rapor biçimi (A7).
+- Ajanların kullanım sınırına takılması olağandır (on ajan bir saatte sınırı doldurabilir). İşleri
+  kaybolmaz: aynı ajana "kaldığın yerden devam et" iletisi gönder. Biten grubu bekletme, hemen yaz ve gönder.
 - Ağ istekleri `kelime_ara.py` içinde kilitlidir; ajanlar siteleri kendi `curl`leriyle yormasın.
 
 ## B3. Denetim (ajanın sözüne güvenme)
 
 1. Bütün paketleri birlikte sına: `python3 araclar/kelime_ekle.py --dene <geçici>/paket/*.yaml`
 2. İki pakette **aynı kök farklı adla** açılmış mı? (*tüz* / *düz*) Birleştir.
-3. Örnekleme: her ajandan en az iki tarihî atfı ve iki `koken: türkçe` kararını kaynağına bakarak
-   doğrula. Clauson, DLT, Wilkens ve Grønbech atıfları otomatik sınanmaz.
+3. Tarihî atıflarda araç yalnız biçimin metinde geçip geçmediğine bakar. Her ajandan en az iki tarihî
+   atfı ve iki `koken: türkçe` kararını kaynağına bakarak
+   doğrula. Var olan kökün kökeni pakettekinden farklıysa ("DİKKAT") kararı sen ver ve kök dosyasını düzelt.
 4. Çuvaşça `miras: true` olanların ve Hedef 2'yi tek başına belirleyen tanıkların hepsine bak.
 5. `bilgi` tanığı çok olan paketi geri gönder.
 

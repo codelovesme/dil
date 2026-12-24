@@ -1,0 +1,182 @@
+kavram: taşı-
+ingilizce: carry
+anlam: Bir şeyi bir yerden başka yere götürmek.
+dogrulandi: false
+kokler:
+- kok: taşu
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; wilkens-eski-uygurca; savelyev-turkic; wiktionary-madde; apertium; northeuralex;
+    wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/taşu.yaml).
+  tarihi:
+    otk: taşu
+    xqa: taşu
+    qwm: taşı
+    chg: taşı
+  bicimler:
+    tur: taşı
+    aze: daşı
+    gag: taşı
+    tuk: daşa
+    slr: taşı
+    uzb: taşi
+    uig: toşu
+    kaz:
+      bicim: tası
+      tercih: 0.5
+    kaa:
+      bicim: tası
+      tercih: 0.5
+    kir: taşı
+    tat: taşı
+    bak:
+      bicim: taşı
+      tercih: 0.5
+    alt: tajı
+    tyv:
+      bicim: dajı
+      tercih: 0.5
+    sah: tas
+- kok: elt
+  koken: türkçe
+  ana_turkce: '*ẹl-t-'
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; savelyev-turkic; yeni-tarama-sozlugu;
+    apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/elt.yaml).
+  tarihi:
+    otk: elt
+    xqa: elet
+    qwm: elt
+    chg: elt
+    eski-anadolu: ilet
+  bicimler:
+    krc: elt
+    kdr: elt
+    kum:
+      bicim: elt
+      tercih: 0.5
+    nog:
+      bicim: elte
+      tercih: 0.5
+    dlg: ilt
+    sah:
+      bicim: ilt
+      tercih: 0.5
+    ybe:
+      bicim: elt
+      tercih: 0.5
+    tuk:
+      bicim: elt
+      tercih: 0.5
+    tat:
+      bicim: ilt
+      tercih: 0.5
+    bak:
+      bicim: ilt
+      tercih: 0.5
+    uzb:
+      bicim: elt
+      tercih: 0.25
+    uig:
+      bicim: ilt
+      tercih: 0.25
+    tur:
+      bicim: ilet
+      tercih: 0.25
+    chv:
+      bicim: leş
+      tercih: 0.5
+      miras: true
+- kok: kötür
+  koken: türkçe
+  ana_turkce: '*köt(ü)r-'
+  kaynak: savelyev-turkic; starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; yeni-tarama-sozlugu;
+    apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kötür.yaml).
+  tarihi:
+    otk: kötür
+    xqa: kötür
+    qwm: kötür
+    eski-anadolu: götür
+  bicimler:
+    ybe: kötür
+    tuk:
+      bicim: göter
+      tercih: 0.5
+    slr:
+      bicim: kot
+      tercih: 0.5
+    uzb:
+      bicim: kötar
+      tercih: 0.5
+- kok: alıp bar
+  koken: türkçe
+  kaynak: savelyev-turkic; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/alıp bar.yaml).
+  bicimler:
+    bak: alıp bar
+    kum: alıp bar
+    nog: alıp bar
+    kaa: alıp bar
+    sty-baraba: alıp bar
+    kir:
+      bicim: alıp bar
+      tercih: 0.5
+    kaz:
+      bicim: apar
+      tercih: 0.5
+    uig:
+      bicim: apar
+      tercih: 0.5
+    aze:
+      bicim: apar
+      tercih: 0.5
+    tur:
+      bicim: apar
+      tercih: 0.25
+    alt:
+      bicim: apar
+      tercih: 0.5
+    atv: apar
+    cjs: apar
+- kok: alıp yür
+  koken: türkçe
+  kaynak: savelyev-turkic; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/alıp yür.yaml).
+  bicimler:
+    kaz: alıp jür
+    tyv: ap çoru
+- kok: yüd
+  koken: türkçe
+  ana_turkce: '*yü-'
+  kaynak: clauson; starling; wilkens-eski-uygurca; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yüd.yaml).
+  tarihi:
+    otk: yüd
+    xqa: yüd
+  bicimler:
+    alt:
+      bicim: yüy
+      tercih: 0.25
+    sah:
+      bicim: sük
+      tercih: 0.25
+- kok: yükle
+  koken: türkçe
+  ana_turkce: '*yǖkle-'
+  kaynak: clauson; wiktionary-madde; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yükle.yaml).
+  bicimler:
+    chv:
+      bicim: şĕkle
+      miras: true
+- kok: yăt
+  koken: belirsiz
+  kaynak: northeuralex; savelyev-turkic; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yăt.yaml).
+  bicimler:
+    chv:
+      bicim: yăt
+      tercih: 0.5
+yok: []
+tarihi_yok: []

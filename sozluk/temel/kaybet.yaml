@@ -1,0 +1,91 @@
+kavram: kaybet-, yitir-
+ingilizce: lose
+anlam: Elindekini bulamaz olmak, yitirmek.
+dogrulandi: false
+kokler:
+- kok: yitür
+  koken: türkçe
+  ana_turkce: '*jit-'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; northeuralex; wiktionary-sozluk;
+    apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yitür.yaml).
+  tarihi:
+    otk: yitür
+    xqa: yitür
+    chg: itür
+    qwm: yitir
+    eski-anadolu: yitür
+  bicimler:
+    tur:
+      bicim: yitir
+      tercih: 0.5
+    aze: itir
+    tuk: yitir
+    gag: itir
+    uzb:
+      bicim: yitir
+      tercih: 0.25
+    kir:
+      bicim: jitir
+      tercih: 0.25
+    kaa:
+      bicim: jitir
+      tercih: 0.25
+    tyv: çidir
+    sah: süter
+    chv:
+      bicim: şĕter
+      miras: true
+- kok: yokat
+  koken: türkçe
+  kaynak: clauson; northeuralex; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yokat.yaml).
+  bicimler:
+    kaz: joğalt
+    kaa: joğalt
+    kir: jogot
+    tat: yugalt
+    bak: yuğalt
+    uzb: yökot
+    uig: yokat
+    alt: yogolt
+    chv:
+      bicim: şuxat
+      tercih: 0.5
+- kok: ıçğın
+  koken: türkçe
+  kayma: asıl anlam 'elinden kaçırmak, bırakmak' (Clauson; DLT I 253 'kuşu elinden kaçırdı').
+  kaynak: clauson; wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ıçğın.yaml).
+  tarihi:
+    otk: ıçğın
+    xqa: ıçğın
+  bicimler: {}
+- kok: yod
+  koken: türkçe
+  ana_turkce: '*jod-'
+  kayma: asıl anlam 'silmek, yok etmek' (Clauson; StarLing).
+  kaynak: clauson; starling; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yod.yaml).
+  bicimler:
+    crh: coy
+    tat:
+      bicim: cuy
+      tercih: 0.5
+- kok: kaybet
+  koken: alıntı:ar
+  kaynak: apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaybet.yaml).
+  bicimler:
+    tur: kaybet
+    aze:
+      bicim: keyb et
+      tercih: 0.25
+- kok: tas-kayıp
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tas-kayıp.yaml).
+  bicimler:
+    krc: tas et
+yok: []
+tarihi_yok: []

@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uhuy
+anlam: öğretmek, alıştırmak
+koken: belirsiz
+kavramlar:
+- ogret
+etimoloji: Sahaca. Kökeni okunan kaynaklarda bulunamadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: sah, bicim: uhuy, yazi: уһуй, kaynak: apertium, atif: 'apertium-sah.sah.lexc: anlamı "teach, train, habituate to"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine öğret (ögret)
+  aze: yerine öyrät (ögret)
+  gag: yerine üüret (ögret)
+  tuk: yerine öwret (ögret)
+  slr: yerine örget (ögret)
+  klj: yerine irgät (ögret)
+  crh: yerine ögret (ögret)
+  uum: yerine örget (ögret)
+  krc: yerine üret (ögret)
+  kdr: yerine ögret (ögret)
+  kum: yerine üyret (ögret)
+  kaz: yerine üyret (ögret)
+  kaa: yerine üyret (ögret)
+  kir: yerine üyröt (ögret)
+  alt: yerine üret (ögret)
+  atv: yerine ügret (ögret)
+  tat: yerine öyrät (ögret)
+  bak: yerine öyrät (ögret)
+  uzb: yerine örgat (ögret)
+  uig: yerine ögät (ögret)
+  dlg: yerine üöret (ögret)
+  tyv: yerine ööret (ögret)
+  kim: yerine ööret (ögret)
+  kjh: yerine ügret (ögret)
+  ybe: yerine yörğit (ögret)
+  chv: yerine vĕrent (ögret)
+tarihi_yok: {}

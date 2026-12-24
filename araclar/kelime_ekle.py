@@ -10,13 +10,15 @@ sozluk/SIRA.md, kaynaklar/wiktionary/ ve wiktionary-sayfalari.yaml. Sonra `denet
 Çıktıları (sayfalar, tablolar) üretmez: araclar/yayinla.py.
 
 Kaynak iddiaları sınanır: Apertium, NorthEuraLex, Savelyev, Wiktionary ve StarLing gösterilen her
-tanığın biçimi gerçekten o kaynakta mı? Değilse HATA. Clauson gibi OCR metinleri sınanamaz.
+tanığın biçimi gerçekten o kaynakta mı? Değilse HATA. Clauson gibi OCR metinlerinde biçim aranır;
+geçmiyorsa UYARI (anlamı ve doğru maddeyi yine insan ya da birleştiren denetler).
 """
 from __future__ import annotations
 
 import argparse
 import collections
 import csv
+import functools
 import hashlib
 import re
 import shutil
@@ -68,6 +70,25 @@ SAV = dict(Azeri="aze", Baraba="sty-baraba", Bashkir="bak", Chuvash="chv", Codex
 WK_KAYNAK = {"clauson": "clauson", "estja": "estja", "rasanen": "rasanen", "räsänen": "rasanen", "vewt": "rasanen",
              "dlt": "dlt", "nishanyan": "nisanyan", "nişanyan": "nisanyan", "sigtja": "tenishev", "sigtya": "tenishev",
              "tietze": "tietze", "wilkens": "wilkens-eski-uygurca"}
+
+
+# Tarihî kaynak → biçimin geçmesi beklenen metin (Clauson DLT, Codex ve TTS'yi de aktarır)
+TARIHI_METIN = {"clauson": ["clauson"], "dankoff-kelly": ["dankoff-kelly", "clauson"],
+                "gronbech-kuman": ["gronbech-de", "gronbech-tr", "clauson"], "yeni-tarama-sozlugu": ["tarama", "clauson"],
+                "wilkens-eski-uygurca": ["wilkens"], "seyh-suleyman-durgut": ["seyh-suleyman"], "abuska-atalay": ["abuska"]}
+SADE = str.maketrans("ışšçčğγöüäŋqxżw", "issccggouenkhzv")
+
+
+def sade(s: str) -> str:
+    """Çeviri yazı farklarını ve OCR aksanlarını siler: kaba karşılaştırma için."""
+    s = unicodedata.normalize("NFD", s.lower().translate(SADE))
+    s = "".join(c for c in s if not unicodedata.combining(c)).replace("ḏ", "d")
+    return re.sub(r" +", " ", re.sub(r"[^a-z ]", "", re.sub(r"[-\n]", " ", s)))
+
+
+@functools.lru_cache(None)
+def tarihi_metin(ad: str) -> str:
+    return sade((A.DEPO / "tarihi" / f"{ad}.txt").read_text(encoding="utf-8", errors="replace"))
 
 
 class Yazici(yaml.SafeDumper):
@@ -143,7 +164,7 @@ class Kanit:
                 s += A.wk_ham(m[1] + "/translations")
             if not m:
                 o.append("wiktionary-sozluk atfı biçimi: Wiktionary, '<sayfa>' maddesi…")
-            elif not any(g in s.lower() for g in govdeler):
+            elif m[1].lower() not in govdeler and not any(g in s.lower() for g in govdeler):
                 o.append(f"wiktionary-sozluk: '{yazi}' '{m[1]}' sayfasında yok")
         if "wiktionary-ana-turkce" in kay:
             m = re.search(r"Reconstruction:Proto-Turkic/([^\s;,)']+)", atif)
@@ -185,7 +206,7 @@ def sina(p: dict, b: S.Baglam, kanit: Kanit, kendi_kok=lambda k: S.KOK_DIZIN / f
             for a in ("anlam", "koken", "etimoloji", "kaynak"):
                 if not k.get(a):
                     hata.append(f"{yer}: '{a}' eksik (yeni kök)")
-            if not re.fullmatch(r"türkçe|belirsiz|alıntı:[a-z]{2,3}(-[a-z]+)?", str(k.get("koken", ""))):
+            if not re.fullmatch(r"türkçe|belirsiz|alıntı:(ar|fa|mn|zh|ru|sogd|fr|tunguz|[a-z]{2,8})", str(k.get("koken", ""))):
                 hata.append(f"{yer}: koken 'türkçe', 'belirsiz' ya da 'alıntı:<dil>' olmalı")
         if not k["taniklar"]:
             hata.append(f"{yer}: tanık yok")
@@ -211,6 +232,10 @@ def sina(p: dict, b: S.Baglam, kanit: Kanit, kendi_kok=lambda k: S.KOK_DIZIN / f
                 if not t.get("atif"):
                     hata.append(f"{ty}: kaynak var, atıf yok")
                 hata += [f"{ty}: {x}" for x in kanit.sorun(t)]
+                w = sade(str(t["bicim"]))
+                rx = re.compile(r"\b" + re.escape(w) + (r"\b" if len(w) < 4 else ""))
+                uyari += [f"{ty}: '{t['bicim']}' {x} metninde (OCR) geçmiyor; atfı gözle denetle"
+                          for x in kay if x in TARIHI_METIN and not any(rx.search(tarihi_metin(m)) for m in TARIHI_METIN[x])]
                 wik_disi |= any(not x.startswith("wiktionary") for x in kay)
             if not re.fullmatch(r"[a-zçğıöşüäñăĕâîûəxq'\- /]+", str(t["bicim"])):
                 hata.append(f"{ty}: biçim çalışma yazımında değil (ILKELER §11)")
@@ -224,6 +249,8 @@ def sina(p: dict, b: S.Baglam, kanit: Kanit, kendi_kok=lambda k: S.KOK_DIZIN / f
                     dolu[t["dil"]].append((k["kok"], t))
             elif not t.get("yuzyil") and not any(b.kaynaklar.get(x, {}).get("yuzyil") for x in kay):
                 hata.append(f"{ty}: tarihî tanıkta yüzyıl yok (sablon kullan)")
+            if t.get("odunc") and not b.gecerli(str(t["odunc"])):
+                hata.append(f"{ty}: odunc yalnız Türk dili kodu olur; başka dilden alıntıysa ayrı kök aç")
             if t["dil"] == "chv" and k.get("koken", "türkçe") == "türkçe" and not (t.get("odunc") or t.get("miras") or t.get("not")):
                 uyari.append(f"{ty}: Çuvaşça miras mı ödünç mü? miras: true / odunc: tat / not yaz")
     for dil, l in dolu.items():

@@ -1,0 +1,37 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+Derivation of {{m+|trk-pro|*yan-}}.
+
+===Adverb===
+{{head|trk-pro|adverb}}
+
+# [[again]]
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|yenə}}
+*** {{desc|gag|genä}}
+*** {{desc|ota|ینه|tr2=gene}}
+**** {{desc|tr|yine|gene}}
+** {{desc|slr|nene}}
+** {{desc|tk|ýene}}
+* Karluk:
+** {{desc|ug|tr=yänä}}
+** {{desc|uz|yana}}
+* Kipchak:
+*** North Kipchak:
+**** {{desc|ba|йәнә}}
+** South Siberian:
+*** Caspian:
+**** {{desc|kk|және}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|жана}}
+**** {{desc|alt|јаны}}
+* Siberian:
+** {{desc|otk|𐰖𐰣𐰀}}
+{{bottom}}

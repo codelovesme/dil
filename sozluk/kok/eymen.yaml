@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: eymen
+anlam: çekinmek, utanmak
+koken: türkçe
+kavramlar:
+- utan
+etimoloji: Eski Türkçe eymen- 'çekinmek, utanmak' (Clauson).
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: eymen, atif: 'Wilkens 2021, madde äymän-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: eymen, atif: 'Dankoff & Kelly 1985, dizin, madde aymän- 138', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: emen, atif: 'Grønbech, Kuman sözlüğü, madde emen-, imen-; 57, 21-22', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: eymen, atif: 'Clauson 1972, madde eymen-; Vel. 35', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: eymen, atif: 'Clauson 1972, madde eymen-; Kutb 19', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sah, bicim: eymen, yazi: эймэн, kaynak: apertium, atif: 'apertium-sah.sah.lexc: sözlükte var', not: Kaynak yalnız biçimi gösterir; anlamı denetlenmedi., kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine utan (uvtan)
+  aze: yerine utan (uvtan)
+  tuk: yerine utan (uvtan)
+  gag: yerine utan (uvtan)
+  crh: yerine utan (uvtan)
+  chv: yerine vătan (uvtan)
+  tat: yerine oyal (uya-utan)
+  bak: yerine oyal (uya-utan)
+  kaz: yerine uyal (uya-utan)
+  kaa: yerine uyal (uya-utan)
+  nog: yerine uyal (uya-utan)
+  krc: yerine uyal (uya-utan)
+  kdr: yerine uyal (uya-utan)
+  kum: yerine uyat (uya-utan)
+  kir: yerine uyal (uya-utan)
+  uzb: yerine uyal (uya-utan)
+  uig: yerine uyal (uya-utan)
+  alt: yerine uyal (uya-utan)
+  kjh: yerine uyat (uya-utan)
+  tyv: yerine ıyat (uya-utan)
+tarihi_yok: {}

@@ -1,0 +1,77 @@
+kavram: in-
+ingilizce: descend
+anlam: Yukarıdan aşağı gitmek.
+dogrulandi: false
+kokler:
+- kok: en-in
+  koken: türkçe
+  ana_turkce: '*ēn-'
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/en-in.yaml).
+  tarihi:
+    otk: en
+    xqa: en
+    qwm: en
+    chg: en
+  bicimler:
+    tur: in
+    aze: en
+    gag: in
+    tuk: in
+    crh: en
+    kdr: en
+    kum:
+      bicim: in
+      tercih: 0.5
+    nog:
+      bicim: en
+      tercih: 0.5
+    kaa:
+      bicim: en
+      tercih: 0.25
+    kjh: in
+    cjs: en
+    alt:
+      bicim: en
+      tercih: 0.5
+    klj: en
+    chv:
+      bicim: an
+      miras: true
+- kok: tüş
+  koken: türkçe
+  ana_turkce: '*tüš-'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; starling; clauson;
+    dankoff-kelly; seyh-suleyman-durgut; yeni-tarama-sozlugu; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tüş.yaml).
+  tarihi:
+    otk: tüş
+    xqa: tüş
+    qwm: tüş
+    chg: tüş
+    eski-anadolu: düş
+  bicimler:
+    kaz: tüs
+    kaa: tüs
+    kir: tüş
+    tat: töş
+    bak: töş
+    uzb: tuş
+    uig: çüş
+    nog: tüs
+    krc: tüş
+    kum: tüş
+    crh: tüş
+    tuk:
+      bicim: düş
+      tercih: 0.5
+    alt: tüj
+    tyv: düş
+    sah: tüs
+    dlg: tüs
+    ybe: tüs
+    cjs:
+      bicim: tüş
+      tercih: 0.5
+yok: []
+tarihi_yok: []

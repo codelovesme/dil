@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tausıl
+anlam: tükenmek, bitmek
+koken: belirsiz
+kavramlar:
+- bit-fiil
+etimoloji: Kazakça тауыс- 'bitirmek' edilgeni; okunan kaynaklar kökenini vermiyor.
+kaynak: apertium
+
+taniklar:
+  - {dil: kaz, bicim: tausıl, yazi: таусыл, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-kaz-rus: кончаться', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: krc, bicim: tauusul, yazi: тауусул, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "кончаться"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaa, bicim: tawsıl, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine bit (büt)
+  gag: yerine bit (büt)
+  aze: yerine bit (büt)
+  tuk: yerine gutar (kurtğar)
+  crh: yerine bit (büt)
+  kdr: yerine bit (büt)
+  kum: yerine bit (büt)
+  nog: yerine bit (büt)
+  kir: yerine büt (büt)
+  tat: yerine bet (büt)
+  bak: yerine böt (büt)
+  uzb: yerine bit (büt)
+  uig: yerine tügi (tüke)
+  alt: yerine büt (büt)
+  sah: yerine büt (büt)
+  dlg: yerine büt (büt)
+  tyv: yerine tön (tön-bit)
+  kim: yerine büt (büt)
+  ybe: yerine pıt (büt)
+  klj: yerine bit (büt)
+  chv: yerine pĕt (büt)
+  kjh: yerine tügel (tüke)
+  cjs: yerine tügen (tüke)
+tarihi_yok: {}

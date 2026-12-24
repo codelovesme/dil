@@ -1,0 +1,92 @@
+kavram: güvey
+ingilizce: bridegroom, son-in-law
+anlam: Evlenen erkek; kızın kocası (damat).
+dogrulandi: false
+kokler:
+- kok: küdegü
+  koken: türkçe
+  ana_turkce: '*küdegü'
+  kaynak: clauson; elegant-lexicon; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman;
+    abuska-atalay; yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küdegü.yaml).
+  tarihi:
+    otk: küdegü
+    xqa: küdegü
+    chg: küdegü
+    qwm: küyegü
+    eski-anadolu: güyegü
+  bicimler:
+    tur:
+      bicim: güvey
+      tercih: 0.5
+    aze:
+      bicim: giyäv
+      tercih: 0.25
+    gag: güvää
+    tuk: giyew
+    klj: küdäyi
+    crh: kiyev
+    kum: giev
+    nog: kiev
+    kaz: küyeu
+    kaa: küyew
+    kir: küyöö
+    tat: kiyaü
+    bak: keyäü
+    uzb: kuyov
+    uig: küyoğul
+    alt: küyü
+    atv: küye
+    kjh: kizö
+    cjs: küze
+    tyv: küdee
+    kim: hüdee
+    ybe: küzegi
+    sah: kütüöt
+    dlg: kütüö
+    chv:
+      bicim: kĕrü
+      miras: true
+- kok: damat
+  koken: alıntı:fa
+  kaynak: wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/damat.yaml).
+  bicimler:
+    tur: damat
+    aze:
+      bicim: damad
+      tercih: 0.25
+- kok: küreken
+  koken: alıntı:mn
+  kaynak: clauson; wiktionary-madde; yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küreken.yaml).
+  tarihi:
+    eski-anadolu: göregen
+  bicimler:
+    aze: küräkän
+    klj:
+      bicim: kuräkän
+      tercih: 0.5
+    tuk:
+      bicim: köreken
+      tercih: 0.5
+- kok: beg
+  koken: belirsiz
+  ana_turkce: '*bēg'
+  kayma: asıl anlam 'bey, ileri gelen' (Wiktionary, bəy ve *bēg maddeleri).
+  kaynak: wiktionary-madde; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/beg.yaml).
+  bicimler:
+    aze: bäy
+- kok: yezne
+  koken: türkçe
+  ana_turkce: '*yeŕne'
+  kayma: asıl anlam 'ablanın kocası' (Clauson, yezne:; Dankoff & Kelly).
+  kaynak: clauson; dankoff-kelly; starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yezne.yaml).
+  bicimler:
+    aze:
+      bicim: yeznä
+      tercih: 0.5
+yok: []
+tarihi_yok: []

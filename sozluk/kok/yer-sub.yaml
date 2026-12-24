@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yer-sub
+anlam: ülke, toprak
+koken: türkçe
+ana_turkce: '*yẹr sub'
+kavramlar:
+- ulke
+etimoloji: yer + sub 'su' ikilemesi. Orhun yazıtlarında 'ülke toprağı'; Çuvaşça ҫӗршыв aynı kuruluştur
+  (Wiktionary, ҫӗршыв). Birbirinden bağımsız kurulmuş da olabilir.
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-sozluk; northeuralex
+
+taniklar:
+  - {dil: chv, bicim: şĕr şıv, yazi: ҫӗр-шыв, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: sözlükte var; NorthEuraLex 430_country', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: chv, bicim: şĕrşıv, yazi: ҫӗршыв, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: ülke; apertium-chv-tat: ил; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yer sub, atif: 'Clauson 1972, madde suv; Kül Tigin D 19-20, Bilge Kağan D 16', anlam: 'ülke, toprak', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yer suv, atif: 'Wilkens 2021, madde yer suv', anlam: 'yeryüzü, dünya', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+
+yok:
+  tat: yerine il (el)
+  bak: yerine il (el)
+  kaz: yerine el (el)
+  kaa: yerine el (el)
+  kir: yerine ölkö (ülke)
+  uig: yerine äl (el)
+  kum: yerine ülke (ülke)
+  aze: yerine ölkä (ülke)
+  tur: yerine ülke (ülke)
+  uzb: yerine ölka (ülke)
+  tuk: yerine yurt (yurt)
+  alt: yerine yurt (yurt)
+  tyv: yerine çurt (yurt)
+  krc: yerine curt (yurt)
+  kdr: yerine uluş (uluş)
+  crh: yerine memleket (memleket)
+  gag: yerine ülke (ülke)
+  sah: yerine doydu (doydu)
+  dlg: yerine doydu (doydu)
+tarihi_yok: {}

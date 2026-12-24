@@ -1,0 +1,31 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ata karındaşı
+anlam: amca
+koken: türkçe
+kavramlar:
+- amca
+etimoloji: 'ata + karındaş + -ı: ''babanın kardeşi''.'
+kaynak: clauson
+
+taniklar:
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 13, metin: Terceman-ı Türkî (Houtsma), yabanci: true, kaynak: clauson, bicim: ata karındaşı, atif: 'Clauson 1972, madde ata: (''paternal uncle'' ata: karında:ş; Hou. 31, 19)', not: '''baba kardeşi'' tamlaması; Clauson''da ata karındaş(ı).', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  chv: yerine muçi (eçi)
+  kjh: yerine aca (eçi)
+  cjs: yerine aça (eçi)
+  tur: yerine amca (abıca)
+  crh: yerine emce (abıca)
+  tuk: yerine aga (aga)
+  kaz: yerine ağa (aga)
+  kum: yerine ağa (aga)
+  nog: yerine agay (aga)
+  kir: yerine bayke (bayke)
+  bak: yerine ağay (aga)
+  tat: yerine abzıy (abıy)
+  alt: yerine aga (aga)
+  sah: yerine abağa (abağa)
+  aze: yerine ämi (emmi)
+  uzb: yerine amaki (amaki)
+  kaa: yerine ämeki (amaki)
+tarihi_yok: {}

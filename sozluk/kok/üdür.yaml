@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: üdür
+anlam: seçmek, ayırmak
+koken: türkçe
+ana_turkce: '*üdür-'
+kavramlar:
+- sec
+etimoloji: Ana Türkçe *üdür- 'seçmek, ayırmak' (StarLing). Clauson adır- 'ayırmak' ile eş anlamlı sayar.
+  Bugün yalnız Hakasçada.
+kaynak: clauson; wilkens-eski-uygurca; starling; yeni-tarama-sozlugu
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: üdür, atif: 'Clauson 1972, s. 67-68, madde üdür-; TT III 31-32', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: üdür, atif: 'Wilkens 2021, madde üdür- ''trennen, auswählen''', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: üdür, atif: 'Clauson 1972, s. 67 (Kaş. I 177, I 157, I 144)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: üdür, atif: 'Clauson 1972, s. 68 (KB 152, 244)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: üdür, atif: 'Clauson 1972, s. 68 (Qutb 121; Nahc. 365, 13)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ür, atif: 'Yeni Tarama Sözlüğü, madde ürmek (II) ''seçmek, ayırmak''', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: kjh, bicim: üzür, kaynak: starling, atif: 'StarLing turcet, *üdür-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tur: yerine seç (seç)
+  gag: yerine seç (seç)
+  aze: yerine seç (seç)
+  tuk: yerine sayla (sayla)
+  crh: yerine sayla (sayla)
+  kdr: yerine seç (seç)
+  tat: yerine sayla (sayla)
+  bak: yerine hayla (sayla)
+  kaz: yerine tañda (tañla)
+  kaa: yerine tañla (tañla)
+  krc: yerine sayla (sayla)
+  nog: yerine sayla (sayla)
+  kum: yerine sayla (sayla)
+  uzb: yerine tanla (tañla)
+  uig: yerine talla (talula)
+  kir: yerine tanda (tañla)
+  alt: yerine sayla (sayla)
+  chv: yerine suyla (sayla)
+  sah: yerine tal (talula)
+  tyv: yerine şili (şili)
+tarihi_yok: {}

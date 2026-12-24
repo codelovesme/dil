@@ -1,0 +1,168 @@
+kavram: öfkelen-, kız-
+ingilizce: be angry
+anlam: Öfke duymak.
+dogrulandi: false
+kokler:
+- kok: öpkele
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; yeni-tarama-sozlugu;
+    wiktionary-ana-turkce; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öpkele.yaml).
+  tarihi:
+    otk: övkele
+    xqa: öpkele
+    qwm: öpkele
+    chg: öfkele
+    eski-anadolu: öykelen
+  bicimler:
+    tur: öfkelen
+    aze:
+      bicim: öfkälän
+      tercih: 0.25
+    chv:
+      bicim: üpkeleş
+      tercih: 0.5
+- kok: kız-fiil
+  koken: türkçe
+  ana_turkce: '*kï̄ŕ-'
+  kayma: kızarmak, ısınmak (Clauson; Wiktionary Ana Türkçe *kï̄ŕ-); 'öfkelenmek' sonradan.
+  kaynak: clauson; wiktionary-ana-turkce; wiktionary-madde; northeuralex; gronbech-kuman; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kız-fiil.yaml).
+  bicimler:
+    tur: kız
+    gag: kız
+    crh:
+      bicim: kız
+      tercih: 0.5
+    sah: kııhır
+- kok: açığ
+  koken: türkçe
+  ana_turkce: '*ačïg'
+  kayma: acı (Clauson; StarLing); 'öfke' sonradan.
+  kaynak: savelyev-turkic; gronbech-kuman; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann;
+    toparli-kipcak; starling; apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/açığ.yaml).
+  bicimler:
+    kaz: aşulan
+    kaa: aşıwlan
+    tat: açulan
+    bak: asıulan
+    kir: açuulan
+    kum: açuvlan
+    crh: açuvlan
+    uig: aççiklan
+    uzb:
+      bicim: aççiklan
+      tercih: 0.5
+    aze: acıklan
+    nog:
+      bicim: aşuv
+      tercih: 0.5
+    alt:
+      bicim: açu
+      tercih: 0.5
+- kok: kakı
+  koken: türkçe
+  ana_turkce: '*KAkɨ-'
+  kaynak: clauson; starling; wilkens-eski-uygurca; dankoff-kelly; yeni-tarama-sozlugu; seyh-suleyman-durgut
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kakı.yaml).
+  tarihi:
+    otk: kakı
+    xqa: kakı
+    chg: kakı
+    eski-anadolu: kakı
+  bicimler:
+    tur:
+      bicim: kakı
+      tercih: 0.25
+    tuk:
+      bicim: kakı
+      tercih: 0.5
+    kdr: kakı
+- kok: şilĕ
+  koken: türkçe
+  kaynak: starling; wiktionary-madde; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şilĕ.yaml).
+  bicimler:
+    chv:
+      bicim: şillen
+      miras: true
+- kok: siñir
+  koken: türkçe
+  kayma: kiriş, tendon; 'öfkelenmek' yalnız Türkiye Türkçesinde türemiş fiilde.
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/siñir.yaml).
+  bicimler:
+    tur: sinirlen
+- kok: kıyın
+  koken: türkçe
+  ana_turkce: '*Kɨ̄jn'
+  kayma: ceza, eziyet (StarLing); 'öfkelenmek' yalnız Sahacada.
+  kaynak: starling; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kıyın.yaml).
+  bicimler:
+    sah:
+      bicim: kıyaxan
+      tercih: 0.5
+- kok: çam
+  koken: belirsiz
+  ana_turkce: '*čAm'
+  kaynak: starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çam.yaml).
+  bicimler:
+    nog: şamlan
+    krc: çamlan
+- kok: terik
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/terik.yaml).
+  bicimler:
+    uig:
+      bicim: terik
+      tercih: 0.5
+- kok: ğazab
+  koken: alıntı:ar
+  kaynak: apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ğazab.yaml).
+  bicimler:
+    uzb: ğazablan
+    uig:
+      bicim: ğäzäplän
+      tercih: 0.5
+    aze:
+      bicim: käzäblän
+      tercih: 0.5
+- kok: hirs
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hirs.yaml).
+  bicimler:
+    aze: hirslän
+- kok: kahr
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kahr.yaml).
+  bicimler:
+    tuk: gaharlı
+    kaz:
+      bicim: kaharlan
+      tercih: 0.5
+    tat:
+      bicim: kahärlän
+      tercih: 0.5
+- kok: cin
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cin.yaml).
+  bicimler:
+    kir:
+      bicim: cinden
+      tercih: 0.5
+- kok: xorada
+  koken: alıntı:mn
+  kaynak: wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xorada.yaml).
+  bicimler:
+    tyv: xorada
+yok: []
+tarihi_yok: []

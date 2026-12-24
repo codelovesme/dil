@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tayyarla
+anlam: hazırlamak; yemek yapmak
+koken: alıntı:ar
+kavramlar:
+- pisir
+etimoloji: Arapça ṭayyār 'hazır' + -la-. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: tuk, bicim: tayyarla, yazi: taýyarla, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "prepare, cook, compose"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uzb, bicim: tayyorla, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine pişir (bışur)
+  aze: yerine bişir (bışur)
+  crh: yerine pişir (bışur)
+  kum: yerine bişir (bışur)
+  kaz: yerine pisir (bışur)
+  kaa: yerine pisir (bışur)
+  kir: yerine bışır (bışur)
+  tat: yerine peşer (bışur)
+  bak: yerine beşer (bışur)
+  uig: yerine pişur (bışur)
+  alt: yerine bıjır (bışur)
+  tyv: yerine dül (dül)
+  sah: yerine buhar (bışur)
+  chv: yerine pĕşer (bışur)
+tarihi_yok: {}

@@ -1,0 +1,73 @@
+kavram: dene-, sına-
+ingilizce: try, test
+anlam: Nasıl olduğunu anlamak için yapmak, sınamak.
+dogrulandi: false
+kokler:
+- kok: sına
+  koken: türkçe
+  ana_turkce: '*sï̄n-a-'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sına.yaml).
+  tarihi:
+    otk: sına
+    xqa: sına
+    qwm: sına
+    chg: sına
+    eski-anadolu: sına
+  bicimler:
+    tur:
+      bicim: sına
+      tercih: 0.5
+    aze: sına
+    tuk: sına
+    crh: sına
+    kum: sına
+    krc: sına
+    nog: sına
+    kaz: sına
+    kaa: sına
+    kir: sına
+    tat: sına
+    bak: hına
+    uzb: sina
+    uig: sina
+    alt: sına
+    kjh: sına
+    klj: siinä
+    chv:
+      bicim: săna
+      tercih: 0.5
+- kok: teñe
+  koken: türkçe
+  kayma: 'asıl anlam ''eşit saymak, değer biçmek'' (Clauson, madde teŋe:-; Wiktionary, denemek: *teŋ ''eşit'');
+    ''denemek'' Eski Türkçede yok.'
+  kaynak: clauson; wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/teñe.yaml).
+  bicimler:
+    tur: dene
+    gag: dene
+    aze:
+      bicim: dene
+      tercih: 0.25
+- kok: şene
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şene.yaml).
+  bicimler:
+    tyv: şene
+- kok: sorun-dene
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sorun-dene.yaml).
+  bicimler:
+    sah: sorun
+- kok: urun
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/urun.yaml).
+  bicimler:
+    uig:
+      bicim: urun
+      tercih: 0.5
+yok: []
+tarihi_yok: []

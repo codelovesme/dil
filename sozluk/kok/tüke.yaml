@@ -1,0 +1,49 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tüke
+anlam: tükenmek, sona ermek
+koken: türkçe
+ana_turkce: '*tüke-'
+kavramlar:
+- bit-fiil
+etimoloji: Ana Türkçe *tüke- 'sona ermek' (StarLing); bugün çoğunlukla dönüşlü tüken- biçimiyle (Clauson).
+  Özbekçe ve Uygurcada günlük kelime.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: tüke, atif: 'Clauson 1972, s. 479, madde tüke:-; Toy. IV 4 (tükedi:); TT VII 21', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: tükä, atif: 'Wilkens 2021, madde tükä- ''vollendet sein, beendet sein, zum Ende kommen''', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson; dankoff-kelly, bicim: tüke, atif: 'Clauson 1972, s. 479 (Kaş. III 270); Dankoff & Kelly 1985, dizin, madde tükä- 563 ''be finished and done''', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: tügen, atif: 'Grønbech, Kuman sözlüğü, madde tügen- ''zu Ende gehen, aufhören''; 123, 34', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: tüken, atif: 'Clauson 1972, s. 484, madde tüken- (İd. 39)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: tüken, atif: 'Clauson 1972, s. 484 (Qutb 189; MN 439)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: tüken, atif: 'Clauson 1972, s. 484 (San. 182v. 2)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: düken, atif: 'Yeni Tarama Sözlüğü, madde dükenmek ''tükenmek, bitmek''', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: tüken, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: anlamı "be exhausted"; Wiktionary, ''end'' maddesinin çeviri tablosu; StarLing turcet, *tüke-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: gag, bicim: tüken, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: aze, bicim: tükän, yazi: tükən, kaynak: apertium; starling, atif: 'apertium-aze.aze.lexc: sözlükte var; apertium-tur-aze: tüken; StarLing turcet, *tüke-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tuk, bicim: tüken, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: crh, bicim: tüken, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: tüken', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kdr, bicim: tügen, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kum, bicim: tügen, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: krc, bicim: tügen, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kaz, bicim: tüges, yazi: түгес, kaynak: apertium; starling, atif: 'apertium-kaz.kaz.lexc: sözlükte var; StarLing turcet, *tüke-', not: 'Geçişli: ''bitirmek, tüketmek''.', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kir, bicim: tügön, yazi: түгөн, kaynak: apertium; starling, atif: 'apertium-kir.kir.lexc: anlamı "run out"; apertium-tur-kir: bit; StarLing turcet, *tüke-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: tat, bicim: tögen, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: uzb, bicim: tuga, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, ''finish'' maddesinin çeviri tablosu; StarLing turcet, *tüke-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: uig, bicim: tügi, yazi: تۈگى, kaynak: apertium, atif: 'apertium-uig.uig.lexc: anlamı "finish"; apertium-kaz-uig: біт', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: alt, bicim: tügen, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kjh, bicim: tügel, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: tügen, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: ybe, bicim: tüke, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: tiken, kaynak: starling, atif: 'StarLing turcet, *tüke-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  nog: yerine bit (büt)
+  kaa: yerine pit (büt)
+  bak: yerine böt (büt)
+  sah: yerine büt (büt)
+  dlg: yerine büt (büt)
+  tyv: yerine tön (tön-bit)
+  kim: yerine büt (büt)
+  chv: yerine pĕt (büt)
+tarihi_yok: {}

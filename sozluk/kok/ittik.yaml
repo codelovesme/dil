@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ittik
+anlam: hızlı
+koken: belirsiz
+kavramlar:
+- cabuk
+etimoloji: Yeni Uygurca söz; kökenini açıklayan kaynak görülmedi.
+kaynak: apertium
+
+taniklar:
+  - {dil: uig, bicim: ittik, yazi: ئىتتىك, kaynak: apertium, atif: 'apertium-tur-uig: hızlı', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  cjs: yerine tabırak (tavrak)
+  kim: yerine dıırak (tavrak)
+  kir: yerine tez (tez-çabuk)
+  kaz: yerine tez (tez-çabuk)
+  kaa: yerine tez (tez-çabuk)
+  bak: yerine tiz (tez-çabuk)
+  uzb: yerine tez (tez-çabuk)
+  tuk: yerine tiz (tez-çabuk)
+  alt: yerine ıltam (yıldam)
+  sah: yerine türgän (türgen)
+  kdr: yerine terk (terk)
+  krc: yerine terk (terk)
+  aze: yerine tez (tez-çabuk)
+  nog: yerine tez (tez-çabuk)
+  kum: yerine tez (tez-çabuk)
+  crh: yerine tez (tez-çabuk)
+  tat: yerine tiz (tez-çabuk)
+  tur: yerine çabuk (çabuk)
+  gag: yerine çabuk (çabuk)
+  tyv: yerine dürgen (türgen)
+  chv: yerine xăvărt (xăvărt)
+tarihi_yok: {}

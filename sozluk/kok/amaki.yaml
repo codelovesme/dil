@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: amaki
+anlam: amca
+koken: belirsiz
+kavramlar:
+- amca
+etimoloji: Okunan kaynaklar kökenini vermiyor; Arapça ʿamm'dan olması beklenir ama gösterilmedi. Seçilemez.
+kaynak: apertium; northeuralex
+
+taniklar:
+  - {dil: uzb, bicim: amaki, kaynak: apertium; northeuralex, atif: 'apertium-uzb.uzb.lexc: anlamı "uncle"; apertium-tur-uzb: amca → amaki; NorthEuraLex 208_uncle', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+  - {dil: kaa, bicim: ämeki, yazi: ámeki, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-uzb-kaa: amaki → ámeki', not: Özbekçeden geçmiş olabilir., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  chv: yerine muçi (eçi)
+  kjh: yerine aca (eçi)
+  cjs: yerine aça (eçi)
+  tur: yerine amca (abıca)
+  crh: yerine emce (abıca)
+  tuk: yerine aga (aga)
+  kaz: yerine ağa (aga)
+  kum: yerine ağa (aga)
+  nog: yerine agay (aga)
+  kir: yerine bayke (bayke)
+  bak: yerine ağay (aga)
+  tat: yerine abzıy (abıy)
+  alt: yerine aga (aga)
+  sah: yerine abağa (abağa)
+  aze: yerine ämi (emmi)
+tarihi_yok: {}

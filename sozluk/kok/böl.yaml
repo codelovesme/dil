@@ -1,0 +1,44 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: böl
+anlam: bölmek, parçalara ayırmak
+koken: türkçe
+ana_turkce: '*bȫl-'
+kavramlar:
+- bol-fiil
+etimoloji: Ana Türkçe *bȫl- 'bölmek' (Wiktionary, StarLing). Eski metinlerde az geçer (Clauson); bölük
+  'parça' bunun türevidir. Bugün Sahaca dışında bütün büyük dillerde.
+kaynak: clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: böl, atif: 'Clauson 1972, s. 332, madde böl-; Tonyukuk 5-6 (bölser)', not: Clauson'un okuyuşu; başkaları bilser okur., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: böl, atif: 'Wilkens 2021, madde böl- ''aufteilen, einteilen, abteilen''', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: böl, atif: 'Clauson 1972, s. 332 (İd. 36)', anlam: 'ayırmak, görevden almak', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: böl, atif: 'Clauson 1972, s. 332 (San. 138r. 14)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: böl, atif: 'Durgut yayını, madde bölmek', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: tur, bicim: böl, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: anlamı "divide"; apertium-tur-tat: бүл; NorthEuraLex 881_divide; Wiktionary, ''divide'' maddesinin çeviri tablosu; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: gag, bicim: böl, kaynak: apertium; starling, atif: 'apertium-gag.gag.lexc: sözlükte var; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: aze, bicim: böl, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-aze.aze.lexc: anlamı "divide"; apertium-tur-aze: böl; NorthEuraLex 881_divide; Wiktionary, ''divide'' maddesinin çeviri tablosu; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: tuk, bicim: böl, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "divide"; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: crh, bicim: böl, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "ділити"; apertium-crh-tur: böl; Wiktionary, ''bölmek'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kdr, bicim: böl, kaynak: starling, atif: 'StarLing turcet, *bȫl-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kum, bicim: böl, yazi: бёл, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "дифференцировать, поделить, разгородить, переделить, прервать, раздел"; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: krc, bicim: böl, yazi: бёл, kaynak: starling, atif: 'StarLing turcet, *bȫl-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: nog, bicim: böl, yazi: боьл, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: anlamı "separate, stop"; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kaz, bicim: böl, yazi: бөл, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-kaz.kaz.lexc: anlamı "separate; делить"; apertium-eng-kaz: divide; apertium-kaz-rus: делить; apertium-kaz-tat: бүл; NorthEuraLex 881_divide; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: kaa, bicim: böl, kaynak: starling, atif: 'StarLing turcet, *bȫl-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kir, bicim: böl, yazi: бөл, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kir.kir.lexc: anlamı "divide"; apertium-tur-kir: böl; apertium-kaz-kir: бөл; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: tat, bicim: bül, yazi: бүл, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-tat.tat.lexc: anlamı "делить"; apertium-tat-rus: делить; apertium-tur-tat: böl; apertium-kaz-tat: бөл; NorthEuraLex 881_divide; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: bak, bicim: bül, yazi: бүл, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: бүл; NorthEuraLex 881_divide; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: uzb, bicim: böl, yazi: boʻl, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-uzb.uzb.lexc: anlamı "divide"; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: uig, bicim: böl, yazi: بۆل, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: böl; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: alt, bicim: böl, yazi: бӧл, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''divide'' maddesinin çeviri tablosu; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kjh, bicim: pöl, yazi: пӧл, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: cjs, bicim: pöl, kaynak: starling, atif: 'StarLing turcet, *bȫl-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kim, bicim: böl, kaynak: starling, atif: 'StarLing turcet, *bȫl-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: biel, yazi: bīel, kaynak: starling, atif: 'StarLing turcet, *bȫl-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: pül, yazi: пӳл, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-chv.chv.lexc: sözlükte var; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *bȫl-', anlam: 'kesmek, kırmak, bölmek', not: 'Wiktionary ''kırmak, kesmek'' verir; ''bölmek'' için günlük kelime уйӑр-.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+
+yok:
+  sah: yerine üller (üle-fiil)
+  tyv: yerine xuvaa (huva)
+tarihi_yok: {}

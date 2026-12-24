@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xullen
+anlam: yavaş, yavaşça
+koken: belirsiz
+kavramlar:
+- yavas
+etimoloji: Çuvaşça günlük söz; kökenini açıklayan kaynak görülmedi.
+kaynak: apertium
+
+taniklar:
+  - {dil: chv, bicim: xullen, yazi: хуллен, kaynak: apertium, atif: 'apertium-chv-tat: акрын; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  kaz: yerine akırın (akru)
+  kaa: yerine akırın (akru)
+  kir: yerine jay (jay-yavaş)
+  krc: yerine akırın (akru)
+  crh: yerine yavaş (yavaş)
+  tat: yerine äkren (akru)
+  bak: yerine akrın (akru)
+  kdr: yerine arkıtın (akru)
+  alt: yerine akkırın (akru)
+  kjh: yerine aaırın (akru)
+  cjs: yerine ağırın (akru)
+  sah: yerine bıtaan (bıtaan)
+  tur: yerine yavaş (yavaş)
+  aze: yerine yavaş (yavaş)
+  gag: yerine yavaş (yavaş)
+  tuk: yerine hayal (hayal-yavaş)
+  kum: yerine asta (asta)
+  uzb: yerine asta (asta)
+  uig: yerine asta (asta)
+  tyv: yerine oojum (oojum)
+tarihi_yok: {}

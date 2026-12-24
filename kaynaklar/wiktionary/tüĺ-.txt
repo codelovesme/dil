@@ -1,0 +1,90 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}.
+
+Compare {{cog|hu|dűl}}, {{m|hu|dől|t=to tumble, lean, tilt}}; a Turkic borrowing. The onset voicing in the Hungarian cognate is irregular.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[fall]]; to [[fall down]]
+# {{lb|trk-pro|intransitive}} to [[go]] [[back]] to, to [[settle down]]
+
+====Derived terms====
+{{col|trk-pro
+|[[*tülᶴüg|*tülᶴ-üg]]
+|[[*tülᶴülᶴ|*tülᶴ-ülᶴ]]
+|[[*tülᶴgü|*tülᶴ-gü]]
+|[[*tülᶴigmä|*tülᶴ-igmä]]
+|[[*tülᶴmäk|*tülᶴ-mäk]]
+|[[*tülᶴär|*tülᶴ-är]]
+|[[*tülᶴtäči|*tülᶴ-täči]]
+|[[*tülᶴgäy|*tülᶴ-gäy]]
+|[[*tülᶴmilᶴ|*tülᶴ-milᶴ]]
+|[[*tülᶴdük|*tülᶴ-dük]]
+|[[*tülᶴgän|*tülᶴ-gän]]
+|[[*tülᶴä|*tülᶴ-ä]]
+|[[*tülᶴü|*tülᶴ-ü]]
+|[[*tülᶴip|*tülᶴ-ip]]
+|[[*tülᶴgäli|*tülᶴ-gäli]]
+|[[*tülᶴsä-|*tülᶴ-sä-]]
+|[[*tülᶴmä-|*tülᶴ-mä-]]
+|* [[*tülᶴmäŕ|*tülᶴ-mä-ŕ]]
+|[[*tülᶴün-|*tülᶴ-ün-]]
+|[[*tülᶴül-|*tülᶴ-ül-]]
+|[[*tülᶴülᶴ-|*tülᶴ-ülᶴ-]]
+|[[*tülᶴür-|*tülᶴ-ür-]]
+}}
+
+====Descendants====
+*Oghur
+** {{desc|hu|dől|bor=1}}
+* {{desc|trk-cmn-pro|*tüš-}}
+{{top3}}
+* Arghu
+** {{desc|klj|tüşmək}}
+* Oghuz
+** {{desc|az|düşmək}}
+** {{desctree|ota|دوشمك|tr=düşmek}}
+** {{desc|tk|düşmek}}
+** Khorezmian: {{l|zkh|tr=düš-}}, {{l|zkh|tr=tüš-}}
+* Karluk:
+** {{desc|xqa|تُشْماكْ|tr=tüšmēk}}
+*** {{desc|chg|tr=tüšmek}}
+**** {{desc|uz|tushmoq}}
+**** {{desc|ug|چۈشمەك}}
+* Kipchak
+** {{desc|qwm|tr=tüš-}}
+** {{desc|qwm-mam|tr=tüš-|sc=Arab|3=|tr2=düš-|sc2=Arab}}
+** West Kipchak
+*** {{desc|crh|tüşmek}}
+*** {{desc|kum|тюшмек}}
+*** {{desc|krc|тюшерге}}
+** North Kipchak
+*** {{desc|ba|төшөү}}
+*** {{desc|tt|төшү}}
+** South Kipchak
+*** Caspian
+**** {{desc|kk|түсу}}
+**** {{desc|nog|туьсуьв}}
+***Kyrgyz-Kipchak
+**** {{desc|ky|түшүү}}
+**** {{desc|alt|тӱжер}}
+* Siberian
+* Old Turkic
+** {{desc|otk|𐱅𐰇𐰾|tr=tüš-}}
+*** {{desc|oui|twšmʾk|tr=tüšmek}}
+*** North Siberian
+**** {{desc|dlg|түс}}
+**** {{desc|sah|түс}}
+*** South Siberian
+**** {{desc|ybe|tr=tus-}}
+**** Sayan Turkic
+***** Tuvan {{l|tyv|дүжер}}
+**** {{desc|atv|тӱжерге}}
+{{bottom}}
+
+===Further reading===
+* {{R:trk:Clauson|entry=tüş-|page=560}}

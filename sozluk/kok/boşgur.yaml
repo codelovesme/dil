@@ -1,0 +1,44 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: boşgur
+anlam: öğretmek, yol göstermek
+koken: türkçe
+ana_turkce: '*boĺgu-'
+kavramlar:
+- ogret
+etimoloji: '*boşgu- gövdesinin ettirgeni; aynı gövdeden boşgun- ''öğrenmek'', boşgut ''öğreti; öğrenci''
+  (Clauson; StarLing). Yalnız Eski Türkçede.'
+kaynak: clauson; wilkens-eski-uygurca; starling
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: boşgur, atif: 'Clauson 1972, madde boşğur-; Kül Tigin D 13', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: boşgur, atif: 'Wilkens 2021, madde bošgur-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+
+yok:
+  tur: yerine öğret (ögret)
+  aze: yerine öyrät (ögret)
+  gag: yerine üüret (ögret)
+  tuk: yerine öwret (ögret)
+  slr: yerine örget (ögret)
+  klj: yerine irgät (ögret)
+  crh: yerine ögret (ögret)
+  uum: yerine örget (ögret)
+  krc: yerine üret (ögret)
+  kdr: yerine ögret (ögret)
+  kum: yerine üyret (ögret)
+  kaz: yerine üyret (ögret)
+  kaa: yerine üyret (ögret)
+  kir: yerine üyröt (ögret)
+  alt: yerine üret (ögret)
+  atv: yerine ügret (ögret)
+  tat: yerine öyrät (ögret)
+  bak: yerine öyrät (ögret)
+  uzb: yerine örgat (ögret)
+  uig: yerine ögät (ögret)
+  sah: yerine üöret (ögret)
+  dlg: yerine üöret (ögret)
+  tyv: yerine ööret (ögret)
+  kim: yerine ööret (ögret)
+  kjh: yerine ügret (ögret)
+  ybe: yerine yörğit (ögret)
+  chv: yerine vĕrent (ögret)
+tarihi_yok: {}

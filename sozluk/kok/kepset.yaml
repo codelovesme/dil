@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kepset
+anlam: konuşmak, sohbet etmek
+koken: belirsiz
+kavramlar:
+- konus
+etimoloji: кэпсээ- 'anlatmak' + -t. Wiktionary (кэпсээ) Ana Türkçe *kēp'e bağlar; *kēp 'söz' ile Farsça
+  gap ilişkisi çözülmediği için belirsiz bırakıldı.
+kaynak: northeuralex; apertium; wiktionary-madde
+
+taniklar:
+  - {dil: sah, bicim: kepset, yazi: кэпсэт, kaynak: apertium; northeuralex, atif: 'apertium-sah.sah.lexc: anlamı "разговаривать"; NorthEuraLex 983_talk', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+
+yok:
+  crh: yerine söyleş (sözleş)
+  tur: yerine konuş (konuş)
+  kir: yerine süylöş (sözleş)
+  krc: yerine söleş (sözleş)
+  kaz: yerine söyles (sözleş)
+  kaa: yerine söyles (sözleş)
+  tat: yerine söyläş (sözleş)
+  bak: yerine höyläş (sözleş)
+  uzb: yerine gaplaş (geple)
+  uig: yerine sözlä (sözle)
+  alt: yerine söylö (sözle)
+  kum: yerine söyle (sözle)
+  tuk: yerine gepleş (geple)
+  nog: yerine söyle (sözle)
+  gag: yerine lafet (laf)
+  aze: yerine danış (tanuş)
+  chv: yerine kalaş (kele)
+  slr: yerine kele (kele)
+  tyv: yerine çugaalaş (çugaala)
+  kjh: yerine çooxta (çooxta)
+tarihi_yok: {}

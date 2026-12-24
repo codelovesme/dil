@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bud
+anlam: donmak; kederlenmek
+koken: türkçe
+ana_turkce: '*bud-'
+kavramlar:
+- uzul
+etimoloji: Karahanlıca bud- 'donarak ölmek'; Kıpçak ve Sibirya dillerinde -ık- ekiyle 'kederlenmek' (StarLing).
+kaynak: starling; apertium
+
+taniklar:
+  - {dil: tat, bicim: boyık, kaynak: starling, atif: 'StarLing turcet, *bud-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: bak, bicim: boyok, kaynak: starling, atif: 'StarLing turcet, *bud-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kjh, bicim: puzux, kaynak: starling, atif: 'StarLing turcet, *bud-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: krc, bicim: buyuk, kaynak: starling, atif: 'StarLing turcet, *bud-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tyv, bicim: buuk, yazi: буук, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "скучать"; StarLing turcet, *bud-', not: StarLing ödünç olabileceğini söyler., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+
+yok:
+  tur: yerine üzül (üz)
+  kaz: yerine kayğır (kadğu)
+  kaa: yerine kayğır (kadğu)
+  uig: yerine kayğur (kadğu)
+  uzb: yerine kayğur (kadğu)
+  crh: yerine kayğır (kadğu)
+  kir: yerine kaygı (kadğu)
+  alt: yerine kaygı (kadğu)
+  nog: yerine kaygı (kadğu)
+  kum: yerine kayğı (kadğu)
+  kdr: yerine kayğı (kadğu)
+  tuk: yerine gaygılı (kadğu)
+  chv: yerine kulyan (kulyan)
+  sah: yerine sanaarğaa (sana)
+  aze: yerine kämgin (gam)
+tarihi_yok: {}

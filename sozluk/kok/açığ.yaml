@@ -3,10 +3,14 @@ kok: açığ
 anlam: '"acı"'
 koken: türkçe
 ana_turkce: '*ačïg'
-kavramlar: [aci, eksi]
+kavramlar:
+- aci
+- eksi
+- ofkelen
 etimoloji: Ana Türkçe *ačïg 'acı' (*ač- 'acımak' fiilinden). Bütün kollarda; Kıpçak aşşı,
   Karluk aççik, Saha ahıı. Mecazî 'acı, keder' anlamı Eski Uygurcadan beri var.
-kaynak: savelyev-turkic; gronbech-kuman; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
+kaynak: savelyev-turkic; gronbech-kuman; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann;
+  toparli-kipcak; starling; apertium; northeuralex; wiktionary-sozluk
 
 taniklar:
   - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde açı', bicim: açı, dil: qwm, not: Latin harfli yazım açi., kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}
@@ -65,6 +69,18 @@ taniklar:
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: acı, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 9 (Clauson, 1 açığ); Bulut 2019, İdrâk yazmaları, madde acı, V 2b/12', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: acı, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 13a (Clauson, 1 açığ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde açı (TZ)', not: 'Kısmen doğrulandı: kelime ve anlam Toparlı''da de var, ama okunuş ç iledir (açı); yazı c/ç ayırmayabilir.', denetim: {durum: kismen, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: acığ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Abuşka 10, Senglâh 32v (Clauson, 1 açığ); Abuşka (Güzeldir 2002), madde Acığ', not: Çağataycada 'öfke' anlamı da., denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
+  - {dil: kaz, bicim: aşulan, yazi: ашулан, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 795_beannoyed; apertium-kaz.kaz.lexc: anlamı "to be angry"', anlam: öfkelenmek, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: kaa, bicim: aşıwlan, yazi: ashıwlan, kaynak: apertium, atif: 'apertium-kaz-kaa: ашулан; apertium-kaa.kaa.lexc: sözlükte var', anlam: öfkelenmek, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: açulan, yazi: ачулан, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 795_beannoyed; apertium-tat.tat.lexc: anlamı "to be angry"', anlam: öfkelenmek, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: bak, bicim: asıulan, yazi: асыулан, kaynak: northeuralex, atif: NorthEuraLex 795_beannoyed, anlam: öfkelenmek, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+  - {dil: kir, bicim: açuulan, yazi: ачуулан, kaynak: apertium, atif: 'apertium-tur-kir: sinirlen; apertium-kir.kir.lexc: sözlükte var', anlam: öfkelenmek, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kum, bicim: açuvlan, yazi: ачувлан, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "сердиться, погорячиться"', anlam: öfkelenmek, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: açuvlan, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', anlam: öfkelenmek, not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: aççiklan, yazi: ئاچچىقلان, kaynak: apertium, atif: 'apertium-kaz-uig: ашулан; apertium-uig.uig.lexc: sözlükte var', anlam: öfkelenmek, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: aççiklan, yazi: achchiqlan, kaynak: apertium, atif: 'apertium-uzb-kaa: ashshılanmaq', anlam: öfkelenmek, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: aze, bicim: acıklan, yazi: acıqlan, kaynak: northeuralex, atif: NorthEuraLex 795_beannoyed, anlam: öfkelenmek, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+  - {dil: nog, bicim: aşuv, yazi: ашув, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "зло"', anlam: öfke, not: Yalnız isim bulundu., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: alt, bicim: açu, yazi: ачу, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''anger'' maddesinin çeviri tablosu', anlam: öfke, not: Yalnız isim bulundu., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok:
   chv: yerine yüşĕ (yüşĕ)

@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kördür
+anlam: göstermek, gördürmek
+koken: türkçe
+kavramlar:
+- goster
+etimoloji: kör- 'görmek' + ettirgen -tür-. Memlük kaynağı (İd. 81) bunu asıl biçim sayar.
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kördür, atif: 'Wilkens 2021, madde kördür-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: kördür, atif: 'Clauson 1972, madde körtgür-; İd. 81', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sah, bicim: kördör, yazi: көрдөр, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: anlamı "показывать"; NorthEuraLex 908_show; Wiktionary, ''show'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: kjh, bicim: kördür, kaynak: clauson, atif: 'Clauson 1972, madde körtgür- (Khak. kórdür-/kórgis-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kir, bicim: kördür, kaynak: clauson, atif: 'Clauson 1972, madde körtgür- (Kir. kórdür-/kórgöz-/kórsöt-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  tur: yerine göster (körset)
+  aze: yerine göstär (körset)
+  gag: yerine göster (körset)
+  crh: yerine köster (körset)
+  kum: yerine görset (körset)
+  nog: yerine körset (körset)
+  kaz: yerine körset (körset)
+  kaa: yerine körset (körset)
+  tat: yerine kürsät (körset)
+  bak: yerine kürhät (körset)
+  uzb: yerine körsat (körset)
+  uig: yerine körsät (körset)
+  tuk: yerine görkez (körgüz)
+  krc: yerine körgüz (körgüz)
+  kdr: yerine körgüz (körgüz)
+  alt: yerine körgüs (körgüz)
+  atv: yerine körgüs (körgüz)
+  cjs: yerine körgüs (körgüz)
+  tyv: yerine körgüs (körgüz)
+  chv: yerine kătart (kătart)
+tarihi_yok: {}

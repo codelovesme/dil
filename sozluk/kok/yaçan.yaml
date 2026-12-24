@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yaçan
+anlam: utanmak, çekinmek
+koken: türkçe
+ana_turkce: '*jačan-'
+kavramlar:
+- utan
+etimoloji: Eski Türkçe yaçan- 'utanmak, çekinmek' (Clauson; StarLing *jačan-).
+kaynak: clauson; starling; dankoff-kelly; gronbech-kuman
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yaçan, atif: 'Dankoff & Kelly 1985, dizin, madde yačan- 479; Clauson 1972, madde yaçan-', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: yaçan, atif: 'Grønbech, Kuman sözlüğü, madde jačan-; 21, 3-5', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: yacan, atif: 'Clauson 1972, madde yaçan-; TTS I 763, II 972', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chv, bicim: şüşen, kaynak: starling, atif: 'StarLing turcet, *jačan-', anlam: 'ürkmek, sarsılmak', kavram_disi: true, not: StarLing 'to be shocked' diye verir., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tur: yerine utan (uvtan)
+  aze: yerine utan (uvtan)
+  tuk: yerine utan (uvtan)
+  gag: yerine utan (uvtan)
+  crh: yerine utan (uvtan)
+  tat: yerine oyal (uya-utan)
+  bak: yerine oyal (uya-utan)
+  kaz: yerine uyal (uya-utan)
+  kaa: yerine uyal (uya-utan)
+  nog: yerine uyal (uya-utan)
+  krc: yerine uyal (uya-utan)
+  kdr: yerine uyal (uya-utan)
+  kum: yerine uyat (uya-utan)
+  kir: yerine uyal (uya-utan)
+  uzb: yerine uyal (uya-utan)
+  uig: yerine uyal (uya-utan)
+  alt: yerine uyal (uya-utan)
+  kjh: yerine uyat (uya-utan)
+  tyv: yerine ıyat (uya-utan)
+  sah: yerine saat (yas)
+tarihi_yok: {}

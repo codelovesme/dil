@@ -5,7 +5,7 @@
 - **Anlam:** kardeş
 - **Ana Türkçe:** *karïndaš
 - **Köken:** türkçe
-- **Kavramlar:** [kardes](../temel/kardes.yaml)
+- **Kavramlar:** [kardes](../temel/kardes.yaml), [agabey](../temel/agabey.yaml)
 - **Etimoloji:** karın + -daş: 'aynı karnı paylaşan'; asıl anlamı aynı anadan doğan kardeş, erkek kız ayrımı yok (Clauson s. 662; Wiktionary *karïn sayfasında türev olarak). Güneybatıda ve bazı Kıpçak dillerinde kardaş olmuştur. Kazakçada anlamı 'küçük kız kardeş'e daralmıştır.
 - **En eski tanık:** 8. yy
 
@@ -15,11 +15,12 @@
 |---|---|---|---|
 | [kardeş](../temel/kardes.md) | En çok topluluğun kullandığı | garındaş | **karındaş** |
 | [kardeş](../temel/kardes.md) | Ana Türkçe tahmini | karındaş | karındaş |
+| [ağabey](../temel/agabey.md) | En çok kişinin anladığı | böyük kardaş | **böyük kerdeş** |
 | [kardeş](../temel/kardes.md) | En çok kişinin anladığı | kardaş | kardaş |
 
 ## Kapsam
 
-**seviye 0 · diller 17/40 · ağızlar 0/89 · duraklar 5/7 · tanık 22 (kaynaklı %95) · kaynak 10 · yabancı kayıt 1 · denetim ✓6 ◑8 ◐7 ⚠1**
+**seviye 0 · diller 17/40 · ağızlar 0/89 · duraklar 5/7 · tanık 24 (kaynaklı %96) · kaynak 12 · yabancı kayıt 1 · denetim ✓6 ◑8 ◐9 ⚠1**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -59,11 +60,13 @@ Notlar:
 | Oğuz kolu | Türkiye Türkçesi |  | **kardeş** |  |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [tdk-portal](../../kaynaklar/KAYNAKLAR.md#tdk-portal), [nisanyan](../../kaynaklar/KAYNAKLAR.md#nisanyan), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **kardaş** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **kardaş** | qardaş |  | [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) |  |
+| Oğuz kolu | Azerbaycan Türkçesi |  | **böyük kardaş** | böyük qardaş | ağabey | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak | 'büyük kardeş' tamlaması. |
 | Oğuz kolu | Türkmence |  | **garındaş** | garyndaş |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
 | Kıpçak kolu | Tatarca |  | **kardäş** | кардәш |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Kıpçak kolu | Başkurtça |  | **kärzäş** | кәрҙәш |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **kardaş** | qardaş |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kumukça |  | **kardaş** | къардаш |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kumukça |  | **ullu er kardaş** | уллу эр къардаш | ağabey | [wiktionary-madde](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) | ◐ tek kaynak | 'büyük erkek kardeş' tamlaması. |
 | Kıpçak kolu | Karaçay-Malkarca |  | **karındaş** | къарындаш |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kazakça |  | **karındas** | қарындас |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı | Bugün 'küçük kız kardeş'. |
 | Kıpçak kolu | Karakalpakça |  | **karındas** | qarındas |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
@@ -86,3 +89,5 @@ Notlar:
 - [Durgut 1995 — Şeyh Süleyman Efendi, Lügat-ı Çağatay ve Türkî-i Osmânî, cilt 1 (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#seyh-suleyman-durgut) — 1 tanık
 - [TDK Sözlükleri (Güncel Türkçe, Derleme, Tarama, Köken Bilgisi…)](../../kaynaklar/KAYNAKLAR.md#tdk-portal) — 1 tanık
 - [Nişanyan Sözlük — Çağdaş Türkçenin Etimolojisi](../../kaynaklar/KAYNAKLAR.md#nisanyan) — 1 tanık
+- [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık
+- [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) — 1 tanık

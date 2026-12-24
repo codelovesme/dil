@@ -1,0 +1,194 @@
+kavram: bit-
+ingilizce: end, finish (intransitive)
+anlam: Sona ermek, tamamlanmak.
+dogrulandi: false
+kokler:
+- kok: büt
+  koken: türkçe
+  ana_turkce: '*büt-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; starling; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/büt.yaml).
+  tarihi:
+    otk: büt
+    xqa: büt
+    chg: büt
+    qwm: bit
+  bicimler:
+    tur: bit
+    gag: bit
+    aze: bit
+    tuk:
+      bicim: bit
+      tercih: 0.5
+    crh: bit
+    kdr: bit
+    kum: bit
+    krc: bit
+    nog: bit
+    kaz: bit
+    kaa: pit
+    kir: büt
+    tat: bet
+    bak: böt
+    uzb: bit
+    uig:
+      bicim: püt
+      tercih: 0.5
+    alt: büt
+    sah: büt
+    dlg: büt
+    tyv:
+      bicim: büt
+      tercih: 0.5
+    kim: büt
+    ybe: pıt
+    klj: bit
+    chv: pĕt
+- kok: tüke
+  koken: türkçe
+  ana_turkce: '*tüke-'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tüke.yaml).
+  tarihi:
+    otk: tüke
+    xqa: tüke
+    qwm: tügen
+    chg: tüken
+    eski-anadolu: düken
+  bicimler:
+    tur:
+      bicim: tüken
+      tercih: 0.5
+    gag:
+      bicim: tüken
+      tercih: 0.5
+    aze:
+      bicim: tükän
+      tercih: 0.5
+    tuk:
+      bicim: tüken
+      tercih: 0.5
+    crh:
+      bicim: tüken
+      tercih: 0.5
+    kdr:
+      bicim: tügen
+      tercih: 0.5
+    kum:
+      bicim: tügen
+      tercih: 0.5
+    krc:
+      bicim: tügen
+      tercih: 0.5
+    kaz:
+      bicim: tüges
+      tercih: 0.25
+    kir:
+      bicim: tügön
+      tercih: 0.5
+    tat:
+      bicim: tögen
+      tercih: 0.25
+    uzb: tuga
+    uig: tügi
+    alt:
+      bicim: tügen
+      tercih: 0.5
+    kjh: tügel
+    cjs: tügen
+    ybe:
+      bicim: tüke
+      tercih: 0.5
+    klj:
+      bicim: tiken
+      tercih: 0.5
+- kok: alkın
+  koken: türkçe
+  ana_turkce: '*alk-'
+  kaynak: clauson; wilkens-eski-uygurca; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/alkın.yaml).
+  tarihi:
+    otk: alkın
+    xqa: alkın
+  bicimler: {}
+- kok: kurtğar
+  koken: türkçe
+  kayma: asıl anlam 'kurtarmak' (Clauson, madde kurtğar-; Eski Türkçede 'bitmek' anlamı yok; Apertium
+    Türkçe 'rescue').
+  kaynak: clauson; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kurtğar.yaml).
+  bicimler:
+    tuk: gutar
+    aze:
+      bicim: kurtar
+      tercih: 0.5
+    nog:
+      bicim: kutar
+      tercih: 0.5
+- kok: ayakta
+  koken: türkçe
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayakta.yaml).
+  bicimler:
+    kaz:
+      bicim: ayaktal
+      tercih: 0.5
+    kir:
+      bicim: ayakta
+      tercih: 0.5
+- kok: vĕşlen
+  koken: türkçe
+  kaynak: wiktionary-ana-turkce; wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/vĕşlen.yaml).
+  bicimler:
+    chv:
+      bicim: vĕşlen
+      tercih: 0.5
+- kok: tausıl
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tausıl.yaml).
+  bicimler:
+    kaz:
+      bicim: tausıl
+      tercih: 0.5
+    krc: tauusul
+    kaa:
+      bicim: tawsıl
+      tercih: 0.5
+- kok: tamamlan
+  koken: alıntı:ar
+  kaynak: apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tamamlan.yaml).
+  bicimler:
+    tat:
+      bicim: tämamlan
+      tercih: 0.5
+    bak:
+      bicim: tamamlan
+      tercih: 0.5
+    kaz:
+      bicim: tämamdal
+      tercih: 0.25
+    kaa:
+      bicim: tamamlan
+      tercih: 0.25
+    uzb:
+      bicim: tamomlan
+      tercih: 0.25
+- kok: tön-bit
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tön-bit.yaml).
+  bicimler:
+    tyv: tön
+- kok: doos
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/doos.yaml).
+  bicimler:
+    tyv:
+      bicim: doos
+      tercih: 0.5
+yok: []
+tarihi_yok: []

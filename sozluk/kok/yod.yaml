@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yod
+anlam: silmek, yok etmek
+koken: türkçe
+ana_turkce: '*jod-'
+kavramlar:
+- kaybet
+etimoloji: '*yo:- + -d- (Clauson; yok ile aynı kök). Kırım Tatarcası ve Tatarcada ''kaybetmek''.'
+kaynak: clauson; starling; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: yod, atif: 'Clauson 1972, madde yo:d-; Kaş. III 434', anlam: silmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: yoy, atif: 'Clauson 1972, madde yo:d-; Qutb 85', anlam: silmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: crh, bicim: coy, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-tur-crh: kaybet', anlam: kaybetmek, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: cuy, yazi: җуй, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "to lose"', anlam: kaybetmek, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine kaybet (kaybet)
+  aze: yerine itir (yitür)
+  tuk: yerine yitir (yitür)
+  gag: yerine itir (yitür)
+  uzb: yerine yökot (yokat)
+  kir: yerine jogot (yokat)
+  kaa: yerine joğalt (yokat)
+  tyv: yerine çidir (yitür)
+  sah: yerine süter (yitür)
+  chv: yerine şĕter (yitür)
+  kaz: yerine joğalt (yokat)
+  bak: yerine yuğalt (yokat)
+  uig: yerine yokat (yokat)
+  alt: yerine yogolt (yokat)
+  krc: yerine tas et (tas-kayıp)
+tarihi_yok: {}

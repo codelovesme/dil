@@ -1,0 +1,54 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[time]]
+
+====Related terms====
+* {{l|trk-pro|*ödleg|t=midday}}
+
+====Descendants====
+* {{desc|xgn-pro|*üde|unc=1|bor=1}}
+* Oghur:
+** {{desc|cv|вара|t=later}}
+** {{desc|hu|idő|bor=1}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-eog|اُيْلا|tr=öyle|t=midday|der=1}}
+*** {{desc|trk-oat|اویله}}
+**** {{desc|az|öylə}}
+**** {{desc|gag|üülen}}
+**** {{desctree|ota|اویله|tr=öyle}}
+*** {{desc|slr|öyle}}
+*** {{desc|tk|öýle}}
+** {{desc|trk-oat|اوین|der=1}}
+*** {{desc|az|öynə}}, {{desc|az|övnə|nolang=1}} {{q|dialectal}}
+*** {{desc|gag|üün}}
+*** {{desctree|ota|اوكون}}
+* Karluk:
+** {{desc|xqa|اُذْ|tr=öδ|t=time|اُذْلَكْ|tr2=öδleg|t2=time}}
+* Kipchak:
+** {{desc|qwm|اُزْلا|tr=özle}}
+** North Kipchak:
+*** {{desc|ba|өйлә|t=midday}}
+*** {{desc|tt|өйлә|t=midday}}
+** West Kipchak:
+*** {{desc|crh|üyle|t=midday}}
+*** {{desc|kdr|tr=üyle|t=midday}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|nog|tr=üyle|t=midday}}
+*** Kyrgyz-Kipchak:
+**** {{desc|alt|tr=öy}}
+* Siberian:
+** {{desc|otk|𐰇𐰓|tr=öd}}
+*** {{desc|oui||tr=öd}}
+{{bottom}}
+
+===References===
+* {{R:xqa:DLT|vol=I|pages=113-114}}
+
+{{top|trk-pro|Time}}

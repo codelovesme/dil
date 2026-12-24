@@ -1,0 +1,183 @@
+kavram: savaş
+ingilizce: war
+anlam: İki topluluğun silahlı çatışması.
+dogrulandi: false
+kokler:
+- kok: savaş
+  koken: türkçe
+  ana_turkce: '*saba-'
+  kaynak: clauson; dankoff-kelly; gronbech-kuman; starling; northeuralex; wiktionary-sozluk; apertium;
+    yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/savaş.yaml).
+  tarihi:
+    qwm: sovaş
+    eski-anadolu: savaş
+  bicimler:
+    tur: savaş
+    aze:
+      bicim: savaş
+      tercih: 0.5
+    tuk: söweş
+    gag:
+      bicim: savaş
+      tercih: 0.5
+    uzb:
+      bicim: savaş
+      tercih: 0.25
+- kok: uruş
+  koken: türkçe
+  ana_turkce: '*ur-'
+  kaynak: clauson; dankoff-kelly; gronbech-kuman; yeni-tarama-sozlugu; wiktionary-sozluk; northeuralex;
+    apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uruş.yaml).
+  tarihi:
+    otk: uruş
+    xqa: uruş
+    chg: uruş
+    qwm: uruş
+    eski-anadolu: uruş
+  bicimler:
+    uzb: uruş
+    uig: uruş
+    tuk:
+      bicim: uruş
+      tercih: 0.5
+    kir:
+      bicim: uruş
+      tercih: 0.5
+    alt:
+      bicim: uruş
+      tercih: 0.5
+    krc: uruş
+    crh:
+      bicim: uruş
+      tercih: 0.5
+    kaz:
+      bicim: urıs
+      tercih: 0.25
+    tat:
+      bicim: orış
+      tercih: 0.25
+    chv:
+      bicim: vărşă
+      miras: true
+- kok: sokuş
+  koken: türkçe
+  ana_turkce: '*sok-'
+  kaynak: wiktionary-sozluk; wilkens-eski-uygurca; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sokuş.yaml).
+  bicimler:
+    kaz: soğıs
+    bak: huğış
+    tat: sugış
+    kir: soguş
+    kaa: soğıs
+    nog: sogıs
+    alt:
+      bicim: sogış
+      tercih: 0.5
+    uig:
+      bicim: sokuş
+      tercih: 0.25
+- kok: süñüş
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/süñüş.yaml).
+  tarihi:
+    otk: süñüş
+    xqa: süñüş
+  bicimler: {}
+- kok: tokış
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tokış.yaml).
+  tarihi:
+    xqa: tokış
+    otk: tokış
+    chg: tokuş
+  bicimler: {}
+- kok: yağı
+  koken: türkçe
+  ana_turkce: '*yagï'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce;
+    northeuralex; nisanyan; starling; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yağı.yaml).
+  bicimler:
+    tyv: çaa
+    kjh: çaa
+    atv: du
+    alt: yuu
+    cjs: çaa
+    kim: çaa
+- kok: çerig
+  koken: türkçe
+  ana_turkce: '*čerig'
+  kayma: '''savaş safı, ordu'' (Clauson, çeriğ; Wiktionary *čerig). ''Savaş'' anlamı yalnız Sahaca ve
+    Dolgancadadır.'
+  kaynak: wiktionary-ana-turkce; clauson; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çerig.yaml).
+  bicimler:
+    sah: serii
+    dlg: herii
+- kok: döyüş
+  koken: türkçe
+  ana_turkce: '*tȫg-'
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/döyüş.yaml).
+  bicimler:
+    aze:
+      bicim: döyüş
+      tercih: 0.25
+- kok: harb
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/harb.yaml).
+  bicimler:
+    aze:
+      bicim: härb
+      tercih: 0.5
+    uzb:
+      bicim: harb
+      tercih: 0.25
+    crh: muarebe
+    tur:
+      bicim: harp
+      tercih: 0.25
+- kok: cenk
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cenk.yaml).
+  bicimler:
+    crh: cenk
+    gag: cenk
+    uzb:
+      bicim: jañ
+      tercih: 0.5
+    uig:
+      bicim: cäñ
+      tercih: 0.25
+    tur:
+      bicim: cenk
+      tercih: 0.25
+- kok: dayın
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dayın.yaml).
+  bicimler:
+    tyv: dayın
+- kok: dav-savaş
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dav-savaş.yaml).
+  bicimler:
+    kum: dav
+- kok: kavga
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kavga.yaml).
+  bicimler:
+    nog:
+      bicim: kavga
+      tercih: 0.5
+yok: []
+tarihi_yok: []

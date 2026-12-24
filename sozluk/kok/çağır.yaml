@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çağır
+anlam: çağırmak; (eskiden) yüksek sesle seslenmek, bağırmak
+koken: türkçe
+kavramlar:
+- cagir
+etimoloji: Clauson'a göre 13. yüzyıldan önce yazılmamıştır; çakrış- (Kâşgarlı) biçimi aslında Oğuzca bir
+  kelime olduğunu düşündürür. Bugün her yerde çağır-/çakır- olarak yaşar, kuzeydoğuda yalnız Baraba'da
+  vardır. Eski metinlerde asıl anlam bağırmak, seslenmek; davet etmek anlamı sonradan öne çıkmıştır.
+kaynak: clauson; gronbech-kuman; seyh-suleyman-durgut; northeuralex; apertium
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: çakrış, atif: 'Clauson 1972, madde çakrış-; Kaş. II 209', anlam: birbirine bağırmak, kavram_disi: true, not: Kökün işteş biçimi; çakır-ın en eski dolaylı tanığı., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, bicim: çağır, yuzyil: 13, metin: Orta Asya Kuran tefsiri (Clauson'da Tef.), kaynak: clauson, atif: 'Clauson 1972, madde çakır-; Tef. 355-6', anlam: 'seslenmek, bağırmak, yalvarmak', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: çağır, atif: 'Grønbech, Kuman sözlüğü, madde çaġır-; 117, 5', not: 'rufen, anrufen (Tanrıya seslenmek).', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: çağır, atif: 'Clauson 1972, madde çakır-; İd. 43', anlam: bağırmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: çağır, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde çağırmak', not: 'bağırmak, nidâ etmek, dâvet eylemek.', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: çığır, atif: 'Tarama Sözlüğü, madde çığırmak 2', not: '2. anlam: davet etmek, çağırmak.', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: çağır, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "call"; NorthEuraLex 990_call; Wiktionary, ''call'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: çağır, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: anlamı "call"; NorthEuraLex 990_call; Wiktionary, ''call'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: çagır, yazi: çagyr, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''invite'' maddesinin çeviri tablosu', not: '''call'' tablosunda çagarmak yazılıdır. Tek kaynak.', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: gag, bicim: çaar, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: Apertium anlamı yazmıyor; biçim çağır- ile düzenli denk (-ğ- düşmesi)., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: çağır, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh-tur: çağır; Wiktionary, ''invite'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: krc, bicim: çakır, yazi: чакъыр, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "звать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: çakır, yazi: чакъыр, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "звать, собрать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: şakır, yazi: шакыр, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "позвать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: şakır, yazi: шақыр, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-eng-kaz: call; NorthEuraLex 990_call; Wiktionary, ''call'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: şakır, yazi: shaqır, kaynak: apertium, atif: 'apertium-kaz-kaa: шақыр', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: çakır, yazi: чакыр, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-kir: çağır; Wiktionary, ''call'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tat, bicim: çakır, yazi: чакыр, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-eng-tat: call; NorthEuraLex 916_invite; Wiktionary, ''invite'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: sakır, yazi: саҡыр, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat-bak: чакыр; NorthEuraLex 990_call; Wiktionary, ''call'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: çakir, yazi: chaqir, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur-uzb: çağır; NorthEuraLex 990_call; Wiktionary, ''call'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: çakir, yazi: چاقىر, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig-tur: çağır; Wiktionary, ''call'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  sah: yerine ıñır (ıñır-çağır)
+  chv: yerine çĕn (çĕn)
+  tyv: yerine çala (çala-davet)
+tarihi_yok: {}

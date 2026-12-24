@@ -5,11 +5,12 @@ koken: türkçe
 ana_turkce: '*yagï'
 kavramlar:
 - dusman
+- savas
 etimoloji: Ana Türkçe *yagï 'düşman' (Clauson s. 898; Räsänen s. 178; Wiktionary). Farsça yāgī Türkçeden
   alıntıdır (Nişanyan). Tatarca ve Başkurtçada daha çok 'savaş, ordu' anlamındadır. Wiktionary Çuvaşça
   şu 'putperest' sözünü de buraya bağlar.
 kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce;
-  northeuralex; nisanyan
+  northeuralex; nisanyan; starling; wiktionary-sozluk; apertium
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: yağı, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 898; Wilkens 2021, madde yagı', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -31,6 +32,12 @@ taniklar:
   - {dil: tur, bicim: yağı, kaynak: nisanyan; universal-dependencies; wiktionary-ana-turkce, atif: 'Nişanyan Sözlük, madde yağı; UD_Turkish-BOUN/IMST: baş biçim; Wiktionary Reconstruction:Proto-Turkic/yagï; sayfanın kaynakları: clauson, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [nisanyan, universal-dependencies, wiktionary-ana-turkce], anlam: [nisanyan, wiktionary-ana-turkce]}}
   - {dil: uig, bicim: yav, yazi: ياۋ, kaynak: elegant-lexicon; apertium; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "enemy": ياۋ; apertium-uig.uig.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/yagï; sayfanın kaynakları: clauson, estja, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
   - {dil: ybe, bicim: yağı, yazi: yaɣï, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "enemy": yaɣï', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: tyv, bicim: çaa, yazi: чаа, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "война"; StarLing turcet, *jagɨ', anlam: savaş, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kjh, bicim: çaa, yazi: чаа, kaynak: apertium; starling, atif: 'apertium-kjh.kjh.lexc: anlamı "война"; StarLing turcet, *jagɨ', anlam: savaş, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: atv, bicim: du, yazi: дьу, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''war'' maddesinin çeviri tablosu', anlam: savaş, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: yuu, yazi: јуу, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''war'' maddesinin çeviri tablosu; Wiktionary, ''јуу'' maddesi; StarLing turcet, *jagɨ', anlam: savaş, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: cjs, bicim: çaa, yazi: čā, kaynak: starling, atif: 'StarLing turcet, *jagɨ', anlam: savaş, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kim, bicim: çaa, yazi: čā, kaynak: starling, atif: 'StarLing turcet, *jagɨ', anlam: savaş, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
 
 yok: {}
 tarihi_yok: {}

@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yükle
+anlam: yüklemek
+koken: türkçe
+ana_turkce: '*yǖkle-'
+kavramlar:
+- kaldir
+- tasi
+etimoloji: yük + -le- (Clauson yükle:-). Çuvaşça ҫӗкле- Ana Türkçe *yǖkle- 'taşımak, yüklemek' biçiminden
+  mirastır (Wiktionary, ҫӗкле maddesi).
+kaynak: clauson; wiktionary-madde; apertium; northeuralex
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: yükle, atif: 'Clauson 1972, madde yükle:-; Kaş. III 309', anlam: yüklemek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chv, bicim: şĕkle, yazi: ҫӗкле, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: kaldır; apertium-tat-chv: күтәр', not: 'Wiktionary: Ana Türkçe *yǖkle- biçiminden.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: şĕkle, yazi: ҫӗкле, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: sözlükte var; NorthEuraLex 873_carry', anlam: taşımak, not: 'Wiktionary: Ana Türkçe *yǖkle- biçiminden.', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+
+yok:
+  tuk: yerine göter (kötür)
+  crh: yerine köter (kötür)
+  kum: yerine göter (kötür)
+  krc: yerine kötür (kötür)
+  kdr: yerine köter (kötür)
+  nog: yerine köter (kötür)
+  kaz: yerine köter (kötür)
+  kaa: yerine köter (kötür)
+  kir: yerine kötör (kötür)
+  tat: yerine kütär (kötür)
+  bak: yerine kütär (kötür)
+  uzb: yerine kötar (kötür)
+  uig: yerine kötür (kötür)
+  ybe: yerine küter (kötür)
+  alt: yerine ködür (kötür)
+  kjh: yerine ködir (kötür)
+  cjs: yerine ködür (kötür)
+  tyv: yerine ködür (kötür)
+  kim: yerine kötür (kötür)
+  klj: yerine ketir (kötür)
+  tur: yerine kaldır (kaldur)
+  aze: yerine kaldır (kaldur)
+  gag: yerine kaldır (kaldur)
+  sah: yerine kötöx (kötöx)
+tarihi_yok: {}

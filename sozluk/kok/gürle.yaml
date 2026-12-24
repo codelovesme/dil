@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gürle
+anlam: konuşmak; (Türkiye Türkçesinde) gürlemek
+koken: belirsiz
+kavramlar:
+- konus
+etimoloji: Türkmencede 'konuşmak'. Türkiye Türkçesindeki gürle- 'gök gürlemek' ile bir olabilir; kökeni
+  söyleyen kaynak okunmadı.
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: tuk, bicim: gürle, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''talk'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: gürle, kaynak: apertium, atif: 'apertium-tur.tur.lexc: sözlükte var', anlam: 'gök gürlemek, gür ses çıkarmak', kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  crh: yerine söyleş (sözleş)
+  kir: yerine süylöş (sözleş)
+  krc: yerine söleş (sözleş)
+  kaz: yerine söyles (sözleş)
+  kaa: yerine söyles (sözleş)
+  tat: yerine söyläş (sözleş)
+  bak: yerine höyläş (sözleş)
+  uzb: yerine gaplaş (geple)
+  uig: yerine sözlä (sözle)
+  alt: yerine söylö (sözle)
+  kum: yerine söyle (sözle)
+  nog: yerine söyle (sözle)
+  gag: yerine lafet (laf)
+  aze: yerine danış (tanuş)
+  chv: yerine kalaş (kele)
+  slr: yerine kele (kele)
+  tyv: yerine çugaalaş (çugaala)
+  kjh: yerine çooxta (çooxta)
+  sah: yerine kepset (kepset)
+tarihi_yok: {}

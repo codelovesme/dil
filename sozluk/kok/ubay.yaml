@@ -4,11 +4,14 @@ anlam: ağabey
 koken: türkçe
 kavramlar:
 - kardes
+- agabey
 etimoloji: 'Sahaca ubay ''ağabey''. aba ''baba, büyük erkek akraba'' + seslenme eki -y (Räsänen s. 1; Pekarski sütun 2966). Kök bir aile seslenme sözüdür; Moğolca aba, abaγai de aynı kümededir, bu yüzden alışverişin yönü kesin değildir.'
-kaynak: northeuralex; rasanen; sibirya-eski-sozlukler
+kaynak: northeuralex; rasanen; sibirya-eski-sozlukler; wiktionary-madde; apertium
 
 taniklar:
   - {dil: sah, bicim: ubay, yazi: убай, kaynak: northeuralex; apertium; universal-dependencies, atif: 'NorthEuraLex ''brother'': убай/быраат; apertium-sah.sah.lexc: anlamı "brother ;"; UD_Yakut-YKTDT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, universal-dependencies], anlam: [northeuralex, apertium]}}
+  - {dil: sah, bicim: ubay, yazi: убай, kaynak: apertium; wiktionary-madde, atif: 'apertium-sah.sah.lexc: anlamı "brother ;"; Wiktionary, убай maddesi', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [apertium, wiktionary-madde]}}
+  - {dil: dlg, bicim: ubay, yazi: убай, kaynak: wiktionary-madde, atif: 'Wiktionary, убай maddesi', anlam: ağabey, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
 
 yok: {}
 tarihi_yok: {}

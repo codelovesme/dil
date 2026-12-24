@@ -1,0 +1,139 @@
+kavram: üzül-
+ingilizce: be sad, grieve
+anlam: Keder duymak.
+dogrulandi: false
+kokler:
+- kok: üz
+  koken: türkçe
+  ana_turkce: '*üŕ-'
+  kayma: üzül- 'kopmak' (Clauson; Yeni Tarama Sözlüğü); 'kederlenmek' yalnız Türkiye Türkçesinde.
+  kaynak: starling; clauson; yeni-tarama-sozlugu; dankoff-kelly; wiktionary-madde; wiktionary-sozluk;
+    apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üz.yaml).
+  bicimler:
+    tur: üzül
+- kok: kadğu
+  koken: türkçe
+  ana_turkce: '*Kadgu'
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; yeni-tarama-sozlugu;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kadğu.yaml).
+  tarihi:
+    otk: kadğur
+    xqa: kadğur
+    qwm: kayğır
+    chg: kadğur
+    eski-anadolu: kayğur
+  bicimler:
+    kaz: kayğır
+    kaa: kayğır
+    tat: kaygır
+    bak: kayğır
+    uig: kayğur
+    uzb: kayğur
+    crh: kayğır
+    kir: kaygı
+    alt: kaygı
+    nog: kaygı
+    kum: kayğı
+    kdr: kayğı
+    tuk: gaygılı
+    chv:
+      bicim: xuyxăr
+      tercih: 0.5
+      odunc: tat
+- kok: busan
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/busan.yaml).
+  tarihi:
+    otk: busan
+  bicimler: {}
+- kok: muñay
+  koken: türkçe
+  kaynak: clauson; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/muñay.yaml).
+  tarihi:
+    chg: muñay
+  bicimler:
+    kaz:
+      bicim: muñay
+      tercih: 0.5
+    kaa:
+      bicim: muñay
+      tercih: 0.5
+    uzb:
+      bicim: muñay
+      tercih: 0.5
+    kir:
+      bicim: muñayıñkı
+      tercih: 0.5
+- kok: bud
+  koken: türkçe
+  ana_turkce: '*bud-'
+  kayma: donmak, üşümek (StarLing; Dankoff & Kelly).
+  kaynak: starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bud.yaml).
+  bicimler:
+    tat:
+      bicim: boyık
+      tercih: 0.5
+    bak:
+      bicim: boyok
+      tercih: 0.5
+    kjh: puzux
+    krc: buyuk
+    tyv: buuk
+- kok: sana
+  koken: türkçe
+  ana_turkce: '*sana-'
+  kayma: saymak, düşünmek (sözlükteki madde; Savelyev); 'yas tutmak' yalnız Sahacada.
+  kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; elegant-lexicon; wiktionary-madde; northeuralex;
+    apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sana.yaml).
+  bicimler:
+    sah: sanaarğaa
+- kok: xomoy
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xomoy.yaml).
+  bicimler:
+    sah:
+      bicim: xomoy
+      tercih: 0.5
+- kok: kulyan
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kulyan.yaml).
+  bicimler:
+    chv: kulyan
+- kok: xafa
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xafa.yaml).
+  bicimler:
+    uzb: xafa
+    kaz:
+      bicim: kapalan
+      tercih: 0.5
+    crh:
+      bicim: kapalan
+      tercih: 0.5
+- kok: gam
+  koken: alıntı:ar
+  kaynak: apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gam.yaml).
+  bicimler:
+    tuk: gamgın
+    aze: kämgin
+- kok: keder
+  koken: alıntı:ar
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/keder.yaml).
+  bicimler:
+    aze: kädärli
+    tur:
+      bicim: kederli
+      tercih: 0.5
+yok: []
+tarihi_yok: []

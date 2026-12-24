@@ -1,0 +1,64 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[divide]], [[distribute]]
+#: {{syn|trk-pro|*bȫl-}}
+
+====Related terms====
+* {{l|trk-pro|*ülüš|t=lot, endowment}}
+* {{l|trk-pro|*ülüg|t=lot, endowment}}
+
+====Descendants====
+* →<sup>?</sup> Serbi—Mongolic: '''*püle-''', '''*pülüg'''
+** {{desc|xgn-pro|*hüle-}}
+*** {{desc|mn|үлэх}}
+** Para-Mongolic: '''*pulug'''
+*** {{desc|zkt|𘮧𘲀𘯟}}
+* {{desc|tuw-pro|*pule-|unc=1|bor=1}}
+* Oghur:
+** {{desc|cv|валеҫ}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|üləşix'|t=The beginning of the ditch, furrow, etc. separated from the main line; small water separator|der=1}} (''dialect'')
+*** {{desc|ota|}}
+**** {{desc|tr|üleşmek}}
+** {{desc|tk|ülemek|üleşmek}}
+* Karluk:
+** {{desc|xqa|اولاماک|tr=ülemek|اولاشماک|tr2=üleşmek}}
+*** {{desc|uz|ulashmoq}}
+*** {{desc|ug|ئۈلەشـ}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|өләшеү}}
+*** {{desc|tt|өләшергә}}
+** West Kipchak:
+*** {{desc|crh|üleşmek}}
+*** {{desc|kum|уьлешмек}}
+*** {{desc|krc|юлеширге}}
+*** {{desc|kdr|ӱляш-|tr=üleš-}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|u’lesiw}}
+**** {{desc|kk|үлесу}}
+**** {{desc|nog|уьлесуьв}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|үлөшүү}}
+**** {{desc|alt|ӱлеер|ӱлежер}}
+* Siberian:
+** {{desc|oui|𐽰𐽳𐽶𐾁𐽰|tr=ülemek}}
+*** {{desc|ybe|uliɣi|tr=uli-|t=to allot}}
+*** {{desctree|oui|𐽰𐽳𐾁𐽳𐽿|tr=uluš|der=1}}
+** North Siberian:
+*** {{desc|sah|үллэр}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|үлээр}}
+*** Yenisei:
+**** {{desc|cjs|ӱлерге|tr=ülerge|ӱлеш|tr2=üleş-}}
+**** {{desc|kjh|ӱлирге|ӱлезерге}}
+{{bottom}}

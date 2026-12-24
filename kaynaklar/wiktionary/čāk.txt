@@ -1,0 +1,61 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[time]], [[measure]]
+# [[precisely]], [[exactly]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*čak|qq=per Clauson}}
+
+====Descendants====
+* {{desc|xgn-pro|*čag|bor=1|unc=1|t=time}}
+** {{desc|mn|цаг}}
+* {{desc|trk-ogr}}
+** {{desc|xbo-vol|*čax}}<ref name="akhmetyanov">{{R:tt:Akhmetyanov|чак|vol=II|page=402-403}}</ref>
+*** {{desc|cv}}
+**** {{desc|cv-ana|чух}}
+**** {{desc|cv-vir|чох}}
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|çağ}}
+*** {{desctree|ota|چاغ|tr=çağ}}
+** {{desc|tk|çag}}
+* Karluk:
+** {{desc|uz|chogʻ}}
+** {{desc|ug|چاغ|t=era}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|crh|çağ}}
+** North Kipchak:
+*** {{desc|ba|саҡ}}
+*** {{desc|tt|чак}}
+** South Kipchak:
+*** {{desc|kk|шақ}}
+** East Kipchak:
+*** {{desc|ky|чак}}
+*** {{desc|alt|чак}}
+* Siberian:
+** North Siberian:
+*** {{desc|sah|сах}}
+** South Siberian:
+*** {{desc|tyv|шак}}
+*** {{desc|atv|шак}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=404|entry=çak}}
+
+{{top|trk-pro|Time}}

@@ -5,7 +5,7 @@
 - **Anlam:** düşman; savaş
 - **Ana Türkçe:** *yagï
 - **Köken:** türkçe
-- **Kavramlar:** [dusman](../temel/dusman.yaml)
+- **Kavramlar:** [dusman](../temel/dusman.yaml), [savas](../temel/savas.yaml)
 - **Etimoloji:** Ana Türkçe *yagï 'düşman' (Clauson s. 898; Räsänen s. 178; Wiktionary). Farsça yāgī Türkçeden alıntıdır (Nişanyan). Tatarca ve Başkurtçada daha çok 'savaş, ordu' anlamındadır. Wiktionary Çuvaşça şu 'putperest' sözünü de buraya bağlar.
 - **En eski tanık:** 8. yy
 
@@ -19,7 +19,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 16/40 · ağızlar 0/89 · duraklar 3/7 · tanık 19 (kaynaklı %100) · kaynak 11 · yabancı kayıt 1 · denetim ✓10 ◐9**
+**seviye 0 · diller 22/40 · ağızlar 0/89 · duraklar 3/7 · tanık 25 (kaynaklı %100) · kaynak 13 · yabancı kayıt 1 · denetim ✓13 ◐12**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -31,7 +31,7 @@
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
-Tanığı olmayan diller: Çuvaşça, Gagavuzca, Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Karayca, Kırımçakça, Urumca, Sibirya Tatarcası, Güney Altayca, Özbekçe, İli Türkçesi, Sahaca (Yakutça), Dolganca, Tuvaca, Tofaca, Duhaca (Tsaatan), Soyotça, Hakasça, Şorca, Çulımca, Fuyu Kırgızcası, Kuzey Altayca.
+Tanığı olmayan diller: Çuvaşça, Gagavuzca, Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Karayca, Kırımçakça, Urumca, Sibirya Tatarcası, Özbekçe, İli Türkçesi, Sahaca (Yakutça), Dolganca, Duhaca (Tsaatan), Soyotça, Çulımca, Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -63,16 +63,24 @@ Tanığı olmayan diller: Çuvaşça, Gagavuzca, Balkan Gagavuz Türkçesi, Irak
 | Kıpçak kolu | Karakalpakça |  | **jaö** | жаў |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Nogayca |  | **yav** | яв |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırgızca |  | **joo** | жоо |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Güney Altayca |  | **yuu** | јуу | savaş | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **yav** | ياۋ |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Sibirya kolu | Sarı Uygurca |  | **yağı** | yaɣï |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **çaa** | чаа | savaş | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
+| Sibirya kolu | Tofaca |  | **çaa** | čā | savaş | [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ◐ tek kaynak |  |
+| Sibirya kolu | Hakasça |  | **çaa** | чаа | savaş | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
+| Sibirya kolu | Şorca |  | **çaa** | čā | savaş | [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **du** | дьу | savaş | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak |  |
 
 ## Kaynakça
 
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 13 tanık
 - [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 9 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 7 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 9 tanık
+- [StarLing — Türk etimoloji veritabanı (Starostin, Dybo, Mudrak)](../../kaynaklar/KAYNAKLAR.md#starling) — 5 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
+- [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık

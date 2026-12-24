@@ -5,14 +5,19 @@ koken: türkçe
 ana_turkce: '*kälä-'
 kavramlar:
 - soyle
+- konus
 etimoloji: Ana Türkçe *kälä- 'konuşmak' (Wiktionary). Çuvaşçada ve Salarcada günlük kelimedir; öbür
   dillerde keleçi gibi türevlerde kalmıştır.
-kaynak: northeuralex; wiktionary-ana-turkce
+  StarLing de Türkçe sayar; Clauson keleçü sözünün yabancı kökenli olabileceğini, ama Moğolca
+  olmadığını söyler.
+kaynak: northeuralex; wiktionary-ana-turkce; apertium
 
 taniklar:
   - {dil: chv, bicim: kala, yazi: кала, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''speak'': кала; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 4 kez; Wiktionary Reconstruction:Proto-Turkic/kälä-; sayfanın kaynakları: clauson, dlt, estja, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
   - {dil: slr, bicim: kele, yazi: kelegüsi, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kälä-; sayfanın kaynakları: clauson, dlt, estja, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: kjh, bicim: kele, yazi: kǝle-, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/kälä-; sayfanın kaynakları: clauson, dlt, estja, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: kalaş, yazi: калаҫ, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex 983_talk; apertium-chv-tat: калаҫ; Reconstruction:Proto-Turkic/kälä-', anlam: 'konuşmak, sohbet etmek', not: 'кала- + -ҫ (Wiktionary, калаҫ). Ana Türkçe sayfası Oğur kolunda miras gösterir, ama fiilin az tanıklı olduğunu ve bazı biçimlerin Moğolcadan gelebileceğini söyler.', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: slr, bicim: kele, yazi: kelegüsi, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/kälä-', anlam: konuşmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
 
 yok: {}
 tarihi_yok: {}

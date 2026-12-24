@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yas
+anlam: zarar, kayıp; utanç
+koken: türkçe
+ana_turkce: '*jās'
+kavramlar:
+- utan
+etimoloji: Eski Türkçe yas 'zarar'; Sahaca saat 'utanç; utanmak' buraya bağlanır (StarLing *jās; Wiktionary
+  *yās).
+kaynak: starling; wilkens-eski-uygurca; wiktionary-madde; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yas, anlam: 'zarar, hasar', kavram_disi: true, atif: 'Wilkens 2021, madde yas', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: sah, bicim: saat, yazi: саат, kaynak: wiktionary-madde; apertium; starling, atif: 'Wiktionary, саат maddesi; apertium-sah.sah.lexc: anlamı "shame"; StarLing turcet, *jās', denetim: {durum: dogrulandi, bicim: [wiktionary-madde, apertium, starling], anlam: [wiktionary-madde, apertium, starling]}}
+
+yok:
+  tur: yerine utan (uvtan)
+  aze: yerine utan (uvtan)
+  tuk: yerine utan (uvtan)
+  gag: yerine utan (uvtan)
+  crh: yerine utan (uvtan)
+  chv: yerine vătan (uvtan)
+  tat: yerine oyal (uya-utan)
+  bak: yerine oyal (uya-utan)
+  kaz: yerine uyal (uya-utan)
+  kaa: yerine uyal (uya-utan)
+  nog: yerine uyal (uya-utan)
+  krc: yerine uyal (uya-utan)
+  kdr: yerine uyal (uya-utan)
+  kum: yerine uyat (uya-utan)
+  kir: yerine uyal (uya-utan)
+  uzb: yerine uyal (uya-utan)
+  uig: yerine uyal (uya-utan)
+  alt: yerine uyal (uya-utan)
+  kjh: yerine uyat (uya-utan)
+  tyv: yerine ıyat (uya-utan)
+tarihi_yok: {}

@@ -1,0 +1,153 @@
+kavram: konuş-
+ingilizce: talk, speak
+anlam: Karşılıklı söz söylemek.
+dogrulandi: false
+kokler:
+- kok: sözleş
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; abuska-atalay; yeni-tarama-sozlugu; northeuralex;
+    apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sözleş.yaml).
+  tarihi:
+    otk: sözleş
+    xqa: sözleş
+    chg: sözleş
+    eski-anadolu: söyleş
+  bicimler:
+    crh: söyleş
+    tur:
+      bicim: söyleş
+      tercih: 0.5
+    kir: süylöş
+    krc: söleş
+    kaz: söyles
+    kaa: söyles
+    tat: söyläş
+    bak: höyläş
+    uzb:
+      bicim: sözlaş
+      tercih: 0.5
+    uig:
+      bicim: sözläş
+      tercih: 0.5
+- kok: sözle
+  koken: türkçe
+  ana_turkce: '*sörᶻlä-'
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly; seyh-suleyman-durgut;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sözle.yaml).
+  bicimler:
+    kir: süylö
+    alt: söylö
+    kum: söyle
+    uig: sözlä
+    uzb:
+      bicim: sözla
+      tercih: 0.5
+    tuk:
+      bicim: sözle
+      tercih: 0.5
+    kaz:
+      bicim: söyle
+      tercih: 0.5
+    tat:
+      bicim: söylä
+      tercih: 0.5
+    kaa:
+      bicim: söyle
+      tercih: 0.5
+    nog: söyle
+- kok: konuş
+  koken: türkçe
+  kaynak: northeuralex; apertium; wiktionary-madde; clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/konuş.yaml).
+  bicimler:
+    tur: konuş
+    crh:
+      bicim: konuş
+      tercih: 0.5
+    gag:
+      bicim: konuş
+      tercih: 0.5
+    aze:
+      bicim: konuş
+      tercih: 0.25
+      odunc: tur
+- kok: tanuş
+  koken: türkçe
+  kaynak: clauson; wiktionary-madde; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tanuş.yaml).
+  bicimler:
+    aze: danış
+- kok: kele
+  koken: türkçe
+  ana_turkce: '*kälä-'
+  kaynak: northeuralex; wiktionary-ana-turkce; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kele.yaml).
+  bicimler:
+    chv: kalaş
+    slr: kele
+- kok: çugaala
+  koken: alıntı:mn
+  kaynak: savelyev-turkic; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çugaala.yaml).
+  bicimler:
+    tyv: çugaalaş
+- kok: çooxta
+  koken: türkçe
+  kaynak: savelyev-turkic
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çooxta.yaml).
+  bicimler:
+    kjh: çooxta
+- kok: kepset
+  koken: belirsiz
+  kaynak: northeuralex; apertium; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kepset.yaml).
+  bicimler:
+    sah: kepset
+- kok: sañar
+  koken: belirsiz
+  kaynak: northeuralex; sibirya-eski-sozlukler; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sañar.yaml).
+  bicimler:
+    sah:
+      bicim: sañar
+      tercih: 0.5
+- kok: geple
+  koken: alıntı:fa
+  kaynak: apertium; wiktionary-sozluk; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/geple.yaml).
+  bicimler:
+    tuk: gepleş
+    uzb: gaplaş
+- kok: gürle
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gürle.yaml).
+  bicimler:
+    tuk: gürle
+- kok: parañlaş
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/parañlaş.yaml).
+  bicimler:
+    uig: parañlaş
+- kok: laf
+  koken: alıntı:fa
+  kaynak: wiktionary-madde; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/laf.yaml).
+  bicimler:
+    crh:
+      bicim: laf et
+      tercih: 0.5
+    gag: lafet
+- kok: lakır
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/lakır.yaml).
+  bicimler:
+    kum:
+      bicim: lakır et
+      tercih: 0.5
+yok: []
+tarihi_yok: []

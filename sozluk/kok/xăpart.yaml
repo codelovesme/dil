@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xăpart
+anlam: yükseltmek, kaldırmak
+koken: belirsiz
+kavramlar:
+- kaldir
+etimoloji: хӑпар- 'yükselmek' + -т-. Ortak Türkçe kop- 'kalkmak' ile ilgisi araştırılmadı.
+kaynak: northeuralex; apertium
+
+taniklar:
+  - {dil: chv, bicim: xăpart, yazi: хӑпарт, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: kaldır; NorthEuraLex 846_raise', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+
+yok:
+  tuk: yerine göter (kötür)
+  crh: yerine köter (kötür)
+  kum: yerine göter (kötür)
+  krc: yerine kötür (kötür)
+  kdr: yerine köter (kötür)
+  nog: yerine köter (kötür)
+  kaz: yerine köter (kötür)
+  kaa: yerine köter (kötür)
+  kir: yerine kötör (kötür)
+  tat: yerine kütär (kötür)
+  bak: yerine kütär (kötür)
+  uzb: yerine kötar (kötür)
+  uig: yerine kötür (kötür)
+  ybe: yerine küter (kötür)
+  alt: yerine ködür (kötür)
+  kjh: yerine ködir (kötür)
+  cjs: yerine ködür (kötür)
+  tyv: yerine ködür (kötür)
+  kim: yerine kötür (kötür)
+  klj: yerine ketir (kötür)
+  tur: yerine kaldır (kaldur)
+  aze: yerine kaldır (kaldur)
+  gag: yerine kaldır (kaldur)
+  sah: yerine kötöx (kötöx)
+tarihi_yok: {}

@@ -46,6 +46,9 @@ _ARAP_RX = re.compile("[؀-ۿ]")
 
 
 def _kiril(kod: str, s: str) -> str:
+    if kod in ("kum", "krc", "nog"):                # ünsüzden sonra ё = ö, ю = ü (гётер = göter)
+        s = re.sub(r"([бвгджзклмнпрстфхцчшщ])ё", r"\1ö", s)
+        s = re.sub(r"([бвгджзклмнпрстфхцчшщ])ю", r"\1ü", s)
     for a, b in KIRIL_OZEL.get(kod, []):
         s = s.replace(a, b)
     s = re.sub(r"(^|[\s\-])е", r"\1ye", s)          # söz başında е = ye

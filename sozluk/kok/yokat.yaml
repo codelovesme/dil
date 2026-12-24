@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yokat
+anlam: kaybetmek, yok etmek
+koken: türkçe
+kavramlar:
+- kaybet
+etimoloji: yok 'yok' adından türemiş fiiller. Eski Türkçe yokad- geçişsizdi ('yok olmak'); Clauson bugünkü
+  yokat- biçimlerinin onun devamı değil, yok et- kaynaşması olabileceğini söyler. Kıpçak ve Altay biçimleri
+  yokal- 'kaybolmak' + -t- (yokalt-).
+kaynak: clauson; northeuralex; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yokad, atif: 'Clauson 1972, madde yo:ka:d-; I E 10; PP 54, 1', anlam: yok olmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: yokad, atif: 'Clauson 1972, madde yo:ka:d-; Kaş. III 384', anlam: 'yok olmak, ölmek', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: clauson, bicim: yoxa, atif: 'Clauson 1972, madde yo:ka:d-; CCG, Gr. 125', anlam: yok olmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaz, bicim: joğalt, yazi: жоғалт, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "lose"; NorthEuraLex 832_lose; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: joğalt, yazi: joǵalt, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: jogot, yazi: жогот, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "lose"; apertium-tur-kir: kaybet; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tat, bicim: yugalt, yazi: югалт, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-rus: терять; NorthEuraLex 832_lose; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: yuğalt, yazi: юғалт, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: югалт; NorthEuraLex 832_lose; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: yökot, yazi: yo'qot/yoʻqot, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 832_lose; apertium-uzb-kaa: joǵat; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: yokat, yazi: يوقات, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-tur-uig: kaybet; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: yogolt, yazi: јоголт, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: şuxat, yazi: ҫухат, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: kaybet; apertium-tat-chv: югалт', not: 'Kök (ҫук ''yok'') mirastır; fiilin öteki dillerdeki yokat- ile aynı türetme mi, Çuvaşçanın kendi türetmesi mi olduğu bilinmiyor.', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine kaybet (kaybet)
+  aze: yerine itir (yitür)
+  tuk: yerine yitir (yitür)
+  gag: yerine itir (yitür)
+  tyv: yerine çidir (yitür)
+  sah: yerine süter (yitür)
+  crh: yerine coy (yod)
+  krc: yerine tas et (tas-kayıp)
+tarihi_yok: {}

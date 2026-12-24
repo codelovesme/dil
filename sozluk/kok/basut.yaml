@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: basut
+anlam: yardım, destek; yardımcı
+koken: türkçe
+kavramlar:
+- yardim
+etimoloji: Olasılıkla bas- fiilinden ad (Clauson; anlam bağı açık değil). Eski Türkçe ve Karahanlıcadan
+  sonra görülmez.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: basut, atif: 'Wilkens 2021, madde basut', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: basut, atif: 'DLT I 354; Dankoff & Kelly 1985, dizin, madde basut 178', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: basut, atif: 'Clauson 1972, madde basut; KB 419, 2502', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  tat: yerine bulış (boluş)
+  bak: yerine yarzam (yardım)
+  kaz: yerine kömek (kömek)
+  kaa: yerine kömek (kömek)
+  krc: yerine boluşluk (boluş)
+  kum: yerine boluş (boluş)
+  alt: yerine boluş (boluş)
+  kjh: yerine polıs (boluş)
+  tyv: yerine duza (duza)
+  chv: yerine pulăş (boluş)
+  aze: yerine kömäk (kömek)
+  tuk: yerine kömek (kömek)
+  nog: yerine kömek (kömek)
+  kir: yerine jardam (yardım)
+  uzb: yerine yordam (yardım)
+  uig: yerine yardäm (yardım)
+  sah: yerine kömö (kömek)
+  dlg: yerine kömö (kömek)
+  klj: yerine kömäk (kömek)
+  tur: yerine yardım (yardım)
+  gag: yerine yardım (yardım)
+  crh: yerine yardım (yardım)
+  slr: yerine bañna (bañna)
+  atv: yerine momoçı (momoçı)
+tarihi_yok: {}

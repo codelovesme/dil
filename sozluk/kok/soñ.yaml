@@ -4,9 +4,11 @@ anlam: son; sonra
 koken: türkçe
 kavramlar:
 - sonra
+- gec-zaman
 etimoloji: Eski Türkçe soñ 'son, arka; sonra' (Clauson s. 832). Oğuz ve Karluk dillerinde yön ekiyle
   soñra (soñ + -ra; Nişanyan).
-kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly; starling; apertium;
+  wiktionary-sozluk
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: soñ, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 832; Wilkens 2021, madde soŋ', anlam: son; sonra, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -27,6 +29,9 @@ taniklar:
   - {dil: kir, bicim: soñ, yazi: соң, kaynak: apertium; universal-dependencies, atif: 'apertium-kir.kir.lexc: sözlükte var; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
   - {dil: uzb, bicim: söñra, yazi: soʻngra, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''afterwards'': so''ngra; apertium-uzb.uzb.lexc: anlamı "afterwards"', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
   - {dil: uig, bicim: soñrä, yazi: سوڭرە, kaynak: apertium, atif: 'apertium-uig.uig.lexc: anlamı "after"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: soñ, yazi: соң, kaynak: apertium, atif: 'apertium-tat-rus: поздно', anlam: geç, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: huñ, yazi: һуң, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''late'' maddesinin çeviri tablosu; apertium-tat-bak: соң', anlam: geç, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: soñ, yazi: соҥ, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''late'' maddesinin çeviri tablosu', anlam: geç, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok: {}
 tarihi_yok: {}

@@ -40,7 +40,8 @@ kokler:
     sty-baraba: ü
 - kok: tura
   koken: türkçe
-  kaynak: savelyev-turkic
+  kayma: asıl anlam 'siper, kale' (Clauson, 2 tura:); 'ev' anlamı Sibirya'da sonradan.
+  kaynak: savelyev-turkic; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/tura.yaml).
   bicimler:
     kjh: tura

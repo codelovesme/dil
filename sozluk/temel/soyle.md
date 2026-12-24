@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [sözle](../kok/sözle.md) | türkçe | 0.67 (*sözle*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~182 milyon (%94, *söyle*) | *sörᶻlä- |
 | [kele](../kok/kele.md) | türkçe | -0.27 (*kala*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~70 milyon (%36, *kele*) | *kälä- |
-| [çugaala](../kok/çugaala.md) | türkçe | -0.41 (*çugaala*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *çugaala*) |  |
+| [çugaala](../kok/çugaala.md) | alıntı:mn | seçilemez | | | |  |
 | [çooxta](../kok/çooxta.md) | türkçe | -0.44 (*çooxta*) | Çuvaşça %0 | Hakasça (1 hat) | ~15 milyon (%8, *çooxta*) |  |
 | [sañar](../kok/sañar.md) | belirsiz | seçilemez | | | |  |
 | [geple](../kok/geple.md) | alıntı:fa | seçilemez | | | |  |
@@ -109,16 +109,16 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | sögle ↑ | kele ↑ | sögle ↑ | sañar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sögle ↑ | kele ↑ | sögle ↑ | sañar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | sögle ↑ | kele ↑ | sögle ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *çugaala* (çugaala) | kele | *çugaala* (çugaala) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | çugaala ↑ | kele ↑ | çugaala ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | çugaala | *sögle* (sözle) | çugaala |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | çugaala | sögle | çugaala |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | çugaala | *çugaala* (çugaala) | çugaala | çugaala |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çugaala | çugaala | çugaala | çugaala |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | çugaala ↑ | sögle ↑ | çugaala ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | çugaala ↑ | sögle ↑ | çugaala ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | çugaala ↑ | sögle ↑ | çugaala ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | çugaala ↑ | sögle ↑ | çugaala ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | sögle | kele | sögle |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | sögle ↑ | kele ↑ | sögle ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | sögle | *sögle* (sözle) | sögle |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | sögle | sögle | sögle |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | sögle | sögle | sögle | çugaala |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sögle | sögle | sögle | çugaala |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | sögle ↑ | sögle ↑ | sögle ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | sögle ↑ | sögle ↑ | sögle ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | sögle ↑ | sögle ↑ | sögle ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | sögle ↑ | sögle ↑ | sögle ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *çooxta* (çooxta) | kele | *çooxta* (çooxta) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | çooxta | *çooxta* (çooxta) | çooxta | çooxta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çooxta | çooxta | çooxta | çooxta |
@@ -132,7 +132,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | sözle | kele | çugaala | çooxta | sañar (belirsiz) | geple (alıntı:fa) | konuş |
+| Kol | Dil | Ağız | sözle | kele | çugaala (alıntı:mn) | çooxta | sañar (belirsiz) | geple (alıntı:fa) | konuş |
 |---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | kala |  |  |  |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | söyle |  |  |  |  |  | konuş (tercih 0.5) |

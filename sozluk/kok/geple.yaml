@@ -4,13 +4,16 @@ anlam: konuşmak
 koken: alıntı:fa
 kavramlar:
 - soyle
+- konus
 etimoloji: Farsça gap 'söz, laf' + -le- / -ir-. Köken bizim bilgimizdir, denetlenmedi.
-kaynak: ''
+kaynak: apertium; wiktionary-sozluk; northeuralex
 
 taniklar:
   - {dil: tuk, bicim: geple, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "speak"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: uzb, bicim: gapir, kaynak: apertium; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
   - {dil: uig, bicim: gäpir, yazi: گەپىر, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
+  - {dil: tuk, bicim: gepleş, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "converse, talk"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uzb, bicim: gaplaş, yazi: gaplash, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb-tur: konuş; Wiktionary, ''talk'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok: {}
 tarihi_yok: {}

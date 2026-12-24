@@ -1,0 +1,108 @@
+kavram: utan-
+ingilizce: be ashamed
+anlam: Ayıp sayılan bir şeyden sıkılmak.
+dogrulandi: false
+kokler:
+- kok: uvtan
+  koken: türkçe
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uvtan.yaml).
+  tarihi:
+    otk: uvtan
+    xqa: uvtan
+    chg: uvtan
+  bicimler:
+    tur: utan
+    aze: utan
+    tuk: utan
+    gag: utan
+    crh: utan
+    chv: vătan
+- kok: uya-utan
+  koken: türkçe
+  ana_turkce: '*uja-'
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uya-utan.yaml).
+  tarihi:
+    otk: uyad
+    xqa: uyad
+    qwm: uyal
+    chg: uyal
+    eski-anadolu: uyal
+  bicimler:
+    tat: oyal
+    bak: oyal
+    kaz: uyal
+    kaa: uyal
+    nog: uyal
+    krc: uyal
+    kdr: uyal
+    kum:
+      bicim: uyat
+      tercih: 0.5
+    kir: uyal
+    uzb: uyal
+    uig: uyal
+    tuk: uyal
+    alt: uyal
+    kjh: uyat
+    tyv: ıyat
+    tur:
+      bicim: uyat
+      tercih: 0.25
+- kok: yaçan
+  koken: türkçe
+  ana_turkce: '*jačan-'
+  kaynak: clauson; starling; dankoff-kelly; gronbech-kuman
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yaçan.yaml).
+  tarihi:
+    xqa: yaçan
+    qwm: yaçan
+    eski-anadolu: yacan
+  bicimler: {}
+- kok: eymen
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eymen.yaml).
+  tarihi:
+    otk: eymen
+    xqa: eymen
+    qwm: emen
+    chg: eymen
+  bicimler: {}
+- kok: yas
+  koken: türkçe
+  ana_turkce: '*jās'
+  kayma: zarar, kayıp (Wilkens; StarLing); 'utanç' anlamı Sahacada.
+  kaynak: starling; wilkens-eski-uygurca; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yas.yaml).
+  bicimler:
+    sah: saat
+- kok: namus
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/namus.yaml).
+  bicimler:
+    chv:
+      bicim: namăslan
+      tercih: 0.5
+    kaz:
+      bicim: namıstan
+      tercih: 0.5
+- kok: ar
+  koken: alıntı:ar
+  kaynak: apertium; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ar.yaml).
+  bicimler:
+    kaz:
+      bicim: arlan
+      tercih: 0.5
+    tur:
+      bicim: arlan
+      tercih: 0.25
+    crh:
+      bicim: arlan
+      tercih: 0.25
+yok: []
+tarihi_yok: []

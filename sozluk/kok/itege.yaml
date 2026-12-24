@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: itege
+anlam: inanmak, güvenmek; ummak
+koken: alıntı:mn
+kavramlar:
+- um
+- inan
+etimoloji: Moğolca *itege- 'inanmak' (Wiktionary, итэҕэй ve идегээр).
+kaynak: wiktionary-madde; apertium
+
+taniklar:
+  - {dil: tyv, bicim: idege, yazi: идеге, kaynak: apertium; wiktionary-madde, atif: 'apertium-tyv.tyv.lexc: anlamı "надеяться, полагаться"; Wiktionary, идегээр maddesi', anlam: ummak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [apertium, wiktionary-madde]}}
+  - {dil: sah, bicim: iteğey, yazi: итэҕэй, kaynak: northeuralex; wiktionary-madde, atif: 'NorthEuraLex 994_believe; Wiktionary, итэҕэй maddesi', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-madde], anlam: [northeuralex, wiktionary-madde]}}
+  - {dil: tyv, bicim: idege, yazi: идеге, kaynak: wiktionary-madde; apertium, atif: 'Wiktionary, идегээр maddesi; apertium-tyv.tyv.lexc: anlamı "надеяться, полагаться"', denetim: {durum: dogrulandi, bicim: [wiktionary-madde, apertium], anlam: [wiktionary-madde, apertium]}}
+
+yok:
+  tur: yerine um (um)
+  aze: yerine ümid et (ümid)
+  crh: yerine um (um)
+  gag: yerine umutlan (ümid)
+  kdr: yerine um (um)
+  kir: yerine ümüttön (ümid)
+  uzb: yerine umid kıl (ümid)
+  tat: yerine ömetlän (ümid)
+  kjh: yerine umzan (um)
+  tuk: yerine umıt et (ümid)
+  kaz: yerine ümitten (ümid)
+  kaa: yerine ümitlen (ümid)
+  bak: yerine ömötlän (ümid)
+  chv: yerine ĕmĕtlen (ümid)
+  uig: yerine ümid kıl (ümid)
+  kum: yerine umut (ümid)
+  krc: yerine ışan (ışan)
+  alt: yerine ijen (ışan)
+  dlg: yerine erebil (eren-um)
+tarihi_yok: {}

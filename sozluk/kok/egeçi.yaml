@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: egeçi
+anlam: abla
+koken: alıntı:mn
+kavramlar:
+- abla
+etimoloji: Moğolca egeçi (Clauson, eke:; Wiktionary, аҕас ve эгечи maddeleri).
+kaynak: clauson; wiktionary-madde; abuska-atalay; seyh-suleyman-durgut; gronbech-kuman; apertium
+
+taniklar:
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: egeçi, atif: 'Grønbech, Kuman sözlüğü, madde egeçi (Moğolca); 97, 15', anlam: hala, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: ekeçi, atif: 'Abuşka (Atalay 1970), madde ekeçi: büyük kız karındaş', denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: ekeçi, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde ekeçi: abla, büyük hemşire', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: sah, bicim: ağas, yazi: аҕас, kaynak: apertium; wiktionary-madde, atif: 'apertium-sah.sah.lexc: anlamı "сестра (дочь тех же родителей)"; Wiktionary, аҕас maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [apertium, wiktionary-madde]}}
+  - {dil: krc, bicim: egeç, yazi: эгеч, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "sister"', anlam: kız kardeş, not: Kaynakta büyük/küçük ayrımı yok; Moğolca egeçi'ye bağlanması Kumukça эгечи'ye benzetmeyle., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tuk, bicim: ekeci, yazi: ekeǯi, kaynak: starling, atif: 'StarLing turcet, *eke', not: StarLing *eke altında verir; -çi'li biçim Moğolca egeçi'dir (Clauson)., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kum, bicim: egeçi, yazi: эгечи, kaynak: apertium; wiktionary-madde, atif: 'apertium-kum.kum.lexc: anlamı "тётка"; Wiktionary, эгечи maddesi', anlam: 'hala, teyze', kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [apertium, wiktionary-madde]}}
+
+yok:
+  chv: yerine akka (eke)
+  alt: yerine eye (içe)
+  cjs: yerine eye (eke)
+  kir: yerine eje (içe)
+  uig: yerine aça (içe)
+  ybe: yerine açı (içe)
+  tur: yerine abla (apa-abla)
+  kaz: yerine äpke (apa-abla)
+  kaa: yerine apa (apa-abla)
+  tat: yerine apa (apa-abla)
+  bak: yerine apay (apa-abla)
+  uzb: yerine opa (apa-abla)
+  aze: yerine böyük bacı (bacı)
+  kjh: yerine pice (bacı)
+  tyv: yerine ugba (ugba)
+tarihi_yok: {}

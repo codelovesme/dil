@@ -4,7 +4,7 @@
 
 - **Anlam:** "uzak"
 - **Köken:** türkçe
-- **Kavramlar:** [uzak](../temel/uzak.yaml)
+- **Kavramlar:** [uzak](../temel/uzak.yaml), [yavas](../temel/yavas.yaml)
 - **Etimoloji:** uzak (uza- 'uzamak' + -k; uzun ile aynı kökten). Oğuz, Karluk, Kıpçak ve Altay dillerinde.
 - **En eski tanık:** 13. yy
 
@@ -16,7 +16,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 1/7 · tanık 14 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓11 ◐3**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 1/7 · tanık 15 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓12 ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -48,6 +48,7 @@ Notlar:
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Oğur kolu | Çuvaşça |  | **vărax** | вӑрах | uzun süren; ağır ağır | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı | r~z denkliği (vărax ~ uzak) mirası gösterir. |
 | Oğuz kolu | Türkiye Türkçesi |  | **uzak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **uzak** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **uzağ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -77,13 +78,13 @@ Notlar:
 | | Tuvaca | | — | | | | | kök yok: yerine ırak (ırak) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine ıraax (ırak) |
 | | Kazakça | | — | | | | | kök yok: yerine kaşık (kaşık-uzak) |
-| | Çuvaşça | | — | | | | | kök yok: yerine inşe (inşe) |
 
 ## Kaynakça
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 13 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 8 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 9 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 6 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 3 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 1 tanık
 - [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık
+- [StarLing — Türk etimoloji veritabanı (Starostin, Dybo, Mudrak)](../../kaynaklar/KAYNAKLAR.md#starling) — 1 tanık

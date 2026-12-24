@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hayal-yavaş
+anlam: yavaş
+koken: belirsiz
+kavramlar:
+- yavas
+etimoloji: Türkmence haýal 'yavaş'; Arapça hayal 'düş' ile ilişkisi gösterilmedi.
+kaynak: apertium
+
+taniklar:
+  - {dil: tuk, bicim: hayal, yazi: haýal, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "slowly"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  kaz: yerine akırın (akru)
+  kaa: yerine akırın (akru)
+  kir: yerine jay (jay-yavaş)
+  krc: yerine akırın (akru)
+  crh: yerine yavaş (yavaş)
+  tat: yerine äkren (akru)
+  bak: yerine akrın (akru)
+  kdr: yerine arkıtın (akru)
+  alt: yerine akkırın (akru)
+  kjh: yerine aaırın (akru)
+  cjs: yerine ağırın (akru)
+  sah: yerine bıtaan (bıtaan)
+  tur: yerine yavaş (yavaş)
+  aze: yerine yavaş (yavaş)
+  gag: yerine yavaş (yavaş)
+  kum: yerine asta (asta)
+  chv: yerine xullen (xullen)
+  uzb: yerine asta (asta)
+  uig: yerine asta (asta)
+  tyv: yerine oojum (oojum)
+tarihi_yok: {}

@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: alıp bar
+anlam: alıp götürmek
+koken: türkçe
+kavramlar:
+- tasi
+etimoloji: al- + -ıp + bar- 'gitmek'; apar- bunun kısalmasıdır. Her iki fiil de öz Türkçedir.
+kaynak: savelyev-turkic; northeuralex; apertium
+
+taniklar:
+  - {dil: bak, bicim: alıp bar, yazi: алып бар, kaynak: northeuralex, atif: NorthEuraLex 873_carry, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+  - {dil: kum, bicim: alıp bar, kaynak: savelyev-turkic, atif: 'adzijev1992, bammatov1960, bammatov1969', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: alıp bar, kaynak: savelyev-turkic, atif: 'baskakov1963, baskakov1956, kapajev2007', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaa, bicim: alıp bar, kaynak: savelyev-turkic, atif: 'baskakov1958, baskakov1967', not: Kaynakta (köterip) alıp bar. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: sty-baraba, bicim: alıp bar, kaynak: savelyev-turkic, atif: dmitrijeva1981, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kir, bicim: alıp bar, yazi: алып бар, kaynak: apertium, atif: 'apertium-kaz-kir: апар', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: apar, yazi: апар, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "take (somewhere)"; apertium-kaz-eng: carry', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: apar, yazi: ئاپار, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: götür', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: aze, bicim: apar, kaynak: savelyev-turkic, atif: 'gusejnov1941, sirliyev1951, tagiyev2006', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tur, bicim: apar, kaynak: apertium, atif: 'apertium-tur.tur.lexc: anlamı "carry away"', not: Ağızlarda ve argoda., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: alt, bicim: apar, kaynak: savelyev-turkic, atif: baskakov1947, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: apar, kaynak: savelyev-turkic, atif: baskakov1985, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: cjs, bicim: apar, kaynak: savelyev-turkic, atif: kurpesko-tannagaseva1993, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+
+yok:
+  gag: yerine taşı (taşu)
+  tuk: yerine daşa (taşu)
+  slr: yerine taşı (taşu)
+  uzb: yerine taşi (taşu)
+  tat: yerine taşı (taşu)
+  tyv: yerine ap çoru (alıp yür)
+  sah: yerine tas (taşu)
+  krc: yerine elt (elt)
+  kdr: yerine elt (elt)
+  dlg: yerine ilt (elt)
+  ybe: yerine kötür (kötür)
+  chv: yerine şĕkle (yükle)
+tarihi_yok: {}

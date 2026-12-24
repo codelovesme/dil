@@ -1,0 +1,95 @@
+kavram: kaldır-
+ingilizce: lift
+anlam: Aşağıdan yukarı almak, yükseltmek.
+dogrulandi: false
+kokler:
+- kok: kötür
+  koken: türkçe
+  ana_turkce: '*köt(ü)r-'
+  kaynak: savelyev-turkic; starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; yeni-tarama-sozlugu;
+    apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kötür.yaml).
+  tarihi:
+    otk: kötür
+    xqa: kötür
+    qwm: kötür
+    chg: kötür
+    eski-anadolu: götür
+  bicimler:
+    tuk: göter
+    crh: köter
+    kum: göter
+    krc: kötür
+    kdr: köter
+    nog: köter
+    kaz: köter
+    kaa: köter
+    kir: kötör
+    tat: kütär
+    bak: kütär
+    uzb: kötar
+    uig: kötür
+    ybe: küter
+    alt: ködür
+    kjh: ködir
+    cjs: ködür
+    tyv: ködür
+    kim: kötür
+    klj: ketir
+- kok: kaldur
+  koken: türkçe
+  ana_turkce: '*kạl(ï)-'
+  kaynak: clauson; starling; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kaldur.yaml).
+  tarihi:
+    chg: kaldur
+    qwm: kaldır
+  bicimler:
+    tur: kaldır
+    aze: kaldır
+    gag: kaldır
+    tuk:
+      bicim: galdır
+      tercih: 0.5
+    crh:
+      bicim: kaldır
+      tercih: 0.5
+- kok: ağtur
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ağtur.yaml).
+  tarihi:
+    otk: ağtur
+    eski-anadolu: ağdur
+  bicimler: {}
+- kok: yükle
+  koken: türkçe
+  ana_turkce: '*yǖkle-'
+  kaynak: clauson; wiktionary-madde; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yükle.yaml).
+  bicimler:
+    chv:
+      bicim: şĕkle
+      miras: true
+- kok: yăt
+  koken: belirsiz
+  kaynak: northeuralex; savelyev-turkic; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yăt.yaml).
+  bicimler:
+    chv: yăt
+- kok: xăpart
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xăpart.yaml).
+  bicimler:
+    chv:
+      bicim: xăpart
+      tercih: 0.5
+- kok: kötöx
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kötöx.yaml).
+  bicimler:
+    sah: kötöx
+yok: []
+tarihi_yok: []

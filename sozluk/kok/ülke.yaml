@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ülke
+anlam: ülke, bölge
+koken: belirsiz
+kavramlar:
+- ulke
+etimoloji: Wiktionary (ülke, өлкө, oʻlka) Ana Türkçe *ül-/*üle- 'bölmek' fiiline bağlar; ama söz Clauson,
+  DLT ve Wilkens'te yok, bizde ilk Çağatay alanında görülüyor ve sesleri diller arasında düzensiz (ü/ö).
+  Bu yüzden köken açık bırakıldı.
+kaynak: wiktionary-sozluk; seyh-suleyman-durgut; northeuralex; apertium
+
+taniklar:
+  - {dil: tur, bicim: ülke, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "country"; apertium-tur-kir: мамлекет; NorthEuraLex 430_country; Wiktionary, ''country'' maddesinin çeviri tablosu; Wiktionary, ''ülke'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: ölkä, yazi: ölkə, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-aze-tur: ülke; NorthEuraLex 430_country; Wiktionary, ''country'' maddesinin çeviri tablosu; Wiktionary, ''ölkə'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: ölka, yazi: oʻlka, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "country"; apertium-uzb-tur: ülke; Wiktionary, ''country'' maddesinin çeviri tablosu; Wiktionary, ''oʻlka'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kir, bicim: ölkö, yazi: өлкө, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "country, land"; apertium-kir-tur: ülke; apertium-kir-kaz: ел; Wiktionary, ''country'' maddesinin çeviri tablosu; Wiktionary, ''өлкө'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: ülke, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: anlamı "country"; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kum, bicim: ülke, yazi: уьлке, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: sözlükte var; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: bak, bicim: ölkä, yazi: өлкә, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: ölkä, yazi: ئۆلكە, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: ülke', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: ülke, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "край"; apertium-crh-tur: ülke', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: gag, bicim: ülke, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: ölke, yazi: өлке, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var', anlam: 'bölge, yöre', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: ölkä, yazi: өлкә, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var', anlam: bölge, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: ülke, yazi: úlke, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: ülke, atif: 'Şeyh Süleyman, madde ülke', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+
+yok:
+  alt: yerine yurt (yurt)
+  tyv: yerine çurt (yurt)
+  krc: yerine curt (yurt)
+  kdr: yerine uluş (uluş)
+  chv: yerine şĕr şıv (yer-sub)
+  sah: yerine doydu (doydu)
+  dlg: yerine doydu (doydu)
+tarihi_yok: {}

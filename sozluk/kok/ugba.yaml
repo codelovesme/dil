@@ -1,0 +1,32 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ugba
+anlam: abla
+koken: belirsiz
+kavramlar:
+- abla
+etimoloji: Okunan kaynaklar kökenini vermiyor.
+kaynak: apertium; wiktionary-madde
+
+taniklar:
+  - {dil: tyv, bicim: ugba, yazi: угба, kaynak: apertium; wiktionary-madde, atif: 'apertium-tyv.tyv.lexc: anlamı "старшая сестра"; Wiktionary, угба maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [apertium, wiktionary-madde]}}
+
+yok:
+  chv: yerine akka (eke)
+  alt: yerine eye (içe)
+  cjs: yerine eye (eke)
+  tuk: yerine bacı (bacı)
+  kir: yerine eje (içe)
+  uig: yerine aça (içe)
+  ybe: yerine açı (içe)
+  tur: yerine abla (apa-abla)
+  kaz: yerine äpke (apa-abla)
+  kaa: yerine apa (apa-abla)
+  tat: yerine apa (apa-abla)
+  bak: yerine apay (apa-abla)
+  uzb: yerine opa (apa-abla)
+  aze: yerine böyük bacı (bacı)
+  kum: yerine baciw (bacı)
+  kjh: yerine pice (bacı)
+  sah: yerine ağas (egeçi)
+  krc: yerine egeç (egeçi)
+tarihi_yok: {}

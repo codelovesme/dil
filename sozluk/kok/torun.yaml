@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: torun
+anlam: torun
+koken: belirsiz
+kavramlar:
+- torun
+etimoloji: 'Kaynaklar ayrılıyor: Wiktionary *tōr- ''hayvan yavrusu'' (torum ''deve yavrusu'') sayar; Pedersen
+  Ermenice tʿoṙn''dan getirir; StarLing (*tōr-um) İran dillerinden olabileceğini, Ermenice olmadığını
+  söyler. Clauson torum maddesinde yalnız deve yavrusu anlamını verir.'
+kaynak: wiktionary-madde; starling; clauson; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium
+
+taniklar:
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: torun, atif: 'Yeni Tarama Sözlüğü (1983), madde torunısı: Torunu', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: torun, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde torun: torun, nebire, hafid', not: Yanındaki torum maddesi 'iki yaşındaki deve yavrusu' anlamını verir; baskıda madde başları OCR'da ayrı düşmüştür., denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: tur, bicim: torun, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu; apertium-tur.tur.lexc: sözlükte var; Wiktionary, torun maddesi', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: crh, bicim: torun, kaynak: wiktionary-madde, atif: 'Wiktionary, torun maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
+  - {dil: tat, bicim: turun, yazi: турун, kaynak: apertium; wiktionary-madde, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-chv: турун → мӑнук; Wiktionary, torun maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [wiktionary-madde]}}
+  - {dil: bak, bicim: toron, yazi: торон, kaynak: apertium, atif: 'apertium-bak-tat: торон → онык', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  ybe: yerine atı (atı)
+  sah: yerine sien (yegen)
+  kjh: yerine çeen (yegen)
+  cjs: yerine çeen (yegen)
+  kir: yerine nebire (nevere)
+  kaz: yerine nemere (nevere)
+  tyv: yerine oglunuñ oglu (oğul oğlı)
+  aze: yerine nävä (nevere)
+  klj: yerine nävä (nevere)
+  uzb: yerine nevara (nevere)
+  uig: yerine nävrä (nevere)
+  kaa: yerine aklık (aklık-torun)
+  chv: yerine mănuk (mănuk)
+  tuk: yerine agtık (agtık)
+tarihi_yok: {}

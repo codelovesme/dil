@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ünde
+anlam: seslenmek, çağırmak
+koken: türkçe
+kavramlar:
+- cagir
+etimoloji: ün 'ses' + -de- (Clauson). Uygur, Karahanlı, Kuman, Harezm, Çağatay ve Eski Anadolu metinlerinde
+  çağırmak, davet etmek için yaygın kelime. Bugün çoğu dilde seyrek ya da 'ses çıkarmak, çağrıda bulunmak'
+  anlamında.
+kaynak: clauson; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly; yeni-tarama-sozlugu; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ünde, atif: 'Wilkens 2021, madde üntä-', not: 'Wilkens üntä- okur; Clauson ünde:-. ''rufen, zurufen''.', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: ünde, atif: 'DLT I 273; Dankoff & Kelly 1985, dizin, madde ündä- 139', not: 'da‘ānī wa nādānī: beni çağırdı.', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: ünde, atif: 'Clauson 1972, madde ünde:-; KB 579', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: ünde, atif: 'Grønbech, Kuman sözlüğü, madde ünde-; 57, 5-7', not: 'vocare; şölene davet etmek 16, 4-6.', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: ünde, atif: 'Clauson 1972, madde ünde:-; İd. 24', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: ünde, atif: 'Clauson 1972, madde ünde:-; Kutb 203', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: ünde, atif: 'Clauson 1972, madde ünde:-; Vel. 120, San. 88r', not: 'inde- biçimi de var; Abuşka: indeb davet edip.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ünde, atif: 'Tarama Sözlüğü, madde ündemek (indemek, ünlemek)', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tat, bicim: öndä, yazi: өндә, kaynak: apertium, atif: 'apertium-eng-tat: call', not: rus-tat sözlüğünde призывать karşılığı., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: öndä, yazi: өндә, kaynak: apertium, atif: 'apertium-bak-tat: өндә', not: Tatarca өндә karşılığıyla; anlamı ayrıca yazılmamış., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: ünde, yazi: үнде, kaynak: apertium, atif: 'apertium-rus-kaz: призывать', anlam: çağrıda bulunmak; ses çıkarmak, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: ündö, yazi: үндө, kaynak: apertium, atif: 'apertium-tur-kir: ünle', anlam: 'seslenmek, çağrıda bulunmak', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine çağır (çağır)
+  aze: yerine çağır (çağır)
+  tuk: yerine çagır (çağır)
+  gag: yerine çaar (çağır)
+  crh: yerine çağır (çağır)
+  krc: yerine çakır (çağır)
+  kum: yerine çakır (çağır)
+  nog: yerine şakır (çağır)
+  kaa: yerine şakır (çağır)
+  uzb: yerine çakir (çağır)
+  uig: yerine çakir (çağır)
+  sah: yerine ıñır (ıñır-çağır)
+  chv: yerine çĕn (çĕn)
+  tyv: yerine çala (çala-davet)
+tarihi_yok: {}

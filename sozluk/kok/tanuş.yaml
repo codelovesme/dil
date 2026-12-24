@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tanuş
+anlam: birbirine danışmak, görüşmek; Azerbaycan Türkçesinde konuşmak
+koken: türkçe
+kavramlar:
+- konus
+etimoloji: tanu- 'bildirmek, öğütlemek' + işteş -ş- (Clauson). Eski anlamı danışmak, görüş alışverişi;
+  'konuşmak' yalnız Azerbaycan Türkçesinde günlük anlamdır. Tanış- 'tanışmak' ile sesçe karışmıştır.
+kaynak: clauson; wiktionary-madde; northeuralex; apertium
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: tanuş, atif: 'Clauson 1972, madde tanuş-; Kaş. II 112', anlam: birbirine öneride bulunmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: tanış, atif: 'Clauson 1972, madde tanuş-; İd. 66-7 (Türkmen)', anlam: birbirine danışmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: danış, atif: 'Clauson 1972, madde tanuş-; TTS I 178', anlam: birbirine danışmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: aze, bicim: danış, kaynak: northeuralex; wiktionary-sozluk; apertium; wiktionary-madde, atif: 'NorthEuraLex 983_talk; Wiktionary, ''talk'' maddesinin çeviri tablosu; apertium-tur-aze: konuş; Wiktionary danışmaq (Azerbaijani): to speak, to converse', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, apertium, wiktionary-madde], anlam: [northeuralex, wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: tur, bicim: danış, kaynak: apertium, atif: 'apertium-tur.tur.lexc: anlamı "consult"', anlam: görüş sormak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  crh: yerine söyleş (sözleş)
+  kir: yerine süylöş (sözleş)
+  krc: yerine söleş (sözleş)
+  kaz: yerine söyles (sözleş)
+  kaa: yerine söyles (sözleş)
+  tat: yerine söyläş (sözleş)
+  bak: yerine höyläş (sözleş)
+  uzb: yerine gaplaş (geple)
+  uig: yerine sözlä (sözle)
+  alt: yerine söylö (sözle)
+  kum: yerine söyle (sözle)
+  tuk: yerine gepleş (geple)
+  nog: yerine söyle (sözle)
+  gag: yerine lafet (laf)
+  chv: yerine kalaş (kele)
+  slr: yerine kele (kele)
+  tyv: yerine çugaalaş (çugaala)
+  kjh: yerine çooxta (çooxta)
+  sah: yerine kepset (kepset)
+tarihi_yok: {}

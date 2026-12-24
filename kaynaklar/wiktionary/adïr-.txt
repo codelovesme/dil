@@ -1,0 +1,83 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+{{ety|trk-pro|:af|*ad-<aftype:naf>|*-ir<alt:*-ïr>|text=++}} The root is not attested on its own beyond Old Turkic. 
+
+Clauson suggests {{m|trk-pro|*üdür-|t=to choose; to separate, scatter}} is a variant of this verb, however this is unlikely from a phonological standpoint.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[separate]]
+# {{lb|trk-pro|metaphorically|transitive}} to [[distinguish]]
+
+====Conjugation====
+{{trk-cmn-conj-c|adïr|ï|u|t}}
+
+====Derived terms====
+* {{desc|trk-pro|*adruk|alt1=*adïr-uk|t1=seperate, divided; couch-grass|nolang=1|der=1}}
+* {{desc|trk-pro|*adrït|alt1=*adïr-ït|t1=distinction, difference|nolang=1|der=1}}
+* {{desc|trk-pro|*adrïl-|alt1=*adïr-ïl-|t1=to seperate from|nolang=1|der=1}}
+* {{desc|trk-pro|*ayran|t=airan, fermented mare milk|nolang=1|der=1|unc=1}}
+
+====Related terms====
+{{top3}}
+* {{desc|trk-pro|*adïn|alt1=*ad-ïn|t1=other|nolang=1|der=1}}
+* {{desc|trk-pro|*adïl|alt1=*ad-ïl|t1=excellent|nolang=1|der=1}}
+* {{desc|trk-pro|*aduk|alt1=*ad-uk|t1=different|nolang=1|der=1}}
+{{bottom}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|уйӑр}}
+* {{desc|trk-cmn-pro|*adïr-}} 
+{{top3}}
+* Arghu:
+** {{desc|klj|hadırmaq}}
+* {{desc|trk-ogz-pro|*ayïr-}}
+** West Oghuz:
+*** {{desc|trk-oat||tr=ayırmaq}}
+**** {{desc|az|ayırmaq}}
+**** {{desc|ota|آیرمق|tr=ayırmak}}
+***** {{desc|tr|ayırmak}}
+** East Oghuz:
+*** {{desc|tk|aýyrmak}}
+* Karluk:
+** {{desc|xqa|اَذِرْماقْ|tr=aδïrmaq}}
+*** {{desc|zkh|tr=aδïrmaq}} {{desc|zkh|tr=ayïrmaq|nolang=1}}
+**** {{desc|chg|ايرماق|tr=ayırmaq}}
+***** {{desc|uz|ayirmoq}}
+* {{desc|qwm|ايرماق|tr=ayırmaq}}
+** North Kipchak:
+*** {{desc|ba|айырыу}}
+** {{desc|trk-kno}}
+*** {{desc|kk|айыру}}
+** East Kipchak:
+*** {{desc|ky|айыруу}}
+*** {{desc|alt|айырар}}
+* Siberian:
+** {{desc|otk}}
+*** {{desc|otk-ork|𐰑𐰺𐰞<ts:adrïl->}}
+*** {{desctree|oui|𐽰𐽰𐽸𐽶𐽾𐽹𐽰𐽲<ts:adïr->}}
+** North Siberian:
+*** {{desc|sah|атыр}}
+** South Siberian:
+*** Yeniseian Turkic:
+**** {{desc|kjh|азырарға}}
+* {{desc|cmg|ᠠᠵᠢᠷᠠᠬᠤ|bor=1}}<ref>{{R:xgn:ESMJa|page=42|vol=I}}</ref>
+** {{desc|mn|ажрах|t=to distinguish, notice}}
+** {{desc|kk|ажырау|bor=1}}
+** {{desc|ky|ажыроо|bor=1}}
+** {{desc|alt|айрыыр|bor=1}}
+** {{desc|ug|ئاجرىماق|bor=1}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=66|entry=aḏır-}}
+* {{R:xqa:DLT}}
+* {{R:trk:ESTJa|vol=I|page=114}}
+* {{R:tr:Nishanyan|ayırmak}}
+* {{R:trk:Rasanen|page=6}}

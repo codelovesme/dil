@@ -7,9 +7,11 @@ kavramlar:
 - say
 - dusun
 - oku
+- uzul
 etimoloji: sana- 'saymak' (*sā- 'saymak' tabanından). Kıpçak, Karluk, Kırgız, Sibirya dillerinde;
   Eski Türkçe sana-; Başkurtça hana-. Orta Çulımca ve Tofacada 'okumak' için de kullanılır.
-kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; elegant-lexicon
+kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; elegant-lexicon; wiktionary-madde; northeuralex;
+  apertium
 
 taniklar:
   - {atif: clauson1972, bicim: sana, dil: otk, kaynak: savelyev-turkic, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), yuzyil: 8-14, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
@@ -44,6 +46,7 @@ taniklar:
   - {anlam: düşünmek, atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: sana, dil: sah, kaynak: savelyev-turkic; apertium, yazi: санаа-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {dil: clw, bicim: sana, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": sana', anlam: okumak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: kim, bicim: sana, yazi: сана, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": сана', anlam: okumak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: sah, bicim: sanaarğaa, yazi: санаарҕаа, kaynak: wiktionary-madde; apertium, atif: 'Wiktionary, санаарҕаа maddesi; apertium-sah.sah.lexc: sözlükte var', anlam: kederlenmek, denetim: {durum: dogrulandi, bicim: [wiktionary-madde, apertium], anlam: [wiktionary-madde]}}
 
 yok:
   aze: yerine say (say)

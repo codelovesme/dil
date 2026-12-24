@@ -1,0 +1,102 @@
+{{reconstructed}}
+{{see also|Reconstruction:Proto-Turkic/ēpe}}
+==Proto-Turkic==
+
+===Etymology 1===
+The sense of ‘father’ in DLT may be Tibetan.
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# [[paternal]] [[elder]] [[female]] [[relative]]; [[father]]'s sister; [[elder]] [[sister]] of a male, etc.
+#: {{syn|trk-pro|*küküy}}
+#: {{ant|trk-pro|*yurč|t=maternal younger male relative; younger brother of a female}}
+
+=====Declension=====
+{{trk-cmn-decl-noun|a}}
+
+=====Related terms=====
+* {{l|trk-pro|*küküy|t=elder sister of a male}}
+* {{l|trk-pro|*ečü|t=elder brother of a male}}
+* {{l|trk-pro|*ini|t=younger brother of a male}}
+* {{l|trk-pro|*siŋil|t=younger sister of a male}}
+* {{l|trk-pro|*eke|t=elder sister of a female}}
+* {{l|trk-pro|*tagay|t=elder brother of a female}}
+* {{l|trk-pro|*yurč|t=younger brother of a female}}
+* {{l|trk-pro|*bāldïŕ|t=younger sister of a female}}
+* {{l|trk-pro|*kaŋ|t=father}}
+* {{l|trk-pro|*ög|t=mother}}
+* {{l|trk-pro|*ene|t=mother}}
+* {{l|trk-pro|*ata|t=father}}
+* {{l|trk-pro|*ēpe|t=grandmother}}
+* {{l|trk-pro|*tēte|t=grandfather}}
+
+=====Descendants=====
+* {{desc|trk-ogr}}
+** {{desc|cv|упа}}
+{{top2}}
+* Oghuz:
+** {{desc|trk-ogz-pro|*appa}}
+*** {{desc|trk-oat|tr=abla}}
+**** {{desc|az|aba|abay}}
+**** {{desctree|ota|ابلا|tr=abla}}
+* Karluk:
+** {{desc|xqa|اپا|tr=apa}}
+*** {{desc|zkh|tr=apa}}
+**** {{desc|chg|اپا|tr=apa}}
+***** {{desc|uz|opa}}
+***** {{desc|ug|ئاپا}}
+* Kipchak:
+** {{desc|qwm|اپا|tr=apa}}
+*** North Kipchak:
+**** {{desc|ba|апай}}
+**** {{desc|tt|апа}}
+**** {{desc|cv|аппа|bor=1}}
+**** {{desc|bor=1|udm|апа|апай}}
+*** West Kipchak:
+**** {{desc|krc|аба}}
+**** {{desc|kdr|апай}}
+**** {{desc|kum|абай}}
+*** South Kipchak:
+**** Caspian:
+***** {{desc|kk|апа}}
+***** {{desc|kaa|apa}}
+***** {{desc|nog|аба}}
+**** Kyrgyz-Kipchak:
+***** {{desc|ky|апа}}
+***** {{desc|alt|аба}}
+** Siberian:
+*** Yenisei Kyrgyz: {{l|otk||tr=apa}}
+*** South Siberian:
+**** Sayan Turkic:
+***** {{desc|kim|аба}}
+***** {{desc|tyv|ава}}
+**** Yenisei Turkic:
+***** {{desc|cjs|абиче}}
+**** {{desc|atv|ава}}
+{{bottom}}
+
+====References====
+* {{R:xqa:Ercilasun}}
+* Hunutlu, Ümit; Yıldırım, Mert (2023). “Köktürk ve Eski Uygur Yazılı Ürünlerinde Akrabalık Adları”, Recep Tayyip Erdoğan Üniversitesi Fen Edebiyat Fakültesi Türk Dili ve Edebiyatı Dergisi, 4/1: 1-26.
+
+===Etymology 2===
+{{rfe|trk-pro}}
+
+====Noun====
+{{head|trk-pro|noun}}
+
+# [[bear]]
+#: {{syn|trk-pro|*adïg}}
+# ''Honorific title''
+
+=====Declension=====
+{{trk-cmn-decl-noun|a}}
+
+=====Descendants=====
+* Oghur:
+** {{desc|cv|упа}}
+* Siberian:
+** {{desc|kjh|аба}}
+
+{{top|trk-pro|Female family members}}

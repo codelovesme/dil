@@ -32,6 +32,9 @@
       if (kod !== 'uig') return s;
       s = harfHarf(s, t.uygur);
     } else if (/[Ѐ-ӿ]/.test(s)) {
+      if (kod === 'kum' || kod === 'krc' || kod === 'nog') {   // ünsüzden sonra ё = ö, ю = ü (yazim.py ile aynı)
+        s = s.replace(/([бвгджзклмнпрстфхцчшщ])ё/g, '$1ö').replace(/([бвгджзклмнпрстфхцчшщ])ю/g, '$1ü');
+      }
       s = degistir(s, t.kiril_ozel[kod]).replace(/(^|[\s\-])е/g, '$1ye');
       s = harfHarf(s, t.kiril);
     } else {

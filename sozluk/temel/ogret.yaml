@@ -1,0 +1,98 @@
+kavram: öğret-
+ingilizce: teach
+anlam: Birine bilgi ya da beceri kazandırmak.
+dogrulandi: false
+kokler:
+- kok: ögret
+  koken: türkçe
+  ana_turkce: '*ögrät-'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly; northeuralex;
+    apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ögret.yaml).
+  tarihi:
+    otk: ögret
+    xqa: ögret
+    qwm: övret
+    chg: örget
+  bicimler:
+    tur: öğret
+    aze: öyrät
+    gag: üüret
+    tuk: öwret
+    slr: örget
+    klj: irgät
+    crh: ögret
+    uum: örget
+    krc: üret
+    kdr: ögret
+    kum: üyret
+    kaz: üyret
+    kaa: üyret
+    kir: üyröt
+    alt: üret
+    atv: ügret
+    tat: öyrät
+    bak: öyrät
+    uzb: örgat
+    uig: ögät
+    sah: üöret
+    dlg: üöret
+    tyv: ööret
+    kim: ööret
+    kjh: ügret
+    ybe: yörğit
+    chv:
+      bicim: vĕrent
+      miras: true
+- kok: okıt
+  koken: türkçe
+  kaynak: clauson; northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/okıt.yaml).
+  tarihi:
+    qwm: okut
+  bicimler:
+    bak: ukıt
+    kaz: okıt
+    kum: oxut
+    tat:
+      bicim: ukıt
+      tercih: 0.5
+    kaa:
+      bicim: okıt
+      tercih: 0.5
+    kir:
+      bicim: okut
+      tercih: 0.5
+    uzb:
+      bicim: ökit
+      tercih: 0.5
+    uig:
+      bicim: okut
+      tercih: 0.5
+    tuk:
+      bicim: okat
+      tercih: 0.5
+    tur:
+      bicim: okut
+      tercih: 0.5
+    krc:
+      bicim: okut
+      tercih: 0.5
+- kok: boşgur
+  koken: türkçe
+  ana_turkce: '*boĺgu-'
+  kaynak: clauson; wilkens-eski-uygurca; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/boşgur.yaml).
+  tarihi:
+    otk: boşgur
+  bicimler: {}
+- kok: uhuy
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uhuy.yaml).
+  bicimler:
+    sah:
+      bicim: uhuy
+      tercih: 0.25
+yok: []
+tarihi_yok: []

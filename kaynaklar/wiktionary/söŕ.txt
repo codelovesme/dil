@@ -1,0 +1,77 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{ety|trk-pro|:af|*sö-<aftype:naf>|*-rᶻ}}
+From {{suf|trk-pro|*sö-|*-rᶻ}}.
+
+===Noun===
+{{head|trk-pro|noun}} 
+
+# [[word]], [[speech]]
+
+====Declension====
+{{trk-cmn-decl-noun|ö}}
+
+====Descendants====
+{{top3}}
+* Arghu
+** {{desc|klj|söz}}
+*Oghuz
+**West Oghuz
+*** {{desc|trk-oat|سوز|tr=söz}}
+****{{desc|az|söz}}
+****{{desc|gag|söz}}
+****{{desc|ota|سوز|tr=söz}}
+*****{{desc|tr|söz}}
+**East Oghuz
+***{{desc|tk|söz}}
+**Salar
+***{{desc|slr|söz|süs}}
+*Karluk
+** East Karluk
+***{{desc|chg|سوز|tr=söz}}
+***{{desc|ug|سۆز}}
+** West Karluk
+***{{desc|uz|-}}
+****{{desc|uz|сўз|sclang=1}}
+****{{desc|uz|soʻz|sclang=1}}
+*Kipchak
+**North Kipchak
+***{{desc|ba|һүҙ}}
+***{{desc|tt|-}}
+**** {{desc|tt|сүз|sclang=1}}
+**** {{desc|tt|süz|sclang=1}}
+**West Kipchak
+***{{desc|crh|söz}}
+***{{desc|krc|сёз|tr=söz}}
+***{{desc|kdr|-}}
+****{{desc|kdr|söz|sclang=1}}
+****{{desc|kdr|сӧз|sclang=1}}
+***{{desc|kum|сёз|tr=söz}}
+**Kipchak-Nogai
+***{{desc|kaa|sóz}}
+***{{desc|kk|сөз}}
+***{{desc|nog|соьз}}
+**Kyrgyz-Kipcak
+***{{desc|ky|сөз}}
+***{{desc|alt|сӧс}}
+*Siberian
+**{{desc|otk|𐰾𐰇𐰔|tr=söz}}
+**South Siberian
+***Yenissei Turkic
+****{{desc|kjh|сӧс}}
+****{{desc|cjs|сӧс|tr=sös}}
+***Sayan Turkic
+****Soyot {{l|tyv|сөс}}
+****{{desc|tyv|сөс}}
+***{{desc|atv|сӱс}}
+**North Siberian
+***{{desc|dlg|өс|tr=ös}}
+***{{desc|sah|өс}}
+{{bottom}}
+
+====References====
+* {{R:trk:Clauson|page=860}}
+
+{{top|trk-pro|Communication}}

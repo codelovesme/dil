@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: keç-geç
+anlam: geç; gecikme, uzun süre
+koken: türkçe
+ana_turkce: '*gēč'
+kavramlar:
+- gec-zaman
+etimoloji: 'Clauson: ké:ç ''geç, gecikme''; keç- ''geçmek'' ile yalnız sesteştir. StarLing keçe ''akşam,
+  gece'' sözünü de aynı *gēč köküne bağlar. Kıpçak ve Karluk dillerinde ayrıca ''akşam'' demektir.'
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; gronbech-kuman; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: keç, atif: 'Clauson 1972, madde ké:ç; Hüen-ts. 25', anlam: 'uzun süre, geç', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: keç, atif: 'Wilkens 2021, madde keč (spät, lange her)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: keç, atif: 'Dankoff & Kelly 1985, dizin, madde kēč 495', anlam: gecikme; geç, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: keç, atif: 'Clauson 1972, madde ké:ç; KB 1506', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: keç, atif: 'Grønbech, Kuman sözlüğü, madde keč, kečä; 65, 5 ve 71, 23', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: keç, atif: 'Clauson 1972, madde ké:ç; San. 312r. 29', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: geç, atif: 'Yeni Tarama Sözlüğü, madde erde: "erde ve geçde" (erken ya da geç)', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: geç, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "late"; Wiktionary, ''late'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: gec, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-aze: geç; Wiktionary, ''late'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: gag, bicim: geç, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: giç, yazi: giç, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''late'' maddesinin çeviri tablosu; StarLing turcet, *gēč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: crh, bicim: keç, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-tur-crh: geç', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: krc, bicim: keç, yazi: кеч, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "поздний"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: geç, yazi: геч, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "поздний"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: keş, yazi: кеш, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "late,evening"; apertium-kaz-rus: поздно; Wiktionary, ''late'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: keş, yazi: kesh, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: anlamı "evening/late"; apertium-kaz-kaa: кеш', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: keş, yazi: кеш, kaynak: starling, atif: 'StarLing turcet, *gēč', not: Apertium yalnız 'akşam' anlamını verir., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kir, bicim: keç, yazi: кеч, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "late"; apertium-tur-kir: geç; Wiktionary, ''late'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: keç, yazi: kech, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "late"; apertium-tur-uzb: geç; Wiktionary, ''late'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: keç, yazi: كەچ, kaynak: apertium, atif: 'apertium-tur-uig: geç', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: alt, bicim: keç, yazi: кеч, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''late'' maddesinin çeviri tablosu; StarLing turcet, *gēč', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: tat, bicim: kiç, yazi: кич, kaynak: apertium; starling, atif: 'apertium-tat-tur: akşam; StarLing turcet, *gēč', anlam: akşam, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: bak, bicim: kis, yazi: кис, kaynak: starling; apertium, atif: 'StarLing turcet, *gēč; apertium-bak.bak.lexc: anlamı "in evening"', anlam: akşam, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [starling, apertium], anlam: [starling, apertium]}}
+  - {dil: cjs, bicim: keçik, kaynak: starling, atif: 'StarLing turcet, *gēč', anlam: akşam, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: kaş, yazi: каҫ, kaynak: starling, atif: 'StarLing turcet, *gēč', anlam: akşam, not: 'StarLing bu köke bağlar; keçe ''akşam, gece'' biçiminin karşılığı.', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tyv: yerine oray (oray-geç)
+  sah: yerine orohu (orosu)
+  slr: yerine uda (uda-geç)
+tarihi_yok: {}

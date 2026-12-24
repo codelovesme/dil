@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yakla
+anlam: savunmak, tarafını tutmak
+koken: türkçe
+kavramlar:
+- koru
+etimoloji: 'yak ''yan, taraf'' + -la-: ''yanında durmak''. Wiktionary Kazakça жақ ''çene; yan'' kelimesini
+  Ana Türkçe *yaŋak''a bağlar; -la- türetmesi bizim çözümlememizdir.'
+kaynak: wiktionary-sozluk; apertium; northeuralex
+
+taniklar:
+  - {dil: krc, bicim: cakla, yazi: джакъла, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "защищать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: yakla, yazi: якъла, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "вступиться"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: yakla, yazi: якла, kaynak: apertium; northeuralex, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-rus: защищать; NorthEuraLex 929_defend', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: bak, bicim: yakla, yazi: яҡла, kaynak: apertium; northeuralex, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: якла; NorthEuraLex 929_defend', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: kaz, bicim: jakta, yazi: жақта, kaynak: apertium; northeuralex, atif: 'apertium-rus-kaz: защищать; NorthEuraLex 928_protect', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+
+yok:
+  tur: yerine koru (korı)
+  aze: yerine koru (korı)
+  gag: yerine koru (korı)
+  tuk: yerine gora (korı)
+  slr: yerine korı (korı)
+  crh: yerine koru (korı)
+  kdr: yerine koru (korı)
+  nog: yerine sakla (sakla)
+  kaa: yerine korğa (korı)
+  kir: yerine korgo (korı)
+  uzb: yerine himoya kil (himaya)
+  uig: yerine koğda (koğda)
+  alt: yerine korı (korı)
+  chv: yerine sıxla (sakla)
+  sah: yerine kömüskee (kömüskee)
+  tyv: yerine kamgala (kamgala)
+tarihi_yok: {}

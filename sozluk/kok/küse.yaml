@@ -5,14 +5,19 @@ koken: türkçe
 ana_turkce: '*küse-'
 kavramlar:
 - iste
+- ozle
 etimoloji: Eski Türkçe küse:- 'istemek, özlemek' (Clauson s. 749). Tuvaca küze- ve Altayca küünze-
   buraya bağlandı; Altayca biçim küün 'gönül' ile de ilişkili olabilir, denetlenmedi.
-kaynak: clauson; elegant-lexicon; tatoeba; wilkens-eski-uygurca
+kaynak: clauson; elegant-lexicon; tatoeba; wilkens-eski-uygurca; gronbech-kuman; wiktionary-madde
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: küse, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 749; Wilkens 2021, madde küsä-', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: tyv, bicim: küze, yazi: күзе, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "желать, хотеть"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: alt, bicim: küünze, yazi: кӱӱнзе, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, Altay, "want": кӱӱнзе- (küünze-); tatoeba alt_sentences: кӱӱнзеген, кӱӱнзейдим', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: küse, anlam: 'istemek, özlemek', atif: 'Clauson 1972, madde küse:-; M I 10, 10', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 13, metin: Kitâb-ı Mecmû-ı Tercümân (Houtsma), yabanci: true, kaynak: clauson, bicim: küse, anlam: özlemek, atif: 'Clauson 1972, madde küse:-; Hou. 37, 20', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: küsenç, anlam: 'özlem, arzu', not: İsim., atif: 'Grønbech, Kuman sözlüğü, madde küsenč; 137, 5; 146, 1', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: tuk, bicim: küyse, yazi: küýse, kaynak: wiktionary-madde, atif: 'Wiktionary, küýsemek maddesi', anlam: 'istemek, dilemek', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
 
 yok: {}
 tarihi_yok: {}

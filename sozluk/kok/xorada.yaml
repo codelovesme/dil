@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xorada
+anlam: öfkelenmek
+koken: alıntı:mn
+kavramlar:
+- ofkelen
+etimoloji: Moğolca qorada- (Wiktionary, хорадаар).
+kaynak: wiktionary-madde; apertium
+
+taniklar:
+  - {dil: tyv, bicim: xorada, yazi: хорада, kaynak: apertium; wiktionary-madde, atif: 'apertium-tyv.tyv.lexc: anlamı "сердиться"; Wiktionary, хорадаар maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [apertium, wiktionary-madde]}}
+
+yok:
+  tur: yerine öfkelen (öpkele)
+  aze: yerine acıklan (açığ)
+  chv: yerine şillen (şilĕ)
+  gag: yerine kız (kız-fiil)
+  crh: yerine açuvlan (açığ)
+  sah: yerine kııhır (kız-fiil)
+  kaz: yerine aşulan (açığ)
+  kaa: yerine aşıwlan (açığ)
+  tat: yerine açulan (açığ)
+  bak: yerine asıulan (açığ)
+  kir: yerine açuulan (açığ)
+  kum: yerine açuvlan (açığ)
+  uig: yerine aççiklan (açığ)
+  uzb: yerine ğazablan (ğazab)
+  nog: yerine şamlan (çam)
+  alt: yerine açu (açığ)
+  tuk: yerine gaharlı (kahr)
+  kdr: yerine kakı (kakı)
+  krc: yerine çamlan (çam)
+tarihi_yok: {}

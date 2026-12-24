@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: urun
+anlam: denemek
+koken: belirsiz
+kavramlar:
+- dene
+etimoloji: Uygurca urun- 'çabalamak, denemek'; ur- 'vurmak' ile bağı okunan kaynaklarda gösterilmiyor.
+kaynak: apertium
+
+taniklar:
+  - {dil: uig, bicim: urun, yazi: ئۇرۇن, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: dene', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine dene (teñe)
+  aze: yerine sına (sına)
+  tuk: yerine sına (sına)
+  crh: yerine sına (sına)
+  kum: yerine sına (sına)
+  krc: yerine sına (sına)
+  nog: yerine sına (sına)
+  kaz: yerine sına (sına)
+  kaa: yerine sına (sına)
+  kir: yerine sına (sına)
+  tat: yerine sına (sına)
+  bak: yerine hına (sına)
+  uzb: yerine sina (sına)
+  alt: yerine sına (sına)
+  kjh: yerine sına (sına)
+  klj: yerine siinä (sına)
+  chv: yerine săna (sına)
+  gag: yerine dene (teñe)
+  tyv: yerine şene (şene)
+  sah: yerine sorun (sorun-dene)
+tarihi_yok: {}

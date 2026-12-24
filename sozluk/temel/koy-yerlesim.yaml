@@ -1,0 +1,161 @@
+kavram: köy
+ingilizce: village
+anlam: Şehirden küçük yerleşim yeri.
+dogrulandi: false
+kokler:
+- kok: ağıl
+  koken: türkçe
+  ana_turkce: '*āgïl'
+  kayma: '''hayvan ağılı'' (Clauson s. 83; DLT 49; Wilkens 2021). Eski metinlerde ''köy'' anlamı yoktur;
+    ''komşu'' anlamı yalnız Sahacadadır.'
+  kaynak: wiktionary-ana-turkce; clauson; dankoff-kelly; wilkens-eski-uygurca; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ağıl.yaml).
+  tarihi:
+    chg: avul
+  bicimler:
+    kaz: auıl
+    bak: auıl
+    tat: avıl
+    nog: avıl
+    kaa: awıl
+    uzb:
+      bicim: ovul
+      tercih: 0.5
+    kjh: aal
+    cjs: aal
+    atv: aal
+    tyv:
+      bicim: aal
+      tercih: 0.5
+    chv:
+      bicim: yal
+      miras: true
+- kok: ayıl
+  koken: belirsiz
+  kaynak: wiktionary-ana-turkce; clauson; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayıl.yaml).
+  bicimler:
+    kir: ayıl
+    alt: ayıl
+- kok: kışlak
+  koken: türkçe
+  kayma: '''kış konağı, kışlanan yer'' (Clauson, kışlağ; DLT 234).'
+  kaynak: clauson; dankoff-kelly; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kışlak.yaml).
+  bicimler:
+    uzb: kişlok
+    tuk:
+      bicim: gışlak
+      tercih: 0.5
+    kir:
+      bicim: kıştak
+      tercih: 0.5
+    aze:
+      bicim: kışlak
+      tercih: 0.25
+    crh:
+      bicim: kışlak
+      tercih: 0.25
+    kaz:
+      bicim: kıstau
+      tercih: 0.25
+- kok: oba
+  koken: türkçe
+  ana_turkce: '*ōpa'
+  kayma: '''boy, kabile'' (DLT 55; Clauson, oba).'
+  kaynak: starling; clauson; dankoff-kelly; yeni-tarama-sozlugu; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oba.yaml).
+  bicimler:
+    tuk: oba
+    tur:
+      bicim: oba
+      tercih: 0.25
+    aze:
+      bicim: oba
+      tercih: 0.25
+- kok: köy
+  koken: alıntı:fa
+  kaynak: clauson; yeni-tarama-sozlugu; wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/köy.yaml).
+  tarihi:
+    eski-anadolu: köy
+  bicimler:
+    tur: köy
+    gag: küü
+    crh: köy
+- kok: kent
+  koken: alıntı:sogd
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; wiktionary-sozluk; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kent.yaml).
+  tarihi:
+    xqa: kend
+    qwm: kent
+    chg: kent
+  bicimler:
+    aze: känd
+    uig:
+      bicim: känt
+      tercih: 0.5
+    kum:
+      bicim: gent
+      tercih: 0.5
+- kok: uluş
+  koken: türkçe
+  ana_turkce: '*ulu-ĺ'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uluş.yaml).
+  tarihi:
+    xqa: uluş
+  bicimler: {}
+- kok: el
+  koken: türkçe
+  ana_turkce: '*ẹ̄l'
+  kaynak: clauson; starling; wiktionary-ana-turkce; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly;
+    yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/el.yaml).
+  bicimler:
+    krc: el
+- kok: yurt
+  koken: türkçe
+  kaynak: savelyev-turkic; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yurt.yaml).
+  bicimler:
+    kum: yurt
+- kok: yazı-ova
+  koken: türkçe
+  ana_turkce: '*yaŕï'
+  kayma: '''geniş açık ova'' (Clauson, yazı:; Wiktionary, يېزا). ''Köy'' anlamı yalnız Uygurcadadır.'
+  kaynak: clauson; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yazı-ova.yaml).
+  bicimler:
+    uig: yeza
+- kok: sozak
+  koken: belirsiz
+  kaynak: clauson; wilkens-eski-uygurca; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sozak.yaml).
+  tarihi:
+    otk: sozak
+  bicimler: {}
+- kok: derevnä
+  koken: alıntı:ru
+  kaynak: northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/derevnä.yaml).
+  bicimler:
+    sah: deriebine
+    alt: deremne
+- kok: sala
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sala.yaml).
+  bicimler:
+    chv:
+      bicim: sala
+      tercih: 0.5
+- kok: suur
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/suur.yaml).
+  bicimler:
+    tyv: suur
+yok: []
+tarihi_yok: []

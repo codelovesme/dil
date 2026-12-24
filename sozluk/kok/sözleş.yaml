@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sözleş
+anlam: karşılıklı söz söylemek, konuşmak
+koken: türkçe
+kavramlar:
+- konus
+etimoloji: sözle- 'söylemek' + işteş -ş- (Clauson). Orhon yazıtlarından beri 'karşılıklı konuşmak'; bugün
+  Clauson'a göre bütün ana kollarda sözleş- ya da söyleş-. Türkiye Türkçesinde sözleşmek 'anlaşmak' anlamına
+  daralmıştır.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; abuska-atalay; yeni-tarama-sozlugu; northeuralex;
+  apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: sözleş, atif: 'Clauson 1972, madde sö:zleş-; Kül Tigin D 26', not: inim Kül Tegin birle sözleşdimiz., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: sözleş, atif: 'Wilkens 2021, madde sözläš-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: sözleş, atif: 'DLT II 215; Dankoff & Kelly 1985, dizin, madde sözläš- 374', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: sözleş, atif: 'Clauson 1972, madde sö:zleş-; Kutb 160', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: sözleş, atif: 'Abuşka (Atalay), madde sözleşti', not: söyleşdi demekdir., denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: söyleş, atif: 'Tarama Sözlüğü, madde söyleşmek', not: Konuşmak., denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: crh, bicim: söyleş, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''speak'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: söyleş, kaynak: wiktionary-sozluk; wiktionary-madde, atif: 'Wiktionary, ''converse'' maddesinin çeviri tablosu; Wiktionary söyleşmek (Turkish): to converse, to talk with one another', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-madde], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: kir, bicim: süylöş, yazi: сүйлөш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''converse'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: krc, bicim: söleş, yazi: сёлеш, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "говорить"', not: Aynı biçim sözlükte sözle kökünde de kayıtlı., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: söyles, yazi: сөйлес, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-rus-kaz: разговаривать; NorthEuraLex 983_talk; Wiktionary, ''speak'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: söyles, yazi: sóyles, kaynak: apertium, atif: 'apertium-kaa-kaz: sóyles', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: söyläş, yazi: сөйләш, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat-tur: konuş; NorthEuraLex 982_speak; Wiktionary, ''speak'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: höyläş, yazi: һөйләш, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat-bak: сөйләш; NorthEuraLex 983_talk; Wiktionary, ''speak'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: sözlaş, yazi: soʻzlash, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, ''talk'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: sözläş, yazi: سۆزلەش, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', not: uig-tur sözlüğü 'sözleş' der; anlam 'görüşmek' olabilir., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  alt: yerine söylö (sözle)
+  kum: yerine söyle (sözle)
+  tuk: yerine gepleş (geple)
+  nog: yerine söyle (sözle)
+  gag: yerine lafet (laf)
+  aze: yerine danış (tanuş)
+  chv: yerine kalaş (kele)
+  slr: yerine kele (kele)
+  tyv: yerine çugaalaş (çugaala)
+  kjh: yerine çooxta (çooxta)
+  sah: yerine kepset (kepset)
+tarihi_yok: {}

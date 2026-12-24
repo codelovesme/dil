@@ -1,0 +1,181 @@
+kavram: çabuk, hızlı
+ingilizce: quick, fast
+anlam: Kısa sürede olan; hızı çok olan.
+dogrulandi: false
+kokler:
+- kok: tavrak
+  koken: türkçe
+  ana_turkce: '*dabra-'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tavrak.yaml).
+  tarihi:
+    otk: tavrak
+    xqa: tavrak
+  bicimler:
+    cjs: tabırak
+    kim: dıırak
+- kok: yıldam
+  koken: türkçe
+  kaynak: wiktionary-sozluk; apertium; seyh-suleyman-durgut
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yıldam.yaml).
+  tarihi:
+    chg: ildam
+  bicimler:
+    kir:
+      bicim: ıldam
+      tercih: 0.5
+    kaz:
+      bicim: jıldam
+      tercih: 0.5
+    kaa:
+      bicim: jıldam
+      tercih: 0.5
+    bak:
+      bicim: yıldam
+      tercih: 0.5
+    uig:
+      bicim: ildam
+      tercih: 0.5
+    uzb:
+      bicim: ildam
+      tercih: 0.25
+    tuk:
+      bicim: yıldam
+      tercih: 0.25
+    alt: ıltam
+    sah:
+      bicim: sııdam
+      tercih: 0.25
+- kok: bat-çabuk
+  koken: türkçe
+  ana_turkce: '*biāt'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bat-çabuk.yaml).
+  tarihi:
+    otk: bat
+    xqa: bat
+    chg: bat
+  bicimler:
+    kir:
+      bicim: bat
+      tercih: 0.5
+    uig:
+      bicim: pat
+      tercih: 0.5
+    uzb:
+      bicim: bot
+      tercih: 0.25
+    tuk:
+      bicim: bada
+      tercih: 0.25
+- kok: terk
+  koken: belirsiz
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/terk.yaml).
+  tarihi:
+    otk: terk
+    xqa: terk
+    qwm: terk
+    chg: terk
+  bicimler:
+    kdr: terk
+    krc: terk
+- kok: tez-çabuk
+  koken: belirsiz
+  kaynak: starling; gronbech-kuman; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tez-çabuk.yaml).
+  tarihi:
+    qwm: tez
+  bicimler:
+    aze: tez
+    tuk: tiz
+    kaz: tez
+    kaa: tez
+    kir: tez
+    nog: tez
+    kum: tez
+    crh: tez
+    tat: tiz
+    bak: tiz
+    uzb: tez
+    uig: tez
+    tur:
+      bicim: tez
+      tercih: 0.5
+    gag:
+      bicim: tez
+      tercih: 0.5
+- kok: çabuk
+  koken: alıntı:fa
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çabuk.yaml).
+  bicimler:
+    tur: çabuk
+    gag: çabuk
+    aze:
+      bicim: çabuk
+      tercih: 0.25
+    crh:
+      bicim: çabik
+      tercih: 0.5
+- kok: hız
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hız.yaml).
+  bicimler:
+    tur:
+      bicim: hızlı
+      tercih: 0.5
+    gag:
+      bicim: hızlı
+      tercih: 0.5
+- kok: cäld
+  koken: alıntı:fa
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cäld.yaml).
+  bicimler:
+    aze:
+      bicim: cäld
+      tercih: 0.5
+- kok: türgen
+  koken: alıntı:mn
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/türgen.yaml).
+  bicimler:
+    sah: türgän
+    tyv: dürgen
+- kok: ittik
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ittik.yaml).
+  bicimler:
+    uig:
+      bicim: ittik
+      tercih: 0.5
+- kok: şapşañ
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şapşañ.yaml).
+  bicimler:
+    kaz:
+      bicim: şapşañ
+      tercih: 0.5
+- kok: şäp
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şäp.yaml).
+  bicimler:
+    bak:
+      bicim: şäp
+      tercih: 0.5
+    tat:
+      bicim: şäp
+      tercih: 0.25
+- kok: xăvărt
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xăvărt.yaml).
+  bicimler:
+    chv: xăvărt
+yok: []
+tarihi_yok: []

@@ -5,11 +5,13 @@ koken: türkçe
 kavramlar:
 - de
 - soyle
+- konus
 etimoloji: 'Hakasça çooxta-; çoox ''söz, haber'' adından. '
 kaynak: savelyev-turkic
 
 taniklar:
   - {atif: 'baskakov1953, cankov1961, subrakova2006', bicim: çooxta, dil: kjh, kaynak: savelyev-turkic; bilgi, yazi: чоохта-, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kjh, bicim: çooxta, yazi: чоохта-, kaynak: savelyev-turkic, atif: 'baskakov1953, cankov1961, subrakova2006', anlam: 'söylemek, konuşmak', not: Savelyev'de kavram 'say'; 'konuşmak' anlamı ayrıca doğrulanmadı., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine äyt (ayt)

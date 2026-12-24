@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kayta
+anlam: yeniden, geri
+koken: türkçe
+kavramlar:
+- yine
+etimoloji: kayt- 'geri dönmek' (< kadıt-, Clauson) + -a zarf-fiili.
+kaynak: clauson; seyh-suleyman-durgut; northeuralex; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: kaz, bicim: kayta, yazi: қайта, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 628_again; apertium-kaz.kaz.lexc: anlamı "again"', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: kaa, bicim: kayta, yazi: qayta, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: қайта', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: kayra, yazi: кайра, kaynak: apertium, atif: 'apertium-tur-kir: gene', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: kayta, yazi: qayta, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: anlamı "again"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: kayta, yazi: قايتا, kaynak: apertium, atif: 'apertium-tur-uig: yine; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: kaytadan, yazi: кайтадан, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "once again"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: bak, bicim: kaytanan, yazi: ҡайтанан, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: kaytadan, yazi: кайтадан, kaynak: apertium, atif: 'apertium-nog.nog.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine yine (yana)
+  aze: yerine yenä (yana)
+  gag: yerine genä (yana)
+  tuk: yerine yene (yana)
+  crh: yerine kene (yana)
+  kdr: yerine yana (yana)
+  slr: yerine nene (yana)
+  kum: yerine dağı (takı)
+  krc: yerine dağıda (takı)
+  ybe: yerine dağı (takı)
+  klj: yerine takı (takı)
+  alt: yerine baza (basa)
+  chv: yerine kallex (kallex)
+  atv: yerine paza (basa)
+  sah: yerine emie (emie)
+tarihi_yok: {}

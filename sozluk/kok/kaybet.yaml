@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kaybet
+anlam: kaybetmek
+koken: alıntı:ar
+kavramlar:
+- kaybet
+etimoloji: Arapça ġayb 'görünmeyen, yok olan' + et-. Köken bizim bilgimizdir, denetlenmedi.
+kaynak: apertium; northeuralex; wiktionary-sozluk
+
+taniklar:
+  - {dil: tur, bicim: kaybet, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "lose"; NorthEuraLex 832_lose; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: keyb et, yazi: qeyb et, kaynak: apertium, atif: 'apertium-tur-aze: kaybet', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tuk: yerine yitir (yitür)
+  gag: yerine itir (yitür)
+  uzb: yerine yökot (yokat)
+  kir: yerine jogot (yokat)
+  kaa: yerine joğalt (yokat)
+  tyv: yerine çidir (yitür)
+  sah: yerine süter (yitür)
+  chv: yerine şĕter (yitür)
+  kaz: yerine joğalt (yokat)
+  tat: yerine yugalt (yokat)
+  bak: yerine yuğalt (yokat)
+  uig: yerine yokat (yokat)
+  alt: yerine yogolt (yokat)
+  crh: yerine coy (yod)
+  krc: yerine tas et (tas-kayıp)
+tarihi_yok: {}

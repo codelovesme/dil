@@ -1,0 +1,57 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Karakhanid and Turkmen point short vowel.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to be [[hot]], [[glow]], [[redden]]
+
+====Derived terms====
+{{col|trk-pro
+|[[*kïrᶻïl|*kïrᶻ-ïl]]<t:red><qq:with secondary shortening>
+|[[*kï̄rᶻgur-|*kï̄rᶻ-gur-]]
+|[[*kï̄rᶻït-|*kï̄rᶻ-ït-]]
+|* [[*kï̄rᶻtur-|*kï̄rᶻ-t-ur-]]
+|[[*kï̄rᶻïl-|*kï̄rᶻ-ïl-]]
+|[[*kï̄rᶻïlᶴ-|*kï̄rᶻ-ïlᶴ-]]
+|[[*kï̄rᶻgu|*kï̄rᶻ-gu]]
+}}
+
+====Related terms====
+* {{l|trk-pro|*kïrᶻ|t= ?red, hot}} {{qualifier|reconstructed based on the attested derivatives, see below}}
+** {{l|trk-pro|*kïrᶻar-|*kïrᶻ-a-r-|t=to become red}}
+
+====Descendants====
+* Medieval:
+** {{desc|xqa|قِزْماقْ|tr=qïzmāq}}
+** {{desc|qwm|tr=qïz-}}
+* Bulghar:
+** {{desc|cv|хӗрме}}
+* Karluk:
+** {{desc|chg|tr=qïzmaq}}
+*** {{desc|ug|قىزىماق}}
+*** {{desc|uz|qizimoq}}
+* Kipchak:
+** Aral:
+*** {{desc|kk|қызу}}
+** Eastern:
+*** {{desc|ky|кызуу}}
+*** {{desc|alt|кызыыр}}
+** North Kipchak:
+*** {{desc|ba|ҡыҙыу}}
+*** {{desc|tt|кызу}}
+* Oghuz:
+** {{desc|az|qızmaq}}
+** {{desc|trk-oat|tr=qïz-}}
+*** {{desc|ota|قیزمق|tr=qïzmaq}}
+**** {{desc|tr|kızmak}}
+** {{desc|tk|gyzmak}}
+* Siberian:
+** {{desc|tyv|кызар}}
+** {{desc|sah|кыыс}}
+
+===References===
+* {{R:trk:Clauson|page=681|entry=kız-}}

@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yiber
+anlam: göndermek
+koken: türkçe
+kavramlar:
+- gonder
+etimoloji: Clauson'a göre ıdu bér- birleşiğinden (ıd- 'göndermek' + bér- 'vermek'); Altayca ийе бер- bu
+  yapıyı açık gösterir. Wiktionary de böyle der (yubormoq). StarLing bu açıklamayı kabul etmez, *(j)ēp-
+  'yola çıkmak; göndermek' kurar. İki görüşte de Türkçedir.
+kaynak: clauson; starling; wiktionary-madde; apertium; northeuralex
+
+taniklar:
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: yiber, atif: 'Clauson 1972, madde élçi:; Oğuz Kağan 104-5 (yiberdi / yıbardı)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: yiber, atif: 'Clauson 1972, madde ı:d-; Vel. 412; San. 347v.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: yıbar, atif: 'Abuşka, örnek dizelerde yıbardı, yıbargan', denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: kaz, bicim: jiber, yazi: жібер, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-kaz.kaz.lexc: anlamı "send"; apertium-eng-kaz: send; NorthEuraLex 882_send; Wiktionary, ''send'' maddesinin çeviri tablosu; StarLing turcet, *(j)ēp-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: kaa, bicim: jiber, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: жібер; StarLing turcet, *(j)ēp-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kir, bicim: jiber, yazi: жибер, kaynak: apertium; starling, atif: 'apertium-kir.kir.lexc: anlamı "send"; apertium-tur-kir: gönder; StarLing turcet, *(j)ēp-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: tat, bicim: cibär, yazi: җибәр, kaynak: apertium; northeuralex, atif: 'apertium-tat.tat.lexc: anlamı "send"; apertium-eng-tat: send; NorthEuraLex 882_send', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+  - {dil: bak, bicim: yebär, yazi: ебәр, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat-bak: җибәр; NorthEuraLex 882_send; Wiktionary, ''send'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: nog, bicim: yiber, yazi: йибер, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: sözlükte var; StarLing turcet, *(j)ēp-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kum, bicim: yiber, yazi: йибер, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "посылать"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: ciber, yazi: джибер, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "посылать"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: yiber, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "send"; Wiktionary, ''send'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kdr, bicim: yeber, kaynak: starling, atif: 'StarLing turcet, *(j)ēp-', not: StarLing anlam numarası yazmaz. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: uzb, bicim: yubor, kaynak: apertium; northeuralex; starling, atif: 'apertium-uzb.uzb.lexc: anlamı "send"; apertium-tur-uzb: gönder; NorthEuraLex 882_send; StarLing turcet, *(j)ēp-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, starling], anlam: [apertium, northeuralex, starling]}}
+  - {dil: uig, bicim: ebär, kaynak: starling, atif: 'StarLing turcet, *(j)ēp-', not: Günlük kelime ئەۋەت-. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tuk, bicim: iber, kaynak: starling, atif: 'StarLing turcet, *(j)ēp-', not: StarLing īber-. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: iye ber, yazi: ийе бер, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''send'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  sah: yerine ııt (ıd)
+  dlg: yerine ııt (ıd)
+  tyv: yerine ıt (ıd)
+  kim: yerine ıt (ıd)
+  kjh: yerine ıs (ıd)
+  cjs: yerine ıs (ıd)
+  chv: yerine yar (ıd)
+  tur: yerine gönder (köndger)
+  aze: yerine göndär (köndger)
+  gag: yerine yolla (yolla)
+tarihi_yok: {}

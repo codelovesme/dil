@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: suur
+anlam: köy, yerleşim
+koken: belirsiz
+kavramlar:
+- koy-yerlesim
+etimoloji: Tuvaca suur, ködee suur. Baktığımız kaynaklarda kökeni bulunamadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: tyv, bicim: suur, yazi: суур, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "село"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  kaz: yerine auıl (ağıl)
+  bak: yerine auıl (ağıl)
+  tat: yerine avıl (ağıl)
+  nog: yerine avıl (ağıl)
+  kaa: yerine awıl (ağıl)
+  uzb: yerine kişlok (kışlak)
+  kjh: yerine aal (ağıl)
+  cjs: yerine aal (ağıl)
+  atv: yerine aal (ağıl)
+  chv: yerine yal (ağıl)
+  kir: yerine ayıl (ayıl)
+  alt: yerine ayıl (ayıl)
+  tuk: yerine oba (oba)
+  aze: yerine känd (kent)
+  crh: yerine köy (köy)
+  tur: yerine köy (köy)
+  gag: yerine küü (köy)
+  uig: yerine yeza (yazı-ova)
+  kum: yerine yurt (yurt)
+  krc: yerine el (el)
+  sah: yerine deriebine (derevnä)
+tarihi_yok: {}

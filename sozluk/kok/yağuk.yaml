@@ -4,9 +4,11 @@ anlam: '"yakın"'
 koken: türkçe
 kavramlar:
 - yakin
+- arkadas
 etimoloji: yağuk 'yakın; komşu, akraba' (yağu- 'yaklaşmak' fiilinden). Göktürkçeden beri;
   bugün Kumuk, Nogay, Karaçay, Güney Altay, Tuva ve Sahada (yuwuk, çook, çugas); Çuvaşça şıvăx.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; nehcul-feradis-eckmann; toparli-kipcak
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; nehcul-feradis-eckmann;
+  toparli-kipcak; wiktionary-sozluk
 
 taniklar:
   - dil: qwm
@@ -46,6 +48,7 @@ taniklar:
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: yavuk, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 75; Nehcü''l-Feradis 39 (Clauson, yağu:k); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 39', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yawuk, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 25, 12 (Clauson, yağu:k); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde yavuk (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: yawuk, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Abuşka 402, Senglâh 340r (Clauson, yağu:k); Abuşka (Güzeldir 2002), madde Yavuk', denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
+  - {dil: kum, bicim: yuvuk, yazi: ювукъ, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: anlamı "друг"; Wiktionary, ''friend'' maddesinin çeviri tablosu', anlam: yakın; dost, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
 
 yok:
   atv: yerine tağın (yakın)

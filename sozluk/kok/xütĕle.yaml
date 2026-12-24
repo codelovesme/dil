@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xütĕle
+anlam: savunmak, korumak
+koken: belirsiz
+kavramlar:
+- koru
+etimoloji: Çuvaşça; kökenini veren kaynak bulunmadı.
+kaynak: apertium; northeuralex
+
+taniklar:
+  - {dil: chv, bicim: xütĕle, yazi: хӳтӗле, kaynak: apertium; northeuralex, atif: 'apertium-chv-tur: korumak, savun; NorthEuraLex 929_defend', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+
+yok:
+  tur: yerine koru (korı)
+  aze: yerine koru (korı)
+  gag: yerine koru (korı)
+  tuk: yerine gora (korı)
+  slr: yerine korı (korı)
+  crh: yerine koru (korı)
+  kum: yerine koru (korı)
+  krc: yerine cakla (yakla)
+  kdr: yerine koru (korı)
+  nog: yerine sakla (sakla)
+  kaz: yerine korğa (korı)
+  kaa: yerine korğa (korı)
+  kir: yerine korgo (korı)
+  bak: yerine hakla (sakla)
+  uzb: yerine himoya kil (himaya)
+  uig: yerine koğda (koğda)
+  alt: yerine korı (korı)
+  tat: yerine sakla (sakla)
+  sah: yerine kömüskee (kömüskee)
+  tyv: yerine kamgala (kamgala)
+tarihi_yok: {}

@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: adaş
+anlam: arkadaş
+koken: türkçe
+ana_turkce: '*ădaĺ'
+kavramlar:
+- arkadas
+etimoloji: Clauson at 'ad' + -daş ile açıklar ve eski anlamı 'aynı boydan olan, arkadaş' sayar; StarLing
+  ayrı bir *ădaĺ kökü kurar. 'Adı aynı olan' anlamı sonradan ad sözüne benzetmeyle yerleşmiştir (Wiktionary,
+  adaş; Clauson s. 72).
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: adaş, atif: 'Wilkens 2021, madde 1 adaš', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: adaş, atif: 'Clauson 1972, madde adaş; Huastuanift 197-8', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: adaş, atif: DLT 42, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: adaş, atif: 'Clauson 1972, madde adaş; KB 1697', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: adaş, atif: 'Clauson 1972, madde adaş; Kutb 3', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: ataş, atif: 'Grønbech, Kuman sözlüğü, madde ataş; 162, 8', anlam: adaş (aynı adı taşıyan), kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: sah, bicim: atas, yazi: атас, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-sah.sah.lexc: anlamı "friend;"; Wiktionary, ''friend'' maddesinin çeviri tablosu; Wiktionary, ''атас'' maddesi; StarLing turcet, *ădaĺ', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: dlg, bicim: atas, yazi: атас, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu; Wiktionary, ''атас'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: adaş, yazi: ئاداش, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: anlamı "friend, buddy, mate, companion"; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tur, bicim: adaş, kaynak: apertium, atif: 'apertium-tur.tur.lexc: sözlükte var', anlam: adaş (aynı adı taşıyan), kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: aze, bicim: adaş, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; Wiktionary, ''adaş'' maddesi', anlam: adaş (aynı adı taşıyan), kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: crh, bicim: adaş, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''adaş'' maddesi', anlam: adaş (aynı adı taşıyan), kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  gag: yerine arkadaş (arkadaş)
+  tat: yerine dus (dost)
+  tyv: yerine eş (eş)
+  alt: yerine yoldoş (yoldaş)
+  atv: yerine eş (eş)
+  kir: yerine dos (dost)
+  kim: yerine eş (eş)
+  tuk: yerine dost (dost)
+  kum: yerine yoldaş (yoldaş)
+  kaz: yerine dos (dost)
+  kaa: yerine dos (dost)
+  bak: yerine dus (dost)
+  chv: yerine tus (dost)
+  kjh: yerine arğıs (arkış)
+  cjs: yerine arğış (arkış)
+  uzb: yerine döst (dost)
+  nog: yerine dos (dost)
+  krc: yerine nöger (nöker)
+tarihi_yok: {}

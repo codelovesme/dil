@@ -25,7 +25,7 @@
 | [ayt](../kok/ayt.md) | türkçe | 0.39 (*ayt*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~139 milyon (%71, *ayt*) | *ayt- |
 | [te](../kok/te.md) | türkçe | 0.07 (*te*) | Türkmence %0 | Ana Türkçe (2 hat) | ~158 milyon (%81, *de*) | *tē- |
 | [çooxta](../kok/çooxta.md) | türkçe | -0.45 (*çooxta*) | Çuvaşça %0 | Hakasça (1 hat) | ~15 milyon (%8, *çooxta*) |  |
-| [çugaala](../kok/çugaala.md) | türkçe | -0.42 (*çugaala*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *çugaala*) |  |
+| [çugaala](../kok/çugaala.md) | alıntı:mn | seçilemez | | | |  |
 | [haay](../kok/haay.md) | türkçe | -0.44 (*haay*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *haay*) |  |
 
 **Büyük topluluklarda *ayt* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kumukça %0, Sahaca %0, Tuvaca %0, Başkurtça %92, Uygurca %92, Tatarca %92, Sibirya Tatarcası %92, Türkmence %100, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100.
@@ -108,17 +108,17 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | die | die | die | die |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | die | die | die | die |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | die | die | die | die |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *çugaala* (çugaala) | *ayt* (ayt) | *çugaala* (çugaala) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | çugaala ↑ | ayt ↑ | çugaala ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | çugaala | *de* (te) | çugaala |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | çugaala | *çugaala* (çugaala) | çugaala |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | çugaala | çugaala | çugaala | çugaala |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çugaala | çugaala | çugaala | çugaala |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | *de* (te) | de | *de* (te) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *ayt* (ayt) | *ayt* (ayt) | de |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | ayt ↑ | ayt ↑ | de ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | *de* (te) | *de* (te) | de |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | de ↑ | de ↑ | de ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | de ↑ | de ↑ | de ↑ | çugaala |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | de ↑ | de ↑ | de ↑ | çugaala |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | de | de | de |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | de | de | de | de |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | de ↑ | de ↑ | de ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | de ↑ | de ↑ | de ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *ayt* (ayt) | ayt | *çooxta* (çooxta) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | ayt | ayt | *çooxta* (çooxta) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | *çooxta* (çooxta) | *çooxta* (çooxta) | çooxta | çooxta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çooxta | çooxta | çooxta | çooxta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | ayt | ayt | *ayt* (ayt) | ayt |
@@ -131,7 +131,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | ayt | te | çooxta | çugaala | haay |
+| Kol | Dil | Ağız | ayt | te | çooxta | çugaala (alıntı:mn) | haay |
 |---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | te |  |  |  |
 | Halaç kolu | Halaçça |  |  |  |  |  | haay |

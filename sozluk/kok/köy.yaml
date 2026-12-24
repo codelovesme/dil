@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: köy
+anlam: köy
+koken: alıntı:fa
+kavramlar:
+- koy-yerlesim
+etimoloji: Farsça kūy 'sokak, mahalle, köy' (Clauson; Yeni Tarama Sözlüğü).
+kaynak: clauson; yeni-tarama-sozlugu; wiktionary-sozluk; northeuralex; apertium
+
+taniklar:
+  - {dil: tur, bicim: köy, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "village"; apertium-tur-tat: авыл; apertium-tur-kir: айыл; NorthEuraLex 405_village; Wiktionary, ''village'' maddesinin çeviri tablosu; Wiktionary, ''köy'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: gag, bicim: küü, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: gag, bicim: köy, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: köy, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: köy; Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: köy, atif: 'Yeni Tarama Sözlüğü, madde köy', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+
+yok:
+  kaz: yerine auıl (ağıl)
+  bak: yerine auıl (ağıl)
+  tat: yerine avıl (ağıl)
+  nog: yerine avıl (ağıl)
+  kaa: yerine awıl (ağıl)
+  uzb: yerine kişlok (kışlak)
+  kjh: yerine aal (ağıl)
+  cjs: yerine aal (ağıl)
+  atv: yerine aal (ağıl)
+  tyv: yerine suur (suur)
+  chv: yerine yal (ağıl)
+  kir: yerine ayıl (ayıl)
+  alt: yerine ayıl (ayıl)
+  tuk: yerine oba (oba)
+  aze: yerine känd (kent)
+  uig: yerine yeza (yazı-ova)
+  kum: yerine yurt (yurt)
+  krc: yerine el (el)
+  sah: yerine deriebine (derevnä)
+tarihi_yok: {}

@@ -1,0 +1,47 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uya-utan
+anlam: utanmak
+koken: türkçe
+ana_turkce: '*uja-'
+kavramlar:
+- utan
+etimoloji: Eski Türkçe uyad- ve uyal- 'utanmak', uyat 'utanç' aynı tabandandır (Clauson; StarLing *uja-).
+kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+  yeni-tarama-sozlugu; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: uyad, atif: 'Wilkens 2021, madde uyad-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: uyad, atif: 'Clauson 1972, madde uya:d-; Suv. 141, 4-5', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: uyad, atif: 'Dankoff & Kelly 1985, dizin, madde uyad- 40, 115', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: uyal, atif: 'Dankoff & Kelly 1985, dizin, madde uyal- 138', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: uyad, atif: 'Clauson 1972, madde uya:d-; KB 864', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: uyal, atif: 'Grønbech, Kuman sözlüğü, madde ujal-; 57, 125', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: uyal, atif: 'Clauson 1972, madde uyal-; İd. 27', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: uyal, atif: 'Clauson 1972, madde uyal-; Kutb 196', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: uyal, atif: 'Clauson 1972, madde uyal-; Vel. 121', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: uyal, atif: 'Şeyh Süleyman, Lügat-i Çağatay (Durgut 1995), madde uyatmak ve uyalmak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: uyal, atif: 'Yeni Tarama Sözlüğü, madde uyalmak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tat, bicim: oyal, yazi: оял, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: anlamı "be ashamed"; StarLing turcet, *uja-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: bak, bicim: oyal, yazi: оял, kaynak: apertium; starling, atif: 'apertium-tat-bak: оял; StarLing turcet, *uja-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kaz, bicim: uyal, yazi: ұял, kaynak: apertium; starling, atif: 'apertium-kaz.kaz.lexc: anlamı "be ashamed,embarrassed"; StarLing turcet, *uja-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kaa, bicim: uyal, kaynak: apertium; starling, atif: 'apertium-kaz-kaa: ұял; StarLing turcet, *uja-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: nog, bicim: uyal, kaynak: starling, atif: 'StarLing turcet, *uja-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: krc, bicim: uyal, kaynak: starling, atif: 'StarLing turcet, *uja-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kdr, bicim: uyal, kaynak: starling, atif: 'StarLing turcet, *uja-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kum, bicim: uyat, yazi: уят, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "стыд, совесть"', anlam: utanç, not: Kaynakta yalnız isim bulundu; StarLing uyat- fiilini geçişli ('utandırmak') verir., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: uyal, yazi: уял, kaynak: apertium; starling, atif: 'apertium-tur-kir: utan; StarLing turcet, *uja-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uzb, bicim: uyal, kaynak: apertium; starling, atif: 'apertium-uzb.uzb.lexc: anlamı "to be embarrassed"; apertium-tur-uzb: utan; StarLing turcet, *uja-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: uig, bicim: uyal, yazi: ئۇيال, kaynak: apertium; starling, atif: 'apertium-uig-tur: utan; StarLing turcet, *uja-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tuk, bicim: uyal, kaynak: starling, atif: 'StarLing turcet, *uja-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: uyal, kaynak: starling, atif: 'StarLing turcet, *uja-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kjh, bicim: uyat, kaynak: starling, atif: 'StarLing turcet, *uja-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tyv, bicim: ıyat, yazi: ыят, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "стыдиться"; StarLing turcet, *uja-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: tur, bicim: uyat, kaynak: starling, atif: 'StarLing turcet, *uja-', not: Ağızlarda., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  aze: yerine utan (uvtan)
+  gag: yerine utan (uvtan)
+  crh: yerine utan (uvtan)
+  chv: yerine vătan (uvtan)
+  sah: yerine saat (yas)
+tarihi_yok: {}

@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ilan
+anlam: inanmak
+koken: belirsiz
+kavramlar:
+- inan
+etimoloji: Kökeni gösteren kaynak okunmadı.
+kaynak: northeuralex; apertium
+
+taniklar:
+  - {dil: kaz, bicim: ilan, yazi: илан, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 994_believe; apertium-rus-kaz: верить', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok:
+  tur: yerine inan (ınan)
+  aze: yerine inan (ınan)
+  tuk: yerine ınan (ınan)
+  gag: yerine inan (ınan)
+  crh: yerine inan (ınan)
+  kum: yerine inan (ınan)
+  krc: yerine iynan (ınan)
+  kdr: yerine inan (ınan)
+  kaa: yerine isen (ışan)
+  tat: yerine ışan (ışan)
+  bak: yerine ışan (ışan)
+  kir: yerine işen (ışan)
+  uzb: yerine işon (ışan)
+  uig: yerine işän (ışan)
+  alt: yerine ijen (ışan)
+  chv: yerine ĕnen (ınan)
+  nog: yerine sen (ışan)
+  kjh: yerine izen (ışan)
+  ybe: yerine isen (ışan)
+  sah: yerine iteğey (itege)
+  cjs: yerine püt (büt-inan)
+  tyv: yerine büzüre (büzüre)
+tarihi_yok: {}

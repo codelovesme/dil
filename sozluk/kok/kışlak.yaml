@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kışlak
+anlam: kışlanan yer; köy
+koken: türkçe
+kavramlar:
+- koy-yerlesim
+etimoloji: kışla- 'kışı geçirmek' fiilinden (Clauson; Wiktionary, qishloq).
+kaynak: clauson; dankoff-kelly; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: uzb, bicim: kişlok, yazi: qishloq, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "village"; apertium-uzb-tur: köy; Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: gışlak, yazi: gyşlak, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: kıştak, yazi: кыштак, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "winter pasture / village"; Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: kışlak, yazi: qışlaq, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: crh, bicim: kışlak, yazi: qışlaq, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: köy', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: kıstau, yazi: қыстау, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "winter pasture / village"; apertium-kaz-eng: village; Wiktionary, ''village'' maddesinin çeviri tablosu', not: Aynı fiilden başka ekle., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kışlağ, atif: DLT 234, anlam: kışlanan yer, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+
+yok:
+  bak: yerine auıl (ağıl)
+  tat: yerine avıl (ağıl)
+  nog: yerine avıl (ağıl)
+  kaa: yerine awıl (ağıl)
+  kjh: yerine aal (ağıl)
+  cjs: yerine aal (ağıl)
+  atv: yerine aal (ağıl)
+  tyv: yerine suur (suur)
+  chv: yerine yal (ağıl)
+  alt: yerine ayıl (ayıl)
+  tur: yerine köy (köy)
+  gag: yerine küü (köy)
+  uig: yerine yeza (yazı-ova)
+  kum: yerine yurt (yurt)
+  krc: yerine el (el)
+  sah: yerine deriebine (derevnä)
+tarihi_yok: {}

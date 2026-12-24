@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: nancı
+anlam: arkadaş
+koken: belirsiz
+kavramlar:
+- arkadas
+etimoloji: Güney Sibirya sözü. Wiktionary Moğolca nayija ile karşılaştırır ama köken vermez.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: kjh, bicim: nancı, yazi: нанҷы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kjh, bicim: nancı, yazi: нанӌы, kaynak: apertium, atif: 'apertium-kjh.kjh.lexc: anlamı "друг"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: cjs, bicim: nançı, yazi: нанчы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: atv, bicim: nayıdjı, yazi: найыджы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine arkadaş (arkadaş)
+  gag: yerine arkadaş (arkadaş)
+  crh: yerine dost (dost)
+  tat: yerine dus (dost)
+  tyv: yerine eş (eş)
+  alt: yerine yoldoş (yoldaş)
+  kir: yerine dos (dost)
+  kim: yerine eş (eş)
+  sah: yerine doğor (doğor)
+  dlg: yerine atas (adaş)
+  uig: yerine dost (dost)
+  tuk: yerine dost (dost)
+  kum: yerine yoldaş (yoldaş)
+  kaz: yerine dos (dost)
+  kaa: yerine dos (dost)
+  bak: yerine dus (dost)
+  chv: yerine tus (dost)
+  aze: yerine dost (dost)
+  uzb: yerine döst (dost)
+  nog: yerine dos (dost)
+  krc: yerine nöger (nöker)
+tarihi_yok: {}

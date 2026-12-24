@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*agïr'
 kavramlar:
 - agir
+- yavas
 etimoloji: Ana Türkçe *agïr. Bütün kollarda; Kıpçak awır, Sibirya aar, Kırgız oor, Saha ıarahan,
   Çuvaşça yıvăr. Göktürkçeden beri 'önemli, saygın' mecazı da var.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; bulut-idrak; nehcul-feradis-eckmann; senglah-heyet; toparli-kipcak
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts;
+  bulut-idrak; nehcul-feradis-eckmann; senglah-heyet; toparli-kipcak; apertium; wiktionary-sozluk
 
 taniklar:
   - dil: qwm
@@ -77,6 +79,7 @@ taniklar:
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: ağır, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 27, 16 (Clauson, ağır); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde ağır (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: ağır, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 16 (Clauson, ağır); Bulut 2019, İdrâk yazmaları, madde ağır, V 4b/11', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
   - {dil: chg, yuzyil: 16-18, bicim: ağır, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Senglâh 44r (Clauson, ağır); Senglâh (Heyet 2021), madde ağır', denetim: {durum: dogrulandi, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
+  - {dil: tur, bicim: ağır, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''slow'' maddesinin çeviri tablosu', anlam: 'ağır, yavaş', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok: {}
 tarihi_yok: {}

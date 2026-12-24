@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bışur
+anlam: pişirmek, olgunlaştırmak
+koken: türkçe
+ana_turkce: '*bïĺčür-'
+kavramlar:
+- pisir
+etimoloji: '*bïĺč- ''pişmek, olgunlaşmak'' + ettirgen -ür-. Wiktionary (Kazakça пісіру maddesi) *bïĺčür-
+  kurar; StarLing yalın kökü *biĺč- verir. Clauson ilk ünlünün ı olduğunu, ince biçimlerin de erken görüldüğünü
+  söyler. Yalın kök neredeyse bütün dillerde yaşar.'
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; wiktionary-sozluk; apertium;
+  northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: bışur, atif: 'Wilkens 2021, madde bıšur-; "kochen, pişirmek"', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: bışur, atif: 'Clauson 1972, madde bışur-; U IV 50, 128; H I 128 (soğannı bışurup)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: bışur, atif: 'Dankoff & Kelly 1985, dizin, madde bišur- 308; Clauson 1972, madde bışur-; Kaş. II 78 (ol et bışurdı)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: bişür, atif: 'Clauson 1972, madde bışur-; Qutb 34', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: bişür, atif: 'Clauson 1972, madde bışur-; San. 145v', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: bişür, atif: 'Grønbech, Kuman sözlüğü, madde bişür-, bişir-; 12, 13-15; 34, 19', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: bişir, atif: 'Clauson 1972, madde bışur-; İd. 32', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: bişür, atif: 'Clauson 1972, madde bışur-; TTS I 104, II 154', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: bişür, atif: 'Yeni Tarama Sözlüğü, madde bişürmek, [bişirmek]', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: pişir, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: sözlükte var; NorthEuraLex 962_bake; Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: bişir, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 960_cook; Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: bişir, kaynak: bilgi, not: Doğrulanmadı; StarLing yalnız yalın biş- biçimini verir., denetim: {durum: dogrulanmadi}}
+  - {dil: crh, bicim: pişir, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-tur-crh: pişir; Wiktionary, ''pişirmek'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kum, bicim: bişir, yazi: бишир, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: anlamı "прижечь, варить"; Wiktionary, ''pişirmek'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaz, bicim: pisir, yazi: пісір, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "to boil (food)"; apertium-kaz-rus: варить; NorthEuraLex 962_bake; Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: pisir, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: пісір', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: bışır, yazi: бышыр, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "cook"; Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tat, bicim: peşer, yazi: пешер, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: anlamı "to boil (food)"; apertium-tat-rus: варить; NorthEuraLex 960_cook; Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: beşer, yazi: бешер, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 960_cook; Wiktionary, ''boil'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: pişir, yazi: pishir, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: sözlükte var; NorthEuraLex 960_cook; Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: pişur, yazi: پىشۇر, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-uig: pişir; Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: bıjır, yazi: быжыр, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tyv, bicim: bıjır, yazi: быжыр, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "печь"', not: Açıklaması "fırında pişirmek"; genel "pişirmek" için дүл-., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: sah, bicim: buhar, yazi: буһар, kaynak: apertium; northeuralex, atif: 'apertium-sah.sah.lexc: anlamı "cook"; NorthEuraLex 961_boil', not: bus- 'pişmek' + -ar-; s > h., denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+  - {dil: chv, bicim: pĕşer, yazi: пӗҫер, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 960_cook; apertium-chv-tur: pişir; Wiktionary, ''пісіру'' maddesi', not: Yalın kök пиҫ- StarLing ve Wiktionary'de *biĺč- mirası sayılır., denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+
+yok: {}
+tarihi_yok: {}

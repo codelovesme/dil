@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çerig
+anlam: ordu; savaş
+koken: türkçe
+ana_turkce: '*čerig'
+kavramlar:
+- savas
+etimoloji: Ana Türkçe *čerig 'ordu' (Wiktionary). Moğolca čerig ile ortaktır; geçişin yönü açık değil.
+kaynak: wiktionary-ana-turkce; clauson; northeuralex; apertium
+
+taniklar:
+  - {dil: sah, bicim: serii, yazi: сэрии, kaynak: apertium; northeuralex; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-sah.sah.lexc: anlamı "война"; apertium-sah-kaz: соғыс; NorthEuraLex 435_war; Wiktionary, ''war'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/čerig', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: herii, yazi: һэрии, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''war'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/čerig', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: çerig, atif: 'Clauson 1972, madde çeriğ; DLT', anlam: 'savaş safı, ordu', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+
+yok:
+  tur: yerine savaş (savaş)
+  aze: yerine müharibä (harb)
+  tuk: yerine söweş (savaş)
+  gag: yerine cenk (cenk)
+  uzb: yerine uruş (uruş)
+  uig: yerine uruş (uruş)
+  kir: yerine soguş (sokuş)
+  alt: yerine yuu (yağı)
+  krc: yerine uruş (uruş)
+  crh: yerine muarebe (harb)
+  kaz: yerine soğıs (sokuş)
+  tat: yerine sugış (sokuş)
+  chv: yerine vărşă (uruş)
+  bak: yerine huğış (sokuş)
+  kaa: yerine soğıs (sokuş)
+  nog: yerine sogıs (sokuş)
+  tyv: yerine çaa (yağı)
+  kjh: yerine çaa (yağı)
+  atv: yerine du (yağı)
+  cjs: yerine çaa (yağı)
+  kim: yerine çaa (yağı)
+  kum: yerine dav (dav-savaş)
+tarihi_yok: {}

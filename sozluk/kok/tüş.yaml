@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*tüš-'
 kavramlar:
 - dus
+- in-fiil
 etimoloji: Ana Türkçe *tüš-. Oğuz'da t- > d- (düş-), Sibirya'da ş > s (tüs-). Kıpçak dillerinde
   'inmek' anlamına kaymış, 'düşmek' için yıkıl- kullanılır.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; starling; clauson;
+  dankoff-kelly; seyh-suleyman-durgut; yeni-tarama-sozlugu; apertium; wiktionary-sozluk
 
 taniklar:
   - dil: qwm
@@ -42,21 +44,35 @@ taniklar:
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 15 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: düş, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: düş, dil: tyv, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', bicim: tüs, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, yazi: түс-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: tüş, atif: 'Wilkens 2021, madde atdın kudı tüš-: “vom Pferd steigen”', anlam: (attan) inmek, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: tüş, atif: 'Clauson 1972, madde tüş-; Kaş. II 13', anlam: (attan) inmek; düşmek, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: tüş, atif: 'Grønbech, Kuman sözlüğü, madde tüš-; 139, 22; 151, 5', anlam: inmek; düşmek, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: tüş, atif: 'Clauson 1972, madde tüş-; Vel. 211', anlam: (attan) inmek; konmak; düşmek, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: tüş, atif: 'Şeyh Süleyman, madde tüşmek: “süküt, nüzul itmek”', anlam: inmek; düşmek, denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: düş, atif: 'Yeni Tarama Sözlüğü, madde düşmek, 6: “konmak, inmek, nüzul etmek”', anlam: 'inmek, konmak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: kaz, bicim: tüs, yazi: түс, kaynak: apertium; starling, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-eng-kaz: descend; apertium-rus-kaz: спускаться; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kaa, bicim: tüs, yazi: tús, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: түс; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kir, bicim: tüş, yazi: түш, kaynak: apertium; starling, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: in; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tat, bicim: töş, yazi: төш, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-tur: in; apertium-tat-rus: опускаться; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: bak, bicim: töş, yazi: төш, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: төш; Wiktionary, ''descend'' maddesinin çeviri tablosu; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: uzb, bicim: tuş, yazi: tush, kaynak: apertium; starling, atif: 'apertium-uzb.uzb.lexc: sözlükte var; apertium-uzb-kaa: tús; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uig, bicim: çüş, yazi: چۈش, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: in; Reconstruction:Proto-Turkic/tüĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: tüs, yazi: туьс, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: sözlükte var; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: krc, bicim: tüş, yazi: тюш, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/tüĺ-; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kum, bicim: tüş, yazi: тюш, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/tüĺ-; StarLing turcet, *düĺ-', anlam: inmek, not: StarLing tuş- yazar., denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: crh, bicim: tüş, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-crh.crh.lexc: anlamı "climb down"; Reconstruction:Proto-Turkic/tüĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: düş, kaynak: apertium; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "descend, fall, come into"; StarLing turcet, *düĺ-', anlam: 'inmek, düşmek', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: alt, bicim: tüj, yazi: тӱж, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''descend'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/tüĺ-', anlam: inmek, not: Kaynak geniş zaman biçimini (тӱжер) verir; ş ünlüler arasında j olur., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: düş, yazi: дүш, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "спускаться, слезать; сходить"; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: sah, bicim: tüs, yazi: түс, kaynak: apertium; starling, atif: 'apertium-sah.sah.lexc: sözlükte var; apertium-kaz-sah: түс; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: dlg, bicim: tüs, yazi: түс, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/tüĺ-; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: ybe, bicim: tüs, kaynak: starling, atif: 'StarLing turcet, *düĺ-', anlam: 'inmek, düşmek', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: tüş, kaynak: starling, atif: 'StarLing turcet, *düĺ-', anlam: 'inmek, düşmek', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
 
 yok:
   sty-baraba: yerine yığıl (yıkıl)
-  bak: yerine yığıl (yıkıl)
-  crh: yerine yıkıl (yıkıl)
-  kaa: yerine jığıl (yıkıl)
-  krc: yerine cığıl (yıkıl)
   kdr: yerine yığıl (yıkıl)
-  kum: yerine yığıl (yıkıl)
-  nog: yerine yığıl (yıkıl)
   slr: yerine yıxıl (yıkıl)
-  cjs: yerine çığıl (yıkıl)
-  tuk: yerine yıkıl (yıkıl)
-  uig: yerine jikil (yıkıl)
-  uzb: yerine yikil (yıkıl)
   chv: yerine ük (ük)
   clw: yerine añnal (añnal)
 tarihi_yok: {}

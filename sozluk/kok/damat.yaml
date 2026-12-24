@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: damat
+anlam: güvey, damat
+koken: alıntı:fa
+kavramlar:
+- guvey
+etimoloji: Osmanlıca dâmâd < Farsça dâmâd (Wiktionary, damat maddesi).
+kaynak: wiktionary-madde; apertium
+
+taniklar:
+  - {dil: tur, bicim: damat, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''bridegroom'' maddesinin çeviri tablosu; apertium-tur.tur.lexc: anlamı "groom"; Wiktionary, damat maddesi', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, apertium, wiktionary-madde]}}
+  - {dil: aze, bicim: damad, kaynak: apertium, atif: 'apertium-tur-aze: damat → damad', not: Apertium'un Türkçeden uyarlanmış dosyası; ikinci kaynak yok., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  gag: yerine güvää (küdegü)
+  tuk: yerine giyew (küdegü)
+  klj: yerine küdäyi (küdegü)
+  crh: yerine kiyev (küdegü)
+  kum: yerine giev (küdegü)
+  nog: yerine kiev (küdegü)
+  kaz: yerine küyeu (küdegü)
+  kaa: yerine küyew (küdegü)
+  kir: yerine küyöö (küdegü)
+  tat: yerine kiyaü (küdegü)
+  bak: yerine keyäü (küdegü)
+  uzb: yerine kuyov (küdegü)
+  uig: yerine küyoğul (küdegü)
+  alt: yerine küyü (küdegü)
+  atv: yerine küye (küdegü)
+  kjh: yerine kizö (küdegü)
+  cjs: yerine küze (küdegü)
+  tyv: yerine küdee (küdegü)
+  kim: yerine hüdee (küdegü)
+  ybe: yerine küzegi (küdegü)
+  sah: yerine kütüöt (küdegü)
+  dlg: yerine kütüö (küdegü)
+  chv: yerine kĕrü (küdegü)
+tarihi_yok: {}

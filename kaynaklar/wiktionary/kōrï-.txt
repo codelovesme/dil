@@ -1,0 +1,53 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# to [[protect]]
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|qorumaq}}
+*** {{desc|gag|koorumaa}}
+*** {{desctree|ota|قوریمق|tr=korımak, korumak}}
+** {{desc|slr|qorığusı}}
+** {{desc|tk|gōramak}}
+* Karluk:
+** {{desc|xqa|}}
+*** {{desc|chg|}}
+**** {{desc|ug|tr=qoru-}}
+**** {{desc|uz|qoʻrimoq}}
+* Kipchak:
+** Cuman-Kipchak:
+*** {{desc|crh|tr=qoru-}}
+*** {{desc|krc|tr=qoru-}}
+*** {{desc|kdr|tr=qoru-}}
+*** {{desc|kum|tr=qoru-}}
+** North Kipchak:
+*** {{desc|ba|ҡурғау}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kaa|qorıw|qorǵaw}}
+**** {{desc|kk|қору|қорғау}}
+**** {{desc|nog|tr=qorı-}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|tr=qoru-}}
+**** {{desc|alt|корыыр}}
+* Siberian:
+** {{desc|otk|}} *qorï-
+*** {{desc|otk|𐰸𐰆𐰼𐰍𐰆|der=1|ts=qorığu}}
+*** {{desc|otk-kir|𐰸𐰆𐰺|ts=qorı-}}
+** Sayan:
+*** {{desc|tyv|tr=xoru-}}
+{{bottom}}
+
+===References===
+* {{R:trk:Tekin1995}}
+* {{R:trk-pro:SDM|*Kōrɨ-}}

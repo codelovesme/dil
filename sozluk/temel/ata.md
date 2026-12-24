@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [ata](../kok/ata.md) | türkçe | 0.53 (*ata*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~155 milyon (%80, *ata*) | *ata |
 | baba | türkçe | -0.27 (*baba*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~149 milyon (%77, *baba*) |  |
-| [aga](../kok/aga.md) | türkçe | -0.40 (*aga*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *aga*) | *aka |
+| [aga](../kok/aga.md) | belirsiz | seçilemez | | | | *aka |
 | [äke](../kok/äke.md) | türkçe | -0.45 (*äke*) | Çuvaşça %0 | Kazakça (1 hat) | ~84 milyon (%44, *äke*) |  |
 | [apa](../kok/apa.md) | türkçe | -0.44 (*apa*) | Çuvaşça %0 | Salarca (1 hat) | ~69 milyon (%36, *apa*) |  |
 | [ača](../kok/ača.md) | türkçe | -0.45 (*aça*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%36, *aça*) |  |
@@ -105,12 +105,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | ata | ata | ata | ata |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ata | ata | ata | ata |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | ata ↑ | ata ↑ | ata ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ada | ada | *aga* (aga) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *aga* (aga) | *aga* (aga) | aga |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | aga | aga | aga | aga |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | aga | aga | aga | aga |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | aga | aga | aga | aga |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | ada | ada | *ada* (ata) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ada | ada | ada |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ada ↑ | ada ↑ | ada ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ada ↑ | ada ↑ | ada ↑ | aga |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ada ↑ | ada ↑ | ada ↑ | aga |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ada ↑ | ada ↑ | ada ↑ | aga |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | ada | ada | ada |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | *aça* (ača) | *aça* (ača) | *aça* (ača) | aça |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | ada | ada | ada |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | ada | ada | ada |  |
@@ -133,7 +133,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | ata | baba | aga | äke | apa | ača | kañ |
+| Kol | Dil | Ağız | ata | baba | aga (belirsiz) | äke | apa | ača | kañ |
 |---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | atte |  |  |  |  |  |  |
 | Halaç kolu | Halaçça |  |  | baaba |  |  |  |  |  |

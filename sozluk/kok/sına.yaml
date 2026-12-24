@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sına
+anlam: denemek, sınamak
+koken: türkçe
+ana_turkce: '*sï̄n-a-'
+kavramlar:
+- dene
+etimoloji: Ana Türkçe *sï̄n 'gözlem, sınama' + -a- (Wiktionary, StarLing *sɨ̄n; Clauson addan türeme sayar).
+  Eski Uygurcadan bugüne kesintisiz; bütün kollarda var.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: sına, atif: 'Clauson 1972, s. 835, madde sına:-; H I 154', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: sına, atif: 'Wilkens 2021, madde sına- ''testen, erproben, auf die Probe stellen''', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson; dankoff-kelly, bicim: sına, atif: 'Clauson 1972, s. 835 (Kaş. III 273); Dankoff & Kelly 1985, dizin, madde sına- 564 ''test''', denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: sına, atif: 'Clauson 1972, s. 835 (KB 247, 593, 4263)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: sına, atif: 'Grønbech, Kuman sözlüğü, madde sına-; 143, 3', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: sına, atif: 'Clauson 1972, s. 836 (İd. 54; Tuh. 12a. 4)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: sına, atif: 'Clauson 1972, s. 836 (Qutb 164; Nahc. 212, 13)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: sına, atif: 'Clauson 1972, s. 836 (San. 256v. 19)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: sına, atif: 'Clauson 1972, s. 836 (TTS I 621; II 817; III 620)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: sına, atif: 'Durgut yayını, madde sınamak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: tur, bicim: sına, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: anlamı "put to the proof"; Wiktionary, ''test'' maddesinin çeviri tablosu; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: aze, bicim: sına, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-aze.aze.lexc: anlamı "put to the proof"; apertium-tur-aze: sına; Wiktionary, ''test'' maddesinin çeviri tablosu; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: tuk, bicim: sına, yazi: syna, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''test'' maddesinin çeviri tablosu; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: crh, bicim: sına, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''test'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kum, bicim: sına, yazi: сына, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kum.kum.lexc: anlamı "пробовать"; Wiktionary, ''sınamak'' maddesi; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: krc, bicim: sına, yazi: сына, kaynak: apertium; starling, atif: 'apertium-krc.krc.lexc: anlamı "испытывать"; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: nog, bicim: sına, yazi: сына, kaynak: starling, atif: 'StarLing turcet, *sɨ̄n', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kaz, bicim: sına, yazi: сына, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-kaz-rus: испытать; apertium-kaz-tat: сына; Wiktionary, ''test'' maddesinin çeviri tablosu; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kaa, bicim: sına, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: сына', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: sına, yazi: сына, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: sına; apertium-kaz-kir: сына; Wiktionary, ''test'' maddesinin çeviri tablosu; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: tat, bicim: sına, yazi: сына, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-rus: испытать; apertium-kaz-tat: сына; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: bak, bicim: hına, yazi: һына, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: сына; Wiktionary, ''sınamak'' maddesi; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: uzb, bicim: sina, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, ''sınamak'' maddesi; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: uig, bicim: sina, yazi: سىنا, kaynak: apertium; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: sına; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: alt, bicim: sına, yazi: сына, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''sınamak'' maddesi; StarLing turcet, *sɨ̄n', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kjh, bicim: sına, yazi: сына, kaynak: starling, atif: 'StarLing turcet, *sɨ̄n', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: siinä, yazi: sīnä, kaynak: starling, atif: 'StarLing turcet, *sɨ̄n', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: săna, yazi: сӑна, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: dene', not: 'Günlük anlamı ''gözlemek, denemek''; miras mı Tatarca сына-''dan geçiş mi kaynaklarda gösterilmiyor. Tek kaynak.', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  gag: yerine dene (teñe)
+  tyv: yerine şene (şene)
+  sah: yerine sorun (sorun-dene)
+tarihi_yok: {}

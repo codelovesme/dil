@@ -6,9 +6,11 @@ ana_turkce: '*ẹ̄ĺ'
 kavramlar:
 - kari
 - cift
+- arkadas
 etimoloji: Ana Türkçe *ẹ̄ĺ 'arkadaş, eş' (Clauson s. 253; Wiktionary, eş maddesi). Altayca eji 'eşi'
   iyelik ekli biçimdir; o eşleme bizimdir.
-kaynak: clauson; elegant-lexicon; apertium
+kaynak: clauson; elegant-lexicon; apertium; wilkens-eski-uygurca; dankoff-kelly; yeni-tarama-sozlugu;
+  starling; wiktionary-sozluk
 
 taniklar:
   - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: eş, kaynak: clauson; elegant-lexicon, atif: 'Clauson s. 253; Elegant Lexicon, "wife": eši', anlam: 'eş, arkadaş; karı', denetim: {durum: dogrulandi, bicim: [clauson, elegant-lexicon], anlam: [clauson, elegant-lexicon]}}
@@ -18,6 +20,19 @@ taniklar:
   - {dil: tat, bicim: iş, yazi: иш, kaynak: apertium, atif: 'apertium-eng-tat: pair; apertium-tat.tat.lexc: sözlükte var', anlam: çift; denk, denetim: {durum: kismen, bicim: [apertium]}}
   - {dil: bak, bicim: iş, yazi: иш, kaynak: apertium, atif: 'apertium-tat-bak: иш; apertium-bak.bak.lexc: sözlükte var', anlam: çift; denk, not: Anlam Tatarca karşılığından; ayrı kaynakta doğrulanmadı., denetim: {durum: kismen, bicim: [apertium]}}
   - {dil: uig, bicim: eş, yazi: ئېش, kaynak: apertium, atif: 'apertium-tur-uig: çift; apertium-uig.uig.lexc: sözlükte var', anlam: çift; eş, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: eş, atif: 'Wilkens 2021, madde eš', anlam: 'yoldaş, arkadaş', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: eş, atif: 'Clauson 1972, madde é:ş; Maniheist Türkçe ve Uygurca metinler', anlam: 'yoldaş, arkadaş', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: eş, atif: DLT 35, anlam: 'yoldaş, arkadaş', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: eş, atif: 'Clauson 1972, madde é:ş', anlam: 'yoldaş, arkadaş', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: eş, atif: 'Clauson 1972, madde é:ş; Kutb', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: eş, atif: 'Clauson 1972, madde é:ş', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: eş, atif: 'Clauson 1972, madde é:ş; İdrak 14', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: eş, atif: 'Yeni Tarama Sözlüğü, madde eş [iş], 2. anlam', anlam: 'arkadaş, dost', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tyv, bicim: eş, yazi: эш, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "товарищ"; Wiktionary, ''эш'' maddesi; StarLing turcet, *ẹ̄ĺ', anlam: 'arkadaş, yoldaş', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: alt, bicim: eş, yazi: эш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu; Wiktionary, ''эш'' maddesi', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: atv, bicim: eş, yazi: эш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''эш'' maddesi', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: eş, yazi: эш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''эш'' maddesi', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kim, bicim: eş, yazi: eš, kaynak: starling, atif: 'StarLing turcet, *ẹ̄ĺ', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
 
 yok: {}
 tarihi_yok: {}

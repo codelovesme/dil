@@ -5,7 +5,7 @@
 - **Anlam:** burun; ön; önce
 - **Ana Türkçe:** *burun
 - **Köken:** türkçe
-- **Kavramlar:** [burun](../temel/burun.yaml), [once](../temel/once.yaml), [gaga](../temel/gaga.yaml), [ilk](../temel/ilk.yaml)
+- **Kavramlar:** [burun](../temel/burun.yaml), [once](../temel/once.yaml), [gaga](../temel/gaga.yaml), [ilk](../temel/ilk.yaml), [erken](../temel/erken.yaml)
 - **Etimoloji:** Ana Türkçe *burun. Oğuz ve Karluk'ta burun, Kıpçak ve Sahacada murun/murın (b > m), Güney Sibirya purun. Clauson'a göre 'burun'dan 'öndeki', oradan 'önceki, önce' anlamı gelişmiştir (s. 366-367); Kutadgu Bilig'de bu künde burun 'bugünden önce'. Karaçay-Balkarca, Karayca, Kumukça ve Nogaycada (kuş burnu) 'gaga' için de kullanılır.
 - **En eski tanık:** 8. yy
 
@@ -21,7 +21,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 6/7 · tanık 49 (kaynaklı %100) · kaynak 13 · yabancı kayıt 3 · denetim ✓31 ◑6 ◐12**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 6/7 · tanık 50 (kaynaklı %100) · kaynak 13 · yabancı kayıt 3 · denetim ✓31 ◑7 ◐12**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -95,6 +95,7 @@ Notlar:
 | Karluk kolu | Özbekçe |  | **burun** |  | önce | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) |  |
 | Karluk kolu | Uygurca |  | **burun** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **burun** | بۇرۇن | önce | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) |  |
+| Karluk kolu | Uygurca |  | **burun** | بۇرۇن | erken, önce | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | **murun** | мурун |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Sibirya kolu | Dolganca |  | **munnu** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Sibirya kolu | Hakasça |  | **purun** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
@@ -110,7 +111,7 @@ Notlar:
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 26 tanık
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 23 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 21 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 22 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 12 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 6 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 6 tanık

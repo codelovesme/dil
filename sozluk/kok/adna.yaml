@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: adna
+anlam: başkalaşmak, değişmek; bozulmak
+koken: türkçe
+kavramlar:
+- degis
+etimoloji: adın 'başka' + -a- (Clauson). Bugünkü aynı- 'bozulmak, ayılmak, caymak' anlamlarına daralmıştır.
+kaynak: clauson; gronbech-kuman; apertium
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: adna, atif: 'Clauson 1972, madde adna:- (Kaş. I 288, yé:r adna:dı:)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: ayna, atif: 'Clauson 1972, madde adna:- (Qutb 6)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: aynı, atif: 'Grønbech, Kuman sözlüğü, madde aynı- (Clauson: ''huyu değişmek'')', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: aynı, atif: 'Clauson 1972, madde adna:- (San. 56v. 7 ''hâli değişmek'')', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaz, bicim: aynı, yazi: айны, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var', anlam: 'bozulmak, caymak', kavram_disi: true, not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: aynı, yazi: айны, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var', anlam: ayılmak, kavram_disi: true, not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine değiş (tegiş)
+  gag: yerine diiş (tegiş)
+  aze: yerine däyiş (tegiş)
+  tuk: yerine üytge (üytge)
+  kdr: yerine degiş (tegiş)
+  crh: yerine deñiş (tegiş)
+  uig: yerine özgär (özger)
+  kaa: yerine özger (özger)
+  kir: yerine özgör (özger)
+  uzb: yerine özgar (özger)
+  bak: yerine üzgär (özger)
+  alt: yerine öskör (özger)
+  tyv: yerine ösker (özger)
+  kum: yerine alışın (alış)
+  chv: yerine ulşăn (alış)
+  krc: yerine almaş (almaş)
+  sah: yerine ularıy (ularıy)
+tarihi_yok: {}

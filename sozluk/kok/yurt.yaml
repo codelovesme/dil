@@ -4,26 +4,38 @@ anlam: '"yurt; ev"'
 koken: türkçe
 kavramlar:
 - ev
+- koy-yerlesim
+- ulke
 etimoloji: yurt 'yurt, ev'; Çuvaşçada şurt 'ev'.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wiktionary-sozluk; apertium; clauson; wilkens-eski-uygurca; seyh-suleyman-durgut;
+  starling
 
 taniklar:
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 3 kez', bicim: şurt, dil: chv, kaynak: savelyev-turkic; apertium; tatoeba, yazi: ҫурт, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
+  - {dil: kum, bicim: yurt, yazi: юрт, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: sözlükte var; Wiktionary, ''village'' maddesinin çeviri tablosu', anlam: köy, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: yurt, atif: 'Clauson 1972, madde yurt; Oğuz Kağan 262, 309', anlam: 'ülke, yurt', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: yurt, atif: 'Clauson 1972, madde yurt; İdrak 93', anlam: 'yurt, memleket', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: yurt, atif: 'Şeyh Süleyman, madde yurt', anlam: 'mesken, vatan, memleket', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yurt, atif: 'Wilkens 2021, madde yurt', anlam: çadır; yurt, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: tuk, bicim: yurt, yazi: ýurt, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "land, nation"; Wiktionary, ''country'' maddesinin çeviri tablosu; StarLing turcet, *jūrt', anlam: ülke, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: alt, bicim: yurt, yazi: јурт, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-alt.alt.lexc: anlamı "country?"; Wiktionary, ''country'' maddesinin çeviri tablosu; StarLing turcet, *jūrt', anlam: ülke, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: tyv, bicim: çurt, yazi: чурт, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "страна"; StarLing turcet, *jūrt', anlam: ülke, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: krc, bicim: curt, yazi: джурт, kaynak: apertium; starling, atif: 'apertium-krc.krc.lexc: anlamı "родина"; StarLing turcet, *jūrt', anlam: 'yurt, memleket', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: uzb, bicim: yurt, kaynak: apertium; starling, atif: 'apertium-uzb.uzb.lexc: anlamı "homeland"; StarLing turcet, *jūrt', anlam: 'yurt, memleket', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: tur, bicim: yurt, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''yurt'' maddesi; StarLing turcet, *jūrt', anlam: 'yurt, memleket', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: aze, bicim: yurd, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''yurt'' maddesi', anlam: yurt, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok:
   sty-baraba: yerine ü (eb)
   atv: yerine üy (eb)
-  aze: yerine ev (eb)
   bak: yerine öy (eb)
   crh: yerine ev (eb)
   gag: yerine ev (eb)
   kaa: yerine üy (eb)
-  krc: yerine üy (eb)
   kdr: yerine üv (eb)
   kaz: yerine üy (eb)
   klj: yerine häv (eb)
   kir: yerine üy (eb)
-  kum: yerine üy (eb)
   clw: yerine äp (eb)
   nog: yerine üy (eb)
   slr: yerine öy (eb)
@@ -31,10 +43,6 @@ yok:
   cjs: yerine em (eb)
   tat: yerine öy (eb)
   kim: yerine öğ (eb)
-  tur: yerine ev (eb)
   uig: yerine öy (eb)
-  uzb: yerine uy (eb)
-  tyv: yerine ög (eb)
-  alt: yerine tura (tura)
   kjh: yerine tura (tura)
 tarihi_yok: {}

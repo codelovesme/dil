@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: öpkele
+anlam: öfkelenmek; gücenmek
+koken: türkçe
+kavramlar:
+- ofkelen
+etimoloji: öpke 'akciğer; öfke' + -le- (Clauson). Eski metinlerde 'öfkelenmek'; bugün Kıpçakçada 'gücenmek,
+  küsmek'.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; yeni-tarama-sozlugu;
+  wiktionary-ana-turkce; wiktionary-madde; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: övkele, atif: 'Wilkens 2021, madde övkälä-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: övkele, atif: 'Clauson 1972, madde öpkele:-; IrkB 58', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: öpkele, not: Dankoff & Kelly 'öfkelenmek' anlamı için öpkile- okur., atif: 'Dankoff & Kelly 1985, dizin, madde öpkälä- 159, 536; Clauson 1972, madde öpkele:-', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: öpkele, atif: 'Grønbech, Kuman sözlüğü, madde öpkele-; 30, 11-13', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: öfkele, atif: 'Clauson 1972, madde öpkele:-; Kutb 19, 121', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: öpkelen, atif: 'Şeyh Süleyman, Lügat-i Çağatay (Durgut 1995), madde öpkelenmek', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: öykelen, atif: 'Yeni Tarama Sözlüğü, madde öykelenmek', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: öfkelen, kaynak: apertium; wiktionary-sozluk; wiktionary-madde, atif: 'apertium-tur.tur.lexc: anlamı "be furious"; Wiktionary, ''anger'' maddesinin çeviri tablosu; Wiktionary, öfkelenmek maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-madde], anlam: [apertium, wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: aze, bicim: öfkälän, yazi: öfkələn, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/öpke', not: Ağızlarda., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: üpkeleş, yazi: ӳпкелеш, kaynak: apertium, atif: 'apertium-chv.chv.lexc: anlamı "сердиться, обижаться"; apertium-chv-tur: öfkelen; kızmak; darılmak', not: 'Miras mı ödünç mü belli değil: üpke ''akciğer'' miras sayılır, ama fiilin ''gücenmek'' anlamı Tatarca üpkälä- ile aynıdır.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: üpkälä, yazi: үпкәлә, kaynak: apertium, atif: 'apertium-tat-eng: take offence', anlam: gücenmek, kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: üpkälä, yazi: үпкәлә, kaynak: apertium, atif: 'apertium-tat-bak: үпкәлә', anlam: gücenmek, kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: ökpele, yazi: өкпеле, kaynak: apertium, atif: 'apertium-kaz-rus: обижаться', anlam: gücenmek, kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  gag: yerine kız (kız-fiil)
+  crh: yerine açuvlan (açığ)
+  sah: yerine kııhır (kız-fiil)
+  kaa: yerine aşıwlan (açığ)
+  kir: yerine açuulan (açığ)
+  kum: yerine açuvlan (açığ)
+  uig: yerine aççiklan (açığ)
+  uzb: yerine ğazablan (ğazab)
+  nog: yerine şamlan (çam)
+  alt: yerine açu (açığ)
+  tuk: yerine gaharlı (kahr)
+  kdr: yerine kakı (kakı)
+  krc: yerine çamlan (çam)
+  tyv: yerine xorada (xorada)
+tarihi_yok: {}

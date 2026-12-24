@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sayla
+anlam: seçmek
+koken: belirsiz
+kavramlar:
+- sec
+etimoloji: Bütün Kıpçak dillerinde, Türkmence, Altayca ve Çağataycada; okunan kaynaklar kökenini vermiyor.
+  say- 'saymak' ile bağı (Şeyh Süleyman'da 'hesap tutmak' anlamı da var) gösterilmiş değil; Clauson'da
+  madde yok.
+kaynak: apertium; northeuralex; wiktionary-sozluk; seyh-suleyman-durgut
+
+taniklar:
+  - {dil: tat, bicim: sayla, yazi: сайла, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: choose; apertium-tat-rus: выбирать; apertium-kaz-tat: таңда; NorthEuraLex 888_choose, 889_select; Wiktionary, ''choose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: hayla, yazi: һайла, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: сайла; NorthEuraLex 888_choose, 889_select; Wiktionary, ''choose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kaz, bicim: sayla, yazi: сайла, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-kaz-rus: выбирать; apertium-kaz-tat: сайла; NorthEuraLex 889_select; Wiktionary, ''сайлау'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: sayla, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: сайла', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: sayla, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "select/выбрать"; apertium-crh-tur: seç; Wiktionary, ''сайлау'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: krc, bicim: sayla, yazi: сайла, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "выбирать"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: sayla, yazi: сайла, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "choose"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: sayla, yazi: сайла, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: sözlükte var; Wiktionary, ''сайлау'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: sayla, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: sözlükte var; NorthEuraLex 888_choose, 889_select; Wiktionary, ''сайлау'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: sayla, yazi: سايلا, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: seç', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: sayla, yazi: saýla, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''choose'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: şayla, yazi: шайла, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "elect; vote"; apertium-kaz-kir: сайла', not: Bugün 'oy vererek seçmek'; söz başı ş- düzensiz. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: alt, bicim: sayla, yazi: сайла, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''choose'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: sayla, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "choose"; Wiktionary, ''сайлау'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: chv, bicim: suyla, yazi: суйла, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: seç; apertium-chv-tat: сайла; NorthEuraLex 888_choose, 889_select', not: Tatarca сайла-'dan geçmiş olabilir; kaynaklar açıkça söylemiyor., denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: sayla, atif: 'Durgut yayını, madde saylamak: ''intihab itmek, hisab tutmak''', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+
+yok:
+  gag: yerine seç (seç)
+  aze: yerine seç (seç)
+  kdr: yerine seç (seç)
+  sah: yerine tal (talula)
+  kjh: yerine üzür (üdür)
+  tyv: yerine şili (şili)
+tarihi_yok: {}

@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tas-kayıp
+anlam: kayıp
+koken: belirsiz
+kavramlar:
+- kaybet
+etimoloji: Karaçay-Malkarca tas 'kayıp', tas et- 'kaybetmek'. Kökeni gösterilemedi.
+kaynak: apertium
+
+taniklar:
+  - {dil: krc, bicim: tas et, yazi: тас эт, kaynak: bilgi, denetim: {durum: dogrulanmadi}}
+
+yok:
+  tur: yerine kaybet (kaybet)
+  aze: yerine itir (yitür)
+  tuk: yerine yitir (yitür)
+  gag: yerine itir (yitür)
+  uzb: yerine yökot (yokat)
+  kir: yerine jogot (yokat)
+  kaa: yerine joğalt (yokat)
+  tyv: yerine çidir (yitür)
+  sah: yerine süter (yitür)
+  chv: yerine şĕter (yitür)
+  kaz: yerine joğalt (yokat)
+  tat: yerine yugalt (yokat)
+  bak: yerine yuğalt (yokat)
+  uig: yerine yokat (yokat)
+  alt: yerine yogolt (yokat)
+  crh: yerine coy (yod)
+tarihi_yok: {}

@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tuyan
+anlam: edinmek, kazanmak
+koken: belirsiz
+kavramlar:
+- kazan
+etimoloji: Çuvaşça; kökenini veren kaynak bulunmadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: chv, bicim: tuyan, yazi: туян, kaynak: apertium, atif: 'apertium-chv-tur: edin, kazan', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine kazan (kazğan)
+  aze: yerine kazan (kazğan)
+  gag: yerine kazan (kazğan)
+  tuk: yerine gazan (kazğan)
+  crh: yerine kazan (kazğan)
+  kum: yerine kazan (kazğan)
+  nog: yerine kazan (kazğan)
+  tat: yerine kazan (kazğan)
+  bak: yerine kazan (kazğan)
+  uzb: yerine kozon (kazğan)
+  uig: yerine kazan (kazğan)
+  sah: yerine ölör (ölör-kazan)
+  kaz: yerine tap (tap)
+  kir: yerine tap (tap)
+  kaa: yerine tap (tap)
+tarihi_yok: {}

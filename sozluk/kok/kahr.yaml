@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kahr
+anlam: kahır, öfke
+koken: alıntı:ar
+kavramlar:
+- ofkelen
+etimoloji: Arapça qahr.
+kaynak: apertium
+
+taniklar:
+  - {dil: tuk, bicim: gaharlı, yazi: gaharly, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "angry"', anlam: öfkeli, not: Sıfat; fiil (gaharlan-) kaynakta bulunamadı., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: kaharlan, yazi: қаһарлан, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "to get angry"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: kahärlän, yazi: каһәрлән, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "to get angry"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine öfkelen (öpkele)
+  aze: yerine acıklan (açığ)
+  chv: yerine şillen (şilĕ)
+  gag: yerine kız (kız-fiil)
+  crh: yerine açuvlan (açığ)
+  sah: yerine kııhır (kız-fiil)
+  kaa: yerine aşıwlan (açığ)
+  bak: yerine asıulan (açığ)
+  kir: yerine açuulan (açığ)
+  kum: yerine açuvlan (açığ)
+  uig: yerine aççiklan (açığ)
+  uzb: yerine ğazablan (ğazab)
+  nog: yerine şamlan (çam)
+  alt: yerine açu (açığ)
+  kdr: yerine kakı (kakı)
+  krc: yerine çamlan (çam)
+  tyv: yerine xorada (xorada)
+tarihi_yok: {}

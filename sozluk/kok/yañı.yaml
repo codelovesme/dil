@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*yaŋï'
 kavramlar:
 - yeni
+- yine
 etimoloji: Ana Türkçe *yaŋï. Oğuz'da ñ > n (yeni), Kıpçak'ta jaña, Güney Sibirya'da naa/ñaa,
   Sahaca saña, Çuvaşça şĕnĕ.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; northeuralex; apertium;
+  wiktionary-sozluk
 
 taniklar:
   - dil: qwm
@@ -64,6 +66,16 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 78 kez; UD_Uyghur-UDT: baş biçim; ASJP LOPNOR_UYGHUR: yañi', bicim: yeñi, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 6 kez; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA: saña', bicim: saña, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, yazi: саҥа, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: dmitrijeva1981, bicim: yaña, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tur, bicim: yeniden, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 628_again; apertium-tur.tur.lexc: anlamı "again"', anlam: yeniden, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: aze, bicim: yenidän, yazi: yenidən, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; Wiktionary, ''again'' maddesinin çeviri tablosu', anlam: yeniden, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: gag, bicim: enidän, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', anlam: yeniden, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: yañıdan, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "anew"', anlam: yeniden, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: jañadan, yazi: жаңадан, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 628_again; apertium-kaz.kaz.lexc: anlamı "anew, once again"', anlam: yeniden, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: kir, bicim: jañıdan, yazi: жаңыдан, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; Wiktionary, ''again'' maddesinin çeviri tablosu', anlam: yeniden, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kum, bicim: yañıdan, yazi: янгыдан, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "снова"', anlam: yeniden, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: bak, bicim: yañınan, yazi: яңынан, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', anlam: yeniden, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: alt, bicim: yañıdañ, yazi: јаҥыдаҥ, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''again'' maddesinin çeviri tablosu', anlam: yeniden, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: şĕnĕren, yazi: ҫӗнӗрен, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-tat-chv: яңадан', anlam: yeniden, denetim: {durum: kismen, bicim: [apertium]}}
 
 yok: {}
 tarihi_yok: {}

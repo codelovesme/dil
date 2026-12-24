@@ -4,11 +4,26 @@ anlam: yol arkadaşı; koca
 koken: türkçe
 kavramlar:
 - koca
+- arkadas
 etimoloji: yol ve -daş ekinden (Wiktionary, yoldaş maddesi). Türkmencede 'koca' için de kullanılır.
-kaynak: elegant-lexicon
+kaynak: elegant-lexicon; dankoff-kelly; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium; wiktionary-sozluk
 
 taniklar:
   - {dil: tuk, bicim: yoldaş, yazi: ýoldaş, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "husband": ýoldaş; apertium-tuk.tuk.lexc: anlamı "friend"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yoldaş, atif: 'DLT, Dankoff-Kelly dizini, madde "Companion"', anlam: 'yol arkadaşı, yoldaş', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: yoldaş, atif: 'Yeni Tarama Sözlüğü, madde yoldaş', anlam: 'yol arkadaşı, arkadaş', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: yoldaş, atif: 'Şeyh Süleyman, madde yoldaş', anlam: yol arkadaşı, denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: tuk, bicim: yoldaş, yazi: ýoldaş, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "friend"', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: yoldaş, yazi: ёлдаш, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: anlamı "друг"; Wiktionary, ''friend'' maddesinin çeviri tablosu', anlam: arkadaş, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: alt, bicim: yoldoş, yazi: јолдош, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu', anlam: arkadaş, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: joldas, yazi: жолдас, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "friend,comrade,spouse"; apertium-kaz-eng: friend', anlam: 'arkadaş, yoldaş; eş', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: joldoş, yazi: жолдош, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "comrade; husband"; Wiktionary, ''жолдош'' maddesi', anlam: 'yoldaş, arkadaş; koca', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: crh, bicim: yoldaş, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', anlam: 'yoldaş, arkadaş', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: joldas, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', anlam: 'yoldaş, arkadaş', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: yoldaş, yazi: يولداش, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', anlam: 'yoldaş, arkadaş', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: yuldaş, yazi: юлдаш, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var', anlam: 'yol arkadaşı, yoldaş', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: yuldaş, yazi: юлдаш, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', anlam: 'yol arkadaşı, yoldaş', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: yultaş, yazi: юлташ, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-rus: друг; apertium-chv-tur: arkadaş', anlam: 'arkadaş, yoldaş', not: Çuvaşça 'yol' şul'dur; söz başındaki y- Tatarcadan (юлдаш) ödünç olduğunu gösterir. Bu bizim çıkarımımızdır., denetim: {durum: kismen, bicim: [apertium]}}
 
 yok: {}
 tarihi_yok: {}

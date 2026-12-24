@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xoto
+anlam: şehir
+koken: belirsiz
+kavramlar:
+- sehir
+etimoloji: Buryatça xoto, Moğolca xot ile aynı görünür; Sahacaya geçişini anlatan kaynak görülmedi.
+kaynak: wiktionary-sozluk
+
+taniklar:
+  - {dil: sah, bicim: xoto, yazi: хото, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: sözlükte var; Wiktionary, ''city'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  alt: yerine tura (tura)
+  kjh: yerine şaar (şehir)
+  cjs: yerine tura (tura)
+  atv: yerine tura (tura)
+  sty: yerine tora (tura)
+  tur: yerine şehir (şehir)
+  crh: yerine şeer (şehir)
+  gag: yerine şehir (şehir)
+  aze: yerine şähär (şehir)
+  tuk: yerine şäher (şehir)
+  uzb: yerine şahar (şehir)
+  uig: yerine şähär (şehir)
+  kaz: yerine kala (kala-şehir)
+  kir: yerine şaar (şehir)
+  tat: yerine şähär (şehir)
+  bak: yerine kala (kala-şehir)
+  krc: yerine şaxar (şehir)
+  kum: yerine şagar (şehir)
+  chv: yerine xula (kala-şehir)
+  nog: yerine kala (kala-şehir)
+  kaa: yerine kala (kala-şehir)
+  tyv: yerine xooray (xooray)
+  dlg: yerine guorat (gorod)
+tarihi_yok: {}

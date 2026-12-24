@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sokuş
+anlam: savaş
+koken: türkçe
+ana_turkce: '*sok-'
+kavramlar:
+- savas
+etimoloji: sok- 'vurmak' + -ş (Wiktionary, соғыс ve сугыш). Eski metinlerde 'savaş' anlamı bulunmadı;
+  yeni anlam Kıpçak alanındadır.
+kaynak: wiktionary-sozluk; wilkens-eski-uygurca; northeuralex; apertium
+
+taniklar:
+  - {dil: kaz, bicim: soğıs, yazi: соғыс, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "war"; apertium-kaz-eng: battle; apertium-kaz-rus: война; NorthEuraLex 435_war; Wiktionary, ''war'' maddesinin çeviri tablosu; Wiktionary, ''соғыс'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: huğış, yazi: һуғыш, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-bak-tat: сугыш; NorthEuraLex 435_war; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tat, bicim: sugış, yazi: сугыш, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: war; apertium-tat-rus: война; NorthEuraLex 435_war; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kir, bicim: soguş, yazi: согуш, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-kir-tur: savaş; apertium-kir-kaz: соғыс; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: soğıs, yazi: soǵıs, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaa-kaz: соғыс', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: sogıs, yazi: согыс, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "война"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: alt, bicim: sogış, yazi: согыш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: sokuş, yazi: سوقۇش, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', anlam: çarpışma, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: sokuş, atif: 'Wilkens 2021, madde sokuš-', anlam: birbirine vurmak (fiil), kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+
+yok:
+  tur: yerine savaş (savaş)
+  aze: yerine müharibä (harb)
+  tuk: yerine söweş (savaş)
+  gag: yerine cenk (cenk)
+  uzb: yerine uruş (uruş)
+  krc: yerine uruş (uruş)
+  crh: yerine muarebe (harb)
+  chv: yerine vărşă (uruş)
+  tyv: yerine çaa (yağı)
+  kjh: yerine çaa (yağı)
+  atv: yerine du (yağı)
+  cjs: yerine çaa (yağı)
+  kim: yerine çaa (yağı)
+  sah: yerine serii (çerig)
+  dlg: yerine herii (çerig)
+  kum: yerine dav (dav-savaş)
+tarihi_yok: {}

@@ -1,0 +1,44 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: akru
+anlam: yavaş; yavaşça, sessizce
+koken: türkçe
+ana_turkce: '*(i)akuru-'
+kavramlar:
+- yavas
+etimoloji: 'Clauson: önerilen yapı çözümlemelerinin hiçbiri inandırıcı değil, temel söz görünüyor. Sondaki
+  -n eski araç hâlidir (akru+n). Oğuzcada ses göçüşmesiyle arkun. StarLing Ana Türkçe *(i)akuru- kurar.'
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; yeni-tarama-sozlugu; apertium;
+  wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: akuru, atif: 'Clauson 1972, madde akru:; U II 24, 2 ve H II 18, 56', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: akru, atif: 'Wilkens 2021, madde akru (langsam)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: akru, atif: 'Dankoff & Kelly 1985, dizin, madde aqru 70; Kaş. I 114', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: akru, atif: 'Clauson 1972, madde akru:; KB 956', anlam: sessizce, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: akrın, atif: 'Grønbech, Kuman sözlüğü, madde aqryn, arqun; 62, 24', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: akrun, atif: 'Clauson 1972, madde akru:; Qutb 10', anlam: 'sessizce, yavaşça', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: arkun, atif: 'Yeni Tarama Sözlüğü, madde arkun (I): "Aheste, yavaş, ağır, sakin"', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: kaz, bicim: akırın, yazi: ақырын, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "slow"; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: akırın, yazi: aqırın, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; StarLing turcet, *(i)akuru-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kir, bicim: akırın, yazi: акырын, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: krc, bicim: akırın, yazi: акъырын, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "медленный"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: akırın, yazi: aqırın, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "повільний"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: äkren, yazi: әкрен, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tat-rus: медленно; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: bak, bicim: akrın, yazi: аҡрын, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''slowly'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kdr, bicim: arkıtın, kaynak: starling, atif: 'StarLing turcet, *(i)akuru-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: akkırın, yazi: аккырын, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kjh, bicim: aaırın, kaynak: starling, atif: 'StarLing turcet, *(i)akuru-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: ağırın, kaynak: starling, atif: 'StarLing turcet, *(i)akuru-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sah, bicim: orğuuy, yazi: оргууй, kaynak: apertium; starling, atif: 'apertium-sah.sah.lexc: anlamı "тихо"; StarLing turcet, *(i)akuru-', anlam: 'yavaşça, sessizce', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+
+yok:
+  tur: yerine yavaş (yavaş)
+  aze: yerine yavaş (yavaş)
+  gag: yerine yavaş (yavaş)
+  tuk: yerine hayal (hayal-yavaş)
+  kum: yerine asta (asta)
+  chv: yerine xullen (xullen)
+  uzb: yerine asta (asta)
+  uig: yerine asta (asta)
+  tyv: yerine oojum (oojum)
+tarihi_yok: {}

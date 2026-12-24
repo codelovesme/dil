@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kătart
+anlam: göstermek
+koken: belirsiz
+kavramlar:
+- goster
+etimoloji: Çuvaşçanın günlük kelimesi. кур- 'görmek' ile ilgisi (kör- ettirgeni) akla gelir ama bunu söyleyen
+  kaynak okunmadı.
+kaynak: northeuralex; apertium
+
+taniklar:
+  - {dil: chv, bicim: kătart, yazi: кӑтарт, kaynak: apertium; northeuralex, atif: 'apertium-chv-tur: göster; NorthEuraLex 908_show', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+
+yok:
+  tur: yerine göster (körset)
+  aze: yerine göstär (körset)
+  gag: yerine göster (körset)
+  crh: yerine köster (körset)
+  kum: yerine görset (körset)
+  nog: yerine körset (körset)
+  kaz: yerine körset (körset)
+  kaa: yerine körset (körset)
+  kir: yerine körsöt (körset)
+  tat: yerine kürsät (körset)
+  bak: yerine kürhät (körset)
+  uzb: yerine körsat (körset)
+  uig: yerine körsät (körset)
+  tuk: yerine görkez (körgüz)
+  krc: yerine körgüz (körgüz)
+  kdr: yerine körgüz (körgüz)
+  alt: yerine körgüs (körgüz)
+  atv: yerine körgüs (körgüz)
+  cjs: yerine körgüs (körgüz)
+  kjh: yerine körgis (körgüz)
+  tyv: yerine körgüs (körgüz)
+  sah: yerine kördör (kördür)
+tarihi_yok: {}

@@ -1,0 +1,61 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+The alternative form {{alt|trk-pro|*bǖn-}} has rounding due to neighboring /b/.
+
+===Verb===
+{{head|trk-pro|verb}}<ref>{{R:trk:Clauson|entry=bin-|page=348}}</ref><ref>{{R:tr:Nishanyan|bin-}}</ref>
+
+# {{lb|trk-pro|transitive}} to [[mount]], [[ride]]
+
+====Derived terms====
+{{col|trk-pro
+|[[*bīnil-|*bīn-il-]]
+|[[*bīniĺč-|*bīn-iĺč-]]
+|[[*bīntür-|*bīn-tür-]]
+}}
+
+====Descendants====
+{{top3}}
+* {{desc|trk-ogz|}}
+** {{desc|trk-oat|}}
+*** {{desc|az|minmək}}
+*** {{desc|ota|بینمك|tr=binmek}}
+**** {{desc|tr|binmek}}
+** {{desc|slr|mingüsi}}
+** {{desc|tk|münmek}}
+* {{desc|trk-kar|}}
+** {{desc|xqa|tr=münmek}}
+*** {{desc|ug|tr=minmek}}
+*** {{desc|uz|minmoq}}
+* {{desc|trk-kip|}}
+** North Kipchak:
+*** {{desc|ba|менеү}}
+*** {{desc|tt|менәргә}}
+** South Kipchak:
+*** Kipchak-Nogai:
+**** {{desc|kk|міну}}
+**** {{desc|nog|минуьв}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|минүү}}
+**** {{desc|alt|минер}}
+** West Kipchak:
+*** {{desc|crh|minmek}}
+*** {{desc|kum|минмек}}
+* {{desc|trk-sib|}}
+** {{desc|otk|𐰋𐰃𐰤|tr1=bin-|𐰢𐰃𐰤|tr2=min-}}
+** North Siberian:
+*** {{desc|sah|миин}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|мунар}}
+** Yenisei Turkic:
+*** {{desc|kjh|мӱнерге}}
+*** {{desc|cjs|мӱнерге}}
+** {{desc|atv|мӱнерге}}
+{{bottom}}
+
+===References===
+{{reflist}}

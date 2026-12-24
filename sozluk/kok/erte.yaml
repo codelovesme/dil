@@ -6,11 +6,13 @@ ana_turkce: '*ẹrte'
 kavramlar:
 - yarin
 - sabah
+- erken
 etimoloji: ẹrte 'erken, sabah'; Kıpçak ve Karluk dillerinde ve Türkmencede 'yarın' (erteñ, irtägä,
   ertir, ätä). Wiktionary *ēr 'erken' sözünden türetir. Asıl anlam 'sabahın erken vakti'dir (Clauson
   s. 202); 'yarın' ve 'eskiden' anlamları sonradan gelişmiştir. Çuvaşça ir 'sabah, erken' türemiş
   biçimin değil kökün (*ēr) devamı olabilir.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly;
+  starling; apertium; wiktionary-sozluk
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: erte, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 202 (TT VIII I 24); Wilkens 2021, madde ertä', anlam: sabahın erken vakti, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -38,17 +40,30 @@ taniklar:
   - {dil: tyv, bicim: erten, yazi: эртен, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "утро"', anlam: sabah, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: kjh, bicim: irten, yazi: иртен, kaynak: apertium, atif: 'apertium-kjh.kjh.lexc: anlamı "утро"', anlam: sabah, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: chv, bicim: ir, yazi: ир, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''morning'': ир; apertium-chv.chv.lexc: anlamı "утро"; tatoeba chv_sentences: 2 kez', anlam: sabah, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex, apertium]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: erte, atif: 'Wilkens 2021, madde ertä (frühmorgens)', anlam: sabah erkenden, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: erte, atif: 'Grønbech, Kuman sözlüğü, madde erte; 71, 11 ve 65, 13', anlam: erken; vaktinde; önceki, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: kaz, bicim: erte, yazi: ерте, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "early"; apertium-kaz-rus: рано; Wiktionary, ''early'' maddesinin çeviri tablosu', anlam: erken, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kir, bicim: erte, yazi: эрте, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "early"; apertium-tur-kir: erken; Wiktionary, ''early'' maddesinin çeviri tablosu', anlam: erken, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: erte, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: ерте', anlam: erken, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: erte, yazi: эрте, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "рано"', anlam: erken, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: erte, yazi: эрте, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "рано"', anlam: erken, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: ertde, yazi: эртде, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "рано"', anlam: erken, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: erte, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: sözlükte var; Wiktionary, ''early'' maddesinin çeviri tablosu', anlam: erken, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kdr, bicim: erte, kaynak: starling, atif: 'StarLing turcet, *ẹ̄r', anlam: sabah erken, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tat, bicim: irtä, yazi: иртә, kaynak: apertium, atif: 'apertium-tat-rus: рано; apertium-tat-tur: erken', anlam: erken, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: irtä, yazi: иртә, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''early'' maddesinin çeviri tablosu', anlam: erken, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: erta, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "early"; Wiktionary, ''early'' maddesinin çeviri tablosu', anlam: erken, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: alt, bicim: erte, yazi: эрте, kaynak: starling, atif: 'StarLing turcet, *ẹ̄r', anlam: sabah erken, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tyv, bicim: erte, yazi: эрте, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "рано"', anlam: erken, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: ybe, bicim: erte, kaynak: starling, atif: 'StarLing turcet, *ẹ̄r', anlam: sabah erken, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sah, bicim: erdä, yazi: эрдэ, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: anlamı "рано; early"; Wiktionary, ''early'' maddesinin çeviri tablosu', anlam: erken, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tur, bicim: erte, kaynak: apertium, atif: 'apertium-tur.tur.lexc: anlamı "the next"', anlam: ertesi, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: gag, bicim: yerte, yazi: ierte, kaynak: starling, atif: 'StarLing turcet, *ẹ̄r', anlam: ertesi gün, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
 
 yok:
-  crh: yerine yarın (yarın)
-  gag: yerine yarın (yarın)
-  tur: yerine yarın (yarın)
   atv: yerine tañda (tañ)
-  kdr: yerine tañda (tañ)
   clw: yerine tañna (tañ)
   cjs: yerine tañda (tañ)
-  ybe: yerine tağın (tañ)
   dlg: yerine harsın (sarsın)
-  sah: yerine sarsın (sarsın)
   kim: yerine turay (turay)
 tarihi_yok: {}

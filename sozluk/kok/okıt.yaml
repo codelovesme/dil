@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: okıt
+anlam: okutmak; öğretmek
+koken: türkçe
+kavramlar:
+- ogret
+etimoloji: okı- 'okumak' + ettirgen -t- (Clauson). 'Öğretmek' anlamı Kuman döneminden beri vardır.
+kaynak: clauson; northeuralex; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: okıt, atif: 'Clauson 1972, madde okıt-; Kaş. I 212', anlam: okutmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: clauson, bicim: okut, atif: 'Clauson 1972, madde okıt-; CCI', anlam: öğretmek, not: 'Grønbech aynı fiili oġut- okur (14, 15-17) ve ''eğitmek, okutmak'' diye verir (Türkçe baskı).', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: bak, bicim: ukıt, yazi: уҡыт, kaynak: apertium; northeuralex, atif: 'apertium-tat-bak: укыт; NorthEuraLex 910_teach', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: kaz, bicim: okıt, yazi: оқыт, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-eng-kaz: teach; NorthEuraLex 910_teach; Wiktionary, ''teach'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kum, bicim: oxut, yazi: охут, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "учить"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: ukıt, yazi: укыт, kaynak: apertium, atif: 'apertium-tat-rus: укыт', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: okıt, yazi: oqıt, kaynak: apertium, atif: 'apertium-kaa-kaz: oqıt', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: okut, yazi: окут, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''teach'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: ökit, yazi: oʻqit, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb-kaa: oʻqit; Wiktionary, ''teach'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: okut, yazi: ئوقۇت, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig-tur: okut; Wiktionary, ''teach'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: okat, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''teach'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: okut, kaynak: apertium; northeuralex, atif: 'apertium-tur.tur.lexc: sözlükte var; NorthEuraLex 910_teach', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: krc, bicim: okut, yazi: окъут, kaynak: apertium, atif: 'apertium-krc.krc.lexc: sözlükte var', not: Apertium anlamı yazmıyor., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  aze: yerine öyrät (ögret)
+  gag: yerine üüret (ögret)
+  slr: yerine örget (ögret)
+  klj: yerine irgät (ögret)
+  crh: yerine ögret (ögret)
+  uum: yerine örget (ögret)
+  kdr: yerine ögret (ögret)
+  alt: yerine üret (ögret)
+  atv: yerine ügret (ögret)
+  sah: yerine üöret (ögret)
+  dlg: yerine üöret (ögret)
+  tyv: yerine ööret (ögret)
+  kim: yerine ööret (ögret)
+  kjh: yerine ügret (ögret)
+  ybe: yerine yörğit (ögret)
+  chv: yerine vĕrent (ögret)
+tarihi_yok: {}

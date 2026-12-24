@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cin
+anlam: cin; öfkelenmek
+koken: alıntı:ar
+kavramlar:
+- ofkelen
+etimoloji: Arapça cinn + -den-.
+kaynak: apertium
+
+taniklar:
+  - {dil: kir, bicim: cinden, yazi: жинден, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "get angry"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine öfkelen (öpkele)
+  aze: yerine acıklan (açığ)
+  chv: yerine şillen (şilĕ)
+  gag: yerine kız (kız-fiil)
+  crh: yerine açuvlan (açığ)
+  sah: yerine kııhır (kız-fiil)
+  kaz: yerine aşulan (açığ)
+  kaa: yerine aşıwlan (açığ)
+  tat: yerine açulan (açığ)
+  bak: yerine asıulan (açığ)
+  kum: yerine açuvlan (açığ)
+  uig: yerine aççiklan (açığ)
+  uzb: yerine ğazablan (ğazab)
+  nog: yerine şamlan (çam)
+  alt: yerine açu (açığ)
+  tuk: yerine gaharlı (kahr)
+  kdr: yerine kakı (kakı)
+  krc: yerine çamlan (çam)
+  tyv: yerine xorada (xorada)
+tarihi_yok: {}

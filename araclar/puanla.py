@@ -781,7 +781,8 @@ def kavram_raporu(kv, agac, hedefler, h, derinlik, agizlar):
     print(f"  {'kök':<9} {'1. yaygınlık puanı':<30} {'2. kök yaşı':<26} 3. anlayan kişi")
     for k, o in aday_olculeri(kv, agac, hedefler):
         if o is None:
-            print(f"  {k.kimlik:<9} (seçilemez: köken={k.koken})")
+            print(f"  {k.kimlik:<9} (seçilemez: " + ("bugün yaşayan biçimi yok" if k.koken == "türkçe"
+                                                  else f"köken={k.koken}") + ")")
             continue
         dusuk = f"en düşük: {_kisa_ad(o['en_dusuk'][0])} %{100 * o['en_dusuk'][1]:.0f}" if o["en_dusuk"] else ""
         p1 = f"{o['p1']:.2f} '{o['b1']}' {dusuk}"

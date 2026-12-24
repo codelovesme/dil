@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: jönät
+anlam: yola çıkarmak, göndermek
+koken: belirsiz
+kavramlar:
+- gonder
+etimoloji: jön 'yön, doğru' sözünden türeme (Apertium Kırgızca жөнөт- biçimini жөнө- 'yola çıkmak' ettirgeni
+  sayar). jön sözünün kökeni denetlenmedi.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: kir, bicim: jönöt, yazi: жөнөт, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "send"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uzb, bicim: jönat, yazi: joʻnat, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, ''send'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: jönelt, yazi: жөнелт, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-rus-kaz: отправлять', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: jönelt, yazi: jónelt, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: жөнелт', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  sah: yerine ııt (ıd)
+  dlg: yerine ııt (ıd)
+  tyv: yerine ıt (ıd)
+  kim: yerine ıt (ıd)
+  kjh: yerine ıs (ıd)
+  cjs: yerine ıs (ıd)
+  alt: yerine iy (ıd)
+  krc: yerine ciber (yiber)
+  kdr: yerine yeber (yiber)
+  tuk: yerine iber (yiber)
+  chv: yerine yar (ıd)
+  tat: yerine cibär (yiber)
+  bak: yerine yebär (yiber)
+  nog: yerine yiber (yiber)
+  kum: yerine yiber (yiber)
+  crh: yerine yiber (yiber)
+  uig: yerine ävät (ävät)
+  tur: yerine gönder (köndger)
+  aze: yerine göndär (köndger)
+  gag: yerine yolla (yolla)
+tarihi_yok: {}

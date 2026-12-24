@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: oğurla
+anlam: çalmak, hırsızlık etmek
+koken: türkçe
+ana_turkce: '*ogrï'
+kavramlar:
+- cal
+etimoloji: oğrı 'hırsız' + -la- (Clauson; Kâşgarlı da böyle açıklar). oğurla- oğrıla-'nın göçüşmeli biçimidir
+  ve metinlerde daha eskidir. Ana Türkçe *ogrï 'hırsız' (Wiktionary, StarLing); Çuvaşça vără, Sahaca uor.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; yeni-tarama-sozlugu;
+  wiktionary-ana-turkce; starling; apertium; northeuralex; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: oğurla, atif: 'Wilkens 2021, madde ogurla-; "stehlen, çalmak"', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: oğurla, atif: 'Clauson 1972, madde oğurla:-; U II 85, 21-22; TT IV 8, 69', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: oğrıla, atif: 'Dankoff & Kelly 1985, dizin, madde oγrıla- ~ oγurla- 159; Clauson 1972, madde oğurla:-; Kaş. I 316', not: Kâşgarlı halk söyleyişi olarak oğurla- verir., denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: oğurla, atif: 'Clauson 1972, madde oğurla:-; Nahc. 301, 12', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: oğurla, atif: 'Clauson 1972, madde oğurla:-; San. 76r', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: oğurla, atif: 'Şeyh Süleyman (Durgut), madde ogurlamak: "hırsızlık"', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: oğrula, atif: 'Grønbech, Kuman sözlüğü, madde oγrula-, oγurla-; 25, 21-23', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: oğurla, atif: 'Clauson 1972, madde oğurla:-; İd. 16', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: oğurla, atif: 'Clauson 1972, madde oğurla:-; TTS I 714, II 919', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: uğrula, atif: 'Yeni Tarama Sözlüğü, madde uğrulamak, [uğrılamak, uğurlamak]', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: aze, bicim: oğurla, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; apertium-tur-aze: çal; NorthEuraLex 938_steal; Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: ogurla, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: urla, yazi: ұрла, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "steal"; NorthEuraLex 938_steal; Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: urla, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: ұрла', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: uurda, yazi: уурда, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "steal"; Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kum, bicim: urla, yazi: урла, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "воровать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: urla, yazi: урла, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: anlamı "steal"; NorthEuraLex 938_steal; Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: urla, yazi: урла, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 938_steal; Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: öğirla, yazi: oʻgʻirla/o'g'rila, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: sözlükte var; NorthEuraLex 938_steal; Wiktionary, ''steal'' maddesinin çeviri tablosu', not: 'NorthEuraLex o''g''rilamoq, öbür kaynaklar oʻgʻirla-.', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: oğrila, yazi: ئوغرىلا/ئوغرىلىماق, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-uig: çal; Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: uurda, yazi: уурда, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: atv, bicim: oorla, yazi: оорла, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tyv, bicim: oorla, yazi: оорла, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: sözlükte var; Wiktionary, ''steal'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: sah, bicim: uor, yazi: уор, kaynak: apertium; northeuralex; starling, atif: 'apertium-sah.sah.lexc: anlamı "steal"; NorthEuraLex 938_steal; StarLing turcet, *ogrɨ', not: 'Eksiz fiil: uor ''hırsız; çalmak''.', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, starling], anlam: [apertium, northeuralex, starling]}}
+  - {dil: dlg, bicim: uor, kaynak: starling, atif: 'StarLing turcet, *ogrɨ', not: 'StarLing: Dolgan uor- ''to steal''.', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: vărla, yazi: вӑрла, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: çal; NorthEuraLex 938_steal; Wiktionary, ''steal'' maddesinin çeviri tablosu', not: вӑрӑ 'hırsız' Wiktionary'de *ogrï'nin Oğur mirası olarak verilir., denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+
+yok:
+  tur: yerine çal (çal-fiil)
+  gag: yerine çal (çal-fiil)
+  crh: yerine çal (çal-fiil)
+tarihi_yok: {}

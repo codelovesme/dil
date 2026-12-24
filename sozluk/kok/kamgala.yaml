@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kamgala
+anlam: korumak, savunmak
+koken: alıntı:mn
+kavramlar:
+- koru
+etimoloji: Moğolca хамгаалах 'savunmak' (Wiktionary) ile aynı kelime; alıntı olduğu bizim değerlendirmemizdir.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: tyv, bicim: kamgala, yazi: камгала, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "защищать, оборонять"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine koru (korı)
+  aze: yerine koru (korı)
+  gag: yerine koru (korı)
+  tuk: yerine gora (korı)
+  slr: yerine korı (korı)
+  crh: yerine koru (korı)
+  kum: yerine koru (korı)
+  krc: yerine cakla (yakla)
+  kdr: yerine koru (korı)
+  nog: yerine sakla (sakla)
+  kaz: yerine korğa (korı)
+  kaa: yerine korğa (korı)
+  kir: yerine korgo (korı)
+  bak: yerine hakla (sakla)
+  uzb: yerine himoya kil (himaya)
+  uig: yerine koğda (koğda)
+  alt: yerine korı (korı)
+  tat: yerine sakla (sakla)
+  chv: yerine sıxla (sakla)
+  sah: yerine kömüskee (kömüskee)
+tarihi_yok: {}

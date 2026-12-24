@@ -1,0 +1,92 @@
+kavram: ağabey
+ingilizce: elder brother (older brother)
+anlam: Kişiden büyük erkek kardeş.
+dogrulandi: false
+kokler:
+- kok: eçi
+  koken: türkçe
+  ana_turkce: '*ẹči'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eçi.yaml).
+  tarihi:
+    otk: eçi
+    xqa: eçi
+  bicimler:
+    kjh: aca
+    cjs: aça
+    atv: aca
+    kim:
+      bicim: aca
+      tercih: 0.5
+    chv: piççe
+- kok: aga
+  koken: belirsiz
+  ana_turkce: '*aka'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk; wiktionary-ana-turkce;
+    gronbech-kuman; abuska-atalay; yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aga.yaml).
+  tarihi:
+    otk: aka
+    chg: ağa
+    qwm: ağa
+    eski-anadolu: ağa
+  bicimler:
+    tur: ağabey
+    gag: aga
+    tuk: aga
+    crh: ağa
+    kum: ağa
+    nog: ağa
+    kaz: ağa
+    kaa: ajağa
+    kir:
+      bicim: aga
+      tercih: 0.5
+    tat:
+      bicim: aga
+      tercih: 0.5
+    bak: ağay
+    uzb: aka
+    uig: aka
+    ybe: aka
+    alt: aga
+    atv:
+      bicim: aka
+      tercih: 0.5
+    tyv: akı
+    kim: ağa
+- kok: ubay
+  koken: türkçe
+  kaynak: northeuralex; rasanen; sibirya-eski-sozlukler; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ubay.yaml).
+  bicimler:
+    sah: ubay
+    dlg: ubay
+- kok: abıy
+  koken: belirsiz
+  kaynak: apertium; wiktionary-madde; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/abıy.yaml).
+  bicimler:
+    tat: abıy
+    bak:
+      bicim: abıy
+      tercih: 0.25
+- kok: bayke
+  koken: belirsiz
+  kaynak: wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bayke.yaml).
+  bicimler:
+    kir: bayke
+- kok: karındaş
+  koken: türkçe
+  ana_turkce: '*karïndaš'
+  kaynak: clauson; northeuralex; tdk-portal; nisanyan; wilkens-eski-uygurca; dankoff-kelly; seyh-suleyman-durgut;
+    wiktionary-sozluk; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/karındaş.yaml).
+  bicimler:
+    aze: böyük kardaş
+    kum:
+      bicim: ullu er kardaş
+      tercih: 0.5
+yok: []
+tarihi_yok: []

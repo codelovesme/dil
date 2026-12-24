@@ -5,10 +5,12 @@ koken: türkçe
 ana_turkce: '*sörᶻlä-'
 kavramlar:
 - soyle
+- konus
 etimoloji: söz + -le-. Bazı dillerde 13. yüzyıl dolayında, belki s ile z yan yana gelmesin diye söyle-
   olmuştur (Clauson s. 863). Clauson'a göre bugün Tuvaca sögle-, Kırgızca süylö-, Kazakça söyle-,
   Özbekçe sözla-, Türkmence sözle-.
-kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly; seyh-suleyman-durgut
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly; seyh-suleyman-durgut;
+  apertium; wiktionary-sozluk
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: sözle, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 863 (Chuas. 72; TT III 161); Wilkens 2021, madde sözlä-', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -31,6 +33,16 @@ taniklar:
   - {dil: uzb, bicim: sözla, yazi: soʻzla, kaynak: northeuralex; clauson; apertium; universal-dependencies, atif: 'NorthEuraLex ''say'': aytmoq, ''speak'': so''zlamoq; Clauson s. 863; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, clauson, apertium, universal-dependencies], anlam: [northeuralex, clauson]}}
   - {dil: uig, bicim: sözlä, yazi: سۆزلە, kaynak: apertium; tatoeba, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 2 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
   - {dil: tyv, bicim: sögle, yazi: сөгле, kaynak: clauson; apertium, atif: 'Clauson s. 863; apertium-tyv.tyv.lexc: anlamı "сказать"', denetim: {durum: dogrulandi, bicim: [clauson, apertium], anlam: [clauson, apertium]}}
+  - {dil: kir, bicim: süylö, yazi: сүйлө, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-kir: konuş; Wiktionary, ''talk'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: söylö, yazi: сӧйлӧ, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''talk'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kum, bicim: söyle, yazi: сёйле, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''speak'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: sözlä, yazi: سۆزلى, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz-uig: сөйле; Wiktionary, ''talk'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: sözla, yazi: soʻzla, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var', anlam: konuşmak, not: 'NorthEuraLex 982_speak: so''zlamoq.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: sözle, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''talk'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: söyle, yazi: сөйле, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "say,speak"; NorthEuraLex 983_talk; Wiktionary, ''talk'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: tat, bicim: söylä, yazi: сөйлә, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-eng-tat: speak; NorthEuraLex 983_talk; Wiktionary, ''talk'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: söyle, yazi: sóyle, kaynak: apertium, atif: 'apertium-kaz-kaa: сөйле', anlam: konuşmak, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: söyle, yazi: соьйле, kaynak: apertium, atif: 'apertium-nog.nog.lexc: sözlükte var', anlam: 'söylemek, konuşmak', not: Apertium anlamı yazmıyor., denetim: {durum: kismen, bicim: [apertium]}}
 
 yok: {}
 tarihi_yok: {}

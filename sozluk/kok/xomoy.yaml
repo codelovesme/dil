@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xomoy
+anlam: üzülmek, gücenmek
+koken: belirsiz
+kavramlar:
+- uzul
+etimoloji: Kökeni gösteren kaynak okunmadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: sah, bicim: xomoy, yazi: хомой, kaynak: apertium, atif: 'apertium-sah.sah.lexc: anlamı "be sad, become sad"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine üzül (üz)
+  kaz: yerine kayğır (kadğu)
+  kaa: yerine kayğır (kadğu)
+  tat: yerine kaygır (kadğu)
+  bak: yerine kayğır (kadğu)
+  uig: yerine kayğur (kadğu)
+  uzb: yerine kayğur (kadğu)
+  crh: yerine kayğır (kadğu)
+  kir: yerine kaygı (kadğu)
+  alt: yerine kaygı (kadğu)
+  nog: yerine kaygı (kadğu)
+  kum: yerine kayğı (kadğu)
+  kdr: yerine kayğı (kadğu)
+  tuk: yerine gaygılı (kadğu)
+  chv: yerine kulyan (kulyan)
+  kjh: yerine puzux (bud)
+  krc: yerine buyuk (bud)
+  tyv: yerine buuk (bud)
+  aze: yerine kämgin (gam)
+tarihi_yok: {}

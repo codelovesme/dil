@@ -1,0 +1,89 @@
+kavram: pişir-
+ingilizce: cook
+anlam: Yiyeceği ateşte ya da ısıyla yenir hâle getirmek.
+dogrulandi: false
+kokler:
+- kok: bışur
+  koken: türkçe
+  ana_turkce: '*bïĺčür-'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; wiktionary-sozluk; apertium;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bışur.yaml).
+  tarihi:
+    otk: bışur
+    xqa: bışur
+    chg: bişür
+    qwm: bişür
+    eski-anadolu: bişür
+  bicimler:
+    tur: pişir
+    aze: bişir
+    tuk: bişir
+    crh: pişir
+    kum: bişir
+    kaz: pisir
+    kaa: pisir
+    kir: bışır
+    tat: peşer
+    bak: beşer
+    uzb: pişir
+    uig: pişur
+    alt: bıjır
+    tyv:
+      bicim: bıjır
+      tercih: 0.5
+    sah: buhar
+    chv:
+      bicim: pĕşer
+      miras: true
+- kok: as
+  koken: türkçe
+  ana_turkce: '*as-'
+  kayma: asıl anlam 'asmak' (Clauson; StarLing); 'pişirmek' kazanı ateşe asmaktan.
+  kaynak: clauson; starling; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/as.yaml).
+  bicimler:
+    kaz:
+      bicim: as
+      tercih: 0.5
+- kok: dül
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dül.yaml).
+  bicimler:
+    tyv: dül
+- kok: hazırla
+  koken: alıntı:ar
+  kaynak: apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hazırla.yaml).
+  bicimler:
+    tur:
+      bicim: hazırla
+      tercih: 0.25
+    kaz:
+      bicim: äzirle
+      tercih: 0.25
+    tat:
+      bicim: äzerlä
+      tercih: 0.5
+- kok: tayyarla
+  koken: alıntı:ar
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tayyarla.yaml).
+  bicimler:
+    tuk:
+      bicim: tayyarla
+      tercih: 0.5
+    uzb:
+      bicim: tayyorla
+      tercih: 0.5
+- kok: yamătla
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yamătla.yaml).
+  bicimler:
+    chv:
+      bicim: yamătla
+      tercih: 0.5
+yok: []
+tarihi_yok: []

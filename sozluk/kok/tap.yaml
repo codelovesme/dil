@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*tap-'
 kavramlar:
 - bul
+- kazan
 etimoloji: Ana Türkçe *tap- 'bulmak'. Kıpçak, Karluk, Kırgız, Sibirya dillerinde, Türkmen
   ve Azerbaycan Türkçesinde; Çuvaşça tup-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; apertium
 
 taniklar:
   - dil: qwm
@@ -61,6 +62,10 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', bicim: tap, dil: uig, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: top, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: tap, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: tap, yazi: тап, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "find"; apertium-eng-kaz: earn → табыс тап', anlam: bulmak; (para) kazanmak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: tap, yazi: тап, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "find"; apertium-tur-kir: kazan → пайда тап', anlam: bulmak; (para) kazanmak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaa, bicim: tap, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: тап', anlam: bulmak; (para) kazanmak, not: Kaynak yalnız biçimi ve 'bulmak' anlamını gösterir; 'kazanmak' anlamı doğrulanmadı., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: top, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''obtain'' maddesinin çeviri tablosu', anlam: bulmak; elde etmek, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok:
   dlg: yerine bul (bul)

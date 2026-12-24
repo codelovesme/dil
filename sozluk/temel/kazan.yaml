@@ -1,0 +1,57 @@
+kavram: kazan-
+ingilizce: earn, win, gain
+anlam: Emekle, çalışarak elde etmek.
+dogrulandi: false
+kokler:
+- kok: kazğan
+  koken: türkçe
+  ana_turkce: '*kaŕgan-'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; starling;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kazğan.yaml).
+  tarihi:
+    otk: kazğan
+    xqa: kazğan
+    chg: kazğan
+    qwm: kazğan
+  bicimler:
+    tur: kazan
+    aze: kazan
+    gag: kazan
+    tuk: gazan
+    crh: kazan
+    kum: kazan
+    nog: kazan
+    tat: kazan
+    bak: kazan
+    uzb: kozon
+    uig: kazan
+    sah:
+      bicim: xahaan
+      tercih: 0.25
+- kok: tap
+  koken: türkçe
+  ana_turkce: '*tap-'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tap.yaml).
+  bicimler:
+    kaz: tap
+    kir: tap
+    kaa: tap
+    uzb:
+      bicim: top
+      tercih: 0.5
+- kok: tuyan
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tuyan.yaml).
+  bicimler:
+    chv: tuyan
+- kok: ölör-kazan
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ölör-kazan.yaml).
+  bicimler:
+    sah: ölör
+yok: []
+tarihi_yok: []

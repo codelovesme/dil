@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tez-çabuk
+anlam: çabuk, hızlı
+koken: belirsiz
+kavramlar:
+- cabuk
+etimoloji: Kaynaklar kök dilinde ayrılıyor. Grønbech Farsça (tīz/tēz) sayar; Wiktionary (Azerbaycanca,
+  Kazakça, Başkurtça maddeler) Farsçadan alındığını, Farsçanın da *teŕ- 'kaçmak' kökünden aldığını yazar;
+  StarLing sözü doğrudan *tēŕ- köküne bağlar ve Farsçanın Türkçeden aldığını savunur.
+kaynak: starling; gronbech-kuman; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: tez, atif: 'Grønbech, Kuman sözlüğü, madde tez; 77, 14 ve 98, 8', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: aze, bicim: tez, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; apertium-tur-aze: çabuk; Wiktionary, ''quick'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: tiz, kaynak: apertium; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "quick"; StarLing turcet, *tēŕ-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kaz, bicim: tez, yazi: тез, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "fast"; apertium-kaz-rus: быстро', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaa, bicim: tez, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: тез', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: tez, yazi: тез, kaynak: apertium, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: çabuk', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: tez, yazi: тез, kaynak: apertium, atif: 'apertium-nog.nog.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kum, bicim: tez, yazi: тез, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "быстро"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: tez, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-tur-crh: tez', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: tiz, yazi: тиз, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-rus: быстро', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: tiz, yazi: тиҙ, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''quick'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: tez, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "fast"; apertium-tur-uzb: çabuk; Wiktionary, ''quick'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: tez, yazi: تېز, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-uig: çabuk; Wiktionary, ''quick'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: tez, kaynak: apertium, atif: 'apertium-tur.tur.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: gag, bicim: tez, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: sah, bicim: tehii, yazi: tehī, kaynak: starling, atif: 'StarLing turcet, *tēŕ-', anlam: 'ürkek, çevik', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  cjs: yerine tabırak (tavrak)
+  kim: yerine dıırak (tavrak)
+  alt: yerine ıltam (yıldam)
+  kdr: yerine terk (terk)
+  krc: yerine terk (terk)
+  tyv: yerine dürgen (türgen)
+  chv: yerine xăvărt (xăvărt)
+tarihi_yok: {}

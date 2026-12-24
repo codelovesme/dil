@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tañla
+anlam: şaşmak, beğenmek; seçmek
+koken: türkçe
+kavramlar:
+- sec
+etimoloji: 'taŋ ''şaşılacak şey'' + -la- (Clauson: ''şaşmak'' > ''beğenmek'' > ''seçmek''). Wiktionary
+  (таңдау) kökeni kesin saymaz: tanı- veya talula- ile de bağlanabilir.'
+kaynak: clauson; gronbech-kuman; apertium; northeuralex; wiktionary-sozluk
+
+taniklar:
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: tañla, atif: 'Grønbech, Kuman sözlüğü, madde taŋla- ''aussuchen, auswählen''; 15, 15-17; 139, 21', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: tañla, atif: 'Clauson 1972, madde 2 taŋla:- (Vel. 179 ''ihtiyar etmek'')', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: tañla, atif: 'Clauson 1972, madde 2 taŋla:-; M I 37, 23', anlam: 'şaşmak, hayran kalmak', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: tañla, atif: 'Clauson 1972, madde 2 taŋla:- (Kaş. III 403)', anlam: şaşmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaz, bicim: tañda, yazi: таңда, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "choose"; apertium-eng-kaz: choose; apertium-kaz-rus: выбирать; apertium-kaz-tat: сайла; NorthEuraLex 888_choose; Wiktionary, ''choose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: tañla, yazi: tańla, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: таңда; Wiktionary, ''таңдау'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: tanda, yazi: танда, kaynak: apertium, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: seç; apertium-kaz-kir: таңда', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: tanla, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "to choose"; apertium-tur-uzb: seç; Wiktionary, ''choose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kum, bicim: tañla, kaynak: clauson, atif: 'Clauson 1972, madde 2 taŋla:- (NW Kumyk ''seçmek'')', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: nog, bicim: tañla, kaynak: clauson, atif: 'Clauson 1972, madde 2 taŋla:- (NW Nog. ''seçmek'')', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  tur: yerine seç (seç)
+  gag: yerine seç (seç)
+  aze: yerine seç (seç)
+  tuk: yerine sayla (sayla)
+  crh: yerine sayla (sayla)
+  kdr: yerine seç (seç)
+  tat: yerine sayla (sayla)
+  bak: yerine hayla (sayla)
+  krc: yerine sayla (sayla)
+  uig: yerine talla (talula)
+  alt: yerine sayla (sayla)
+  chv: yerine suyla (sayla)
+  sah: yerine tal (talula)
+  kjh: yerine üzür (üdür)
+  tyv: yerine şili (şili)
+tarihi_yok: {}

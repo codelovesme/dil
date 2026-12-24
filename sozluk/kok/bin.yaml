@@ -1,0 +1,53 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bin
+anlam: binmek
+koken: türkçe
+ana_turkce: '*bīn-'
+kavramlar:
+- bin-fiil
+etimoloji: Göktürkçe bin-, Uygurca ve Karahanlıca mün-. Bugün b- Türkiye Türkçesindedir, ötekilerde çoğunlukla
+  m- (Clauson). Yuvarlak ünlü b- etkisiyledir (Wiktionary *bīn-); StarLing *bǖn- kurar.
+kaynak: starling; clauson; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman;
+  apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: bin, atif: 'Clauson 1972, madde bin-; Köl Tigin D 32', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: mün, atif: 'Wilkens 2021, madde mün-: “besteigen, hinaufsteigen”', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: mün, atif: 'Dankoff & Kelly, dizin mün-, s. 279: “mount, ride”', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: mün, atif: 'Clauson 1972, madde bin-; KB 576', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: min, atif: 'Grønbech, Kuman sözlüğü, madde min-; 5, 21 (''ascendere'')', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: min, atif: 'Clauson 1972, madde bin-; İd. 88', not: Aynı eser Türkmenler için bin- verir (İd. 36)., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: min, atif: 'Clauson 1972, madde bin-; Qutb 112; MN 49', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: min, atif: 'Clauson 1972, madde bin-; San. 321r. 14', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: min, atif: 'Şeyh Süleyman, madde minmek: “binmek, süvar olmak”', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: bin, atif: 'Yeni Tarama Sözlüğü, madde binmek: “çıkmak, oturmak”', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: bin, kaynak: apertium; wiktionary-ana-turkce; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: anlamı "mount, ride"; Reconstruction:Proto-Turkic/bīn-; Wiktionary, ''ride'' maddesinin çeviri tablosu; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-ana-turkce, wiktionary-sozluk, starling]}}
+  - {dil: aze, bicim: min, kaynak: apertium; wiktionary-ana-turkce; wiktionary-sozluk; starling, atif: 'apertium-aze.aze.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīn-; Wiktionary, ''mount'' maddesinin çeviri tablosu; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, wiktionary-sozluk, starling], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, starling]}}
+  - {dil: gag, bicim: pin, kaynak: apertium; starling, atif: 'apertium-gag.gag.lexc: sözlükte var; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tuk, bicim: mün, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "mount"; Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [apertium, wiktionary-ana-turkce, starling]}}
+  - {dil: slr, bicim: min, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: crh, bicim: min, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-crh.crh.lexc: anlamı "mount"; apertium-crh-tur: bin; Reconstruction:Proto-Turkic/bīn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: min, yazi: мин, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: krc, bicim: min, kaynak: starling, atif: 'StarLing turcet, *bǖn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kdr, bicim: min, kaynak: starling, atif: 'StarLing turcet, *bǖn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: nog, bicim: min, yazi: мин, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-nog.nog.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kaz, bicim: min, yazi: мін, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-kaz.kaz.lexc: anlamı "ride"; apertium-eng-kaz: ride; Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [apertium, wiktionary-ana-turkce, starling]}}
+  - {dil: kaa, bicim: min, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: мін; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kir, bicim: min, yazi: мин, kaynak: apertium; wiktionary-ana-turkce; wiktionary-sozluk; starling, atif: 'apertium-kir.kir.lexc: anlamı "ride"; apertium-tur-kir: bin; Reconstruction:Proto-Turkic/bīn-; Wiktionary, ''ride'' maddesinin çeviri tablosu; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-ana-turkce, wiktionary-sozluk, starling]}}
+  - {dil: bak, bicim: men, yazi: мен, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: tat, bicim: men, yazi: мен, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-tat.tat.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', not: 'Daha çok ''tırmanmak, çıkmak''; ata binmek için atlan-.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: uzb, bicim: min, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: uig, bicim: min, yazi: مىن, kaynak: apertium; starling, atif: 'apertium-uig.uig.lexc: anlamı "ride"; apertium-uig-tur: bin; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: ybe, bicim: min, kaynak: starling, atif: 'StarLing turcet, *bǖn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: min, yazi: мин, kaynak: wiktionary-ana-turkce; wiktionary-sozluk; starling, atif: 'Reconstruction:Proto-Turkic/bīn-; Wiktionary, ''ride'' maddesinin çeviri tablosu; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk, starling], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, starling]}}
+  - {dil: atv, bicim: mün, yazi: мӱн, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/bīn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: mün, yazi: мӱн, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: cjs, bicim: mün, yazi: мӱн, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: tyv, bicim: mun, yazi: мун, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "сесть"; Reconstruction:Proto-Turkic/bīn-; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [apertium, wiktionary-ana-turkce, starling]}}
+  - {dil: kim, bicim: mun, kaynak: starling, atif: 'StarLing turcet, *bǖn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sah, bicim: miin, yazi: миин, kaynak: apertium; wiktionary-ana-turkce; wiktionary-sozluk; starling, atif: 'apertium-sah.sah.lexc: sözlükte var; Reconstruction:Proto-Turkic/bīn-; Wiktionary, ''ride'' maddesinin çeviri tablosu; StarLing turcet, *bǖn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, wiktionary-sozluk, starling], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, starling]}}
+  - {dil: dlg, bicim: miin, kaynak: starling, atif: 'StarLing turcet, *bǖn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  chv: yerine utlan (atlan)
+tarihi_yok: {}

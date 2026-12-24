@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: derevnä
+anlam: köy
+koken: alıntı:ru
+kavramlar:
+- koy-yerlesim
+etimoloji: Rusça derevnya.
+kaynak: northeuralex; wiktionary-sozluk
+
+taniklar:
+  - {dil: sah, bicim: deriebine, yazi: дэриэбинэ, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: anlamı "деревня"; apertium-sah-kaz: ауыл; NorthEuraLex 405_village; Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: alt, bicim: deremne, yazi: деремне, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  kaz: yerine auıl (ağıl)
+  bak: yerine auıl (ağıl)
+  tat: yerine avıl (ağıl)
+  nog: yerine avıl (ağıl)
+  kaa: yerine awıl (ağıl)
+  uzb: yerine kişlok (kışlak)
+  kjh: yerine aal (ağıl)
+  cjs: yerine aal (ağıl)
+  atv: yerine aal (ağıl)
+  tyv: yerine suur (suur)
+  chv: yerine yal (ağıl)
+  kir: yerine ayıl (ayıl)
+  tuk: yerine oba (oba)
+  aze: yerine känd (kent)
+  crh: yerine köy (köy)
+  tur: yerine köy (köy)
+  gag: yerine küü (köy)
+  uig: yerine yeza (yazı-ova)
+  kum: yerine yurt (yurt)
+  krc: yerine el (el)
+tarihi_yok: {}

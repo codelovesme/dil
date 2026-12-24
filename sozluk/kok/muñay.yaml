@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: muñay
+anlam: kederlenmek
+koken: türkçe
+kavramlar:
+- uzul
+etimoloji: muñ 'sıkıntı' sözünden; Karahanlıca muñad- 'çaresiz kalmak', Çağatayca muñay- 'kederlenmek'
+  (Clauson).
+kaynak: clauson; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: muñay, atif: 'Clauson 1972, madde muñay-; San. 319v', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaz, bicim: muñay, yazi: мұңай, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz-rus: пригорюниться; Wiktionary, ''sad'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: muñay, yazi: muńay, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: muñay, yazi: mungay, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var', not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: muñayıñkı, yazi: муңайынкы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''sad'' maddesinin çeviri tablosu', anlam: üzgün, not: Sıfat., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine üzül (üz)
+  tat: yerine kaygır (kadğu)
+  bak: yerine kayğır (kadğu)
+  uig: yerine kayğur (kadğu)
+  crh: yerine kayğır (kadğu)
+  alt: yerine kaygı (kadğu)
+  nog: yerine kaygı (kadğu)
+  kum: yerine kayğı (kadğu)
+  kdr: yerine kayğı (kadğu)
+  tuk: yerine gaygılı (kadğu)
+  chv: yerine kulyan (kulyan)
+  kjh: yerine puzux (bud)
+  krc: yerine buyuk (bud)
+  tyv: yerine buuk (bud)
+  sah: yerine sanaarğaa (sana)
+  aze: yerine kämgin (gam)
+tarihi_yok: {}

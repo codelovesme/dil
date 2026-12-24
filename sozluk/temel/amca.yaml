@@ -1,0 +1,106 @@
+kavram: amca
+ingilizce: paternal uncle, uncle
+anlam: Babanın erkek kardeşi.
+dogrulandi: false
+kokler:
+- kok: eçi
+  koken: türkçe
+  ana_turkce: '*ẹči'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-madde; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eçi.yaml).
+  tarihi:
+    otk: eçi
+    xqa: eçi
+    qwm: eçi
+  bicimler:
+    chv:
+      bicim: muçi
+      miras: true
+    kjh: aca
+    cjs: aça
+- kok: abıca
+  koken: türkçe
+  kaynak: wiktionary-madde; yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/abıca.yaml).
+  tarihi:
+    eski-anadolu: abıca
+  bicimler:
+    tur: amca
+    crh: emce
+- kok: ata karındaşı
+  koken: türkçe
+  kaynak: clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ata karındaşı.yaml).
+  tarihi:
+    qwm: ata karındaşı
+  bicimler: {}
+- kok: aga
+  koken: belirsiz
+  ana_turkce: '*aka'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk; wiktionary-ana-turkce;
+    gronbech-kuman; abuska-atalay; yeni-tarama-sozlugu; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aga.yaml).
+  bicimler:
+    tuk: aga
+    kaz: ağa
+    crh:
+      bicim: ağa
+      tercih: 0.5
+    kum: ağa
+    nog: agay
+    kir:
+      bicim: aga
+      tercih: 0.5
+    bak: ağay
+    tat:
+      bicim: aga
+      tercih: 0.5
+    alt: aga
+- kok: abağa
+  koken: alıntı:mn
+  kaynak: wilkens-eski-uygurca; gronbech-kuman; abuska-atalay; northeuralex; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/abağa.yaml).
+  tarihi:
+    otk: apaga
+    qwm: abağa
+    chg: abaga
+  bicimler:
+    sah: abağa
+- kok: emmi
+  koken: alıntı:ar
+  kaynak: wiktionary-madde; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/emmi.yaml).
+  bicimler:
+    aze: ämi
+    tur:
+      bicim: emmi
+      tercih: 0.25
+- kok: amaki
+  koken: belirsiz
+  kaynak: apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/amaki.yaml).
+  bicimler:
+    uzb: amaki
+    kaa: ämeki
+- kok: abıy
+  koken: belirsiz
+  kaynak: apertium; wiktionary-madde; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/abıy.yaml).
+  bicimler:
+    tat: abzıy
+- kok: bayke
+  koken: belirsiz
+  kaynak: wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bayke.yaml).
+  bicimler:
+    kir: bayke
+- kok: köke
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/köke.yaml).
+  bicimler:
+    kaz:
+      bicim: köke
+      tercih: 0.5
+yok: []
+tarihi_yok: []

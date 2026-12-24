@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kabat-yine
+anlam: yine; kat
+koken: belirsiz
+kavramlar:
+- yine
+etimoloji: Volga dillerinde 'kat, kere' ve 'yine'; kökenini açıklayan kaynak görülmedi.
+kaynak: apertium
+
+taniklar:
+  - {dil: tat, bicim: kabat, yazi: кабат, kaynak: apertium, atif: 'apertium-tat-rus: снова', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: kabat, yazi: ҡабат, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''тағы'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine yine (yana)
+  aze: yerine yenä (yana)
+  gag: yerine genä (yana)
+  tuk: yerine yene (yana)
+  crh: yerine kene (yana)
+  uzb: yerine yana (yana)
+  uig: yerine yänä (yana)
+  kir: yerine dağı (takı)
+  kaa: yerine tağı (takı)
+  nog: yerine tağı (takı)
+  kdr: yerine yana (yana)
+  slr: yerine nene (yana)
+  kaz: yerine kayta (kayta)
+  kum: yerine dağı (takı)
+  krc: yerine dağıda (takı)
+  ybe: yerine dağı (takı)
+  klj: yerine takı (takı)
+  alt: yerine baza (basa)
+  chv: yerine kallex (kallex)
+  atv: yerine paza (basa)
+  sah: yerine emie (emie)
+tarihi_yok: {}

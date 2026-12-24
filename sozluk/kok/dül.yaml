@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: dül
+anlam: pişirmek, haşlamak
+koken: belirsiz
+kavramlar:
+- pisir
+etimoloji: Tuvacada günlük kelime; kökenini veren kaynak bulunmadı.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: tyv, bicim: dül, yazi: дүл, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: anlamı "варить"; Wiktionary, ''cook'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  tur: yerine pişir (bışur)
+  aze: yerine bişir (bışur)
+  tuk: yerine bişir (bışur)
+  crh: yerine pişir (bışur)
+  kum: yerine bişir (bışur)
+  kaz: yerine pisir (bışur)
+  kaa: yerine pisir (bışur)
+  kir: yerine bışır (bışur)
+  tat: yerine peşer (bışur)
+  bak: yerine beşer (bışur)
+  uzb: yerine pişir (bışur)
+  uig: yerine pişur (bışur)
+  alt: yerine bıjır (bışur)
+  sah: yerine buhar (bışur)
+  chv: yerine pĕşer (bışur)
+tarihi_yok: {}
