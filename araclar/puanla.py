@@ -826,7 +826,7 @@ def karsilastirma_raporu(kavramlar, agac, hedefler, md, tum=None):
         print("Üç hedef aynı kökü seçiyorsa **UYUŞUYOR**, farklı kök seçiyorsa **AYRIŞIYOR**. "
               "Ayrışan kavramlar tartışmaya açıktır. Hücrelerde biçim ve *(kök)* yazılıdır.\n")
         print("**Ses kurallarıyla** sütunu, o dilin kelimeleri kendi içinde tek bir ses düzenine uysaydı "
-              "seçilen biçimin nasıl okunacağını gösterir; değişenler kalındır. Kurallar ve sayımlar: "
+              "seçilen biçimin nasıl okunacağını gösterir; seçilen biçimden farklı olanlar kalındır. Kurallar ve sayımlar: "
               "[SES.md](SES.md).\n")
         ayrisan = sum(1 for *_, u in satirlar if u == "AYRIŞIYOR")
         print(f"Toplam {len(satirlar)} kavram, {ayrisan} tanesi ayrışıyor.\n")

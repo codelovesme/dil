@@ -252,7 +252,7 @@ def ses_md(kavramlar, agac, hedefler) -> str:
     d = list(diller(kavramlar, agac, hedefler).values())
     y = ["# Ses kuralları\n",
          "> Bu dosya `python3 araclar/yayinla.py` ile üretilir; elle düzenlemeyin.\n",
-         "Üç hedefin her biri kelimeleri tanıklı biçimiyle seçer; seçim değişmez. Bu sayfa, her dil "
+         "Üç hedefin her biri kelimeleri tanıklı biçimiyle seçer; seçim değişmez, okunuş yanına yazılır. Bu sayfa, her dil "
          "**kendi içinde** tek bir ses düzenine uysaydı kelimelerin nasıl okunacağını gösterir. Kural elle "
          "konmaz: her soruda o dilin kendi kelimelerinde çoğunlukta olan seçenek kazanır (ILKELER §9). "
          "Okunuşlar tanık değildir, sözlüğe girmez.\n",
@@ -274,7 +274,8 @@ def ses_md(kavramlar, agac, hedefler) -> str:
             w, iz = x.adimlar(kv, s)
             if w != s.bicim:
                 deg.append((kv.ad, s.bicim, w, iz))
-        y += [f"## {x.hedef.ad}\n", f"{len(x.kelimeler)} kelimenin {len(deg)} tanesi değişiyor.\n",
+        y += [f"## {x.hedef.ad}\n", f"{len(x.kelimeler)} kelimenin {len(deg)} tanesinde okunuş seçilen biçimden farklı; "
+              "kalanlarda ikisi aynı. Seçilen biçimler yerinde durur.\n",
               "| Kavram | Seçilen biçim | Ses kurallarıyla | Kural |", "|---|---|---|---|"]
         y += [f"| {ad} | {a} | **{w}** | {'; '.join(KURALLAR[i].ad for i in iz)} |" for ad, a, w, iz in deg]
         es = x.yeni_esler()

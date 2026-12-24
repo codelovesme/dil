@@ -11,7 +11,7 @@ Kullanım:
     sozluk/SOZLUK.md           sözlük dizini ve kapsam
     sozluk/KAVRAMLAR.md        kavram dizini
     KARSILASTIRMA.md           hedeflerin karşılaştırması
-    SES.md                     üç dilin kendi ses kuralları ve değişen okunuşlar
+    SES.md                     üç dilin kendi ses kuralları ve farklı okunuşlar
     AGIRLIKLAR.md              dil ağırlıkları
     kaynaklar/KAYNAKLAR.md     kaynak sözlüğü
     cikti/site.json            sayfa listesi ve arama dizini

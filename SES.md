@@ -2,7 +2,7 @@
 
 > Bu dosya `python3 araclar/yayinla.py` ile üretilir; elle düzenlemeyin.
 
-Üç hedefin her biri kelimeleri tanıklı biçimiyle seçer; seçim değişmez. Bu sayfa, her dil **kendi içinde** tek bir ses düzenine uysaydı kelimelerin nasıl okunacağını gösterir. Kural elle konmaz: her soruda o dilin kendi kelimelerinde çoğunlukta olan seçenek kazanır (ILKELER §9). Okunuşlar tanık değildir, sözlüğe girmez.
+Üç hedefin her biri kelimeleri tanıklı biçimiyle seçer; seçim değişmez, okunuş yanına yazılır. Bu sayfa, her dil **kendi içinde** tek bir ses düzenine uysaydı kelimelerin nasıl okunacağını gösterir. Kural elle konmaz: her soruda o dilin kendi kelimelerinde çoğunlukta olan seçenek kazanır (ILKELER §9). Okunuşlar tanık değildir, sözlüğe girmez.
 
 ## Kurallar ve sayımlar
 
@@ -33,7 +33,7 @@ Birleşik kelimelerde (bugün, karakuş…) ünlü uyumu aranmaz. Ekler geldikle
 
 ## En çok topluluğun kullandığı
 
-381 kelimenin 41 tanesi değişiyor.
+381 kelimenin 41 tanesinde okunuş seçilen biçimden farklı; kalanlarda ikisi aynı. Seçilen biçimler yerinde durur.
 
 | Kavram | Seçilen biçim | Ses kurallarıyla | Kural |
 |---|---|---|---|
@@ -81,7 +81,7 @@ Birleşik kelimelerde (bugün, karakuş…) ünlü uyumu aranmaz. Ekler geldikle
 
 ## Ana Türkçe tahmini
 
-381 kelimenin 64 tanesi değişiyor.
+381 kelimenin 64 tanesinde okunuş seçilen biçimden farklı; kalanlarda ikisi aynı. Seçilen biçimler yerinde durur.
 
 | Kavram | Seçilen biçim | Ses kurallarıyla | Kural |
 |---|---|---|---|
@@ -152,7 +152,7 @@ Birleşik kelimelerde (bugün, karakuş…) ünlü uyumu aranmaz. Ekler geldikle
 
 ## En çok kişinin anladığı
 
-381 kelimenin 32 tanesi değişiyor.
+381 kelimenin 32 tanesinde okunuş seçilen biçimden farklı; kalanlarda ikisi aynı. Seçilen biçimler yerinde durur.
 
 | Kavram | Seçilen biçim | Ses kurallarıyla | Kural |
 |---|---|---|---|
