@@ -1,6 +1,6 @@
 # kalāğ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kalāğ.yaml`](kalāğ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kalāğ.yaml`](kalāğ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karga
 - **Köken:** alıntı:fa

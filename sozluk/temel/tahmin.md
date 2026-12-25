@@ -5,7 +5,7 @@
 - **Anlam:** Kesin bilmeden bir sonuca varmak; sanmak, tahmin etmek.
 - **İngilizce:** suppose, guess
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %32 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %33 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -25,7 +25,7 @@
 | [san](../kok/san.md) | türkçe | -0.11 (*san*) | Tatarca %0 | Ortak Türkçe (3 hat) | ~72 milyon (%37, *san*) |  |
 | [tahmin](../kok/tahmin.md) | alıntı:ar | seçilemez | | | |  |
 | [faraz](../kok/faraz.md) | alıntı:ar | seçilemez | | | |  |
-| [bolja](../kok/bolja.md) | belirsiz | seçilemez | | | |  |
+| [bolja](../kok/bolja.md) | alıntı:mn | seçilemez | | | |  |
 | [çamala](../kok/çamala.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ **Canlandırma:** *san* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
@@ -132,7 +132,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | san | tahmin (alıntı:ar) | faraz (alıntı:ar) | bolja (belirsiz) | çamala (belirsiz) |
+| Kol | Dil | Ağız | san | tahmin (alıntı:ar) | faraz (alıntı:ar) | bolja (alıntı:mn) | çamala (belirsiz) |
 |---|---|---|---|---|---|---|---|
 | Oğuz kolu | Türkiye Türkçesi |  | san (tercih 0.5) | tahmin |  |  |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | san (tercih 0.5) | täxmin |  |  |  |

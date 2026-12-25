@@ -1,6 +1,6 @@
 # köprüg
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köprüg.yaml`](köprüg.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köprüg.yaml`](köprüg.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** köprü
 - **Ana Türkçe:** *köprüg
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kopru](../temel/kopru.yaml)
 - **Etimoloji:** Ana Türkçe *köprüg 'köprü' (Clauson s. 690; Räsänen s. 285; Wiktionary). Altayca kür ve Kuzey Altayca kör kısalmış biçimlerdir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [köprü](../temel/kopru.md) | En çok topluluğun kullandığı | köprü | **köprüg** |
+| [köprü](../temel/kopru.md) | Ana Türkçe tahmini | köprüg | köprüg |
+| [köprü](../temel/kopru.md) | En çok kişinin anladığı | köprü | köprü |
 
 ## Kapsam
 

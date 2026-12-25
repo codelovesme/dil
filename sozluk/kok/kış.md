@@ -1,6 +1,6 @@
 # kış
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kış.yaml`](kış.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kış.yaml`](kış.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kış mevsimi
 - **Ana Türkçe:** *kïĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kis](../temel/kis.yaml)
 - **Etimoloji:** Ana Türkçe *kïĺ 'kış' (Clauson s. 670; Nişanyan; Wiktionary); Çuvaşça xĕl düzenli l taşır. Sahacada ve Dolgancada kıhın eski araç hâli 'kışın' biçiminden, Hakasçada ve Şorcada kışkı türemiş biçimden kalmadır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kış](../temel/kis.md) | En çok topluluğun kullandığı | kış | kış |
+| [kış](../temel/kis.md) | Ana Türkçe tahmini | kış | kış |
+| [kış](../temel/kis.md) | En çok kişinin anladığı | kış | kış |
 
 ## Kapsam
 

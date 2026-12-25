@@ -1,6 +1,6 @@
 # taki
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`taki.yaml`](taki.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`taki.yaml`](taki.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gaga
 - **Köken:** belirsiz

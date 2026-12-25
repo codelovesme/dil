@@ -4,9 +4,10 @@ anlam: boş, ıssız
 koken: belirsiz
 kavramlar:
 - bos
-etimoloji: Kırgızca, Şorca ve Hakasça een 'ıssız, boş'. Wiktionary (Kırgızca ээн maddesi) Eski Uygurca
-  bir sözle karşılaştırır; kök vermez.
-kaynak: elegant-lexicon
+etimoloji: Kırgızca, Hakasça, Şorca een 'boş, ıssız'. Wiktionary (ээн) Eski Uygurca öŋ 'ıssız, çöl' ile
+  karşılaştırır; Clauson (madde 3 öŋ) ses farkı yüzünden bu bağı kurmakta zorlanır. Kökeni kesin olmadığı
+  için belirsiz yazıldı.
+kaynak: elegant-lexicon; clauson; wiktionary-madde
 
 taniklar:
   - {dil: cjs, bicim: een, yazi: ээн, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "empty": ээн', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

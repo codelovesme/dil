@@ -1,6 +1,6 @@
 # eski
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eski.yaml`](eski.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eski.yaml`](eski.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "eski"
 - **Ana Türkçe:** *eski
@@ -8,6 +8,14 @@
 - **Kavramlar:** [eski](../temel/eski.yaml)
 - **Etimoloji:** Ana Türkçe *eski. Oğuz, Kıpçak ve Karluk dillerinde ve Altay'da; Kıpçak-Bulgar iske.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [eski](../temel/eski.md) | En çok topluluğun kullandığı | eski | eski |
+| [eski](../temel/eski.md) | Ana Türkçe tahmini | eski | eski |
+| [eski](../temel/eski.md) | En çok kişinin anladığı | eski | eski |
 
 ## Kapsam
 

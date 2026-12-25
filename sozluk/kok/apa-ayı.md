@@ -1,6 +1,6 @@
 # apa-ayı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`apa-ayı.yaml`](apa-ayı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`apa-ayı.yaml`](apa-ayı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ayı
 - **Ana Türkçe:** *apa

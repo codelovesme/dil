@@ -1,0 +1,76 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Erdal, Nişanyan, Clauson and Tekin suggest a derivation {{suf|trk-pro|*ögür|t1=herd|*-a|alt2=*-e-|*-t|alt3=*-t-}} with an earlier meaning of "to familiarize, tame, teach".<ref name="erdal"/><ref>{{w|Talât_Tekin|Tekin, Talât}} (1994), "Old Turkic Word Formation Üzerine Notlar [Some Notes on Old Turkic Formation]"[http://dad.boun.edu.tr/tr/download/article-file/273337], in ''Türk Dili Araştırmaları'', volume 4, Ankara, pages 201-208</ref><ref>{{R:tr:Tietze|vol=VI|page=203|ögren-}}</ref>
+
+Sevortjan and Räsänen have both suggested a derivation from {{m|trk-pro|*ȫg|t=mind}}, however this is impossible from a morphological standpoint as there is no ''*-ra-'' denominal verbal suffix.<ref name="erdal">{{R:otk:Erdal:1991|vol=I|page=33}}</ref> 
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|transitive}} to [[familiarize]]
+# {{lb|trk-pro|transitive}} to [[teach]]
+
+====Conjugation====
+{{trk-cmn-conj-c|ögret|e|ü|d}}
+
+====Related terms====
+* {{l|trk-pro|*ögren-|*ögre-n-|t=to get accustomed to; to learn}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|вӗрент}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|irgətmək}}
+* Oghuz:
+** {{desctree|trk-oat| اوكرتمك|tr=ögretmek}}
+** {{desc|slr|örget}}
+** {{desc|tk|öwretmek}}
+* Karluk:
+** {{desc|xqa|tr=ögretmēk}}
+*** {{desctree|chg|اورکاتماک|tr=örgätmäk}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|өйрәтеү}}
+*** {{desc|tt|өйрәтү}}
+** West Kipchak:
+*** Crimeanic Kipchak:
+**** {{desc|crh|üyretmek}}
+**** {{desc|uum|ӧргетиер|tr=örgjetier}}
+*** {{desc|krc|юретиргъе}}
+*** {{desc|kdr|ӧгрет|ӧрет|tr1=ögret|tr2=öret}}
+** South Kipchak:
+*** {{desc|kaa|üyretü}}
+*** {{desc|kk|үйрету}}
+** East Kipchak:
+*** {{desc|ky|үйрөтүү}}
+*** {{desc|alt|ӱредер}}
+* Siberian:
+** Old Turkic:
+*** {{desc|oui|ʾwykrʾt-|tr=ögret-|t=to teach}}
+**** {{desc|oui|ʾwykrʾtyn-|tr=ögretin-|t=to learn|der=1}}
+**** {{desc|oui|ʾwykrʾtyk|tr=ögretig|t=habit, tradition|der=1}}
+**** {{desc|ybe|jørɣit|jørɣed}}
+** North Siberian:
+*** {{desc|dlg|үөрет}}
+*** {{desc|sah|үөрэт}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|өөрет}}
+**** {{desc|tyv|өөредир}}
+*** Yeniseian Turkic:
+**** {{desc|kjh|ӱгредерге}}
+*** {{desc|atv|ӱгредерге}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:xqa:DLT}}
+* {{R:trk:Clauson|page=114|entry=ögret-}}
+* {{R:tr:Nishanyan|öğretmek}}
+* {{R:trk:Rasanen|page=369}}
+* {{R:trk:ESTJa|vol=I|page=497}}

@@ -1,0 +1,129 @@
+kavram: yardım (et-)
+ingilizce: help
+anlam: Birinin işini kolaylaştırmak; ona destek olmak.
+dogrulandi: false
+kokler:
+- kok: boluş
+  koken: türkçe
+  kaynak: clauson; gronbech-kuman; apertium; wiktionary-sozluk; cuvasca-etimoloji
+  not: Tanıklar sözlük maddesinde (sozluk/kok/boluş.yaml).
+  tarihi:
+    xqa: boluş
+    qwm: boluş
+  bicimler:
+    tat: bulış
+    bak:
+      bicim: bulış
+      tercih: 0.5
+    kaz:
+      bicim: bolıs
+      tercih: 0.5
+    kaa:
+      bicim: bolıs
+      tercih: 0.5
+    krc: boluşluk
+    kum: boluş
+    alt: boluş
+    kjh: polıs
+    tyv:
+      bicim: boluş
+      tercih: 0.25
+    chv:
+      bicim: pulăş
+      miras: true
+- kok: kömek
+  koken: türkçe
+  ana_turkce: '*kömek'
+  kaynak: starling; abuska-atalay; wiktionary-madde; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kömek.yaml).
+  tarihi:
+    chg: kömek
+  bicimler:
+    aze: kömäk
+    tuk: kömek
+    kaz: kömek
+    kaa: kömek
+    nog: kömek
+    kum: kömek
+    kir:
+      bicim: kömök
+      tercih: 0.5
+    uzb:
+      bicim: kömak
+      tercih: 0.5
+    uig:
+      bicim: kömäk
+      tercih: 0.5
+    sah: kömö
+    dlg: kömö
+    klj: kömäk
+    tur:
+      bicim: kömek
+      tercih: 0.25
+- kok: basut
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/basut.yaml).
+  tarihi:
+    otk: basut
+    xqa: basut
+  bicimler: {}
+- kok: yardım
+  koken: belirsiz
+  kaynak: clauson; wiktionary-madde; northeuralex; apertium; estja; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yardım.yaml).
+  tarihi:
+    eski-anadolu: yardım
+  bicimler:
+    tur: yardım
+    aze:
+      bicim: yardım
+      tercih: 0.5
+    gag: yardım
+    crh: yardım
+    tuk:
+      bicim: yardam
+      tercih: 0.5
+    krc: cardam
+    nog: yardam
+    kaz: järdem
+    kaa: järdem
+    kir: jardam
+    tat: yärdäm
+    bak: yarzam
+    uzb: yordam
+    uig: yardäm
+- kok: duza
+  koken: alıntı:mn
+  kaynak: wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/duza.yaml).
+  bicimler:
+    tyv: duza
+- kok: medet
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/medet.yaml).
+  bicimler:
+    uig:
+      bicim: mädät
+      tercih: 0.5
+    uzb:
+      bicim: madad
+      tercih: 0.25
+    aze:
+      bicim: mädäd
+      tercih: 0.25
+- kok: bañna
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bañna.yaml).
+  bicimler:
+    slr: bañna
+- kok: momoçı
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/momoçı.yaml).
+  bicimler:
+    atv: momoçı
+yok: []
+tarihi_yok: []

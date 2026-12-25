@@ -1,6 +1,6 @@
 # kamān
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kamān.yaml`](kamān.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kamān.yaml`](kamān.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yay (silah)
 - **Köken:** alıntı:fa

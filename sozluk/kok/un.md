@@ -1,6 +1,6 @@
 # un
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`un.yaml`](un.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`un.yaml`](un.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** un
 - **Ana Türkçe:** *ūn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [un](../temel/un.yaml)
 - **Etimoloji:** Ana Türkçe *ūn 'un' (Clauson s. 166; Wiktionary). Nişanyan uv- 'ezerek öğütmek' fiilinden türetir. Çuvaşça şănăx 'un' sözünü Fedotov (САНАХ maddesi) ve Wiktionary aynı kökle birleştirir; baştaki ş- ve sondaki -x açıklanmaya muhtaçtır.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [un](../temel/un.md) | En çok topluluğun kullandığı | un | un |
+| [un](../temel/un.md) | Ana Türkçe tahmini | un | un |
+| [un](../temel/un.md) | En çok kişinin anladığı | un | un |
 
 ## Kapsam
 

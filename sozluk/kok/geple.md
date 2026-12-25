@@ -1,16 +1,16 @@
 # geple
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`geple.yaml`](geple.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`geple.yaml`](geple.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuşmak
 - **Köken:** alıntı:fa
-- **Kavramlar:** [soyle](../temel/soyle.yaml)
+- **Kavramlar:** [soyle](../temel/soyle.yaml), [konus](../temel/konus.yaml)
 - **Etimoloji:** Farsça gap 'söz, laf' + -le- / -ir-. Köken bizim bilgimizdir, denetlenmedi.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 3 (kaynaklı %67) · kaynak 2 · yabancı kayıt 0 · denetim ◑1 ◐1 ⚠1**
+**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 5 (kaynaklı %80) · kaynak 3 · yabancı kayıt 0 · denetim ✓1 ◑1 ◐2 ⚠1**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -31,10 +31,13 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Oğuz kolu | Türkmence |  | **geple** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkmence |  | **gepleş** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
 | Karluk kolu | Özbekçe |  | **gapir** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) |  |
+| Karluk kolu | Özbekçe |  | **gaplaş** | gaplash |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **gäpir** | گەپىر |  | ⚠ doğrulanmadı | ⚠ doğrulanmadı | Doğrulanmadı: biçim bizim bilgimizden. |
 
 ## Kaynakça
 
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık

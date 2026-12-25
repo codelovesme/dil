@@ -1,11 +1,11 @@
 # en-gir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`en-gir.yaml`](en-gir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`en-gir.yaml`](en-gir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Başkurt, Tatar ve Kazak Türkçesinde "girmek"
 - **Köken:** türkçe
 - **Kavramlar:** [gir](../temel/gir.yaml)
-- **Etimoloji:** Başkurt ve Tatarca in-, Kazakça en- 'girmek'. Türkiye Türkçesi in- (Eski Türkçe en- 'aşağı inmek') ile aynı kök olması ses bakımından düzenlidir, ama bu bağlantı bir etimoloji kaynağıyla denetlenmedi.
+- **Etimoloji:** Başkurt ve Tatarca in-, Kazakça en- 'girmek'. Türkiye Türkçesi in- (Eski Türkçe en- 'aşağı inmek') ile aynı kök olması ses bakımından düzenlidir, StarLing de *ēn- altında birlikte verir. Anlamı ayrıldığı için ayrı maddede tutuldu (bkz. en-in).
 - **En eski tanık:** günümüz
 
 ## Kapsam

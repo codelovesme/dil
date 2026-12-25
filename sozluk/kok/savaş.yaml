@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: savaş
+anlam: savaş
+koken: türkçe
+ana_turkce: '*saba-'
+kavramlar:
+- savas
+etimoloji: savaş- 'çekişmek' fiilinden; Clauson *sava- < sav 'söz' der, StarLing ve Wiktionary *saba-
+  'vurmak' köküne bağlar.
+kaynak: clauson; dankoff-kelly; gronbech-kuman; starling; northeuralex; wiktionary-sozluk; apertium; yeni-tarama-sozlugu
+
+taniklar:
+  - {dil: tur, bicim: savaş, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: anlamı "war"; apertium-tur-tat: сугыш; apertium-tur-kir: согуш; NorthEuraLex 435_war; Wiktionary, ''war'' maddesinin çeviri tablosu; Wiktionary, ''savaş'' maddesi; StarLing turcet, *saba-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: aze, bicim: savaş, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-aze.aze.lexc: anlamı "war"; apertium-aze-tur: Savaş; Wiktionary, ''war'' maddesinin çeviri tablosu; StarLing turcet, *saba-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: tuk, bicim: söweş, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "war"; Wiktionary, ''war'' maddesinin çeviri tablosu; StarLing turcet, *saba-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: gag, bicim: savaş, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''savaş'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: savaş, yazi: savash, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: savaş, atif: DLT 319, anlam: 'kavga etmek, çekişmek (Oğuzca fiil)', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: sovaş, atif: 'Grønbech, Kuman sözlüğü, madde sovaş-; 14, 18', anlam: savaşmak, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: savaş, atif: 'Yeni Tarama Sözlüğü, madde savaş', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+
+yok:
+  uig: yerine uruş (uruş)
+  kir: yerine soguş (sokuş)
+  alt: yerine yuu (yağı)
+  krc: yerine uruş (uruş)
+  crh: yerine muarebe (harb)
+  kaz: yerine soğıs (sokuş)
+  tat: yerine sugış (sokuş)
+  chv: yerine vărşă (uruş)
+  bak: yerine huğış (sokuş)
+  kaa: yerine soğıs (sokuş)
+  nog: yerine sogıs (sokuş)
+  tyv: yerine çaa (yağı)
+  kjh: yerine çaa (yağı)
+  atv: yerine du (yağı)
+  cjs: yerine çaa (yağı)
+  kim: yerine çaa (yağı)
+  sah: yerine serii (çerig)
+  dlg: yerine herii (çerig)
+  kum: yerine dav (dav-savaş)
+tarihi_yok: {}

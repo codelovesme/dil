@@ -1,6 +1,6 @@
 # kĕpe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kĕpe.yaml`](kĕpe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kĕpe.yaml`](kĕpe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gömlek
 - **Ana Türkçe:** *küpe

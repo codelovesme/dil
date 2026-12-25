@@ -1,6 +1,6 @@
 # beş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`beş.yaml`](beş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`beş.yaml`](beş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beş sayısı (beş)
 - **Ana Türkçe:** *bēš
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bes](../temel/bes.yaml)
 - **Etimoloji:** Ana Türkçe *bēš (uzun ē: Sahacada, Dolgancada ve Halaççada ie). Çuvaşça pilĕk Oğur'un ş > l denkliğini gösterir; Kıpçak'ta ş > s (bes), Güney Sibirya'da başta p-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [beş](../temel/bes.md) | En çok topluluğun kullandığı | beş | beş |
+| [beş](../temel/bes.md) | Ana Türkçe tahmini | beş | beş |
+| [beş](../temel/bes.md) | En çok kişinin anladığı | beş | beş |
 
 ## Kapsam
 

@@ -33,18 +33,18 @@ taniklar:
   - {dil: tur, bicim: kıyı, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-tur.tur.lexc; Tatoeba metinlerinde 32 kez; UD_Turkish-BOUN/IMST: baş biçim', not: Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi., denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968', bicim: kıdığ, dil: tyv, kaynak: savelyev-turkic, yazi: кыдыг, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: kıtıı, dil: sah, kaynak: savelyev-turkic; apertium, yazi: кытыы, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: tat, bicim: kırıy, kaynak: savelyev-turkic, atif: dmitrijev1955;osmanov1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uzb, bicim: kirğok, kaynak: savelyev-turkic, atif: awde2002;kary-nijazov1941;koscanov1983, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: kır, kaynak: savelyev-turkic, atif: uraksin1996;uraksin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine çit (çet)
-  bak: yerine sit (çet)
   crh: yerine çet (çet)
   kaa: yerine şet (çet)
   kaz: yerine şet (çet)
   kir: yerine çet (çet)
   nog: yerine şet (çet)
-  tat: yerine çit (çet)
   tuk: yerine çet (çet)
   uig: yerine çät (çet)
-  uzb: yerine çet (çet)
   aze: yerine kırağ (kırağ)
 tarihi_yok: {}

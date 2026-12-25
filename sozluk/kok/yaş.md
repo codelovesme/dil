@@ -1,6 +1,6 @@
 # yaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaş.yaml`](yaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaş.yaml`](yaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** genç; taze
 - **Ana Türkçe:** *yāĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [genc](../temel/genc.yaml)
 - **Etimoloji:** Ana Türkçe *yāĺ 'taze, yaş' (Clauson s. 975). 'Genç' anlamı 'taze'den gelir. Türkçe yaş 'ıslak' aynı köktendir, 'genç' için kullanılmaz.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [genç](../temel/genc.md) | En çok topluluğun kullandığı | yaş | yaş |
+| [genç](../temel/genc.md) | Ana Türkçe tahmini | yaş | yaş |
+| [genç](../temel/genc.md) | En çok kişinin anladığı | yaş | yaş |
 
 ## Kapsam
 

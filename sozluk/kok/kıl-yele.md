@@ -1,6 +1,6 @@
 # kıl-yele
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıl-yele.yaml`](kıl-yele.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıl-yele.yaml`](kıl-yele.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yele
 - **Köken:** türkçe

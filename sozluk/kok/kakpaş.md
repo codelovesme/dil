@@ -1,6 +1,6 @@
 # kakpaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kakpaş.yaml`](kakpaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kakpaş.yaml`](kakpaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ağaç kabuğu"
 - **Köken:** türkçe

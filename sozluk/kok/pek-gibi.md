@@ -1,6 +1,6 @@
 # pek-gibi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pek-gibi.yaml`](pek-gibi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pek-gibi.yaml`](pek-gibi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gibi
 - **Köken:** türkçe

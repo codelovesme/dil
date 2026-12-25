@@ -1,6 +1,6 @@
 # çeke
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çeke.yaml`](çeke.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çeke.yaml`](çeke.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "şakak; alın"
 - **Köken:** türkçe

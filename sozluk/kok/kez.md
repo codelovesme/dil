@@ -1,6 +1,6 @@
 # kez
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kez.yaml`](kez.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kez.yaml`](kez.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gezmek, dolaşmak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # aday
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aday.yaml`](aday.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aday.yaml`](aday.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Güney Sibirya dillerinde "köpek"
 - **Köken:** türkçe

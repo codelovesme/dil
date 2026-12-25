@@ -1,6 +1,6 @@
 # kölöhün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kölöhün.yaml`](kölöhün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kölöhün.yaml`](kölöhün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ter
 - **Köken:** belirsiz

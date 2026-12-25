@@ -6,7 +6,7 @@ kokler:
 - kok: bala
   koken: türkçe
   ana_turkce: '*bāla'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu; clauson; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/bala.yaml).
   bicimler:
     bak: bala

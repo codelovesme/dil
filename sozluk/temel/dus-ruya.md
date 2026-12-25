@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tüş-rüya](../kok/tüş-rüya.md) | türkçe | 1.02 (*tüş*) | Sibirya Tatarcası %25 | Ana Türkçe (2 hat) | ~175 milyon (%90, *tüş*) | *tǖĺ |
+| [tüş-rüya](../kok/tüş-rüya.md) | türkçe | 1.03 (*tüş*) | Sibirya Tatarcası %25 | Ana Türkçe (2 hat) | ~175 milyon (%90, *tüş*) | *tǖĺ |
 | [rüya](../kok/rüya.md) | alıntı:ar | seçilemez | | | |  |
 | [hayal](../kok/hayal.md) | alıntı:ar | seçilemez | | | |  |
-| [uyku-düş](../kok/uyku-düş.md) | türkçe | -0.44 (*yuxu*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~111 milyon (%57, *yuxu*) |  |
+| [uyku-düş](../kok/uyku-düş.md) | türkçe | -0.44 (*yuxu*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~112 milyon (%58, *yuxu*) |  |
 | [morat](../kok/morat.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *tüş* biçiminin anlaşılırlığı:** Sibirya Tatarcası %25, Çuvaşça %62, Uygurca %75, Sahaca %75, Irak Türkmencesi %79, Kaşkayca %79, Türkmence %81, Başkurtça %92, Kazakça %92, Özbekçe %92, Tuvaca %92, Türkiye Türkçesi %92, Gagavuzca %92, Azerbaycan Türkçesi %92, Tatarca %92, Karakalpakça %92, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kırgızca %100.

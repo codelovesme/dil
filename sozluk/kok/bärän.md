@@ -1,6 +1,6 @@
 # bärän
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bärän.yaml`](bärän.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bärän.yaml`](bärän.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kuzu
 - **Köken:** belirsiz

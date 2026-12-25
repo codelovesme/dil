@@ -1,6 +1,6 @@
 # cavan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`cavan.yaml`](cavan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`cavan.yaml`](cavan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** genç
 - **Köken:** alıntı:fa

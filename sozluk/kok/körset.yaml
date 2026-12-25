@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: körset
+anlam: göstermek
+koken: türkçe
+kavramlar:
+- goster
+etimoloji: kör- 'görmek' ile yapılmış ettirgen; Clauson biçimce körse-'nin ettirgeni sayar ve ilk kez
+  14.-15. yüzyıl Anadolu metinlerinde görür. göster- ve köster- s ile t arasındaki yer değiştirmedir (Clauson,
+  madde körtgür-).
+kaynak: clauson; seyh-suleyman-durgut; abuska-atalay; yeni-tarama-sozlugu; northeuralex; apertium
+
+taniklar:
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: köster, atif: 'Clauson 1972, madde körtgür-; İd. 81', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: körset, atif: 'Abuşka (Atalay), madde asratay (açıklamada körsetey: köstereyin)', denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: görset, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde görsetmek', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: görset, atif: 'Tarama Sözlüğü, madde görsetmek', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: göster, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "show"; NorthEuraLex 908_show; Wiktionary, ''show'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: göstär, yazi: göstər, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur-aze: göster; NorthEuraLex 908_show; Wiktionary, ''show'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: gag, bicim: göster, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: Apertium anlamı yazmıyor., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: köster, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "show"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: görset, yazi: гёрсет, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "показывать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: körset, yazi: коьрсет, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "show"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: körset, yazi: көрсет, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "show"; NorthEuraLex 908_show; Wiktionary, ''show'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: körset, yazi: kórset, kaynak: apertium, atif: 'apertium-kaz-kaa: көрсет', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: körsöt, yazi: көрсөт, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "show"; Wiktionary, ''show'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tat, bicim: kürsät, yazi: күрсәт, kaynak: apertium; northeuralex, atif: 'apertium-tat.tat.lexc: anlamı "to show"; NorthEuraLex 908_show', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+  - {dil: bak, bicim: kürhät, yazi: күрһәт, kaynak: apertium; northeuralex, atif: 'apertium-tat-bak: күрсәт; NorthEuraLex 908_show', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: uzb, bicim: körsat, yazi: koʻrsat, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "to show"; Wiktionary, ''show'' maddesinin çeviri tablosu', not: 'NorthEuraLex 908_show: ko''rsatmoq.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: körsät, yazi: كۆرسەت, kaynak: apertium, atif: 'apertium-uig-tur: göster', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tuk: yerine görkez (körgüz)
+  krc: yerine körgüz (körgüz)
+  kdr: yerine körgüz (körgüz)
+  alt: yerine körgüs (körgüz)
+  atv: yerine körgüs (körgüz)
+  cjs: yerine körgüs (körgüz)
+  kjh: yerine körgis (körgüz)
+  tyv: yerine körgüs (körgüz)
+  sah: yerine kördör (kördür)
+  chv: yerine kătart (kătart)
+tarihi_yok: {}

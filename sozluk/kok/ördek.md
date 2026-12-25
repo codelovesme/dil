@@ -1,6 +1,6 @@
 # ördek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ördek.yaml`](ördek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ördek.yaml`](ördek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ördek
 - **Ana Türkçe:** *ȫrdek
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ordek](../temel/ordek.yaml)
 - **Etimoloji:** Ana Türkçe *ȫrdek 'ördek' (Clauson s. 205; Wiktionary). Clauson ör- 'yükselmek' fiilinden türetir; Nişanyan Uygurca ödrek biçimine bakarak öt- fiilini düşünür, kesin bulmaz. Tuvaca ödürek yer değiştirmiş biçimdir (Tatarintsev).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ördek](../temel/ordek.md) | En çok topluluğun kullandığı | ördek | ördek |
+| [ördek](../temel/ordek.md) | Ana Türkçe tahmini | ördek | ördek |
+| [ördek](../temel/ordek.md) | En çok kişinin anladığı | ördek | ördek |
 
 ## Kapsam
 

@@ -1,0 +1,44 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tăxăn
+anlam: giymek, takmak
+koken: belirsiz
+kavramlar:
+- giy
+etimoloji: Çuvaşçanın günlük kelimesi; öteki dillerdeki ked- ile ayrı kök (Savelyev). Biçimi takın- ile
+  karşılaştırılabilir, ama bunu söyleyen kaynak bulunmadı.
+kaynak: savelyev-turkic; northeuralex; apertium
+
+taniklar:
+  - {dil: chv, bicim: tăxăn, yazi: тӑхӑн, kaynak: savelyev-turkic; northeuralex; apertium, atif: 'Savelyev & Robbeets, ''put on'': asmarin1928; savelyev2011; NorthEuraLex 977_puton; apertium-chv-tur: giy', not: Kökeni gösterilemedi., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, northeuralex, apertium], anlam: [savelyev-turkic, northeuralex]}}
+
+yok:
+  tur: yerine giy (ked)
+  aze: yerine gey (ked)
+  tuk: yerine gey (ked)
+  gag: yerine giy (ked)
+  klj: yerine käd (ked)
+  slr: yerine kiy (ked)
+  crh: yerine kiy (ked)
+  kum: yerine giy (ked)
+  krc: yerine kiy (ked)
+  kdr: yerine kiy (ked)
+  nog: yerine kiy (ked)
+  kaz: yerine kiy (ked)
+  kaa: yerine kiy (ked)
+  kir: yerine kiy (ked)
+  tat: yerine kiy (ked)
+  sty-baraba: yerine käy (ked)
+  bak: yerine key (ked)
+  uzb: yerine kiy (ked)
+  uig: yerine kiy (ked)
+  ybe: yerine kez (ked)
+  alt: yerine kiy (ked)
+  atv: yerine kiy (ked)
+  kjh: yerine kis (ked)
+  cjs: yerine kes (ked)
+  clw: yerine käs (ked)
+  tyv: yerine ket (ked)
+  kim: yerine ket (ked)
+  sah: yerine ket (ked)
+  dlg: yerine ket (ked)
+tarihi_yok: {}

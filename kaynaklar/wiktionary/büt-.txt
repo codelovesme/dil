@@ -1,0 +1,38 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[end]], to get [[finish]]ed
+
+====Derived terms====
+* {{l|trk-pro|*bütün|t=all; whole, entire}}
+* {{l|trk-pro|*bütegü}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|пӗт}}
+{{top3}}
+* Arghu:
+** {{desc|klj|bitmək}}
+* Oghuz:
+** {{desc|az|bitmək}}
+** {{desc|tr|bitmek}}
+* Kipchak:
+** North Kipchak
+*** {{desc|ba|бөтөү}}
+** West Kipchak
+*** {{desc|kum|битмек}}
+** East Kipchak
+*** {{desc|ky|бүтүү}}
+*** {{desc|alt|бӱдер}}
+** South Kipchak
+*** {{desc|kk|біту}}
+* Siberian
+** {{desc|sah|бүт}}
+** South Siberian
+*** {{desc|kjh|пӱдерге}}
+*** {{desc|atv|пӱдерге}}
+{{bottom}}

@@ -1,0 +1,130 @@
+kavram: şehir, kent
+ingilizce: city, town
+anlam: Büyük yerleşim yeri.
+dogrulandi: false
+kokler:
+- kok: balık-şehir
+  koken: türkçe
+  ana_turkce: '*bialɨk'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-sozluk; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/balık-şehir.yaml).
+  tarihi:
+    otk: balık
+    xqa: balık
+    chg: balık
+  bicimler:
+    ybe:
+      bicim: balık
+      tercih: 0.25
+- kok: tura
+  koken: türkçe
+  kayma: asıl anlam 'siper, sığınılacak yer; kale' (Clauson, 2 tura:; Kâşgarlı). 'Şehir' ve 'ev' anlamı
+    Sibirya'da sonradan.
+  kaynak: savelyev-turkic; clauson; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tura.yaml).
+  bicimler:
+    alt: tura
+    kjh:
+      bicim: tura
+      tercih: 0.5
+    cjs: tura
+    atv: tura
+    sty: tora
+- kok: uluş
+  koken: türkçe
+  ana_turkce: '*ulu-ĺ'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uluş.yaml).
+  tarihi:
+    xqa: uluş
+    otk: uluş
+  bicimler: {}
+- kok: kent
+  koken: alıntı:sogd
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; wiktionary-sozluk; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kent.yaml).
+  tarihi:
+    otk: kent
+    xqa: kend
+    qwm: kent
+    eski-anadolu: kend
+  bicimler:
+    tur:
+      bicim: kent
+      tercih: 0.5
+    crh:
+      bicim: kent
+      tercih: 0.25
+- kok: şehir
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; gronbech-kuman; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şehir.yaml).
+  tarihi:
+    qwm: şahar
+  bicimler:
+    tur: şehir
+    gag: şehir
+    aze: şähär
+    tuk: şäher
+    uzb: şahar
+    uig: şähär
+    kaz:
+      bicim: şahar
+      tercih: 0.5
+    kir: şaar
+    tat: şähär
+    bak:
+      bicim: şähär
+      tercih: 0.5
+    crh: şeer
+    krc: şaxar
+    kum: şagar
+    kjh: şaar
+- kok: kala-şehir
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kala-şehir.yaml).
+  bicimler:
+    kaz: kala
+    bak: kala
+    chv: xula
+    tat:
+      bicim: kala
+      tercih: 0.5
+    nog: kala
+    kaa: kala
+    krc:
+      bicim: kala
+      tercih: 0.5
+    kir:
+      bicim: kalaa
+      tercih: 0.5
+    alt:
+      bicim: kala
+      tercih: 0.5
+- kok: xooray
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xooray.yaml).
+  bicimler:
+    tyv: xooray
+    kjh:
+      bicim: xooray
+      tercih: 0.5
+- kok: gorod
+  koken: alıntı:ru
+  kaynak: wiktionary-sozluk; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gorod.yaml).
+  bicimler:
+    sah: kuorat
+    dlg: guorat
+- kok: xoto
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xoto.yaml).
+  bicimler:
+    sah:
+      bicim: xoto
+      tercih: 0.25
+yok: []
+tarihi_yok: []

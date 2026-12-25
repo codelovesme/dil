@@ -1,6 +1,6 @@
 # kızgın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kızgın.yaml`](kızgın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kızgın.yaml`](kızgın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kızgın, sıcak"
 - **Köken:** türkçe

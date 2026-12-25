@@ -97,6 +97,19 @@ bulunamayan dillerin (Karay, Şor, Halaç, Salar, Sibirya Tatar, Dolgan) biçiml
 - **Kişi ekleri:** [x] [1. tekil](ek/kisi-1t.yaml) · [x] [2. tekil](ek/kisi-2t.yaml) · [x] [1. çoğul](ek/kisi-1c.yaml) · [x] [2. çoğul](ek/kisi-2c.yaml) (zamir kökenli; 3. kişi çoğu dilde eksizdir)
 - **Türetme ve diğer:** [x] [soru eki (mI)](ek/soru.yaml) · [x] [bildirme (-DIr)](ek/bildirme.yaml) · [x] [sıfat-fiil (-GAn, -(y)An)](ek/sifat-fiil.yaml) · [x] [zarf-fiil -(I)p](ek/zarf-fiil-ip.yaml) · [x] [zarf-fiil -A](ek/zarf-fiil-a.yaml) · [x] [-lI](ek/sahiplik.yaml) · [x] [-sIz](ek/yoksunluk.yaml) · [x] [-CI](ek/meslek.yaml) · [x] [-lIK](ek/soyut-isim.yaml)
 
+## 13. Konu konu genişletme
+
+- **Sayı ve ölçü:** [x] [altmış](temel/altmis.yaml) · [x] [yetmiş](temel/yetmis.yaml) · [x] [seksen](temel/seksen.yaml) · [x] [doksan](temel/doksan.yaml) · [x] [yarım](temel/yarim.yaml) · [x] [çift (iki tane)](temel/cift.yaml) · [x] [ilk, birinci](temel/ilk.yaml)
+- **Hareket:** [x] [dön- (geri)](temel/don-geri.yaml) · [x] [in-](temel/in-fiil.yaml) · [x] [bin-](temel/bin-fiil.yaml) · [x] [kaldır-](temel/kaldir.yaml) · [x] [gönder-](temel/gonder.yaml) · [x] [taşı-](temel/tasi.yaml)
+- **İletişim:** [x] [çağır-](temel/cagir.yaml) · [x] [konuş-](temel/konus.yaml) · [x] [göster-](temel/goster.yaml) · [x] [öğret-](temel/ogret.yaml) · [x] [yardım (et-)](temel/yardim.yaml) · [x] [söz, kelime](temel/soz.yaml)
+- **Gündelik işler:** [x] [pişir-](temel/pisir.yaml) · [x] [giy-](temel/giy.yaml) · [x] [koru-](temel/koru.yaml) · [x] [kazan-](temel/kazan.yaml) · [x] [kaybet-, yitir-](temel/kaybet.yaml) · [x] [çal-](temel/cal.yaml)
+- **Toplum:** [x] [komşu](temel/komsu.yaml) · [x] [arkadaş, dost](temel/arkadas.yaml) · [x] [köy](temel/koy-yerlesim.yaml) · [x] [şehir, kent](temel/sehir.yaml) · [x] [ülke, yurt](temel/ulke.yaml) · [x] [savaş](temel/savas.yaml)
+- **Aile:** [x] [ağabey](temel/agabey.yaml) · [x] [abla](temel/abla.yaml) · [x] [gelin](temel/gelin.yaml) · [x] [güvey](temel/guvey.yaml) · [x] [amca](temel/amca.yaml) · [x] [torun](temel/torun.yaml)
+- **İş ve eylem:** [x] [başla-](temel/basla.yaml) · [x] [bit-](temel/bit-fiil.yaml) · [x] [seç-](temel/sec.yaml) · [x] [değiş-](temel/degis.yaml) · [x] [dene-, sına-](temel/dene.yaml) · [x] [böl-](temel/bol-fiil.yaml)
+- **Duygu:** [x] [utan-](temel/utan.yaml) · [x] [öfkelen-, kız-](temel/ofkelen.yaml) · [x] [um-, umut et-](temel/um.yaml) · [x] [inan-](temel/inan.yaml) · [x] [özle-](temel/ozle.yaml) · [x] [üzül-](temel/uzul.yaml)
+- **Zaman ve hız:** [x] [zaman, çağ](temel/zaman.yaml) · [x] [erken](temel/erken.yaml) · [x] [geç (zaman)](temel/gec-zaman.yaml) · [x] [çabuk, hızlı](temel/cabuk.yaml) · [x] [yavaş](temel/yavas.yaml) · [x] [yine, tekrar](temel/yine.yaml)
+- **Sağlık ve güç:** [x] [hasta](temel/hasta.yaml) · [x] [yara](temel/yara.yaml) · [x] [güç, kuvvet](temel/guc.yaml) · [x] [yorul-](temel/yorul.yaml) · [x] [aç (karnı)](temel/ac-aclik.yaml) · [x] [sağlıklı, sağ](temel/saglikli.yaml)
+
 > Biçimlerin çoğu Savelyev & Robbeets veri setinden (özgün sözlük künyeleriyle) ve
 > Clauson, DLT, Wiktionary gibi kaynaklardan alındı; `kaynak: bilgi` olanlar henüz
 > kaynakla doğrulanmadı. Kavram dosyalarının hepsi `dogrulandi: false`.

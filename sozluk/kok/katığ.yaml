@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*katïg'
 kavramlar:
 - kati
+- saglikli
 etimoloji: Ana Türkçe *katïg (kat- 'katılaşmak'). Bütün kollarda (katı, kattı, katuu, kadığ,
   xıtă); Sahaca kıtaanax.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak;
+  nehcul-feradis-eckmann; toparli-kipcak; wiktionary-sozluk; apertium
 
 taniklar:
   - dil: qwm
@@ -64,6 +66,7 @@ taniklar:
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: katı, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 28, 1 (Clauson, katığ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde katı (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: Karşıtı yumşak., denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: kattı, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk (Clauson, katığ); Bulut 2019, İdrâk yazmaları, madde katı, V 23b/7', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: kelime ve anlam Bulut''un yazma okumasında de var, ama okunuş tek t iledir (katı); Toparlı kattı biçimini de verir.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
   - {dil: chg, yuzyil: 16-18, bicim: katığ, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Abuşka 315, Senglâh 267 (Clauson, katığ); Abuşka (Güzeldir 2002), madde Katığ', denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
+  - {dil: tyv, bicim: kadık, yazi: кадык, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: anlamı "здоровье"; Wiktionary, ''healthy'' maddesinin çeviri tablosu', anlam: sağlıklı; sağlık, not: kadıg 'sert' ile aynı kökten ikiz biçim (Wiktionary)., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
 
 yok:
   aze: yerine bärk (berk)

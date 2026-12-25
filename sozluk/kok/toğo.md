@@ -1,6 +1,6 @@
 # toğo
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`toğo.yaml`](toğo.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`toğo.yaml`](toğo.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin
 - **Köken:** belirsiz

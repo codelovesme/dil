@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bıçuk
+anlam: yarım, buçuk
+koken: türkçe
+ana_turkce: '*bučuk'
+kavramlar:
+- yarim
+etimoloji: Clauson'a göre bıç- 'kesmek' + -uk, 'kesik'ten 'yarı'; StarLing bu bağı şüpheli bulur ama kökü
+  yine Türkçe *buč-uk olarak kurar. Bugün Oğuz ve Kırım Tatarcasında, çoğunlukla sayıdan sonra (iki buçuk).
+kaynak: clauson; starling; dankoff-kelly; seyh-suleyman-durgut; yeni-tarama-sozlugu; apertium
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: bıçuk, atif: 'Dankoff & Kelly 1985, dizin, madde bıçuk 190; Clauson 1972, madde bıçuk (Kaş. I 377)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: buçuk, atif: 'Clauson 1972, madde bıçuk; Nehcü''l-Ferâdis, buçuk batman', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: buçuk, atif: 'Clauson 1972, madde bıçuk; İdrâk 29', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: bıçuk, atif: 'Şeyh Süleyman (Durgut), madde bıçuk ve biçuğ: yarım, nısf', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: buçuk, atif: 'Yeni Tarama Sözlüğü, madde buçuk: yarım, yarı', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: buçuk, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "half"; Wiktionary, ''half'' maddesinin çeviri tablosu', not: Yalnız sayıdan sonra., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: crh, bicim: buçuk, yazi: buçuq, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "половина"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  aze: yerine yarım (yarım)
+  tuk: yerine yarım (yarım)
+  gag: yerine yarım (yarım)
+  kum: yerine yartı (yarım)
+  krc: yerine carım (yarım)
+  nog: yerine yarım (yarım)
+  kaz: yerine jartı (yarım)
+  kaa: yerine jartı (yarım)
+  kir: yerine jarım (yarım)
+  tat: yerine yartı (yarım)
+  bak: yerine yartı (yarım)
+  uzb: yerine yarim (yarım)
+  uig: yerine yerim (yarım)
+  alt: yerine yarım (yarım)
+  kjh: yerine çarım (yarım)
+  tyv: yerine çartık (yarım)
+  chv: yerine şură (yarım)
+  sah: yerine añar (sıñar)
+  dlg: yerine añar (sıñar)
+tarihi_yok: {}

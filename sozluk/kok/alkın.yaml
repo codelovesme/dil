@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: alkın
+anlam: tükenmek, yok olmak
+koken: türkçe
+ana_turkce: '*alk-'
+kavramlar:
+- bit-fiil
+etimoloji: alk- 'bitirmek, yok etmek' + -ın- (Clauson, StarLing). Bugünkü dillerdeki alkın- 'zayıflamak,
+  soluğu kesilmek' ile bağı kesin değildir.
+kaynak: clauson; wilkens-eski-uygurca; starling
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: alkın, atif: 'Clauson 1972, s. 138, madde alkın-; Kül Tigin G 9, PP 7, 9 ''tükenmek''', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: alkın, atif: 'Wilkens 2021, madde alkın- ''schwinden, verschwinden''', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: alkın, atif: 'Clauson 1972, s. 138 vd. (Kaş. I 254, alkındı: ne:ŋ ''şey tamamen tükendi'')', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: alkın, atif: 'Clauson 1972, s. 138 vd. (KB 114, tüke:- ile birlikte)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  tur: yerine bit (büt)
+  gag: yerine bit (büt)
+  aze: yerine bit (büt)
+  tuk: yerine gutar (kurtğar)
+  crh: yerine bit (büt)
+  kdr: yerine bit (büt)
+  kum: yerine bit (büt)
+  krc: yerine bit (büt)
+  nog: yerine bit (büt)
+  kaz: yerine bit (büt)
+  kaa: yerine pit (büt)
+  kir: yerine büt (büt)
+  tat: yerine bet (büt)
+  bak: yerine böt (büt)
+  uzb: yerine bit (büt)
+  uig: yerine tügi (tüke)
+  alt: yerine büt (büt)
+  sah: yerine büt (büt)
+  dlg: yerine büt (büt)
+  tyv: yerine tön (tön-bit)
+  kim: yerine büt (büt)
+  ybe: yerine pıt (büt)
+  klj: yerine bit (büt)
+  chv: yerine pĕt (büt)
+  kjh: yerine tügel (tüke)
+  cjs: yerine tügen (tüke)
+tarihi_yok: {}

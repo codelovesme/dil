@@ -1,6 +1,6 @@
 # alın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`alın.yaml`](alın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`alın.yaml`](alın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** alın; yüz
 - **Ana Türkçe:** *alïn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [alin](../temel/alin.yaml), [yuz](../temel/yuz.yaml)
 - **Etimoloji:** Ana Türkçe *alïn; Eski Türkçe alın. Oğuz dillerinde ve Kuman'da 'alın'; Halaçça haanlı. Tuvaca arın, Tofaca ve Soyotça alın 'yüz' anlamındadır (Tatarintsev, арын maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [alın](../temel/alin.md) | En çok topluluğun kullandığı | alın | alın |
+| [alın](../temel/alin.md) | Ana Türkçe tahmini | alın | alın |
+| [alın](../temel/alin.md) | En çok kişinin anladığı | alın | alın |
 
 ## Kapsam
 

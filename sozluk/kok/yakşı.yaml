@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*yakšï'
 kavramlar:
 - iyi
-etimoloji: yakşı 'iyi'; Kıpçak, Karluk, Altay ve Hakas dillerinde ve Azerbaycan Türkçesinde
-  asıl 'iyi' kelimesi (jakşı, çaxsı, daxşı).
-kaynak: savelyev-turkic; wiktionary-ana-turkce; wiktionary-madde; gronbech-kuman
+etimoloji: 'Ana Türkçe *yakšï (Wiktionary): yakış- ''yakışmak'' fiilinden (Clauson, madde yaxşı:); ilk
+  anlamı ''uygun, güzel''dir ve 11. yüzyıldan önce görülmez. Kıpçak, Karluk, Altay ve Hakas dillerinde
+  ve Azerbaycan Türkçesinde asıl ''iyi'' sözü.'
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wiktionary-madde; gronbech-kuman; clauson
 
 taniklar:
   - dil: qwm
@@ -53,6 +54,10 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 475 kez; UD_Uyghur-UDT: baş biçim', bicim: yaxşi, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 26 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: yaxşi, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: yakşı, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: yaxşı, atif: 'Clauson 1972, madde yaxşı: (Kaş. III 32)', anlam: 'iyi, güzel', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: yaxşı, atif: 'Clauson 1972, madde yaxşı:; KB 275', anlam: 'uygun, iyi', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: yaxşı, atif: 'Clauson 1972, madde yaxşı:; Qutb 64', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: yaxşı, atif: 'Clauson 1972, madde yaxşı:; San. 326v. 26', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   gag: yerine iyi (edgü)

@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeye sahip olmayı bildiren sıfat yapım eki (tuzlu, atlı).
 - **İngilizce:** -lI (having) suffix
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %50 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 

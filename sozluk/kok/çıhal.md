@@ -1,6 +1,6 @@
 # çıhal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çıhal.yaml`](çıhal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çıhal.yaml`](çıhal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dalak
 - **Köken:** belirsiz

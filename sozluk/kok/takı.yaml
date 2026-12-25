@@ -5,10 +5,12 @@ koken: türkçe
 ana_turkce: '*takï'
 kavramlar:
 - dahi
+- yine
 etimoloji: 'Clauson: biçimce tak- ''takmak'' fiilinin zarf-fiili görünür, ama baştaki d- ile uyuşmaz
   (s. 466); kısalmış biçimi ta/te/da/de eki gibi kullanılır. Nişanyan da da''yı dahi''nin kısalması
   sayar (17. yüzyıl).'
-kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; nisanyan; northeuralex; apertium; dankoff-kelly; abuska-guzeldir
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; nisanyan; northeuralex; apertium;
+  dankoff-kelly; abuska-guzeldir; starling; wiktionary-sozluk; savelyev-turkic
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: takı, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 466 (M I 7, 1; TT III 92); Wilkens 2021, madde takı', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -37,6 +39,24 @@ taniklar:
   - {dil: tyv, bicim: daa, yazi: даа, kaynak: tatoeba; wiktionary-ana-turkce, atif: 'tatoeba tyv_sentences: 1 kez; Wiktionary Reconstruction:Proto-Turkic/takï; sayfanın kaynakları: clauson, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [tatoeba, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: kjh, bicim: daa, yazi: даа, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/takï; sayfanın kaynakları: clauson, nisanyan, rasanen', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: chv, bicim: ta, yazi: та, kaynak: northeuralex; apertium; tatoeba; wiktionary-ana-turkce, atif: 'NorthEuraLex ''and'': та; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 72 kez; Wiktionary Reconstruction:Proto-Turkic/takï; sayfanın kaynakları: clauson, nisanyan, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: daha, kaynak: apertium; starling, atif: 'apertium-tur.tur.lexc: anlamı "more"; StarLing turcet, *d(i)akɨ', anlam: bir kez daha (bir daha), denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: gag, bicim: taa, kaynak: apertium; starling, atif: 'apertium-gag.gag.lexc: sözlükte var; StarLing turcet, *d(i)akɨ', anlam: daha; yine, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kaz, bicim: tağı, yazi: тағы, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "more"; Wiktionary, ''again'' maddesinin çeviri tablosu', anlam: 'yine, daha', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kir, bicim: dağı, yazi: дагы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''again'' maddesinin çeviri tablosu', anlam: 'yine, daha', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: tağı, yazi: taǵı, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; StarLing turcet, *d(i)akɨ', anlam: 'yine, daha', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tat, bicim: tağın, yazi: тагын, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 628_again; apertium-tat.tat.lexc: anlamı "more,again"', anlam: yine, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: bak, bicim: tağı, yazi: тағы, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 628_again; apertium-bak.bak.lexc: sözlükte var', anlam: yine, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: nog, bicim: tağı, yazi: тагы, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "ещё, опять"', anlam: yine, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: dağı, yazi: дагъы, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: sözlükte var; StarLing turcet, *d(i)akɨ', anlam: yine, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: krc, bicim: dağıda, yazi: дагъыда, kaynak: apertium; starling, atif: 'apertium-krc.krc.lexc: anlamı "ещё"; StarLing turcet, *d(i)akɨ', anlam: 'yine, daha', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kdr, bicim: dağın, kaynak: starling, atif: 'StarLing turcet, *d(i)akɨ', anlam: yine, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: uzb, bicim: tağin, yazi: tagʻin, kaynak: apertium; starling, atif: 'apertium-uzb.uzb.lexc: sözlükte var; StarLing turcet, *d(i)akɨ', anlam: 'yine, daha', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uig, bicim: texi, kaynak: starling, atif: 'StarLing turcet, *d(i)akɨ', anlam: 'daha, yine', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: ybe, bicim: dağı, kaynak: starling, atif: 'StarLing turcet, *d(i)akɨ', anlam: yine, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: slr, bicim: taxi, kaynak: starling, atif: 'StarLing turcet, *d(i)akɨ', anlam: yine, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: takı, kaynak: starling, atif: 'StarLing turcet, *d(i)akɨ', anlam: yine, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sty-baraba, bicim: ta, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: ta, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok: {}
 tarihi_yok: {}

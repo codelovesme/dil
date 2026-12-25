@@ -1,0 +1,68 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Alternative reconstructions===
+* {{l|trk-cmn-pro|*il₂än-}}, {{l|trk-cmn-pro|*ïl₂an-}}
+* {{l|trk-pro|*iʦä:-}} (Ünal, earlier)
+
+===Etymology===
+Possibly from earlier unattested {{suf|trk-pro|<alt:*išä-><t:?>|*-n<pos:monovalent reflexive verb formant>}}. Ünal proposes that {{ncog|xgn-pro|*itege-|t=to believe, trust}} was borrowed from this root, which he reconstructs as {{m|trk-pro||*iʦä:}}.<ref>Ünal, Orçun (2022), ''[https://sino-platonic.org/complete/spp325_proto_Turkic_consonants.pdf On *p- and Other Proto-Turkic Consonants]'', Sino-Platonic Papers 325, page 24.</ref>
+
+Possibly related to {{m|trk-pro|*ïnan-|t=to believe, trust}}, although the exact relationship is uncertain. Clauson suggests that the back-vowel variant arose under the influence of the latter.<ref>{{R:trk:Clauson|entry=işen-|page=264}}</ref>
+
+===Verb===
+{{head|trk-cmn-pro|verb}} {{lb|trk-pro|Common Turkic}}
+
+# to [[believe]]
+# to [[trust]], to [[rely]] on
+
+====Derived terms====
+{{col|trk-cmn-pro
+|*išänč<t:trust, confidence, hope>
+|*išändür-<t:to convince, make believe>
+}}
+
+====Descendants====
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|tr|ışanmak}} {{q|dialectal}}
+** {{desc|tk|yşanmak}} {{q|colloquial}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|ышаныу}}
+*** {{desc|tt|ышану}}
+*** {{desc|cv|шан|bor=1}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm||tr=išan-, isan-, ičan-}}
+*** {{desc|crh|ışanmaq}}
+*** {{desc|krc||tr=išan-}}
+*** {{desc|kdr||tr=ïšan-}}
+** {{desc|trk-kno}}
+*** {{desc|kaa|iseniw}}
+*** {{desc|kk|сену}}
+*** {{desc|nog|сенуьв}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|ишенүү}}
+*** {{desc|alt|иженер}}
+* {{desc|trk-kar}}
+** {{desc|chg||tr=išan-}}
+*** {{desc|ug|ئىشەنمەك}}
+*** {{desc|uz|ishonmoq}}
+* {{desc|trk-sib}}
+** {{desc|trk-nsb}}
+*** {{desc|sah||tr=isen}} {{q|Pekarsky, obsolete}}
+** {{desc|trk-ssb}}
+*** {{desc|otk}}
+**** {{desc|xqa||tr=išän-}}
+***** {{desc|zkh||tr=išan-}}
+**** {{desc|oui}}
+***** {{desc|ybe||tr=isen-}}
+*** Yenisei Turkic:
+**** {{desc|kjh|ізенерге}}
+{{bottom}}
+
+===References===
+<references/>
+* {{R:trk:Rasanen|page=174}}
+* {{R:trk:ESTJa|vol=I|pages=673–674}}
+* {{R:trk-pro:SDM|*ɨĺan- / *iĺen-|vol=I}}, pages 585–586.

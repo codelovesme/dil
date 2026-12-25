@@ -1,16 +1,16 @@
 # çugaala
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çugaala.yaml`](çugaala.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çugaala.yaml`](çugaala.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "söylemek"
-- **Köken:** türkçe
-- **Kavramlar:** [de](../temel/de.yaml), [soyle](../temel/soyle.yaml)
-- **Etimoloji:** Tuvaca çugaala-; çugaa 'söz, konuşma' adından.
+- **Köken:** alıntı:mn
+- **Kavramlar:** [de](../temel/de.yaml), [soyle](../temel/soyle.yaml), [konus](../temel/konus.yaml)
+- **Etimoloji:** Tuvaca çugaala-, çugaa 'söz, konuşma' adından. Ad Orta Moğolca juɣa 'eğlence, sohbet' sözünden alıntıdır (Wiktionary, чугаа maddesi).
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 1 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓1**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓1 ◐1**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -31,6 +31,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Sibirya kolu | Tuvaca |  | **çugaala** | чугаала- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Sibirya kolu | Tuvaca |  | **çugaalaş** | чугаалаш | karşılıklı konuşmak | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak | Wiktionary (чугаа) adı Orta Moğolca ǰuɣa'dan alıntı sayar; sözlükteki 'türkçe' kararı gözden geçirilmeli. |
 | | Baraba ağzı | | — | | | | | kök yok: yerine äyt (ayt) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine ayt (ayt) |
 | | Güney Altayca | | — | | | | | kök yok: yerine ayt (ayt) |
@@ -61,5 +62,5 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 ## Kaynakça
 
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık

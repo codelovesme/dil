@@ -1,6 +1,6 @@
 # tasma
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tasma.yaml`](tasma.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tasma.yaml`](tasma.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tasma; kemer
 - **Köken:** belirsiz

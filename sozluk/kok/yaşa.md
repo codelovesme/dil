@@ -1,6 +1,6 @@
 # yaşa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaşa.yaml`](yaşa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaşa.yaml`](yaşa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yaşamak"
 - **Ana Türkçe:** *yaša-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yasa](../temel/yasa.yaml)
 - **Etimoloji:** Ana Türkçe *yaša- (yaş 'yaş, ömür' ile ilgili). Kıpçak'ta j-/c- ile jasa-, caşa-; Kıpçak-Bulgar'da yäşä-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yaşa-](../temel/yasa.md) | En çok topluluğun kullandığı | yaşa | yaşa |
+| [yaşa-](../temel/yasa.md) | Ana Türkçe tahmini | yaşa | yaşa |
+| [yaşa-](../temel/yasa.md) | En çok kişinin anladığı | yaşa | yaşa |
 
 ## Kapsam
 

@@ -6,7 +6,8 @@ kokler:
 - kok: ayt
   koken: türkçe
   ana_turkce: '*ayt-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca; dankoff-kelly;
+    starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/ayt.yaml).
   tarihi:
     qwm: ayt
@@ -31,7 +32,7 @@ kokler:
 - kok: te
   koken: türkçe
   ana_turkce: '*tē-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/te.yaml).
   tarihi:
     otk: te
@@ -46,6 +47,44 @@ kokler:
     kim: de
     tur: de
     sah: die
+    sty-baraba:
+      bicim: te
+      tercih: 0.5
+    atv:
+      bicim: de
+      tercih: 0.5
+    alt:
+      bicim: de
+      tercih: 0.5
+    bak:
+      bicim: ti
+      tercih: 0.5
+    kaa:
+      bicim: de
+      tercih: 0.5
+    krc:
+      bicim: de
+      tercih: 0.5
+    kir:
+      bicim: de
+      tercih: 0.5
+    nog:
+      bicim: de
+      tercih: 0.5
+    slr: tä
+    ybe: ti
+    tat:
+      bicim: di
+      tercih: 0.5
+    tuk:
+      bicim: diy
+      tercih: 0.5
+    uig:
+      bicim: dä
+      tercih: 0.5
+    uzb:
+      bicim: de
+      tercih: 0.5
 - kok: çooxta
   koken: türkçe
   kaynak: savelyev-turkic
@@ -53,8 +92,8 @@ kokler:
   bicimler:
     kjh: çooxta
 - kok: çugaala
-  koken: türkçe
-  kaynak: savelyev-turkic
+  koken: alıntı:mn
+  kaynak: savelyev-turkic; wiktionary-sozluk
   not: Tanıklar sözlük maddesinde (sozluk/kok/çugaala.yaml).
   bicimler:
     tyv: çugaala

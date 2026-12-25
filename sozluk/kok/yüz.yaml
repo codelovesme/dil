@@ -53,10 +53,10 @@ taniklar:
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: yüz, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 35, 18 (Clauson, 1 yüz-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde yüz- (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: yüz, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 93 (Clauson, 1 yüz-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde yüz- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: yüz, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 25b 12 (Clauson, 1 yüz-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde yüz- (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
+  - {dil: nog, bicim: yüz, kaynak: savelyev-turkic, atif: baskakov1963;baskakov1956;kapajev2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   crh: yerine yalda (yalda)
-  nog: yerine yalda (yalda)
   slr: yerine çum (çom)
   kim: yerine eşt (eşt)
   tyv: yerine eşt (eşt)

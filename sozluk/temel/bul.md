@@ -5,7 +5,7 @@
 - **Anlam:** Bulmak.
 - **İngilizce:** find
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tap](../kok/tap.md) | türkçe | 0.83 (*tap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~156 milyon (%81, *tap*) | *tap- |
-| [bul](../kok/bul.md) | türkçe | -0.04 (*bul*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~139 milyon (%72, *bul*) | *bul- |
+| [tap](../kok/tap.md) | türkçe | 0.84 (*tap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~156 milyon (%81, *tap*) | *tap- |
+| [bul](../kok/bul.md) | türkçe | -0.05 (*bul*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~140 milyon (%72, *bul*) | *bul- |
 
 **Büyük topluluklarda *tap* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Sahaca %0, Çuvaşça %88, Özbekçe %88, Tuvaca %88, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Uygurca %100.
 
@@ -37,10 +37,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | tup | tup | tup |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | tup | tup | tup | tup |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tup | tup | tup | tup |
-| &nbsp;&nbsp;**Ortak Türkçe** | tap | *bul* (bul) | *bul* (bul) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *bul* (bul) | bul | bul |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tap | *bul* (bul) | tap |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *bul* (bul) | bul | *bul* (bul) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | bul | bul | bul | bul |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | tap | *tap* (tap) | bul |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | tap | *tap* (tap) | *bul* (bul) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *bul* (bul) | *bul* (bul) | bul |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | bul | bul | bul |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | bul | bul | bul | bul |
@@ -59,7 +59,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tap | tap | tap | tap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | tap ↑ | tap ↑ | tap ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | tap | tap | *tap* (tap) | tap |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | tap | *tap* (tap) | *tap* (tap) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | tap | *tap* (tap) | tap |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | tap | tap | tap |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | tap | tap | tap | tap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tap | tap | tap | tap |
@@ -93,14 +93,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tap | tap | tap | tap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | tap | tap | tap | tap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tap | tap | tap | tap |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | tap | *tap* (tap) | *top* (tap) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | tap | *tap* (tap) | top |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | top | top | top | top |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | top | top | top | top |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | tap | tap | tap |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tap | tap | tap | tap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tap | tap | tap | tap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tap ↑ | tap ↑ | tap ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tap | *tap* (tap) | bul |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tap | *tap* (tap) | *bul* (bul) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *bul* (bul) | *bul* (bul) | bul |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | bul | bul | bul | bul |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bul | bul | bul | bul |
@@ -139,7 +139,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Salarca |  | tap |  |
 | Kıpçak kolu | Tatarca |  | tap |  |
 | Kıpçak kolu | Başkurtça |  | tap |  |
-| Kıpçak kolu | Kırım Tatarcası |  | tap |  |
+| Kıpçak kolu | Kırım Tatarcası |  | tap | bul (tercih 0.5) |
 | Kıpçak kolu | Karayca |  | tap |  |
 | Kıpçak kolu | Kumukça |  | tap |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | tap |  |
@@ -161,5 +161,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Çulımca |  | tap |  |
 | Sibirya kolu | Kuzey Altayca |  | tap |  |
 
-**Tarihî tanıklar:** Eski Türkçe *tap*; Eski Türkçe *bul*; Karahanlıca *bul*; Kuman-Kıpçakça *tap*; Kuman-Kıpçakça *bul*; Harezm Türkçesi ve Çağatayca *bul*.
+**Tarihî tanıklar:** Eski Türkçe *tap*; Eski Türkçe *bul*; Karahanlıca *bul*; Kuman-Kıpçakça *tap*; Harezm Türkçesi ve Çağatayca *bul*.
 

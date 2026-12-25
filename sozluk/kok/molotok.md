@@ -1,6 +1,6 @@
 # molotok
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`molotok.yaml`](molotok.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`molotok.yaml`](molotok.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çekiç
 - **Köken:** alıntı:ru

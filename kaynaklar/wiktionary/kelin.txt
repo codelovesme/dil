@@ -1,0 +1,67 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+Probably a derivation from {{m|trk-pro|*kälä-||to woo, ask}} or {{m|trk-pro|*kel-||to come}} {{suffix|trk-pro||*n|alt2=*-in}}.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[bride]]
+# [[daughter-in-law]]
+# [[sister-in-law]]
+#: {{meronyms|trk-pro|*küdegü|q1=bridegroom, son-in-law, brother-in-law}}
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|кин}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|kəlin}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|gəlin}}
+**** {{desc|bor=1|klj|gəlin}}
+*** {{desc|ota|كلین|tr=gelin}}
+**** {{desc|gag|gelin}}
+**** {{desc|tr|gelin}}
+**** {{desc|sq|gjelinë|bor=1}}
+** {{desc|slr|kiyn}}
+** {{desc|tk|gelin}}
+* Karluk:
+** {{desc|xqa|كَلِنْ|tr=kelin}}
+*** {{desc|ug|كېلىن}}
+*** {{desc|uz|kelin}}
+**** {{desc|fa|کیلین|tr=kēlīn|bor=1}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|килен}}
+*** {{desc|tt|килен}}
+** West Kipchak:
+*** {{desc|crh|kelin|келин}}
+*** {{desc|krc|келин}}
+*** {{desc|kdr|килен}}
+*** {{desc|jct|келин}}
+*** {{desc|kum|гелин}}
+** East Kipchak:
+*** {{desc|ky|келин}}
+*** {{desc|alt|келин}}
+** South Kipchak:
+*** {{desc|kaa|kelin}}
+*** {{desc|kk|келін}}
+*** {{desc|nog|келин}}
+* Siberian:
+** {{desc|otk|𐰚𐰠𐰤}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|келин}}
+** Yenisei:
+*** {{desc|cjs|келин}}
+** {{desc|atv|келин|килин}}
+{{bottom}}
+
+{{top|trk-pro|Female family members|Marriage}}

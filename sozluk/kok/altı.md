@@ -1,6 +1,6 @@
 # altı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`altı.yaml`](altı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`altı.yaml`](altı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "altı (sayı)"
 - **Ana Türkçe:** *altï
@@ -8,6 +8,14 @@
 - **Kavramlar:** [alti](../temel/alti.yaml)
 - **Etimoloji:** Ana Türkçe *altï. Bütün kollarda (altı, alta, aldı); Çuvaşça ulttă.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [altı](../temel/alti.md) | En çok topluluğun kullandığı | altı | altı |
+| [altı](../temel/alti.md) | Ana Türkçe tahmini | altı | altı |
+| [altı](../temel/alti.md) | En çok kişinin anladığı | altı | altı |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # karak-tügü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karak-tügü.yaml`](karak-tügü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karak-tügü.yaml`](karak-tügü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kirpik
 - **Köken:** türkçe

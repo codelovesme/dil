@@ -4,9 +4,11 @@ anlam: domuz; yaban domuzu
 koken: belirsiz
 kavramlar:
 - domuz
-etimoloji: Tuvaca xavan, Soyotça havan, Sarı Uygurca kawan 'domuz'. Tatarintsev (кагай maddesi) xavan
-  biçimini kaban 'yaban domuzu' ile Moğolca gakai 'domuz' sözünün karışması olarak açıklar.
-kaynak: elegant-lexicon
+etimoloji: Tuvaca xavan, Soyotça havan, Sarı Uygurca kawan 'domuz'. Kaynaklar kök dilinde ayrılıyor. Räsänen
+  (VEWT s. 216) Moğolca gaban 'yaban domuzu' sözünden alıntı sayar; Wiktionary son kaynağı Kitancaya götürür;
+  StarLing Türkçe *KĀpan kurar; Tatarintsev kaban ile Moğolca gakai sözlerinin karışması der. Bu yüzden
+  belirsiz.
+kaynak: elegant-lexicon; rasanen; starling; wiktionary-madde; tatarintsev-tuvaca
 
 taniklar:
   - {dil: duha, bicim: haban, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "pig": haban', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

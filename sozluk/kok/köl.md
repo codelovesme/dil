@@ -1,6 +1,6 @@
 # köl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köl.yaml`](köl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köl.yaml`](köl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "göl"
 - **Ana Türkçe:** *kȫl
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gol](../temel/gol.yaml)
 - **Etimoloji:** Ana Türkçe *kȫl (uzun ö: Sahaca küöl). Oğuz'da göl, Kıpçak-Bulgar kül, Sayan xöl/höl, Çuvaşça külĕ.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [göl](../temel/gol.md) | En çok topluluğun kullandığı | köl | köl |
+| [göl](../temel/gol.md) | Ana Türkçe tahmini | köl | köl |
+| [göl](../temel/gol.md) | En çok kişinin anladığı | köl | köl |
 
 ## Kapsam
 

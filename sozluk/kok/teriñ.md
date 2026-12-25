@@ -1,6 +1,6 @@
 # teriñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teriñ.yaml`](teriñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teriñ.yaml`](teriñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "derin"
 - **Ana Türkçe:** *teriŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [derin](../temel/derin.yaml)
 - **Etimoloji:** Ana Türkçe *teriŋ. Eski Uygurcadan beri; bütün kollarda (tereñ, teren, derin, diriñ); Çuvaşça tarăn.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [derin](../temel/derin.md) | En çok topluluğun kullandığı | tereñ | tereñ |
+| [derin](../temel/derin.md) | Ana Türkçe tahmini | teriñ | teriñ |
+| [derin](../temel/derin.md) | En çok kişinin anladığı | derin | derin |
 
 ## Kapsam
 

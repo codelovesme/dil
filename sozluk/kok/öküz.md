@@ -1,6 +1,6 @@
 # öküz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öküz.yaml`](öküz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öküz.yaml`](öküz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öküz
 - **Ana Türkçe:** *öküŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [okuz](../temel/okuz.yaml)
 - **Etimoloji:** Ana Türkçe *öküŕ 'öküz' (Clauson s. 120; Räsänen s. 370; Wiktionary); Çuvaşça văkăr düzenli r taşır (Fedotov, ВАКАР maddesi). Moğolca üker 'sığır' ve Macarca ökör ile ortaktır. Clauson Toharcadan alıntı olabileceğini düşünür, bu tartışmalıdır; gezgin söz olduğu da söylenmiştir (Wiktionary).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öküz](../temel/okuz.md) | En çok topluluğun kullandığı | öküz | öküz |
+| [öküz](../temel/okuz.md) | Ana Türkçe tahmini | öküz | öküz |
+| [öküz](../temel/okuz.md) | En çok kişinin anladığı | öküz | öküz |
 
 ## Kapsam
 

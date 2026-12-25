@@ -1,6 +1,6 @@
 # mĕnşĕn
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mĕnşĕn.yaml`](mĕnşĕn.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mĕnşĕn.yaml`](mĕnşĕn.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin
 - **Köken:** türkçe

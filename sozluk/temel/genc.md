@@ -5,7 +5,7 @@
 - **Anlam:** Yaşı küçük olan.
 - **İngilizce:** young
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %96 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %97 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yaş](../kok/yaş.md) | türkçe | 0.59 (*yaş*) | Türkiye Türkçesi %0 | Ortak Türkçe (6 hat) | ~133 milyon (%69, *yaş*) | *yāĺ |
+| [yaş](../kok/yaş.md) | türkçe | 0.59 (*yaş*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *yaş*) | *yāĺ |
 | [genç](../kok/genç.md) | belirsiz | seçilemez | | | | *kǟnč |
-| [yigit](../kok/yigit.md) | türkçe | -0.32 (*yiit*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~67 milyon (%34, *yiit*) | *yigit |
+| [yigit](../kok/yigit.md) | türkçe | -0.32 (*yiit*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *yiit*) | *yigit |
 | [cavan](../kok/cavan.md) | alıntı:fa | seçilemez | | | |  |
 | [cahil](../kok/cahil.md) | alıntı:ar | seçilemez | | | |  |
 | [eder](../kok/eder.md) | belirsiz | seçilemez | | | |  |

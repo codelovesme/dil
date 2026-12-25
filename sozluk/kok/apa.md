@@ -1,6 +1,6 @@
 # apa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`apa.yaml`](apa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`apa.yaml`](apa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Salarcada "baba"
 - **Köken:** türkçe

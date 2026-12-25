@@ -6,10 +6,8 @@ kokler:
 - kok: kol-ad
   koken: türkçe
   ana_turkce: '*kol'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; clauson; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/kol-ad.yaml).
-  tarihi:
-    otk: kol
   bicimler:
     aze:
       bicim: kol
@@ -52,10 +50,12 @@ kokler:
 - kok: elig
   koken: türkçe
   ana_turkce: '*ẹlig'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman; clauson; wilkens-eski-uygurca; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/elig.yaml).
   tarihi:
     qwm: el
+    otk: elig
+    xqa: elig
   bicimler:
     aze: äl
     chv: ală
@@ -64,5 +64,17 @@ kokler:
     tur: el
     tuk: el
     sah: ilii
+    crh:
+      bicim: el
+      tercih: 0.5
+    slr:
+      bicim: el
+      tercih: 0.5
+    ybe:
+      bicim: elığ
+      tercih: 0.5
+    klj:
+      bicim: äl
+      miras: true
 yok: []
 tarihi_yok: []

@@ -1,6 +1,6 @@
 # kuşgaç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuşgaç.yaml`](kuşgaç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuşgaç.yaml`](kuşgaç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** serçe; küçük kuş
 - **Köken:** türkçe

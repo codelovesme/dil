@@ -1,6 +1,6 @@
 # tügün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tügün.yaml`](tügün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tügün.yaml`](tügün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düğüm
 - **Ana Türkçe:** *tügün
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dugum](../temel/dugum.yaml)
 - **Etimoloji:** Ana Türkçe *tüg- 'düğümlemek' fiilinden *tügün 'düğüm' (Clauson s. 484; Nişanyan; Räsänen s. 503; Wiktionary, düğüm ve түйін maddeleri). Türkçe düğüm ve Uygurca tügüm -m ekiyledir. Çuvaşça tĕvĕ aynı fiildendir (Räsänen).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düğüm](../temel/dugum.md) | En çok topluluğun kullandığı | tüyün | tüyün |
+| [düğüm](../temel/dugum.md) | Ana Türkçe tahmini | tügün | tügün |
+| [düğüm](../temel/dugum.md) | En çok kişinin anladığı | tügüm | tügüm |
 
 ## Kapsam
 

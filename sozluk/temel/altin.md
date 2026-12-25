@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **altun** | altın | [altun](../kok/altun.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **altun** | altın | [altun](../kok/altun.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **altun** | altun | [altun](../kok/altun.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **altın** | altın | [altun](../kok/altun.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [altun](../kok/altun.md) (seviye 0), [kızıl](../kok/kızıl.md) (seviye 0), [kömüş](../kok/kömüş.md) (seviye 0), [tilla](../kok/tilla.md) (seviye 0) |
 
@@ -23,8 +23,8 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [altun](../kok/altun.md) | türkçe | 0.93 (*altun*) | Kaşkayca %0 | Ana Türkçe (2 hat) | ~183 milyon (%94, *altın*) | *altūn |
-| [kızıl](../kok/kızıl.md) | türkçe | -0.45 (*kızıl*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *kızıl*) | *kïŕïl |
-| [kömüş](../kok/kömüş.md) | türkçe | -0.42 (*kömüs*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *kömüs*) | *kümüĺ |
+| [kızıl](../kok/kızıl.md) | türkçe | -0.44 (*kızıl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~112 milyon (%58, *kızıl*) | *kïŕïl |
+| [kömüş](../kok/kömüş.md) | türkçe | -0.42 (*kömüs*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *kömüs*) | *kümüĺ |
 | [tilla](../kok/tilla.md) | alıntı:fa | seçilemez | | | |  |
 
 **Büyük topluluklarda *altun* biçiminin anlaşılırlığı:** Kaşkayca %0, Sahaca %0, Azerbaycan Türkçesi %50, Çuvaşça %85, Özbekçe %85, Tuvaca %88, Türkiye Türkçesi %92, Gagavuzca %92, Türkmence %92, Tatarca %92, Karaçay-Malkarca %92, Karakalpakça %92, Sibirya Tatarcası %92, Kırgızca %92, Başkurtça %93, Kırım Tatarcası %93, Kumukça %93, Kazakça %93, Irak Türkmencesi %100, Uygurca %100.

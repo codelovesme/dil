@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-ar](../kok/ek-ar.md) | türkçe | 0.96 (*ar*) | Tatarca %81 | Ortak Türkçe (4 hat) | ~188 milyon (%97, *ar*) | *-Ar |
+| [ek-ar](../kok/ek-ar.md) | türkçe | 0.96 (*ar*) | Tatarca %81 | Ana Türkçe (bilimsel kuruluş) | ~188 milyon (%97, *ar*) | *-Ar |
 
 **Büyük topluluklarda *ar* biçiminin anlaşılırlığı:** Tatarca %81, Başkurtça %81, Karaçay-Malkarca %81, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Sahaca %100, Tuvaca %100.
 

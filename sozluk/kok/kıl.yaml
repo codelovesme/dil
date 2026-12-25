@@ -8,7 +8,7 @@ kavramlar:
 - yap
 etimoloji: 'Ana Türkçe *kïl-; Eski Türkçenin asıl ''yapmak'' fiili. Bugün Özbekçe ve Tuvacada asıl,
   öteki dillerde yardımcı fiil. '
-kaynak: savelyev-turkic; northeuralex; wilkens-eski-uygurca
+kaynak: savelyev-turkic; northeuralex; wilkens-eski-uygurca; clauson; starling
 
 taniklar:
   - dil: otk
@@ -22,9 +22,18 @@ taniklar:
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: anlamı "to do"; tatoeba uzb_sentences: 4 kez; UD_Uzbek-UzUDT/UT: baş biçim; NorthEuraLex ''make'': qilmoq', bicim: kil, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; northeuralex, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, northeuralex], anlam: [savelyev-turkic, apertium, northeuralex]}}
   - {dil: uig, bicim: kil, yazi: قىل, kaynak: tatoeba; universal-dependencies, atif: 'tatoeba uig_sentences: 32 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [tatoeba, universal-dependencies]}}
   - {dil: kir, bicim: kıl, yazi: кыл, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-kir.kir.lexc: anlamı "do, make"; tatoeba kir_sentences: 1 kez; UD_Kyrgyz-KTMU/TueCL: baş biçim', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba, universal-dependencies], anlam: [apertium]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: kıl, atif: 'Clauson 1972, madde kıl- (Kaş. II 25)', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: kıl, atif: 'Clauson 1972, madde kıl- (KB)', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: kıl, atif: 'Clauson 1972, madde kıl-; Qutb 147', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: kıl, atif: 'Clauson 1972, madde kıl-; San. 297v. 27; Vel. 332', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: clauson, bicim: kıl, atif: 'Clauson 1972, madde kıl- (CCG; Grønbech 206)', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: kıl, atif: 'Clauson 1972, madde kıl-; TTS I 457', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sty-baraba, bicim: kıl, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: kıl, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: kıl, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kim, bicim: kıl, kaynak: savelyev-turkic, atif: rassadin1971;rassadin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  sty-baraba: yerine et (et)
   alt: yerine et (et)
   aze: yerine et (et)
   gag: yerine et (et)
@@ -35,14 +44,11 @@ yok:
   ybe: yerine et (et)
   cjs: yerine et (et)
   tur: yerine et (et)
-  atv: yerine taza (yasa)
   kaa: yerine jasa (yasa)
-  kdr: yerine yasa (yasa)
   kaz: yerine jasa (yasa)
   nog: yerine yasa (yasa)
   slr: yerine yasa (yasa)
   tat: yerine yasa (yasa)
-  kim: yerine çaasa (yasa)
   tuk: yerine yasa (yasa)
   bak: yerine eşlä (işle)
   dlg: yerine oñor (oñor)

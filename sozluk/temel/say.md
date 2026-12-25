@@ -5,7 +5,7 @@
 - **Anlam:** Saymak.
 - **İngilizce:** count
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sana](../kok/sana.md) | türkçe | 0.82 (*sana*) | Türkiye Türkçesi %0 | Ortak Türkçe (7 hat) | ~134 milyon (%69, *sana*) | *sana- |
-| [say](../kok/say.md) | türkçe | -0.14 (*say*) | Türkmence %0 | Ortak Türkçe (4 hat) | ~156 milyon (%81, *say*) | *sā- |
+| [sana](../kok/sana.md) | türkçe | 0.84 (*sana*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~137 milyon (%70, *sana*) | *sana- |
+| [say](../kok/say.md) | türkçe | -0.16 (*say*) | Türkmence %0 | Ana Türkçe (bilimsel kuruluş) | ~155 milyon (%80, *say*) | *sā- |
 | [aağ](../kok/aağ.md) | türkçe | -0.38 (*aağ*) | Türkiye Türkçesi %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *aağ*) |  |
 
 **Büyük topluluklarda *sana* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Sahaca %0, Başkurtça %94, Türkmence %100, Tatarca %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Tuvaca %100.

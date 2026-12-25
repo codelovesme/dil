@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **balta** | balta | [baltu](../kok/baltu.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **baltu** | baltı | [baltu](../kok/baltu.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **baltu** | baltu | [baltu](../kok/baltu.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **balta** | balta | [baltu](../kok/baltu.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [baltu](../kok/baltu.md) (seviye 0), [süge](../kok/süge.md) (seviye 0), [täbär](../kok/täbär.md) (seviye 0) |
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [baltu](../kok/baltu.md) | türkçe | 0.94 (*balta*) | Horasan Türkçesi %0 | Ana Türkçe (2 hat) | ~189 milyon (%98, *balta*) | *baltu |
+| [baltu](../kok/baltu.md) | türkçe | 0.93 (*balta*) | Horasan Türkçesi %0 | Ana Türkçe (2 hat) | ~189 milyon (%98, *balta*) | *baltu |
 | [süge](../kok/süge.md) | alıntı:mn | seçilemez | | | |  |
 | [täbär](../kok/täbär.md) | alıntı:fa | seçilemez | | | |  |
 
@@ -94,7 +94,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | balta | balta | balta | balta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | malta | malta | malta | malta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | malta | malta | malta | malta |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | bolta | palta | bolta |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | palta | palta | bolta |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | bolta | bolta | bolta | bolta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bolta | bolta | bolta | bolta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | palta | palta | palta |  |

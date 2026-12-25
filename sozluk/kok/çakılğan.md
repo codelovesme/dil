@@ -1,6 +1,6 @@
 # çakılğan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çakılğan.yaml`](çakılğan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çakılğan.yaml`](çakılğan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** alıntı:mn

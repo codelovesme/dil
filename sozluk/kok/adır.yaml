@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: adır
+anlam: ayırmak
+koken: türkçe
+ana_turkce: '*adïr-'
+kavramlar:
+- bol-fiil
+etimoloji: Ana Türkçe *adïr- 'ayırmak' (Wiktionary; Clauson *ad- ettirgeni). 'Bölmek' yan anlamdır; Çuvaşçada
+  günlük kelime.
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; starling; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: adır, atif: 'Clauson 1972, s. 66, madde adır-; TT III 168; USp. 13', anlam: ayırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: adır, atif: 'Wilkens 2021, madde adır- ''trennen, abtrennen''', anlam: ayırmak, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: adır, atif: 'Clauson 1972, s. 66 (Kaş. I 177)', anlam: ayırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: adır, atif: 'Clauson 1972, s. 66 (KB 329)', anlam: ayırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: ayır, atif: 'Grønbech, Kuman sözlüğü, madde ayır-; 52, 1-3', anlam: ayırmak, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: ayır, atif: 'Clauson 1972, s. 66-67 (İd. 27)', anlam: ayırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: ayır, atif: 'Clauson 1972, s. 66-67 (San. 54v. 11)', anlam: ayırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: ayır, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: anlamı "separate"; apertium-tur-tat: аер; NorthEuraLex 881_divide; Wiktionary, ''bölmek'' maddesi; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: gag, bicim: ayır, kaynak: apertium; starling, atif: 'apertium-gag.gag.lexc: sözlükte var; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: aze, bicim: ayır, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-aze.aze.lexc: anlamı "separate"; apertium-tur-aze: ayır; Wiktionary, ''уйӑр'' maddesi; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: tuk, bicim: ayır, yazi: aýyr, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tuk.tuk.lexc: sözlükte var; Wiktionary, ''уйӑр'' maddesi; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kum, bicim: ayır, yazi: айыр, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "отмежевать, отделить, переделить, обособить, разделить, отличить"; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: krc, bicim: ayır, yazi: айыр, kaynak: apertium; starling, atif: 'apertium-krc.krc.lexc: sözlükte var; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: nog, bicim: ayır, yazi: айыр, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: anlamı "separate"; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kaz, bicim: ayır, yazi: айыр, kaynak: apertium; starling, atif: 'apertium-kaz.kaz.lexc: anlamı "divide,seperate/отделять,различать,отнимать"; apertium-kaz-rus: разделить; apertium-kaz-tat: аер; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kaa, bicim: ayır, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: айыр; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kir, bicim: ayır, yazi: айыр, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: ayır; Wiktionary, ''уйӑр'' maddesi; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: tat, bicim: ayır, yazi: аер, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: anlamı "to separate"; apertium-tat-eng: divide; apertium-tat-rus: разделить; apertium-tur-tat: ayır; apertium-kaz-tat: айыр; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: bak, bicim: ayır, yazi: айыр, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: аер; Wiktionary, ''уйӑр'' maddesi; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: uzb, bicim: ayir, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, ''уйӑр'' maddesi; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: sah, bicim: atır, yazi: атыр, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''уйӑр'' maddesi; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: tyv, bicim: adır, yazi: адыр, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: sözlükte var; StarLing turcet, *adɨ-r-', anlam: ayırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kjh, bicim: azır, kaynak: starling, atif: 'StarLing turcet, *adɨ-r-', anlam: ayırmak, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: azır, kaynak: starling, atif: 'StarLing turcet, *adɨ-r-', anlam: ayırmak, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kim, bicim: adır, kaynak: starling, atif: 'StarLing turcet, *adɨ-r-', anlam: ayırmak, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: uyăr, yazi: уйӑр, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: anlamı "разделить"; apertium-chv-tur: böl; apertium-chv-tat: бүл; NorthEuraLex 881_divide', not: 'Günlük kelime. Miras karşılığı -r- olmalıydı (*d > r: ura ''ayak'', xur ''koymak''); -y- sesi yüzünden ödünç yazıldı. Wiktionary ise Ana Türkçeden getirir, ödünç olduğunu söyleyen kaynak okunmadı.', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+
+yok:
+  crh: yerine böl (böl)
+  kdr: yerine böl (böl)
+  uig: yerine böl (böl)
+  alt: yerine böl (böl)
+  klj: yerine biel (böl)
+tarihi_yok: {}

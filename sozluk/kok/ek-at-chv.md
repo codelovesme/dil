@@ -1,6 +1,6 @@
 # ek-at-chv
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-at-chv.yaml`](ek-at-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-at-chv.yaml`](ek-at-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "şimdiki zaman eki -At"
 - **Köken:** türkçe

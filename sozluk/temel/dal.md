@@ -5,14 +5,14 @@
 - **Anlam:** Dal (ağaç).
 - **İngilizce:** branch
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %60 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **butak** | butak | [butık](../kok/butık.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **butık** | butuk | [butık](../kok/butık.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **butık** | butık | [butık](../kok/butık.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **butak** | butak | [butık](../kok/butık.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [butık](../kok/butık.md) (seviye 0), [talak](../kok/talak.md) (seviye 0), [çukko](../kok/çukko.md) (seviye 0), [turat](../kok/turat.md) (seviye 0) |
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [butık](../kok/butık.md) | türkçe | 0.91 (*butak*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~169 milyon (%87, *butak*) | *butak |
+| [butık](../kok/butık.md) | türkçe | 0.89 (*butak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~169 milyon (%87, *butak*) | *butak |
 | [talak](../kok/talak.md) | türkçe | -0.48 (*talak*) | Çuvaşça %0 | Dolganca (1 hat) | ~0 milyon (%0, *talak*) |  |
-| [çukko](../kok/çukko.md) | türkçe | -0.44 (*çukko*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%36, *çukko*) |  |
-| [turat](../kok/turat.md) | türkçe | -0.34 (*turat*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *turat*) |  |
+| [çukko](../kok/çukko.md) | türkçe | -0.43 (*çukko*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *çukko*) |  |
+| [turat](../kok/turat.md) | türkçe | -0.33 (*turat*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *turat*) |  |
 
 **Büyük topluluklarda *butak* biçiminin anlaşılırlığı:** Çuvaşça %0, Kırım Tatarcası %88, Tuvaca %88, Azerbaycan Türkçesi %90, Başkurtça %95, Uygurca %95, Türkiye Türkçesi %95, Gagavuzca %95, Tatarca %95, Karakalpakça %95, Sibirya Tatarcası %95, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Kırgızca %100.
 

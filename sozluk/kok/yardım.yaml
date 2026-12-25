@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yardım
+anlam: yardım
+koken: belirsiz
+kavramlar:
+- yardim
+etimoloji: Kaynaklar kök dilinde ayrılıyor. ESTJa (IV 142-143) araştırmacıların çoğunun Farsça yār 'dost,
+  yardımcı' sözünden türettiğini yazar; Clauson (madde yartım) ve Räsänen (s. 190) da böyle düşünür. Vámbéry
+  ve Eren sözü Türkçe yar- 'yararlı olmak' fiiline bağlar. Uzlaşma olmadığı için belirsiz yazıldı.
+kaynak: clauson; wiktionary-madde; northeuralex; apertium; estja; rasanen
+
+taniklar:
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: yardım, atif: 'Tarama Sözlüğü, madde yardımlu, yardımlanmak', not: Yalnız türevleri madde başıdır., denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: yardım, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "help"; NorthEuraLex 250_help; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: yardım, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: anlamı "help"; NorthEuraLex 250_help; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: gag, bicim: yardım, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: Apertium anlamı yazmıyor., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: yardım, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "помощь"; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: yardam, yazi: ýardam, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: krc, bicim: cardam, yazi: джардам, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "помощь"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: yardam, yazi: ярдам, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "помощь"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: järdem, yazi: жәрдем, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "help"; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: järdem, yazi: járdem, kaynak: apertium, atif: 'apertium-kaz-kaa: жәрдем', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: jardam, yazi: жардам, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "help"; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tat, bicim: yärdäm, yazi: ярдәм, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat-rus: ярдәм; NorthEuraLex 250_help; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: yarzam, yazi: ярҙам, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat-bak: ярдәм; NorthEuraLex 250_help; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: yordam, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "help, aid"; NorthEuraLex 250_help; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: yardäm, yazi: ياردەم, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig-tur: yardım; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  kum: yerine boluş (boluş)
+  alt: yerine boluş (boluş)
+  kjh: yerine polıs (boluş)
+  tyv: yerine duza (duza)
+  chv: yerine pulăş (boluş)
+  sah: yerine kömö (kömek)
+  dlg: yerine kömö (kömek)
+  klj: yerine kömäk (kömek)
+  slr: yerine bañna (bañna)
+  atv: yerine momoçı (momoçı)
+tarihi_yok: {}

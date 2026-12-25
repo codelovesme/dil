@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yıldam
+anlam: hızlı, çevik
+koken: türkçe
+kavramlar:
+- cabuk
+etimoloji: Wiktionary (Çağatayca ایلدام maddesi) Türkçe sayar, olasılıkla *yïl- 'kaymak' fiilinden; Moğolca
+  жалдам'ı Türkçeden alıntı gösterir. Kazakça maddesinde Rustemov'un Farsça önerisi (jald) anılır ve reddedilir.
+  Clauson'da madde yoktur; ilk tanık Çağatayca. Sahaca sııdam düzenli y- > s- gösterir.
+kaynak: wiktionary-sozluk; apertium; seyh-suleyman-durgut
+
+taniklar:
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: ildam, atif: 'Şeyh Süleyman Lügati, madde ildam', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: kir, bicim: ıldam, yazi: ылдам, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: hızlı; Wiktionary, ''fast'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: jıldam, yazi: жылдам, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-kaz-rus: быстрый; Wiktionary, ''ایلدام'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: jıldam, yazi: jıldam, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: жылдам', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: yıldam, yazi: йылдам, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: ildam, yazi: ئىلدام, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: sözlükte var; Wiktionary, ''quick'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: ildam, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var', not: 'Wiktionary ''hızlı, çevik'' anlamını verir (ildam maddesi).', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: yıldam, yazi: ýyldam, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ایلدام'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: ıltam, yazi: ылтам, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''quick'' maddesinin çeviri tablosu; Wiktionary, ''ایلدام'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: sah, bicim: sııdam, yazi: сыыдам, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: sözlükte var; Wiktionary, ''ایلدام'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: yălttam, yazi: йӑлттам, kaynak: apertium, atif: 'apertium-chv-tat: тиз', not: Bu köke bağlanması ses benzerliğine dayanır; kaynakla gösterilmedi. Miras mı ödünç mü belirsiz., kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  cjs: yerine tabırak (tavrak)
+  kim: yerine dıırak (tavrak)
+  kdr: yerine terk (terk)
+  krc: yerine terk (terk)
+  aze: yerine tez (tez-çabuk)
+  nog: yerine tez (tez-çabuk)
+  kum: yerine tez (tez-çabuk)
+  crh: yerine tez (tez-çabuk)
+  tat: yerine tiz (tez-çabuk)
+  tur: yerine çabuk (çabuk)
+  gag: yerine çabuk (çabuk)
+  tyv: yerine dürgen (türgen)
+tarihi_yok: {}

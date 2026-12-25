@@ -1,6 +1,6 @@
 # udı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`udı.yaml`](udı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`udı.yaml`](udı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "uyumak"
 - **Ana Türkçe:** *udï-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [uyu](../temel/uyu.yaml)
 - **Etimoloji:** Ana Türkçe *udï-; Eski Türkçe udı-. -d- dillere göre y (uyu-), z (uzu-, Hakas, Şor, Çulım, Sarı Uygur), d (udu-, Sayan), t (utuy-, Saha) olur. Birçok dilde uyku adından türeyen uykıla-/ukla-/yukla- 'uyumak' asıl fiil olmuştur; aynı kökte toplandı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [uyu-](../temel/uyu.md) | En çok topluluğun kullandığı | udu | udu |
+| [uyu-](../temel/uyu.md) | Ana Türkçe tahmini | udı | udı |
+| [uyu-](../temel/uyu.md) | En çok kişinin anladığı | uyu | uyu |
 
 ## Kapsam
 

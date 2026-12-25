@@ -1,20 +1,27 @@
 # ak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ak.yaml`](ak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ak.yaml`](ak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ak, beyaz"
 - **Ana Türkçe:** *āk
 - **Köken:** türkçe
 - **Kavramlar:** [ak](../temel/ak.yaml)
-- **Etimoloji:** Ana Türkçe *āk. Neredeyse bütün dillerde; Azerbaycan ağ, Özbek ok, Hakas ax. Türkiye Türkçesinde Arapça beyaz yaygınlaşmış.
-- **En eski tanık:** 14. yy
+- **Etimoloji:** Ana Türkçe *āk (Wiktionary: 'ak, beyaz'). Clauson'a göre asıl anlamı hayvan donunun rengidir, genel 'beyaz' için ürüñ kullanılırdı (1 a:k; Orhun yazıtlarında ak at, ak adgır). DLT I 81: Oğuzlar her beyaz şeye ak der, öbür Türkler yalnız ata. Bugün neredeyse bütün dillerde 'beyaz'.
+- **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ak](../temel/ak.md) | En çok topluluğun kullandığı | ak | ak |
+| [ak](../temel/ak.md) | En çok kişinin anladığı | ak | ak |
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 2/7 · tanık 28 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓19 ◑1 ◐8**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 4/7 · tanık 30 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓19 ◑1 ◐10**
 
-- ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
 - · Volga Bulgarcası, 10-14. yy
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
 - ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (1 tanık)
@@ -31,6 +38,8 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
+| 8.–14. yy | Eski Türkçe |  | **ak** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 1 a:k; Kül Tigin D 35-36 | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **ak** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 1 a:k; Kaş. I 81 | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **ak** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde ah | ✓ doğrulandı |
 | 16.–19. yy | Türkiye Türkçesi |  | **ak** | آق | Osmanlı Türkçesi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/āk; sayfanın kaynakları: dlt | ◑ kısmen |
 
@@ -81,5 +90,6 @@ Notlar:
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 9 tanık
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 6 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 1 tanık

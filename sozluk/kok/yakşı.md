@@ -1,25 +1,32 @@
 # yakşı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yakşı.yaml`](yakşı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yakşı.yaml`](yakşı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "iyi, güzel"
 - **Ana Türkçe:** *yakšï
 - **Köken:** türkçe
 - **Kavramlar:** [iyi](../temel/iyi.yaml)
-- **Etimoloji:** yakşı 'iyi'; Kıpçak, Karluk, Altay ve Hakas dillerinde ve Azerbaycan Türkçesinde asıl 'iyi' kelimesi (jakşı, çaxsı, daxşı).
-- **En eski tanık:** 13. yy
+- **Etimoloji:** Ana Türkçe *yakšï (Wiktionary): yakış- 'yakışmak' fiilinden (Clauson, madde yaxşı:); ilk anlamı 'uygun, güzel'dir ve 11. yüzyıldan önce görülmez. Kıpçak, Karluk, Altay ve Hakas dillerinde ve Azerbaycan Türkçesinde asıl 'iyi' sözü.
+- **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iyi](../temel/iyi.md) | En çok topluluğun kullandığı | yaxşı | **yakşı** |
+| [iyi](../temel/iyi.md) | En çok kişinin anladığı | yaxşı | **yakşı** |
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 2/7 · tanık 25 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓13 ◑1 ◐11**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 5/7 · tanık 29 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓13 ◑1 ◐15**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
 - · Volga Bulgarcası, 10-14. yy
-- ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
+- ✓ Harezm ve Altın Orda Türkçesi, 13-14. yy (1 tanık)
 - ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (1 tanık)
 - ✓ Eski Anadolu Türkçesi, 13-15. yy (1 tanık)
-- ✗ Çağatayca, 15-19. yy
+- ✓ Çağatayca, 15-19. yy (1 tanık)
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
@@ -31,8 +38,12 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
+| 11. yy | Karahanlıca |  | **yaxşı** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yaxşı: (Kaş. III 32) | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **yaxşı** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yaxşı:; KB 275 | ◐ tek kaynak |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **yaxşı** | یخشی | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — Wiktionary Reconstruction:Proto-Turkic/yakšï; sayfanın kaynakları: clauson, nisanyan, rasanen | ◑ kısmen |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **yakşı** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde yakşı | ✓ doğrulandı |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **yaxşı** |  | Harezm Türkçesi metinleri (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yaxşı:; Qutb 64 | ◐ tek kaynak |
+| 15.–19. yy | Harezm Türkçesi ve Çağatayca |  | **yaxşı** |  | Çağatayca metinler (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yaxşı:; San. 326v. 26 | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -81,6 +92,7 @@ Notlar:
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 10 tanık
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 5 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 4 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 4 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 1 tanık
 - [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) — 1 tanık

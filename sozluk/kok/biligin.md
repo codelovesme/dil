@@ -1,6 +1,6 @@
 # biligin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`biligin.yaml`](biligin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`biligin.yaml`](biligin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimdi
 - **Köken:** belirsiz

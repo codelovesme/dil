@@ -1,6 +1,6 @@
 # tatlı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tatlı.yaml`](tatlı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tatlı.yaml`](tatlı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tatlı"
 - **Ana Türkçe:** *tātlïg
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tatli](../temel/tatli.yaml)
 - **Etimoloji:** tat 'tat' + -lığ. Eski Uygurca tatığlığ, DLT tatlığ; bugün Oğuz, Kıpçak, Kırgız ve Sibirya dillerinde (tatlı, tätti, tattuu, tadılığ).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tatlı](../temel/tatli.md) | En çok topluluğun kullandığı | tatlik | **tatlık** |
+| [tatlı](../temel/tatli.md) | Ana Türkçe tahmini | tatığlığ | tatığlığ |
+| [tatlı](../temel/tatli.md) | En çok kişinin anladığı | tatlı | tatlı |
 
 ## Kapsam
 

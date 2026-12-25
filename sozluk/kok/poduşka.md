@@ -1,6 +1,6 @@
 # poduşka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`poduşka.yaml`](poduşka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`poduşka.yaml`](poduşka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yastık
 - **Köken:** alıntı:ru

@@ -5,7 +5,7 @@
 - **Anlam:** Çocuk.
 - **İngilizce:** child
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,15 +22,15 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bala](../kok/bala.md) | türkçe | 0.44 (*bala*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~133 milyon (%69, *bala*) | *bāla |
-| [uşak](../kok/uşak.md) | türkçe | -0.39 (*uşak*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~123 milyon (%63, *uşak*) |  |
+| [bala](../kok/bala.md) | türkçe | 0.44 (*bala*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~137 milyon (%71, *bala*) | *bāla |
+| [uşak](../kok/uşak.md) | türkçe | -0.40 (*uşak*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~124 milyon (%64, *uşak*) |  |
 | [çocuk](../kok/çocuk.md) | türkçe | -0.43 (*çocuk*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%72, *çocuk*) |  |
-| [çaga](../kok/çaga.md) | türkçe | -0.41 (*çaga*) | Çuvaşça %0 | Türkmence (1 hat) | ~91 milyon (%47, *çaga*) |  |
+| [çaga](../kok/çaga.md) | türkçe | -0.41 (*çaga*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *çaga*) |  |
 | [oğul](../kok/oğul.md) | türkçe | seçilemez | | | | *ogul |
-| [uruğ](../kok/uruğ.md) | türkçe | -0.41 (*çaş uruğ*) | Çuvaşça %0 | Sayan (2 hat) | ~43 milyon (%22, *çaş uruğ*) | *urug |
-| [aça](../kok/aça.md) | türkçe | -0.37 (*aça*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *aça*) |  |
+| [uruğ](../kok/uruğ.md) | türkçe | -0.41 (*çaş uruğ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~34 milyon (%18, *uruğ*) | *urug |
+| [aça](../kok/aça.md) | türkçe | -0.36 (*aça*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *aça*) |  |
 | [käç](../kok/käç.md) | türkçe | -0.49 (*käç*) | Çuvaşça %0 | Çulımca (1 hat) | ~55 milyon (%28, *käç*) |  |
-| [mula](../kok/mula.md) | türkçe | -0.45 (*mula*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%37, *mula*) |  |
+| [mula](../kok/mula.md) | türkçe | -0.45 (*mula*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *mula*) |  |
 
 - ⚠ Salarca'daki *bala* biçimi Uygurca'dan ödünç olabilir; kök yaşında sayılmadı.
 

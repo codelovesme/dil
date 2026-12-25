@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*kol'
 kavramlar:
 - el
-etimoloji: Ana Türkçe *kol 'kol'. Kıpçak, Karluk ve Sibirya dillerinde hem 'kol' hem 'el';
-  Oğuz dillerinde yalnız 'kol'.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca
+etimoloji: 'Ana Türkçe *kol. Clauson: asıl anlamı ''üst kol'', el ve ön kol için elig kullanılırdı; Kâşgarlı
+  da ''üst kol'' diye açıklar. StarLing eski metinlerde yalnız ''kol'' anlamını gösterir, ''el''i Çağataycadan
+  başlatır. Wiktionary Ana Türkçe için iki anlamı birlikte verir (''kol; el''). Kıpçak, Karluk ve Sibirya
+  dillerinde bugün hem ''kol'' hem ''el'', Oğuz dillerinde yalnız ''kol''.'
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; clauson; starling
 
 taniklar:
   - dil: otk

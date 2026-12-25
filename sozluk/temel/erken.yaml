@@ -1,0 +1,68 @@
+kavram: erken
+ingilizce: early
+anlam: Vaktinden ya da alışılandan önce.
+dogrulandi: false
+kokler:
+- kok: erte
+  koken: türkçe
+  ana_turkce: '*ẹrte'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly;
+    starling; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/erte.yaml).
+  tarihi:
+    otk: erte
+    xqa: erte
+    qwm: erte
+  bicimler:
+    kaz: erte
+    kir: erte
+    kaa: erte
+    nog: erte
+    kum: erte
+    krc: ertde
+    crh: erte
+    kdr: erte
+    tat: irtä
+    bak: irtä
+    uzb: erta
+    alt: erte
+    tyv: erte
+    ybe: erte
+    sah: erdä
+- kok: er-erken
+  koken: türkçe
+  ana_turkce: '*ẹ̄r'
+  kaynak: starling; wiktionary-ana-turkce; dankoff-kelly; apertium; yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/er-erken.yaml).
+  tarihi:
+    xqa: erken
+    eski-anadolu: er
+    chg: ir
+  bicimler:
+    tur: erken
+    aze: erkän
+    gag: erken
+    tuk: ir
+    slr: er
+    chv:
+      bicim: ir
+      miras: true
+    dlg: erçin
+- kok: baldur
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/baldur.yaml).
+  bicimler:
+    uig: baldur
+- kok: burun
+  koken: türkçe
+  ana_turkce: '*burun'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; northeuralex; gronbech-kuman; wilkens-eski-uygurca;
+    dankoff-kelly; abuska-guzeldir; elegant-lexicon; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/burun.yaml).
+  bicimler:
+    uig:
+      bicim: burun
+      tercih: 0.5
+yok: []
+tarihi_yok: []

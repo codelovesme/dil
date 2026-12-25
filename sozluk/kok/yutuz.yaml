@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yutuz
+anlam: karı, evli kadın
+koken: türkçe
+kavramlar:
+- kari
+etimoloji: Göktürkçe ve Eski Uygurca yutuz 'karı' (Clauson; ilk ünlüsü o da olabilir). Daha eskisi ve
+  türetmesi bilinmiyor; bugün yaşamıyor.
+kaynak: clauson; wilkens-eski-uygurca
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yutuz, atif: 'Clauson 1972, madde yutuz; Bilge Kağan Doğu 24, Doğu 38; Irk Bitig 29', anlam: karı, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yutuz, atif: 'Wilkens 2021, madde yutuz (Ehefrau)', anlam: karı, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+
+yok: {}
+tarihi_yok: {}

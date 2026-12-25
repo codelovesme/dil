@@ -1,6 +1,6 @@
 # tamır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tamır.yaml`](tamır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tamır.yaml`](tamır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "damar; kök"
 - **Ana Türkçe:** *tamïr
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kok-bitki](../temel/kok-bitki.yaml)
 - **Etimoloji:** tamır 'damar'; Kıpçak, Kırgız ve Uygur dillerinde 'kök' de; Çuvaşça tımar.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kök](../temel/kok-bitki.md) | En çok topluluğun kullandığı | tamır | tamır |
 
 ## Kapsam
 

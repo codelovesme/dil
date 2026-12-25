@@ -5,7 +5,7 @@
 - **Anlam:** Günün gün batımından geceye kadarki bölümü.
 - **İngilizce:** evening
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %59 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [keçe](../kok/keçe.md) | türkçe | 0.39 (*keç*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~93 milyon (%48, *keç*) | *kēčä |
+| [keçe](../kok/keçe.md) | türkçe | 0.39 (*keç*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~96 milyon (%49, *keç*) | *kēčä |
 | [akşam](../kok/akşam.md) | alıntı:sogd | seçilemez | | | |  |
-| [iñir](../kok/iñir.md) | türkçe | -0.44 (*iñir*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~87 milyon (%45, *iñir*) |  |
+| [iñir](../kok/iñir.md) | türkçe | -0.44 (*iñir*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~88 milyon (%45, *iñir*) |  |
 
 **Büyük topluluklarda *keç* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Özbekçe %0, Uygurca %0, Sahaca %70, Tuvaca %75, Başkurtça %79, Çuvaşça %83, Tatarca %88, Kazakça %92, Karakalpakça %92, Kırgızca %100.
 

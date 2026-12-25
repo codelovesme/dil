@@ -5,7 +5,7 @@
 - **Anlam:** Birlikte olma, araç (ile, -la).
 - **İngilizce:** with
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [birle](../kok/birle.md) | türkçe | 0.80 (*bile*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~160 milyon (%82, *bile*) | *birle |
-| [nan](../kok/nan.md) | türkçe | -0.31 (*-nan*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~107 milyon (%55, *-nan*) |  |
+| [birle](../kok/birle.md) | türkçe | 0.81 (*bile*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~160 milyon (%82, *bile*) | *birle |
+| [nan](../kok/nan.md) | türkçe | -0.31 (*nen*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~111 milyon (%57, *-nan*) |  |
 
 **Büyük topluluklarda *bile* biçiminin anlaşılırlığı:** Gagavuzca %0, Sahaca %0, Kazakça %53, Başkurtça %57, Karakalpakça %62, Kırgızca %62, Çuvaşça %72, Tatarca %78, Kumukça %78, Azerbaycan Türkçesi %81, Karaçay-Malkarca %81, Sibirya Tatarcası %85, Özbekçe %85, Uygurca %85, Türkiye Türkçesi %88, Kırım Tatarcası %88, Türkmence %90, Tuvaca %100.
 
@@ -106,7 +106,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | nan | nan | nan | nan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | nan | nan | nan | nan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | bile | *bile* (birle) | *bile* (birle) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | bile ↑ | bile ↑ | bile ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | pilin | pilin | pilin | pilin |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | bile | bile | bile |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | bile | bile | bile |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | bile | bile | bile | bile |
@@ -139,7 +139,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Salarca |  | -la |  |
 | Kıpçak kolu | Tatarca |  | belän |  |
 | Kıpçak kolu | Başkurtça |  | menän |  |
-| Kıpçak kolu | Kırım Tatarcası |  | ile |  |
+| Kıpçak kolu | Kırım Tatarcası |  | ile | nen (tercih 0.5) |
 | Kıpçak kolu | Karayca |  | bıla |  |
 | Kıpçak kolu | Kumukça |  | bulan |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | bla |  |
@@ -153,6 +153,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Karluk kolu | Uygurca |  | bilän |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  | nan |
 | Sibirya kolu | Dolganca |  |  | nan |
+| Sibirya kolu | Sarı Uygurca |  | pilin |  |
 | Sibirya kolu | Tuvaca |  | bile |  |
 | Sibirya kolu | Tofaca |  | bile |  |
 | Sibirya kolu | Hakasça |  |  | -nañ |

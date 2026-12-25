@@ -1,6 +1,6 @@
 # bil
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bil.yaml`](bil.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bil.yaml`](bil.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bilmek
 - **Ana Türkçe:** *bil-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bil](../temel/bil.yaml), [duy](../temel/duy.yaml), [anla](../temel/anla.yaml)
 - **Etimoloji:** Ana Türkçe *bil-. Kıpçak-Bulgar'da i > e (bel-), Güney Sibirya'da p- (pil-), Çuvaşça pĕl-. Sahacada ve edilgen/dönüşlü biçimiyle Tuvacada 'hissetmek' anlamı da var.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bil-](../temel/bil.md) | En çok topluluğun kullandığı | bil | bil |
+| [bil-](../temel/bil.md) | Ana Türkçe tahmini | bil | bil |
+| [bil-](../temel/bil.md) | En çok kişinin anladığı | bil | bil |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # tıñla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tıñla.yaml`](tıñla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tıñla.yaml`](tıñla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dinlemek, işitmek"
 - **Ana Türkçe:** *tıñla-

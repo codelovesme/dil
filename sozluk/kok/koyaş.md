@@ -1,6 +1,6 @@
 # koyaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`koyaş.yaml`](koyaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`koyaş.yaml`](koyaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "güneş"
 - **Ana Türkçe:** *kujaĺ

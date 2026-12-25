@@ -1,6 +1,6 @@
 # ajıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ajıl.yaml`](ajıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ajıl.yaml`](ajıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** iş, çalışma
 - **Köken:** alıntı:mn

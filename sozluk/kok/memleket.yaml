@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: memleket
+anlam: ülke, memleket
+koken: alıntı:ar
+kavramlar:
+- ulke
+etimoloji: Arapça mamlaka.
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: kaz, bicim: memleket, yazi: мемлекет, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-kaz-eng: country; apertium-kaz-kir: мамлекет; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: mamleket, yazi: мамлекет, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-kir-tur: ülke; apertium-kir-kaz: мемлекет; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: mamlakat, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "country"; apertium-uzb-tur: ülke; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: mämlikät, yazi: مەملىكەت, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-kaz: мемлекет; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: mämleket, yazi: mámleket, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaa-kaz: мемлекет; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: crh, bicim: memleket, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "край"; apertium-crh-tur: ülke; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tur, bicim: memleket, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "country"; apertium-tur-kir: өлкө; Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: mämläkät, yazi: məmləkət, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''country'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tat: yerine il (el)
+  bak: yerine il (el)
+  kum: yerine ülke (ülke)
+  tuk: yerine yurt (yurt)
+  alt: yerine yurt (yurt)
+  tyv: yerine çurt (yurt)
+  krc: yerine curt (yurt)
+  kdr: yerine uluş (uluş)
+  chv: yerine şĕr şıv (yer-sub)
+  gag: yerine ülke (ülke)
+  sah: yerine doydu (doydu)
+  dlg: yerine doydu (doydu)
+tarihi_yok: {}

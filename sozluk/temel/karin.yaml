@@ -6,7 +6,7 @@ kokler:
 - kok: karın
   koken: türkçe
   ana_turkce: '*karïn'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/karın.yaml).
   tarihi:
     qwm: karın
@@ -22,6 +22,39 @@ kokler:
     clw: kaarın
     tur: karın
     uzb: korin
+    atv:
+      bicim: karın
+      tercih: 0.5
+    crh:
+      bicim: karın
+      tercih: 0.5
+    kdr:
+      bicim: karın
+      tercih: 0.5
+    kaz:
+      bicim: karın
+      tercih: 0.5
+    kjh:
+      bicim: xarın
+      tercih: 0.5
+    ybe:
+      bicim: karın
+      tercih: 0.5
+    cjs:
+      bicim: karnı
+      tercih: 0.5
+    tat:
+      bicim: karın
+      tercih: 0.5
+    tuk:
+      bicim: garın
+      tercih: 0.5
+    tyv:
+      bicim: xırın
+      tercih: 0.5
+    uig:
+      bicim: kerin
+      tercih: 0.5
 - kok: iç-ad
   koken: türkçe
   ana_turkce: '*ič'
@@ -55,5 +88,17 @@ kokler:
     slr: xusax
     cjs: kursak
     tat: korsak
+    bak:
+      bicim: korhak
+      tercih: 0.5
+    kir:
+      bicim: kursak
+      tercih: 0.5
+    nog:
+      bicim: kursak
+      tercih: 0.5
+    uig:
+      bicim: kosak
+      tercih: 0.5
 yok: []
 tarihi_yok: []

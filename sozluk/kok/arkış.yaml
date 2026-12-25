@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: arkış
+anlam: kervan; yol arkadaşı
+koken: türkçe
+kavramlar:
+- arkadas
+etimoloji: Eski Türkçe arkış 'kervan'. Wiktionary Hakasça sözü Eski Uygurca arkış'tan alıntı sayar.
+kaynak: clauson; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: kjh, bicim: arğıs, yazi: арғыс, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kjh.kjh.lexc: anlamı "друг"; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: cjs, bicim: arğış, yazi: арғыш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: atv, bicim: argış, yazi: аргыш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine arkadaş (arkadaş)
+  gag: yerine arkadaş (arkadaş)
+  crh: yerine dost (dost)
+  tat: yerine dus (dost)
+  tyv: yerine eş (eş)
+  alt: yerine yoldoş (yoldaş)
+  kir: yerine dos (dost)
+  kim: yerine eş (eş)
+  sah: yerine doğor (doğor)
+  dlg: yerine atas (adaş)
+  uig: yerine dost (dost)
+  tuk: yerine dost (dost)
+  kum: yerine yoldaş (yoldaş)
+  kaz: yerine dos (dost)
+  kaa: yerine dos (dost)
+  bak: yerine dus (dost)
+  chv: yerine tus (dost)
+  aze: yerine dost (dost)
+  uzb: yerine döst (dost)
+  nog: yerine dos (dost)
+  krc: yerine nöger (nöker)
+tarihi_yok: {}

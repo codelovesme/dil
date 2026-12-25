@@ -1,6 +1,6 @@
 # amtı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`amtı.yaml`](amtı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`amtı.yaml`](amtı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimdi
 - **Ana Türkçe:** *ämti
@@ -8,6 +8,14 @@
 - **Kavramlar:** [simdi](../temel/simdi.yaml)
 - **Etimoloji:** Clauson *am + -tı olarak çözümler; yalın am bugün Tuvaca, Hakasça ve Şorcada yaşar (s. 156). Kâşgarlı Oğuzların émdi dediğini yazar. Baştaki ş- 'işte' anlamlı uş'tan gelir: uş imdi > şimdi (Nişanyan).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [şimdi](../temel/simdi.md) | En çok topluluğun kullandığı | endi | endi |
+| [şimdi](../temel/simdi.md) | Ana Türkçe tahmini | amtı | amtı |
+| [şimdi](../temel/simdi.md) | En çok kişinin anladığı | şimdi | şimdi |
 
 ## Kapsam
 

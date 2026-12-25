@@ -5,7 +5,7 @@
 - **Anlam:** Olumsuz cümlede olumsuzluğu pekiştirir.
 - **İngilizce:** not at all, none
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %49 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %50 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [hiç](../kok/hiç.md) | alıntı:fa | seçilemez | | | |  |
-| [neñ](../kok/neñ.md) | türkçe | -0.09 (*nim*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~70 milyon (%36, *nañ*) | *nǟŋ |
+| [neñ](../kok/neñ.md) | türkçe | -0.08 (*nim*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~77 milyon (%40, *nañ*) | *nǟŋ |
 
 - ⚠ **Canlandırma:** *neñ* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

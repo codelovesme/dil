@@ -1,6 +1,6 @@
 # yaramay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaramay.yaml`](yaramay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaramay.yaml`](yaramay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yaramaz, kötü"
 - **Köken:** türkçe

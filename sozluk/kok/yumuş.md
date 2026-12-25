@@ -1,6 +1,6 @@
 # yumuş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yumuş.yaml`](yumuş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yumuş.yaml`](yumuş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** iş, hizmet
 - **Ana Türkçe:** *yumuĺ

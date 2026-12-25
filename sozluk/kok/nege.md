@@ -1,12 +1,19 @@
 # nege
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nege.yaml`](nege.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nege.yaml`](nege.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin (neye)
 - **Köken:** türkçe
 - **Kavramlar:** [nicin](../temel/nicin.yaml)
 - **Etimoloji:** ne 'ne' + yönelme eki: 'neye'. Aynı yapı Tonyukuk yazıtında neke 'niçin' olarak geçer (Clauson s. 774).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [niçin](../temel/nicin.md) | En çok topluluğun kullandığı | nege | nege |
+| [niçin](../temel/nicin.md) | Ana Türkçe tahmini | neke | neke |
 
 ## Kapsam
 

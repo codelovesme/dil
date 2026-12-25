@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çak
+anlam: zaman, çağ; tam
+koken: belirsiz
+ana_turkce: '*čāk'
+kavramlar:
+- zaman
+etimoloji: 'Kaynaklar kök dilinde ayrılıyor. Moğolca sayan: Clauson (s. 403-404: ''zaman'' anlamındaki
+  çağ Moğol çağından önce Türkçede yok, ö:d''ün yerini almış; çak ''tam'' ise öz Türkçe). Türkçe sayanlar:
+  Räsänen (s. 95: *čāk ''zaman, ölçü'', Çuvaşça biçimle; Moğolca čag ile karşılaştırır), StarLing (*čiāk)
+  ve Wiktionary (*čāk); StarLing yalnız -ğ''li Çağatayca, Uygurca ve Tofaca biçimleri Moğolcadan sayar.'
+kaynak: wiktionary-ana-turkce; starling; clauson; wilkens-eski-uygurca; rasanen
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: çağ, atif: 'Wilkens 2021, madde čag (Moğolca čaγ sözünden)', not: Wilkens Moğolcadan alıntı sayar., denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: çak, atif: 'Clauson 1972, madde 2 çak; Kaş. I 333', anlam: 'tam, tıpkı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: çak, atif: 'Grønbech, Kuman sözlüğü, madde čaq; 60, 5', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: çağ, atif: 'Şeyh Süleyman Lügati, madde çağ', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: çağ, atif: 'Yeni Tarama Sözlüğü, madde çağ (II)', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: çağ, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "era"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: çağ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/čāk; apertium-tur-aze: çağ', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: çağ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/čāk; apertium-tur-crh: çağ', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: çağ, yazi: çag, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/čāk', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: şak, yazi: шақ, kaynak: wiktionary-sozluk; apertium; wiktionary-ana-turkce, atif: 'Wiktionary, ''time'' maddesinin çeviri tablosu; apertium-kaz-rus: время; Reconstruction:Proto-Turkic/čāk', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: çak, yazi: чак, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/čāk; apertium-tur-kir: çağ', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: nog, bicim: şak, yazi: шак, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "время, пора, сезон"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: çak, yazi: чакъ, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "уст. время"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: çak, yazi: чак, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tat-rus: время; Reconstruction:Proto-Turkic/čāk', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: sak, yazi: саҡ, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/čāk; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: çoğ, yazi: chogʻ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uzb-tur: zaman; Reconstruction:Proto-Turkic/čāk', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: çağ, yazi: چاغ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uig-tur: zaman; Reconstruction:Proto-Turkic/čāk', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: çak, yazi: чак, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''time'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/čāk', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: şak, yazi: шак, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''time'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/čāk', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: şag, yazi: шаг, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "время"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: sah, bicim: sax, yazi: сах, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/čāk; StarLing turcet, *čiāk', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: chv, bicim: çux, yazi: чух, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/čāk; apertium-chv-tur: süre', not: 'Miras mı ödünç mü belirsiz: Wiktionary''nin Ana Türkçe sayfası Volga Bulgarcasından getirir, Azerbaycanca çağ maddesi Tatarcadan ödünç der.', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: çak, yazi: чакъ, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "погода"', anlam: hava (durumu), kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  cjs: yerine tem (teb-zaman)
+  gag: yerine zaman (zaman)
+  kaa: yerine wakıt (vakit)
+  uum: yerine vaxıt (vakit)
+  kjh: yerine tus (tus-zaman)
+tarihi_yok: {}

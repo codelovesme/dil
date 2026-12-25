@@ -1,0 +1,45 @@
+kavram: seksen
+ingilizce: eighty
+anlam: Sekiz kere on; 80 sayısı.
+dogrulandi: false
+kokler:
+- kok: sekiz on
+  koken: türkçe
+  ana_turkce: '*sekiŕ ōn'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sekiz on.yaml).
+  tarihi:
+    otk: sekiz on
+    xqa: seksön
+    chg: seksen
+    qwm: seksen
+    xbo: sekir wan
+  bicimler:
+    tur: seksen
+    aze: säksän
+    tuk: segsen
+    gag: seksen
+    crh: seksen
+    kum: seksen
+    krc: seksen
+    nog: seksen
+    kaz: seksen
+    kaa: seksen
+    kir: seksen
+    tat: siksän
+    bak: hikhän
+    uzb: sakson
+    uig: säksän
+    chv:
+      bicim: sakăr vună
+      miras: true
+    sah: ağıs uon
+    dlg: agıs uon
+    tyv: sezen
+    kjh: sigizon
+    alt: segizen
+    atv: segizen
+    klj: säksän
+    slr: seksen
+yok: []
+tarihi_yok: []

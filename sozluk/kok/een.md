@@ -1,11 +1,11 @@
 # een
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`een.yaml`](een.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`een.yaml`](een.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boş, ıssız
 - **Köken:** belirsiz
 - **Kavramlar:** [bos](../temel/bos.yaml)
-- **Etimoloji:** Kırgızca, Şorca ve Hakasça een 'ıssız, boş'. Wiktionary (Kırgızca ээн maddesi) Eski Uygurca bir sözle karşılaştırır; kök vermez.
+- **Etimoloji:** Kırgızca, Hakasça, Şorca een 'boş, ıssız'. Wiktionary (ээн) Eski Uygurca öŋ 'ıssız, çöl' ile karşılaştırır; Clauson (madde 3 öŋ) ses farkı yüzünden bu bağı kurmakta zorlanır. Kökeni kesin olmadığı için belirsiz yazıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

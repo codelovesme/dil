@@ -1,6 +1,6 @@
 # yak-hayır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yak-hayır.yaml`](yak-hayır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yak-hayır.yaml`](yak-hayır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** hayır
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # hem
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`hem.yaml`](hem.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`hem.yaml`](hem.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** de, hem
 - **Köken:** alıntı:fa

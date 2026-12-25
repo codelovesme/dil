@@ -5,7 +5,7 @@
 - **Anlam:** Birini ya da bir şeyi beklemek.
 - **İngilizce:** wait
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %47 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %48 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [küt](../kok/küt.md) | türkçe | 0.71 (*küt*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~120 milyon (%62, *küt*) | *kǖd- |
-| [bekle](../kok/bekle.md) | türkçe | -0.23 (*bäklä*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *bekle*) |  |
-| [gözle](../kok/gözle.md) | türkçe | -0.41 (*gözlä*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *gözlä*) |  |
+| [küt](../kok/küt.md) | türkçe | 0.74 (*küt*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~122 milyon (%63, *küt*) | *kǖd- |
+| [bekle](../kok/bekle.md) | türkçe | -0.25 (*bäklä*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *bekle*) |  |
+| [gözle](../kok/gözle.md) | türkçe | -0.41 (*gözlä*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *gözlä*) |  |
 | [mana](../kok/mana.md) | alıntı:mn | seçilemez | | | |  |
 
 **Büyük topluluklarda *küt* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Tuvaca %0, Çuvaşça %88, Sahaca %88, Başkurtça %92, Özbekçe %92, Tatarca %92, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100.

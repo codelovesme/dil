@@ -1,6 +1,6 @@
 # şămă-mimi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şămă-mimi.yaml`](şămă-mimi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şămă-mimi.yaml`](şămă-mimi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ilik
 - **Köken:** türkçe

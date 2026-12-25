@@ -1,6 +1,6 @@
 # meekke
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`meekke.yaml`](meekke.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`meekke.yaml`](meekke.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** un
 - **Köken:** belirsiz

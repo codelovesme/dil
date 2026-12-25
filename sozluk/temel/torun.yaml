@@ -1,0 +1,115 @@
+kavram: torun
+ingilizce: grandchild
+anlam: Çocuğun çocuğu.
+dogrulandi: false
+kokler:
+- kok: atı
+  koken: türkçe
+  ana_turkce: '*atı'
+  kaynak: clauson; wilkens-eski-uygurca; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/atı.yaml).
+  tarihi:
+    otk: atı
+  bicimler:
+    ybe: atı
+- kok: yegen
+  koken: türkçe
+  ana_turkce: '*yegin'
+  kaynak: clauson; starling; wiktionary-madde; wilkens-eski-uygurca; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yegen.yaml).
+  tarihi:
+    otk: yegen
+  bicimler:
+    bak: yeyän
+    sah: sien
+    kjh:
+      bicim: çeen
+      tercih: 0.5
+    cjs:
+      bicim: çeen
+      tercih: 0.5
+    kir:
+      bicim: jeen
+      tercih: 0.5
+    kaz:
+      bicim: jien
+      tercih: 0.5
+- kok: oğul oğlı
+  koken: türkçe
+  kaynak: wilkens-eski-uygurca; yeni-tarama-sozlugu; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oğul oğlı.yaml).
+  tarihi:
+    otk: oğul oğlı
+    eski-anadolu: oğul oğlı
+  bicimler:
+    tyv: oglunuñ oglu
+- kok: uğuş
+  koken: türkçe
+  kayma: asıl anlam 'geniş aile, soy' (Clauson, uğuş; Kaş. I 61).
+  kaynak: clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uğuş.yaml).
+  tarihi:
+    chg: uğuş
+  bicimler:
+    tur:
+      bicim: oğuş
+      tercih: 0.25
+- kok: torun
+  koken: belirsiz
+  kaynak: wiktionary-madde; starling; clauson; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/torun.yaml).
+  tarihi:
+    eski-anadolu: torun
+    chg: torun
+  bicimler:
+    tur: torun
+    crh: torun
+    tat:
+      bicim: turun
+      tercih: 0.25
+    bak:
+      bicim: toron
+      tercih: 0.25
+- kok: nevere
+  koken: alıntı:fa
+  kaynak: wiktionary-madde; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nevere.yaml).
+  bicimler:
+    aze: nävä
+    klj: nävä
+    uzb: nevara
+    uig: nävrä
+    kaz: nemere
+    kaa:
+      bicim: nemere
+      tercih: 0.5
+    kir: nebire
+- kok: onık
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/onık.yaml).
+  bicimler:
+    tat: onık
+- kok: mănuk
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/mănuk.yaml).
+  bicimler:
+    chv: mănuk
+- kok: agtık
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; estja
+  not: Tanıklar sözlük maddesinde (sozluk/kok/agtık.yaml).
+  bicimler:
+    tuk: agtık
+- kok: aklık-torun
+  koken: belirsiz
+  kaynak: apertium; estja
+  not: Tanıklar sözlük maddesinde (sozluk/kok/aklık-torun.yaml).
+  bicimler:
+    kaa: aklık
+    uzb:
+      bicim: oklik
+      tercih: 0.25
+yok: []
+tarihi_yok: []

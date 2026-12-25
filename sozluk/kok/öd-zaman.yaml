@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: öd-zaman
+anlam: zaman, vakit
+koken: türkçe
+ana_turkce: '*öd'
+kavramlar:
+- zaman
+etimoloji: Eski Türkçenin asıl 'zaman' sözü. Clauson'a göre Moğol çağından sonra çoğu dilde yerini çağ
+  almıştır. Bugün zaman anlamıyla Altayca öy'de, 'öğle' anlamıyla türevi ödleg'de (Türkçe öğle, Türkmence
+  öýle) yaşar. Çuvaşça vara 'sonra' aynı kökün düzenli Oğur biçimi sayılır (StarLing, Wiktionary).
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: öd, atif: 'Clauson 1972, madde ö:d; TT VI 324-6', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: üd, atif: 'Wilkens 2021, madde üd (Zeit)', not: 'Wilkens ünlüyü ü okur; Clauson ö okur ve Karahanlıca, Altayca biçimler de ö gösterir.', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: öd, atif: 'Dankoff & Kelly 1985, dizin, madde öd 34', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: öd, atif: 'Clauson 1972, madde ö:d; KB 3', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: alt, bicim: öy, yazi: ӧй, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-alt.alt.lexc: anlamı "time"; Wiktionary, ''time'' maddesinin çeviri tablosu; StarLing turcet, *öd', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: tyv, bicim: öy, yazi: өй, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "момент"', not: 'StarLing: Altaycadan ödünç olabilir.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: chv, bicim: vara, yazi: вара, kaynak: starling; wiktionary-ana-turkce, atif: 'StarLing turcet, *öd; Reconstruction:Proto-Turkic/öd', anlam: sonra, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [starling, wiktionary-ana-turkce], anlam: [starling, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: öyle, yazi: öýle, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/öd', anlam: 'öğle, öğleden sonra', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: öylä, yazi: öylə, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/öd', anlam: öğle, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: öylä, yazi: өйлә, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/öd', anlam: öğle, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: öylä, yazi: өйлә, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/öd', anlam: öğle, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok:
+  tur: yerine zaman (zaman)
+  crh: yerine vakıt (vakit)
+  kaz: yerine uakıt (vakit)
+  kir: yerine ubakıt (vakit)
+  nog: yerine zaman (zaman)
+  krc: yerine zaman (zaman)
+  uzb: yerine vakt (vakit)
+  uig: yerine vakit (vakit)
+  atv: yerine şak (çak)
+  sah: yerine käm (kem-zaman)
+  cjs: yerine tem (teb-zaman)
+  gag: yerine zaman (zaman)
+  kum: yerine zaman (zaman)
+  kaa: yerine wakıt (vakit)
+  uum: yerine vaxıt (vakit)
+  kjh: yerine tus (tus-zaman)
+tarihi_yok: {}

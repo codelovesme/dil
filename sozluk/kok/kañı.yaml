@@ -2,23 +2,17 @@
 kok: kañı
 anlam: '"hangi"'
 koken: türkçe
-ana_turkce: '*kaŋu'
 kavramlar:
 - hangi
-etimoloji: kañı/kañu 'hangi'; Eski Türkçe kañ, Türkiye Türkçesi hangi (< kangı), Gagavuzca
-  angısı.
-kaynak: savelyev-turkic
+etimoloji: 'Türkiye Türkçesi hangi < Eski Anadolu Türkçesi kanğı ~ kankı ''hangi''; Gagavuzca angısı.
+  *ka- / *kań- soru gövdesindendir (Wiktionary), ama Eski Türkçe ka:ñu: ile tam ilişkisi Clauson''a göre
+  çok karanlıktır (s. 632).'
+kaynak: savelyev-turkic; clauson; yeni-tarama-sozlugu; wiktionary-madde
 
 taniklar:
-  - dil: otk
-    yuzyil: 8-14
-    metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre)
-    bicim: kañı
-    kaynak: savelyev-turkic
-    atif: clauson1972
-    denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}
   - {atif: 'baskakov1973, radova-karanastas2016', bicim: angısı, dil: gag, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 3081 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: hangi, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: kanğı, atif: 'Yeni Tarama Sözlüğü, madde kanğı [kankı]', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
 
 yok:
   sty-baraba: yerine kaysı? (kayu)

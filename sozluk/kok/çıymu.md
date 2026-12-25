@@ -1,6 +1,6 @@
 # çıymu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çıymu.yaml`](çıymu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çıymu.yaml`](çıymu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düğüm
 - **Köken:** belirsiz

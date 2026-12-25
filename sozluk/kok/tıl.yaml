@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*tïl'
 kavramlar:
 - dil
+- soz
 etimoloji: Ana Türkçe *tïl. Oğuz'da t- > d- (dil), Kıpçak-Bulgar'da tel, Sayan'da dıl; Çuvaşça
   çĕlxe.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; northeuralex; apertium;
+  wiktionary-sozluk
 
 taniklar:
   - dil: qwm
@@ -58,6 +60,7 @@ taniklar:
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim; ASJP UZBEK: til', bicim: til, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 6 kez; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA: tul', bicim: tıl, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, yazi: тыл, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: dmitrijeva1981, bicim: til, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: sah, bicim: tıl, yazi: тыл, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: anlamı "слово"; NorthEuraLex 235_word; Wiktionary, ''word'' maddesinin çeviri tablosu', anlam: 'söz, kelime; dil', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
 
 yok: {}
 tarihi_yok: {}

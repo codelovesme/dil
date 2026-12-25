@@ -1,0 +1,31 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: onık
+anlam: torun
+koken: belirsiz
+kavramlar:
+- torun
+etimoloji: Okunan kaynaklar kökenini vermiyor; Rusça vnuk'tan olması olası ama gösterilmedi.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: tat, bicim: onık, yazi: онык, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu; apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: онык → grandchild', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+
+yok:
+  ybe: yerine atı (atı)
+  bak: yerine yeyän (yegen)
+  sah: yerine sien (yegen)
+  kjh: yerine çeen (yegen)
+  cjs: yerine çeen (yegen)
+  kir: yerine nebire (nevere)
+  kaz: yerine nemere (nevere)
+  tyv: yerine oglunuñ oglu (oğul oğlı)
+  tur: yerine torun (torun)
+  crh: yerine torun (torun)
+  aze: yerine nävä (nevere)
+  klj: yerine nävä (nevere)
+  uzb: yerine nevara (nevere)
+  uig: yerine nävrä (nevere)
+  kaa: yerine aklık (aklık-torun)
+  chv: yerine mănuk (mănuk)
+  tuk: yerine agtık (agtık)
+tarihi_yok: {}

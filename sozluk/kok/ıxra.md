@@ -1,6 +1,6 @@
 # ıxra
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıxra.yaml`](ıxra.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıxra.yaml`](ıxra.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sarımsak
 - **Köken:** belirsiz

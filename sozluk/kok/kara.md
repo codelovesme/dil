@@ -1,6 +1,6 @@
 # kara
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kara.yaml`](kara.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kara.yaml`](kara.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bakmak"
 - **Ana Türkçe:** *kara-

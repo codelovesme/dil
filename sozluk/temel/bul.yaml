@@ -42,7 +42,7 @@ kokler:
 - kok: bul
   koken: türkçe
   ana_turkce: '*bul-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; dankoff-kelly; dts; nehcul-feradis-eckmann
   not: Tanıklar sözlük maddesinde (sozluk/kok/bul.yaml).
   bicimler:
     dlg: bul
@@ -52,10 +52,12 @@ kokler:
       miras: true
     tur: bul
     sah: bul
+    crh:
+      bicim: bul
+      tercih: 0.5
   tarihi:
     otk: bul
     xqa: bul
     chg: bul
-    qwm: bul
 yok: []
 tarihi_yok: []

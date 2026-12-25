@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: atı
+anlam: torun (oğlun oğlu); küçük erkek kardeşin oğlu
+koken: türkçe
+ana_turkce: '*atı'
+kavramlar:
+- torun
+etimoloji: Eski Türkçe atı; kız tarafı için yegen kullanılırdı (Clauson, atı:, yegen). Bugün yalnız Sarı
+  Uygurcada.
+kaynak: clauson; wilkens-eski-uygurca; starling
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: atı, atif: 'Clauson 1972, madde atı:; Göktürk I E 5, II E 5; Uyğ. Suci 8', not: '''Oğlun oğlu ya da küçük erkek kardeşin oğlu''.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: açı, atif: 'Wilkens 2021, madde 1 ačı (< Mo. ači < Eski Türkçe atı; Enkel, Neffe)', not: 'Türkçe atı Moğolcaya geçmiş, bu biçim oradan dönmüştür.', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: ybe, bicim: atı, kaynak: starling; clauson, atif: 'StarLing turcet, *Atɨ; Clauson 1972, madde atı: (Sarığ Yuğ.)', denetim: {durum: dogrulandi, bicim: [starling, clauson], anlam: [starling, clauson]}}
+
+yok:
+  bak: yerine yeyän (yegen)
+  sah: yerine sien (yegen)
+  kjh: yerine çeen (yegen)
+  cjs: yerine çeen (yegen)
+  kir: yerine nebire (nevere)
+  kaz: yerine nemere (nevere)
+  tyv: yerine oglunuñ oglu (oğul oğlı)
+  tur: yerine torun (torun)
+  crh: yerine torun (torun)
+  tat: yerine onık (onık)
+  aze: yerine nävä (nevere)
+  klj: yerine nävä (nevere)
+  uzb: yerine nevara (nevere)
+  uig: yerine nävrä (nevere)
+  kaa: yerine aklık (aklık-torun)
+  chv: yerine mănuk (mănuk)
+  tuk: yerine agtık (agtık)
+tarihi_yok: {}

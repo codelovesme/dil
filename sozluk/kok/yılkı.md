@@ -1,6 +1,6 @@
 # yılkı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yılkı.yaml`](yılkı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yılkı.yaml`](yılkı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** at; at sürüsü
 - **Köken:** türkçe

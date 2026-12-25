@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sıñar
+anlam: yan, taraf; çiftin teki; yarım
+koken: türkçe
+ana_turkce: '*sïŋar'
+kavramlar:
+- yarim
+etimoloji: 'Kökün yapısı tartışmalı (Wiktionary: *-si zamirinin eski yönelme hâli ya da sın- ''kırılmak'').
+  Eski Türkçede ''yan, yön'', ''bir çiftin yarısı'' ve ''yarım''; asıl ''yarım'' kelimesi olarak taradığımız
+  kaynaklarda yalnız Sahaca ve Dolgancada görülür (s- düşer).'
+kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; starling; northeuralex; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: sıñar, atif: 'Wilkens 2021, madde sıŋar: Hälfte; halb (sıŋar küč)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: sıñar, atif: 'Clauson 1972, madde sıŋar; Şine Usu D 6-7 (sıŋarı bodun içikti)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sah, bicim: añar, yazi: аҥар, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex 258_half; apertium-sah.sah.lexc: anlamı "половина"; Reconstruction:Proto-Turkic/sïŋar', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: añar, yazi: аӈар, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/sïŋar', not: Tek kaynak; sayfa Dolganca için ayrı anlam vermez., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: sıñar, yazi: сыңар, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/sïŋar; apertium-kaz.kaz.lexc: sözlükte var', anlam: bir çiftin teki, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: sıñar, yazi: сыңар, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/sïŋar; apertium-kir.kir.lexc: sözlükte var', anlam: bir çiftin teki, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: sıñar, yazi: сыңар, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/sïŋar; apertium-tat.tat.lexc: sözlükte var', anlam: bir çiftin teki, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+
+yok:
+  tur: yerine yarım (yarım)
+  aze: yerine yarım (yarım)
+  tuk: yerine yarım (yarım)
+  gag: yerine yarım (yarım)
+  crh: yerine yarım (yarım)
+  kum: yerine yartı (yarım)
+  krc: yerine carım (yarım)
+  nog: yerine yarım (yarım)
+  kaa: yerine jartı (yarım)
+  bak: yerine yartı (yarım)
+  uzb: yerine yarim (yarım)
+  uig: yerine yerim (yarım)
+  alt: yerine yarım (yarım)
+  kjh: yerine çarım (yarım)
+  tyv: yerine çartık (yarım)
+  chv: yerine şură (yarım)
+tarihi_yok: {}

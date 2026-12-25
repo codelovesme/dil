@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kent
+anlam: şehir, kasaba; köy
+koken: alıntı:sogd
+kavramlar:
+- koy-yerlesim
+- sehir
+etimoloji: Soğdca knδ 'şehir' (Clauson; Wilkens). Eski Uygurca ve Karahanlıca 'şehir'; Oğuzcada DLT'den
+  beri 'köy'.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; wiktionary-sozluk; northeuralex
+
+taniklar:
+  - {dil: aze, bicim: känd, yazi: kənd, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 405_village; Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: känt, yazi: كەنت, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: anlamı "village"; Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kum, bicim: gent, yazi: гент, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: sözlükte var; Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kend, atif: DLT 173, anlam: köy (Oğuzca); şehir, not: 'DLT: Oğuzlarda ''köy'', Türklerin çoğunda ''şehir''.', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: kent, atif: 'Clauson 1972, madde kend; Hou. 6, 13; İdrak 85', anlam: köy, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: kent, atif: 'Clauson 1972, madde kend; Senglah 316v', anlam: köy, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: kent, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "city"; apertium-tur-tat: кала; apertium-tur-kir: шаар; NorthEuraLex 406_town; Wiktionary, ''city'' maddesinin çeviri tablosu; Wiktionary, ''kent'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: crh, bicim: kent, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: kent', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kent, atif: 'Wilkens 2021, madde känt', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kend, atif: DLT 173, anlam: şehir; Oğuzca köy, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: kend, atif: 'Clauson 1972, madde kend; KB 1043', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: kent, atif: 'Grønbech, Kuman sözlüğü, madde kent; 78, 23', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: kend, atif: 'Yeni Tarama Sözlüğü, madde kend', anlam: 'kasaba, şehir', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+
+yok:
+  kaz: yerine auıl (ağıl)
+  bak: yerine auıl (ağıl)
+  tat: yerine avıl (ağıl)
+  nog: yerine avıl (ağıl)
+  kaa: yerine awıl (ağıl)
+  uzb: yerine kişlok (kışlak)
+  kjh: yerine aal (ağıl)
+  cjs: yerine aal (ağıl)
+  atv: yerine aal (ağıl)
+  tyv: yerine suur (suur)
+  chv: yerine yal (ağıl)
+  kir: yerine ayıl (ayıl)
+  alt: yerine ayıl (ayıl)
+  tuk: yerine oba (oba)
+  gag: yerine küü (köy)
+  krc: yerine el (el)
+  sah: yerine deriebine (derevnä)
+tarihi_yok: {}

@@ -1,11 +1,11 @@
 # emegen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`emegen.yaml`](emegen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`emegen.yaml`](emegen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [kari](../temel/kari.yaml)
-- **Etimoloji:** Altayca emegen 'yaşlı kadın, karı' (Räsänen s. 42). Moğolca emgen 'yaşlı kadın' ile aynı görünür; alıntı olduğunu söyleyen bir kaynağa ulaşılamadı.
+- **Etimoloji:** Moğolca emegen 'yaşlı kadın' sözünden (Räsänen s. 42; Wiktionary, эмеген maddesi, Baskakov'a dayanarak). Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

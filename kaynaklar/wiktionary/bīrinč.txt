@@ -1,0 +1,68 @@
+{{reconstructed}}
+==Proto-Turkic==
+{{numberbox|trk-pro|1}}
+
+===Etymology===
+From {{suf|trk-pro|*bīr|t1=one|*-inč|pos2=ordinal forming suffix}}.
+
+===Adjective===
+{{head|trk-pro|adjective}}
+
+# [[first]]
+
+====Synonyms====
+* {{l|trk-pro|*il(i)k|t=first}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|пӗншӗ|пӗрремӗш}}
+* Siberian:
+** {{desc|oui|𐽼𐽶𐽾𐽶𐽺𐽽|ts=birinč}}
+* {{desc|trk-cmn-pro|*birinči}}
+{{top3}}
+* {{desc|trk-ogz-pro|*birinci}}
+** West Oghuz:
+*** {{desc|trk-oat|tr=birinci}}
+**** {{desc|az|birinci}}
+**** {{desc|ota|برنجی|tr=birinci}}
+***** {{desc|gag|birinci}}
+***** {{desc|tr|birinci}}
+** East Oghuz:
+*** {{desc|tk|birinji}}
+* Karluk:
+** {{desc|xqa|بِرِنْجِ|tr=birinči}}
+*** {{desc|zkh|tr=birinči}}
+**** {{desc|chg|برنچی|tr=birinči}}
+***** {{desc|uz|birinchi}}
+***** {{desc|ug|بىرىنچى}}
+* Kipchak:
+** {{desc|qwm|برنچی|tr=birinçi}}
+*** North Kipchak:
+**** {{desc|ba|беренсе}}
+**** {{desc|tt|беренче}}
+*** West Kipchak:
+**** {{desc|crh|birinci}}
+**** {{desc|krc|биринчи}}
+**** {{desc|kum|биринчи}}
+*** South Kipchak:
+**** Caspian:
+***** {{desc|kk|бірінші}}
+***** {{desc|kaa|birinshi}}
+***** {{desc|nog|биринши}}
+**** Kyrgyz-Kipchak:
+***** {{desc|ky|биринчи}}
+***** {{desc|alt|биринчи}}
+* Siberian:
+** North Siberian:
+*** {{desc|dlg|биирис}}
+*** {{desc|sah|биирис}}
+** South Siberian:
+***  Yenisei
+**** {{desc|kjh|пірінӌі}}
+**** {{desc|cjs|пиринчи}}
+**** {{desc|ybe|bərindʐi|tr=bïrinʒi|bor=1|der=1}}
+*** {{desc|atv|пиринчи|биринджи|биринчи}}
+{{bottom}}
+
+===See also===
+http://www.turkiclanguages.com/www/classification.html

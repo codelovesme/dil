@@ -36,6 +36,7 @@ kokler:
     sty-baraba: yişil
 - kok: kök
   koken: türkçe
+  ana_turkce: '*kȫk'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/kök.yaml).
   bicimler:

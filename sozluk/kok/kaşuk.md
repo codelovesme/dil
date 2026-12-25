@@ -1,6 +1,6 @@
 # kaşuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaşuk.yaml`](kaşuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaşuk.yaml`](kaşuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaşık
 - **Ana Türkçe:** *kaĺuk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kasik](../temel/kasik.yaml)
 - **Etimoloji:** Eski Türkçe kaşuk 'kaşık' (Clauson s. 671). Clauson kaşı- 'kazımak' fiilinden türetir; Nişanyan bunu zorlama bulur ve Orta Farsça kafçak'tan alıntı olabileceğini, ama kesin olmadığını yazar. Başka bir dilden geldiği gösterilemediği için Türkçe sayıldı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaşık](../temel/kasik.md) | En çok topluluğun kullandığı | kaşuk | **kaşık** |
+| [kaşık](../temel/kasik.md) | Ana Türkçe tahmini | kaşuk | kaşuk |
+| [kaşık](../temel/kasik.md) | En çok kişinin anladığı | kaşık | kaşık |
 
 ## Kapsam
 

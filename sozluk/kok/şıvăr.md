@@ -1,6 +1,6 @@
 # şıvăr
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şıvăr.yaml`](şıvăr.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şıvăr.yaml`](şıvăr.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "uyumak"
 - **Köken:** türkçe

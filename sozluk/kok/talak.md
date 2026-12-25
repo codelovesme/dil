@@ -1,6 +1,6 @@
 # talak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`talak.yaml`](talak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`talak.yaml`](talak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Dolgancada "dal"
 - **Köken:** türkçe

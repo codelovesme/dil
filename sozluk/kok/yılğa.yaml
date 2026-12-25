@@ -11,6 +11,7 @@ kaynak: savelyev-turkic
 taniklar:
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: yılğa, dil: bak, kaynak: savelyev-turkic; apertium, yazi: йылға, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'dmitrijev1955, osmanov1966; Tatoeba''da 41 kez', bicim: yılğa, dil: tat, kaynak: savelyev-turkic; tatoeba, yazi: елга, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
+  - {dil: sty-baraba, bicim: yılğa, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   crh: yerine özen (özen)
@@ -19,7 +20,6 @@ yok:
   kaz: yerine özen (özen)
   kum: yerine özen (özen)
   slr: yerine uzen (özen)
-  sty-baraba: yerine su (sub)
   atv: yerine suğ (sub)
   alt: yerine suu (sub)
   chv: yerine şıv (sub)

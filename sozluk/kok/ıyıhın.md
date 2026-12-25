@@ -1,6 +1,6 @@
 # ıyıhın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıyıhın.yaml`](ıyıhın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıyıhın.yaml`](ıyıhın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "yutmak"
 - **Köken:** türkçe

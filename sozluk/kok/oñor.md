@@ -1,6 +1,6 @@
 # oñor
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oñor.yaml`](oñor.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oñor.yaml`](oñor.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yapmak" (Sahaca)
 - **Köken:** türkçe

@@ -1,0 +1,47 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sav
+anlam: söz, haber, atasözü
+koken: türkçe
+ana_turkce: '*sāb'
+kavramlar:
+- soz
+etimoloji: 'Ana Türkçe *sāb ''söz, konuşma'' (StarLing). Clauson: uzunca söz, anlatı, haber; 14. yüzyıldan
+  sonra yalnız söz sav ikilemesinde.'
+kaynak: clauson; starling; wilkens-eski-uygurca; dankoff-kelly
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: sav, atif: 'Clauson 1972, madde sa:v; Kül Tigin G 2', anlam: 'söz, konuşma, haber', not: Orhon yazımı sab., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: sav, atif: 'Wilkens 2021, madde sav', anlam: 'kelime, söz', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: sav, atif: 'Clauson 1972, madde sa:v; Kaş. III 154; Dankoff & Kelly 1985, dizin, madde saw 512', anlam: 'atasözü, anlatı, haber, söz', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: sav, atif: 'Clauson 1972, madde sa:v; İd. 61', anlam: 'iddia, dilek', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  tur: yerine kelime (kelime)
+  aze: yerine söz (söz)
+  gag: yerine söz (söz)
+  tuk: yerine söz (söz)
+  slr: yerine söz (söz)
+  klj: yerine söz (söz)
+  crh: yerine söz (söz)
+  krc: yerine söz (söz)
+  kum: yerine söz (söz)
+  kdr: yerine söz (söz)
+  nog: yerine söz (söz)
+  kaz: yerine söz (söz)
+  kaa: yerine söz (söz)
+  kir: yerine söz (söz)
+  alt: yerine sös (söz)
+  atv: yerine süs (söz)
+  tat: yerine süz (söz)
+  bak: yerine hüz (söz)
+  uzb: yerine söz (söz)
+  uig: yerine söz (söz)
+  ybe: yerine söz (söz)
+  tyv: yerine sös (söz)
+  kjh: yerine sös (söz)
+  cjs: yerine sös (söz)
+  sah: yerine tıl (tıl)
+  dlg: yerine ös (söz)
+  chv: yerine sămax (sămax)
+  kim: yerine soot (soot)
+tarihi_yok: {}

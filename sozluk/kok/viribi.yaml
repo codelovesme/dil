@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: viribi
+anlam: göndermek
+koken: türkçe
+kavramlar:
+- gonder
+etimoloji: vérip ıd- birleşiğinden (Clauson, bér- maddesi). Yalnız eski Anadolu metinlerinde; bugün yaşamaz.
+kaynak: clauson; yeni-tarama-sozlugu
+
+taniklar:
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: viribi, atif: 'Yeni Tarama Sözlüğü, madde viribimek (biribimek, veribimek): “göndermek, irsal etmek”', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+
+yok:
+  sah: yerine ııt (ıd)
+  dlg: yerine ııt (ıd)
+  tyv: yerine ıt (ıd)
+  kim: yerine ıt (ıd)
+  kjh: yerine ıs (ıd)
+  cjs: yerine ıs (ıd)
+  alt: yerine iy (ıd)
+  kir: yerine jiber (yiber)
+  krc: yerine ciber (yiber)
+  kdr: yerine yeber (yiber)
+  tuk: yerine iber (yiber)
+  chv: yerine yar (ıd)
+  kaz: yerine jiber (yiber)
+  kaa: yerine jiber (yiber)
+  tat: yerine cibär (yiber)
+  bak: yerine yebär (yiber)
+  nog: yerine yiber (yiber)
+  kum: yerine yiber (yiber)
+  crh: yerine yiber (yiber)
+  uzb: yerine yubor (yiber)
+  uig: yerine ävät (ävät)
+  tur: yerine gönder (köndger)
+  aze: yerine göndär (köndger)
+  gag: yerine yolla (yolla)
+tarihi_yok: {}

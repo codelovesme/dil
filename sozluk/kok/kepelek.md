@@ -1,6 +1,6 @@
 # kepelek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kepelek.yaml`](kepelek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kepelek.yaml`](kepelek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kelebek
 - **Ana Türkçe:** *käpäläk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kelebek](../temel/kelebek.yaml)
 - **Etimoloji:** Eski Türkçe kepeli 'kelebek' (Clauson s. 689) sözünden -ek ekiyle (Nişanyan); Wiktionary Ana Türkçe *käpäläk kurar. Türkçe kelebek ve Eski Uygurca käläpi ses yer değiştirmesiyle oluşmuştur. Wiktionary Tuvaca xovagan biçimini de buraya bağlar.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kelebek](../temel/kelebek.md) | En çok topluluğun kullandığı | kübäläk | **kübelek** |
+| [kelebek](../temel/kelebek.md) | Ana Türkçe tahmini | käläpi | käläpi |
+| [kelebek](../temel/kelebek.md) | En çok kişinin anladığı | kelebek | kelebek |
 
 ## Kapsam
 

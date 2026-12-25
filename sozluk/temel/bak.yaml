@@ -6,10 +6,13 @@ kokler:
 - kok: bak
   koken: türkçe
   ana_turkce: '*bak-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca; dankoff-kelly
   not: Tanıklar sözlük maddesinde (sozluk/kok/bak.yaml).
   tarihi:
     qwm: bak
+    otk: bak
+    xqa: bak
+    chg: bak
   bicimler:
     aze: bax
     chv:
@@ -24,6 +27,9 @@ kokler:
     slr: pax
     tur: bak
     tuk: bak
+    atv:
+      bicim: bak
+      tercih: 0.5
 - kok: kara
   koken: türkçe
   ana_turkce: '*kara-'
@@ -44,7 +50,8 @@ kokler:
     sty-baraba: kara
 - kok: kör
   koken: türkçe
-  kaynak: savelyev-turkic
+  ana_turkce: '*kȫr-'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/kör.yaml).
   tarihi:
     otk: kör

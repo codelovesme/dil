@@ -5,7 +5,7 @@
 - **Anlam:** Üflemek, esmek.
 - **İngilizce:** blow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,12 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [es](../kok/es.md) | türkçe | 0.37 (*es*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~181 milyon (%93, *es*) | *ēs- |
-| [ür](../kok/ür.md) | türkçe | 0.13 (*ür*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~103 milyon (%53, *ür*) | *ür- |
-| [sok](../kok/sok.md) | türkçe | -0.43 (*sok*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~88 milyon (%45, *sok*) | *sok- |
-| [für](../kok/für.md) | türkçe | -0.44 (*für*) | Çuvaşça %0 | Salarca (1 hat) | ~69 milyon (%36, *für*) |  |
+| [es](../kok/es.md) | türkçe | 0.35 (*es*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~181 milyon (%93, *es*) | *ēs- |
+| [ür](../kok/ür.md) | türkçe | 0.20 (*ür*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~101 milyon (%52, *ür*) | *ür- |
+| [sok](../kok/sok.md) | türkçe | -0.43 (*sok*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *sok*) | *sok- |
+| [für](../kok/für.md) | türkçe | -0.44 (*für*) | Çuvaşça %0 | Salarca (1 hat) | ~77 milyon (%39, *für*) |  |
 | [übür](../kok/übür.md) | türkçe | -0.47 (*übür*) | Çuvaşça %0 | Şorca (1 hat) | ~60 milyon (%31, *übür*) |  |
-| [kir-üfle](../kok/kir-üfle.md) | türkçe | -0.47 (*kir*) | Çuvaşça %0 | Kuzey Altayca (1 hat) | ~71 milyon (%37, *kir*) |  |
+| [kir-üfle](../kok/kir-üfle.md) | türkçe | -0.47 (*kir*) | Çuvaşça %0 | Kuzey Altayca (1 hat) | ~69 milyon (%36, *kir*) |  |
+
+- ⚠ **Canlandırma:** *es* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
 **Büyük topluluklarda *es* biçiminin anlaşılırlığı:** Çuvaşça %0, Karaçay-Malkarca %0, Kazakça %0, Kırgızca %0, Sahaca %0, Tuvaca %0, Başkurtça %69, Türkmence %81, Tatarca %81, Azerbaycan Türkçesi %88, Kumukça %88, Sibirya Tatarcası %88, Uygurca %88, Türkiye Türkçesi %100, Gagavuzca %100, Kırım Tatarcası %100, Karakalpakça %100, Özbekçe %100.
 
@@ -41,10 +43,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | *vĕr* (ür) | vĕr | *vĕr* (ür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | vĕr | vĕr | vĕr | vĕr |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | vĕr | vĕr | vĕr | vĕr |
-| &nbsp;&nbsp;**Ortak Türkçe** | es | *es* (es) | es |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | häs | häs | häs |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | es | ür | es |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | häs | *häs* (es) | häs |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | häs | häs | häs | häs |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | es | es | es |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | es | *es* (es) | es |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | es | es | es |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | es | es | es |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | es | es | es | es |
@@ -63,7 +65,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ös | ös | ös | ös |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | ös ↑ | ös ↑ | ös ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *für* (für) | *für* (für) | *für* (für) | für |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | es | es | *ürle* (ür) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | es | *es* (es) | *ürle* (ür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | is | is | *is* (es) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | is | is | is | is |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | is | is | is | is |
@@ -97,14 +99,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sok | sok | sok | sok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *ür* (ür) | *ür* (ür) | *ür* (ür) | ür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ür | ür | ür | ür |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | es | es | es |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | es | *es* (es) | es |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | es | es | es | es |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | es | es | es | es |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | äs | äs | äs |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | äs | äs | äs | äs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | äs | äs | äs | äs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | äs ↑ | äs ↑ | äs ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *ür* (ür) | *ür* (ür) | *ür* (ür) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *ür* (ür) | ür | *ür* (ür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ür | ür | ür |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ür | ür | ür | ür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ür | ür | ür | ür |
@@ -141,15 +143,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Azerbaycan Türkçesi |  | äs |  |  |  |  |  |
 | Oğuz kolu | Türkmence |  | ös |  |  |  |  |  |
 | Oğuz kolu | Salarca |  |  |  |  | für |  |  |
-| Kıpçak kolu | Tatarca |  | is |  |  |  |  |  |
-| Kıpçak kolu | Başkurtça |  | iz |  |  |  |  |  |
+| Kıpçak kolu | Tatarca |  | is | ör (tercih 0.5) |  |  |  |  |
+| Kıpçak kolu | Başkurtça |  | iz | ör (tercih 0.5) |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  | es |  |  |  |  |  |
 | Kıpçak kolu | Karayca |  |  | ür |  |  |  |  |
 | Kıpçak kolu | Kumukça |  | eş |  |  |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  |  | ür |  |  |  |  |
 | Kıpçak kolu | Kazakça |  |  | ürle |  |  |  |  |
-| Kıpçak kolu | Karakalpakça |  | es |  |  |  |  |  |
-| Kıpçak kolu | Nogayca |  | es |  |  |  |  |  |
+| Kıpçak kolu | Karakalpakça |  | es | ürle (tercih 0.5) |  |  |  |  |
+| Kıpçak kolu | Nogayca |  | es | ür (tercih 0.5) |  |  |  |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | ĕs |  |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  |  |  | sok |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  | ür |  |  |  |  |

@@ -5,7 +5,7 @@
 - **Anlam:** Olumlu cevap.
 - **İngilizce:** yes
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %47 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %48 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [evet](../kok/evet.md) | türkçe | -0.14 (*evet*) | Azerbaycan Türkçesi %0 | Ortak Türkçe (3 hat) | ~146 milyon (%75, *evet*) |  |
-| [äye](../kok/äye.md) | türkçe | -0.03 (*äye*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~85 milyon (%44, *iä*) |  |
+| [evet](../kok/evet.md) | türkçe | -0.15 (*evet*) | Azerbaycan Türkçesi %0 | Ortak Türkçe (3 hat) | ~147 milyon (%76, *evet*) |  |
+| [äye](../kok/äye.md) | türkçe | -0.05 (*äye*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *iä*) |  |
 | [hä](../kok/hä.md) | belirsiz | seçilemez | | | |  |
 | [bäli](../kok/bäli.md) | alıntı:fa | seçilemez | | | |  |
 | [hawa](../kok/hawa.md) | belirsiz | seçilemez | | | |  |

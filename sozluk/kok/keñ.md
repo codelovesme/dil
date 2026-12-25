@@ -1,6 +1,6 @@
 # keñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`keñ.yaml`](keñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`keñ.yaml`](keñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "geniş"
 - **Ana Türkçe:** *käŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [genis](../temel/genis.yaml)
 - **Etimoloji:** Ana Türkçe *käŋ 'geniş'. Eski Uygurcadan beri; Kıpçak, Karluk, Kırgız dillerinde keñ/kiñ; Oğuz'da keñ + -iş > geniş (ağızlarda gen).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [geniş](../temel/genis.md) | En çok topluluğun kullandığı | keñ | keñ |
+| [geniş](../temel/genis.md) | Ana Türkçe tahmini | keñ | keñ |
+| [geniş](../temel/genis.md) | En çok kişinin anladığı | keñ | keñ |
 
 ## Kapsam
 

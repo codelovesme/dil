@@ -5,14 +5,14 @@
 - **Anlam:** Bir bütünün teker teker hepsi.
 - **İngilizce:** every, each
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sayın** | sayın | [sayın](../kok/sayın.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sayu** | sayı | [sayın](../kok/sayın.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sayu** | sayu | [sayın](../kok/sayın.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **sayın** | sayın | [sayın](../kok/sayın.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [her](../kok/her.md) (seviye 0), [sayın](../kok/sayın.md) (seviye 0), [kaşni](../kok/kaşni.md) (seviye 0) |
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [her](../kok/her.md) | alıntı:fa | seçilemez | | | |  |
-| [sayın](../kok/sayın.md) | türkçe | 0.32 (*sayın*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~67 milyon (%34, *sayın*) | *sāyïn |
+| [sayın](../kok/sayın.md) | türkçe | 0.34 (*sayın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *sayın*) | *sāyïn |
 | [kaşni](../kok/kaşni.md) | alıntı:ru | seçilemez | | | |  |
 
 - ⚠ **Canlandırma:** *sayın* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
@@ -63,7 +63,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | sayın ↑ | sayın ↑ | sayın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | sayın ↑ | sayın ↑ | sayın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | sayın | sayın | sayın |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | hayın | sayın | sayın |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | sayın | sayın | sayın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | sayın | sayın | sayın | här |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sayın | sayın | sayın | här |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | hayın | hayın | hayın | här |

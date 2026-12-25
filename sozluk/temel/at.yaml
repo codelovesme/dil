@@ -6,7 +6,7 @@ kokler:
 - kok: at-fiil
   koken: türkçe
   ana_turkce: '*at-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/at-fiil.yaml).
   bicimler:
     aze: at
@@ -18,6 +18,22 @@ kokler:
       bicim: hat
       miras: true
     tur: at
+    kaa: at
+    uig: at
+    tat:
+      bicim: at
+      tercih: 0.5
+    sty-baraba: at
+    uzb:
+      bicim: ot
+      tercih: 0.5
+    chv:
+      bicim: ıvăt
+      tercih: 0.5
+  tarihi:
+    otk: at
+    xqa: at
+    chg: at
 - kok: taşla
   koken: türkçe
   kaynak: savelyev-turkic
@@ -36,6 +52,15 @@ kokler:
     uig: taşla
     uzb: taşla
     sty-baraba: taşla
+    kaa:
+      bicim: tasla
+      tercih: 0.5
+    kaz:
+      bicim: tasta
+      tercih: 0.5
+    nog:
+      bicim: tasla
+      tercih: 0.5
 - kok: laktır
   koken: türkçe
   kaynak: savelyev-turkic
@@ -56,11 +81,17 @@ kokler:
 - kok: kemiş
   koken: türkçe
   ana_turkce: '*kämiš-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/kemiş.yaml).
   tarihi:
     otk: kemiş
-  bicimler: {}
+  bicimler:
+    sah:
+      bicim: kebis
+      tercih: 0.5
+    dlg:
+      bicim: kees
+      tercih: 0.5
 - kok: çel
   koken: türkçe
   kaynak: savelyev-turkic

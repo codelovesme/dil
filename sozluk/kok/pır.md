@@ -1,10 +1,9 @@
 # pır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pır.yaml`](pır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pır.yaml`](pır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "boğaz"
 - **Köken:** türkçe
-- **Kavramlar:** [bogaz](../temel/bogaz.yaml)
 - **Etimoloji:** Çuvaşça; *bogaz ile bağlantısı bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

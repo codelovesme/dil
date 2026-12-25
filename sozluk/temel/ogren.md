@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ögren** | ögren | [ögren](../kok/ögren.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ögrän** | ögren | [ögren](../kok/ögren.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ögrän** | ögrän | [ögren](../kok/ögren.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ögren** | ögren | [ögren](../kok/ögren.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ögren](../kok/ögren.md) (seviye 0), [okı](../kok/okı.md) (seviye 0) |
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [ögren](../kok/ögren.md) | türkçe | 1.02 (*ögren*) | Kaşkayca %68 | Ana Türkçe (2 hat) | ~169 milyon (%87, *ögren*) | *ögrän- |
-| [okı](../kok/okı.md) | türkçe | -0.36 (*oku*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~56 milyon (%29, *oku*) | *okï- |
+| [okı](../kok/okı.md) | türkçe | -0.36 (*oku*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~57 milyon (%29, *oku*) | *okï- |
 
 **Büyük topluluklarda *ögren* biçiminin anlaşılırlığı:** Kaşkayca %68, Horasan Türkçesi %70, Özbekçe %75, Kırgızca %78, Çuvaşça %80, Gagavuzca %85, Azerbaycan Türkçesi %85, Tatarca %85, Başkurtça %85, Kumukça %85, Karaçay-Malkarca %85, Kazakça %85, Karakalpakça %85, Sibirya Tatarcası %85, Uygurca %85, Sahaca %85, Türkmence %90, Tuvaca %90, Türkiye Türkçesi %95, Irak Türkmencesi %100, Kırım Tatarcası %100.
 
@@ -48,7 +48,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | üüren | üüren | üüren | üüren |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üüren | üüren | üüren | üüren |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | öğren ↑ | öğren ↑ | öğren ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | ögren | ögren | öyrän |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | öyrän | ögren | öyrän |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | öyrän | öyrän | öyrän | öyrän |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öyrän | öyrän | öyrän | öyrän |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | ögren | ögren | ögren | ögren |

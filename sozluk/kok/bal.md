@@ -1,6 +1,6 @@
 # bal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bal.yaml`](bal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bal.yaml`](bal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bal
 - **Ana Türkçe:** *bal
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bal](../temel/bal.yaml)
 - **Etimoloji:** Ana Türkçe *bal 'bal' (Clauson s. 330; Wiktionary). Hint-Avrupa dillerinden (krş. Sanskritçe madhu) çok eski bir alıntı olabileceği öne sürülmüştür (Räsänen s. 59; Clauson); Nişanyan kanıtı yetersiz bulur. Söz Ana Türkçeye yeniden kurulduğu için Türkçe sayıldı. Eski Uygurca metinlerde bal için Çinceden mir kullanılır (Wilkens, mir maddesi).
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bal](../temel/bal.md) | En çok topluluğun kullandığı | bal | bal |
+| [bal](../temel/bal.md) | Ana Türkçe tahmini | bal | bal |
+| [bal](../temel/bal.md) | En çok kişinin anladığı | bal | bal |
 
 ## Kapsam
 

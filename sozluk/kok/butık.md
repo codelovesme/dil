@@ -1,6 +1,6 @@
 # butık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`butık.yaml`](butık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`butık.yaml`](butık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dal"
 - **Ana Türkçe:** *butak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dal](../temel/dal.yaml)
 - **Etimoloji:** butık/butak 'dal'. Eski Uygurca ve DLT'de butık, DLT'de bir ağızda butak; bugün bütün kollarda (budak, botak, putak, buduk).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dal](../temel/dal.md) | En çok topluluğun kullandığı | butak | butak |
+| [dal](../temel/dal.md) | Ana Türkçe tahmini | butık | butık |
+| [dal](../temel/dal.md) | En çok kişinin anladığı | butak | butak |
 
 ## Kapsam
 

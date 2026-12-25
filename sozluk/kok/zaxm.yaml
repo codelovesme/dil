@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: zaxm
+anlam: yara
+koken: alıntı:fa
+kavramlar:
+- yara
+etimoloji: Farsça zaxm 'yara' (Sengilah'ın Farsça açıklamalarında zaxmdār 'yaralı', Clauson). Wiktionary
+  Kazakça зақым'ı Arapça zakkūm sözüne bağlar; ikisi de alıntı sayılır.
+kaynak: wiktionary-sozluk; clauson; northeuralex
+
+taniklar:
+  - {dil: uzb, bicim: zaxm, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''wound'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: zakım, yazi: зақым, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 396_wound; Wiktionary, ''wound'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+
+yok:
+  tur: yerine yara (yara)
+  aze: yerine yara (yara)
+  gag: yerine yara (yara)
+  tuk: yerine yara (yara)
+  crh: yerine yara (yara)
+  kum: yerine yara (yara)
+  krc: yerine jara (yara)
+  nog: yerine yara (yara)
+  tat: yerine yara (yara)
+  bak: yerine yara (yara)
+  kaa: yerine jara (yara)
+  kir: yerine jara (yara)
+  alt: yerine yara (yara)
+  uig: yerine yara (yara)
+  klj: yerine yara (yara)
+  sah: yerine baas (baş-yara)
+  dlg: yerine baas (baş-yara)
+  tyv: yerine balıg (balığ)
+  kjh: yerine palığ (balığ)
+  chv: yerine suran (suran)
+  slr: yerine şañ (şañ)
+tarihi_yok: {}

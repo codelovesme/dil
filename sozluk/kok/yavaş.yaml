@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yavaş
+anlam: yavaş; yumuşak, uysal, sakin
+koken: türkçe
+ana_turkce: '*jabaĺ'
+kavramlar:
+- yavas
+etimoloji: 'Clauson: yitik *yava:- ''yumuşak olmak'' fiilinden (yaval- ile ortak). Eski metinlerde ve
+  bugün Oğuz dışında ''uysal, sakin, uslu'' demektir; StarLing Ana Türkçe anlamı ''yumuşak, sakin; yavaş''
+  verir.'
+kaynak: clauson; wilkens-eski-uygurca; starling; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yavaş, atif: 'Clauson 1972, madde yavaş (yava:ş)', anlam: 'yumuşak huylu, uysal', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yavaş, atif: 'Wilkens 2021, madde yavaš', anlam: 'yumuşak huylu, sakin', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yavaş, atif: 'Clauson 1972, madde yavaş; Kaş. III 10', anlam: 'uysal, yumuşak huylu', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: yavaş, atif: 'Clauson 1972, madde yavaş; KB 2299', anlam: 'uysal, barışçı', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: yavaş, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "slowly"; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: yavaş, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: gag, bicim: yavaş, kaynak: apertium; starling, atif: 'apertium-gag.gag.lexc: sözlükte var; StarLing turcet, *jabaĺ', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: crh, bicim: yavaş, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-tur-crh: yavaş', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: yuvaş, yazi: ýuwaş, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "quiet, slowly"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: yavaş, kaynak: starling, atif: 'StarLing turcet, *jabaĺ', not: StarLing dillere göre anlam ayırmaz., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kaz, bicim: juvas, yazi: жуас, kaynak: apertium; starling, atif: 'apertium-kaz.kaz.lexc: sözlükte var; StarLing turcet, *jabaĺ', anlam: uysal, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kir, bicim: jooş, yazi: жоош, kaynak: apertium; starling, atif: 'apertium-kir.kir.lexc: sözlükte var; StarLing turcet, *jabaĺ', anlam: uysal, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uzb, bicim: yuvoş, yazi: yuvosh, kaynak: apertium; starling, atif: 'apertium-uzb.uzb.lexc: sözlükte var; StarLing turcet, *jabaĺ', anlam: uysal, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uig, bicim: yavaş, yazi: ياۋاش, kaynak: apertium; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; StarLing turcet, *jabaĺ', anlam: uysal, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tat, bicim: yuaş, yazi: юаш, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: sözlükte var; StarLing turcet, *jabaĺ', anlam: uysal, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: bak, bicim: yıuaş, yazi: йыуаш, kaynak: apertium; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; StarLing turcet, *jabaĺ', anlam: uysal, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tyv, bicim: çaaş, yazi: чааш, kaynak: starling, atif: 'StarLing turcet, *jabaĺ', anlam: uysal, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  kaa: yerine akırın (akru)
+  krc: yerine akırın (akru)
+  kdr: yerine arkıtın (akru)
+  alt: yerine akkırın (akru)
+  kjh: yerine aaırın (akru)
+  cjs: yerine ağırın (akru)
+  sah: yerine bıtaan (bıtaan)
+  chv: yerine xullen (xullen)
+tarihi_yok: {}

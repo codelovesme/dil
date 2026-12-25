@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cukaax
+anlam: komşu; aynı evi paylaşan
+koken: belirsiz
+kavramlar:
+- komsu
+etimoloji: Kökeni bilinmiyor (Wiktionary, дьукаах maddesi).
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: sah, bicim: cukaax, yazi: дьукаах, kaynak: apertium, atif: 'apertium-sah.sah.lexc: anlamı "neighbor"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine komşu (konşı)
+  aze: yerine konşu (konşı)
+  tuk: yerine goñşı (konşı)
+  gag: yerine komşu (konşı)
+  crh: yerine komşu (konşı)
+  kum: yerine xonşu (konşı)
+  krc: yerine xonşu (konşı)
+  kdr: yerine konşı (konşı)
+  nog: yerine koñısı (konşı)
+  kaa: yerine koñsı (konşı)
+  kaz: yerine körşi (körşi)
+  kir: yerine koşuna (konşı)
+  uzb: yerine köşni (konşı)
+  uig: yerine koşna (konşı)
+  kjh: yerine xoncıx (konşı)
+  tat: yerine kürşe (körşi)
+  bak: yerine kürşe (körşi)
+  chv: yerine kürşĕ (körşi)
+  alt: yerine körüş (körşi)
+  tyv: yerine koja (koja-komşu)
+tarihi_yok: {}

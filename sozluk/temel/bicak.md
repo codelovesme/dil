@@ -5,14 +5,14 @@
 - **Anlam:** Kesmeye yarayan saplı araç.
 - **İngilizce:** knife
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %91 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %92 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bıçak** | bıçak | [bıçak](../kok/bıçak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **biçäk** | biçek | [bıçak](../kok/bıçak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **biçäk** | biçäk | [bıçak](../kok/bıçak.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **bıçak** | bıçak | [bıçak](../kok/bıçak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [bıçak](../kok/bıçak.md) (seviye 0), [şĕşĕ](../kok/şĕşĕ.md) (seviye 0) |
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bıçak](../kok/bıçak.md) | türkçe | 1.01 (*bıçak*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~183 milyon (%95, *bıçak*) | *bïčak |
+| [bıçak](../kok/bıçak.md) | türkçe | 1.00 (*bıçak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~183 milyon (%95, *bıçak*) | *bïčak |
 | [şĕşĕ](../kok/şĕşĕ.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ Halaçça'daki *bıçak* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.

@@ -1,6 +1,6 @@
 # ek-ıñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ıñ.yaml`](ek-ıñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ıñ.yaml`](ek-ıñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "2. tekil iyelik eki -(I)ñ"
 - **Ana Türkçe:** *-(I)ŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [iyelik-2t](../temel/iyelik-2t.yaml)
 - **Etimoloji:** Ana Türkçe *-(I)ŋ. Türkiye, Azerbaycan ve Gagauz Türkçesinde ñ > n.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iyelik eki (2. tekil)](../ek/iyelik-2t.md) | En çok topluluğun kullandığı | ñ | ñ |
+| [iyelik eki (2. tekil)](../ek/iyelik-2t.md) | Ana Türkçe tahmini | ñ | ñ |
+| [iyelik eki (2. tekil)](../ek/iyelik-2t.md) | En çok kişinin anladığı | n | n |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # kısrak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kısrak.yaml`](kısrak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kısrak.yaml`](kısrak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kısrak; genç kısrak
 - **Ana Türkçe:** *kïsrak
@@ -8,6 +8,13 @@
 - **Kavramlar:** [kisrak](../temel/kisrak.yaml)
 - **Etimoloji:** Ana Türkçe *kïsrak, kısır sözünden (Nişanyan; Wiktionary). Kaşgarlı 'genç kısrak' diye verir, Oğuzlarda her kısrak için kullanıldığını ekler (Dankoff ve Kelly, madde 238; Räsänen s. 268). Clauson (s. 668-669) metinlerde çoğu kez 'kısrak' anlamı bulur.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kısrak](../temel/kisrak.md) | Ana Türkçe tahmini | kısrak | kısrak |
+| [kısrak](../temel/kisrak.md) | En çok kişinin anladığı | kısrak | kısrak |
 
 ## Kapsam
 

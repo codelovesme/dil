@@ -1,6 +1,6 @@
 # toktı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`toktı.yaml`](toktı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`toktı.yaml`](toktı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** altı aylık ya da bir yaşında kuzu, toklu
 - **Köken:** türkçe

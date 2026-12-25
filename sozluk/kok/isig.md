@@ -1,6 +1,6 @@
 # isig
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`isig.yaml`](isig.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`isig.yaml`](isig.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sıcak"
 - **Ana Türkçe:** *isig
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sicak](../temel/sicak.yaml)
 - **Etimoloji:** Ana Türkçe *isig 'sıcak'; Eski Türkçe isig. Kıpçak'ta ıssı, ıstık; Sibirya'da izig; Azerbaycan isti; Kıpçak-Bulgar esse.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sıcak](../temel/sicak.md) | En çok topluluğun kullandığı | isig | isig |
+| [sıcak](../temel/sicak.md) | Ana Türkçe tahmini | isig | isig |
+| [sıcak](../temel/sicak.md) | En çok kişinin anladığı | issik | issik |
 
 ## Kapsam
 

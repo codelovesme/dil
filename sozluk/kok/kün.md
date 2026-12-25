@@ -1,6 +1,6 @@
 # kün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kün.yaml`](kün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kün.yaml`](kün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gün; güneş"
 - **Ana Türkçe:** *kün
@@ -8,6 +8,17 @@
 - **Kavramlar:** [gun](../temel/gun.yaml), [gunes](../temel/gunes.yaml)
 - **Etimoloji:** Ana Türkçe *kün 'güneş; gün'. Oğuz'da k- > g- (gün), Kıpçak-Bulgar'da ü > ö (kön), Sayan'da k- > x-/h- (xün, hün).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gün](../temel/gun.md) | En çok topluluğun kullandığı | kün | kün |
+| [güneş](../temel/gunes.md) | En çok topluluğun kullandığı | kün | kün |
+| [gün](../temel/gun.md) | Ana Türkçe tahmini | kün | kün |
+| [güneş](../temel/gunes.md) | Ana Türkçe tahmini | kün | kün |
+| [gün](../temel/gun.md) | En çok kişinin anladığı | kün | kün |
+| [güneş](../temel/gunes.md) | En çok kişinin anladığı | kün | kün |
 
 ## Kapsam
 

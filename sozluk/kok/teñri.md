@@ -1,6 +1,6 @@
 # teñri
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teñri.yaml`](teñri.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teñri.yaml`](teñri.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gök; Tanrı"
 - **Ana Türkçe:** *teŋri
@@ -9,9 +9,17 @@
 - **Etimoloji:** Ana Türkçe *täŋri 'gök; gök tanrısı' (Clauson s. 523). Wiktionary köken üzerinde görüş birliği olmadığını yazar; Vovin'in Yenisey dilleri açıklamasını yalnız öneri olarak anar. Moğolca teŋri ~ tenger ile ortaktır (Nişanyan). Güney Sibirya dillerinde ve Sarı Uygurcada 'gök' (tiger, tegri, teñeri, deer); öteki dillerde 'Tanrı'. Çuvaşça tură düzenli gelişmedir (Wiktionary).
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [Tanrı](../temel/tanri.md) | En çok topluluğun kullandığı | täñri | **teñri** |
+| [Tanrı](../temel/tanri.md) | Ana Türkçe tahmini | teñri | teñri |
+| [Tanrı](../temel/tanri.md) | En çok kişinin anladığı | tañrı | tañrı |
+
 ## Kapsam
 
-**seviye 0 · diller 31/40 · ağızlar 1/89 · duraklar 3/7 · tanık 31 (kaynaklı %100) · kaynak 13 · yabancı kayıt 1 · denetim ✓20 ◐11**
+**seviye 0 · diller 31/40 · ağızlar 1/89 · duraklar 3/7 · tanık 32 (kaynaklı %100) · kaynak 13 · yabancı kayıt 1 · denetim ✓20 ◐12**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -69,8 +77,8 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Horasan Türkçe
 | Sibirya kolu | Duhaca (Tsaatan) |  | **teer** |  | Tanrı | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **tiger** | тигiр |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Şorca |  | **tegri** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **tegri** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine kök (kök) |
-| | Kuzey Altayca | | — | | | | | kök yok: yerine kök (kök) |
 | | Gagavuzca | | — | | | | | kök yok: yerine gök (kök) |
 
 ## Kaynakça
@@ -78,7 +86,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Horasan Türkçe
 - [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 20 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 14 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 12 tanık
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 6 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 7 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 6 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 4 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık

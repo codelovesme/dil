@@ -5,7 +5,7 @@
 - **Anlam:** Tohum.
 - **İngilizce:** seed
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %41 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %42 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [uruğ-tohum](../kok/uruğ-tohum.md) | türkçe | 0.92 (*uruğ*) | Türkiye Türkçesi %21 | Ana Türkçe (2 hat) | ~123 milyon (%63, *uruğ*) | *urug |
+| [uruğ-tohum](../kok/uruğ-tohum.md) | türkçe | 0.93 (*uruğ*) | Türkiye Türkçesi %21 | Ana Türkçe (2 hat) | ~125 milyon (%65, *uruğ*) | *urug |
 | tohum | alıntı:fa | seçilemez | | | |  |
 
 **Büyük topluluklarda *uruğ* biçiminin anlaşılırlığı:** Türkiye Türkçesi %21, Çuvaşça %56, Tatarca %72, Başkurtça %75, Kazakça %84, Kırım Tatarcası %85, Kumukça %85, Karaçay-Malkarca %85, Kırgızca %94, Uygurca %94, Özbekçe %100.

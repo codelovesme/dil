@@ -1,6 +1,6 @@
 # bod-boy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bod-boy.yaml`](bod-boy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bod-boy.yaml`](bod-boy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kendi (asıl anlamı: boy, beden)
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # ek-ımız
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ımız.yaml`](ek-ımız.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ımız.yaml`](ek-ımız.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "1. çoğul iyelik eki -(I)mIz"
 - **Ana Türkçe:** *-(I)mIz
@@ -8,6 +8,14 @@
 - **Kavramlar:** [iyelik-1c](../temel/iyelik-1c.yaml)
 - **Etimoloji:** 1. tekil -(I)m + çokluk -Iz. Ünlüden sonra Oğuz, Karluk ve Kıpçak'ın bir kısmında mız; Kırgız, Tatar, Başkurt, Karaçay-Malkar ve Kumukta bız; Hakas bıs, Tuva vıs; Saha bıt; Çuvaş măr (z > r).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iyelik eki (1. çoğul)](../ek/iyelik-1c.md) | En çok topluluğun kullandığı | mız | **mız / miz / muz / müz** |
+| [iyelik eki (1. çoğul)](../ek/iyelik-1c.md) | Ana Türkçe tahmini | mız | **mız / miz / muz / müz** |
+| [iyelik eki (1. çoğul)](../ek/iyelik-1c.md) | En çok kişinin anladığı | mız | **mız / miz / muz / müz** |
 
 ## Kapsam
 

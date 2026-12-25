@@ -42,9 +42,9 @@ ag.yaml             örgü: anlaşılırlık, ikinci dil ve temas bağları (tah
 tarihi.yaml         tarihî tanıklar (Eski Türkçe, Karahanlıca, Kuman-Kıpçakça…)
 AGIRLIKLAR.md       üç hedefin ağırlık tabloları (üretilir)
 KARSILASTIRMA.md    her kavram için üç hedefin seçimi (üretilir)
-SES.md              üç dilin kendi ses kuralları ve değişen okunuşlar (üretilir)
+SES.md              üç dilin kendi ses kuralları (üretilir)
 ORGU.md             örgünün veriden denetimi (araclar/orgu.py --yaz ile üretilir)
-GOZDEN-GECIRME.md   büyük gözden geçirme raporu (yöntem sürüm 1)
+GOZDEN-GECIRME.md   son büyük gözden geçirme raporu (yöntem sürüm 2); birincisi GOZDEN-GECIRME-1.md
 kaynaklar/          kaynak sözlüğü: ~170 kaynak, ihtiyaca ve dile göre (KAYNAKLAR.md)
 sozluk/SIRA.md      kelimelerin çalışma sırası (sıklığa göre)
 sozluk/temel/       temel söz varlığı: her kavram için bir dosya (seçim)
@@ -58,6 +58,11 @@ araclar/cevir.py    Hedef 5: kurallı çeviri motoru (taban + ek çevirisi, Aper
 araclar/terim.py    Hedef 5: terim sözlüğü (cikti/sozluk.json) ve cümleden terim listesi; --olc ile ölçüm (ceviri/TERIM.md)
 araclar/yazim.py    yazıları çalışma yazımına aktarır (Kiril, Latin, Uygur)
 araclar/capraz_dogrula.py  tanıkları Apertium, Tatoeba, UD ve ASJP ile çapraz doğrular (inceleme listesi: sozluk/CAPRAZ.md)
+araclar/kaynak_indir.py  araştırma kaynaklarını indirir (_kaynak/, git'e girmez)
+araclar/kelime_ara.py    bir kavramı ya da biçimi bütün kaynaklarda arar
+araclar/kelime_ekle.py   araştırma paketini ve kaynak iddialarını sınar, sözlüğe yazar
+araclar/kelime_onar.py   sözlükteki kavramları düzeltir; aynı sınamadan geçer
+araclar/gozden.py   gözden geçirmede bakılacak yerler: seçimi değiştiren belirsiz kökler ve tek kaynaklı tanıklar
 araclar/surum_kaydet.py  kaynak dosyalarının tarih ve parmak izi kaydı (kaynaklar/surumler.yaml)
 araclar/orgu.py     örgüyü veriden ölçer, ag.yaml'daki boşlukları doldurur (gözden geçirmelerde)
 araclar/yayinla.py  bütün okunur çıktılar: kavram ve kök sayfaları, dizinler, cikti/site.json, cikti/sozluk.json
@@ -65,7 +70,7 @@ araclar/ceviri_site.py  sitedeki çeviri sayfasının verisi (varlik/ceviri.json
 araclar/site_sinama.py  tarayıcı motoru Python motoruyla aynı sonucu veriyor mu (node gerekir)
 araclar/site.py     statik site (GitHub Pages; .github/workflows/site.yml)
 uygulama/PLAN.md    bitig.codeloves.me: site planı ve ileride Euglena uygulamaları
-.claude/skills/kelime-arastir/   bir kelimeyi araştırma yöntemi ve şablon
+.claude/skills/kelime-arastir/   kelime ekleme yöntemi (tek kelime ya da aynı anda çok ajanla) ve paket şablonu
 ```
 
 Yeni kelime eklemek için Claude'a "*göz kelimesini araştır*" demek yeterli.
@@ -87,7 +92,6 @@ python3 araclar/puanla.py --agirliklar --hedef nufus   # bir hedefin ağırlıkl
 python3 araclar/sozluk.py                     # sözlük: bütün köklerin kapsamı
 python3 araclar/sozluk.py ben                 # tek kök: eksik duraklar ve diller
 python3 araclar/sozluk.py --denetle           # kök dosyaları ile kavram dosyaları uyumlu mu
-python3 araclar/sozluk.py --yaz               # sozluk/kok/*.md ve sozluk/SOZLUK.md üret
 
 python3 araclar/yayinla.py                    # bütün okunur çıktıları üret (sayfalar + cikti/site.json)
 python3 araclar/yayinla.py --denetle          # çıktılar güncel mi (CI de bunu çalıştırır)

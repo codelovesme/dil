@@ -1,6 +1,6 @@
 # kürge
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kürge.yaml`](kürge.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kürge.yaml`](kürge.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** köprü
 - **Köken:** belirsiz

@@ -16,6 +16,7 @@ kokler:
     slr: uzen
 - kok: sub
   koken: türkçe
+  ana_turkce: '*sub'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/sub.yaml).
   bicimler:
@@ -38,15 +39,32 @@ kokler:
   bicimler:
     bak: yılğa
     tat: yılğa
+    sty-baraba:
+      bicim: yılğa
+      tercih: 0.5
 - kok: ögüz
   koken: türkçe
   ana_turkce: '*ögüŕ'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; clauson; rasanen; starling; wiktionary-sozluk;
+    wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/ögüz.yaml).
   tarihi:
     qwm: ögüz
     otk: ögüz
-  bicimler: {}
+    xqa: ögüz
+  bicimler:
+    ybe:
+      bicim: ügüz
+      tercih: 0.5
+    kjh:
+      bicim: üüs
+      tercih: 0.25
+    clw:
+      bicim: üüs
+      tercih: 0.5
+    tyv:
+      bicim: öös
+      tercih: 0.25
 - kok: kem
   koken: türkçe
   kaynak: savelyev-turkic

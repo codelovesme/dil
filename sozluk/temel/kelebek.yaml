@@ -39,7 +39,7 @@ kokler:
     uzb: kapalak
 - kok: lıax
   koken: belirsiz
-  kaynak: elegant-lexicon; northeuralex
+  kaynak: elegant-lexicon; northeuralex; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/lıax.yaml).
   bicimler:
     dlg: lax

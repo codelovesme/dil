@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: oray-geç
+anlam: geç, akşam
+koken: alıntı:mn
+kavramlar:
+- gec-zaman
+etimoloji: Moğolca *oraï 'akşam, geç' (Wiktionary, Tuvaca madde).
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: tyv, bicim: oray, yazi: орай, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "поздний"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine geç (keç-geç)
+  aze: yerine gec (keç-geç)
+  gag: yerine geç (keç-geç)
+  tuk: yerine giç (keç-geç)
+  crh: yerine keç (keç-geç)
+  krc: yerine keç (keç-geç)
+  kum: yerine geç (keç-geç)
+  kaz: yerine keş (keç-geç)
+  kaa: yerine keş (keç-geç)
+  nog: yerine keş (keç-geç)
+  kir: yerine keç (keç-geç)
+  uzb: yerine keç (keç-geç)
+  uig: yerine keç (keç-geç)
+  alt: yerine keç (keç-geç)
+  tat: yerine soñ (soñ)
+  bak: yerine huñ (soñ)
+  sah: yerine orohu (orosu)
+  chv: yerine kayarax (kayra-sonra)
+  slr: yerine uda (uda-geç)
+tarihi_yok: {}

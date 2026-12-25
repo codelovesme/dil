@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **örümçek** | örümçek | [örümçek](../kok/örümçek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **örümçik** | örümçük | [örümçek](../kok/örümçek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **örümçik** | örümçik | [örümçek](../kok/örümçek.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **örümçek** | örümçek | [örümçek](../kok/örümçek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [örümçek](../kok/örümçek.md) (seviye 0), [bög](../kok/bög.md) (seviye 0), [yörgemiş](../kok/yörgemiş.md) (seviye 0), [ömüçük](../kok/ömüçük.md) (seviye 0), [ankabut](../kok/ankabut.md) (seviye 0), [kılavula](../kok/kılavula.md) (seviye 0), [ooğuy](../kok/ooğuy.md) (seviye 0) |
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [örümçek](../kok/örümçek.md) | türkçe | 0.58 (*örümçek*) | Türkmence %0 | Ana Türkçe (2 hat) | ~166 milyon (%86, *örümçek*) | *ȫrmekči |
-| [bög](../kok/bög.md) | türkçe | -0.36 (*biy*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *möy*) | *bȫg |
-| [yörgemiş](../kok/yörgemiş.md) | türkçe | -0.37 (*yörgömöş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *jörgömüş*) |  |
+| [örümçek](../kok/örümçek.md) | türkçe | 0.56 (*örümçek*) | Türkmence %0 | Ana Türkçe (2 hat) | ~166 milyon (%86, *örümçek*) | *ȫrmekči |
+| [bög](../kok/bög.md) | türkçe | -0.38 (*biy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~93 milyon (%48, *möy*) | *bȫg |
+| [yörgemiş](../kok/yörgemiş.md) | türkçe | -0.36 (*yörgömöş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *jörgömüş*) |  |
 | [ömüçük](../kok/ömüçük.md) | belirsiz | seçilemez | | | |  |
 | [ankabut](../kok/ankabut.md) | alıntı:ar | seçilemez | | | |  |
 | [kılavula](../kok/kılavula.md) | belirsiz | seçilemez | | | |  |

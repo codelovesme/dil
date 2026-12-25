@@ -1,6 +1,6 @@
 # kol
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kol.yaml`](kol.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kol.yaml`](kol.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dilemek, istemek"
 - **Ana Türkçe:** *kōl-

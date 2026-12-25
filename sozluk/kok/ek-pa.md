@@ -1,6 +1,6 @@
 # ek-pa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-pa.yaml`](ek-pa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-pa.yaml`](ek-pa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "vasıta hâli eki -pA"
 - **Köken:** türkçe

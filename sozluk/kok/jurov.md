@@ -1,6 +1,6 @@
 # jurov
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`jurov.yaml`](jurov.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`jurov.yaml`](jurov.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** turna
 - **Köken:** alıntı:ru

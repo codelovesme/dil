@@ -1,6 +1,6 @@
 # mäñiz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mäñiz.yaml`](mäñiz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mäñiz.yaml`](mäñiz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yüz, beniz; yanak
 - **Köken:** türkçe

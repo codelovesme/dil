@@ -1,6 +1,6 @@
 # bayır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bayır.yaml`](bayır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bayır.yaml`](bayır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bayır, yamaç"
 - **Köken:** türkçe

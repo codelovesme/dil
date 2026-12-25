@@ -1,6 +1,6 @@
 # baglan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`baglan.yaml`](baglan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`baglan.yaml`](baglan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** körpe kuzu; kuzu
 - **Köken:** türkçe

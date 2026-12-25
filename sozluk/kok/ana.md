@@ -1,6 +1,6 @@
 # ana
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ana.yaml`](ana.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ana.yaml`](ana.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "anne"
 - **Ana Türkçe:** *ana
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ana](../temel/ana.yaml)
 - **Etimoloji:** Ana Türkçe *ana. Oğuz, Kıpçak ve Karluk'ta ana, anne; Kırgız, Türkmen ve Altay'da ene; Başkurt inä; Çuvaşça anne.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ana](../temel/ana.md) | En çok topluluğun kullandığı | ana | ana |
+| [ana](../temel/ana.md) | Ana Türkçe tahmini | ana | ana |
+| [ana](../temel/ana.md) | En çok kişinin anladığı | ana | ana |
 
 ## Kapsam
 

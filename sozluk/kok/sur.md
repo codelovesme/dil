@@ -1,6 +1,6 @@
 # sur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sur.yaml`](sur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sur.yaml`](sur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "tükürmek"
 - **Köken:** türkçe

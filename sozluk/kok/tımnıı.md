@@ -1,6 +1,6 @@
 # tımnıı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tımnıı.yaml`](tımnıı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tımnıı.yaml`](tımnıı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "soğuk"
 - **Köken:** türkçe

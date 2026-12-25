@@ -1,6 +1,6 @@
 # oy-sıçra
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oy-sıçra.yaml`](oy-sıçra.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oy-sıçra.yaml`](oy-sıçra.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "sıçramak"
 - **Köken:** türkçe

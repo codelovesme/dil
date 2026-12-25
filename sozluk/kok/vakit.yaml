@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: vakit
+anlam: vakit, zaman
+koken: alıntı:ar
+kavramlar:
+- zaman
+etimoloji: Arapça waqt.
+kaynak: apertium; northeuralex; wiktionary-sozluk; gronbech-kuman
+
+taniklar:
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: oğt, atif: 'Grønbech, Kuman sözlüğü, madde oγt (a.); 71, 16 ve 71, 19', anlam: vakit, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: aze, bicim: vaxt, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 449_time; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: wagt, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: anlamı "time"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: crh, bicim: vakıt, yazi: vaqıt, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "время"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uum, bicim: vaxıt, yazi: вахыт, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tat, bicim: vakıt, yazi: вакыт, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tat-rus: время; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: bak, bicim: vakıt, yazi: ваҡыт, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: uakıt, yazi: уақыт, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 449_time; apertium-kaz.kaz.lexc: anlamı "time"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: wakıt, yazi: waqıt, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaa.kaa.lexc: anlamı "time"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kir, bicim: ubakıt, yazi: убакыт, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "time"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: vakt, yazi: vaqt, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 449_time; apertium-uzb.uzb.lexc: anlamı "time"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: vakit, yazi: ۋاقىت, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-uig: zaman; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: văxăt, yazi: вӑхӑт, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 449_time; apertium-chv-tat: вакыт; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tur, bicim: vakit, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "time"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: gag, bicim: vakıt, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: nog, bicim: vakıt, yazi: вакыт, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "время"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: vakti, yazi: вакъти, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "время"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  alt: yerine öy (öd-zaman)
+  tyv: yerine üe (üye-zaman)
+  krc: yerine zaman (zaman)
+  atv: yerine şak (çak)
+  sah: yerine käm (kem-zaman)
+  cjs: yerine tem (teb-zaman)
+  kjh: yerine tus (tus-zaman)
+tarihi_yok: {}

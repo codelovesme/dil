@@ -5,7 +5,7 @@
 - **Anlam:** Gözü görmeyen.
 - **İngilizce:** blind
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sokur](../kok/sokur.md) | türkçe | 0.32 (*sokur*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~118 milyon (%61, *sokur*) |  |
+| [sokur](../kok/sokur.md) | türkçe | 0.31 (*sokur*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~121 milyon (%62, *sokur*) |  |
 | [kōr](../kok/kōr.md) | alıntı:fa | seçilemez | | | |  |
 | [balay](../kok/balay.md) | alıntı:mn | seçilemez | | | |  |
 | [aˁmā](../kok/aˁmā.md) | alıntı:ar | seçilemez | | | |  |
-| [karak-yok](../kok/karak-yok.md) | türkçe | -0.36 (*xarax çox*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~60 milyon (%31, *karak çok*) |  |
-| [közsüz](../kok/közsüz.md) | türkçe | -0.25 (*küzsez*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~39 milyon (%20, *küzsez*) |  |
-| [kuşsăr](../kok/kuşsăr.md) | türkçe | -0.42 (*kuşsăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *kuşsăr*) |  |
-| [teglük](../kok/teglük.md) | türkçe | -0.28 (*telk*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~71 milyon (%36, *telk*) |  |
+| [karak-yok](../kok/karak-yok.md) | türkçe | -0.35 (*xarax çox*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~60 milyon (%31, *karak çok*) |  |
+| [közsüz](../kok/közsüz.md) | türkçe | -0.26 (*küzsez*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~48 milyon (%25, *küzsez*) |  |
+| [kuşsăr](../kok/kuşsăr.md) | türkçe | -0.41 (*kuşsăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *kuşsăr*) |  |
+| [teglük](../kok/teglük.md) | türkçe | -0.28 (*telk*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~64 milyon (%33, *telk*) |  |
 | [nakıs](../kok/nakıs.md) | alıntı:ar | seçilemez | | | |  |
 | [zayıf-kör](../kok/zayıf-kör.md) | alıntı:ar | seçilemez | | | |  |
 
@@ -45,10 +45,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | sukkăr | *kuşsăr* (kuşsăr) | sukkăr |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | sukkăr | *sukkăr* (sokur) | sukkăr | sukkăr |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sukkăr | sukkăr | sukkăr | sukkăr |
-| &nbsp;&nbsp;**Ortak Türkçe** | sokur | sokur | sokur |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | sokur ↑ | sokur ↑ | sokur ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | sokur ↑ | sokur ↑ | sokur ↑ | kuᵒr |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | sokur | sokur | sokur |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | sokur | *teglük* (teglük) | sokur |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | sokur ↑ | teglük ↑ | sokur ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | sokur ↑ | teglük ↑ | sokur ↑ | kuᵒr |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | sokur | *sokur* (sokur) | sokur |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | sokur ↑ | sokur ↑ | sokur ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | sokur ↑ | sokur ↑ | sokur ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | sokur ↑ | sokur ↑ | sokur ↑ | kör |
@@ -67,7 +67,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sokur | sokur | sokur | sokur |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | sokur ↑ | sokur ↑ | sokur ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | sokur ↑ | sokur ↑ | sokur ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | sokur | sokur | sokır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | sokur | *sokur* (sokur) | sokır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | sukır | *küzsez* (közsüz) | sukır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | sukır | *sukır* (sokur) | sukır | sukır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sukır | sukır | sukır | sukır |
@@ -101,13 +101,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sokur | sokur | sokur | sokur |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | sokor | sokor | sokor | sokor |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sokor | sokor | sokor | sokor |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | sokur ↑ | sokur ↑ | sokur ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | sokur ↑ | sokur ↑ | sokur ↑ | kör |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sokur ↑ | sokur ↑ | sokur ↑ | kör |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | sokur ↑ | sokur ↑ | sokur ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | sokur ↑ | sokur ↑ | sokur ↑ | äma |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sokur ↑ | sokur ↑ | sokur ↑ | äma |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | sokur ↑ | sokur ↑ | sokur ↑ | kȯr |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | sokur ↑ | teglük ↑ | sokur ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | sokur ↑ | teglük ↑ | sokur ↑ | kör |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sokur ↑ | teglük ↑ | sokur ↑ | kör |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | sokur ↑ | teglük ↑ | sokur ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | sokur ↑ | teglük ↑ | sokur ↑ | äma |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sokur ↑ | teglük ↑ | sokur ↑ | äma |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | sokur ↑ | teglük ↑ | sokur ↑ | kȯr |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *xarax çox* (karak-yok) | *xarağa suox* (karak-yok) | *xarağa suox* (karak-yok) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | xarağa suox | xarağa suox | xarağa suox |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | xarağa suox | xarağa suox | xarağa suox | xarağa suox |

@@ -5,7 +5,7 @@
 - **Anlam:** Bir şey yapmak için harcanan emek; görev.
 - **İngilizce:** work
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [iş](../kok/iş.md) | türkçe | 0.93 (*iş*) | Sahaca %0 | Ortak Türkçe (6 hat) | ~190 milyon (%98, *iş*) | *īĺč |
-| [yumuş](../kok/yumuş.md) | türkçe | -0.34 (*jumuş*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~93 milyon (%48, *cumuş*) | *yumuĺ |
+| [iş](../kok/iş.md) | türkçe | 0.92 (*iş*) | Sahaca %0 | Ana Türkçe (bilimsel kuruluş) | ~190 milyon (%98, *iş*) | *īĺč |
+| [yumuş](../kok/yumuş.md) | türkçe | -0.33 (*jumuş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~94 milyon (%48, *cumuş*) | *yumuĺ |
 | [ajıl](../kok/ajıl.md) | alıntı:mn | seçilemez | | | |  |
 | [üle](../kok/üle.md) | alıntı:mn | seçilemez | | | |  |
 | [zahmat](../kok/zahmat.md) | alıntı:ar | seçilemez | | | |  |

@@ -5,7 +5,7 @@
 - **Anlam:** Omuz.
 - **İngilizce:** shoulder
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [egin](../kok/egin.md) | türkçe | 0.08 (*egin*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~98 milyon (%51, *egin*) | *egin |
-| [iñ](../kok/iñ.md) | türkçe | -0.21 (*iñbaş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~101 milyon (%52, *inbaş*) |  |
-| [yağrın](../kok/yağrın.md) | türkçe | -0.25 (*yawrın*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~73 milyon (%38, *carın*) |  |
-| [omuz](../kok/omuz.md) | türkçe | -0.34 (*omuz*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *omuz*) |  |
-| [çiyin](../kok/çiyin.md) | türkçe | -0.44 (*çiyin*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *çiyin*) |  |
-| [yelka](../kok/yelka.md) | türkçe | -0.40 (*yelka*) | Çuvaşça %0 | Özbekçe (1 hat) | ~99 milyon (%51, *yelka*) |  |
+| [egin](../kok/egin.md) | türkçe | 0.09 (*egin*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~99 milyon (%51, *egin*) | *egin |
+| [iñ](../kok/iñ.md) | türkçe | -0.22 (*iñbaş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~103 milyon (%53, *inbaş*) |  |
+| [yağrın](../kok/yağrın.md) | türkçe | -0.26 (*yawrın*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~80 milyon (%41, *yağrı*) |  |
+| [omuz](../kok/omuz.md) | türkçe | -0.36 (*omuz*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *omuz*) |  |
+| [çiyin](../kok/çiyin.md) | türkçe | -0.43 (*çiyin*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *çiyin*) |  |
+| [yelka](../kok/yelka.md) | türkçe | -0.39 (*yelka*) | Çuvaşça %0 | Özbekçe (1 hat) | ~100 milyon (%52, *yelka*) |  |
 | [öştü](../kok/öştü.md) | türkçe | -0.43 (*öhün*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~60 milyon (%31, *öştü*) |  |
-| [xulpuşşi](../kok/xulpuşşi.md) | türkçe | -0.37 (*xulpuşşi*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *xulpuşşi*) |  |
+| [xulpuşşi](../kok/xulpuşşi.md) | türkçe | -0.36 (*xulpuşşi*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *xulpuşşi*) |  |
 
 - ⚠ **Canlandırma:** *egin* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

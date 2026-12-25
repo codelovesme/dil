@@ -1,6 +1,6 @@
 # baş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`baş.yaml`](baş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`baş.yaml`](baş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "baş"
 - **Ana Türkçe:** *baĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bas](../temel/bas.yaml)
 - **Etimoloji:** Ana Türkçe *baĺ. Ortak Türkçe baş; Kıpçak (Kazak, Nogay) ve Sahaca bas, Güney Sibirya'da paş/pas, Çuvaşça puş (Oğur ĺ > ş).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [baş](../temel/bas.md) | En çok topluluğun kullandığı | baş | baş |
+| [baş](../temel/bas.md) | Ana Türkçe tahmini | baş | baş |
+| [baş](../temel/bas.md) | En çok kişinin anladığı | baş | baş |
 
 ## Kapsam
 

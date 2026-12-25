@@ -1,6 +1,6 @@
 # koza-keçi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`koza-keçi.yaml`](koza-keçi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`koza-keçi.yaml`](koza-keçi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** keçi
 - **Köken:** alıntı:ru

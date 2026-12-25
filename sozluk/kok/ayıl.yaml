@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ayıl
+anlam: köy; çadır, konut
+koken: belirsiz
+kavramlar:
+- koy-yerlesim
+etimoloji: Wiktionary Ana Türkçe *āgïl'dan miras sayar; Clauson (s. 83, ağıl) Moğolcaya geçmiş biçimin
+  geri ödüncü der. İki görüş çeliştiği için köken açık bırakıldı.
+kaynak: wiktionary-ana-turkce; clauson; apertium
+
+taniklar:
+  - {dil: kir, bicim: ayıl, yazi: айыл, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-kir-tur: köy; apertium-kir-kaz: ауыл; Wiktionary, ''village'' maddesinin çeviri tablosu; Wiktionary, ''айыл'' maddesi; Reconstruction:Proto-Turkic/āgïl', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: ayıl, yazi: айыл, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''айыл'' maddesi; Reconstruction:Proto-Turkic/āgïl', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+
+yok:
+  kaz: yerine auıl (ağıl)
+  bak: yerine auıl (ağıl)
+  tat: yerine avıl (ağıl)
+  nog: yerine avıl (ağıl)
+  kaa: yerine awıl (ağıl)
+  uzb: yerine kişlok (kışlak)
+  kjh: yerine aal (ağıl)
+  cjs: yerine aal (ağıl)
+  atv: yerine aal (ağıl)
+  tyv: yerine suur (suur)
+  chv: yerine yal (ağıl)
+  tuk: yerine oba (oba)
+  aze: yerine känd (kent)
+  crh: yerine köy (köy)
+  tur: yerine köy (köy)
+  gag: yerine küü (köy)
+  uig: yerine yeza (yazı-ova)
+  kum: yerine yurt (yurt)
+  krc: yerine el (el)
+  sah: yerine deriebine (derevnä)
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # surat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`surat.yaml`](surat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`surat.yaml`](surat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yüz (surat)
 - **Köken:** alıntı:ar

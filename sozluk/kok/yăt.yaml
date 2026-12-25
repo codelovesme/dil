@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yăt
+anlam: kaldırmak, taşımak (Çuvaşça)
+koken: belirsiz
+kavramlar:
+- kaldir
+- tasi
+etimoloji: Savelyev & Robbeets Tatarca yört- ve Tofaca it- ile aynı kümeye koyar, ama kuşkulu işaretiyle.
+  Köken bulunamadı.
+kaynak: northeuralex; savelyev-turkic; apertium
+
+taniklar:
+  - {dil: chv, bicim: yăt, yazi: йӑт, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-tat-chv: күтәр; NorthEuraLex 847_lift', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: chv, bicim: yăt, yazi: йӑт, kaynak: apertium; savelyev-turkic, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: ağır taşı; asmarin1928, savelyev2011', anlam: taşımak, denetim: {durum: dogrulandi, bicim: [apertium, savelyev-turkic], anlam: [savelyev-turkic]}}
+
+yok:
+  tuk: yerine göter (kötür)
+  crh: yerine köter (kötür)
+  kum: yerine göter (kötür)
+  krc: yerine kötür (kötür)
+  kdr: yerine köter (kötür)
+  nog: yerine köter (kötür)
+  kaz: yerine köter (kötür)
+  kaa: yerine köter (kötür)
+  kir: yerine kötör (kötür)
+  tat: yerine kütär (kötür)
+  bak: yerine kütär (kötür)
+  uzb: yerine kötar (kötür)
+  uig: yerine kötür (kötür)
+  ybe: yerine küter (kötür)
+  alt: yerine ködür (kötür)
+  kjh: yerine ködir (kötür)
+  cjs: yerine ködür (kötür)
+  tyv: yerine ködür (kötür)
+  kim: yerine kötür (kötür)
+  klj: yerine ketir (kötür)
+  tur: yerine kaldır (kaldur)
+  aze: yerine kaldır (kaldur)
+  gag: yerine kaldır (kaldur)
+  sah: yerine kötöx (kötöx)
+tarihi_yok: {}

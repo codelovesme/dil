@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tavrak
+anlam: hızlı, çabuk; hız, acele
+koken: türkçe
+ana_turkce: '*dabra-'
+kavramlar:
+- cabuk
+etimoloji: tavra- 'acele etmek' + -k (Clauson). Türkçe davran- aynı fiilin dönüşlüsüdür. Bugün yalnız
+  Güney Sibirya dillerinde 'çabuk' anlamıyla yaşar.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: tavrak, atif: 'Clauson 1972, madde tavra:k; TT X 295', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: tavrak, atif: 'Wilkens 2021, madde tavrak', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: tavrak, atif: 'Dankoff & Kelly 1985, dizin, tawraq; Kaş. I 468', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: tavrak, atif: 'Clauson 1972, madde tavra:k; KB 5954', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: cjs, bicim: tabırak, kaynak: starling, atif: 'StarLing turcet, *dabra-', anlam: çabucak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kim, bicim: dıırak, kaynak: starling, atif: 'StarLing turcet, *dabra-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kjh, bicim: tabıra, kaynak: starling, atif: 'StarLing turcet, *dabra-', anlam: acele etmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tur, bicim: davran, kaynak: starling, atif: 'StarLing turcet, *dabra-', anlam: davranmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  kir: yerine tez (tez-çabuk)
+  kaz: yerine tez (tez-çabuk)
+  kaa: yerine tez (tez-çabuk)
+  bak: yerine tiz (tez-çabuk)
+  uig: yerine tez (tez-çabuk)
+  uzb: yerine tez (tez-çabuk)
+  tuk: yerine tiz (tez-çabuk)
+  alt: yerine ıltam (yıldam)
+  sah: yerine türgän (türgen)
+  kdr: yerine terk (terk)
+  krc: yerine terk (terk)
+  aze: yerine tez (tez-çabuk)
+  nog: yerine tez (tez-çabuk)
+  kum: yerine tez (tez-çabuk)
+  crh: yerine tez (tez-çabuk)
+  tat: yerine tiz (tez-çabuk)
+  gag: yerine çabuk (çabuk)
+  tyv: yerine dürgen (türgen)
+  chv: yerine xăvărt (xăvărt)
+tarihi_yok: {}

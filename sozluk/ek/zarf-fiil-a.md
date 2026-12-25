@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-a-zarf](../kok/ek-a-zarf.md) | türkçe | 1.00 (*a*) | Gagavuzca %100 | Ortak Türkçe (4 hat) | ~152 milyon (%80, *a*) | *-A |
+| [ek-a-zarf](../kok/ek-a-zarf.md) | türkçe | 1.00 (*a*) | Gagavuzca %100 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%79, *a*) | *-A |
 
 **Büyük topluluklarda *a* biçiminin anlaşılırlığı:** Gagavuzca %100, Tatarca %100, Başkurtça %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Sahaca %100, Tuvaca %100.
 

@@ -1,10 +1,9 @@
 # ıyt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıyt.yaml`](ıyt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıyt.yaml`](ıyt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "sormak"
 - **Köken:** türkçe
-- **Kavramlar:** [sor](../temel/sor.yaml)
 - **Etimoloji:** Çuvaşça ıyt-; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

@@ -1,6 +1,6 @@
 # şural
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şural.yaml`](şural.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şural.yaml`](şural.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** doğmak
 - **Köken:** belirsiz

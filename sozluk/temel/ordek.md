@@ -5,7 +5,7 @@
 - **Anlam:** Yassı gagalı su kuşu.
 - **İngilizce:** duck
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ördek](../kok/ördek.md) | türkçe | 0.75 (*ördek*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~184 milyon (%95, *ördek*) | *ȫrdek |
+| [ördek](../kok/ördek.md) | türkçe | 0.74 (*ördek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~184 milyon (%95, *ördek*) | *ȫrdek |
 | [papi](../kok/papi.md) | belirsiz | seçilemez | | | |  |
-| [kăvakal](../kok/kăvakal.md) | türkçe | -0.38 (*kăvakal*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kăvakal*) |  |
-| [kuş](../kok/kuş.md) | türkçe | -0.40 (*kus*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kus*) | *kuĺ |
-| [añıt](../kok/añıt.md) | türkçe | -0.45 (*añıt*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%36, *añıt*) |  |
+| [kăvakal](../kok/kăvakal.md) | türkçe | -0.37 (*kăvakal*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kăvakal*) |  |
+| [kuş](../kok/kuş.md) | türkçe | -0.39 (*kus*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *kus*) | *kuĺ |
+| [añıt](../kok/añıt.md) | türkçe | -0.45 (*añıt*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *añıt*) |  |
 
 - ⚠ Halaçça'daki *ördek* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 
@@ -71,25 +71,25 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | öyräk | öyräk | öyräk | öyräk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öyräk | öyräk | öyräk | öyräk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | ördek | ördek | ördek |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | ördegi | ördak | ördegi |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | ördegi ↑ | ördak ↑ | ördegi ↑ | papiy |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ördegi ↑ | ördak ↑ | ördegi ↑ | papiy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | ördak | ördak | ördegi |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | ördak ↑ | ördak ↑ | ördegi ↑ | papiy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ördak ↑ | ördak ↑ | ördegi ↑ | papiy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | ördak | ördak | ördak | ördak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ördak | ördak | ördak | ördak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | ördegi ↑ | ördak ↑ | ördegi ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | ördak ↑ | ördak ↑ | ördegi ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | ördegi | ördegi | ördegi | ördegi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | ördek | ördek | ördek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | ördek | ördek | ördek | ördek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ördek | ördek | ördek | ördek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | ördek ↑ | ördek ↑ | ördek ↑ | babuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ördek ↑ | ördek ↑ | ördek ↑ | babuş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | ürtäk | üyrek | üyrek |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | üyrek | üyrek | üyrek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | üyrek | üyrek | üyrek | üyrek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üyrek | üyrek | üyrek | üyrek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | üyrek | üyrek | üyrek | üyrek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üyrek | üyrek | üyrek | üyrek |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | ürtäk ↑ | üyrek ↑ | üyrek ↑ | bapiy |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ürtäk ↑ | üyrek ↑ | üyrek ↑ | bapiy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | üyrek ↑ | üyrek ↑ | üyrek ↑ | bapiy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üyrek ↑ | üyrek ↑ | üyrek ↑ | bapiy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ürtäk | ördäk | ürtäk | ürtäk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ürtäk | ürtäk | ürtäk | ürtäk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | ördäk | ördäk | ördäk | ördäk |

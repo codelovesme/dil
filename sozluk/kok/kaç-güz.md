@@ -1,6 +1,6 @@
 # kaç-güz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaç-güz.yaml`](kaç-güz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaç-güz.yaml`](kaç-güz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** güz, sonbahar
 - **Köken:** belirsiz

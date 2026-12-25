@@ -1,0 +1,17 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: urağut
+anlam: kadın
+koken: türkçe
+kavramlar:
+- kadin
+etimoloji: Karahanlıcanın asıl 'kadın' sözü (Clauson, madde ura:ğut); 14. yüzyıldan sonra yerini hatun
+  ve avrat almıştır. Bugün yaşamıyor.
+kaynak: clauson
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: urağut, atif: 'Clauson 1972, madde ura:ğut (Kaş. I 138 ve altmış kadar yer)', anlam: kadın, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: urağut, atif: 'Clauson 1972, madde ura:ğut (Rabguzi)', anlam: kadın, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: urağut, atif: 'Clauson 1972, madde ura:ğut; İd. 9', anlam: kadın, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # ek-bız
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-bız.yaml`](ek-bız.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-bız.yaml`](ek-bız.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "1. çoğul kişi eki -(y)Iz, -bIz"
 - **Ana Türkçe:** *-bIz
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kisi-1c](../temel/kisi-1c.yaml)
 - **Etimoloji:** Biz zamirinden. Türkiye ve Gagauz yız; Kıpçak mız, bız; Karluk miz; Saha bıt, Hakas bıs; Çuvaş păr.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kişi eki (1. çoğul)](../ek/kisi-1c.md) | En çok topluluğun kullandığı | bız | **bız / biz / buz / büz** |
+| [kişi eki (1. çoğul)](../ek/kisi-1c.md) | Ana Türkçe tahmini | bız | **bız / biz / buz / büz** |
+| [kişi eki (1. çoğul)](../ek/kisi-1c.md) | En çok kişinin anladığı | yız | **ız / iz / uz / üz** |
 
 ## Kapsam
 

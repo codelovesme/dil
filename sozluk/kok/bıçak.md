@@ -1,6 +1,6 @@
 # bıçak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bıçak.yaml`](bıçak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bıçak.yaml`](bıçak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bıçak
 - **Ana Türkçe:** *bïčak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bicak](../temel/bicak.yaml)
 - **Etimoloji:** Ana Türkçe *bïč- 'biçmek, kesmek' fiilinden *bïčak (Clauson s. 293; Nişanyan; Wiktionary).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bıçak](../temel/bicak.md) | En çok topluluğun kullandığı | bıçak | bıçak |
+| [bıçak](../temel/bicak.md) | Ana Türkçe tahmini | biçäk | biçäk |
+| [bıçak](../temel/bicak.md) | En çok kişinin anladığı | bıçak | bıçak |
 
 ## Kapsam
 

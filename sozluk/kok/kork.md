@@ -1,6 +1,6 @@
 # kork
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kork.yaml`](kork.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kork.yaml`](kork.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "korkmak"
 - **Ana Türkçe:** *kork-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kork](../temel/kork.yaml)
 - **Etimoloji:** Ana Türkçe *kork-. Neredeyse bütün dillerde; Sibirya'da koruk-, xorıx-, Sayan'da kort-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kork-](../temel/kork.md) | En çok topluluğun kullandığı | kork | kork |
+| [kork-](../temel/kork.md) | Ana Türkçe tahmini | kork | kork |
+| [kork-](../temel/kork.md) | En çok kişinin anladığı | kork | kork |
 
 ## Kapsam
 

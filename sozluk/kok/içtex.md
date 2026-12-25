@@ -1,6 +1,6 @@
 # içtex
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`içtex.yaml`](içtex.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`içtex.yaml`](içtex.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boş, ıssız
 - **Köken:** türkçe

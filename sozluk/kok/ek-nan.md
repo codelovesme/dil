@@ -1,6 +1,6 @@
 # ek-nan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-nan.yaml`](ek-nan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-nan.yaml`](ek-nan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "vasıta hâli eki -nAn"
 - **Köken:** türkçe

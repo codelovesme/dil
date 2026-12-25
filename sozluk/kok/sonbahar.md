@@ -1,6 +1,6 @@
 # sonbahar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sonbahar.yaml`](sonbahar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sonbahar.yaml`](sonbahar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** güz, sonbahar
 - **Köken:** alıntı:fa

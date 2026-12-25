@@ -1,0 +1,69 @@
+kavram: geç (zaman)
+ingilizce: late
+anlam: Vaktinden ya da alışılandan sonra.
+dogrulandi: false
+kokler:
+- kok: keç-geç
+  koken: türkçe
+  ana_turkce: '*gēč'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; gronbech-kuman; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/keç-geç.yaml).
+  tarihi:
+    otk: keç
+    xqa: keç
+    qwm: keç
+    chg: keç
+    eski-anadolu: geç
+  bicimler:
+    tur: geç
+    aze: gec
+    gag: geç
+    tuk: giç
+    crh: keç
+    krc: keç
+    kum: geç
+    kaz: keş
+    kaa: keş
+    nog: keş
+    kir: keç
+    uzb: keç
+    uig: keç
+    alt: keç
+- kok: soñ
+  koken: türkçe
+  kayma: son, arka; sonra (Clauson 1972, s. 832; Wilkens 2021, madde soŋ; StarLing *soŋ).
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly; starling;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/soñ.yaml).
+  bicimler:
+    tat: soñ
+    bak: huñ
+    alt:
+      bicim: soñ
+      tercih: 0.5
+- kok: oray-geç
+  koken: alıntı:mn
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oray-geç.yaml).
+  bicimler:
+    tyv: oray
+- kok: orosu
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/orosu.yaml).
+  bicimler:
+    sah: orohu
+- kok: kayra-sonra
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kayra-sonra.yaml).
+  bicimler:
+    chv: kayarax
+- kok: uda-geç
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uda-geç.yaml).
+  bicimler:
+    slr: uda
+yok: []
+tarihi_yok: []

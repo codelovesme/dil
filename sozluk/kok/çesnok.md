@@ -1,6 +1,6 @@
 # çesnok
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çesnok.yaml`](çesnok.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çesnok.yaml`](çesnok.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sarımsak
 - **Köken:** alıntı:ru

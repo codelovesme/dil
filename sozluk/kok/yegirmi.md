@@ -1,6 +1,6 @@
 # yegirmi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yegirmi.yaml`](yegirmi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yegirmi.yaml`](yegirmi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yirmi (sayı)"
 - **Ana Türkçe:** *yegirmi
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yirmi](../temel/yirmi.yaml)
 - **Etimoloji:** Ana Türkçe *yegirmi. Bütün kollarda (yigirmi, yirmi, jıyırma, yegerme, çeerbi; Saha süürbe); Çuvaşça şirĕm.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yirmi](../temel/yirmi.md) | En çok topluluğun kullandığı | yigirmi | yigirmi |
+| [yirmi](../temel/yirmi.md) | Ana Türkçe tahmini | yegirmi | yegirmi |
+| [yirmi](../temel/yirmi.md) | En çok kişinin anladığı | yigirmi | yigirmi |
 
 ## Kapsam
 

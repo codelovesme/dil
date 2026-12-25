@@ -6,7 +6,7 @@ ana_turkce: '*kün'
 kavramlar: [gun, gunes]
 etimoloji: Ana Türkçe *kün 'güneş; gün'. Oğuz'da k- > g- (gün), Kıpçak-Bulgar'da ü > ö (kön),
   Sayan'da k- > x-/h- (xün, hün).
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu; clauson; wilkens-eski-uygurca
 
 taniklar:
   - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde kün', bicim: kün, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, not: 'Biçim düzeltildi: Latin harfli kun yazımında ü gösterilmez; Grønbech kün okur.', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}

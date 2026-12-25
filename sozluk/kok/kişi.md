@@ -1,13 +1,21 @@
 # kişi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kişi.yaml`](kişi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kişi.yaml`](kişi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kişi, insan"; koca
 - **Ana Türkçe:** *kiĺi
 - **Köken:** türkçe
-- **Kavramlar:** [kisi](../temel/kisi.yaml), [er](../temel/er.yaml), [koca](../temel/koca.yaml), [kari](../temel/kari.yaml)
+- **Kavramlar:** [kisi](../temel/kisi.yaml), [er](../temel/er.yaml), [koca](../temel/koca.yaml)
 - **Etimoloji:** Ana Türkçe *kiĺi (Wiktionary). Ortak Türkçe kişi; Kıpçak-Bulgar'da keşe, Sahacada kihi, Güney Sibirya'da kiji, kizi. Kerkük ağzında ve İran'daki Oğuz ağızlarında 'koca'; Eski Uygurcada ve Kaşgarlı'nın Yağma tanıklığında 'karı' anlamı da vardır (Wilkens; Dankoff ve Kelly, madde 544).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kişi](../temel/kisi.md) | En çok topluluğun kullandığı | kişi | kişi |
+| [kişi](../temel/kisi.md) | Ana Türkçe tahmini | kişi | kişi |
+| [kişi](../temel/kisi.md) | En çok kişinin anladığı | kişi | kişi |
 
 ## Kapsam
 

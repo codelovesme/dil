@@ -5,7 +5,7 @@
 - **Anlam:** Erkek, er kişi.
 - **İngilizce:** man (male)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [er](../kok/er.md) | türkçe | 0.86 (*er*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~183 milyon (%94, *erkek*) | *ẹr |
-| [kişi](../kok/kişi.md) | türkçe | -0.44 (*kişi*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *kişi*) |  |
+| [er](../kok/er.md) | türkçe | 0.85 (*er*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~183 milyon (%94, *erkek*) | *ẹr |
+| [kişi](../kok/kişi.md) | türkçe | -0.44 (*kişi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~112 milyon (%58, *kişi*) | *kiĺi |
 
 **Büyük topluluklarda *er* biçiminin anlaşılırlığı:** Azerbaycan Türkçesi %0, Sahaca %64, Tuvaca %64, Çuvaşça %65, Uygurca %65, Karaçay-Malkarca %67, Kırım Tatarcası %70, Kumukça %70, Kazakça %70, Özbekçe %70, Türkiye Türkçesi %70, Türkmence %70, Karakalpakça %70, Kırgızca %70, Tatarca %81, Başkurtça %81, Sibirya Tatarcası %100.
 

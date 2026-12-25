@@ -1,6 +1,6 @@
 # ätiñ-uota
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ätiñ-uota.yaml`](ätiñ-uota.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ätiñ-uota.yaml`](ätiñ-uota.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** belirsiz

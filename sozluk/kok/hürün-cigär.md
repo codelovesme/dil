@@ -1,6 +1,6 @@
 # hürün-cigär
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`hürün-cigär.yaml`](hürün-cigär.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`hürün-cigär.yaml`](hürün-cigär.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** akciğer
 - **Köken:** alıntı:fa

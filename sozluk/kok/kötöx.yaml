@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kötöx
+anlam: kaldırmak (Sahaca)
+koken: belirsiz
+kavramlar:
+- kaldir
+etimoloji: kötür- ile aynı kökten görünür, ama StarLing *göt- altında Sahaca için yalnız köt- 'uçmak'
+  verilir; bağlantı kaynakla gösterilemedi.
+kaynak: northeuralex; apertium
+
+taniklar:
+  - {dil: sah, bicim: kötöx, yazi: көтөх, kaynak: apertium; northeuralex, atif: 'apertium-sah.sah.lexc: sözlükte var; NorthEuraLex 846_raise', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+
+yok:
+  tuk: yerine göter (kötür)
+  crh: yerine köter (kötür)
+  kum: yerine göter (kötür)
+  krc: yerine kötür (kötür)
+  kdr: yerine köter (kötür)
+  nog: yerine köter (kötür)
+  kaz: yerine köter (kötür)
+  kaa: yerine köter (kötür)
+  kir: yerine kötör (kötür)
+  tat: yerine kütär (kötür)
+  bak: yerine kütär (kötür)
+  uzb: yerine kötar (kötür)
+  uig: yerine kötür (kötür)
+  ybe: yerine küter (kötür)
+  alt: yerine ködür (kötür)
+  kjh: yerine ködir (kötür)
+  cjs: yerine ködür (kötür)
+  tyv: yerine ködür (kötür)
+  kim: yerine kötür (kötür)
+  klj: yerine ketir (kötür)
+  tur: yerine kaldır (kaldur)
+  aze: yerine kaldır (kaldur)
+  gag: yerine kaldır (kaldur)
+  chv: yerine şĕkle (yükle)
+tarihi_yok: {}

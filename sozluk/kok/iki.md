@@ -1,6 +1,6 @@
 # iki
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iki.yaml`](iki.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iki.yaml`](iki.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** i̇ki sayısı (iki)
 - **Ana Türkçe:** *ẹki
@@ -8,6 +8,14 @@
 - **Kavramlar:** [iki](../temel/iki.yaml)
 - **Etimoloji:** Ana Türkçe *ẹki (kapalı e). Eski Türkçe eki ~ iki; Kıpçak dillerinde eki, Oğuz ve Karluk'ta iki/ikki; Sayan'da ara -k- zayıflar (iyi, ihi), Salar ve Sarı Uygurca işki.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iki](../temel/iki.md) | En çok topluluğun kullandığı | iki | iki |
+| [iki](../temel/iki.md) | Ana Türkçe tahmini | iki | iki |
+| [iki](../temel/iki.md) | En çok kişinin anladığı | iki | iki |
 
 ## Kapsam
 

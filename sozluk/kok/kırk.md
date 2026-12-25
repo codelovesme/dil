@@ -1,6 +1,6 @@
 # kırk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kırk.yaml`](kırk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kırk.yaml`](kırk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kırk (sayı)"
 - **Ana Türkçe:** *kïrk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kirk](../temel/kirk.yaml)
 - **Etimoloji:** Ana Türkçe *kïrk. Bütün kollarda (kırk, kırık, gırx, xırıx); Çuvaşça xĕrĕx.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kırk](../temel/kirk.md) | En çok topluluğun kullandığı | kırk | kırk |
+| [kırk](../temel/kirk.md) | Ana Türkçe tahmini | kırk | kırk |
+| [kırk](../temel/kirk.md) | En çok kişinin anladığı | kırk | kırk |
 
 ## Kapsam
 

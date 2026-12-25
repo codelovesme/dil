@@ -1,6 +1,6 @@
 # kıdır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıdır.yaml`](kıdır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıdır.yaml`](kıdır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aramak; gezmek
 - **Ana Türkçe:** *kıdır-

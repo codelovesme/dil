@@ -5,7 +5,7 @@
 - **Anlam:** Kum.
 - **İngilizce:** sand
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kum](../kok/kum.md) | türkçe | 0.93 (*kum*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~189 milyon (%97, *kum*) | *kum |
-| [çäge](../kok/çäge.md) | türkçe | -0.41 (*çäge*) | Çuvaşça %0 | Türkmence (1 hat) | ~91 milyon (%47, *çäge*) |  |
+| [kum](../kok/kum.md) | türkçe | 0.92 (*kum*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~189 milyon (%97, *kum*) | *kum |
+| [çäge](../kok/çäge.md) | türkçe | -0.41 (*çäge*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *çäge*) |  |
 | [xăyăr](../kok/xăyăr.md) | türkçe | -0.36 (*xăyăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *xăyăr*) |  |
 
 **Büyük topluluklarda *kum* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkmence %0, Sahaca %80, Başkurtça %92, Kumukça %92, Tatarca %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Özbekçe %100, Uygurca %100.

@@ -1,17 +1,17 @@
 # kemiş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kemiş.yaml`](kemiş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kemiş.yaml`](kemiş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "atmak" (Eski Türkçe)
 - **Ana Türkçe:** *kämiš-
 - **Köken:** türkçe
 - **Kavramlar:** [at](../temel/at.yaml)
-- **Etimoloji:** Eski Türkçe kemiş- 'atmak'.
+- **Etimoloji:** Eski Türkçe kemiş- 'atmak, bırakmak' (Clauson, kemiş- 'to throw away, abandon'; Wilkens, kämiš-). Savelyev ve Robbeets Sahaca kebis-, Dolganca kes- biçimlerini bu köke bağlar.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 1 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓1**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓1 ◐2**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -39,6 +39,8 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Sibirya kolu | Sahaca (Yakutça) |  | **kebis** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Dolganca |  | **kees** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine at (at-fiil) |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine at (at-fiil) |
 | | Gagavuzca | | — | | | | | kök yok: yerine at (at-fiil) |
@@ -63,13 +65,11 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Kazakça | | — | | | | | kök yok: yerine laktır (laktır) |
 | | Nogayca | | — | | | | | kök yok: yerine bılaktır (laktır) |
 | | Çuvaşça | | — | | | | | kök yok: yerine părax (bırak) |
-| | Dolganca | | — | | | | | kök yok: yerine bırak (bırak) |
-| | Sahaca (Yakutça) | | — | | | | | kök yok: yerine bırax (bırak) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine çel (çel) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine tarda (tarda) |
 | | Tofaca | | — | | | | | kök yok: yerine kağ (kağ) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık

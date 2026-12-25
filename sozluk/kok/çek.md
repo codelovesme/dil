@@ -1,6 +1,6 @@
 # çek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çek.yaml`](çek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çek.yaml`](çek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çekmek"
 - **Ana Türkçe:** *ček-
@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 10 (kaynaklı %100) · kaynak 11 · yabancı kayıt 2 · denetim ✓5 ◑2 ◐3**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 12 (kaynaklı %100) · kaynak 11 · yabancı kayıt 2 · denetim ✓5 ◑2 ◐5**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -54,12 +54,13 @@ Notlar:
 | Oğuz kolu | Türkiye Türkçesi |  | **çek** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **çek** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **çäk** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkmence |  | **çek** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kırım Tatarcası |  | **çek** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine tart (tart) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine tart (tart) |
 | | Güney Altayca | | — | | | | | kök yok: yerine tart (tart) |
 | | Başkurtça | | — | | | | | kök yok: yerine tart (tart) |
 | | Çuvaşça | | — | | | | | kök yok: yerine turt (tart) |
-| | Kırım Tatarcası | | — | | | | | kök yok: yerine tart (tart) |
 | | Dolganca | | — | | | | | kök yok: yerine tart (tart) |
 | | Karakalpakça | | — | | | | | kök yok: yerine tart (tart) |
 | | Karaçay-Malkarca | | — | | | | | kök yok: yerine tart (tart) |
@@ -75,7 +76,6 @@ Notlar:
 | | Şorca | | — | | | | | kök yok: yerine tart (tart) |
 | | Tatarca | | — | | | | | kök yok: yerine tart (tart) |
 | | Tofaca | | — | | | | | kök yok: yerine tırt (tart) |
-| | Türkmence | | — | | | | | kök yok: yerine dart (tart) |
 | | Tuvaca | | — | | | | | kök yok: yerine tırt (tart) |
 | | Uygurca | | — | | | | | kök yok: yerine tart (tart) |
 | | Özbekçe | | — | | | | | kök yok: yerine tort (tart) |
@@ -83,8 +83,8 @@ Notlar:
 
 ## Kaynakça
 
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 6 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 6 tanık
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 4 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 3 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 2 tanık

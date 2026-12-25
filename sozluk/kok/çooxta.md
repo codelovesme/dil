@@ -1,16 +1,16 @@
 # çooxta
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çooxta.yaml`](çooxta.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çooxta.yaml`](çooxta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Hakasçada "söylemek"
 - **Köken:** türkçe
-- **Kavramlar:** [de](../temel/de.yaml), [soyle](../temel/soyle.yaml)
+- **Kavramlar:** [de](../temel/de.yaml), [soyle](../temel/soyle.yaml), [konus](../temel/konus.yaml)
 - **Etimoloji:** Hakasça çooxta-; çoox 'söz, haber' adından.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 1 (kaynaklı %100) · kaynak 1 · yabancı kayıt 0 · denetim ◐1**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 1 · yabancı kayıt 0 · denetim ◐2**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -31,6 +31,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Sibirya kolu | Hakasça |  | **çooxta** | чоохта- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), ⚠ doğrulanmadı | ◐ tek kaynak | Doğrulanmadı: biçim bizim bilgimizden. |
+| Sibirya kolu | Hakasça |  | **çooxta** | чоохта- | söylemek, konuşmak | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | Savelyev'de kavram 'say'; 'konuşmak' anlamı ayrıca doğrulanmadı. |
 | | Baraba ağzı | | — | | | | | kök yok: yerine äyt (ayt) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine ayt (ayt) |
 | | Güney Altayca | | — | | | | | kök yok: yerine ayt (ayt) |
@@ -61,4 +62,4 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 2 tanık

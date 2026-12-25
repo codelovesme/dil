@@ -1,6 +1,6 @@
 # kazan-bakır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kazan-bakır.yaml`](kazan-bakır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kazan-bakır.yaml`](kazan-bakır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bakır
 - **Köken:** belirsiz

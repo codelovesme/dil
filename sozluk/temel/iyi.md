@@ -5,28 +5,28 @@
 - **Anlam:** İyi.
 - **İngilizce:** good
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yakşı** | yakşı | [yakşı](../kok/yakşı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yakşı** | yakşı | [yakşı](../kok/yakşı.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaxşı** | yakşı | [yakşı](../kok/yakşı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **edgü** | edgü | [edgü](../kok/edgü.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaxşı** | yakşı | [yakşı](../kok/yakşı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yakşı](../kok/yakşı.md) (seviye 0), [edgü](../kok/edgü.md) (seviye 0), [üçügey](../kok/üçügey.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yakşı](../kok/yakşı.md) | türkçe | 0.70 (*yakşı*) | Gagavuzca %0 | Ortak Türkçe (4 hat) | ~155 milyon (%80, *yaxşı*) | *yakšï |
-| [edgü](../kok/edgü.md) | türkçe | -0.14 (*eyi*) | Türkmence %0 | Ortak Türkçe (3 hat) | ~139 milyon (%72, *iyi*) | *edgü |
-| [üçügey](../kok/üçügey.md) | türkçe | -0.39 (*üçügey*) | Türkiye Türkçesi %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *üçügey*) |  |
+| [yakşı](../kok/yakşı.md) | türkçe | 0.75 (*yaxşı*) | Gagavuzca %0 | Ana Türkçe (bilimsel kuruluş) | ~155 milyon (%80, *yaxşı*) | *yakšï |
+| [edgü](../kok/edgü.md) | türkçe | -0.00 (*eyi*) | Türkmence %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *iyi*) | *edgü |
+| [üçügey](../kok/üçügey.md) | türkçe | -0.38 (*üçügey*) | Türkiye Türkçesi %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *üçügey*) |  |
 
-**Büyük topluluklarda *yakşı* biçiminin anlaşılırlığı:** Gagavuzca %0, Sahaca %0, Tuvaca %0, Türkiye Türkçesi %22, Karaçay-Malkarca %70, Özbekçe %90, Uygurca %90, Kırım Tatarcası %95, Kumukça %95, Kazakça %95, Azerbaycan Türkçesi %95, Türkmence %95, Tatarca %95, Karakalpakça %95, Kırgızca %95, Başkurtça %100, Sibirya Tatarcası %100.
+**Büyük topluluklarda *yaxşı* biçiminin anlaşılırlığı:** Gagavuzca %0, Sahaca %0, Tuvaca %0, Türkiye Türkçesi %21, Karaçay-Malkarca %70, Kazakça %90, Karakalpakça %90, Kırgızca %90, Başkurtça %95, Özbekçe %95, Uygurca %95, Türkmence %95, Sibirya Tatarcası %95, Azerbaycan Türkçesi %100, Tatarca %100, Kırım Tatarcası %100, Kumukça %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -34,14 +34,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | yakşı | yakşı | yaxşı |  |
-| &nbsp;&nbsp;**Oğur kolu** | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
-| &nbsp;&nbsp;**Ortak Türkçe** | yakşı | yakşı | yaxşı |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yaxşı | yaxşı | *iyi* (edgü) |  |
+| **Türk dilleri** | yaxşı | edgü | yaxşı |  |
+| &nbsp;&nbsp;**Oğur kolu** | yaxşı ↑ | edgü ↑ | yaxşı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | yaxşı ↑ | edgü ↑ | yaxşı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaxşı ↑ | edgü ↑ | yaxşı ↑ |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | yaxşı | edgü | yaxşı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yaxşı ↑ | edgü ↑ | yaxşı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yaxşı ↑ | edgü ↑ | yaxşı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yaxşı | *yaxşı* (yakşı) | *iyi* (edgü) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *eyi* (edgü) | *iyi* (edgü) | iyi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | iyi | iyi | iyi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | iyi | iyi | iyi | iyi |
@@ -60,8 +60,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yağşı | yağşı | yağşı | yağşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yağşı ↑ | yağşı ↑ | yağşı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | yaxşi | yaxşi | *yaxşi* (yakşı) | yaxşi |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yakşı | yakşı | jakşı |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yakşı | yakşı | yaxşı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yaxşı | *yakşı* (yakşı) | jakşı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yaxşı | yaxşı | yaxşı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yaxşı | yaxşı | yaxşı | yaxşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaxşı | yaxşı | yaxşı | yaxşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | yakşı | yakşı | yakşı | yakşı |
@@ -89,24 +89,24 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | yakşı | yakşı | yakşı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yakşı ↑ | yakşı ↑ | yakşı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | yakşı | yakşı | yakşı | yakşı |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | jakşı | jakşı | jakşı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | daxşı | jakşı | jakşı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | jakşı | jakşı | jakşı | jakşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jakşı | jakşı | jakşı | jakşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | daxşı | daxşı | daxşı | daxşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | daxşı | daxşı | daxşı | daxşı |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yaxşi | yaxşi | yaxşi |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yaxşi | *yaxşı* (yakşı) | yaxşi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | yaxşi | yaxşi | yaxşi | yaxşi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaxşi | yaxşi | yaxşi | yaxşi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | yaxşi | yaxşi | yaxşi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yaxşi | yaxşi | yaxşi | yaxşi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaxşi | yaxşi | yaxşi | yaxşi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yaxşi ↑ | yaxşi ↑ | yaxşi ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *eki* (edgü) | çaxsı | *eki* (edgü) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *üçügey* (üçügey) | *üçügey* (üçügey) | *üçügey* (üçügey) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | üçügey | üçügey | üçügey | üçügey |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *ütüö* (edgü) | eki | *eki* (edgü) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *üçügey* (üçügey) | ütüö | *üçügey* (üçügey) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | üçügey | *üçügey* (üçügey) | üçügey | üçügey |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üçügey | üçügey | üçügey | üçügey |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | üçügey | üçügey | üçügey | üçügey |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | eki | çaxsı | eki |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | üçügey | *üçügey* (üçügey) | üçügey | üçügey |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | eki | *yaxşı* (yakşı) | eki |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | *yaxşı* (yakşı) | yaxşı | *yaxşı* (yakşı) | yaxşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | eki | *eki* (edgü) | eki |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | eki | eki | eki |  |
@@ -116,14 +116,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | ekki | ekki | ekki | ekki |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | ekki ↑ | ekki ↑ | ekki ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | ekki ↑ | ekki ↑ | ekki ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *çaksı* (yakşı) | çaxsı | *çaxsı* (yakşı) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *çakşı* (yakşı) | çaxsı | *çaxsı* (yakşı) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | çaxsı | çaxsı | çaxsı | çaxsı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çaxsı | çaxsı | çaxsı | çaxsı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | çakşı | çakşı | çakşı | çakşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çakşı | çakşı | çakşı | çakşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | çaksı | çaksı | çaksı | çaksı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çaksı | çaksı | çaksı | çaksı |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | çaksı ↑ | çaxsı ↑ | çaxsı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | çakşı ↑ | çaxsı ↑ | çaxsı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | takşı | takşı | takşı | takşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | takşı | takşı | takşı | takşı |
 
@@ -138,20 +138,20 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Salarca |  | yaxşi |  |  |
 | Kıpçak kolu | Tatarca |  | yaxşı |  |  |
 | Kıpçak kolu | Başkurtça |  | yakşı |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  | yaxşı |  |  |
+| Kıpçak kolu | Kırım Tatarcası |  | yaxşı | eyi (tercih 0.5) |  |
 | Kıpçak kolu | Karayca |  | yaxşı |  |  |
 | Kıpçak kolu | Kumukça |  | yaxşı |  |  |
-| Kıpçak kolu | Karaçay-Malkarca |  | aşxı |  |  |
+| Kıpçak kolu | Karaçay-Malkarca |  | aşxı | igi (tercih 0.5) |  |
 | Kıpçak kolu | Kazakça |  | jakşı |  |  |
 | Kıpçak kolu | Karakalpakça |  | jakşı |  |  |
-| Kıpçak kolu | Nogayca |  | yaxşı |  |  |
+| Kıpçak kolu | Nogayca |  | yaxşı | iygi (tercih 0.5) |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | yakşı |  |  |
 | Kıpçak kolu | Kırgızca |  | jakşı |  |  |
 | Kıpçak kolu | Güney Altayca |  | daxşı |  |  |
 | Karluk kolu | Özbekçe |  | yaxşi |  |  |
 | Karluk kolu | Uygurca |  | yaxşi |  |  |
-| Sibirya kolu | Sahaca (Yakutça) |  |  |  | üçügey |
-| Sibirya kolu | Dolganca |  |  |  | üçügey |
+| Sibirya kolu | Sahaca (Yakutça) |  |  | ütüö (tercih 0.5) | üçügey |
+| Sibirya kolu | Dolganca |  |  | ötüö (tercih 0.5) | üçügey |
 | Sibirya kolu | Sarı Uygurca |  | yaxşı |  |  |
 | Sibirya kolu | Tuvaca |  |  | eki |  |
 | Sibirya kolu | Tofaca |  |  | ekki |  |
@@ -160,5 +160,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Çulımca |  | çaksı |  |  |
 | Sibirya kolu | Kuzey Altayca |  | takşı |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *edgü*; Kuman-Kıpçakça *yakşı*; Eski Anadolu Türkçesi *yaxşı*.
+**Tarihî tanıklar:** Eski Türkçe *edgü*; Karahanlıca *yaxşı*; Karahanlıca *edgü*; Kuman-Kıpçakça *yakşı*; Kuman-Kıpçakça *eygi*; Eski Anadolu Türkçesi *yaxşı*; Eski Anadolu Türkçesi *eyü*; Harezm Türkçesi ve Çağatayca *yaxşı*; Harezm Türkçesi ve Çağatayca *edgü*.
 

@@ -1,17 +1,17 @@
 # kele
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kele.yaml`](kele.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kele.yaml`](kele.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuşmak, söylemek
 - **Ana Türkçe:** *kälä-
 - **Köken:** türkçe
-- **Kavramlar:** [soyle](../temel/soyle.yaml)
-- **Etimoloji:** Ana Türkçe *kälä- 'konuşmak' (Wiktionary). Çuvaşçada ve Salarcada günlük kelimedir; öbür dillerde keleçi gibi türevlerde kalmıştır.
+- **Kavramlar:** [soyle](../temel/soyle.yaml), [konus](../temel/konus.yaml)
+- **Etimoloji:** Ana Türkçe *kälä- 'konuşmak' (Wiktionary). Çuvaşçada ve Salarcada günlük kelimedir; öbür dillerde keleçi gibi türevlerde kalmıştır. StarLing de Türkçe sayar; Clauson keleçü sözünün yabancı kökenli olabileceğini, ama Moğolca olmadığını söyler.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓1 ◐2**
+**seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 5 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓2 ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -32,12 +32,14 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | **kala** | кала |  | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Oğur kolu | Çuvaşça |  | **kalaş** | калаҫ | konuşmak, sohbet etmek | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı | кала- + -ҫ (Wiktionary, калаҫ). Ana Türkçe sayfası Oğur kolunda miras gösterir, ama fiilin az tanıklı olduğunu ve bazı biçimlerin Moğolcadan gelebileceğini söyler. |
 | Oğuz kolu | Salarca |  | **kele** | kelegüsi |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
+| Oğuz kolu | Salarca |  | **kele** | kelegüsi | konuşmak | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **kele** | kǝle- |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 
 ## Kaynakça
 
-- [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 3 tanık
-- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 5 tanık
+- [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

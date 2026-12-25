@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: koja-komşu
+anlam: komşu
+koken: belirsiz
+kavramlar:
+- komsu
+etimoloji: Tuvaca koja 'komşu', iyelikli biçimi kojazı. Baktığımız kaynaklarda kökeni bulunamadı; konşı
+  ile ilişkisi gösterilemedi.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: tyv, bicim: koja, yazi: кожа, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: anlamı "сосед"; Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  tur: yerine komşu (konşı)
+  aze: yerine konşu (konşı)
+  tuk: yerine goñşı (konşı)
+  gag: yerine komşu (konşı)
+  crh: yerine komşu (konşı)
+  kum: yerine xonşu (konşı)
+  krc: yerine xonşu (konşı)
+  kdr: yerine konşı (konşı)
+  nog: yerine koñısı (konşı)
+  kaa: yerine koñsı (konşı)
+  kaz: yerine körşi (körşi)
+  kir: yerine koşuna (konşı)
+  uzb: yerine köşni (konşı)
+  uig: yerine koşna (konşı)
+  kjh: yerine xoncıx (konşı)
+  tat: yerine kürşe (körşi)
+  bak: yerine kürşe (körşi)
+  chv: yerine kürşĕ (körşi)
+  alt: yerine körüş (körşi)
+  sah: yerine ıal (ağıl)
+tarihi_yok: {}

@@ -34,9 +34,9 @@ taniklar:
   - {dil: uum, bicim: bet, yazi: бет, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": бет', anlam: 'yüz, surat', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: uzb, bicim: bet, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "face": bet; apertium-uzb.uzb.lexc: sözlükte var', anlam: 'yüz, surat', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
   - {dil: chv, bicim: pit, yazi: пит, kaynak: northeuralex; elegant-lexicon; cuvasca-etimoloji; apertium; tatoeba, atif: 'NorthEuraLex ''face'': пит/пит-куҫ; Elegant Lexicon, "face": пит; Fedotov, madde ПИТ; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 2 kez', anlam: 'yüz, surat', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, cuvasca-etimoloji, apertium, tatoeba], anlam: [northeuralex, elegant-lexicon, cuvasca-etimoloji]}}
+  - {dil: sty-baraba, bicim: bit, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  sty-baraba: yerine yañak (yañak)
   atv: yerine yaak (yañak)
   alt: yerine daak (yañak)
   aze: yerine yanağ (yañak)

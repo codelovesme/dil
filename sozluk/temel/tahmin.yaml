@@ -39,8 +39,8 @@ kokler:
       bicim: päräz
       tercih: 0.5
 - kok: bolja
-  koken: belirsiz
-  kaynak: apertium
+  koken: alıntı:mn
+  kaynak: apertium; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/bolja.yaml).
   bicimler:
     kaz: bolja

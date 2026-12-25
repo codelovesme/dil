@@ -1,0 +1,47 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uruş
+anlam: savaş, vuruşma
+koken: türkçe
+ana_turkce: '*ur-'
+kavramlar:
+- savas
+etimoloji: ur- 'vurmak' + -ş (Clauson, uruş).
+kaynak: clauson; dankoff-kelly; gronbech-kuman; yeni-tarama-sozlugu; wiktionary-sozluk; northeuralex;
+  apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: uruş, atif: 'Clauson 1972, madde uruş; Ongin 10', anlam: vuruşma, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: uruş, atif: DLT 42, anlam: 'kavga, savaş', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: uruş, atif: 'Clauson 1972, madde uruş', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: uruş, atif: 'Clauson 1972, madde uruş; Oğuz Kağan 266', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: uruş, atif: 'Clauson 1972, madde uruş', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: uruş, atif: 'Clauson 1972, madde uruş; Vel. 102', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: uruş, atif: 'Grønbech, Kuman sözlüğü, madde uruş; 163, 10', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: uruş, atif: 'Yeni Tarama Sözlüğü, madde uruş', anlam: 'çarpışma, savaş', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: uzb, bicim: uruş, yazi: urush, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "war"; apertium-uzb-tur: savaş; Wiktionary, ''war'' maddesinin çeviri tablosu; Wiktionary, ''urush'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: uruş, yazi: ئۇرۇش, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: anlamı "war"; apertium-uig-tur: savaş; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: uruş, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: anlamı "war, scuffle, fight"; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kir, bicim: uruş, yazi: уруш, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: sözlükte var; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: uruş, yazi: уруш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: krc, bicim: uruş, yazi: уруш, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "битва, бой"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: uruş, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "бой"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: urıs, yazi: ұрыс, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var', anlam: çarpışma, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: orış, yazi: орыш, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: battle; apertium-tat-bak: Һуғыш', anlam: çarpışma, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: vărşă, yazi: вӑрҫӑ, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: savaş; apertium-chv-tat: сугыш; NorthEuraLex 435_war; Wiktionary, ''war'' maddesinin çeviri tablosu', not: 'вӑр- ''vurmak'' fiilinden Çuvaşçanın kendi türetmesi; Wiktionary Karahanlıca uruş ile aynı kökten sayar (Fedotov I 111, Yegorov 50).', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+
+yok:
+  tur: yerine savaş (savaş)
+  aze: yerine müharibä (harb)
+  gag: yerine cenk (cenk)
+  bak: yerine huğış (sokuş)
+  kaa: yerine soğıs (sokuş)
+  nog: yerine sogıs (sokuş)
+  tyv: yerine çaa (yağı)
+  kjh: yerine çaa (yağı)
+  atv: yerine du (yağı)
+  cjs: yerine çaa (yağı)
+  kim: yerine çaa (yağı)
+  sah: yerine serii (çerig)
+  dlg: yerine herii (çerig)
+  kum: yerine dav (dav-savaş)
+tarihi_yok: {}

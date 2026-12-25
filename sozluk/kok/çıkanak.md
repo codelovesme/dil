@@ -1,17 +1,17 @@
 # çıkanak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çıkanak.yaml`](çıkanak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çıkanak.yaml`](çıkanak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dirsek
 - **Ana Türkçe:** *čïkanak
 - **Köken:** türkçe
 - **Kavramlar:** [dirsek](../temel/dirsek.yaml)
-- **Etimoloji:** Ana Türkçe *čïkanak 'dirsek, ön kol' (Wiktionary, Kırgızca чыканак maddesi; Räsänen s. 96, 107 Kırgızca, Kuzey Altayca ve Hakasça biçimleri verir). Kazakça şıntak için Wiktionary aynı kökü yalnız olası sayar.
+- **Etimoloji:** Ana Türkçe *čïkanak 'dirsek, ön kol' (Wiktionary, Kırgızca чыканак maddesi; Räsänen s. 96, 107; StarLing *čɨkan(ak), Uygurca cäynäk ile). Kazakça şıntak için Wiktionary aynı kökü yalnız olası sayar.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 13/40 · ağızlar 0/89 · duraklar 0/7 · tanık 13 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓3 ◐10**
+**seviye 0 · diller 14/40 · ağızlar 0/89 · duraklar 0/7 · tanık 14 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓4 ◐10**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -23,7 +23,7 @@
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
-Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gagavuz Türkçesi, Azerbaycan Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Türkmence, Horasan Türkçesi, Salarca, Tatarca, Başkurtça, Kırım Tatarcası, Karayca, Kırımçakça, Urumca, Kumukça, Karaçay-Malkarca, Sibirya Tatarcası, Özbekçe, Uygurca, İli Türkçesi, Sahaca (Yakutça), Dolganca, Duhaca (Tsaatan), Fuyu Kırgızcası.
+Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gagavuz Türkçesi, Azerbaycan Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Türkmence, Horasan Türkçesi, Salarca, Tatarca, Başkurtça, Kırım Tatarcası, Karayca, Kırımçakça, Urumca, Kumukça, Karaçay-Malkarca, Sibirya Tatarcası, Özbekçe, İli Türkçesi, Sahaca (Yakutça), Dolganca, Duhaca (Tsaatan), Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
 
@@ -36,6 +36,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 | Kıpçak kolu | Nogayca |  | **şıganak** | шыганак |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırgızca |  | **çıkanak** | чыканак |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Güney Altayca |  | **çakanak** | чаканак |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
+| Karluk kolu | Uygurca |  | **cäynäk** | جەينەك | dirsek | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Sibirya kolu | Sarı Uygurca |  | **çikinik** | ɕʰikinik |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **şenek** | шенек |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Tofaca |  | **çehenek** | чеъһенэк |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
@@ -47,6 +48,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 
 ## Kaynakça
 
-- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 13 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 14 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 3 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık
+- [StarLing — Türk etimoloji veritabanı (Starostin, Dybo, Mudrak)](../../kaynaklar/KAYNAKLAR.md#starling) — 1 tanık

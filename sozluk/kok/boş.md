@@ -1,6 +1,6 @@
 # boş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`boş.yaml`](boş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`boş.yaml`](boş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boş; serbest
 - **Ana Türkçe:** *boĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bos](../temel/bos.yaml)
 - **Etimoloji:** Ana Türkçe *boĺ 'serbest, boş' (Clauson s. 376; Nişanyan; Wiktionary). Eski anlamı 'bağsız, özgür'dür. Çuvaşça puşă Kıpçak dillerinden alınmadır (Wiktionary, *boĺ sayfası).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [boş](../temel/bos.md) | En çok topluluğun kullandığı | boş | boş |
+| [boş](../temel/bos.md) | Ana Türkçe tahmini | boş | boş |
+| [boş](../temel/bos.md) | En çok kişinin anladığı | boş | boş |
 
 ## Kapsam
 

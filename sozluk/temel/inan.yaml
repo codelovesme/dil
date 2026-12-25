@@ -1,0 +1,140 @@
+kavram: inan-
+ingilizce: believe
+anlam: Bir şeyi doğru saymak.
+dogrulandi: false
+kokler:
+- kok: ınan
+  koken: türkçe
+  ana_turkce: '*ïnan-'
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ınan.yaml).
+  tarihi:
+    otk: ınan
+    xqa: ınan
+    qwm: ınan
+    chg: ınan
+    eski-anadolu: inan
+  bicimler:
+    tur: inan
+    aze: inan
+    tuk: ınan
+    gag: inan
+    crh: inan
+    kum: inan
+    krc: iynan
+    kdr: inan
+    kaz: nan
+    kaa:
+      bicim: inan
+      tercih: 0.5
+    tat:
+      bicim: inan
+      tercih: 0.5
+    bak:
+      bicim: inan
+      tercih: 0.5
+    kir:
+      bicim: ınan
+      tercih: 0.5
+    uzb:
+      bicim: inon
+      tercih: 0.5
+    uig:
+      bicim: inan
+      tercih: 0.25
+    alt:
+      bicim: ınan
+      tercih: 0.25
+    chv:
+      bicim: ĕnen
+      miras: true
+- kok: ışan
+  koken: türkçe
+  ana_turkce: '*ɨĺan-'
+  kaynak: starling; clauson; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ışan.yaml).
+  tarihi:
+    xqa: işen
+    qwm: ışan
+    chg: ışan
+  bicimler:
+    tat: ışan
+    bak: ışan
+    kir: işen
+    kaz: sen
+    kaa: isen
+    nog: sen
+    uzb: işon
+    uig: işän
+    kdr:
+      bicim: ışan
+      tercih: 0.5
+    crh:
+      bicim: ışan
+      tercih: 0.25
+    tuk:
+      bicim: ışan
+      tercih: 0.25
+    tur:
+      bicim: ışan
+      tercih: 0.25
+    alt: ijen
+    kjh: izen
+    ybe: isen
+    sah:
+      bicim: isen
+      tercih: 0.25
+    chv:
+      bicim: şan
+      tercih: 0.5
+      odunc: tat
+- kok: kertgün
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kertgün.yaml).
+  tarihi:
+    otk: kertgün
+    xqa: kertgün
+    eski-anadolu: kertin
+  bicimler: {}
+- kok: büt-inan
+  koken: türkçe
+  ana_turkce: '*büt-'
+  kaynak: starling; clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/büt-inan.yaml).
+  tarihi:
+    xqa: büt
+  bicimler:
+    alt:
+      bicim: büt
+      tercih: 0.5
+    cjs: püt
+    uig:
+      bicim: püt
+      tercih: 0.25
+- kok: itege
+  koken: alıntı:mn
+  kaynak: wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/itege.yaml).
+  bicimler:
+    sah: iteğey
+    tyv:
+      bicim: idege
+      tercih: 0.5
+- kok: büzüre
+  koken: alıntı:mn
+  kaynak: apertium; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/büzüre.yaml).
+  bicimler:
+    tyv: büzüre
+- kok: ilan
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ilan.yaml).
+  bicimler:
+    kaz:
+      bicim: ilan
+      tercih: 0.5
+yok: []
+tarihi_yok: []

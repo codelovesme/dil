@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cenk
+anlam: savaş
+koken: alıntı:fa
+kavramlar:
+- savas
+etimoloji: Farsça jang (Wiktionary, cenk).
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: crh, bicim: cenk, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "war"; apertium-crh-tur: savaş; Wiktionary, ''war'' maddesinin çeviri tablosu; Wiktionary, ''cenk'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: gag, bicim: cenk, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''war'' maddesinin çeviri tablosu; Wiktionary, ''cenk'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: jañ, yazi: jang, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: anlamı "war"; apertium-uzb-tur: savaş; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: uig, bicim: cäñ, yazi: جەڭ, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: savaş', anlam: çarpışma, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tur, bicim: cenk, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''war'' maddesinin çeviri tablosu; Wiktionary, ''cenk'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  aze: yerine müharibä (harb)
+  tuk: yerine söweş (savaş)
+  kir: yerine soguş (sokuş)
+  alt: yerine yuu (yağı)
+  krc: yerine uruş (uruş)
+  kaz: yerine soğıs (sokuş)
+  tat: yerine sugış (sokuş)
+  chv: yerine vărşă (uruş)
+  bak: yerine huğış (sokuş)
+  kaa: yerine soğıs (sokuş)
+  nog: yerine sogıs (sokuş)
+  tyv: yerine çaa (yağı)
+  kjh: yerine çaa (yağı)
+  atv: yerine du (yağı)
+  cjs: yerine çaa (yağı)
+  kim: yerine çaa (yağı)
+  sah: yerine serii (çerig)
+  dlg: yerine herii (çerig)
+  kum: yerine dav (dav-savaş)
+tarihi_yok: {}

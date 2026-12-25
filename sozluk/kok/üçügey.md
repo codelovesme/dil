@@ -1,6 +1,6 @@
 # üçügey
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üçügey.yaml`](üçügey.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üçügey.yaml`](üçügey.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "iyi"
 - **Köken:** türkçe

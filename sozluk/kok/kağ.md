@@ -1,6 +1,6 @@
 # kağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kağ.yaml`](kağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kağ.yaml`](kağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "atmak"
 - **Köken:** türkçe

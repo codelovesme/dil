@@ -4,14 +4,17 @@ anlam: önce, ilk
 koken: alıntı:ar
 kavramlar:
 - once
+- ilk
 etimoloji: Arapça avval 'ilk'. Köken bizim bilgimizdir, denetlenmedi.
-kaynak: northeuralex
+kaynak: northeuralex; wiktionary-sozluk; apertium
 
 taniklar:
   - {dil: aze, bicim: ävväl, yazi: əvvəl, kaynak: apertium; tatoeba, atif: 'apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 40 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
   - {dil: crh, bicim: evel, kaynak: apertium; tatoeba, atif: 'apertium-crh.crh.lexc: anlamı "before"; tatoeba crh_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
   - {dil: uzb, bicim: avval, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''before'': avval; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex]}}
   - {dil: uig, bicim: avval, yazi: ئاۋۋال, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 6 kez; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: tur, bicim: evvel, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu', anlam: ilk; önce, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tat, bicim: äüväl, yazi: әүвәл, kaynak: apertium, atif: 'apertium-eng-tat: first', anlam: ilk, denetim: {durum: kismen, bicim: [apertium]}}
 
 yok: {}
 tarihi_yok: {}

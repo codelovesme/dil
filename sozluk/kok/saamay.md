@@ -1,6 +1,6 @@
 # saamay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`saamay.yaml`](saamay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`saamay.yaml`](saamay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** üstünlük bildiren söz
 - **Köken:** alıntı:ru

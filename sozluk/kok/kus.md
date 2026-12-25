@@ -1,6 +1,6 @@
 # kus
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kus.yaml`](kus.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kus.yaml`](kus.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kusmak"
 - **Ana Türkçe:** *kus-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kus-fiil](../temel/kus-fiil.yaml)
 - **Etimoloji:** Ana Türkçe *kus-. Bütün kollarda; Kıpçak-Bulgar kos-, Hakas xus-, Çuvaşça xăs-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kus-](../temel/kus-fiil.md) | En çok topluluğun kullandığı | kus | kus |
+| [kus-](../temel/kus-fiil.md) | Ana Türkçe tahmini | kus | kus |
+| [kus-](../temel/kus-fiil.md) | En çok kişinin anladığı | kus | kus |
 
 ## Kapsam
 

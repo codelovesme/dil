@@ -1,6 +1,6 @@
 # bol
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bol.yaml`](bol.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bol.yaml`](bol.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** olmak
 - **Ana Türkçe:** *bol-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bol](../temel/bol.yaml)
 - **Etimoloji:** Ana Türkçe *bol- 'olmak (bir hâle gelmek)'. Clauson'a göre asıl anlam 'bir şey olmak, hâl değiştirmek'tir; durağan 'olmak' (er-) ile karşıtlık zamanla silinmiştir. Batı Oğuz ve Halaççada söz başındaki b- düşmüştür (ol-); Wiktionary bu biçimlerin ayrı bir *ol- fiilinden gelebileceğini de not eder. Sahaca ve Dolganca buol-, Hakas, Şor ve Sarı Uygurcada pol-, Başkurt ve Tatarcada bul-. Çuvaşça pul-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ol-](../temel/bol.md) | En çok topluluğun kullandığı | bol | bol |
+| [ol-](../temel/bol.md) | Ana Türkçe tahmini | bol | bol |
+| [ol-](../temel/bol.md) | En çok kişinin anladığı | bol | bol |
 
 ## Kapsam
 

@@ -5,28 +5,28 @@
 - **Anlam:** Binmek için atın sırtına konan oturak.
 - **İngilizce:** saddle
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eyer** | eyer | [eyer](../kok/eyer.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yĕner** | yener | [ıñır](../kok/ıñır.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eder** | eder | [eyer](../kok/eyer.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **eyer** | eyer | [eyer](../kok/eyer.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [eyer](../kok/eyer.md) (seviye 0), [ıñır](../kok/ıñır.md) (seviye 0), [eñer](../kok/eñer.md) (seviye 0), [at-cer](../kok/at-cer.md) (seviye 0), [kaltak](../kok/kaltak.md) (seviye 0), [sele](../kok/sele.md) (seviye 0), [sedlo](../kok/sedlo.md) (seviye 0), [zin](../kok/zin.md) (seviye 0), [çukandı](../kok/çukandı.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eyer](../kok/eyer.md) | türkçe | 0.75 (*eyer*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~174 milyon (%90, *eyer*) | *ēder |
-| [ıñır](../kok/ıñır.md) | türkçe | -0.31 (*yĕner*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~2 milyon (%1, *yĕner*) | *ïŋïr |
+| [eyer](../kok/eyer.md) | türkçe | 0.74 (*eyer*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *eyer*) | *ēder |
+| [ıñır](../kok/ıñır.md) | türkçe | -0.30 (*yĕner*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~2 milyon (%1, *yĕner*) | *ïŋïr |
 | [eñer](../kok/eñer.md) | belirsiz | seçilemez | | | |  |
-| [at-cer](../kok/at-cer.md) | türkçe | -0.45 (*at cer*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~87 milyon (%45, *at cer*) |  |
-| [kaltak](../kok/kaltak.md) | türkçe | -0.46 (*kaltak*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~105 milyon (%54, *kaltak*) |  |
+| [at-cer](../kok/at-cer.md) | türkçe | -0.45 (*at cer*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~88 milyon (%45, *at cer*) |  |
+| [kaltak](../kok/kaltak.md) | türkçe | -0.47 (*kaltak*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~110 milyon (%57, *kaltak*) |  |
 | [sele](../kok/sele.md) | alıntı:fr | seçilemez | | | |  |
 | [sedlo](../kok/sedlo.md) | alıntı:ru | seçilemez | | | |  |
 | [zin](../kok/zin.md) | alıntı:fa | seçilemez | | | |  |
@@ -40,11 +40,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | eyer | yĕner | eyer |  |
-| &nbsp;&nbsp;**Oğur kolu** | *yĕner* (ıñır) | yĕner | *yĕner* (ıñır) |  |
+| **Türk dilleri** | eyer | eder | eyer |  |
+| &nbsp;&nbsp;**Oğur kolu** | *yĕner* (ıñır) | *yĕner* (ıñır) | *yĕner* (ıñır) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | yĕner | yĕner | yĕner | yĕner |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yĕner | yĕner | yĕner | yĕner |
-| &nbsp;&nbsp;**Ortak Türkçe** | eyer | *eder* (eyer) | eyer |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | eyer | eder | eyer |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | eyer ↑ | eder ↑ | eyer ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | eyer ↑ | eder ↑ | eyer ↑ | zin |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | eyer | eyer | eyer |  |

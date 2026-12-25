@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yay](../kok/yay.md) | türkçe | 0.47 (*yay*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~131 milyon (%68, *yay*) | *yāy |
-| [yaz-mevsim](../kok/yaz-mevsim.md) | türkçe | 0.04 (*yaz*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~175 milyon (%90, *yaz*) | *yāŕ |
+| [yay](../kok/yay.md) | türkçe | 0.48 (*yay*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~130 milyon (%67, *yay*) | *yāy |
+| [yaz-mevsim](../kok/yaz-mevsim.md) | türkçe | 0.19 (*yaz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~175 milyon (%90, *yaz*) | *yāŕ |
 | [tomus](../kok/tomus.md) | belirsiz | seçilemez | | | |  |
 | [towsan](../kok/towsan.md) | belirsiz | seçilemez | | | |  |
 
@@ -39,10 +39,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | şu | şu | *şu* (yay) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şu | şu | şu | şu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şu | şu | şu | şu |
-| &nbsp;&nbsp;**Ortak Türkçe** | yay | yay | yaz |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *yaᵃz* (yaz-mevsim) | *yaᵃz* (yaz-mevsim) | yaᵃz |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | yay | *yaz* (yaz-mevsim) | yaz |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *yaᵃz* (yaz-mevsim) | yaᵃz | yaᵃz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yaᵃz | yaᵃz | yaᵃz | yaᵃz |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *yaz* (yaz-mevsim) | *yaz* (yaz-mevsim) | yaz |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *yaz* (yaz-mevsim) | yaz | yaz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | yaz | yaz | yaz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | yaz | yaz | yaz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | yaz | yaz | yaz | yaz |
@@ -61,7 +61,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaz ↑ | yaz ↑ | yaz ↑ | tomus |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yaz ↑ | yaz ↑ | yaz ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *yi* (yay) | *yi* (yay) | *yi* (yay) | yi |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yay | yay | *jay* (yay) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yay | *yay* (yay) | *jay* (yay) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yäy | yäy | cäy |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | cäy | cäy | cäy | cäy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | cäy | cäy | cäy | cäy |
@@ -80,14 +80,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yay | yay | yay | yay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | cay | cay | cay | cay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | cay | cay | cay | cay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | yay | *jaz* (yaz-mevsim) | *jaz* (yaz-mevsim) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | *jaz* (yaz-mevsim) | jaz | jaz | jaz |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *jaz* (yaz-mevsim) | *jaz* (yaz-mevsim) | *jaz* (yaz-mevsim) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | jaz | jaz | jaz | jaz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jaz | jaz | jaz | jaz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | *jaz* (yaz-mevsim) | jaz | jaz | jaz |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | jaz | jaz | jaz | jaz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jaz | jaz | jaz | jaz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | *yaz* (yaz-mevsim) | yaz | yaz | yaz |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | yaz | yaz | yaz | yaz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaz | yaz | yaz | yaz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | yäy | *yäy* (yay) | *yäy* (yay) | yäy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | *yäy* (yay) | *yäy* (yay) | *yäy* (yay) | yäy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yäy | yäy | yäy | yäy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | yäy | yäy | yäy | yäy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | jay | jay | jay |  |
@@ -95,14 +95,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jay | jay | jay | jay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | jay | jay | jay | jay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jay | jay | jay | jay |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *yoz* (yaz-mevsim) | *yaz* (yaz-mevsim) | yoz |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *yaz* (yaz-mevsim) | yaz | yoz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | yoz | yoz | yoz | yoz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yoz | yoz | yoz | yoz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | yaz | yaz | yaz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yaz | yaz | yaz | yaz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaz | yaz | yaz | yaz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yaz | yaz | yaz | yaz |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | yay | çayğı | *çay* (yay) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | yay | *çayğı* (yay) | *çay* (yay) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | sayın | sayın | sayın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | sayın | sayın | sayın | sayın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sayın | sayın | sayın | sayın |
@@ -172,5 +172,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Fuyu Kırgızcası |  | cay |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  | yay |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *yay*; Karahanlıca *yay*; Kuman-Kıpçakça *yay*.
+**Tarihî tanıklar:** Eski Türkçe *yay*; Eski Türkçe *yaz*; Karahanlıca *yay*; Karahanlıca *yaz*; Kuman-Kıpçakça *yay*.
 

@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kalıñdık
+anlam: nişanlı kız, gelin
+koken: türkçe
+kavramlar:
+- gelin
+etimoloji: kalıñ 'başlık parası' (Karahanlıca qalıñ, StarLing *Kalɨm) + -dık. Wiktionary қалың + -дық
+  diye böler.
+kaynak: wiktionary-madde; starling; apertium
+
+taniklar:
+  - {dil: kaz, bicim: kalıñdık, yazi: қалыңдық, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''bride'' maddesinin çeviri tablosu; apertium-rus-kaz: невеста → қалыңдық; Wiktionary, қалыңдық maddesi', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+
+yok:
+  tur: yerine gelin (kelin)
+  aze: yerine gälin (kelin)
+  gag: yerine gelin (kelin)
+  tuk: yerine gelin (kelin)
+  slr: yerine kiyn (kelin)
+  klj: yerine kälin (kelin)
+  crh: yerine kelin (kelin)
+  kum: yerine gelin (kelin)
+  krc: yerine kelin (kelin)
+  kdr: yerine kilen (kelin)
+  jct: yerine kelin (kelin)
+  nog: yerine kelin (kelin)
+  kaa: yerine kelin (kelin)
+  kir: yerine kelin (kelin)
+  tat: yerine kilen (kelin)
+  bak: yerine kilen (kelin)
+  uzb: yerine kelin (kelin)
+  uig: yerine kelin (kelin)
+  alt: yerine kelin (kelin)
+  atv: yerine kelin (kelin)
+  cjs: yerine kelin (kelin)
+  kjh: yerine kilen (kelin)
+  tyv: yerine kelin (kelin)
+  kim: yerine helin (kelin)
+  ybe: yerine kelin (kelin)
+  sah: yerine kiyiit (kelin)
+  chv: yerine kin (kelin)
+tarihi_yok: {}

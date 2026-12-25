@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yan-dön
+anlam: geri dönmek
+koken: türkçe
+ana_turkce: '*yan-'
+kavramlar:
+- don-geri
+etimoloji: 'Eski Türkçe yan- ''geri dönmek''; yana ''yine'' sözü bundandır. Sibirya''da n-: nan-, nyan-.
+  Yan- ''ateş almak'' ile eş seslidir, ayrı köktür (Clauson 1 yan-, 2 yan-).'
+kaynak: clauson; starling; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yan, atif: 'Wilkens 2021, madde 1 yan-: “umkehren, zurückkehren, zurückkommen”', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yan, atif: 'Clauson 1972, madde 1 yan-; Tonyukuk 28-9', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yan, atif: 'Dankoff & Kelly, dizin yan-, s. 472-3: “return”', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: yan, atif: 'Clauson 1972, madde 1 yan-; KB 66, 1240', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: yan, atif: 'Grønbech, Kuman sözlüğü, madde jan-; 126, 6', not: '''Yönelmek'' (sich wenden).', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: yan, atif: 'Clauson 1972, madde 1 yan-; Nahc. 323, 3', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: yan, atif: 'Clauson 1972, madde 1 yan-; Vel. 400; San. 337v. 8', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: cjs, bicim: nan, yazi: нан, kaynak: wiktionary-sozluk; wiktionary-ana-turkce; starling, atif: 'Wiktionary, ''return'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce, starling], anlam: [wiktionary-sozluk, wiktionary-ana-turkce, starling]}}
+  - {dil: kjh, bicim: nan, yazi: нан, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kim, bicim: nyan, yazi: нян, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yan-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: ybe, bicim: yan, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: slr, bicim: yan, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yan-', not: Sayfada yanğusı. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: çan, yazi: чан, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "идти домой"; Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', not: '''Eve dönmek''.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [apertium, wiktionary-ana-turkce, starling]}}
+  - {dil: alt, bicim: yan, yazi: јан, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kir, bicim: jan, yazi: жан, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: uzb, bicim: yon, yazi: yon, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: uig, bicim: yan, yazi: يان, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: tat, bicim: yan, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/yan-; StarLing turcet, *jAn-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+
+yok:
+  tur: yerine dön (tön)
+  aze: yerine kayıt (kadıt)
+  tuk: yerine gayt (kadıt)
+  crh: yerine kayt (kadıt)
+  kum: yerine kayt (kadıt)
+  nog: yerine kayt (kadıt)
+  kaz: yerine kayt (kadıt)
+  kaa: yerine kayt (kadıt)
+  bak: yerine kayt (kadıt)
+  gag: yerine dön (tön)
+  sah: yerine tönün (tön)
+  chv: yerine tavrăn (tavrăn)
+tarihi_yok: {}

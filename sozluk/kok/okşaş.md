@@ -1,6 +1,6 @@
 # okşaş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`okşaş.yaml`](okşaş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`okşaş.yaml`](okşaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** benzer, gibi
 - **Köken:** türkçe

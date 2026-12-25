@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: üz
+anlam: koparmak; (üzül-) kopmak, kederlenmek
+koken: türkçe
+ana_turkce: '*üŕ-'
+kavramlar:
+- uzul
+etimoloji: Eski Türkçe üz- 'koparmak', üzül- 'kopmak' (Clauson; StarLing *üŕ-).
+kaynak: starling; clauson; yeni-tarama-sozlugu; dankoff-kelly; wiktionary-madde; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: üzül, anlam: kopmak, kavram_disi: true, atif: 'Clauson 1972, madde üzül-; PP 7, 2-3', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: üzül, anlam: kopmak, kavram_disi: true, atif: 'Clauson 1972, madde üzül-; Kaş. I 196', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: üzül, anlam: kopmak, kavram_disi: true, atif: 'Yeni Tarama Sözlüğü, madde üzülmek', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: üzül, kaynak: wiktionary-sozluk; wiktionary-madde; apertium, atif: 'Wiktionary, ''grieve'' maddesinin çeviri tablosu; Wiktionary, üzülmek maddesi; apertium-tur.tur.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-madde, apertium], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: uig, bicim: üzül, yazi: ئۈزۈل, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', anlam: kopmak, kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tyv, bicim: üzül, yazi: үзүл, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "прерываться"', anlam: kesilmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: üzil, yazi: үзіл, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var', anlam: kopmak, kavram_disi: true, denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  kaa: yerine kayğır (kadğu)
+  tat: yerine kaygır (kadğu)
+  bak: yerine kayğır (kadğu)
+  uzb: yerine kayğur (kadğu)
+  crh: yerine kayğır (kadğu)
+  kir: yerine kaygı (kadğu)
+  alt: yerine kaygı (kadğu)
+  nog: yerine kaygı (kadğu)
+  kum: yerine kayğı (kadğu)
+  kdr: yerine kayğı (kadğu)
+  tuk: yerine gaygılı (kadğu)
+  chv: yerine kulyan (kulyan)
+  kjh: yerine puzux (bud)
+  krc: yerine buyuk (bud)
+  sah: yerine sanaarğaa (sana)
+  aze: yerine kämgin (gam)
+tarihi_yok: {}

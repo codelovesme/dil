@@ -24,6 +24,7 @@ taniklar:
   - {atif: 'rassadin1971, rassadin2005', bicim: sıldıs, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: ildiz, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; ASJP SAKHA_2: silis', bicim: silis, dil: sah, kaynak: savelyev-turkic; apertium; asjp, yazi: силис, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: uig, bicim: yiltiz, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   aze: yerine kök (kök-bitki)
@@ -42,7 +43,6 @@ yok:
   kum: yerine tamur (tamır)
   nog: yerine tamır (tamır)
   tat: yerine tamır (tamır)
-  uig: yerine tomur (tamır)
   atv: yerine tazıl (tazıl)
   alt: yerine tazıl (tazıl)
   tyv: yerine dazıl (tazıl)

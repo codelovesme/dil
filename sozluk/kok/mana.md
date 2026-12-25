@@ -1,6 +1,6 @@
 # mana
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`mana.yaml`](mana.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`mana.yaml`](mana.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "beklemek"
 - **Köken:** alıntı:mn

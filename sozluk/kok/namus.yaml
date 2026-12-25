@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: namus
+anlam: namus; utanç
+koken: alıntı:ar
+kavramlar:
+- utan
+etimoloji: Arapça nāmūs. Çuvaşça ve Kazakçada -lan-/-tan- ekiyle 'utanmak'.
+kaynak: apertium
+
+taniklar:
+  - {dil: chv, bicim: namăslan, yazi: намӑслан, kaynak: apertium, atif: 'apertium-chv-tur: utanmak; sıkıl', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: namıstan, yazi: намыстан, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "be ashamed"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine utan (uvtan)
+  aze: yerine utan (uvtan)
+  tuk: yerine utan (uvtan)
+  gag: yerine utan (uvtan)
+  crh: yerine utan (uvtan)
+  tat: yerine oyal (uya-utan)
+  bak: yerine oyal (uya-utan)
+  kaa: yerine uyal (uya-utan)
+  nog: yerine uyal (uya-utan)
+  krc: yerine uyal (uya-utan)
+  kdr: yerine uyal (uya-utan)
+  kum: yerine uyat (uya-utan)
+  kir: yerine uyal (uya-utan)
+  uzb: yerine uyal (uya-utan)
+  uig: yerine uyal (uya-utan)
+  alt: yerine uyal (uya-utan)
+  kjh: yerine uyat (uya-utan)
+  tyv: yerine ıyat (uya-utan)
+  sah: yerine saat (yas)
+tarihi_yok: {}

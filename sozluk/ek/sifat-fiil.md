@@ -5,7 +5,7 @@
 - **Anlam:** Fiilden, işi yapanı ya da olmuş işi niteleyen sıfat yapan ek (gelen, kelgen).
 - **İngilizce:** participle suffix (-GAn / -(y)An)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-gan](../kok/ek-gan.md) | türkçe | 0.37 (*ğan*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~133 milyon (%68, *ğan*) | *-GAn |
-| [ek-an](../kok/ek-an.md) | türkçe | -0.28 (*an*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~144 milyon (%74, *an*) |  |
-| [ek-an-tuk](../kok/ek-an-tuk.md) | türkçe | -0.39 (*an*) | Çuvaşça %0 | Türkmence (1 hat) | ~91 milyon (%47, *an*) |  |
+| [ek-gan](../kok/ek-gan.md) | türkçe | 0.38 (*ğan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~136 milyon (%70, *ğan*) | *-GAn |
+| [ek-an](../kok/ek-an.md) | türkçe | -0.29 (*an*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~145 milyon (%75, *an*) |  |
+| [ek-an-tuk](../kok/ek-an-tuk.md) | türkçe | -0.39 (*an*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *an*) |  |
 | [ek-bıt](../kok/ek-bıt.md) | türkçe | -0.38 (*bıt*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *bıt*) |  |
-| [ek-nă](../kok/ek-nă.md) | türkçe | -0.34 (*nă*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *nă*) |  |
+| [ek-nă](../kok/ek-nă.md) | türkçe | -0.33 (*nă*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *nă*) |  |
 
 **Büyük topluluklarda *ğan* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Sahaca %0, Özbekçe %92, Tatarca %92, Kırgızca %92, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Uygurca %100.
 

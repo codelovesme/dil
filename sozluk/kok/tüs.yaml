@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*tǖs'
 kavramlar:
 - renk
+- yuz
 etimoloji: Ana Türkçe *tǖs 'renk' (Räsänen s. 507; Wiktionary). Tatarca, Başkurtça ve Çuvaşça biçimler
   düzenlidir. 'Düş, rüya' anlamındaki tüş ile ilgisi yoktur.
-kaynak: elegant-lexicon
+kaynak: elegant-lexicon; rasanen; wiktionary-madde
 
 taniklar:
   - {dil: bak, bicim: tös, yazi: төҫ, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "color": төҫ; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon]}}
@@ -21,6 +22,7 @@ taniklar:
   - {dil: sty, bicim: tös, yazi: төс, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": төс', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: tat, bicim: tös, yazi: төс, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "color": төс; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 41 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}
   - {dil: uum, bicim: tüs, yazi: тӱс, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "color": тӱс', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: bak, bicim: tös, yazi: төҫ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "face": төҫ', anlam: 'yüz, görünüş', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
 
 yok: {}
 tarihi_yok: {}

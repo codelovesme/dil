@@ -1,6 +1,6 @@
 # torpı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`torpı.yaml`](torpı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`torpı.yaml`](torpı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bir yaşında buzağı
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # şimşek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şimşek.yaml`](şimşek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şimşek.yaml`](şimşek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # siñek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`siñek.yaml`](siñek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`siñek.yaml`](siñek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sinek"
 - **Ana Türkçe:** *siŋek
@@ -8,6 +8,12 @@
 - **Kavramlar:** [sinek](../temel/sinek.yaml)
 - **Etimoloji:** siñek 'sinek'; Oğuz dillerinde (sinek, siñek) ve Sayan-Hakas'ta (seek).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sinek](../temel/sinek.md) | En çok kişinin anladığı | sinek | sinek |
 
 ## Kapsam
 

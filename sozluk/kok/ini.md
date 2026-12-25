@@ -1,6 +1,6 @@
 # ini
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ini.yaml`](ini.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ini.yaml`](ini.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** küçük erkek kardeş
 - **Ana Türkçe:** *ini

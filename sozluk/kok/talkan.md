@@ -1,6 +1,6 @@
 # talkan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`talkan.yaml`](talkan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`talkan.yaml`](talkan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kavrulmuş tahıl unu; un
 - **Köken:** türkçe

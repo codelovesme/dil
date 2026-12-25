@@ -20,6 +20,9 @@ taniklar:
   - {atif: 'aksenova1992, stachowski1993', bicim: üüt, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: savelyev2015, bicim: üdük, dil: clw, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: baskakov1947, bicim: üyt, dil: alt, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kjh, bicim: üt, kaynak: savelyev-turkic, atif: baskakov1953;cankov1961;subrakova2006, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: cjs, bicim: üt, kaynak: savelyev-turkic, atif: kurpesko-tannagaseva1993, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kim, bicim: üt, kaynak: savelyev-turkic, atif: rassadin1971;rassadin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine teşik (teşik)
@@ -31,11 +34,9 @@ yok:
   krc: yerine teşik (teşik)
   kdr: yerine teşik (teşik)
   kaz: yerine tesik (teşik)
-  kjh: yerine tizek (teşik)
   kir: yerine teşik (teşik)
   kum: yerine teşik (teşik)
   nog: yerine tesik (teşik)
-  cjs: yerine tejik (teşik)
   tat: yerine tişek (teşik)
   tuk: yerine deşik (teşik)
   tyv: yerine dejik (teşik)

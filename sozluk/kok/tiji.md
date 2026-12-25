@@ -1,6 +1,6 @@
 # tiji
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tiji.yaml`](tiji.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tiji.yaml`](tiji.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Altaycada "şişmek"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # kiçig
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kiçig.yaml`](kiçig.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kiçig.yaml`](kiçig.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "küçük"
 - **Ana Türkçe:** *kičig
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kucuk](../temel/kucuk.yaml)
 - **Etimoloji:** Ana Türkçe *kičig; Eski Türkçe kiçig. Türkiye Türkçesi küçük, Kıpçak'ta kiçi, kişkene, Kıpçak-Bulgar keçkenä, Sahaca küççügüy; küçültme ekleriyle çok sayıda türev.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [küçük](../temel/kucuk.md) | En çok topluluğun kullandığı | kiçig | kiçig |
+| [küçük](../temel/kucuk.md) | Ana Türkçe tahmini | kiçig | kiçig |
+| [küçük](../temel/kucuk.md) | En çok kişinin anladığı | kiçik | kiçik |
 
 ## Kapsam
 

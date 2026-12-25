@@ -1,6 +1,6 @@
 # buku
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`buku.yaml`](buku.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`buku.yaml`](buku.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Karaçay-Malkarcada "toz"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # huor
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`huor.yaml`](huor.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`huor.yaml`](huor.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karga
 - **Köken:** belirsiz

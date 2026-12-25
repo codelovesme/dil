@@ -5,7 +5,7 @@
 - **Anlam:** Birinci çoğul kişi iyelik eki (bizim …).
 - **İngilizce:** 1pl possessive
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %59 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 

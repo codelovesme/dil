@@ -1,6 +1,6 @@
 # töñ-yele
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`töñ-yele.yaml`](töñ-yele.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`töñ-yele.yaml`](töñ-yele.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yele
 - **Köken:** belirsiz

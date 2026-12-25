@@ -1,6 +1,6 @@
 # balka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`balka.yaml`](balka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`balka.yaml`](balka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çekiç
 - **Ana Türkçe:** *balka
@@ -8,6 +8,14 @@
 - **Kavramlar:** [cekic](../temel/cekic.yaml)
 - **Etimoloji:** Ana Türkçe *balka 'çekiç' (Wiktionary, балға maddesi). Moğolca aluka ve Tunguzca paluka ile ortaktır; balta gibi çok eski bir gezgin söz olabileceği, Ön Asya dilleriyle benzerliği söylenmiştir (Wiktionary; Tatarintsev, t. 1), ama veren dil gösterilemez.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çekiç](../temel/cekic.md) | En çok topluluğun kullandığı | bolka | bolka |
+| [çekiç](../temel/cekic.md) | Ana Türkçe tahmini | balğa | balğa |
+| [çekiç](../temel/cekic.md) | En çok kişinin anladığı | bolka | bolka |
 
 ## Kapsam
 

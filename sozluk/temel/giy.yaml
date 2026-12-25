@@ -1,0 +1,55 @@
+kavram: giy-
+ingilizce: wear, put on
+anlam: Giysiyi üstüne geçirmek, üstünde taşımak.
+dogrulandi: false
+kokler:
+- kok: ked
+  koken: türkçe
+  ana_turkce: '*ked-'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; savelyev-turkic; starling; apertium;
+    northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ked.yaml).
+  tarihi:
+    otk: ked
+    xqa: ked
+    chg: ked
+    qwm: key
+    eski-anadolu: gey
+  bicimler:
+    tur: giy
+    aze: gey
+    tuk: gey
+    gag: giy
+    klj: käd
+    slr: kiy
+    crh: kiy
+    kum: giy
+    krc: kiy
+    kdr: kiy
+    nog: kiy
+    kaz: kiy
+    kaa: kiy
+    kir: kiy
+    tat: kiy
+    sty-baraba: käy
+    bak: key
+    uzb: kiy
+    uig: kiy
+    ybe: kez
+    alt: kiy
+    atv: kiy
+    kjh: kis
+    cjs: kes
+    clw: käs
+    tyv: ket
+    kim: ket
+    sah: ket
+    dlg: ket
+- kok: tăxăn
+  koken: belirsiz
+  kaynak: savelyev-turkic; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tăxăn.yaml).
+  bicimler:
+    chv: tăxăn
+yok: []
+tarihi_yok: []

@@ -1,6 +1,6 @@
 # yalğa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yalğa.yaml`](yalğa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yalğa.yaml`](yalğa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yalamak"
 - **Ana Türkçe:** *yalga-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yala](../temel/yala.yaml)
 - **Etimoloji:** Ana Türkçe *yalga- 'yalamak'. Eski Uygurca ve Halaçça yalğa-, Sibirya çalğa-, çılğa-; öbür dillerde yala-; Saha salaa-, Çuvaşça şulla-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yala-](../temel/yala.md) | En çok topluluğun kullandığı | yala | yala |
+| [yala-](../temel/yala.md) | Ana Türkçe tahmini | yalğa | yalğa |
+| [yala-](../temel/yala.md) | En çok kişinin anladığı | yala | yala |
 
 ## Kapsam
 

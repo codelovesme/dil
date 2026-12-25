@@ -1,6 +1,6 @@
 # tile
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tile.yaml`](tile.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tile.yaml`](tile.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dilemek, istemek, sormak; aramak
 - **Ana Türkçe:** *tile-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [sor](../temel/sor.yaml), [iste](../temel/iste.yaml), [ara](../temel/ara.yaml)
 - **Etimoloji:** Ana Türkçe *tile- 'dilemek, istemek'; Eski Türkçe, Kafkas Kıpçak, Azerbaycan ve Sayan dillerinde 'sormak, istemek'. Clauson: asıl anlamı 'aramak', sonra 'istemek' ve 'birinden bir şey istemek' (s. 492); bütün büyük öbeklerde yaşar. Sibirya dillerinde ve Eski Türkçede 'aramak' anlamı da vardır (Clauson s. 492).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ara-](../temel/ara.md) | Ana Türkçe tahmini | tile | tile |
+| [iste-](../temel/iste.md) | Ana Türkçe tahmini | tile | tile |
 
 ## Kapsam
 

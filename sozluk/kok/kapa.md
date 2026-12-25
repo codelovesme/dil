@@ -1,6 +1,6 @@
 # kapa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kapa.yaml`](kapa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kapa.yaml`](kapa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kapamak, kapatmak
 - **Ana Türkçe:** *kap-

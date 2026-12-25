@@ -44,13 +44,16 @@ kokler:
     sah: is
 - kok: köp-fiil
   koken: türkçe
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman
   not: Tanıklar sözlük maddesinde (sozluk/kok/köp-fiil.yaml).
   tarihi:
     qwm: köp
   bicimler:
     krc: köp
     clw: kop
+    atv:
+      bicim: köp
+      tercih: 0.5
 - kok: tiji
   koken: türkçe
   kaynak: savelyev-turkic

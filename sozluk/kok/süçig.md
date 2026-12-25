@@ -1,6 +1,6 @@
 # süçig
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`süçig.yaml`](süçig.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`süçig.yaml`](süçig.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tatlı"
 - **Ana Türkçe:** *süčig

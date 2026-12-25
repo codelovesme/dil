@@ -5,27 +5,27 @@
 - **Anlam:** Kül rengi, ak ile kara arası renk.
 - **İngilizce:** grey
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **boz** | boz | [boz](../kok/boz.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sur** | sur | [sur-renk](../kok/sur-renk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **boz** | boz | [boz](../kok/boz.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **boz** | boz | [boz](../kok/boz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [boz](../kok/boz.md) (seviye 0), [sur-renk](../kok/sur-renk.md) (seviye 0), [çal](../kok/çal.md) (seviye 0), [kök](../kok/kök.md) (seviye 0), [boro](../kok/boro.md) (seviye 0), [kuu](../kok/kuu.md) (seviye 0), [gri](../kok/gri.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [boz](../kok/boz.md) | türkçe | 0.56 (*boz*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~164 milyon (%85, *boz*) | *bōŕ |
-| [sur-renk](../kok/sur-renk.md) | türkçe | -0.12 (*sără*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~110 milyon (%57, *sur*) | *sūr |
-| [çal](../kok/çal.md) | türkçe | -0.36 (*çal*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~101 milyon (%52, *çal*) | *čāl |
-| [kök](../kok/kök.md) | türkçe | -0.35 (*kök*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~44 milyon (%23, *kök*) | *kȫk |
+| [boz](../kok/boz.md) | türkçe | 0.52 (*boz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~164 milyon (%85, *boz*) | *bōŕ |
+| [sur-renk](../kok/sur-renk.md) | türkçe | -0.11 (*sără*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~123 milyon (%64, *sür*) | *sūr |
+| [çal](../kok/çal.md) | türkçe | -0.38 (*çal*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~119 milyon (%61, *çal*) | *čāl |
+| [kök](../kok/kök.md) | türkçe | -0.35 (*kök*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~51 milyon (%27, *gök*) | *kȫk |
 | [boro](../kok/boro.md) | alıntı:mn | seçilemez | | | |  |
 | [kuu](../kok/kuu.md) | belirsiz | seçilemez | | | |  |
 | [gri](../kok/gri.md) | alıntı:fr | seçilemez | | | |  |
@@ -38,11 +38,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | boz | sur | boz |  |
+| **Türk dilleri** | boz | boz | boz |  |
 | &nbsp;&nbsp;**Oğur kolu** | *kăvak* (kök) | *kăvak* (kök) | *kăvak* (kök) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kăvak | kăvak | kăvak | kăvak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kăvak | kăvak | kăvak | kăvak |
-| &nbsp;&nbsp;**Ortak Türkçe** | boz | *boz* (boz) | boz |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | boz | boz | boz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | boz ↑ | boz ↑ | boz ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | boz ↑ | boz ↑ | boz ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | boz | boz | boz |  |

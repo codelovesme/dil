@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bıtaan
+anlam: yavaş
+koken: alıntı:mn
+kavramlar:
+- yavas
+etimoloji: Moğolcadan (Wiktionary, Sahaca madde).
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: sah, bicim: bıtaan, yazi: бытаан, kaynak: apertium, atif: 'apertium-sah.sah.lexc: anlamı "slow;"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  kaz: yerine akırın (akru)
+  kaa: yerine akırın (akru)
+  kir: yerine jay (jay-yavaş)
+  krc: yerine akırın (akru)
+  crh: yerine yavaş (yavaş)
+  tat: yerine äkren (akru)
+  bak: yerine akrın (akru)
+  kdr: yerine arkıtın (akru)
+  alt: yerine akkırın (akru)
+  kjh: yerine aaırın (akru)
+  cjs: yerine ağırın (akru)
+  tur: yerine yavaş (yavaş)
+  aze: yerine yavaş (yavaş)
+  gag: yerine yavaş (yavaş)
+  tuk: yerine hayal (hayal-yavaş)
+  kum: yerine asta (asta)
+  chv: yerine xullen (xullen)
+  uzb: yerine asta (asta)
+  uig: yerine asta (asta)
+  tyv: yerine oojum (oojum)
+tarihi_yok: {}

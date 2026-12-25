@@ -1,11 +1,11 @@
 # çon
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çon.yaml`](çon.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çon.yaml`](çon.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** halk, insanlar
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [halk](../temel/halk.yaml)
-- **Etimoloji:** Sayan, Yenisey ve Kuzey Sibirya'da (çon, con). Kökeni bu çalışmada araştırılmadı.
+- **Etimoloji:** Moğolcadan: Wiktionary Sahaca дьон maddesinde Orta Moğolca ǰon'dan alıntı der; Hakasça ve Tuvaca чон maddeleri de Moğol dillerine götürür (Moğolca, Buryatça зон). Başka kaynakta görülmedi.
 - **En eski tanık:** günümüz
 
 ## Kapsam

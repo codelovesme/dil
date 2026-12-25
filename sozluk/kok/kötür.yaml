@@ -5,40 +5,60 @@ koken: türkçe
 ana_turkce: '*köt(ü)r-'
 kavramlar:
 - al
+- kaldir
+- tasi
 etimoloji: kötür- 'kaldırmak' fiili; Azerbaycan Türkçesinde götür- 'alıp götürmek'.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; yeni-tarama-sozlugu;
+  apertium; northeuralex
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 9 kez; UD_Azerbaijani-TueCL: baş biçim', bicim: götür, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, not: Savelyev 'take' için götür veriyor; al- da kullanılır., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kötür, atif: 'Wilkens 2021, madde kötür-: “heben, aufheben, hochheben, erheben”', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: kötür, atif: 'Clauson 1972, madde kötür-; Köl Tigin D 11', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kötür, atif: 'Dankoff & Kelly, dizin kötür-, s. 288, 350: “lift”', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: kötür, atif: 'Clauson 1972, madde kötür-; KB 101', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: kötür, atif: 'Grønbech, Kuman sözlüğü, madde kötür-, köter-; 138, 14; 140, 9', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: kötür, atif: 'Clauson 1972, madde kötür-; Qutb 104', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: köter, atif: 'Clauson 1972, madde kötür-; Vel. 363; San. 302v. 27', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: köter, atif: 'Abuşka, madde köterdi: “kötürdi demekdir”', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: götür, atif: 'Yeni Tarama Sözlüğü, madde götürmek, 4: “yukarı kaldırmak”', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tuk, bicim: göter, kaynak: starling, atif: 'StarLing turcet, *göt-', not: Tek kaynak., anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: crh, bicim: köter, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "lift"; Wiktionary, ''lift'' maddesinin çeviri tablosu', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kum, bicim: göter, yazi: гётер, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kum.kum.lexc: anlamı "поднимать"; Wiktionary, ''lift'' maddesinin çeviri tablosu; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: krc, bicim: kötür, kaynak: starling, atif: 'StarLing turcet, *göt-', not: Tek kaynak., anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kdr, bicim: köter, kaynak: starling, atif: 'StarLing turcet, *göt-', not: Tek kaynak., anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: nog, bicim: köter, yazi: коьтер, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: sözlükte var; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kaz, bicim: köter, yazi: көтер, kaynak: apertium; northeuralex; starling, atif: 'apertium-kaz.kaz.lexc: anlamı "lift"; apertium-rus-kaz: поднимать; NorthEuraLex 847_lift; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, starling], anlam: [apertium, northeuralex, starling]}}
+  - {dil: kaa, bicim: köter, yazi: kóter, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: көтер', anlam: kaldırmak, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: kötör, yazi: көтөр, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kir.kir.lexc: anlamı "lift, raise"; Wiktionary, ''raise'' maddesinin çeviri tablosu; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: tat, bicim: kütär, yazi: күтәр, kaynak: apertium; northeuralex; starling, atif: 'apertium-tat.tat.lexc: anlamı "to lift"; apertium-tat-rus: поднимать; NorthEuraLex 847_lift; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, starling], anlam: [apertium, northeuralex, starling]}}
+  - {dil: bak, bicim: kütär, yazi: күтәр, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; NorthEuraLex 847_lift; Wiktionary, ''raise'' maddesinin çeviri tablosu; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: uzb, bicim: kötar, yazi: koʻtar, kaynak: apertium; starling, atif: 'apertium-uzb.uzb.lexc: anlamı "lift"; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: uig, bicim: kötür, yazi: كۆتۈر, kaynak: apertium; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-kaz-uig: көтер; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: ybe, bicim: küter, kaynak: starling, atif: 'StarLing turcet, *göt-', not: Tek kaynak., anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: ködür, yazi: кӧдӱр, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''lift'' maddesinin çeviri tablosu; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kjh, bicim: ködir, kaynak: starling, atif: 'StarLing turcet, *göt-', not: Tek kaynak., anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: ködür, yazi: кӧдӱр, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''raise'' maddesinin çeviri tablosu; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: tyv, bicim: ködür, yazi: көдүр, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "поднимать"; StarLing turcet, *göt-', anlam: kaldırmak, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kim, bicim: kötür, kaynak: starling, atif: 'StarLing turcet, *göt-', not: Tek kaynak., anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: ketir, kaynak: starling, atif: 'StarLing turcet, *göt-', not: 'StarLing ketür-, ketir-. Tek kaynak.', anlam: kaldırmak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kötür, atif: 'Wilkens 2021, madde kötür-: “tragen, ertragen”', anlam: taşımak, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kötür, atif: 'Dankoff & Kelly, dizin kötür-, s. 306: “carry”', anlam: taşımak, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: kötür, atif: 'Grønbech, Kuman sözlüğü, madde kötür-; 144, 14 (''tulisti'')', anlam: taşımak, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: kötür, atif: 'Clauson 1972, madde kötür-; İd. 78', anlam: taşımak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: götür, atif: 'Yeni Tarama Sözlüğü, madde götürmek, 3: “dayanmak, yüklenmek, taşımak”', anlam: taşımak, denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: ybe, bicim: kötür, kaynak: savelyev-turkic, atif: 'malov1957, tenisev1966', not: Tek kaynak., anlam: taşımak, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: göter, kaynak: savelyev-turkic, atif: 'baskakov1968, khamzajev1968', not: Elde ya da sırtta taşımak. Tek kaynak., anlam: taşımak, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: slr, bicim: kot, kaynak: savelyev-turkic, atif: tenisev1976, not: Tek kaynak., anlam: taşımak, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uzb, bicim: kötar, yazi: ko‘tar, kaynak: apertium, atif: 'apertium-tur-uzb: taşı', not: Tek kaynak., anlam: taşımak, denetim: {durum: kismen, bicim: [apertium]}}
 
 yok:
   sty-baraba: yerine al (al)
   atv: yerine al (al)
-  alt: yerine al (al)
-  bak: yerine al (al)
   chv: yerine il (al)
-  crh: yerine al (al)
   dlg: yerine ıl (al)
   gag: yerine al (al)
-  kaa: yerine al (al)
-  krc: yerine al (al)
-  kdr: yerine al (al)
-  kaz: yerine al (al)
-  kjh: yerine al (al)
-  klj: yerine al (al)
-  kir: yerine al (al)
-  kum: yerine al (al)
   clw: yerine al (al)
-  nog: yerine al (al)
-  slr: yerine al (al)
-  ybe: yerine al (al)
-  cjs: yerine al (al)
-  tat: yerine al (al)
-  kim: yerine al (al)
   tur: yerine al (al)
-  tuk: yerine al (al)
-  tyv: yerine al (al)
-  uig: yerine al (al)
-  uzb: yerine ol (al)
   sah: yerine ıl (al)
 tarihi_yok: {}

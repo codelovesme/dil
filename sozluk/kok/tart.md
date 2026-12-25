@@ -1,6 +1,6 @@
 # tart
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tart.yaml`](tart.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tart.yaml`](tart.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çekmek"
 - **Ana Türkçe:** *tart-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [cek](../temel/cek.yaml)
 - **Etimoloji:** Ana Türkçe *tart- 'çekmek; tartmak'. Eski Uygurcadan beri; bugün Oğuz dışındaki bütün kollarda asıl 'çekmek' fiili (tart-, tırt-, Çuvaşça turt-). Türkiye Türkçesinde 'tartmak' anlamında kalmış.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çek-](../temel/cek.md) | En çok topluluğun kullandığı | tart | tart |
+| [çek-](../temel/cek.md) | Ana Türkçe tahmini | tart | tart |
+| [çek-](../temel/cek.md) | En çok kişinin anladığı | tart | tart |
 
 ## Kapsam
 

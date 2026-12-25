@@ -1,0 +1,49 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: elt
+anlam: götürmek, iletmek
+koken: türkçe
+ana_turkce: '*ẹl-t-'
+kavramlar:
+- tasi
+etimoloji: Eski Türkçe élt- ya da élet- 'taşımak, götürmek' (Clauson). StarLing Çuvaşça леҫ- fiilini -ç-
+  ekli değişkesine bağlar. Türkiye Türkçesi ilet-.
+kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; savelyev-turkic; yeni-tarama-sozlugu;
+  apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: elt, atif: 'Clauson 1972, madde élet-; Köl Tigin D 23', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: elt, atif: 'Wilkens 2021, madde elt-: “abführen, geleiten, führen”', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: elet, atif: 'Dankoff & Kelly, dizin elät-, s. 115: “bring, remove”', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: elet, atif: 'Clauson 1972, madde élet-; KB 82', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: elt, atif: 'Grønbech, Kuman sözlüğü, madde elt-; 40, 23-24 (''portare'')', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: elt, atif: 'Clauson 1972, madde élet-; ‘Ali 7; Nahc. 37, 5', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: elt, atif: 'Clauson 1972, madde élet-; Vel. 76', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ilet, atif: 'Yeni Tarama Sözlüğü, madde iletmek (eletmek, iltmek): “götürmek, yerine ulaştırmak”', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: krc, bicim: elt, yazi: элт, kaynak: apertium; savelyev-turkic; starling, atif: 'apertium-krc.krc.lexc: anlamı "нести"; tenisev1989, sujuncev1965; StarLing turcet, *ẹl-t-', denetim: {durum: dogrulandi, bicim: [apertium, savelyev-turkic, starling], anlam: [apertium, savelyev-turkic, starling]}}
+  - {dil: kdr, bicim: elt, kaynak: savelyev-turkic; starling, atif: 'baskakov1974; StarLing turcet, *ẹl-t-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: kum, bicim: elt, yazi: элт, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "вывезти, увезти, перевезти"; StarLing turcet, *ẹl-t-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: nog, bicim: elte, yazi: элте, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "carry"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: dlg, bicim: ilt, kaynak: savelyev-turkic, atif: 'aksenova1992, stachowski1993', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: sah, bicim: ilt, yazi: илт, kaynak: apertium; savelyev-turkic; starling, atif: 'apertium-sah.sah.lexc: sözlükte var; afanasjev1968, pekarskij1907, sleptsov1972; StarLing turcet, *ẹl-t-', denetim: {durum: dogrulandi, bicim: [apertium, savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: ybe, bicim: elt, kaynak: starling, atif: 'StarLing turcet, *ẹl-t-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tuk, bicim: elt, kaynak: starling, atif: 'StarLing turcet, *ẹl-t-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tat, bicim: ilt, yazi: илт, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-tur: götür; StarLing turcet, *ẹl-t-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: bak, bicim: ilt, yazi: илт, kaynak: apertium; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: илт; StarLing turcet, *ẹl-t-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uzb, bicim: elt, kaynak: apertium; starling, atif: 'apertium-uzb.uzb.lexc: anlamı "deliver"; StarLing turcet, *ẹl-t-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: uig, bicim: ilt, yazi: ئىلت, kaynak: apertium; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; StarLing turcet, *ẹl-t-', not: StarLing'de ağız biçimi., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tur, bicim: ilet, kaynak: apertium; starling, atif: 'apertium-tur.tur.lexc: anlamı "send"; StarLing turcet, *ẹl-t-', not: 'Bugün ''ulaştırmak, haber vermek''.', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: chv, bicim: leş, yazi: леҫ, kaynak: apertium; starling, atif: 'apertium-chv-tur: götürmek; StarLing turcet, *ẹl-t-', not: 'StarLing yeś-, leś- biçimlerini bu köke bağlar; son ses -ç- ekinden. Tek etimoloji kaynağı.', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+
+yok:
+  aze: yerine daşı (taşu)
+  gag: yerine taşı (taşu)
+  slr: yerine taşı (taşu)
+  kaz: yerine alıp jür (alıp yür)
+  kaa: yerine alıp bar (alıp bar)
+  kir: yerine taşı (taşu)
+  alt: yerine tajı (taşu)
+  tyv: yerine ap çoru (alıp yür)
+  sty-baraba: yerine alıp bar (alıp bar)
+  atv: yerine apar (alıp bar)
+  cjs: yerine apar (alıp bar)
+tarihi_yok: {}

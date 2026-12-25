@@ -1,6 +1,6 @@
 # sor
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sor.yaml`](sor.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sor.yaml`](sor.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "emmek, sormak (dudakla)"
 - **Ana Türkçe:** *sor-

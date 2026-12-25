@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: boluş
+anlam: yardım etmek; yardım
+koken: türkçe
+kavramlar:
+- yardim
+etimoloji: 'bol- ''olmak'' + işteş -ş-: ''birlikte olmak'', oradan ''yanında olmak, yardım etmek'' (Clauson;
+  Memlük kaynağı İd. 35 de böyle açıklar). Ad ve fiil aynı biçimdedir.'
+kaynak: clauson; gronbech-kuman; apertium; wiktionary-sozluk; cuvasca-etimoloji
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: boluş, atif: 'Clauson 1972, madde boluş-, boluş; Kaş. II 108, I 367', not: 'Fiil: yanında yer almak, desteklemek; ad: sözle yardım.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: boluş, atif: 'Grønbech, Kuman sözlüğü, madde boluş-; 5, 24-26', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: boluş, atif: 'Clauson 1972, madde boluş-; İd. 35', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tat, bicim: bulış, yazi: булыш, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "помогать"', not: Fiil; adı булышлык (NorthEuraLex 250_help)., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: bak, bicim: bulış, yazi: булыш, kaynak: apertium, atif: 'apertium-bak-tat: булыш', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: bolıs, yazi: болыс, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "помогать"; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: bolıs, kaynak: apertium, atif: 'apertium-kaa-kaz: bolıs', not: Anlam yalnız Kazakça karşılığından., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: krc, bicim: boluşluk, yazi: болушлукъ, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "помощь, содействие"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: boluş, yazi: болуш/болушлукъ, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kum.kum.lexc: anlamı "подспорье, помощь, содействие"; Wiktionary, ''help'' maddesinin çeviri tablosu', not: 'Fiil болуш-, ad болушлукъ.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: alt, bicim: boluş, yazi: болуш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kjh, bicim: polıs, yazi: полыс, kaynak: apertium, atif: 'apertium-kjh.kjh.lexc: sözlükte var', not: 'Ad olarak kayıtlı, Apertium anlamı yazmıyor.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tyv, bicim: boluş, yazi: болуш, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "заступаться"', anlam: arka çıkmak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: chv, bicim: pulăş, yazi: пулӑш, kaynak: apertium; northeuralex, atif: 'apertium-chv-tur: yardım et; NorthEuraLex 250_help', not: Tatarca bulış- ile aynı kuruluş; miras mı ödünç mü olduğu kaynakta bulunamadı., denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: chv, bicim: pulăş, yazi: пулӑш, kaynak: cuvasca-etimoloji, atif: 'Fedotov I 443; Yegorov 164, madde пулӑш-', anlam: yardım etmek, not: 'Fedotov ve Yegorov: Çuvaşça pul- ''olmak'' + -ăş-; bol- + -uş- ile aynı yapı.', denetim: {durum: tek-kaynak, bicim: [cuvasca-etimoloji], anlam: [cuvasca-etimoloji]}}
+
+yok:
+  aze: yerine kömäk (kömek)
+  tuk: yerine kömek (kömek)
+  nog: yerine kömek (kömek)
+  kir: yerine jardam (yardım)
+  uzb: yerine yordam (yardım)
+  uig: yerine yardäm (yardım)
+  sah: yerine kömö (kömek)
+  dlg: yerine kömö (kömek)
+  klj: yerine kömäk (kömek)
+  tur: yerine yardım (yardım)
+  gag: yerine yardım (yardım)
+  crh: yerine yardım (yardım)
+  slr: yerine bañna (bañna)
+  atv: yerine momoçı (momoçı)
+tarihi_yok: {}

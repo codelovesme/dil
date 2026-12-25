@@ -1,6 +1,6 @@
 # ok
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ok.yaml`](ok.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ok.yaml`](ok.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ok
 - **Ana Türkçe:** *ok
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ok](../temel/ok.yaml), [yay-silah](../temel/yay-silah.yaml)
 - **Etimoloji:** Ana Türkçe *ok 'ok' (Clauson s. 76; Tatarintsev, ок maddesi; Wiktionary). Bugün birçok dilde 'mermi' anlamına da gelir. Çuvaşça uxă ve Sahaca ox 'yay' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ok](../temel/ok.md) | En çok topluluğun kullandığı | ok | ok |
+| [ok](../temel/ok.md) | Ana Türkçe tahmini | ok | ok |
+| [ok](../temel/ok.md) | En çok kişinin anladığı | ok | ok |
 
 ## Kapsam
 

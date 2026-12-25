@@ -25,11 +25,10 @@ kokler:
 - kok: eşik
   koken: türkçe
   ana_turkce: '*ēĺik'
-  kaynak: clauson; elegant-lexicon; northeuralex; wiktionary-madde
+  kaynak: clauson; elegant-lexicon; northeuralex; wiktionary-madde; estja; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/eşik.yaml).
   tarihi:
     otk: eşik
-    xqa: eşik
     qwm: eşik
   bicimler:
     alt: ejik

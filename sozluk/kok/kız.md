@@ -1,6 +1,6 @@
 # kız
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kız.yaml`](kız.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kız.yaml`](kız.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kız; kız evlat
 - **Ana Türkçe:** *kï̄ŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kiz](../temel/kiz.yaml)
 - **Etimoloji:** Ana Türkçe *kï̄ŕ 'kız, kız evlat'; uzun ünlü Türkmence gȳz, Sahaca kııs ve Halaçça kıız'da görünür. Çuvaşça xĕr (z > r) ve Volga Bulgarcası hīr Oğur sesini gösterir. Kıpçak ve Sibirya dillerinde sonda -s.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kız](../temel/kiz.md) | En çok topluluğun kullandığı | kız | kız |
+| [kız](../temel/kiz.md) | Ana Türkçe tahmini | kız | kız |
+| [kız](../temel/kiz.md) | En çok kişinin anladığı | kız | kız |
 
 ## Kapsam
 

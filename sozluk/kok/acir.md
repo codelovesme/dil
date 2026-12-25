@@ -1,6 +1,6 @@
 # acir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`acir.yaml`](acir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`acir.yaml`](acir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aygır
 - **Köken:** alıntı:mn

@@ -1,6 +1,6 @@
 # xăy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xăy.yaml`](xăy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xăy.yaml`](xăy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "kendi"
 - **Köken:** belirsiz

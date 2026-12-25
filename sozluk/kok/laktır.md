@@ -1,6 +1,6 @@
 # laktır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`laktır.yaml`](laktır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`laktır.yaml`](laktır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "fırlatmak"
 - **Köken:** türkçe

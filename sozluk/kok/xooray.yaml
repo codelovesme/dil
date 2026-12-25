@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xooray
+anlam: şehir
+koken: belirsiz
+kavramlar:
+- sehir
+etimoloji: Kökeni bulunamadı (Wiktionary, StarLing, Räsänen'in etimoloji sözlüğünde ko- maddeleri, Clauson
+  tarandı).
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: tyv, bicim: xooray, yazi: хоорай, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: anlamı "город"; Wiktionary, ''city'' maddesinin çeviri tablosu; Wiktionary, ''town'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kjh, bicim: xooray, yazi: хоорай, kaynak: apertium, atif: 'apertium-kjh.kjh.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  alt: yerine tura (tura)
+  cjs: yerine tura (tura)
+  atv: yerine tura (tura)
+  sty: yerine tora (tura)
+  tur: yerine şehir (şehir)
+  crh: yerine şeer (şehir)
+  gag: yerine şehir (şehir)
+  aze: yerine şähär (şehir)
+  tuk: yerine şäher (şehir)
+  uzb: yerine şahar (şehir)
+  uig: yerine şähär (şehir)
+  kaz: yerine kala (kala-şehir)
+  kir: yerine şaar (şehir)
+  tat: yerine şähär (şehir)
+  bak: yerine kala (kala-şehir)
+  krc: yerine şaxar (şehir)
+  kum: yerine şagar (şehir)
+  chv: yerine xula (kala-şehir)
+  nog: yerine kala (kala-şehir)
+  kaa: yerine kala (kala-şehir)
+  sah: yerine kuorat (gorod)
+  dlg: yerine guorat (gorod)
+tarihi_yok: {}

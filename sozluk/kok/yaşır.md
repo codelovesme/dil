@@ -1,6 +1,6 @@
 # yaşır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaşır.yaml`](yaşır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaşır.yaml`](yaşır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gizlemek"
 - **Ana Türkçe:** *yašïr-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sakla](../temel/sakla.yaml)
 - **Etimoloji:** Ana Türkçe *yašïr- 'gizlemek'. Eski Uygurca yaşur-; Kıpçak, Karluk, Kırgız ve Sibirya dillerinde (yäşer-, jasır-, çajır-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sakla-](../temel/sakla.md) | En çok topluluğun kullandığı | yaşır | yaşır |
+| [sakla-](../temel/sakla.md) | Ana Türkçe tahmini | yaşur | yaşur |
+| [sakla-](../temel/sakla.md) | En çok kişinin anladığı | yaşır | yaşır |
 
 ## Kapsam
 

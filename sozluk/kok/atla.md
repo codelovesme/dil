@@ -1,6 +1,6 @@
 # atla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`atla.yaml`](atla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`atla.yaml`](atla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "atlamak"
 - **Köken:** türkçe

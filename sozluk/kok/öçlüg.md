@@ -1,6 +1,6 @@
 # öçlüg
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öçlüg.yaml`](öçlüg.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öçlüg.yaml`](öçlüg.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düşman
 - **Köken:** türkçe

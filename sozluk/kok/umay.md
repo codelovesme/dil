@@ -1,6 +1,6 @@
 # umay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`umay.yaml`](umay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`umay.yaml`](umay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "yanmak"
 - **Köken:** türkçe

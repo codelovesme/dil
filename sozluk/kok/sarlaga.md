@@ -1,6 +1,6 @@
 # sarlaga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sarlaga.yaml`](sarlaga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sarlaga.yaml`](sarlaga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "geniş"
 - **Köken:** türkçe

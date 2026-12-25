@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [süt](../kok/süt.md) | türkçe | 1.15 (*süt*) | Kaşkayca %79 | Ortak Türkçe (6 hat) | ~187 milyon (%96, *süt*) | *sǖt |
+| [süt](../kok/süt.md) | türkçe | 1.15 (*süt*) | Kaşkayca %79 | Ana Türkçe (bilimsel kuruluş) | ~187 milyon (%96, *süt*) | *sǖt |
 
 - ⚠ Çuvaşça'daki *süt* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ Halaçça'daki *süt* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.

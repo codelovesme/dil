@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: xafa
+anlam: üzgün
+koken: alıntı:fa
+kavramlar:
+- uzul
+etimoloji: Farsça xafa 'boğulmuş, sıkılmış' (Wiktionary, Kazakça қапа ve Farsça خفه maddeleri). Özbekçe
+  xafa 'üzgün'; Kazakça ve Kırım Tatarcası kapalan- 'üzülmek' aynı sözden sayıldı, bu son eşleme bizimdir.
+kaynak: northeuralex; apertium; wiktionary-madde
+
+taniklar:
+  - {dil: uzb, bicim: xafa, kaynak: northeuralex, atif: NorthEuraLex 556_sad, anlam: üzgün, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+  - {dil: kaz, bicim: kapalan, yazi: қапалан, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "огорчаться"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: kapalan, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine üzül (üz)
+  kaa: yerine kayğır (kadğu)
+  tat: yerine kaygır (kadğu)
+  bak: yerine kayğır (kadğu)
+  uig: yerine kayğur (kadğu)
+  kir: yerine kaygı (kadğu)
+  alt: yerine kaygı (kadğu)
+  nog: yerine kaygı (kadğu)
+  kum: yerine kayğı (kadğu)
+  kdr: yerine kayğı (kadğu)
+  tuk: yerine gaygılı (kadğu)
+  chv: yerine kulyan (kulyan)
+  kjh: yerine puzux (bud)
+  krc: yerine buyuk (bud)
+  tyv: yerine buuk (bud)
+  sah: yerine sanaarğaa (sana)
+  aze: yerine kämgin (gam)
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # ek-i-chv
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-i-chv.yaml`](ek-i-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-i-chv.yaml`](ek-i-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "3. kişi iyelik eki"
 - **Köken:** türkçe

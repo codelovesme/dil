@@ -1,6 +1,6 @@
 # it
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`it.yaml`](it.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`it.yaml`](it.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "itmek"
 - **Ana Türkçe:** *it-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [it-fiil](../temel/it-fiil.yaml)
 - **Etimoloji:** Ana Türkçe *it- 'itmek'. DLT'den beri; bütün kollarda (it-, et-, iter-, iştär-). Clauson'a göre Kırgız, Kazak, Özbek iter- yeni bir türev.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [it-](../temel/it-fiil.md) | En çok topluluğun kullandığı | it | it |
+| [it-](../temel/it-fiil.md) | Ana Türkçe tahmini | it | it |
+| [it-](../temel/it-fiil.md) | En çok kişinin anladığı | it | it |
 
 ## Kapsam
 

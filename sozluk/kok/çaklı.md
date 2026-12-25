@@ -1,11 +1,11 @@
 # çaklı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çaklı.yaml`](çaklı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çaklı.yaml`](çaklı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kadar
 - **Köken:** türkçe
 - **Kavramlar:** [kadar](../temel/kadar.yaml)
-- **Etimoloji:** çak 'zaman, ölçü' + -lı. Türkmence çenli ile Kırgızca çeyin'in bu köke bağlanıp bağlanmadığı denetlenmedi.
+- **Etimoloji:** çak 'zaman, ölçü' + -lı. Türkmence çenli ile Kırgızca çeyin'in bu köke bağlanıp bağlanmadığı denetlenmedi. Clauson çak 'tam, tıpkı' sözünü öz Türkçe, 'zaman' anlamındaki çağ'ı Moğolcadan alıntı sayar; -lı türevinin hangisinden geldiği açık değildir (bkz. çak).
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kömek
+anlam: yardım
+koken: türkçe
+ana_turkce: '*kömek'
+kavramlar:
+- yardim
+etimoloji: Ana Türkçe *kömek (StarLing; Wiktionary kömək, ESTJa V 98-99'a dayanarak *köm- kökünden). Clauson'da
+  maddesi bulunamadı; okunan en eski tanık Çağataycadır.
+kaynak: starling; abuska-atalay; wiktionary-madde; northeuralex; apertium
+
+taniklar:
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: kömek, atif: 'Abuşka (Atalay), madde kömek', not: 'himmet, inâyet, muavenet.', denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: aze, bicim: kömäk, yazi: kömək, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur-aze: yardım; NorthEuraLex 250_help; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: kömek, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "help"; Wiktionary, ''help'' maddesinin çeviri tablosu; StarLing turcet, *kömek', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: kaz, bicim: kömek, yazi: көмек, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "help"; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: kömek, yazi: kómek, kaynak: apertium, atif: 'apertium-kaz-kaa: көмек', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: nog, bicim: kömek, yazi: коьмек, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: anlamı "помощь"; StarLing turcet, *kömek', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kum, bicim: kömek, yazi: кёмек, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "помощь"; StarLing turcet, *kömek', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kir, bicim: kömök, yazi: көмөк, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kir.kir.lexc: anlamı "help"; Wiktionary, ''help'' maddesinin çeviri tablosu; StarLing turcet, *kömek', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: uzb, bicim: kömak, yazi: koʻmak, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uzb-kaa: koʻmak; Wiktionary, ''help'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: kömäk, yazi: كۆمەك, kaynak: wiktionary-madde; starling, atif: 'Wiktionary كۆمەك (Uyghur): help, assistance; StarLing turcet, *kömek', denetim: {durum: dogrulandi, bicim: [wiktionary-madde, starling], anlam: [wiktionary-madde, starling]}}
+  - {dil: sah, bicim: kömö, yazi: көмө, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-sah.sah.lexc: anlamı "помощь, содействие"; NorthEuraLex 250_help; Wiktionary, ''help'' maddesinin çeviri tablosu; StarLing turcet, *kömek', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: dlg, bicim: kömö, kaynak: starling, atif: 'StarLing turcet, *kömek', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: kömäk, kaynak: starling, atif: 'StarLing turcet, *kömek', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tur, bicim: kömek, kaynak: starling, atif: 'StarLing turcet, *kömek', not: 'Ağızlarda (Wiktionary, kömək maddesi).', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tat, bicim: kümäk, yazi: күмәк, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: sözlükte var; StarLing turcet, *kömek', anlam: 'topluluk, hep birlikte', kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: bak, bicim: kümäk, yazi: күмәк, kaynak: apertium; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; StarLing turcet, *kömek', anlam: 'topluluk, hep birlikte', kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+
+yok:
+  krc: yerine boluşluk (boluş)
+  alt: yerine boluş (boluş)
+  kjh: yerine polıs (boluş)
+  tyv: yerine duza (duza)
+  chv: yerine pulăş (boluş)
+  gag: yerine yardım (yardım)
+  crh: yerine yardım (yardım)
+  slr: yerine bañna (bañna)
+  atv: yerine momoçı (momoçı)
+tarihi_yok: {}

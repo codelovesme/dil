@@ -5,14 +5,14 @@
 - **Anlam:** Mutlu olmak, sevinç duymak.
 - **İngilizce:** rejoice
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %55 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %59 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sevin** | sevin | [sevin](../kok/sevin.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sävin** | sevin | [sevin](../kok/sevin.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sävin** | sävin | [sevin](../kok/sevin.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **sevin** | sevin | [sevin](../kok/sevin.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sevin](../kok/sevin.md) (seviye 0), [kuvan](../kok/kuvan.md) (seviye 0), [üör](../kok/üör.md) (seviye 0) |
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sevin](../kok/sevin.md) | türkçe | 0.67 (*sevin*) | Kırım Tatarcası %0 | Ana Türkçe (2 hat) | ~180 milyon (%93, *sevin*) | *säbin- |
-| [kuvan](../kok/kuvan.md) | türkçe | -0.09 (*kuan*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~110 milyon (%57, *kuvan*) | *kuban- |
-| [üör](../kok/üör.md) | belirsiz | seçilemez | | | |  |
+| [sevin](../kok/sevin.md) | türkçe | 0.65 (*sevin*) | Kırım Tatarcası %0 | Ana Türkçe (2 hat) | ~180 milyon (%93, *sevin*) | *säbin- |
+| [kuvan](../kok/kuvan.md) | türkçe | -0.11 (*kuvan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~113 milyon (%58, *kuvan*) | *kuban- |
+| [üör](../kok/üör.md) | türkçe | -0.16 (*öör*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~34 milyon (%18, *öör*) | *ög- |
 
 **Büyük topluluklarda *sevin* biçiminin anlaşılırlığı:** Kırım Tatarcası %0, Karaçay-Malkarca %0, Sahaca %0, Tuvaca %0, Tatarca %38, Başkurtça %70, Kumukça %75, Kırgızca %75, Uygurca %75, Kazakça %82, Çuvaşça %88, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Özbekçe %100.
 
@@ -74,10 +74,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuvan ↑ | kuvan ↑ | kuvan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | kuvan ↑ | kuvan ↑ | kuvan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | kuvan ↑ | kuvan ↑ | kuvan ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *süyün* (sevin) | kuuan | süyün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | süyün | *süyün* (sevin) | süyün | süyün |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | kuuan | kuuan | süyün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *süyün* (sevin) | *süyün* (sevin) | süyün | süyün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | süyün | süyün | süyün | süyün |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | *kuuan* (kuvan) | kuuan | *kuuan* (kuvan) | kuuan |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kuuan | kuuan | *kuuan* (kuvan) | kuuan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuuan | kuuan | kuuan | kuuan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | süyin | *kuan* (kuvan) | süyin |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | süyin | *süyin* (sevin) | süyin | süyin |
@@ -100,22 +100,22 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | söyün | *söyün* (sevin) | söyün | söyün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | söyün | söyün | söyün | söyün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | söyün ↑ | kuvan ↑ | söyün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | sügün | sügün | sügün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | sügün ↑ | sügün ↑ | sügün ↑ | üör |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sügün ↑ | sügün ↑ | sügün ↑ | üör |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | sügün | sügün | sügün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | sügün ↑ | sügün ↑ | sügün ↑ | öörü |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sügün ↑ | sügün ↑ | sügün ↑ | öörü |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | sügün ↑ | sügün ↑ | sügün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | sügün | sügün | sügün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *öör* (üör) | *üör* (üör) | *öör* (üör) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | üör | üör | üör |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | üör | üör | üör | üör |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üör | üör | üör | üör |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | üör | üör | üör | üör |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | öörü | öör | öörü |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | öörü ↑ | öör ↑ | öörü ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | öörü | öör | öörü |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | öörü | öörü | öörü |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | öörü | öörü | öörü | öörü |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öörü | öörü | öörü | öörü |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | öör | öör | öör |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | öör | öör | öör | öör |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | öör ↑ | öör ↑ | öör ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | öör ↑ | öör ↑ | öör ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *sügün* (sevin) | *sügün* (sevin) | *sügün* (sevin) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | sügün ↑ | sügün ↑ | sügün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sügün ↑ | sügün ↑ | sügün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | sügün ↑ | sügün ↑ | sügün ↑ |  |
@@ -128,7 +128,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | sevin | kuvan | üör (belirsiz) |
+| Kol | Dil | Ağız | sevin | kuvan | üör |
 |---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | savăn |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | sevin |  |  |
@@ -145,8 +145,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Karluk kolu | Özbekçe |  | sevin |  |  |
 | Karluk kolu | Uygurca |  | söyün | kuvan (tercih 0.5) |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  | üör |
+| Sibirya kolu | Dolganca |  |  |  | üör |
 | Sibirya kolu | Tuvaca |  |  |  | öörü |
+| Sibirya kolu | Tofaca |  |  |  | öör |
 | Sibirya kolu | Kuzey Altayca |  | sügün |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *sävin*; Karahanlıca *sevin*; Kuman-Kıpçakça *sevin*.
+**Tarihî tanıklar:** Eski Türkçe *sävin*; Eski Türkçe *ögir*; Karahanlıca *sevin*; Kuman-Kıpçakça *sevin*.
 

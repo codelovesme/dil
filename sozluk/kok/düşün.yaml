@@ -20,10 +20,10 @@ taniklar:
   - {dil: tuk, bicim: düşün, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''understand'' maddesinin çeviri tablosu; StarLing turcet, *düĺ-ün-', anlam: anlamak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
   - {dil: tat, bicim: töşen, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 998_understand; apertium-tat-eng: understand', yazi: төшен, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
   - {dil: bak, bicim: töşön, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''understand'' maddesinin çeviri tablosu; apertium-bak.bak.lexc: sözlükte var', yazi: төшөн, anlam: anlamak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: crh, bicim: tüsün, kaynak: savelyev-turkic, atif: useinov2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine oyla (oyla)
-  crh: yerine oyla (oyla)
   krc: yerine oyla (oyla)
   kum: yerine oylaş (oyla)
   nog: yerine oyla (oyla)

@@ -1,19 +1,25 @@
 # ısır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ısır.yaml`](ısır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ısır.yaml`](ısır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ısırmak"
 - **Ana Türkçe:** *ïsïr-
 - **Köken:** türkçe
 - **Kavramlar:** [isir](../temel/isir.yaml)
 - **Etimoloji:** Ana Türkçe *ïsïr-. Türkiye Türkçesinde ve Sibirya dillerinde (Tuva, Hakas ızır-, Saha ıtır-).
-- **En eski tanık:** 11. yy
+- **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ısır-](../temel/isir.md) | Ana Türkçe tahmini | ısır | ısır |
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 4/7 · tanık 12 (kaynaklı %100) · kaynak 13 · yabancı kayıt 2 · denetim ✓4 ◑3 ◐5**
+**seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 5/7 · tanık 13 (kaynaklı %100) · kaynak 14 · yabancı kayıt 2 · denetim ✓4 ◑3 ◐6**
 
-- ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
 - · Volga Bulgarcası, 10-14. yy
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
@@ -31,6 +37,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
+| 9.–14. yy | Eski Türkçe |  | **ısır** |  | Eski Uygurca metinler |  | [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Wilkens 2021, madde ısır- | ◐ tek kaynak |
 | 11. yy | Karahanlıca | Kâşgar | **ısır** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT I 178 (Clauson, ısır-); Dankoff & Kelly 1985, dizin, madde ïsïr- 98 | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kahire | **ısır** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — İdrâk 15 (Clauson, ısır-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde ısır- (Kİ) | ◑ kısmen |
 | 14. yy | Azerbaycan Türkçesi | Azerbaycan (İlhanlı dönemi) | **ısır** |  | İbn Mühennâ Lügati | İbn Mühennâ (Arapça sözlük) 🌍 | [ibn-muhenna](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Melioranskiy 29, 3 (Clauson, ısır-) | ◐ tek kaynak |
@@ -41,6 +48,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 Notlar:
 
+- 9.–14. yy, Eski Türkçe: Kemirmek, ısırmak.
 - 11. yy, Karahanlıca: ısırğan it 'ısıran köpek' örneği de var.
 - 14. yy, Kuman-Kıpçakça: Türkmence diye; Kıpçakçası tişle-. Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu'nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.
 - 16.–18. yy, Harezm Türkçesi ve Çağatayca: Çağataycada daha çok 'yemek' anlamında. Kısmen doğrulandı: kelime ve anlam Heyet'in Senglâh okumasında de var, ama okunuş ısır-'dır.
@@ -94,3 +102,4 @@ Notlar:
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
 - [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 1 tanık
 - [Heyet 2021 — Mirzâ Mehdî Han, Senglâh: Mebâniyü'l-Lügat ve Kitâbü'l-Elif (doktora tezi)](../../kaynaklar/KAYNAKLAR.md#senglah-heyet) — 1 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık

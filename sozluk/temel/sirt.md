@@ -5,7 +5,7 @@
 - **Anlam:** Sırt, arka.
 - **İngilizce:** back
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [arka](../kok/arka.md) | türkçe | 0.83 (*arka*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~187 milyon (%96, *arka*) | *arka |
-| [sırt](../kok/sırt.md) | türkçe | -0.45 (*sırt*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~87 milyon (%45, *sırt*) |  |
-| [kögüz](../kok/kögüz.md) | türkçe | -0.39 (*köğüs*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~60 milyon (%31, *köksü*) | *kȫküŕ |
-| [bel](../kok/bel.md) | türkçe | -0.46 (*bel*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~67 milyon (%34, *bel*) |  |
+| [arka](../kok/arka.md) | türkçe | 0.82 (*arka*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~187 milyon (%96, *arka*) | *arka |
+| [sırt](../kok/sırt.md) | türkçe | -0.45 (*sırt*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~88 milyon (%45, *sırt*) |  |
+| [kögüz](../kok/kögüz.md) | türkçe | -0.39 (*köğüs*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *köksü*) | *kȫküŕ |
+| [bel](../kok/bel.md) | türkçe | -0.47 (*bel*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~68 milyon (%35, *bel*) |  |
 | [çaarın](../kok/çaarın.md) | türkçe | -0.49 (*çaarın*) | Çuvaşça %0 | Çulımca (1 hat) | ~55 milyon (%28, *çaarın*) |  |
 | [his](../kok/his.md) | türkçe | -0.49 (*his*) | Çuvaşça %0 | Dolganca (1 hat) | ~0 milyon (%0, *his*) |  |
-| [şurăm](../kok/şurăm.md) | türkçe | -0.38 (*şurăm*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şurăm*) |  |
+| [şurăm](../kok/şurăm.md) | türkçe | -0.37 (*şurăm*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şurăm*) |  |
 
 **Büyük topluluklarda *arka* biçiminin anlaşılırlığı:** Çuvaşça %0, Karaçay-Malkarca %0, Sahaca %0, Tuvaca %78, Özbekçe %91, Azerbaycan Türkçesi %94, Sibirya Tatarcası %94, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100.
 
@@ -78,10 +78,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | arka | arka | arka | arka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | arka ↑ | arka ↑ | arka ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | arka ↑ | arka ↑ | arka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | arka | arka | arka |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | arka | arka | arka | arka |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *sırt* (sırt) | arka | arka |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *arka* (arka) | arka | arka | arka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | arka | arka | arka | arka |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | *sırt* (sırt) | *sırt* (sırt) | *sırt* (sırt) | sırt |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | sırt | *sırt* (sırt) | *sırt* (sırt) | sırt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sırt | sırt | sırt | sırt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | arka | arka | arka |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | arka | arka | arka | arka |

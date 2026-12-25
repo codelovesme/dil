@@ -17,6 +17,7 @@ taniklar:
   - {atif: kurpesko-tannagaseva1993, bicim: tırbakta, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: baskakov1947, bicim: tırma, dil: alt, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: tarbaa, dil: sah, kaynak: savelyev-turkic; apertium, yazi: тарбаа-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: tirmakla, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   aze: yerine gaşı (kaşı)
@@ -34,6 +35,5 @@ yok:
   tat: yerine kaşu (kaşı)
   tur: yerine kaşı (kaşı)
   tuk: yerine gaşa (kaşı)
-  uig: yerine kaşla (kaşı)
   uzb: yerine kaşı (kaşı)
 tarihi_yok: {}

@@ -1,0 +1,176 @@
+kavram: ülke, yurt
+ingilizce: country
+anlam: Bir halkın yaşadığı, sınırları belli toprak.
+dogrulandi: false
+kokler:
+- kok: el
+  koken: türkçe
+  ana_turkce: '*ẹ̄l'
+  kaynak: clauson; starling; wiktionary-ana-turkce; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly;
+    yeni-tarama-sozlugu; apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/el.yaml).
+  tarihi:
+    otk: el
+    xqa: el
+    eski-anadolu: il
+  bicimler:
+    tat: il
+    bak: il
+    kaz: el
+    kaa: el
+    kir:
+      bicim: el
+      tercih: 0.5
+    uig: äl
+    kum:
+      bicim: el
+      tercih: 0.5
+    aze:
+      bicim: el
+      tercih: 0.25
+    tur:
+      bicim: il
+      tercih: 0.25
+    uzb:
+      bicim: el
+      tercih: 0.25
+- kok: yurt
+  koken: türkçe
+  kaynak: savelyev-turkic; wiktionary-sozluk; apertium; clauson; wilkens-eski-uygurca; seyh-suleyman-durgut;
+    starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yurt.yaml).
+  tarihi:
+    chg: yurt
+    qwm: yurt
+    otk: yurt
+  bicimler:
+    tuk: yurt
+    alt: yurt
+    tyv: çurt
+    krc: curt
+    uzb:
+      bicim: yurt
+      tercih: 0.5
+    tur:
+      bicim: yurt
+      tercih: 0.5
+    aze:
+      bicim: yurd
+      tercih: 0.25
+- kok: uluş
+  koken: türkçe
+  ana_turkce: '*ulu-ĺ'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uluş.yaml).
+  tarihi:
+    otk: uluş
+    eski-anadolu: uluş
+  bicimler:
+    kdr: uluş
+- kok: yer-sub
+  koken: türkçe
+  ana_turkce: '*yẹr sub'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-sozluk; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yer-sub.yaml).
+  tarihi:
+    otk: yer sub
+  bicimler:
+    chv:
+      bicim: şĕr şıv
+      miras: true
+- kok: ülke
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; seyh-suleyman-durgut; northeuralex; apertium; rasanen; doerfer-tmen; estja
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ülke.yaml).
+  tarihi:
+    chg: ülke
+  bicimler:
+    tur: ülke
+    aze: ölkä
+    uzb: ölka
+    kir: ölkö
+    tuk: ülke
+    kum: ülke
+    bak:
+      bicim: ölkä
+      tercih: 0.5
+    uig:
+      bicim: ölkä
+      tercih: 0.5
+    crh:
+      bicim: ülke
+      tercih: 0.5
+    gag: ülke
+    kaz:
+      bicim: ölke
+      tercih: 0.25
+    tat:
+      bicim: ölkä
+      tercih: 0.25
+    kaa:
+      bicim: ülke
+      tercih: 0.25
+- kok: memleket
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/memleket.yaml).
+  bicimler:
+    kaz:
+      bicim: memleket
+      tercih: 0.5
+    kir:
+      bicim: mamleket
+      tercih: 0.5
+    uzb:
+      bicim: mamlakat
+      tercih: 0.5
+    uig:
+      bicim: mämlikät
+      tercih: 0.5
+    kaa:
+      bicim: mämleket
+      tercih: 0.5
+    crh: memleket
+    tur:
+      bicim: memleket
+      tercih: 0.25
+    aze:
+      bicim: mämläkät
+      tercih: 0.25
+- kok: devlet
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/devlet.yaml).
+  bicimler:
+    tat:
+      bicim: däülät
+      tercih: 0.25
+    bak:
+      bicim: däülät
+      tercih: 0.25
+    uig:
+      bicim: dölät
+      tercih: 0.5
+    tuk:
+      bicim: döwlet
+      tercih: 0.25
+    aze:
+      bicim: dövlät
+      tercih: 0.25
+- kok: oran
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oran.yaml).
+  bicimler:
+    tyv:
+      bicim: oran
+      tercih: 0.5
+- kok: doydu
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/doydu.yaml).
+  bicimler:
+    sah: doydu
+    dlg: doydu
+yok: []
+tarihi_yok: []

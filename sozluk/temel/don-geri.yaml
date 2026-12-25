@@ -1,0 +1,113 @@
+kavram: dön- (geri)
+ingilizce: return
+anlam: Geldiği yere geri gitmek ya da gelmek.
+dogrulandi: false
+kokler:
+- kok: kadıt
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kadıt.yaml).
+  tarihi:
+    otk: kadıt
+    xqa: kadıt
+    qwm: kayt
+    chg: kayt
+    eski-anadolu: kayıt
+  bicimler:
+    tur:
+      bicim: kayıt
+      tercih: 0.25
+    aze: kayıt
+    tuk: gayt
+    crh: kayt
+    kum: kayt
+    nog: kayt
+    kaz: kayt
+    kaa: kayt
+    kir: kayt
+    tat: kayt
+    bak: kayt
+    uzb: kayt
+    uig: kayt
+    alt: kayt
+- kok: tön
+  koken: türkçe
+  ana_turkce: '*tȫn-'
+  kaynak: clauson; dankoff-kelly; wilkens-eski-uygurca; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tön.yaml).
+  tarihi:
+    otk: tön
+    xqa: tön
+    qwm: dön
+    eski-anadolu: dön
+  bicimler:
+    tur: dön
+    aze:
+      bicim: dön
+      tercih: 0.5
+    gag: dön
+    crh:
+      bicim: dön
+      tercih: 0.5
+    tuk:
+      bicim: dön
+      tercih: 0.25
+    sah: tönün
+- kok: yan-dön
+  koken: türkçe
+  ana_turkce: '*yan-'
+  kaynak: clauson; starling; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yan-dön.yaml).
+  tarihi:
+    otk: yan
+    xqa: yan
+    qwm: yan
+    chg: yan
+  bicimler:
+    cjs: nan
+    kjh: nan
+    kim: nyan
+    ybe: yan
+    slr: yan
+    tyv:
+      bicim: çan
+      tercih: 0.5
+    alt:
+      bicim: yan
+      tercih: 0.5
+    kir:
+      bicim: jan
+      tercih: 0.25
+    uzb:
+      bicim: yon
+      tercih: 0.25
+    uig:
+      bicim: yan
+      tercih: 0.25
+    tat:
+      bicim: yan
+      tercih: 0.25
+- kok: evril
+  koken: türkçe
+  kaynak: clauson; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/evril.yaml).
+  tarihi:
+    xqa: evrül
+  bicimler:
+    tuk:
+      bicim: öwrül
+      tercih: 0.5
+- kok: tavrăn
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tavrăn.yaml).
+  bicimler:
+    chv: tavrăn
+- kok: eg-dön
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eg-dön.yaml).
+  bicimler:
+    tyv: eg
+yok: []
+tarihi_yok: []

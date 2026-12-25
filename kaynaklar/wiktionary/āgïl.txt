@@ -1,0 +1,78 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Doerfer suggested a derivation {{suf|trk-pro|*āg-|*-l|alt2=*-ïl|t1=to enclose|nocat=1}}, however such a verb does not exist.
+
+Nişanyan's attempt at connecting it with {{noncog|grc|αὐλή}} is unfounded as it has a PIE etymology<ref>{{R:grc:Beekes|page=169}}</ref>.
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|agriculture}} [[fold]]
+# a [[village]], a group of [[yurt]]s
+# {{lb|trk-pro|military}} [[military]] [[camp]]
+
+====Declension====
+{{trk-pro-decl-noun|ï}}
+
+====Descendants====
+* Oghur: {{m|und|*aɣïl}}
+** {{desc|cv|ял}}
+***{{desc|mhr|ял|bor=1}}
+** {{desc|hu|ól|bor=1}}<ref>{{R:trk:WOT|vol=II|page=632}}</ref>
+* {{desc|trk-cmn-pro|*āgïl}}
+{{top3}}
+* Oghuz
+** {{desc|trk-oat|}}
+*** {{desc|az|ağıl}}
+*** {{desctree|ota|آغل|tr=ağıl}}
+** {{desc|slr|ağıl}}
+** {{desc|tk|agyl}}
+* Karluk
+** {{desc|xqa|اَغِلْ}}
+*** {{desc|chg|آغیل|tr=aġıl|آئیل|tr2=a'ıl|آول|tr3=awul}}
+**** {{desc|ug|ئېغىل|ئاۋۇل}}
+**** {{desc|uz|ogʻil|ovul}}
+* Kipchak
+** North Kipchak
+*** {{desc|ba|ауыл}}
+*** {{desc|tt|авыл}}
+** West Kipchak
+*** {{desc|kum|авул}}
+*** {{desc|krc|ауул}}
+*** {{desc|crh|avul}} {{q|Northern}}
+** South Kipchak
+*** {{desc|kaa|аўыл}}
+*** {{desc|kk|ауыл}}
+*** {{desc|nog|авыл}}
+** East Kipchak
+*** {{desc|alt|айыл}}
+*** {{desc|ky|айыл}}
+** {{desc|ru|аул|bor=1}} (''see it for more'')
+** {{desc|ce|эвла|bor=1}}
+* Siberian
+** {{desc|oui|𐽰𐽰𐽲𐽶𐾁|ts=aġïl}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|ыал|t=home, family, neighbor}}
+** {{desc|trk-ssb}}
+*** {{desc|cjs|аал}}
+*** {{desc|kjh|аал}}
+*** {{desc|atv|аал}}
+*** {{desc|kim|аал}}
+*** {{desc|tyv|аал}}
+* {{desc|xgn-pro|*axïl|bor=1}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=83}}
+* {{R:TMN|section=503}}
+* {{R:tr:Eren|ağıl|page=3}}
+* {{R:xqa:DLT}}
+* {{R:tr:Nishanyan|ağıl}}
+* {{R:trk:VEWT|page=8}}
+* {{R:trk:ESTJa|авул and ағыл|vol=I|pages=65 and 82}}
+* {{R:SIGTYA|page=22}}
+
+{{c|trk-pro|Places}}

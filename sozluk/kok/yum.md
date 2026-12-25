@@ -1,6 +1,6 @@
 # yum
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yum.yaml`](yum.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yum.yaml`](yum.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yummak, (göz, ağız) kapamak
 - **Ana Türkçe:** *yum-

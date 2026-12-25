@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: büt-inan
+anlam: inanmak
+koken: türkçe
+ana_turkce: '*büt-'
+kavramlar:
+- inan
+etimoloji: Karahanlıca büt- 'inanmak'. StarLing 'bitmek' fiilinden ayırır, Clauson birleştirir.
+kaynak: starling; clauson
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: büt, atif: 'Clauson 1972, madde büt-; KB 742', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: alt, bicim: büt, kaynak: starling, atif: 'StarLing turcet, *büt-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: püt, kaynak: starling, atif: 'StarLing turcet, *büt-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: uig, bicim: püt, kaynak: starling, atif: 'StarLing turcet, *büt-', not: Ağızlarda., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tur: yerine inan (ınan)
+  aze: yerine inan (ınan)
+  tuk: yerine ınan (ınan)
+  gag: yerine inan (ınan)
+  crh: yerine inan (ınan)
+  kum: yerine inan (ınan)
+  krc: yerine iynan (ınan)
+  kdr: yerine inan (ınan)
+  kaz: yerine nan (ınan)
+  kaa: yerine isen (ışan)
+  tat: yerine ışan (ışan)
+  bak: yerine ışan (ışan)
+  kir: yerine işen (ışan)
+  uzb: yerine işon (ışan)
+  chv: yerine ĕnen (ınan)
+  nog: yerine sen (ışan)
+  kjh: yerine izen (ışan)
+  ybe: yerine isen (ışan)
+  sah: yerine iteğey (itege)
+  tyv: yerine büzüre (büzüre)
+tarihi_yok: {}

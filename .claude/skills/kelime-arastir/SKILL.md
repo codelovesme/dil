@@ -1,167 +1,210 @@
 ---
 name: kelime-arastir
-description: Ortak Türk dili için bir kavramı/kelimeyi bütün Türk dillerinde araştırır, kökün tanıklı sözlük maddesini (sozluk/kok/) ve kavram dosyasını yazar, puanlar ve sonucu raporlar. Kullanıcı "X'i araştır", "X kelimesine bak", "X ekle" dediğinde kullan.
+description: Ortak Türk dili sözlüğüne yeni kavram (kelime) ekler. Bütün Türk dillerinde ve tarihî metinlerde karşılıkları araştırır, kökleri ve kökenleri belirler, sınanan bir paket yazar, sözlüğe aktarır, üç hedefin seçimini ve ses kurallarıyla okunuşu üretir. Tek kelime için de, birçok alt ajanla aynı anda çok kelime için de kullanılır. Kullanıcı "X'i araştır", "X ekle", "kelime dağarcığını genişlet", "ajanlarla kelime ekle" dediğinde kullan.
 ---
 
-# Kelime araştırma yöntemi
+# Kelime araştırma ve ekleme
 
-Kullanıcı tek bir kavram verir (ör. "göz", "gelmek", "büyük"). Amaç, o kavramın
-`agac.yaml`'daki **yaşayan dillerdeki ve ağızlarındaki** ve `tarihi.yaml`'daki
-**tarihî tanıklardaki** karşılıklarını toplamak, kökenlerini belirlemek ve
-`araclar/puanla.py` ile ortak dildeki karşılığını seçmektir. Kurallar
-`ILKELER.md`'dedir; önce onu oku.
+İki rol var. Tek başına çalışıyorsan ikisini de sen yaparsın.
 
-## 1. Kavramı netleştir
+| Rol | Yapar | Dokunmaz |
+|---|---|---|
+| **Araştırmacı** (alt ajan) | Kavramı araştırır, `paket/<kavram>.yaml` yazar, `--dene` ile sınar, rapor verir | `sozluk/`, `kaynaklar/`, git |
+| **Birleştiren** (ana oturum) | Kavramları dağıtır, paketleri denetler, sözlüğe yazar, çıktıları üretir, gönderir | — |
 
-- Anlamı tek cümleyle ve İngilizce karşılığıyla yaz. Anlam belirsizse (ör.
-  "yüz": sayı mı, surat mı?) kullanıcıya **tek soru** sor, sonra devam et.
-- Dosya adı: ASCII, küçük harf (`göz` → `goz.yaml`, `gelmek` → `gel.yaml`).
-  Fiiller kök hâliyle yazılır. Anlam ayrımı gerekirse sonek ekle (`yuz-sayi.yaml`).
-- Temel söz varlığı → `sozluk/temel/`. Diğerleri konuya göre
-  (`sozluk/doga/`, `sozluk/aile/` …); klasör yoksa oluştur.
+Araştırmacının ortak dosyaya dokunmaması, on kolun aynı anda çatışmadan çalışmasını sağlar.
 
-## 2. Araştır
+## Bir kelime nerelere yazılır
 
-Kaynakları **kaynak sözlüğünden** seç: [`kaynaklar/KAYNAKLAR.md`](../../../kaynaklar/KAYNAKLAR.md).
-Her dil ve her ihtiyaç için hangi kaynağın kullanılacağını oradan bul:
+| Yer | Ne | Kim yazar |
+|---|---|---|
+| `sozluk/kok/<kök>.yaml` | Kökün bütün tanıkları (dil, biçim, yazı, yüzyıl, kaynak, atıf, `denetim`) | `kelime_ekle.py` |
+| `sozluk/temel/<kavram>.yaml` | Kavramın aday kökleri ve her dilin günlük biçimi | `kelime_ekle.py` |
+| `sozluk/SIRA.md` | Yapılan kavramların listesi | `kelime_ekle.py` |
+| `kaynaklar/wiktionary/`, `wiktionary-sayfalari.yaml` | Okunan Ana Türkçe sayfaları | `kelime_ekle.py` |
+| `*.md` sayfaları, `KARSILASTIRMA.md`, `SES.md`, `cikti/` | Üç hedefin seçimi, okunuş, site ve çeviri verisi | `yayinla.py` |
+| `ceviri/MOTOR.md`, `ceviri/TERIM.md` | Çeviri ölçümü | `cevir.py`, `terim.py` |
 
-```bash
-python3 araclar/kaynaklar.py --ara <dil kodu>     # ör. --ara chv, --ara kaz
-python3 araclar/kaynaklar.py --ara odunc          # ihtiyaç: ana_turkce, bicim, agiz, tarihi, odunc, ...
-```
+Üretilen dosyaları elle düzenleme. Puanı ve seçimi sen vermezsin; veriden hesaplanır.
 
-Temel sıra:
+---
 
-1. **Ana Türkçe ve torun biçimler:** Wiktionary Ana Türkçe maddesi (`wiktionary-ana-turkce`,
-   ham metin `?action=raw`, yönlendirmeleri izle), ardından StarLing (`starling`).
-2. **Bağımsız ikinci kaynak:** Her kelimede en az bir kaynak Wiktionary dışından olsun.
-   Temel kavramlarda Savelyev & Robbeets (`savelyev-turkic`) ve Dybo 2013 (`dybo-2013`),
-   etimolojide ESTJa (`estja`), Clauson (`clauson`).
-3. **Çuvaşça:** Ünal 2026 (`unal-2026`) ile miras/ödünç denetimi. Sibirya dillerinde
-   Moğolca ödünç şüphesi için Khabtagaeva (`khabtagaeva`) ve ILCAA Moğolca listesi (`turkbv`).
-   **Ödünç sınaması (Ele):** kelime Moğolcada da varsa `mogolca-sozlukler`, `mogolca-etimoloji`,
-   `doerfer-tmen`; Tuvacada `tatarintsev-tuvaca`; Sahaca/Dolgancada Tunguzca için `tunguzca`;
-   Arapça/Farsça şüphesinde `arapca-farsca-sozlukler`, `osmanlica-batili-sozlukler`;
-   Soğdca/Toharca/İranca için `sogdca`, `toharca`, `iran-turk-temasi`; Çuvaşçada `cuvasca-etimoloji`.
-4. **Tarihî tanıklar:** Türik Bitig ve Wilkens (Eski Türkçe), DLT (Karahanlıca), Grønbech
-   (`gronbech-kuman`) ve Codex Cumanicus (Kuman), Tarama Sözlüğü (Eski Anadolu),
-   Akvius/Boeschoten (Çağatay). Clauson archive.org'da tam metin (`clauson`).
-   **Yabancıların kayıtları** (ses ve tarih için çok değerli; yabancı yazılar ünlüleri gösterir):
-   Çin kaynakları (`cin-transkripsiyonlari`, `gaochang-yiyu`), Hotanca ve Brahmi (`hotanca-turkce`,
-   `yabanci-yazili-eski-turkce`), Arapça yazılmış Memlük sözlükleri (`toparli-kipcak` önce,
-   sonra `houtsma-leiden`, `kitab-idrak`, `ibn-muhenna`), Moğolca aradilli `mukaddimet-edeb` ve
-   `rasulid-hexaglot`, Ermeni harfli Kıpçakça (`ermeni-kipcak`), Latin harfli Osmanlıca
-   (`meninski-transkripsiyon`), Avrupalıların derlemeleri (`radloff`, `pallas-1787`, `klaproth`,
-   `strahlenberg-witsen`, `castren-bohtlingk`). Bunların çoğu altaica.ru ve archive.org'da açık.
-5. **Ağızlar ve küçük diller:** Derleme Sözlüğü (Türkiye ağızları), dil sözlükleri,
-   ELAR ve atlaslar (küçük Sibirya dilleri), `sibirya-eski-sozlukler`, `azerbaycan-diyalekt`,
-   `sovyet-iki-dilli-sozlukler`; eski ağız biçimleri için Radloff (`radloff`).
+# A. Araştırmacı
 
-Erişim ipuçları: GitHub depolarını `raw.githubusercontent.com/<sahip>/<depo>/<dal>/<yol>`
-üzerinden oku (HTML sayfaları bu ortamda 403). TDK Güncel Türkçe Sözlük JSON verir:
-`https://sozluk.gov.tr/gts?ara=<kelime>`. Wikimedia 429 verirse istekler arasında bekle.
-Her kaydın `dogrulama` alanı son denetimin sonucunu ve çalışan erişim yolunu yazar.
+Önce oku: `paket-sablon.yaml` (bu klasörde) ve ILKELER.md §2–§7, §11, §12, §14.
 
-Kullanılan her kaynağı kökün `kaynak` alanına kimliğiyle yaz (ör. `wiktionary-ana-turkce;
-savelyev-turkic`). Bir kaynak bu ortamdan erişilemiyorsa (`KAYNAKLAR.md`'de ✗), kullanıcıya
-hangi adresin izin listesine eklenmesi gerektiğini söyle. Yeni ve işe yarar bir kaynak
-bulursan `kaynaklar/kaynaklar.yaml`'a ekle ve dizini yenile.
-
-**Alttan yukarı çalış.** Her dil için önce ağızlara bak (`agac.yaml`'da dilin
-altındaki ağızlar), sonra yazı diline. Örneğin Türkiye Türkçesinde TDK *Derleme
-Sözlüğü* ve ağız çalışmalarından Ege, Rumeli, Doğu Karadeniz… ağızlarının
-kullandığı biçimleri al. Yazı dilinin biçimi dilin kendi koduna (`tur`), ağız
-biçimleri ağız kodlarına (`tur-ege`) yazılır. Ağız verisi bulunamazsa sadece
-yazı dili girilir; bu geçerlidir.
-
-Kurallar:
-
-- **Uydurma.** Emin olmadığın bir dili boş bırak. Boş bırakılan dil "veri yok"
-  sayılır ve hesaptan çıkar. Yanlış veri ise sonucu bozar.
-- Bir biçim **başka bir Türk dilinden ödünçse** (ör. Çuvaşçaya Tatarcadan
-  geçmiş), biçimi `{ bicim: ..., odunc: tat }` olarak yaz. Bu, Hedef 2'de (kök
-  yaşı) sahte kanıtı önler. Özellikle **Çuvaşça** biçimlerine dikkat et: miras
-  kelime Oğur ses kurallarını taşır (Ortak Türkçe *z* → *r*, *ş* → *l*).
-  Mirası kesinse `miras: true` yaz.
-- Kökün **asıl anlamı bu kavram değilse** ve kavramın anlamı sonradan geliştiyse kavram
-  dosyasında o köke `kayma: "asıl anlam (kaynaklar)."` yaz. Şartları ILKELER.md §4'tedir.
-- Bir dilin o kavram için kullandığı kelime **alıntıysa**, o kelimeyi de ayrı bir
-  kök olarak `koken: alıntı:<dil>` ile gir. Bu, "günlük kullanım" bilgisidir ve
-  seçilmez.
-- Aynı dilde birden çok kelime varsa hepsini gir ve `tercih` ver
-  (1 asıl, 0.5 ikincil, 0.25 nadir/eskimiş/anlamı kaymış).
-- Aynı kökten gelen biçimleri **tek kökte** topla (ses denklikleri: t/d, ş/s/l
-  (Çuvaşça), -ğ/-w/-u/-v, z/r (Çuvaşça), y/c/ç/j/s/ʒ başlangıcı…). Bağlantı
-  tartışmalıysa ayrı kök yap ve `not` yaz.
-- Bilim insanlarının yeniden kurduğu Ana Türkçe biçim biliniyorsa (ör. StarLing,
-  Wiktionary) kökün `ana_turkce` alanına yaz (ör. `ana_turkce: "*tāš"`).
-- Kiril, Arap ve diğer yazılardaki biçimleri ILKELER.md §7'deki çalışma yazımına aktar.
-- Tarihî tanıklarda kelime bulunamadıysa `tarihi_yok` listesine yaz. Hiç
-  bakılmadıysa hiçbir yere yazma.
-- Kaynakları kök düzeyinde `kaynak` alanına yaz. Tek bir biçim için özel bir
-  kaynak varsa `{ bicim: ..., kaynak: ... }` biçiminde yaz.
-
-## 3. Dosyaları yaz
-
-Her kelimede **iki dosya** yazılır (ILKELER.md §14):
-
-1. **Sözlük maddesi (önce):** her Türkçe kök için `sozluk/kok/<kök>.yaml`.
-   Şablon: [`kok-sablon.yaml`](kok-sablon.yaml). Topladığın her biçimi bir
-   **tanık** olarak yaz: dil/ağız/boy, yer, yüzyıl, biçim, özgün yazı, anlam,
-   metin, kaynak ve atıf, kaydeden. Kurallar:
-   - Kaynağı olmayan biçime `kaynak: bilgi` yaz; uydurma.
-   - Tarihî tanıklarda **metin** (kelimenin geçtiği eser) ile **kaynak** (bizim
-     okuduğumuz yer) ayrıdır. Clauson bir maddede bütün tarihî duraklarını verir;
-     her durağı ayrı tanık yap.
-   - Anlam kayıyorsa tanığın `anlam` alanına yaz.
-   - Bir dilde kök yoksa ve yerine alıntı kullanılıyorsa `yok` alanına "yerine X
-     (dil)" diye yaz.
-   - Hedef **Seviye 2**: bütün yaşayan diller + tarihî duraklar
-     (`hedefler.yaml` → `sozluk`). Önemli kelimelerde Seviye 3 (yabancı kayıtlar).
-2. **Kavram dosyası (sonra):** şablon [`sablon.yaml`](sablon.yaml). `bicimler` ve
-   `tarihi` alanları maddedeki tanıkların özetidir: her dilin günlük biçimi ve her
-   tarihî tanığın biçimi. `dogrulandi: false` olarak bırak; `true` yapmak
-   kullanıcının ya da onun gösterdiği bir kaynağın kararıdır.
+## A1. Bizde ne var?
 
 ```bash
-python3 araclar/sozluk.py <kök>        # kapsam: seviye, eksik duraklar, eksik diller
-python3 araclar/sozluk.py --denetle    # madde ile kavram dosyası uyumlu mu?
+python3 araclar/kelime_ara.py bizde <türkçe söz> <aday kökler>
 ```
 
-## 4. Puanla ve kontrol et
+Kök zaten varsa yeni kök açma, pakette yalnız adını ve bu kavramdaki tanıklarını yaz.
+
+## A2. Kavramı ara
 
 ```bash
-python3 araclar/puanla.py <dosya_adı>
+python3 araclar/kelime_ara.py anlam understand --rus понимать --tur anla --kaz түсін --tat аңла
 ```
 
-Hata veriyorsa düzelt (genellikle yanlış dil kodu).
+Tek komut NorthEuraLex, Savelyev & Robbeets, Wiktionary çeviri tablosu ve Apertium
+sözlüklerini tarar. Rusça karşılığı mutlaka ver: Kıpçak ve Sibirya sözlüklerinin
+açıklamaları çoğunlukla Rusçadır. Eş anlamlıyla da bir kez dene.
 
-## 5. Raporla (Türkçe, kısa)
+## A3. Kökleri ayır ve kökenini bul
 
-1. **Sonuç:** alttan yukarı her birleşimde ne çıktığı (önemli ağızlar → dil →
-   dal → kol → en tepe), anlaşılırlıkta en az anlayan kol, canlandırma uyarısı
-   varsa o. Çıktı için `--derinlik 3` ya da `--agizlar` kullan.
-2. **Tablo:** dil → biçim (alıntılar işaretli).
-3. **Belirsizlikler:** boş bırakılan diller, şüpheli biçimler, tartışmalı kök
-   bağlantıları.
-4. **Sözlük (Hedef 4):** kapsam satırı (seviye, eksik duraklar, kaynaksız
-   tanıklar), en eski tanık ve ilginç anlam ya da ses gelişmeleri.
-5. **Üç hedef:** her adayın üç ölçüsü (köprü puanı ve en az anlayan büyük
-   topluluk, kök yaşı, anlayan kişi sayısı) ve her hedefin seçimi. Ayrışıyorsa
-   nedenini bir cümleyle açıkla. "Ödünç olabilir" uyarıları varsa belirt.
-6. **Karar gerektirenler:** kullanıcıya sorulacak en fazla 2–3 nokta.
+Aynı kökten gelenleri ses denkliğiyle birleştir (t/d, k/g, y/c/j/ç/s, ş/s/l, z/r, -ğ/-w/-uu).
+Her aday için:
 
-## 6. Kaydet
+```bash
+python3 araclar/kelime_ara.py starling understand          # Ana Türkçe kök, dillerdeki biçimler
+python3 araclar/kelime_ara.py sayfa ana:uk-                # Wiktionary Ana Türkçe sayfası
+python3 araclar/kelime_ara.py bicim uk ukh añla            # hangi dilde var, açıklaması ne
+```
 
-Önce her tanığın doğrulama durumunu doldur: `python3 araclar/sozluk.py --denetim-doldur`
-(ILKELER §12; durum kaynak ve not alanlarından kurallarla çıkarılır, eksikse denetim
-hata verir). Biçimi birden çok bağımsız kaynakla doğrulamaya çalış; kaynak yapay zekâ
-bilgisiyle çelişirse nedenini ara ve üçüncü bir kaynağa bak. Kaynaksız biçimi silme,
-`kaynak: bilgi` ile gir.
+**Köken** alanı üç değerden biridir: `türkçe`, `alıntı:<dil>`, `belirsiz`. Yalnız `türkçe` seçilir.
 
-Bütün okunur çıktıları tek komutla yenile: `python3 araclar/yayinla.py`
-(kavram ve kök sayfaları, KARSILASTIRMA.md, SOZLUK.md, KAYNAKLAR.md, site dizini).
-`python3 araclar/yayinla.py --denetle` geçmeden commit etme; CI aynı denetimi yapar
-ve geçmezse site yayınlanmaz.
-Kullanıcının çalışma branch'ine commit et ve push et. Commit mesajı:
-`sozluk: <kavram> eklendi` (güncellemede `güncellendi`).
+- Arapça, Farsça, Rusça, Moğolca kelimeleri **alıntı** olarak mutlaka gir: günlük kullanım bilgisidir.
+- Moğolcadan geri dönen Türkçe kelime de alıntıdır (*ulus*: Eski Türkçe *uluş* > Moğolca > bugünkü diller).
+- Kaynak kökeni açıkça söylemiyorsa `belirsiz` yaz. "Türkçeye benziyor" yetmez.
+- Her kavramda en az bir öz Türkçe aday ara; bugün az kullanılsa da tarihî ya da bölgesel biçimi gir.
+
+## A4. Tarihî tanıklar
+
+```bash
+python3 araclar/kelime_ara.py metin 'to understand' --yer clauson
+python3 araclar/kelime_ara.py metin 'verstehen|anlamak' --yer wilkens gronbech-de gronbech-tr tarama
+```
+
+`--yer`: clauson, dankoff-kelly (DLT), wilkens (Eski Uygurca), gronbech-tr / gronbech-de (Codex
+Cumanicus), tarama (13.–19. yy Anadolu), seyh-suleyman ve abuska (Çağatayca).
+
+Metinler OCR'dır: ü yerine ii, ä yerine a, ŋ yerine q çıkabilir. Madde başını bulamazsan İngilizce
+ya da Almanca anlamı ara. Clauson her maddede sonraki yüzyılların tanıklarını da verir
+("Xak.", "Çağ.", "Kom.", "Kip.", "Osm."); her durağı ayrı tanık yap. Okuyamadığın yeri tahminle
+doldurma.
+
+## A5. Paketi yaz
+
+Şablondaki alanlarla `paket/<kavram>.yaml`. Kurallar:
+
+- **Uydurma.** Bilmediğin dili boş bırak. Boş dil hesaptan çıkar, yanlış biçim sonucu bozar.
+- **Atıf zorunlu.** Kaynağı göstermeyen biçim `kaynak: bilgi` ve notla girer; kanıt sayılmaz. Az kullan.
+- **Her dilin asıl günlük kelimesi `tercih` 1'dir** (yazılmaz). Eş anlamlı 0.5, nadir ya da eskimiş 0.25.
+  Öz Türkçe olsun diye alıntı kelimenin tercihini düşürme.
+- **Fiiller kök hâliyle**, sonunda `-` olmadan. Kaynak mastar verebilir: Kazakça/Kırgızca/Tatarca
+  *-у/-уу/-у*, Başkurtça *-ыу*, Özbekçe *-moq*, Uygurca *-maq*, Çuvaşça *-ма*, Sahaca *-аа/-ыы*,
+  Tuvaca/Altayca *-ар/-ыр*. Şüphede `bicim` komutuyla kökü denetle.
+- **Çalışma yazımı** (ILKELER §11): ä açık e, ñ, ş, ç, ğ, ı, x hırıltılı h; қ/q/ق → k; ғ → ğ; ң/ҥ → ñ.
+  Özgün yazıyı `yazi` alanına koy.
+- **Eş sesliye dikkat.** Apertium açıklaması aranan anlamı vermiyorsa o satır anlam kanıtı değildir.
+- **Anlam kaymışsa** tanıkta `anlam` + `kavram_disi: true`; kök bu kavrama sonradan geldiyse kökte `kayma`.
+- **Çuvaşça:** miras mı (z→r, ş→l ses değişmesi, `miras: true`) Tatarcadan ödünç mü (`odunc: tat`)?
+  Hedef 2 buna çok duyarlıdır. Kesin değilse `not`'a yaz.
+- **Birden çok bağımsız kaynak** biçimi doğrular: aynı tanığa `kaynak: apertium; northeuralex` diye
+  yaz, atıfları `; ` ile ayır. Clauson'dan okunan DLT ya da Codex ayrı kaynak sayılmaz.
+- **Kaynaklar çelişirse** geçiştirme: üçüncüye bak, kararı ve nedenini `not`'a yaz.
+
+Hedef: 11 büyük dilin (tur aze tuk uzb uig kaz kir tat bak sah chv) hepsi, toplam en az 15 dil,
+varsa Eski Türkçe ve Karahanlıca.
+
+## A6. Sına
+
+```bash
+python3 araclar/kelime_ekle.py --dene paket/<kavram>.yaml
+```
+
+Depoya dokunmaz. Şemayı, dil kodlarını ve **her kaynak iddiasını** sınar: Apertium, NorthEuraLex,
+Savelyev, Wiktionary ya da StarLing dediğin biçim orada yoksa HATA verir. Hatayı kaynağa dönerek
+düzelt; geçsin diye atfı değiştirme ya da kaynağı `bilgi` yapıp geçme, önce doğru biçimi ara.
+UYARI'ları ya düzelt ya raporda açıkla. Sonunda üç hedefin seçimini gösterir: beklenmedik bir
+seçim çoğunlukla veri hatasıdır (yanlış köken, unutulan dil, yanlış `tercih`). Veri doğruysa
+seçimi değiştirmeye çalışma.
+
+## A7. Rapor (kısa)
+
+Kavram başına: üç hedefin seçimi · kaç dil, kaç tanık, kaçı `bilgi` · en önemli 1–2 şüphe
+(köken, Çuvaşça, boş kalan büyük dil). Bulamadığın ve boş bıraktığın her şeyi söyle.
+
+---
+
+# B. Birleştiren
+
+## B1. Hazırlık
+
+```bash
+python3 araclar/kaynak_indir.py       # kaynakları _kaynak/ altına indirir (birkaç saniye–dakika)
+git status                            # temiz bir çalışma ağacıyla başla
+```
+
+Kavramları seç: `sozluk/SIRA.md`'de olmayanlar, sık kullanılanlar önce. Anlamı belirsiz olanı
+(yüz: sayı mı, surat mı?) tek cümleyle sabitle. Dosya adı doluysa anlam eki ver (`gec-zaman`).
+
+## B2. Dağıtım (alt ajanlar)
+
+- Ajan başına **konuca yakın 5–6 kavram**, en çok 10 ajan. Yakın kavramlar aynı kökleri paylaşır,
+  aynı ajanda olmaları çift kök açılmasını önler.
+- Paketler geçici klasöre: `<geçici>/paket/<kavram>.yaml`. Depo içine değil.
+- Her ajana şunlar yazılır: bu skill'in yolu ve "yalnız A bölümü"; kavram listesi (dosya adı, ad,
+  İngilizce, Rusça, anlam cümlesi, grup); paket klasörünün tam yolu; "`sozluk/`, `kaynaklar/` ve
+  git'e dokunma, alt ajan açma"; rapor biçimi (A7).
+- Ajanların kullanım sınırına takılması olağandır (on ajan bir saatte sınırı doldurabilir). İşleri
+  kaybolmaz: aynı ajana "kaldığın yerden devam et" iletisi gönder. Biten grubu bekletme, hemen yaz ve gönder.
+- Ağ istekleri `kelime_ara.py` içinde kilitlidir; ajanlar siteleri kendi `curl`leriyle yormasın.
+
+## B3. Denetim (ajanın sözüne güvenme)
+
+1. Bütün paketleri birlikte sına: `python3 araclar/kelime_ekle.py --dene <geçici>/paket/*.yaml`
+2. İki pakette **aynı kök farklı adla** açılmış mı? (*tüz* / *düz*) Birleştir.
+3. Tarihî atıflarda araç yalnız biçimin metinde geçip geçmediğine bakar. Her ajandan en az iki tarihî
+   atfı ve iki `koken: türkçe` kararını kaynağına bakarak
+   doğrula. Var olan kökün kökeni pakettekinden farklıysa ("DİKKAT") kararı sen ver ve kök dosyasını düzelt.
+4. Çuvaşça `miras: true` olanların ve Hedef 2'yi tek başına belirleyen tanıkların hepsine bak.
+5. `bilgi` tanığı çok olan paketi geri gönder.
+
+## B4. Yaz ve üret
+
+```bash
+python3 araclar/kelime_ekle.py --yaz <geçici>/paket/*.yaml      # sözlük + denetim + uyum
+python3 araclar/yayinla.py                                      # bütün sayfalar ve cikti/
+```
+
+Sonra birlikte çalıştır (her biri 20–60 sn):
+
+```bash
+python3 araclar/yayinla.py --denetle
+python3 araclar/site_sinama.py
+python3 araclar/site.py --cikti <geçici>/site
+python3 araclar/cevir.py --olc --md > <geçici>/MOTOR.md         # sonra ceviri/MOTOR.md
+python3 araclar/terim.py --olc --md > <geçici>/TERIM.md         # sonra ceviri/TERIM.md
+```
+
+Çıktıyı doğrudan `ceviri/MOTOR.md`'ye yönlendirme: komut yarıda kalırsa dosya boş kalır.
+Ortalama chrF düştüyse nedenini bul. `SES.md`'de sayımlar değişir; kazanan seçenek değiştiyse
+raporda söyle.
+
+## B5. Gönder ve raporla
+
+`sozluk: <kavramlar> eklendi` iletisiyle commit, kullanıcının dalına push, açık PR yoksa PR.
+
+Kullanıcıya: kavram → üç hedefin seçimi tablosu; ayrışanların nedeni bir cümleyle; canlandırma
+uyarısı olanlar (bugün az yaşayan kök); zayıf veriler ve doğrulanmamış biçimler; karar gerektiren
+en fazla 2–3 nokta.
+
+---
+
+# Var olan kavramı düzeltmek
+
+Sözlükteki bir kavramı elle düzenleme. Düzeltmeyi `onarim/<ad>.yaml` olarak yaz (biçimi
+`araclar/kelime_onar.py` başlığında), `--dene` ile sına, birleştiren `--yaz` ile yazar. Büyük gözden
+geçirmede bakılacak yerleri `araclar/gozden.py --belirsiz` ve `--duyarli` verir.
+
+# Bilinen tuzaklar
+
+- **StarLing** bazen 502/504 verir; `kelime_ara.py` yeniden dener. Altayca (Altay dil ailesi)
+  bağlantılarını alma, yalnız Türkçe kısmı kullan.
+- **Wikimedia** art arda istekte 429 verir. **Nişanyan** otomatik erişimi engeller, kullanma.
+- **Elegant Lexicon**'da `krc` Kırım Karaycasıdır, Karaçay-Balkarca `kcb`'dir.
+- **Apertium** Azerbaycanca dosyasının bir kısmı Türkçeden uyarlanmıştır; şüphede ikinci kaynak.
+- **archive.org** `/download/` yolu bu ortamda kapalı, `/stream/` açık.
+- Başka kaynak gerekirse: `python3 araclar/kaynaklar.py --ara <dil kodu ya da ihtiyaç>`.

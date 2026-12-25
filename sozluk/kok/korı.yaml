@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: korı
+anlam: korumak; (yeri) çevirmek, yasaklamak
+koken: türkçe
+ana_turkce: '*kōrï-'
+kavramlar:
+- koru
+etimoloji: Ana Türkçe *kōrï- (Wiktionary, StarLing). Clauson ilk anlamı 'bir yeri çevirmek, korumak' diye
+  verir; korığ 'korunan yer' buradandır. Kazak, Karakalpak, Kırgız ve Başkurt korğa-/korgo-/kurğa- biçimleri
+  -ğa- ile genişlemiştir (Wiktionary aynı maddede verir).
+kaynak: wiktionary-ana-turkce; starling; clauson; wilkens-eski-uygurca; dankoff-kelly; apertium; northeuralex;
+  wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: korı, atif: 'Clauson 1972, madde korı:-; Ongin 12', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: korı, atif: 'Wilkens 2021, madde 1korı-; "umgeben; behüten, beschützen, korumak"', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: korı, atif: 'Dankoff & Kelly 1985, dizin, madde qorı- 560; Clauson 1972, madde korı:-; Kaş. III 263', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: koru, atif: 'Clauson 1972, madde korı:-; San. 285r', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: korun, atif: 'Abuşka (Atalay), madde korun: "kendüngi sakın ve hıfz eyle"', anlam: 'korunmak, sakınmak', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: tur, bicim: koru, kaynak: apertium; northeuralex; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-tur.tur.lexc: anlamı "save, protect"; NorthEuraLex 928_protect; Wiktionary, ''protect'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/kōrï-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: koru, yazi: qoru, kaynak: apertium; northeuralex; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-aze.aze.lexc: sözlükte var; apertium-tur-aze: koru; NorthEuraLex 928_protect; Wiktionary, ''protect'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/kōrï-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: koru, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-gag.gag.lexc: sözlükte var; Reconstruction:Proto-Turkic/kōrï-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: gora, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "protect, defend"; Wiktionary, ''defend'' maddesinin çeviri tablosu; StarLing turcet, *Kōrɨ-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: slr, bicim: korı, yazi: qorığusı, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/kōrï-', not: Kaynaktaki biçim qorığusı (ekli)., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: koru, yazi: qoru, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-tur-crh: koru; Reconstruction:Proto-Turkic/kōrï-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: koru, yazi: къору, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "запретить, охранять, защищать, устеречь, уберечь"; StarLing turcet, *Kōrɨ-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: krc, bicim: koru, yazi: qoru, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/kōrï-; StarLing turcet, *Kōrɨ-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kdr, bicim: koru, yazi: qoru, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/kōrï-; StarLing turcet, *Kōrɨ-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: nog, bicim: korı, yazi: qorı, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/kōrï-; StarLing turcet, *Kōrɨ-', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kaz, bicim: korğa, yazi: қорға, kaynak: apertium; northeuralex; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-kaz.kaz.lexc: anlamı "uphold"; apertium-kaz-rus: защищать, охранять; NorthEuraLex 929_defend; Wiktionary, ''defend'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/kōrï-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: korğa, yazi: qorǵa, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: қорға; Reconstruction:Proto-Turkic/kōrï-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: korgo, yazi: корго, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "protect"; apertium-tur-kir: koru; Wiktionary, ''defend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: bak, bicim: kurğa, yazi: ҡурға, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''protect'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/kōrï-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: köri, yazi: qo'ri/qoʻri, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 927_guard; Wiktionary, ''protect'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: koru, yazi: قورۇ, kaynak: apertium; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-tur-uig: koru; StarLing turcet, *Kōrɨ-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: alt, bicim: korı, yazi: коры, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''protect'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/kōrï-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: xoru, yazi: хору, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "запрещать"; StarLing turcet, *Kōrɨ-', anlam: yasaklamak, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+
+yok:
+  tat: yerine sakla (sakla)
+  chv: yerine sıxla (sakla)
+  sah: yerine kömüskee (kömüskee)
+tarihi_yok: {}

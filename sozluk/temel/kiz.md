@@ -5,7 +5,7 @@
 - **Anlam:** Kız çocuk; kız evlat.
 - **İngilizce:** girl, daughter
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kız](../kok/kız.md) | türkçe | 1.12 (*kız*) | Çuvaşça %62 | Ana Türkçe (2 hat) | ~189 milyon (%97, *kız*) | *kï̄ŕ |
+| [kız](../kok/kız.md) | türkçe | 1.11 (*kız*) | Çuvaşça %62 | Ana Türkçe (2 hat) | ~189 milyon (%97, *kız*) | *kï̄ŕ |
 
 - ⚠ Halaçça'daki *kız* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 

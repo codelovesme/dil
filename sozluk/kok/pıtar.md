@@ -1,6 +1,6 @@
 # pıtar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pıtar.yaml`](pıtar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pıtar.yaml`](pıtar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "saklamak"
 - **Köken:** türkçe

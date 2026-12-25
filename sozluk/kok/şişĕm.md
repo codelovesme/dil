@@ -1,6 +1,6 @@
 # şişĕm
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şişĕm.yaml`](şişĕm.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şişĕm.yaml`](şişĕm.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** türkçe

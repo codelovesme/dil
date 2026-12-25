@@ -1,6 +1,6 @@
 # törü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`törü.yaml`](törü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`törü.yaml`](törü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** doğmak, var olmak
 - **Ana Türkçe:** *törü-

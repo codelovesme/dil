@@ -4,9 +4,10 @@ anlam: gaga
 koken: belirsiz
 kavramlar:
 - gaga
-etimoloji: Türkçe gaga. Nişanyan kuş sesinden türemiş olabileceğini söyler ama kesin bulmaz; Räsänen
-  (s. 147) Arapça bir söze bağlar. Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
-kaynak: elegant-lexicon; tdk-portal; nisanyan
+etimoloji: Türkçe gaga. Nişanyan kuş sesinden türemiş olabileceğini söyler ama kesin bulmaz. Räsänen (s.
+  147) yalnız Bulgarca gaga ile eşitler, hangi dilin verdiğini yazmaz. Kök dili gösterilemediği için belirsiz
+  yazıldı.
+kaynak: elegant-lexicon; tdk-portal; nisanyan; rasanen
 
 taniklar:
   - {dil: crh, bicim: ğağa, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "beak": ğağa; apertium-crh.crh.lexc: anlamı "клюв"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}

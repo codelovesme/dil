@@ -22,6 +22,7 @@ taniklar:
   - {anlam: 'vurmak, kesmek', atif: 'baskakov1953, cankov1961, subrakova2006', bicim: sap, dil: kjh, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {anlam: 'vurmak, kesmek', atif: tenisev1976, bicim: çap, dil: slr, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {anlam: 'vurmak, kesmek', atif: kurpesko-tannagaseva1993, bicim: şap, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: clw, bicim: sap, kaynak: savelyev-turkic, atif: savelyev2015, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine yögir (yügür)
@@ -34,7 +35,6 @@ yok:
   kjh: yerine çügür (yügür)
   klj: yerine yiiir (yügür)
   kir: yerine jügür (yügür)
-  clw: yerine çügür (yügür)
   slr: yerine yükür (yügür)
   cjs: yerine çügür (yügür)
   tat: yerine yöger (yügür)

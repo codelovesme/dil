@@ -5,7 +5,7 @@
 - **Anlam:** İkinci çoğul kişi eki (yüklemde: öğretmensiniz, gelirsiniz).
 - **İngilizce:** 2pl personal ending
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %39 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %40 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-sınız](../kok/ek-sınız.md) | türkçe | 0.40 (*sız*) | Kazakça %0 | Ortak Türkçe (3 hat) | ~155 milyon (%80, *sınız*) | *-sIz |
-| [ek-sıñlar](../kok/ek-sıñlar.md) | türkçe | -0.32 (*sıñdar*) | Türkiye Türkçesi %0 | Kıpçak kolu (2 hat) | ~90 milyon (%46, *sıñar*) |  |
-| [ek-silär](../kok/ek-silär.md) | türkçe | -0.19 (*silar*) | Türkiye Türkçesi %0 | Karluk kolu (2 hat) | ~108 milyon (%56, *silär*) |  |
+| [ek-sınız](../kok/ek-sınız.md) | türkçe | 0.36 (*sız*) | Kazakça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%79, *sınız*) | *-sIz |
+| [ek-sıñlar](../kok/ek-sıñlar.md) | türkçe | -0.32 (*sıñdar*) | Türkiye Türkçesi %0 | Kıpçak kolu (2 hat) | ~93 milyon (%48, *sıñar*) |  |
+| [ek-silär](../kok/ek-silär.md) | türkçe | -0.15 (*silar*) | Türkiye Türkçesi %0 | Karluk kolu (2 hat) | ~107 milyon (%55, *silär*) |  |
 
 **Büyük topluluklarda *sız* biçiminin anlaşılırlığı:** Kazakça %0, Kırgızca %0, Özbekçe %0, Uygurca %0, Sahaca %67, Başkurtça %75, Türkiye Türkçesi %80, Gagavuzca %80, Azerbaycan Türkçesi %80, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100.
 

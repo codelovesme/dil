@@ -1,6 +1,6 @@
 # ak-ciğer
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ak-ciğer.yaml`](ak-ciğer.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ak-ciğer.yaml`](ak-ciğer.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** akciğer
 - **Köken:** alıntı:fa

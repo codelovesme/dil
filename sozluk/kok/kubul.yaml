@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kubul
+anlam: değişmek, renkten renge girmek
+koken: alıntı:mn
+kavramlar:
+- degis
+etimoloji: Moğolca hubil- 'değişmek, başka kılığa girmek' fiilinden (Räsänen s. 295; ESTJa VI, kubul-
+  maddesi). Alıntı olduğu için seçilmez.
+kaynak: northeuralex; apertium; estja; rasanen
+
+taniklar:
+  - {dil: kaz, bicim: kubıl, yazi: құбыл, kaynak: apertium; northeuralex, atif: 'apertium-kaz.kaz.lexc: anlamı "change"; apertium-kaz-rus: меняться; apertium-kaz-tat: үзгәр; NorthEuraLex 685_change', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+
+yok:
+  tur: yerine değiş (tegiş)
+  gag: yerine diiş (tegiş)
+  aze: yerine däyiş (tegiş)
+  tuk: yerine üytge (üytge)
+  kdr: yerine degiş (tegiş)
+  crh: yerine deñiş (tegiş)
+  uig: yerine özgär (özger)
+  kaa: yerine özger (özger)
+  kir: yerine özgör (özger)
+  uzb: yerine özgar (özger)
+  tat: yerine üzgär (özger)
+  bak: yerine üzgär (özger)
+  alt: yerine öskör (özger)
+  tyv: yerine ösker (özger)
+  kum: yerine alışın (alış)
+  chv: yerine ulşăn (alış)
+  krc: yerine almaş (almaş)
+  sah: yerine ularıy (ularıy)
+tarihi_yok: {}

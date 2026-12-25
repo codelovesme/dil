@@ -1,6 +1,6 @@
 # nan-ekmek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nan-ekmek.yaml`](nan-ekmek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nan-ekmek.yaml`](nan-ekmek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ekmek
 - **Köken:** alıntı:fa

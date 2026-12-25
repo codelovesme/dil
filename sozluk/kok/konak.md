@@ -1,6 +1,6 @@
 # konak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`konak.yaml`](konak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`konak.yaml`](konak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bir tür darı
 - **Ana Türkçe:** *konak

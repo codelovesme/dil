@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*em-'
 kavramlar:
 - em
-etimoloji: Ana Türkçe *em- 'emmek (çocuk memeyi)'. DLT'den beri; bugün Oğuz, Karaçay, Karay,
-  Kırım Tatar, Sarı Uygur dillerinde ve Sahada asıl 'emmek' fiili; Çuvaşça ĕm-.
-kaynak: savelyev-turkic; dankoff-kelly; hacieminoglu-harezm; senglah-heyet; toparli-kipcak
+etimoloji: Ana Türkçe *em- 'emmek'. Eski Uygurcadan beri (Wilkens, äm- 'saugen'; DLT). Bugün bütün kollarda
+  yaşar (Savelyev ve Robbeets); Çuvaşça ĕm-. Yanındaki sor- 'dudakla çekmek' anlamındadır (Clauson, 1
+  so:r- 'to suck, suck up').
+kaynak: savelyev-turkic; dankoff-kelly; hacieminoglu-harezm; senglah-heyet; toparli-kipcak; wilkens-eski-uygurca
 
 taniklar:
   - {atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var', bicim: ĕm, dil: chv, kaynak: savelyev-turkic; apertium, yazi: ӗм-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -26,25 +27,26 @@ taniklar:
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: em, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 36, 12 (Clauson, em-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde em- (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: em, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 23 (Clauson, em-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde em- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: em, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Abuşka 79, Senglâh 113r (Clauson, em-); Senglâh (Heyet 2021), madde immek', not: 'Kısmen doğrulandı: kelime ve anlam Heyet''in Senglâh okumasında de var, ama okunuş im-''dir; Arap harfli yazı e/i ayırmaz.', denetim: {durum: kismen, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: em, atif: 'Wilkens 2021, madde äm- (saugen, emmek)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: alt, bicim: em, kaynak: savelyev-turkic, atif: baskakov1947, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: aze, bicim: äm, kaynak: savelyev-turkic, atif: 'gusejnov1941, sirliyev1951, tagiyev2006', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: im, kaynak: savelyev-turkic, atif: 'uraksin1996, uraksin2005', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaa, bicim: em, kaynak: savelyev-turkic, atif: 'baskakov1958, baskakov1967', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: em, kaynak: savelyev-turkic, atif: 'bektaev1995, bekturov2001, sauranbaev1954', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kjh, bicim: em, kaynak: savelyev-turkic, atif: 'baskakov1953, cankov1961, subrakova2006', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: klj, bicim: äm, kaynak: savelyev-turkic, atif: doerfer1980, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kir, bicim: em, kaynak: savelyev-turkic, atif: 'judakhin1985, judakhin1957', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kum, bicim: em, kaynak: savelyev-turkic, atif: 'adzijev1992, bammatov1960, bammatov1969', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: clw, bicim: äm, kaynak: savelyev-turkic, atif: savelyev2015, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: em, kaynak: savelyev-turkic, atif: 'baskakov1963, baskakov1956, kapajev2007', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: cjs, bicim: em, kaynak: savelyev-turkic, atif: kurpesko-tannagaseva1993, not: Savelyev soru işaretiyle verir., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tat, bicim: im, kaynak: savelyev-turkic, atif: 'dmitrijev1955, osmanov1966', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kim, bicim: em, kaynak: savelyev-turkic, atif: 'rassadin1971, rassadin2005', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: em, kaynak: savelyev-turkic, atif: 'baskakov1968, khamzajev1968', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tyv, bicim: em, kaynak: savelyev-turkic, atif: 'harrison2002, mongus1988, tenisev1968', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: äm, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uzb, bicim: em, kaynak: savelyev-turkic, atif: 'awde2002, kary-nijazov1941, koscanov1983', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   atv: yerine sor (sor)
-  alt: yerine soor (sor)
-  aze: yerine sor (sor)
-  bak: yerine hur (sor)
-  kaa: yerine sor (sor)
-  kaz: yerine sor (sor)
-  kjh: yerine sor (sor)
-  klj: yerine suor (sor)
-  kir: yerine sor (sor)
-  kum: yerine sor (sor)
-  clw: yerine sor (sor)
-  nog: yerine sor (sor)
-  cjs: yerine sor (sor)
-  tat: yerine suır (sor)
-  kim: yerine sor (sor)
-  tuk: yerine sor (sor)
-  tyv: yerine sor (sor)
-  uig: yerine şora (sor)
-  uzb: yerine sọr (sor)
 tarihi_yok: {}

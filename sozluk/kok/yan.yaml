@@ -5,9 +5,9 @@ koken: türkçe
 ana_turkce: '*yan-'
 kavramlar:
 - yan
-etimoloji: Ana Türkçe *yan-. Oğuz, Kıpçak ve Karluk dillerinde; Kazak ve Karakalpak jan-;
-  Çuvaşça şun-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+etimoloji: Ana Türkçe *yan- (Wiktionary). Eski Türkçe metinlerde yok; ilk tanık DLT III 65, Kıpçakça (Clauson,
+  2 yan-). Eski Türkçede 'yanmak' küy- idi. Oğuz, Kıpçak ve Karluk dillerinde; Çuvaşça şun-.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 2 kez; ASJP AZERBAIJANI: yonmog', bicim: yan, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
@@ -27,6 +27,10 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', bicim: yan, dil: uig, kaynak: savelyev-turkic; apertium; universal-dependencies, not: Savelyev soru işaretiyle., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: yon, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: yan, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: yan, atif: 'Clauson 1972, madde 2 yan-; Kaş. III 65', not: Kâşgarlı Kıpçakça der., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: yan, atif: 'Clauson 1972, madde 2 yan-; İd. 99', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: yan, atif: 'Clauson 1972, madde 2 yan-; Kutb 66, Nahc. 165', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: yan, atif: 'Clauson 1972, madde 2 yan-; San. 337v', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   atv: yerine küy (küy)

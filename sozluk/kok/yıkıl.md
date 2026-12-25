@@ -1,6 +1,6 @@
 # yıkıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yıkıl.yaml`](yıkıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yıkıl.yaml`](yıkıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yıkılmak, düşmek"
 - **Ana Türkçe:** *yïkïl-

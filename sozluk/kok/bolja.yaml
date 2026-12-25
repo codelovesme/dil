@@ -1,12 +1,13 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: bolja
 anlam: tahmin etmek, önceden kestirmek
-koken: belirsiz
+koken: alıntı:mn
 kavramlar:
 - tahmin
-etimoloji: Kazakça, Karakalpakça bolja-, Kırgızca bojomol, Altayca molco-. Moğolca bolca- ile ilişkisi
-  bu çalışmada araştırılmadı.
-kaynak: apertium
+etimoloji: 'Moğolca bolca- ''sözleşmek, süre belirlemek'' fiilinden: Räsänen (s. 79: Kazakça bolža, Kırgızca
+  bolžo, Hakasça molca) ve Wiktionary (Kazakça болжау maddesi; Kırgızca болжоо aynı kökten). Kırgızca
+  bojomol''u anan kaynak görülmedi; o eşleme bizimdir.'
+kaynak: apertium; rasanen; wiktionary-madde
 
 taniklar:
   - {dil: kaz, bicim: bolja, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: "предвидеть, предполагать"', yazi: болжа, denetim: {durum: kismen, bicim: [apertium]}}

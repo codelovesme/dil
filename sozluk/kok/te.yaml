@@ -25,25 +25,27 @@ taniklar:
   - {atif: 'rassadin1971, rassadin2005', bicim: de, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 8221 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP TURKISH: de', bicim: de, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; ASJP SAKHA_2: die', bicim: die, dil: sah, kaynak: savelyev-turkic; apertium; asjp, not: Uzun ē'nin izi., yazi: диэ-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: sty-baraba, bicim: te, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: de, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: de, kaynak: savelyev-turkic, atif: baskakov1947, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: ti, kaynak: savelyev-turkic, atif: uraksin1996;uraksin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaa, bicim: de, kaynak: savelyev-turkic, atif: baskakov1958;baskakov1967, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: krc, bicim: de, kaynak: savelyev-turkic, atif: tenisev1989;sujuncev1965, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kir, bicim: de, kaynak: savelyev-turkic, atif: judakhin1985;judakhin1957, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: de, kaynak: savelyev-turkic, atif: baskakov1963;baskakov1956;kapajev2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: slr, bicim: tä, kaynak: savelyev-turkic, atif: tenisev1976, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: ybe, bicim: ti, kaynak: savelyev-turkic, atif: malov1957;tenisev1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tat, bicim: di, kaynak: savelyev-turkic, atif: dmitrijev1955;osmanov1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: diy, kaynak: savelyev-turkic, atif: baskakov1968;khamzajev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: dä, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uzb, bicim: de, kaynak: savelyev-turkic, atif: awde2002;kary-nijazov1941;koscanov1983, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  sty-baraba: yerine äyt (ayt)
-  atv: yerine ayt (ayt)
-  alt: yerine ayt (ayt)
-  bak: yerine äyt (ayt)
   crh: yerine ayt (ayt)
-  kaa: yerine ayt (ayt)
-  krc: yerine ayt (ayt)
   kdr: yerine ayt (ayt)
   kaz: yerine ayt (ayt)
-  kir: yerine ayt (ayt)
   clw: yerine ayt (ayt)
-  nog: yerine ayt (ayt)
   cjs: yerine ayt (ayt)
-  tat: yerine äyt (ayt)
-  tuk: yerine ayt (ayt)
-  uig: yerine eyt (ayt)
-  uzb: yerine ayt (ayt)
   kjh: yerine çooxta (çooxta)
   tyv: yerine çugaala (çugaala)
   klj: yerine haay (haay)

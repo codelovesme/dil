@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kesel
+anlam: hastalık; hasta
+koken: alıntı:ar
+kavramlar:
+- hasta
+etimoloji: Arapça kasal 'gevşeklik, tembellik' (Wiktionary, kasal ve kesel maddeleri).
+kaynak: wiktionary-sozluk; apertium; northeuralex
+
+taniklar:
+  - {dil: uzb, bicim: kasal, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 554_sickill; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: kesäl, yazi: كېسەل, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig-tur: hasta; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: keseldi, yazi: кеселді, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 554_sickill; apertium-kaz-rus: больной', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: tuk, bicim: kesel, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: anlamı "illness, disease"; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: keselli, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: Apertium anlamı vermiyor; yalnız biçim kanıtı., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tat: yerine avıru (ağrığ)
+  bak: yerine auırıu (ağrığ)
+  kir: yerine ooruluu (ağrığ)
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  tur: yerine hasta (hasta)
+  aze: yerine xästä (hasta)
+  gag: yerine hasta (hasta)
+  crh: yerine hasta (hasta)
+  chv: yerine çirlĕ (çer-hastalık)
+tarihi_yok: {}

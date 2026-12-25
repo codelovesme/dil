@@ -1,6 +1,6 @@
 # şav
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şav.yaml`](şav.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şav.yaml`](şav.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "o, şu"
 - **Köken:** belirsiz

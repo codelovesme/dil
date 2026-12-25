@@ -1,0 +1,58 @@
+# Araştırma paketi: kavram başına tek dosya. Ajan yalnız bunu yazar; sözlüğe kelime_ekle.py aktarır.
+kavram:
+  dosya: anla                # ASCII dosya adı; sozluk/temel/<dosya>.yaml olur
+  ad: anla-                  # fiillerde sonda '-'
+  ingilizce: understand
+  anlam: Bir sözün ya da durumun anlamını kavramak.
+  grup: Zihin                # SIRA.md'deki konu başlığı
+
+kokler:
+  # ---- Yeni kök: anlam, koken, etimoloji, kaynak zorunlu
+  - kok: añla                # kimlik: en eski biçim, çalışma yazımı; ad çakışırsa ek al (kaz-kuş)
+    anlam: anlamak
+    koken: türkçe            # türkçe | belirsiz | alıntı:<dil kodu: ar, fa, ru, mn…>
+    ana_turkce: "*āŋla-"     # yalnız bir kaynak kuruyorsa
+    # kayma: "asıl anlam (kaynaklar)."   # kök bu kavrama sonradan kaydıysa (ILKELER §4)
+    etimoloji: >-
+      *āŋ 'akıl' + -la-. Eski Türkçede seyrek (Clauson).
+    kaynak: starling; clauson; apertium     # kaynaklar.yaml kimlikleri
+    taniklar:
+      # Tarihî tanık: sablon dil, yüzyıl, metin, kaydeden ve kaynağı doldurur.
+      # wilkens clauson-otk dlt kb codex memluk cagatay harezm abuska seyh-suleyman eski-anadolu tarama
+      - { sablon: clauson-otk, bicim: añla, atif: "Clauson 1972, madde aŋla-; U I 8, 16", not: "Çok seyrek." }
+      - { sablon: codex, bicim: añla, atif: "Grønbech, Kuman sözlüğü, madde angla-" }
+      # Yaşayan dil: her tanıkta kaynak + atif; Latin dışı yazıda yazi
+      - { dil: tur, bicim: anla, kaynak: apertium; northeuralex, atif: 'apertium-tur.tur.lexc: anlamı "understand"; NorthEuraLex 998_understand' }
+      - { dil: tat, bicim: añla, yazi: аңла, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "understand"' }
+      - { dil: crh, bicim: añla, kaynak: apertium, atif: "apertium-crh-tur: anla" }
+      - { dil: alt, bicim: oñdo, yazi: оҥдо, kaynak: wiktionary-sozluk, atif: "Wiktionary, 'understand' maddesinin çeviri tablosu" }
+      - { dil: tuk, bicim: añla, yazi: aňla, kaynak: starling, atif: "StarLing turcet, *āŋ-la-", tercih: 0.5 }
+      # tercih: 1 asıl (yazılmaz), 0.5 ikincil, 0.25 nadir/eskimiş · odunc: <dil> · miras: true (Çuvaşça)
+      - { dil: klj, bicim: añla, kaynak: starling, atif: "StarLing turcet, *āŋ-la-", odunc: aze }
+      # Kök var ama anlamı bu kavram değil: sözlükte dursun, seçimde sayılmasın
+      - { dil: uig, bicim: añla, yazi: ئاڭلا, kaynak: starling, atif: "StarLing turcet, *āŋ-la-", anlam: işitmek, kavram_disi: true }
+      # Kaynağını gösteremediğin biçim (en fazla birkaç tane)
+      - { dil: gag, bicim: anna, kaynak: bilgi, not: Kaynakla doğrulanmadı. }
+
+  # ---- Sözlükte zaten olan kök: yalnız ad ve bu kavramdaki tanıklar (anlam yaz)
+  - kok: uk
+    kaynak: clauson; starling
+    taniklar:
+      - { sablon: dlt, bicim: uk, atif: DLT 93, anlam: anlamak }
+      - { dil: kaz, bicim: uk, yazi: ұқ, kaynak: apertium, atif: "apertium-kaz.kaz.lexc: sözlükte var", anlam: anlamak, tercih: 0.5 }
+
+  # ---- Alıntı ya da kökeni belirsiz günlük kelime: seçilmez ama mutlaka girilir
+  - kok: tuolkulaa
+    anlam: anlamak
+    koken: alıntı:ru
+    etimoloji: Rusça tolk 'anlam' + -laa-.
+    kaynak: wiktionary-sozluk
+    taniklar:
+      - { dil: dlg, bicim: tuolkulaa, yazi: туолкулаа, kaynak: wiktionary-sozluk, atif: "Wiktionary, 'understand' maddesinin çeviri tablosu" }
+
+sayfalar:                    # okunan Wiktionary Ana Türkçe sayfaları (saklanır)
+  - { kok: uk, sayfa: "Reconstruction:Proto-Turkic/uk-" }
+yok: []                      # araştırıldı, hiçbir aday kökü kullanmıyor
+tarihi_yok: []               # araştırıldı, tarihî tanıkta yok (tarihi.yaml kodları)
+belirsizlik:                 # rapora girecek şüpheler
+  - Çuvaşça ănlan- Tatarcadan ödünç olabilir.

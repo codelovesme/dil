@@ -1,6 +1,6 @@
 # ya
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ya.yaml`](ya.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ya.yaml`](ya.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yay (silah)
 - **Ana Türkçe:** *yā
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yay-silah](../temel/yay-silah.yaml)
 - **Etimoloji:** Ana Türkçe *yā 'yay' (Clauson s. 869; Räsänen s. 186; Wiktionary). Sondaki y sonradan türemiştir (Nişanyan). Tatarca cäyä ve Karaçay-Balkarca caya yinelenmiş biçimlerdir (Wiktionary, Başkurtça йәйә maddesi). Mevsim adı yay ayrı köktür. Altayca ok jaa, Karakalpakça okjay ve Hakasça oxçaa 'ok yayı' demektir; Çuvaşça ukşu da ok ile yā sözlerinden bileşiktir (Wiktionary, *yā sayfası, Fedotov ve Yegorov'a dayanarak).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yay (silah)](../temel/yay-silah.md) | En çok topluluğun kullandığı | ya | ya |
+| [yay (silah)](../temel/yay-silah.md) | Ana Türkçe tahmini | ya | ya |
+| [yay (silah)](../temel/yay-silah.md) | En çok kişinin anladığı | yay | yay |
 
 ## Kapsam
 

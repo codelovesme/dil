@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: eke
+anlam: abla
+koken: türkçe
+ana_turkce: '*eke'
+kavramlar:
+- abla
+etimoloji: Eski Türkçe eke 'abla; babanın küçük kız kardeşi'. Orta çağda yerini Moğolca egeçi aldı (Clauson,
+  eke:). Aile seslenme sözü.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-ana-turkce; starling
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: eke, atif: 'Clauson 1972, madde eke:; Göktürk I N 9, II N 9; Uyğ. Suv. 554, 15', not: 'Başta ''babadan küçük, kişiden büyük kadın akraba'' (hala ve abla), sonra yalnız abla.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: eke, atif: 'Wilkens 2021, madde äkä (ältere Schwester, Schwester)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: eke, atif: 'Dankoff & Kelly 1985, dizin, madde äkä 57; Clauson 1972, madde eke: (Kaş. I 90)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: ege, atif: 'Clauson 1972, madde eke:; İd. 18', anlam: hala, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chv, bicim: akka, yazi: акка, kaynak: wiktionary-ana-turkce; apertium; starling; wiktionary-madde, atif: 'Reconstruction:Proto-Turkic/eke; apertium-chv.chv.lexc: sözlükte var; apertium-rus-chv: сестра → акка; StarLing turcet, *eke; Wiktionary, акка maddesi', not: Wiktionary ve StarLing Ana Türkçe *eke mirası sayar; ünlü kalınlaşmıştır., denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, starling, wiktionary-madde], anlam: [wiktionary-ana-turkce, starling, wiktionary-madde]}}
+  - {dil: alt, bicim: eye, kaynak: clauson, atif: 'Clauson 1972, madde eke: (kuzeydoğu Alt., Tel. eye)', not: Tek kaynak; bugünkü yazı dilinde эје de bu olabilir., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: cjs, bicim: eye, kaynak: clauson, atif: 'Clauson 1972, madde eke: (Şor eye)', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tuk, bicim: eke, kaynak: wiktionary-madde, atif: 'Wiktionary, eje maddesi', not: Ersarı ağzı., denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
+
+yok:
+  kir: yerine eje (içe)
+  uig: yerine aça (içe)
+  ybe: yerine açı (içe)
+  tur: yerine abla (apa-abla)
+  kaz: yerine äpke (apa-abla)
+  kaa: yerine apa (apa-abla)
+  tat: yerine apa (apa-abla)
+  bak: yerine apay (apa-abla)
+  uzb: yerine opa (apa-abla)
+  aze: yerine böyük bacı (bacı)
+  kum: yerine baciw (bacı)
+  kjh: yerine pice (bacı)
+  sah: yerine ağas (egeçi)
+  krc: yerine egeç (egeçi)
+  tyv: yerine ugba (ugba)
+tarihi_yok: {}

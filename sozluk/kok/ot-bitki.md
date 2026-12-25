@@ -1,6 +1,6 @@
 # ot-bitki
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ot-bitki.yaml`](ot-bitki.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ot-bitki.yaml`](ot-bitki.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ot, çimen"
 - **Ana Türkçe:** *ōt
@@ -9,9 +9,17 @@
 - **Etimoloji:** Ana Türkçe *ōt 'ot, bitki' (ateş anlamlı ot ile eşsesli; kimlik ot-bitki). Oğuz, Karluk, Sibirya dillerinde ve Sahacada 'ot'.
 - **En eski tanık:** 16. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ot](../temel/ot.md) | En çok topluluğun kullandığı | ot | ot |
+| [ot](../temel/ot.md) | Ana Türkçe tahmini | ot | ot |
+| [ot](../temel/ot.md) | En çok kişinin anladığı | ot | ot |
+
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 16 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓10 ◑1 ◐5**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 17 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓10 ◑1 ◐6**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -48,6 +56,7 @@ Notlar:
 | Oğuz kolu | Gagavuzca |  | **ot** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **ot** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Oğuz kolu | Türkmence |  | **ot** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Kıpçak kolu | Kırım Tatarcası |  | **ot** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Karayca |  | **ot** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | Ayrıca yaşot. |
 | Kıpçak kolu | Kumukça |  | **ot** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Karluk kolu | Özbekçe |  | **öt** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
@@ -62,7 +71,6 @@ Notlar:
 | | Kuzey Altayca | | — | | | | | kök yok: yerine ölöñ (ölen) |
 | | Güney Altayca | | — | | | | | kök yok: yerine ölöñ (ölen) |
 | | Başkurtça | | — | | | | | kök yok: yerine ülän (ölen) |
-| | Kırım Tatarcası | | — | | | | | kök yok: yerine ölen (ölen) |
 | | Nogayca | | — | | | | | kök yok: yerine ölen (ölen) |
 | | Şorca | | — | | | | | kök yok: yerine öleñ (ölen) |
 | | Tatarca | | — | | | | | kök yok: yerine ülän (ölen) |
@@ -74,7 +82,7 @@ Notlar:
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 15 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 16 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 10 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 7 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 4 tanık

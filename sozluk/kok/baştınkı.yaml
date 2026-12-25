@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: baştınkı
+anlam: ilk, baştaki
+koken: türkçe
+kavramlar:
+- ilk
+etimoloji: baş 'baş' sözünden 'baştaki'. Eski Uygurca baş + çıkma eki + -kı (Clauson); Hakasça ve Sahacada
+  bulunma ekli (baş-ta-ğı); Altayca ve Kırgızca baştapkı, Tuvaca baştaygı başta- 'başlamak' fiilinin zarf-fiilinden
+  (Wiktionary, баштапкы maddesi). Aynı anlam için paralel türevler tek maddede toplandı.
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: baştınkı, atif: 'Clauson 1972, madde baştınkı; TT VIII 18, 7; Suv.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: baştınkı, atif: 'Wilkens 2021, madde äŋilki (äŋilki baštınkı) ve äŋ baštınkı', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: alt, bicim: baştapkı, yazi: баштапкы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; Wiktionary, ''баштапкы'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kjh, bicim: pastağı, yazi: пастағы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: cjs, bicim: paştapkı, yazi: паштапқы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tyv, bicim: baştaygı, yazi: баштайгы, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; apertium-tyv.tyv.lexc: anlamı "первый"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: sah, bicim: bastakı, yazi: бастакы, kaynak: apertium, atif: 'apertium-sah.sah.lexc: anlamı "first"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: baştapkı, yazi: баштапкы, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "initial"; apertium-kaz-kir: бастапқы', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: bastapkı, yazi: бастапқы, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''алғашқы'' maddesi; apertium-kaz.kaz.lexc: sözlükte var; apertium-tat-kaz: беренче', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: baştiki, yazi: باشتىكى, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''initial'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine ilk (ilk)
+  aze: yerine birinci (birinç)
+  tuk: yerine birinji (birinç)
+  gag: yerine birinci (birinç)
+  crh: yerine birinci (birinç)
+  uzb: yerine birinçi (birinç)
+  kum: yerine birinçi (birinç)
+  krc: yerine birinçi (birinç)
+  kdr: yerine ilk (ilk)
+  nog: yerine birinşi (birinç)
+  kaa: yerine birinşi (birinç)
+  tat: yerine berençe (birinç)
+  bak: yerine berense (birinç)
+  atv: yerine pirinçi (birinç)
+  dlg: yerine mañnaygı (mañnay)
+  chv: yerine pĕrremĕş (pĕrremĕş)
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # yıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yıl.yaml`](yıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yıl.yaml`](yıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yıl"
 - **Ana Türkçe:** *yïl
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yil](../temel/yil.yaml)
 - **Etimoloji:** Ana Türkçe *yïl. Baştaki y- dillere göre j-, c-, ç-, t-, d-, Sahacada s-, Çuvaşçada ş- olur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yıl](../temel/yil.md) | En çok topluluğun kullandığı | yıl | yıl |
+| [yıl](../temel/yil.md) | Ana Türkçe tahmini | yıl | yıl |
+| [yıl](../temel/yil.md) | En çok kişinin anladığı | yıl | yıl |
 
 ## Kapsam
 

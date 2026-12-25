@@ -1,6 +1,6 @@
 # lülka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`lülka.yaml`](lülka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`lülka.yaml`](lülka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beşik
 - **Köken:** alıntı:ru

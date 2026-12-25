@@ -1,6 +1,6 @@
 # xaxay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xaxay.yaml`](xaxay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xaxay.yaml`](xaxay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aslan
 - **Köken:** alıntı:mn

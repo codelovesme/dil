@@ -1,17 +1,24 @@
 # boğaz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`boğaz.yaml`](boğaz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`boğaz.yaml`](boğaz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "boğaz"
 - **Ana Türkçe:** *bogaŕ
 - **Köken:** türkçe
 - **Kavramlar:** [bogaz](../temel/bogaz.yaml)
-- **Etimoloji:** Ana Türkçe *bogaz 'boğaz'. Oğuz dillerinde ve Halaççada; Sarı Uygur poğıs, Tuva boostaa, Tofa boos.
+- **Etimoloji:** Ana Türkçe *boguŕ 'boğaz' (StarLing; Wiktionary). Göktürkçe ve Eski Uygurca boğuz. Oğuz dillerinde ve Halaççada; Sarı Uygurca poğıs, Tuvaca boostaa, Tofaca boos; Çuvaşça pır (Fedotov I 465).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [boğaz](../temel/bogaz.md) | Ana Türkçe tahmini | boğuz | boğuz |
+| [boğaz](../temel/bogaz.md) | En çok kişinin anladığı | boğaz | boğaz |
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 2/7 · tanık 14 (kaynaklı %100) · kaynak 9 · yabancı kayıt 0 · denetim ✓8 ◐6**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 2/7 · tanık 17 (kaynaklı %100) · kaynak 11 · yabancı kayıt 0 · denetim ✓10 ◐7**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -46,6 +53,7 @@ Notlar:
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Oğur kolu | Çuvaşça |  | **pır** | пыр | boğaz | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling), [cuvasca-etimoloji](../../kaynaklar/KAYNAKLAR.md#cuvasca-etimoloji) | ✓ doğrulandı |  |
 | Halaç kolu | Halaçça |  | **boğız** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | boğaz de. |
 | Oğuz kolu | Türkiye Türkçesi |  | **boğaz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **buaz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -53,6 +61,8 @@ Notlar:
 | Oğuz kolu | Türkmence |  | **boğaz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Oğuz kolu | Salarca |  | **poğtax** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **boğaz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Karluk kolu | Özbekçe |  | **boğız** | bo'g'iz | boğaz | [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ◐ tek kaynak |  |
+| Karluk kolu | Uygurca |  | **boğuz** | بوغۇز | boğaz | [starling](../../kaynaklar/KAYNAKLAR.md#starling), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Sarı Uygurca |  | **poğıs** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **boostaa** | боостаа |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Tofaca |  | **boos** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -69,19 +79,18 @@ Notlar:
 | | Nogayca | | — | | | | | kök yok: yerine tamak (tamak) |
 | | Şorca | | — | | | | | kök yok: yerine tabak (tamak) |
 | | Tatarca | | — | | | | | kök yok: yerine tamak (tamak) |
-| | Uygurca | | — | | | | | kök yok: yerine tamak (tamak) |
-| | Özbekçe | | — | | | | | kök yok: yerine tomok (tamak) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine tamax (tamak) |
-| | Çuvaşça | | — | | | | | kök yok: yerine pır (pır) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 10 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 11 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 6 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 4 tanık
+- [StarLing — Türk etimoloji veritabanı (Starostin, Dybo, Mudrak)](../../kaynaklar/KAYNAKLAR.md#starling) — 3 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 2 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 1 tanık
+- [Çuvaşça etimoloji sözlükleri (Yegorov 1964, Fedotov 1996, Zolotnitski 1875, Paasonen)](../../kaynaklar/KAYNAKLAR.md#cuvasca-etimoloji) — 1 tanık

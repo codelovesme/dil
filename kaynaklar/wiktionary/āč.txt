@@ -1,0 +1,75 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+According to Dorian Pastor, ''*āč'' ("hunger") is a zero-derivation deverbal noun. 
+
+While Ünal considers {{noncog|xgn-pro|*ölüs-|t=to hunger}} to be a borrowing and reconstructs ''*ōlča-'', according to Béla Kempf, said verb is derived from {{noncog|xgn-pro|*öl|t=food, nutrition; hunger}}<ref>{{cite-thesis|year=2009|author=Béla Kempf|title=Verb formation in the Secret History of the Mongols|publisher=University of Szeged|url=https://doktori.bibl.u-szeged.hu/id/eprint/822/4/disszert%C3%A1ci%C3%B3_-_Kempf_B%C3%A9la_-_Repozit%C3%B3rium.pdf|page=122}}</ref>.
+
+===Adjective===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[hunger]]
+#: {{syn|trk-pro|*toruk}}
+
+===Derived Terms===
+* {{l|trk-pro|*āč|t=hungry, hunger}}
+* {{l|trk-pro|*āčïk-|t=to hunger}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|xbo}}
+*** {{desc|cv-ana|выҫ}}
+*** {{desc|cv-vir|выҫӑ}}
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|âç|آچ}}
+* {{desc|trk-ogz}}
+** {{desctree|trk-oat|آجْ<tr:aj>}}
+*** {{desc|tk|aç}}
+* {{desc|trk-kar}}
+** {{desc|xqa|ااجْ<tr:ʾʾj><ts:aːç>}}
+*** {{desc|chg|آج<tr:ʾaj><ts:aːç>}}
+**** {{desc|ug|ئاچ}}
+**** {{desc|uz|och}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|ас}}
+*** {{desc|tt|ач}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam|اچ<tr:ʾj><ts:aç>}}
+*** {{desc|qwm|atſ}} {{q|Codex Cumanicus}}
+**** {{desc|crh|aç}}
+**** {{desc|krc|ач}}
+**** {{desc|kdr|ач}}
+**** {{desc|kum|ач}}
+** {{desc|trk-kno}}
+*** {{desc|kaa|аш}}
+*** {{desc|kk|аш}}
+*** {{desc|nog|аш}}
+*** {{desc|sty|ац}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|ач}}
+*** {{desc|alt|ач}}
+* {{desc|trk-sib}}
+** {{desc|otk|}}
+*** {{desc|otk-ork|𐰀𐰲<ts:aç>}}
+*** {{desctree|oui|𐽰𐽰𐽽<ts:aç>}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|аас}}
+*** {{desc|dlg|аас}}
+** {{desc|trk-ssb}}
+*** {{desc|atv|ач}}
+*** Sayan:
+**** {{desc|tyv|аш}}
+**** {{desc|kim|аш<tr:aš>}}
+*** Yenisei:
+**** {{desc|kjh|ас}}
+**** {{desc|cjs|аш}}
+{{bottom}}
+
+===References===
+<references />
+* {{R:trk:Clauson|page=17}}
+* Dorian Pastor.Zero-derivationandapophonyinOldTurkic.Anewapproachtonoun-verbpairs.Turkic languages, 2023,27(1),pp.19.
+* {{R:trk:ESTJa|page=1}}

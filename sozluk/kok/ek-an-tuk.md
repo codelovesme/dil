@@ -1,6 +1,6 @@
 # ek-an-tuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-an-tuk.yaml`](ek-an-tuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-an-tuk.yaml`](ek-an-tuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Türkmencede "geçmiş sıfat-fiil eki -An"
 - **Köken:** türkçe

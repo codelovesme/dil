@@ -1,6 +1,6 @@
 # añıt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`añıt.yaml`](añıt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`añıt.yaml`](añıt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** angıt, kızıl ördek; ördek
 - **Köken:** türkçe

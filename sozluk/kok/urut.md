@@ -1,6 +1,6 @@
 # urut
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`urut.yaml`](urut.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`urut.yaml`](urut.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** önce
 - **Köken:** alıntı:mn

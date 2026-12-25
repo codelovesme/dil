@@ -1,6 +1,6 @@
 # haay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`haay.yaml`](haay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`haay.yaml`](haay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Halaççada "söylemek"
 - **Köken:** türkçe

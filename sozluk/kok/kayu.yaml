@@ -2,12 +2,14 @@
 kok: kayu
 anlam: '"hangi"'
 koken: türkçe
-ana_turkce: '*kayu'
+ana_turkce: '*kańu'
 kavramlar:
 - hangi
-etimoloji: Ana Türkçe *kayu 'hangi', soru gövdesi *ka- ile; çoğu dilde iyelik ekiyle kaysı.
-  Sahaca xaya, Çuvaşça xăşĕ.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
+etimoloji: 'Ana Türkçe *kańu ''hangi'', soru gövdesi *ka- ile. Eski Türkçe kañu ~ kanyu, sonra kayu (Clauson
+  s. 632: ka:ñu: erken ka:yu: olmuştur; Wilkens: kañu → kayu). Çoğu dilde iyelik ekiyle kaysı; Azerbaycan
+  Türkçesi hansı da aynı köktendir (Wiktionary). Sahaca xaya, Çuvaşça xăşĕ.'
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca; dankoff-kelly;
+  wiktionary-madde
 
 taniklar:
   - dil: qwm
@@ -47,6 +49,10 @@ taniklar:
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 10 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: kaysi, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 5 kez', bicim: xaya, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba, yazi: хайа, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {dil: sty-baraba, bicim: kaysı, kaynak: savelyev-turkic, atif: dmitrijeva1981, not: 'Yazım düzeltildi (kaysı? → kaysı). Savelyev soru işaretiyle (belirsiz).', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kayu, atif: 'Wilkens 2021, madde 1kayu (kañu → 1kayu)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: kayu, atif: 'Clauson s. 632, madde ka:ñu: (Man. kanyu, Uyg. kayu)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kayu, atif: 'Dankoff & Kelly 1985, dizin, 541', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: kayu, atif: Clauson s. 632 (KB 133), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   tur: yerine hangi (kañı)

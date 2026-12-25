@@ -1,6 +1,6 @@
 # ek-bıt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-bıt.yaml`](ek-bıt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-bıt.yaml`](ek-bıt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "geçmiş (sonuç) zaman eki -BIt"
 - **Köken:** türkçe

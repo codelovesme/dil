@@ -1,6 +1,6 @@
 # ek-lık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-lık.yaml`](ek-lık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-lık.yaml`](ek-lık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "soyut isim eki -lIk"
 - **Ana Türkçe:** *-lIk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [soyut-isim](../temel/soyut-isim.yaml)
 - **Etimoloji:** Bütün kollarda; Özbek ve Uygur lik, Çuvaş lăx.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [-lIk eki (soyut isim)](../ek/soyut-isim.md) | En çok topluluğun kullandığı | lık | **lık / lik / luk / lük** |
+| [-lIk eki (soyut isim)](../ek/soyut-isim.md) | Ana Türkçe tahmini | lık | **lık / lik / luk / lük** |
+| [-lIk eki (soyut isim)](../ek/soyut-isim.md) | En çok kişinin anladığı | lık | **lık / lik / luk / lük** |
 
 ## Kapsam
 

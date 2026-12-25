@@ -5,7 +5,7 @@
 - **Anlam:** Derin.
 - **İngilizce:** deep
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tereñ** | tereñ | [teriñ](../kok/teriñ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **teriñ** | teriñ | [teriñ](../kok/teriñ.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **derin** | terin | [teriñ](../kok/teriñ.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **derin** | derin | [teriñ](../kok/teriñ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [teriñ](../kok/teriñ.md) (seviye 0), [çuñkur](../kok/çuñkur.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [teriñ](../kok/teriñ.md) | türkçe | 0.85 (*tereñ*) | Türkmence %0 | Ana Türkçe (2 hat) | ~159 milyon (%82, *derin*) | *teriŋ |
-| [çuñkur](../kok/çuñkur.md) | türkçe | -0.25 (*çukur*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~107 milyon (%55, *çoñkur*) |  |
+| [teriñ](../kok/teriñ.md) | türkçe | 0.83 (*tereñ*) | Türkmence %0 | Ana Türkçe (2 hat) | ~158 milyon (%82, *derin*) | *teriŋ |
+| [çuñkur](../kok/çuñkur.md) | türkçe | -0.23 (*çukur*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~106 milyon (%55, *çoñkur*) |  |
 
 **Büyük topluluklarda *tereñ* biçiminin anlaşılırlığı:** Türkmence %0, Özbekçe %0, Uygurca %0, Azerbaycan Türkçesi %78, Sahaca %80, Gagavuzca %82, Tatarca %82, Türkiye Türkçesi %82, Çuvaşça %85, Başkurtça %85, Sibirya Tatarcası %90, Kırım Tatarcası %95, Kumukça %95, Karaçay-Malkarca %95, Kazakça %100, Karakalpakça %100, Kırgızca %100, Tuvaca %100.
 

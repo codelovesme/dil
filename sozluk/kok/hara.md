@@ -1,6 +1,6 @@
 # hara
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`hara.yaml`](hara.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`hara.yaml`](hara.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Azerbaycan Türkçesinde "nere"
 - **Köken:** türkçe

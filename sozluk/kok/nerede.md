@@ -1,6 +1,6 @@
 # nerede
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nerede.yaml`](nerede.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nerede.yaml`](nerede.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "nerede?"; ne + yer + bulunma eki
 - **Köken:** türkçe

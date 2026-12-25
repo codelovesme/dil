@@ -1,6 +1,6 @@
 # ögren
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ögren.yaml`](ögren.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ögren.yaml`](ögren.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öğrenmek
 - **Ana Türkçe:** *ögrän-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ogren](../temel/ogren.yaml)
 - **Etimoloji:** Ana Türkçe *ögrän- 'öğrenmek' (Clauson s. 114; Wilkens; Wiktionary).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öğren-](../temel/ogren.md) | En çok topluluğun kullandığı | ögren | ögren |
+| [öğren-](../temel/ogren.md) | Ana Türkçe tahmini | ögrän | ögrän |
+| [öğren-](../temel/ogren.md) | En çok kişinin anladığı | ögren | ögren |
 
 ## Kapsam
 

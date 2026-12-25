@@ -1,6 +1,6 @@
 # bel
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bel.yaml`](bel.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bel.yaml`](bel.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bel"
 - **Köken:** türkçe

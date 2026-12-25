@@ -1,6 +1,6 @@
 # sıçgan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sıçgan.yaml`](sıçgan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sıçgan.yaml`](sıçgan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** fare, sıçan
 - **Ana Türkçe:** *sïčgan
@@ -8,6 +8,14 @@
 - **Kavramlar:** [fare](../temel/fare.yaml)
 - **Etimoloji:** Ana Türkçe *sïč- 'sıçmak' fiilinden *sïčgan (Nişanyan; Wiktionary; Clauson s. 796). Türkçede bugün 'iri fare' anlamına kaymıştır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [fare](../temel/fare.md) | En çok topluluğun kullandığı | sıçan | sıçan |
+| [fare](../temel/fare.md) | Ana Türkçe tahmini | sıçgan | **sıçğan** |
+| [fare](../temel/fare.md) | En çok kişinin anladığı | sıçan | sıçan |
 
 ## Kapsam
 

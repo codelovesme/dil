@@ -5,7 +5,7 @@
 - **Anlam:** İkinci çoğul kişi iyelik eki (sizin …).
 - **İngilizce:** 2pl possessive
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %59 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-ıñız](../kok/ek-ıñız.md) | türkçe | 0.35 (*ñız*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~175 milyon (%90, *nız*) | *-(I)ŋIz |
-| [ek-ıñlar](../kok/ek-ıñlar.md) | türkçe | -0.10 (*ñar*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~107 milyon (%55, *ñlar*) |  |
+| [ek-ıñız](../kok/ek-ıñız.md) | türkçe | 0.31 (*ñız*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~175 milyon (%90, *nız*) | *-(I)ŋIz |
+| [ek-ıñlar](../kok/ek-ıñlar.md) | türkçe | -0.07 (*ñar*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~106 milyon (%55, *ñlar*) |  |
 | [ek-ăr-chv](../kok/ek-ăr-chv.md) | türkçe | -0.34 (*ăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ăr*) |  |
 
 **Büyük topluluklarda *ñız* biçiminin anlaşılırlığı:** Çuvaşça %0, Kazakça %0, Karakalpakça %0, Kırgızca %0, Uygurca %0, Tuvaca %0, Sahaca %67, Tatarca %83, Başkurtça %83, Kumukça %83, Karaçay-Malkarca %83, Özbekçe %92, Türkiye Türkçesi %92, Gagavuzca %92, Azerbaycan Türkçesi %92, Türkmence %100, Kırım Tatarcası %100.

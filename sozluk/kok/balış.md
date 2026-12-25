@@ -1,6 +1,6 @@
 # balış
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`balış.yaml`](balış.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`balış.yaml`](balış.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yastık
 - **Köken:** alıntı:fa

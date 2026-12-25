@@ -1,6 +1,6 @@
 # sod
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sod.yaml`](sod.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sod.yaml`](sod.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tükürmek" (Eski Türkçe)
 - **Köken:** türkçe

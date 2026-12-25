@@ -5,14 +5,14 @@
 - **Anlam:** Undan yoğrulup pişirilen temel yiyecek.
 - **İngilizce:** bread
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ötmek** | ötmek | [etmek](../kok/etmek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ötmäk** | ötmek | [etmek](../kok/etmek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ötmäk** | ötmäk | [etmek](../kok/etmek.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ekmek** | ekmek | [etmek](../kok/etmek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [etmek](../kok/etmek.md) (seviye 0), [çörek](../kok/çörek.md) (seviye 0), [nan-ekmek](../kok/nan-ekmek.md) (seviye 0), [kalaş](../kok/kalaş.md) (seviye 0), [kiliep](../kok/kiliep.md) (seviye 0), [şăkăr](../kok/şăkăr.md) (seviye 0), [ipi](../kok/ipi.md) (seviye 0) |
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [etmek](../kok/etmek.md) | türkçe | 0.26 (*ötmek*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~155 milyon (%80, *ekmek*) | *etmek ~ *ötmek |
-| [çörek](../kok/çörek.md) | türkçe | -0.23 (*çörek*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~115 milyon (%60, *çörek*) | *čörek |
+| [etmek](../kok/etmek.md) | türkçe | 0.21 (*ötmek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%79, *ekmek*) | *etmek ~ *ötmek |
+| [çörek](../kok/çörek.md) | türkçe | -0.23 (*çörek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~115 milyon (%60, *çörek*) | *čörek |
 | [nan-ekmek](../kok/nan-ekmek.md) | alıntı:fa | seçilemez | | | |  |
 | [kalaş](../kok/kalaş.md) | alıntı:ru | seçilemez | | | |  |
 | [kiliep](../kok/kiliep.md) | alıntı:ru | seçilemez | | | |  |
@@ -55,10 +55,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | ekmek | ekmek | ekmek | ekmek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ekmek | ekmek | ekmek | ekmek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | ekmek ↑ | ekmek ↑ | ekmek ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | ekmeg | ekmeg | *çöräk* (çörek) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | *çöräk* (çörek) | *çöräk* (çörek) | çöräk | çöräk |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | *çöräk* (çörek) | ekmeg | *çöräk* (çörek) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | çöräk | *çöräk* (çörek) | çöräk | çöräk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çöräk | çöräk | çöräk | çöräk |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | ekmeg | ekmeg | *ekmeg* (etmek) | ekmeg |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | *ekmeg* (etmek) | ekmeg | *ekmeg* (etmek) | ekmeg |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | *çöräk* (çörek) | äkmäk | *çöräk* (çörek) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | çöräk | *çöräk* (çörek) | çöräk | çöräk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *çörek* (çörek) | *çörek* (çörek) | *çörek* (çörek) |  |

@@ -1,6 +1,6 @@
 # zin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`zin.yaml`](zin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`zin.yaml`](zin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eyer
 - **Köken:** alıntı:fa

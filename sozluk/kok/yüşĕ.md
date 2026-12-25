@@ -1,10 +1,10 @@
 # yüşĕ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yüşĕ.yaml`](yüşĕ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yüşĕ.yaml`](yüşĕ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "acı, ekşi"
 - **Köken:** türkçe
-- **Kavramlar:** [aci](../temel/aci.yaml), [eksi](../temel/eksi.yaml)
+- **Kavramlar:** [aci](../temel/aci.yaml)
 - **Etimoloji:** Çuvaşça yüşĕ; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

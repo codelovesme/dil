@@ -1,6 +1,6 @@
 # sarığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sarığ.yaml`](sarığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sarığ.yaml`](sarığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sarı"
 - **Ana Türkçe:** *sarïg
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sari](../temel/sari.yaml)
 - **Etimoloji:** Ana Türkçe *sarïg; Eski Türkçe sarığ. Ortak Türkçede -ğ düşmüş (sarı); Sibirya'da sarığ korunur, Başkurtça harı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sarı](../temel/sari.md) | En çok topluluğun kullandığı | sarığ | sarığ |
+| [sarı](../temel/sari.md) | Ana Türkçe tahmini | sarığ | sarığ |
+| [sarı](../temel/sari.md) | En çok kişinin anladığı | sarı | sarı |
 
 ## Kapsam
 

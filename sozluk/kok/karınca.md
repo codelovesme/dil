@@ -1,6 +1,6 @@
 # karınca
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karınca.yaml`](karınca.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karınca.yaml`](karınca.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "karınca"
 - **Köken:** türkçe
@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 0/7 · tanık 4 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓1 ◐3**
+**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 0/7 · tanık 5 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓1 ◐4**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -34,8 +34,8 @@ Tanığı olmayan diller: Çuvaşça, Balkan Gagavuz Türkçesi, Irak Türkmence
 | Oğuz kolu | Gagavuzca |  | **karımca** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **karışka** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Oğuz kolu | Türkmence |  | **garınca** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kırım Tatarcası |  | **karınca** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Başkurtça | | — | | | | | kök yok: yerine kırmıska (kumursga) |
-| | Kırım Tatarcası | | — | | | | | kök yok: yerine kımırska (kumursga) |
 | | Karakalpakça | | — | | | | | kök yok: yerine kumırska (kumursga) |
 | | Karaçay-Malkarca | | — | | | | | kök yok: yerine kumursxa (kumursga) |
 | | Karayca | | — | | | | | kök yok: yerine kumurska (kumursga) |
@@ -59,7 +59,7 @@ Tanığı olmayan diller: Çuvaşça, Balkan Gagavuz Türkçesi, Irak Türkmence
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 4 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 5 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

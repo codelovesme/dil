@@ -1,6 +1,6 @@
 # iç-ad
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iç-ad.yaml`](iç-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iç-ad.yaml`](iç-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "iç; karın"
 - **Ana Türkçe:** *ič

@@ -40,7 +40,7 @@ kokler:
 - kok: üt
   koken: türkçe
   ana_turkce: '*üt'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/üt.yaml).
   tarihi:
     otk: üt
@@ -48,6 +48,13 @@ kokler:
     dlg: üüt
     clw: üdük
     alt: üyt
+    kjh:
+      bicim: üt
+      tercih: 0.5
+    cjs:
+      bicim: üt
+      tercih: 0.5
+    kim: üt
 - kok: teplük
   koken: türkçe
   kaynak: savelyev-turkic

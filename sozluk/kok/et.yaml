@@ -8,7 +8,7 @@ kavramlar:
 - yap
 etimoloji: 'Ana Türkçe *ẹt- ''yapmak, düzenlemek''. Oğuz, Kafkas Kıpçak ve Karluk dillerinde yardımcı
   ve asıl fiil. '
-kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman
+kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; clauson
 
 taniklar:
   - dil: qwm
@@ -35,19 +35,23 @@ taniklar:
   - {atif: dmitrijeva1981, bicim: et, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: kaz, bicim: et, yazi: ет, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''make'': ету/жасау/жасап шығару; apertium-kaz.kaz.lexc: anlamı "do,make"; tatoeba kaz_sentences: 11 kez; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
   - {dil: crh, bicim: et, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: et, atif: 'Clauson 1972, madde é:t- (Kaş. I 171)', anlam: yapmak (Oğuzca); düzene koymak, not: Kâşgarlı 'yapmak' anlamını Oğuzlara bağlar; öbür Türkler kıl- der., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: et, atif: 'Clauson 1972, madde é:t-; Qutb 18', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: et, atif: 'Clauson 1972, madde é:t-; San. 93r. 15; Vel. 41-47', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: et, atif: 'Clauson 1972, madde é:t-; İd. 8', anlam: yapmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: atv, bicim: et, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaa, bicim: et, kaynak: savelyev-turkic, atif: baskakov1958;baskakov1967, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: et, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: et, kaynak: savelyev-turkic, atif: baskakov1963;baskakov1956;kapajev2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: et, kaynak: savelyev-turkic, atif: baskakov1968;khamzajev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   tyv: yerine kıl (kıl)
   uzb: yerine kil (kıl)
-  atv: yerine taza (yasa)
-  kaa: yerine jasa (yasa)
-  kdr: yerine yasa (yasa)
   kir: yerine jasa (yasa)
-  nog: yerine yasa (yasa)
   slr: yerine yasa (yasa)
   tat: yerine yasa (yasa)
   kim: yerine çaasa (yasa)
-  tuk: yerine yasa (yasa)
   bak: yerine eşlä (işle)
   dlg: yerine oñor (oñor)
   sah: yerine oñor (oñor)

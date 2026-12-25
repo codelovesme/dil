@@ -1,6 +1,6 @@
 # nänni
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nänni.yaml`](nänni.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nänni.yaml`](nänni.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beşik
 - **Köken:** belirsiz

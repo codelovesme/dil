@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hasrat
+anlam: hasret
+koken: alıntı:ar
+kavramlar:
+- ozle
+etimoloji: Arapça ḥasrat.
+kaynak: apertium
+
+taniklar:
+  - {dil: aze, bicim: xäsrät çäk, yazi: xəsrətini çək, kaynak: apertium, atif: 'apertium-tur-aze: özle', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine özle (özle)
+  gag: yerine özlä (özle)
+  kaz: yerine sağın (sakın)
+  kaa: yerine sağın (sakın)
+  nog: yerine sağın (sakın)
+  krc: yerine sağın (sakın)
+  kum: yerine sağın (sakın)
+  kdr: yerine sağın (sakın)
+  kir: yerine sagın (sakın)
+  tat: yerine sagın (sakın)
+  bak: yerine hağın (sakın)
+  uzb: yerine sogin (sakın)
+  uig: yerine seğin (sakın)
+  tuk: yerine sağın (sakın)
+  kjh: yerine sağın (sakın)
+  alt: yerine sagın (sakın)
+  tyv: yerine sagın (sakın)
+  sah: yerine ağın (sakın)
+  dlg: yerine agın (sakın)
+  chv: yerine tunsăxla (tunsăx)
+tarihi_yok: {}

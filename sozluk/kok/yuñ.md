@@ -1,6 +1,6 @@
 # yuñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yuñ.yaml`](yuñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yuñ.yaml`](yuñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yün
 - **Ana Türkçe:** *yuŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yun](../temel/yun.yaml)
 - **Etimoloji:** Ana Türkçe *yuŋ 'yün' (Clauson s. 941; Wiktionary); Çuvaşça şăm düzenlidir. Nişanyan yun- 'yıkanmak' fiilinden türemiş olabileceğini yazar, kesin bulmaz.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yün](../temel/yun.md) | En çok topluluğun kullandığı | yuñ | yuñ |
+| [yün](../temel/yun.md) | Ana Türkçe tahmini | yuñ | yuñ |
+| [yün](../temel/yun.md) | En çok kişinin anladığı | yun | yun |
 
 ## Kapsam
 

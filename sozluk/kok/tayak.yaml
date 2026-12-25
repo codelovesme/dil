@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*tayak'
 kavramlar:
 - degnek
-etimoloji: tayak 'değnek' (tay- 'dayanmak' gövdesinden); Kıpçak, Karluk, Sibirya dillerinde
-  ve Türkmencede asıl kelime. Türkiye Türkçesinde dayak 'dövme' anlamına kaymış.
-kaynak: savelyev-turkic
+etimoloji: taya- 'dayamak' fiilinden (Clauson, taya:k 'dayanak; baston'). Eski Uygurcadan beri 'değnek'
+  (Wilkens). Kıpçak, Karluk, Sibirya dillerinde ve Türkmencede asıl kelime; Türkiye Türkçesinde dayak
+  'dövme' anlamına kaymış.
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; gronbech-kuman
 
 taniklar:
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: tayak, dil: bak, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -30,6 +31,11 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 3 kez; UD_Uyghur-UDT: baş biçim', bicim: tayak, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983', bicim: toyok, dil: uzb, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: tayak, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: tayak, atif: 'Wilkens 2021, madde tayak (Stock, Stab; değnek, baston)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: tayak, atif: 'Clauson 1972, madde taya:k; Kaş. III 166', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: tayak, atif: 'Clauson 1972, madde taya:k; KB 5633', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: clauson, bicim: tayak, atif: 'Clauson 1972, madde taya:k; CCG', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: tayak, atif: 'Clauson 1972, madde taya:k; Vel. 181, San. 167r', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   gag: yerine sopa (sopa)

@@ -1,6 +1,6 @@
 # ādam-koca
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ādam-koca.yaml`](ādam-koca.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ādam-koca.yaml`](ādam-koca.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** koca
 - **Köken:** alıntı:ar

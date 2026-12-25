@@ -1,6 +1,6 @@
 # etmek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`etmek.yaml`](etmek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`etmek.yaml`](etmek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ekmek
 - **Ana Türkçe:** *etmek ~ *ötmek
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ekmek](../temel/ekmek.yaml)
 - **Etimoloji:** Ortak Türkçe *etmek ~ *ötmek 'ekmek' (Clauson s. 60; Wilkens ötmäk). Türkiye, Kumuk, Tatar ve Başkurt biçimlerindeki -k- sonradan çıkmıştır (Wiktionary: et- 'etmek' ile karışmamak için).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ekmek](../temel/ekmek.md) | En çok topluluğun kullandığı | ötmek | ötmek |
+| [ekmek](../temel/ekmek.md) | Ana Türkçe tahmini | ötmäk | ötmäk |
+| [ekmek](../temel/ekmek.md) | En çok kişinin anladığı | ekmek | ekmek |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # ayāl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ayāl.yaml`](ayāl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ayāl.yaml`](ayāl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
 - **Köken:** alıntı:ar

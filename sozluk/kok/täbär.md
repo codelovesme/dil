@@ -1,6 +1,6 @@
 # täbär
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`täbär.yaml`](täbär.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`täbär.yaml`](täbär.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** balta
 - **Köken:** alıntı:fa

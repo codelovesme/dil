@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: özle
+anlam: özlemek
+koken: türkçe
+kavramlar:
+- ozle
+etimoloji: öz + -le- (Clauson; Wiktionary). Kutadgu Bilig'de 'arzulamak'; bugünkü anlam Türkiye ve Gagavuz
+  Türkçesinde.
+kaynak: clauson; apertium; wiktionary-madde; wiktionary-sozluk
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: özle, anlam: arzulamak, kavram_disi: true, atif: 'Clauson 1972, madde özle:-; KB 5384', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: özle, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''miss'' maddesinin çeviri tablosu; apertium-tur.tur.lexc: anlamı "miss"; Wiktionary, özlemek maddesi', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, apertium, wiktionary-madde]}}
+  - {dil: gag, bicim: özlä, kaynak: apertium, atif: 'apertium-gag.gag.lexc: anlamı "miss"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  kaz: yerine sağın (sakın)
+  kaa: yerine sağın (sakın)
+  nog: yerine sağın (sakın)
+  krc: yerine sağın (sakın)
+  kum: yerine sağın (sakın)
+  kdr: yerine sağın (sakın)
+  kir: yerine sagın (sakın)
+  tat: yerine sagın (sakın)
+  bak: yerine hağın (sakın)
+  uzb: yerine sogin (sakın)
+  uig: yerine seğin (sakın)
+  tuk: yerine sağın (sakın)
+  kjh: yerine sağın (sakın)
+  alt: yerine sagın (sakın)
+  tyv: yerine sagın (sakın)
+  sah: yerine ağın (sakın)
+  dlg: yerine agın (sakın)
+  aze: yerine darıx (tarık)
+  chv: yerine tunsăxla (tunsăx)
+tarihi_yok: {}

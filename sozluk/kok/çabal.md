@@ -1,6 +1,6 @@
 # çabal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çabal.yaml`](çabal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çabal.yaml`](çabal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Şorcada "kötü"
 - **Köken:** türkçe

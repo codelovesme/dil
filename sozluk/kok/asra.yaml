@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: asra
+anlam: korumak, bakmak, beslemek
+koken: alıntı:mn
+kavramlar:
+- koru
+etimoloji: Moğolca *asara- 'bakmak, korumak' (Wiktionary, Uygurca ئاسرىماق maddesi); Clauson da Kıpçakça
+  aşra- için 'Moğolca alıntı' der.
+kaynak: wiktionary-sozluk; clauson; apertium
+
+taniklar:
+  - {dil: uig, bicim: asra, yazi: ئاسرا, kaynak: apertium, atif: 'apertium-tur-uig: koru', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: asra, yazi: асра, kaynak: apertium, atif: 'apertium-tur-tat: koru', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine koru (korı)
+  aze: yerine koru (korı)
+  gag: yerine koru (korı)
+  tuk: yerine gora (korı)
+  slr: yerine korı (korı)
+  crh: yerine koru (korı)
+  kum: yerine koru (korı)
+  krc: yerine cakla (yakla)
+  kdr: yerine koru (korı)
+  nog: yerine sakla (sakla)
+  kaz: yerine korğa (korı)
+  kaa: yerine korğa (korı)
+  kir: yerine korgo (korı)
+  bak: yerine hakla (sakla)
+  uzb: yerine himoya kil (himaya)
+  alt: yerine korı (korı)
+  chv: yerine sıxla (sakla)
+  sah: yerine kömüskee (kömüskee)
+  tyv: yerine kamgala (kamgala)
+tarihi_yok: {}

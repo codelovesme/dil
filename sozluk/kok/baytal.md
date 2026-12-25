@@ -1,6 +1,6 @@
 # baytal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`baytal.yaml`](baytal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`baytal.yaml`](baytal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kısrak; henüz doğurmamış kısrak
 - **Köken:** türkçe

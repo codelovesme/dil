@@ -5,7 +5,7 @@
 - **Anlam:** Bir eve kısa süre için gelen kimse.
 - **İngilizce:** guest
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [konuk](../kok/konuk.md) | türkçe | 0.56 (*konuk*) | Türkmence %0 | Ana Türkçe (2 hat) | ~177 milyon (%91, *konuk*) | *konuk |
+| [konuk](../kok/konuk.md) | türkçe | 0.53 (*konuk*) | Türkmence %0 | Ana Türkçe (2 hat) | ~177 milyon (%91, *konuk*) | *konuk |
 | [mehman](../kok/mehman.md) | alıntı:fa | seçilemez | | | |  |
 | [misafir](../kok/misafir.md) | alıntı:ar | seçilemez | | | |  |
-| [ayılçı](../kok/ayılçı.md) | türkçe | -0.25 (*aalcı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%35, *ayılçı*) |  |
+| [ayılçı](../kok/ayılçı.md) | türkçe | -0.24 (*aalcı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~68 milyon (%35, *ayılçı*) |  |
 | [ümä](../kok/ümä.md) | türkçe | seçilemez | | | |  |
 
 **Büyük topluluklarda *konuk* biçiminin anlaşılırlığı:** Türkmence %0, Horasan Türkçesi %0, Kırım Tatarcası %0, Uygurca %0, Tuvaca %0, Sahaca %20, Çuvaşça %70, Irak Türkmencesi %88, Kaşkayca %88, Tatarca %88, Başkurtça %88, Sibirya Tatarcası %89, Özbekçe %90, Gagavuzca %92, Karaçay-Malkarca %92, Karakalpakça %92, Azerbaycan Türkçesi %93, Kumukça %93, Kazakça %93, Kırgızca %95, Türkiye Türkçesi %100.
@@ -44,7 +44,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | konuk ↑ | konuk ↑ | konuk ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | konuk ↑ | konuk ↑ | konuk ↑ | mihman |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | konuk | konak | konuk |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | konak | konak | konuk |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | konuk | konak | konuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | konuk | konuk | konuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | konuk | konuk | konuk | misafir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | konuk | konuk | konuk | misafir |

@@ -1,6 +1,6 @@
 # ötkür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ötkür.yaml`](ötkür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ötkür.yaml`](ötkür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "keskin"
 - **Köken:** türkçe

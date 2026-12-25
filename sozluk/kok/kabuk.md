@@ -1,6 +1,6 @@
 # kabuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kabuk.yaml`](kabuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kabuk.yaml`](kabuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kabuk"
 - **Ana Türkçe:** *kabïk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kabuk](../temel/kabuk.yaml)
 - **Etimoloji:** kabuk 'kabuk' (kap- 'örtmek' ile ilgili olabilir). Oğuz, Kıpçak ve Kırgız dillerinde (kabuk, kabık, gabık).
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kabuk](../temel/kabuk.md) | En çok topluluğun kullandığı | kabuk | kabuk |
+| [kabuk](../temel/kabuk.md) | Ana Türkçe tahmini | kabuk | kabuk |
+| [kabuk](../temel/kabuk.md) | En çok kişinin anladığı | kabuk | kabuk |
 
 ## Kapsam
 

@@ -5,7 +5,7 @@
 - **Anlam:** Yüz (sayı).
 - **İngilizce:** hundred
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yüz-sayı](../kok/yüz-sayı.md) | türkçe | 0.87 (*yüz*) | Çuvaşça %54 | Ana Türkçe (2 hat) | ~188 milyon (%97, *yüz*) | *yǖŕ |
+| [yüz-sayı](../kok/yüz-sayı.md) | türkçe | 0.86 (*yüz*) | Çuvaşça %54 | Ana Türkçe (2 hat) | ~188 milyon (%97, *yüz*) | *yǖŕ |
 
 **Büyük topluluklarda *yüz* biçiminin anlaşılırlığı:** Çuvaşça %54, Sahaca %69, Tuvaca %75, Gagavuzca %83, Başkurtça %92, Kazakça %92, Özbekçe %92, Tatarca %92, Karaçay-Malkarca %92, Karakalpakça %92, Kırgızca %92, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Uygurca %100.
 

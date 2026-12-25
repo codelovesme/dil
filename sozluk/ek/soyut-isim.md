@@ -5,7 +5,7 @@
 - **Anlam:** Soyut isim ya da yer, alet ismi yapan ek (iyilik, tuzluk).
 - **İngilizce:** -lIk (abstract noun) suffix
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %50 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-lık](../kok/ek-lık.md) | türkçe | 0.96 (*lık*) | Çuvaşça %79 | Ana Türkçe (2 hat) | ~189 milyon (%98, *lık*) | *-lIk |
+| [ek-lık](../kok/ek-lık.md) | türkçe | 0.96 (*lık*) | Çuvaşça %79 | Ana Türkçe (2 hat) | ~189 milyon (%97, *lık*) | *-lIk |
 
 **Büyük topluluklarda *lık* biçiminin anlaşılırlığı:** Çuvaşça %79, Özbekçe %92, Uygurca %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Sahaca %100.
 

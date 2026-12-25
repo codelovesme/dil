@@ -1,6 +1,6 @@
 # taş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`taş.yaml`](taş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`taş.yaml`](taş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "taş"
 - **Ana Türkçe:** *tāĺ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tas](../temel/tas.yaml)
 - **Etimoloji:** Ana Türkçe *tāĺ (uzun a: Sahaca taas, Halaçça taaş). Oğuz'da t- > d- (daş), Kıpçak'ta tas; Çuvaşça çul (Oğur ĺ > l) Ana Türkçe *ĺ'nin başlıca kanıtıdır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [taş](../temel/tas.md) | En çok topluluğun kullandığı | taş | taş |
+| [taş](../temel/tas.md) | Ana Türkçe tahmini | taş | taş |
+| [taş](../temel/tas.md) | En çok kişinin anladığı | taş | taş |
 
 ## Kapsam
 

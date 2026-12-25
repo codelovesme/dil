@@ -6,10 +6,11 @@ kokler:
 - kok: ak
   koken: türkçe
   ana_turkce: '*āk'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/ak.yaml).
   tarihi:
     qwm: ak
+    xqa: ak
   bicimler:
     aze: ağ
     bak: ak
@@ -42,10 +43,11 @@ kokler:
 - kok: ürüñ
   koken: türkçe
   ana_turkce: '*ürüŋ'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/ürüñ.yaml).
   tarihi:
     otk: ürüñ
+    xqa: ürüñ
   bicimler:
     klj:
       bicim: hürün

@@ -1,6 +1,6 @@
 # uyku-düş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uyku-düş.yaml`](uyku-düş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uyku-düş.yaml`](uyku-düş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** uyku; düş
 - **Köken:** türkçe

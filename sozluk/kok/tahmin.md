@@ -1,6 +1,6 @@
 # tahmin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tahmin.yaml`](tahmin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tahmin.yaml`](tahmin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tahmin
 - **Köken:** alıntı:ar

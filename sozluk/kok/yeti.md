@@ -1,6 +1,6 @@
 # yeti
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yeti.yaml`](yeti.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yeti.yaml`](yeti.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yedi (sayı)"
 - **Ana Türkçe:** *yẹt(t)i
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yedi](../temel/yedi.yaml)
 - **Etimoloji:** Ana Türkçe *yẹt(t)i. Bütün kollarda (yedi, yetti, jeti, çedi; Saha sette); Çuvaşça şiççĕ.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yedi](../temel/yedi.md) | En çok topluluğun kullandığı | yeti | yeti |
+| [yedi](../temel/yedi.md) | Ana Türkçe tahmini | yeti | yeti |
+| [yedi](../temel/yedi.md) | En çok kişinin anladığı | yeti | yeti |
 
 ## Kapsam
 

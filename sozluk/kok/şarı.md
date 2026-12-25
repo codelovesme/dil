@@ -1,6 +1,6 @@
 # şarı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şarı.yaml`](şarı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şarı.yaml`](şarı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öküz
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # yüz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yüz.yaml`](yüz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yüz.yaml`](yüz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yüzmek"
 - **Ana Türkçe:** *yüŕ-
@@ -9,9 +9,17 @@
 - **Etimoloji:** Ana Türkçe *yüz- 'yüzmek'. Bütün kollarda (üz-, yöz-, jüz-, çüs-, düs-); Kırgızca ve Özbekçe süz-/suz-.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yüz-](../temel/yuz-fiil.md) | En çok topluluğun kullandığı | yüz | yüz |
+| [yüz-](../temel/yuz-fiil.md) | Ana Türkçe tahmini | yüz | yüz |
+| [yüz-](../temel/yuz-fiil.md) | En çok kişinin anladığı | yüz | yüz |
+
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 1/89 · duraklar 4/7 · tanık 28 (kaynaklı %100) · kaynak 14 · yabancı kayıt 4 · denetim ✓15 ◑1 ◐12**
+**seviye 0 · diller 26/40 · ağızlar 1/89 · duraklar 4/7 · tanık 29 (kaynaklı %100) · kaynak 14 · yabancı kayıt 4 · denetim ✓15 ◑1 ◐13**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -61,6 +69,7 @@ Notlar:
 | Kıpçak kolu | Karaçay-Malkarca |  | **cüz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kazakça |  | **jüz** | жүз- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karakalpakça |  | **jüz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Kıpçak kolu | Nogayca |  | **yüz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | **yüs** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırgızca |  | **süz** | сүз- |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Kıpçak kolu | Güney Altayca |  | **düs** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -71,7 +80,6 @@ Notlar:
 | Sibirya kolu | Çulımca |  | **çüs** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **yüs** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine yalda (yalda) |
-| | Nogayca | | — | | | | | kök yok: yerine yalda (yalda) |
 | | Salarca | | — | | | | | kök yok: yerine çum (çom) |
 | | Tofaca | | — | | | | | kök yok: yerine eşt (eşt) |
 | | Tuvaca | | — | | | | | kök yok: yerine eşt (eşt) |
@@ -79,7 +87,7 @@ Notlar:
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 22 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 23 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 10 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 6 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 5 tanık

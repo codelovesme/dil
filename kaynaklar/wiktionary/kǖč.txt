@@ -1,0 +1,80 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Nişanyan suggests that it is derived from the root {{m|trk-pro|*kü-|t=to force}} with the suffix {{m|trk-pro|*-iĺč|*-üĺč}}.
+
+===Noun===
+{{head|trk-pro|noun}} {{tlb|trk-pro|Common Turkic}}
+
+# [[force]], [[strength]], [[power]]
+
+====Declension====
+{{trk-cmn-decl-noun|ö}}
+
+====Derived terms====
+{{col|trk-pro
+|[[*kǖče-|*kǖč-e-]]<t:to compel>
+|[[*kǖčle-|*kǖč-le-]]<t:to oppress, use violence>
+|*kǖčgey<t:violent, difficult>
+|[[*kǖčlig|*kǖč-lig]]<t:powerful>
+|[[*kǖčsiz|*kǖč-siŕ]]<t:powerless>
+|[[*kǖčlük|*kǖč-lik]]<t:strength>
+}}
+
+====Descendants====
+{{top3}}
+* Arghu
+** {{desc|klj|kîç|kü̂ç}}
+* Oghuz
+** {{desctree|trk-oat|-}}
+*** {{desc|az|güc}}
+*** {{desctree|ota|گوچ|tr=güç}}
+** {{desc|slr|küş}}
+** {{desc|tk|güýç}}
+* Karluk
+** {{desc|xqa|كُوجْ|tr=kǖč}}
+** {{desc|zkh|كوچ|tr=küč}}
+*** {{desc|chg|كوچ|tr=küç}}
+**** {{desc|ug|كۈچ}}
+**** {{desc|uz|kuch}}
+*** {{desc|ar|كُوج|bor=1}}
+*** {{desc|fa|کوچ|tr=kuč|bor=1}}
+* {{desc|qwm|كوچ|tr=küč}}
+** North Kipchak
+*** {{desc|ba|көс}}
+*** {{desc|tt|көч}}
+** West Kipchak
+*** {{desc|crh|küç}}
+*** {{desc|krc|кюч}}
+*** {{desc|kdr|küč}}
+*** {{desc|kum|гюч}}
+** Central Kipchak
+*** {{desc|kaa|kúsh}}
+*** {{desc|kk|күш}}
+*** {{desc|nog|куьш}}
+** East Kipchak
+*** {{desc|ky|күч}}
+*** {{desc|alt|кӱч}}
+* Siberian:
+** {{desc|otk|𐰚𐰇𐰲|ts=küč}}
+** {{desc|oui|𐽷𐽳𐽶𐽽|ts=küč}}
+** Northern Siberian:
+*** {{desc|dlg|күүс|tr=küüs}}
+*** {{desc|sah|күүс}}
+** Southern Siberian:
+*** Yenisei Turkic:
+**** {{desc|kjh|кӱс}}
+**** {{desc|cjs|кӱш|tr=küš}}
+*** Sayan Turkic:
+**** {{desc|tyv|күш}}
+**** {{desc|kim|күш|tr=küš}}
+*** {{desc|atv|кӱш}}
+* {{desc|xgn-pro|*küčün|bor=1}}
+** {{desc|xng|ᠬᠦᠴᠦᠨ}} {{see desc}}
+* {{desc|mis-rou|tr=*küǰü|bor=1}}
+{{bottom}}
+
+===References===
+* {{R:trk:Clauson|entry=kü:ç|page=693}}
+* {{R:tr:Nishanyan|güç}}

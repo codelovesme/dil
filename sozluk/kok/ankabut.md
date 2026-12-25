@@ -1,6 +1,6 @@
 # ankabut
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ankabut.yaml`](ankabut.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ankabut.yaml`](ankabut.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** örümcek
 - **Köken:** alıntı:ar

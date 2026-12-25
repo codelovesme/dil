@@ -12,8 +12,8 @@ etimoloji: yap- 'yapmak, örtmek'; Kırım Tatarcasında ve Türkiye Türkçesin
   'kapamak, örtmek, inşa etmek'; 'yapmak, etmek' anlamına genişlemesi 13. yüzyıldan sonradır ve Oğuzcaya
   özgüdür (Nişanyan). Öbür dillerde hâlâ 'örtmek'tir. Türkçe ve Azerbaycanca dışındaki dillerin çoğunda
   'kapamak' için bugün de asıl fiildir.
-kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan; gronbech-kuman; yeni-tarama-sozlugu;
-  clauson; dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce
+kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan; gronbech-kuman; yeni-tarama-sozlugu; clauson;
+  dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce
 
 taniklar:
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: yap, kaynak: clauson; dankoff-kelly; elegant-lexicon, atif: 'Clauson s. 871; Dankoff & Kelly 1985, dizin, madde yap- 469; Elegant Lexicon, "close": yap', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly, elegant-lexicon], anlam: [clauson, dankoff-kelly, elegant-lexicon]}}
@@ -69,6 +69,10 @@ taniklar:
   - {dil: uum, bicim: yap, yazi: йап, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": йап', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: uzb, bicim: yop, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''close'': yopmoq; Elegant Lexicon, "close": yop; apertium-uzb.uzb.lexc: anlamı "to close"; UD_Uzbek-UzUDT/UT: baş biçim', anlam: kapamak, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, apertium]}}
   - {dil: nog, bicim: yab, yazi: яб, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "close": яб', anlam: kapamak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yap, atif: 'Clauson 1972, madde yap-; M I 14, 8 (yapdılar yaratdılar)', anlam: 'yapmak, kurmak', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: yap, atif: 'Clauson 1972, madde yap- (Kaş. III 57: er tam yaptı ''adam duvar yaptı'')', anlam: 'yapmak, kurmak', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: yap, atif: 'Clauson 1972, madde yap-; Qutb 68', anlam: 'yapmak, kurmak', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: yap, atif: 'Clauson 1972, madde yap-; İd. 90', anlam: 'yapmak, kurmak; örtmek', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   aze: yerine et (et)

@@ -5,7 +5,7 @@
 - **Anlam:** Yedi (sayı).
 - **İngilizce:** seven
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %87 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 

@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: egele
+anlam: başlamak (Tuvaca)
+koken: alıntı:mn
+kavramlar:
+- basla
+etimoloji: Tuvaca эгеле-; Wiktionary Ana Moğolca *eke 'anne' köküne ve Moğolca эхлэх 'başlamak' kelimesine
+  bağlar.
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: tyv, bicim: egele, yazi: эгеле, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: sözlükte var; Wiktionary, ''эгелээр'' maddesi: ''to begin, start''', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine başla (başla)
+  gag: yerine başla (başla)
+  aze: yerine başla (başla)
+  tuk: yerine başla (başla)
+  crh: yerine başla (başla)
+  kum: yerine başla (başla)
+  krc: yerine başlan (başla)
+  nog: yerine basla (başla)
+  kaz: yerine basta (başla)
+  kaa: yerine basla (başla)
+  kir: yerine başta (başla)
+  tat: yerine başla (başla)
+  bak: yerine başla (başla)
+  uzb: yerine boşla (başla)
+  uig: yerine başla (başla)
+  alt: yerine başta (başla)
+  chv: yerine puşla (başla)
+  sah: yerine sağalaa (sağalaa)
+tarihi_yok: {}

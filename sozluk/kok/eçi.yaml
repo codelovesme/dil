@@ -1,0 +1,50 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: eçi
+anlam: ağabey; babanın küçük erkek kardeşi
+koken: türkçe
+ana_turkce: '*ẹči'
+kavramlar:
+- agabey
+- amca
+etimoloji: 'Eski Türkçe eçi: babadan küçük, kişiden büyük yakın erkek akraba. Orta çağda yerini Moğolca
+  ağa aldı (Clauson, 1 éçi:). StarLing *ĕčej kümesinde Sibirya biçimleriyle birleştirir.'
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-madde; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: eçi, atif: 'Clauson 1972, madde 1 éçi:; I E 6; PP; O. Kır. Mal. 6, 2', not: 'Göktürkçede ''babadan küçük, kişiden büyük erkek akraba'': hem ağabey hem amca. Budacı Uygurcada yalnız ''ağabey''.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: eçi, atif: 'Wilkens 2021, madde 1 eči (älterer Bruder)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: eçi, atif: 'Dankoff & Kelly 1985, dizin, Kinship: elder brother eči; Clauson 1972, madde 1 éçi: (Kaş. I 87)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: kjh, bicim: aca, yazi: aǯa, kaynak: starling, atif: 'StarLing turcet, *ĕčej', anlam: ağabey; amca, not: Tek kaynak. Clauson kuzeydoğudaki aça biçimlerinin bir kısmının Moğolca olabileceğini söyler., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: aça, yazi: ača, kaynak: starling, atif: 'StarLing turcet, *ĕčej', anlam: ağabey; amca, not: Tek kaynak; kalın ünlü için Hakasçadaki not geçerli., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: atv, bicim: aca, yazi: aǯa, kaynak: starling, atif: 'StarLing turcet, *ĕčej', anlam: ağabey, not: 'Tek kaynak; StarLing ''Lebed'' ağzı (aǯɨ, aǯa) der; kalın ünlü için Hakasçadaki not geçerli.', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kim, bicim: aca, yazi: aǯa, kaynak: starling, atif: 'StarLing turcet, *ĕčej', anlam: ağabey; baba, not: Tek kaynak; kalın ünlü için Hakasçadaki not geçerli., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: piççe, yazi: пичче, kaynak: apertium; wiktionary-madde, atif: 'apertium-chv.chv.lexc: anlamı "старший брат"; apertium-tur-chv: ağabey → пичче; Wiktionary, ача maddesi', anlam: ağabey; amca, not: Wiktionary (ача maddesi) *eči kökünden gelen ача ile ilişkili sayar; p-'nin kaynağını açıklamaz. Miras olduğu kesin değil., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [apertium, wiktionary-madde]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: eçi, atif: 'Clauson 1972, madde 1 éçi:; Göktürk I E 16, II E 14 (eçim kağan)', anlam: babanın küçük erkek kardeşi; ağabey, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 12-13, metin: Orta Asya Kur'an Tefsiri, bicim: eçi, kaynak: clauson, atif: 'Clauson 1972, madde 1 éçi:; Tef. 86', anlam: amca, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: eçi, atif: 'Clauson 1972, madde 1 éçi:; İd. 9; Bul. 9, 3', anlam: amca, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chv, bicim: muçi, yazi: мучи, kaynak: wiktionary-sozluk; apertium; northeuralex; wiktionary-madde, atif: 'Wiktionary, ''uncle'' maddesinin çeviri tablosu; apertium-chv.chv.lexc: sözlükte var; apertium-tur-chv: amca → мучи; NorthEuraLex 208_uncle; Wiktionary, мучи maddesi', anlam: babanın ağabeyi, not: 'мӑн ''büyük'' + *ẹči (Wiktionary; Fedotov, Yegorov).', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, northeuralex, wiktionary-madde], anlam: [wiktionary-sozluk, northeuralex, wiktionary-madde]}}
+  - {dil: chv, bicim: piççe, yazi: пичче, kaynak: wiktionary-sozluk; northeuralex, atif: 'Wiktionary, ''uncle'' maddesinin çeviri tablosu; NorthEuraLex 208_uncle', anlam: amca; ağabey, not: eçi ile ilişkisi kesin değil (bkz. ağabey)., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, northeuralex], anlam: [wiktionary-sozluk, northeuralex]}}
+  - {dil: kjh, bicim: aca, yazi: aǯa, kaynak: starling, atif: 'StarLing turcet, *ĕčej', anlam: amca; ağabey, not: Tek kaynak; kalın ünlülü biçim Moğolca olabilir (Clauson)., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: aça, yazi: ača, kaynak: starling, atif: 'StarLing turcet, *ĕčej', anlam: amca; ağabey, not: Tek kaynak; kalın ünlülü biçim Moğolca olabilir (Clauson)., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tur: yerine ağabey (aga)
+  gag: yerine aga (aga)
+  tuk: yerine aga (aga)
+  crh: yerine ağa (aga)
+  kum: yerine ağa (aga)
+  nog: yerine ağa (aga)
+  kaz: yerine ağa (aga)
+  kaa: yerine ajağa (aga)
+  kir: yerine bayke (bayke)
+  tat: yerine abıy (abıy)
+  bak: yerine ağay (aga)
+  uzb: yerine aka (aga)
+  uig: yerine aka (aga)
+  ybe: yerine aka (aga)
+  alt: yerine aga (aga)
+  tyv: yerine akı (aga)
+  sah: yerine ubay (ubay)
+  dlg: yerine ubay (ubay)
+  aze: yerine böyük kardaş (karındaş)
+tarihi_yok: {}

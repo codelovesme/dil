@@ -1,6 +1,6 @@
 # be
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`be.yaml`](be.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`be.yaml`](be.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kısrak
 - **Ana Türkçe:** *bē
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kisrak](../temel/kisrak.yaml)
 - **Etimoloji:** Ana Türkçe *bē 'kısrak' (Clauson s. 291; Räsänen s. 75; Wiktionary, биэ ve бээ maddeleri). Tatarintsev (бе maddesi) Çinceden alıntı önerisini inandırıcı bulmaz. Kaşgarlı'nın Türkler için verdiği sözdür, Oğuzlar kısrak der (Dankoff ve Kelly, madde 535).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kısrak](../temel/kisrak.md) | En çok topluluğun kullandığı | be | be |
 
 ## Kapsam
 

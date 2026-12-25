@@ -1,6 +1,6 @@
 # ek-ta-gec
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ta-gec.yaml`](ek-ta-gec.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ta-gec.yaml`](ek-ta-gec.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "yakın geçmiş zaman eki"
 - **Köken:** türkçe

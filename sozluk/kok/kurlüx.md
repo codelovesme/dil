@@ -1,6 +1,6 @@
 # kurlüx
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kurlüx.yaml`](kurlüx.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kurlüx.yaml`](kurlüx.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaş
 - **Köken:** belirsiz

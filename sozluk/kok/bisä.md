@@ -1,6 +1,6 @@
 # bisä
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bisä.yaml`](bisä.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bisä.yaml`](bisä.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
 - **Köken:** belirsiz

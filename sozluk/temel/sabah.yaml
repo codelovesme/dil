@@ -28,7 +28,8 @@ kokler:
 - kok: tañ
   koken: türkçe
   ana_turkce: '*tāŋ'
-  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; gronbech-kuman;
+    dankoff-kelly
   not: Tanıklar sözlük maddesinde (sozluk/kok/tañ.yaml).
   tarihi:
     otk: tañ

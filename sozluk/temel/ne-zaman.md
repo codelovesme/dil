@@ -5,7 +5,7 @@
 - **Anlam:** Zamanı soran soru sözü.
 - **İngilizce:** when
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kaçan](../kok/kaçan.md) | türkçe | 1.05 (*kaçan*) | Kırım Tatarcası %0 | Ana Türkçe (2 hat) | ~161 milyon (%83, *kaçan*) | *kačan |
+| [kaçan](../kok/kaçan.md) | türkçe | 1.06 (*kaçan*) | Kırım Tatarcası %0 | Ana Türkçe (2 hat) | ~161 milyon (%83, *kaçan*) | *kačan |
 | ne zaman | alıntı:fa | seçilemez | | | |  |
 
 **Büyük topluluklarda *kaçan* biçiminin anlaşılırlığı:** Kırım Tatarcası %0, Türkiye Türkçesi %24, Çuvaşça %85, Sahaca %85, Gagavuzca %90, Tatarca %92, Özbekçe %93, Başkurtça %95, Kazakça %95, Tuvaca %95, Azerbaycan Türkçesi %95, Türkmence %95, Karakalpakça %95, Kumukça %100, Karaçay-Malkarca %100, Sibirya Tatarcası %100, Kırgızca %100, Uygurca %100.
@@ -42,12 +42,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kaçaan | kaçaan | kaçaan | kaçaan |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | haçan | haçan | haçan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | haçan | haçan | açan |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | açan | haçan | açan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | haçan | haçan | açan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | haçan | haçan | haçan | ne zaman |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | haçan | haçan | haçan | ne zaman |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | açan | açan | açan | açan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | açan | açan | açan | açan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | açan ↑ | haçan ↑ | açan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | haçan ↑ | haçan ↑ | açan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | haçan | haçan | haçan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | haçan | haçan | haçan | haçan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | haçan | haçan | haçan | haçan |

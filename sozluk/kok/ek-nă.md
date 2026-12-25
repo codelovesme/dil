@@ -1,6 +1,6 @@
 # ek-nă
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-nă.yaml`](ek-nă.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-nă.yaml`](ek-nă.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "geçmiş sıfat-fiil eki -nĂ"
 - **Köken:** türkçe

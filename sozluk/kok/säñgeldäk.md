@@ -1,6 +1,6 @@
 # säñgeldäk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`säñgeldäk.yaml`](säñgeldäk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`säñgeldäk.yaml`](säñgeldäk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beşik
 - **Köken:** belirsiz

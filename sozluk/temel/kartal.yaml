@@ -31,8 +31,8 @@ kokler:
       tercih: 0.25
 - kok: kartal
   koken: türkçe
-  ana_turkce: '*kartal'
-  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan
+  ana_turkce: '*Kạ̄rt-'
+  kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; starling; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/kartal.yaml).
   bicimler:
     aze: kartal
@@ -40,6 +40,9 @@ kokler:
     gag: kartal
     tur: kartal
     uum: xartalxuş
+  kayma: alaca, benekli; doğan (Clauson s. 648, kartal; StarLing *Kạ̄rt- 'doğan, atmaca').
+  tarihi:
+    qwm: kartal
 - kok: bürküt
   koken: türkçe
   ana_turkce: '*bürküt'
@@ -69,13 +72,15 @@ kokler:
     soyot: esir
     tyv: ezir
 - kok: kıran
-  koken: belirsiz
-  kaynak: elegant-lexicon
+  koken: türkçe
+  ana_turkce: '*Kır(g)an'
+  kaynak: elegant-lexicon; dybo-2013; starling; rasanen; estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/kıran.yaml).
   bicimler:
     kaz:
       bicim: kıran
       tercih: 0.5
+  kayma: avcı kuş; doğan, atmaca (Dybo 2013, s. 150; StarLing *Kɨŕ-, *Kɨragan).
 - kok: xotoy
   koken: belirsiz
   kaynak: northeuralex; elegant-lexicon

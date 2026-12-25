@@ -1,6 +1,6 @@
 # yul
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yul.yaml`](yul.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yul.yaml`](yul.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "kalmak"
 - **Köken:** türkçe

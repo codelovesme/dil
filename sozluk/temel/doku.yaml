@@ -6,7 +6,8 @@ kokler:
 - kok: toku
   koken: türkçe
   ana_turkce: '*tokï-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly; nehcul-feradis-seker; seyh-suleyman-durgut;
+    toparli-kipcak
   not: Tanıklar sözlük maddesinde (sozluk/kok/toku.yaml).
   tarihi:
     otk: tokı
@@ -26,6 +27,18 @@ kokler:
     tuk: doka
     uig: toku
     uzb: toki
+    kdr:
+      bicim: tuxu
+      tercih: 0.5
+    kir:
+      bicim: toku
+      tercih: 0.5
+    nog:
+      bicim: tokı
+      tercih: 0.5
+    tat:
+      bicim: tuku
+      tercih: 0.5
 - kok: sok
   koken: türkçe
   ana_turkce: '*sok-'

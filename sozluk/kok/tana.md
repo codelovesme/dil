@@ -1,6 +1,6 @@
 # tana
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tana.yaml`](tana.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tana.yaml`](tana.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bir iki yaşında buzağı, dana
 - **Ana Türkçe:** *tāna

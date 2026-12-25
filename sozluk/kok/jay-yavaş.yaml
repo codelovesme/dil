@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: jay-yavaş
+anlam: yavaş; sakin, sıradan
+koken: belirsiz
+kavramlar:
+- yavas
+etimoloji: Kıpçak dillerinin ortak sözü; kökenini açıklayan kaynak görülmedi.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: kir, bicim: jay, yazi: жай, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur-kir: yavaş; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: jay, yazi: жай, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: jay, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: yay, yazi: яй, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  krc: yerine akırın (akru)
+  crh: yerine yavaş (yavaş)
+  tat: yerine äkren (akru)
+  kdr: yerine arkıtın (akru)
+  alt: yerine akkırın (akru)
+  kjh: yerine aaırın (akru)
+  cjs: yerine ağırın (akru)
+  sah: yerine bıtaan (bıtaan)
+  tur: yerine yavaş (yavaş)
+  aze: yerine yavaş (yavaş)
+  gag: yerine yavaş (yavaş)
+  tuk: yerine hayal (hayal-yavaş)
+  kum: yerine asta (asta)
+  chv: yerine xullen (xullen)
+  uzb: yerine asta (asta)
+  uig: yerine asta (asta)
+  tyv: yerine oojum (oojum)
+tarihi_yok: {}

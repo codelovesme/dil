@@ -6,7 +6,7 @@ kokler:
 - kok: ığaç
   koken: türkçe
   ana_turkce: '*ïgač'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
   not: Tanıklar sözlük maddesinde (sozluk/kok/ığaç.yaml).
   tarihi:
     otk: ığaç
@@ -35,6 +35,21 @@ kokler:
     tyv: ıyaş
     uig: yağaç
     sty-baraba: ağac
+    crh:
+      bicim: ağaç
+      tercih: 0.5
+    krc:
+      bicim: ağaç
+      tercih: 0.5
+    kum:
+      bicim: ağaç
+      tercih: 0.5
+    nog:
+      bicim: ağaş
+      tercih: 0.5
+    ybe:
+      bicim: yığaş
+      tercih: 0.5
 - kok: terek
   koken: türkçe
   ana_turkce: '*terek'

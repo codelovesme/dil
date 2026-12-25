@@ -1,6 +1,6 @@
 # kindik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kindik.yaml`](kindik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kindik.yaml`](kindik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "göbek"
 - **Ana Türkçe:** *kindik
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gobek](../temel/gobek.yaml)
 - **Etimoloji:** kindik 'göbek' (kin 'göbek' + -dik). Eski Uygurcadan beri; Kıpçak, Karluk, Kırgız ve Sibirya dillerinde; Türkiye ağızlarında 'göbek bağı'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [göbek](../temel/gobek.md) | En çok topluluğun kullandığı | kindik | kindik |
+| [göbek](../temel/gobek.md) | Ana Türkçe tahmini | kindik | kindik |
+| [göbek](../temel/gobek.md) | En çok kişinin anladığı | kindik | kindik |
 
 ## Kapsam
 

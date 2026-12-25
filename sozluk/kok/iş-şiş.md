@@ -1,6 +1,6 @@
 # iş-şiş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`iş-şiş.yaml`](iş-şiş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`iş-şiş.yaml`](iş-şiş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "şişmek"
 - **Ana Türkçe:** *iš-

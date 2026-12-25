@@ -1,6 +1,6 @@
 # bu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bu.yaml`](bu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bu.yaml`](bu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yakındakini gösteren işaret zamiri ("bu")
 - **Ana Türkçe:** *bu (eğik gövde *mun-)
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bu](../temel/bu.yaml)
 - **Etimoloji:** Ana Türkçe *bu; eğik durumlar en eski metinlerden beri m-'li gövdeden kurulur (muni, muñar, munda), b- > m- değişimi genizsil ünsüzün etkisiyledir. Bugün Türkiye Türkçesi bunu, burada gibi b-'li eğik biçimleri genelleştirmiştir; Özbekçe ve Uygurca munda ~ bunda ikiliğini korur. Kazakça, Karakalpakça ve Başkurtçada -l eklenmiş biçim (bul, bıl), Güney Sibirya'da başta p- (pu, po), Sayan'da o (bo).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bu](../temel/bu.md) | En çok topluluğun kullandığı | bu | bu |
+| [bu](../temel/bu.md) | Ana Türkçe tahmini | bu | bu |
+| [bu](../temel/bu.md) | En çok kişinin anladığı | bu | bu |
 
 ## Kapsam
 

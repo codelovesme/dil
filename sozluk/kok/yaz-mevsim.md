@@ -1,6 +1,6 @@
 # yaz-mevsim
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaz-mevsim.yaml`](yaz-mevsim.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaz-mevsim.yaml`](yaz-mevsim.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yaz mevsimi; ilkbahar
 - **Ana Türkçe:** *yāŕ
@@ -8,6 +8,15 @@
 - **Kavramlar:** [yaz-mevsim](../temel/yaz-mevsim.yaml), [ilkbahar](../temel/ilkbahar.yaml)
 - **Etimoloji:** Ana Türkçe *yāŕ 'ilkbahar, yaz' (Clauson s. 982-983; Wiktionary, Kazakça жаз, Tatarca яз ve Çuvaşça ҫур maddeleri). Eski Türkçede yaz ile yay iki ayrı mevsim adıdır, ama kaynaklar hangisinin yaz, hangisinin ilkbahar olduğunda tutarsızdır (Nişanyan). Bugün Türkçe, Kazakça ve Özbekçede 'yaz', Azerbaycanca, Türkmence, Tatarca ve Başkurtçada 'ilkbahar' demektir. Çuvaşça şur düzenli r taşır. yaz- 'yazı yazmak' ayrı bir köktür.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ilkbahar](../temel/ilkbahar.md) | En çok topluluğun kullandığı | yaz | yaz |
+| [ilkbahar](../temel/ilkbahar.md) | Ana Türkçe tahmini | yaz | yaz |
+| [ilkbahar](../temel/ilkbahar.md) | En çok kişinin anladığı | yaz | yaz |
+| [yaz](../temel/yaz-mevsim.md) | En çok kişinin anladığı | yaz | yaz |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # kir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kir.yaml`](kir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kir.yaml`](kir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** girmek
 - **Ana Türkçe:** *kīr-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gir](../temel/gir.yaml)
 - **Etimoloji:** Ana Türkçe *kīr- 'girmek'. Oğuz dillerinde ve Kumukçada k- > g- (gir-); Türkmencede uzun ünlü korunur (gīr-). Başkurt ve Tatarcada i > e (ker-); bu iki dilde günlük kelime daha çok in-'dir (en- kökü).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gir-](../temel/gir.md) | En çok topluluğun kullandığı | kir | kir |
+| [gir-](../temel/gir.md) | Ana Türkçe tahmini | kir | kir |
+| [gir-](../temel/gir.md) | En çok kişinin anladığı | kir | kir |
 
 ## Kapsam
 

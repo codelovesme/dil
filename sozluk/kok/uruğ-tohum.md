@@ -1,6 +1,6 @@
 # uruğ-tohum
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uruğ-tohum.yaml`](uruğ-tohum.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uruğ-tohum.yaml`](uruğ-tohum.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tohum"
 - **Ana Türkçe:** *urug
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tohum](../temel/tohum.yaml)
 - **Etimoloji:** Ana Türkçe *urug 'tohum; soy'; Eski Türkçe uruğ. Kıpçak'ta urluk, Kıpçak-Bulgar orlık, Kırgız uruk; Çuvaşça văra. Sayan dillerinde uruğ 'çocuk' anlamına kaymıştır (bkz. çocuk). Kök kimliği o kayıttan ayrılsın diye uruğ-tohum.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tohum](../temel/tohum.md) | En çok topluluğun kullandığı | uruğ | uruğ |
+| [tohum](../temel/tohum.md) | Ana Türkçe tahmini | uruğ | uruğ |
+| [tohum](../temel/tohum.md) | En çok kişinin anladığı | uruğ | **uru** |
 
 ## Kapsam
 

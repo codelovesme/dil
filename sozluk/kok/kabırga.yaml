@@ -4,11 +4,12 @@ anlam: kaburga; yan
 koken: belirsiz
 kavramlar:
 - kaburga
-etimoloji: Nişanyan Moğolca kabirga 'yan, kaburga' sözünden alıntı sayar; Wiktionary (кабырга, қабырға,
-  kaburga maddeleri) Ana Türkçe *kapur- 'kaburga' kurar. Räsänen (s. 216) yalnız Türk biçimlerini
-  sıralar. Eski Türkçede görülmez, Kumancada vardır. Kaynaklar kök dilinde ayrıldığı için belirsiz
-  yazıldı.
-kaynak: gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; tdk-portal; nisanyan
+etimoloji: 'Kökeni tartışmalı; ESTJa (V 275-276) ortak bir görüş olmadığını yazar. Moğolcadan sayanlar:
+  Clauson (s. 272), Doerfer (TMEN I, no. 267), Poppe, Şçerbak, Nişanyan; Räsänen (s. 216) soru işaretiyle.
+  Dayanakları Moğolca kabisun ''kaburga'' ve sözün Moğol çağından önceki Türkçe metinlerde bulunmaması.
+  Türkçe sayanlar: Brockelmann, StarLing (*KApur-) ve Wiktionary. Uzlaşma olmadığı için belirsiz yazıldı.'
+kaynak: gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; tdk-portal; nisanyan; estja; clauson; rasanen;
+  starling; doerfer-tmen
 
 taniklar:
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: kaburka, kaynak: gronbech-kuman, atif: 'Grønbech, Kuman sözlüğü, madde kaburka', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}

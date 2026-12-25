@@ -1,12 +1,21 @@
 # çıpçık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çıpçık.yaml`](çıpçık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çıpçık.yaml`](çıpçık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** serçe
+- **Ana Türkçe:** *čɨpčɨk
 - **Köken:** türkçe
 - **Kavramlar:** [serce](../temel/serce.yaml)
 - **Etimoloji:** Ortak Türkçe çıpçık ~ çumçuk ~ çımçık 'serçe' (Räsänen s. 109); kuşun sesinden türemiş görünür. Karahanlıca çıpçırga (Dankoff ve Kelly, madde 552) aynı ses kökündendir; eşleme bizimdir.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [serçe](../temel/serce.md) | En çok topluluğun kullandığı | çıpçık | çıpçık |
+| [serçe](../temel/serce.md) | Ana Türkçe tahmini | çıpçırga | **çıpçırğa** |
+| [serçe](../temel/serce.md) | En çok kişinin anladığı | jımçık | **çımçık** |
 
 ## Kapsam
 

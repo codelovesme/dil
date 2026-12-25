@@ -1,6 +1,6 @@
 # sahıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sahıl.yaml`](sahıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sahıl.yaml`](sahıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tilki
 - **Ana Türkçe:** *yāĺïl

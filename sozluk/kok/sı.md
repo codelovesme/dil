@@ -1,6 +1,6 @@
 # sı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sı.yaml`](sı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sı.yaml`](sı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kırmak"
 - **Ana Türkçe:** *sï-
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kir-fiil](../temel/kir-fiil.yaml)
 - **Etimoloji:** Eski Türkçe sı- 'kırmak' (sın- ve sındır- bundan). Eski Uygurca, Sarı Uygur ve Halaççada; Tuva ve Tofa sık-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kır-](../temel/kir-fiil.md) | Ana Türkçe tahmini | sı | sı |
 
 ## Kapsam
 

@@ -1,12 +1,13 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: tümük
 anlam: düğüm
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - dugum
-etimoloji: 'Sahaca ve Dolganca tümük ''düğüm'': Sahaca tüm- ''bağlamak, toplamak'' fiilinden (Wiktionary,
-  түмүк maddesi). Fiilin daha eski kökeni bulunamadı.'
-kaynak: elegant-lexicon; northeuralex
+etimoloji: Sahaca tüm- 'düğüm atmak, bağlamak' fiilinden (Wiktionary, түмүк maddesi); bu fiil Ana Türkçe
+  *tüg- 'düğümlemek' kökündendir (Räsänen s. 503; StarLing *düg-, Dolganca tümük ile). Türkçe düğüm ile
+  aynı fiilden, ayrı ekle.
+kaynak: elegant-lexicon; northeuralex; rasanen; starling; wiktionary-madde
 
 taniklar:
   - {dil: dlg, bicim: tümük, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "knot": tümük', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

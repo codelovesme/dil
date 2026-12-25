@@ -64,7 +64,7 @@ kokler:
 - kok: abuçka
   koken: türkçe
   ana_turkce: '*abučka'
-  kaynak: elegant-lexicon; northeuralex; wiktionary-madde; tatarintsev-tuvaca
+  kaynak: elegant-lexicon; northeuralex; wiktionary-madde; tatarintsev-tuvaca; clauson; estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/abuçka.yaml).
   bicimler:
     duha: aşşak
@@ -74,9 +74,11 @@ kokler:
       bicim: upăşka
       miras: true
     tyv: aşak
+  kayma: asıl anlamı 'yaşlı adam'; 'koca' anlamı sonradan gelişmiştir (Clauson, madde avıçğa; ESTJa I
+    60).
 - kok: öbögön
-  koken: belirsiz
-  kaynak: elegant-lexicon
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/öbögön.yaml).
   bicimler:
     alt: öbögön
@@ -102,7 +104,7 @@ kokler:
 - kok: küdegü
   koken: türkçe
   ana_turkce: '*küdegü'
-  kayma: "asıl anlamı 'güveyi' (Clauson s. 703; Wiktionary *küdägü)."
+  kayma: asıl anlamı 'güveyi' (Clauson s. 703; Wiktionary *küdägü).
   kaynak: clauson; elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/küdegü.yaml).
   bicimler:
@@ -148,7 +150,7 @@ kokler:
       tercih: 0.5
 - kok: yoldaş
   koken: türkçe
-  kaynak: elegant-lexicon
+  kaynak: elegant-lexicon; dankoff-kelly; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium; wiktionary-sozluk
   not: Tanıklar sözlük maddesinde (sozluk/kok/yoldaş.yaml).
   bicimler:
     tuk:

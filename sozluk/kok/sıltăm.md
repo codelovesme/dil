@@ -1,6 +1,6 @@
 # sıltăm
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sıltăm.yaml`](sıltăm.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sıltăm.yaml`](sıltăm.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "sağ (yön)"
 - **Köken:** türkçe

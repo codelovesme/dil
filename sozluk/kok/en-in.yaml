@@ -1,0 +1,48 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: en-in
+anlam: inmek, aşağı gitmek
+koken: türkçe
+ana_turkce: '*ēn-'
+kavramlar:
+- in-fiil
+etimoloji: Eski Türkçe é:n-. Çuvaşça ан- düzenli karşılıktır (StarLing). Başkurt, Tatar ve Kazak Türkçesindeki
+  in-/en- 'girmek' (sözlükte en-gir) StarLing'e göre aynı köktür.
+kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: en, atif: 'Wilkens 2021, madde en-: “absteigen, hinabsteigen, herabsteigen”', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: en, atif: 'Clauson 1972, madde é:n-; Köl Tigin D 12', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: en, atif: 'Dankoff & Kelly, dizin en-, s. 94: “come down”', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: en, atif: 'Clauson 1972, madde é:n-; KB 1049', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: en, atif: 'Grønbech, Kuman sözlüğü, madde en-; 18, 7-9 (''descendere'')', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: en, atif: 'Clauson 1972, madde é:n-; İd. 23', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: en, atif: 'Clauson 1972, madde é:n-; MN 137', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: en, atif: 'Clauson 1972, madde é:n-; San. 115r. 12', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: in, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: anlamı "go down"; NorthEuraLex 712_dropdescend; Wiktionary, ''descend'' maddesinin çeviri tablosu; StarLing turcet, *ēn-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: aze, bicim: en, kaynak: apertium; northeuralex; wiktionary-sozluk; starling, atif: 'apertium-aze.aze.lexc: sözlükte var; NorthEuraLex 712_dropdescend; Wiktionary, ''descend'' maddesinin çeviri tablosu; StarLing turcet, *ēn-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, starling], anlam: [northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: gag, bicim: in, kaynak: apertium; starling, atif: 'apertium-gag.gag.lexc: sözlükte var; StarLing turcet, *ēn-', not: StarLing yin- (jin-)., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tuk, bicim: in, kaynak: apertium; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "to descend"; StarLing turcet, *ēn-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: crh, bicim: en, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: in', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kdr, bicim: en, kaynak: starling, atif: 'StarLing turcet, *ēn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kum, bicim: in, kaynak: starling, atif: 'StarLing turcet, *ēn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: nog, bicim: en, kaynak: starling, atif: 'StarLing turcet, *ēn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kaa, bicim: en, yazi: en, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; StarLing turcet, *ēn-', not: Günlük kelime tús-., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kjh, bicim: in, kaynak: starling, atif: 'StarLing turcet, *ēn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: en, kaynak: starling, atif: 'StarLing turcet, *ēn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: en, kaynak: starling, atif: 'StarLing turcet, *ēn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: en, kaynak: starling, atif: 'StarLing turcet, *ēn-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: an, yazi: ан, kaynak: apertium; starling, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: in; apertium-tat-chv: төш; StarLing turcet, *ēn-', not: e > a düzenli., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+
+yok:
+  kaz: yerine tüs (tüş)
+  kir: yerine tüş (tüş)
+  tat: yerine töş (tüş)
+  bak: yerine töş (tüş)
+  uzb: yerine tuş (tüş)
+  uig: yerine çüş (tüş)
+  krc: yerine tüş (tüş)
+  tyv: yerine düş (tüş)
+  sah: yerine tüs (tüş)
+  dlg: yerine tüs (tüş)
+  ybe: yerine tüs (tüş)
+tarihi_yok: {}

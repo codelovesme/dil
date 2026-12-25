@@ -5,7 +5,7 @@
 - **Anlam:** Üzerinde gidilen yol.
 - **İngilizce:** road, way
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yol](../kok/yol.md) | türkçe | 1.05 (*yol*) | Tuvaca %21 | Ana Türkçe (2 hat) | ~188 milyon (%97, *yol*) | *yōl |
-| [oruk](../kok/oruk.md) | türkçe | -0.32 (*oruk*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~44 milyon (%23, *oruk*) |  |
+| [yol](../kok/yol.md) | türkçe | 1.04 (*yol*) | Tuvaca %21 | Ana Türkçe (2 hat) | ~188 milyon (%97, *yol*) | *yōl |
+| [oruk](../kok/oruk.md) | türkçe | -0.32 (*oruk*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~34 milyon (%18, *oruk*) |  |
 
 - ⚠ Halaçça'daki *yol* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 

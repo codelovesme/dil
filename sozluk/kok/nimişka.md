@@ -1,6 +1,6 @@
 # nimişka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`nimişka.yaml`](nimişka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`nimişka.yaml`](nimişka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** niçin
 - **Köken:** belirsiz

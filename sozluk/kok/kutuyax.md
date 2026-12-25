@@ -1,6 +1,6 @@
 # kutuyax
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kutuyax.yaml`](kutuyax.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kutuyax.yaml`](kutuyax.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** fare
 - **Köken:** belirsiz

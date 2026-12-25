@@ -6,11 +6,13 @@ kokler:
 - kok: tün
   koken: türkçe
   ana_turkce: '*tün'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/tün.yaml).
   tarihi:
     qwm: tün
     otk: tün
+    xqa: tün
+    chg: tün
   bicimler:
     bak: tön
     dlg: tüün
@@ -33,7 +35,7 @@ kokler:
 - kok: keçe
   koken: türkçe
   ana_turkce: '*kēčä'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly
   not: Tanıklar sözlük maddesinde (sozluk/kok/keçe.yaml).
   bicimler:
     aze: gecä
@@ -49,6 +51,9 @@ kokler:
     tur: gece
     tuk: giçe
     uzb: keça
+  tarihi:
+    xqa: keçe
+    qwm: keçe
 - kok: şĕr
   koken: türkçe
   kaynak: savelyev-turkic

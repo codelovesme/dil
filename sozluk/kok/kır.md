@@ -1,6 +1,6 @@
 # kır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kır.yaml`](kır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kır.yaml`](kır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kır, sırt"
 - **Köken:** türkçe

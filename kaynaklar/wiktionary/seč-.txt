@@ -1,0 +1,38 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Potentially an alternate form of {{l|trk-pro|*sälᶴ-|t=to untie}}.<ref>{{R:trk:Clauson|entry=seç-|page=794}}</ref><ref>{{R:trk:Clauson|entry=seş-|page=857}}</ref>
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|Common Turkic|transitive}} to [[select]], [[choose]]
+
+=====Related terms=====
+* {{l|trk-pro|*sälᶴ-}}
+
+====Descendants====
+* Common Turkic:
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat}}
+*** {{desc|az|seçmək}}
+*** {{desc|ota}}
+**** {{desc|tr|seçmek}}
+**** {{desc|gag|seçmek}}
+** {{desc|tk|seçmek}}
+* Kypchak:
+** Caspian
+*** {{desc|kk|шешу}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|чечүү}}
+*** {{desc|alt|чечер}}
+* Karluk:
+** {{desc|xqa|tr=sečmēk}}
+* Siberian:
+** {{desc|oui|tr=seč-}}
+{{bottom}}
+
+===References===
+{{reflist}}

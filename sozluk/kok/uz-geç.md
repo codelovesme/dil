@@ -1,6 +1,6 @@
 # uz-geç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uz-geç.yaml`](uz-geç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uz-geç.yaml`](uz-geç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** geçmek, önüne geçmek
 - **Ana Türkçe:** *oz-

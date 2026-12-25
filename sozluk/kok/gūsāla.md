@@ -1,6 +1,6 @@
 # gūsāla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`gūsāla.yaml`](gūsāla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`gūsāla.yaml`](gūsāla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buzağı
 - **Köken:** alıntı:fa

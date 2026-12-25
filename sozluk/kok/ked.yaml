@@ -1,0 +1,55 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ked
+anlam: giymek
+koken: türkçe
+ana_turkce: '*ked-'
+kavramlar:
+- giy
+etimoloji: Ana Türkçe *ked- (StarLing *ged-). -d- Oğuz, Kıpçak ve Karluk'ta y, Hakas-Şor ve Sarı Uygurcada
+  z/s, Saha ve Tuvacada t, Halaççada d olur (Clauson; Savelyev).
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; savelyev-turkic; starling; apertium;
+  northeuralex; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ked, atif: 'Wilkens 2021, madde käd-; "anziehen, tragen, giymek"', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ked, atif: 'Clauson 1972, madde ke:d-; TT IV 10, 12; U I 29, 12', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: ked, atif: 'Dankoff & Kelly 1985, dizin, madde käδ- 634; Clauson 1972, madde ke:d-; Kaş. III 441', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: ked, atif: 'Clauson 1972, madde ke:d-; KB 69 (kök al kedip)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: ked, atif: 'Clauson 1972, madde ke:d-; Nahc. 267, 13; Qutb 93-97 (ked-, key-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: key, atif: 'Clauson 1972, madde ke:d-; San. 301v; Vel. 353', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: key, atif: 'Grønbech, Kuman sözlüğü, madde kej-, kij-; 30, 7-9', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: key, atif: 'Clauson 1972, madde ke:d-; İd. 86', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: gey, atif: 'Yeni Tarama Sözlüğü, madde geymek', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: giy, kaynak: savelyev-turkic; apertium; northeuralex; wiktionary-sozluk, atif: 'Savelyev & Robbeets, ''put on'': baskakov1977; iz1992; apertium-tur.tur.lexc: anlamı "wear"; NorthEuraLex 977_puton; Wiktionary, ''wear'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, northeuralex, wiktionary-sozluk], anlam: [savelyev-turkic, apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: gey, yazi: gey, kaynak: savelyev-turkic; apertium; northeuralex; wiktionary-sozluk, atif: 'Savelyev & Robbeets, ''put on'': gusejnov1941; tagiyev2006; apertium-aze.aze.lexc: sözlükte var; NorthEuraLex 977_puton; Wiktionary, ''wear'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, northeuralex, wiktionary-sozluk], anlam: [savelyev-turkic, northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: gey, yazi: geý, kaynak: savelyev-turkic; starling, atif: 'Savelyev & Robbeets, ''put on'': baskakov1968; khamzajev1968; StarLing turcet, *ged-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: gag, bicim: giy, kaynak: savelyev-turkic, atif: 'Savelyev & Robbeets, ''put on'': baskakov1973; radova-karanastas2016', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: klj, bicim: käd, kaynak: savelyev-turkic; starling, atif: 'Savelyev & Robbeets, ''put on'': doerfer1980; StarLing turcet, *ged-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: slr, bicim: kiy, kaynak: savelyev-turkic; starling, atif: 'Savelyev & Robbeets, ''put on'': tenisev1976; StarLing turcet, *ged-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: crh, bicim: kiy, kaynak: savelyev-turkic, atif: 'Savelyev & Robbeets, ''put on'': useinov2007', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kum, bicim: giy, yazi: гий, kaynak: savelyev-turkic; apertium, atif: 'Savelyev & Robbeets, ''put on'': adzijev1992; bammatov1969; apertium-kum.kum.lexc: anlamı "одеться"', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
+  - {dil: krc, bicim: kiy, yazi: кий, kaynak: savelyev-turkic, atif: 'Savelyev & Robbeets, ''put on'': tenisev1989; sujuncev1965', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: kiy, kaynak: savelyev-turkic; starling, atif: 'Savelyev & Robbeets, ''put on'': baskakov1974; StarLing turcet, *ged-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: nog, bicim: kiy, yazi: кий, kaynak: savelyev-turkic; apertium, atif: 'Savelyev & Robbeets, ''put on'': baskakov1963; baskakov1956; apertium-nog.nog.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: kiy, yazi: ки, kaynak: savelyev-turkic; apertium, atif: 'Savelyev & Robbeets, ''put on'': bektaev1995; bekturov2001; apertium-kaz.kaz.lexc: anlamı "wear"; apertium-kaz-rus: надевать, носить', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
+  - {dil: kaa, bicim: kiy, kaynak: savelyev-turkic; apertium, atif: 'Savelyev & Robbeets, ''put on'': baskakov1958; baskakov1967; apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: ки', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: kir, bicim: kiy, yazi: кий, kaynak: savelyev-turkic; apertium, atif: 'Savelyev & Robbeets, ''put on'': judakhin1985; judakhin1957; apertium-kir.kir.lexc: anlamı "put on"; apertium-tur-kir: giy', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
+  - {dil: tat, bicim: kiy, yazi: ки, kaynak: savelyev-turkic; apertium; northeuralex, atif: 'Savelyev & Robbeets, ''put on'': dmitrijev1955; osmanov1966; apertium-tat.tat.lexc: anlamı "to put on"; NorthEuraLex 977_puton', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, northeuralex], anlam: [savelyev-turkic, apertium, northeuralex]}}
+  - {dil: sty-baraba, bicim: käy, kaynak: savelyev-turkic, atif: 'Savelyev & Robbeets, ''put on'': dmitrijeva1981', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: key, yazi: кей, kaynak: savelyev-turkic; apertium; northeuralex; wiktionary-sozluk, atif: 'Savelyev & Robbeets, ''put on'': uraksin1996; uraksin2005; apertium-bak.bak.lexc: sözlükte var; NorthEuraLex 977_puton; Wiktionary, ''wear'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, northeuralex, wiktionary-sozluk], anlam: [savelyev-turkic, northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: kiy, kaynak: savelyev-turkic; apertium; northeuralex; wiktionary-sozluk, atif: 'Savelyev & Robbeets, ''put on'': awde2002; koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; NorthEuraLex 977_puton; Wiktionary, ''dress'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, northeuralex, wiktionary-sozluk], anlam: [savelyev-turkic, northeuralex, wiktionary-sozluk]}}
+  - {dil: uig, bicim: kiy, yazi: كىي, kaynak: savelyev-turkic; apertium, atif: 'Savelyev & Robbeets, ''put on'': nadzip1968; apertium-uig.uig.lexc: sözlükte var; apertium-tur-uig: giy', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: ybe, bicim: kez, kaynak: savelyev-turkic; starling, atif: 'Savelyev & Robbeets, ''put on'': malov1957; tenisev1966; StarLing turcet, *ged-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: alt, bicim: kiy, yazi: кий, kaynak: savelyev-turkic; wiktionary-sozluk, atif: 'Savelyev & Robbeets, ''put on'': baskakov1947; Wiktionary, ''wear'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wiktionary-sozluk], anlam: [savelyev-turkic, wiktionary-sozluk]}}
+  - {dil: atv, bicim: kiy, kaynak: savelyev-turkic, atif: 'Savelyev & Robbeets, ''put on'': baskakov1985', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kjh, bicim: kis, kaynak: savelyev-turkic; starling, atif: 'Savelyev & Robbeets, ''put on'': baskakov1953; subrakova2006; StarLing turcet, *ged-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: cjs, bicim: kes, kaynak: savelyev-turkic; starling, atif: 'Savelyev & Robbeets, ''put on'': kurpesko-tannagaseva1993; StarLing turcet, *ged-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+  - {dil: clw, bicim: käs, kaynak: savelyev-turkic, atif: 'Savelyev & Robbeets, ''put on'': savelyev2015', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tyv, bicim: ket, yazi: кет, kaynak: savelyev-turkic; apertium, atif: 'Savelyev & Robbeets, ''put on'': mongus1988; tenisev1968; apertium-tyv.tyv.lexc: anlamı "надевать"', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
+  - {dil: kim, bicim: ket, kaynak: savelyev-turkic, atif: 'Savelyev & Robbeets, ''put on'': rassadin1971; rassadin2005', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: sah, bicim: ket, yazi: кэт, kaynak: savelyev-turkic; apertium; wiktionary-sozluk, atif: 'Savelyev & Robbeets, ''put on'': pekarskij1907; sleptsov1972; apertium-sah.sah.lexc: anlamı "одевать"; Wiktionary, ''dress'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, wiktionary-sozluk], anlam: [savelyev-turkic, apertium, wiktionary-sozluk]}}
+  - {dil: dlg, bicim: ket, kaynak: savelyev-turkic; starling, atif: 'Savelyev & Robbeets, ''put on'': aksenova1992; stachowski1993; StarLing turcet, *ged-', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, starling], anlam: [savelyev-turkic, starling]}}
+
+yok:
+  chv: yerine tăxăn (tăxăn)
+tarihi_yok: {}

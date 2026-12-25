@@ -1,6 +1,6 @@
 # but
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`but.yaml`](but.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`but.yaml`](but.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "but, bacak"
 - **Ana Türkçe:** *but

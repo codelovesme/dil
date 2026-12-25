@@ -1,6 +1,6 @@
 # kanday
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kanday.yaml`](kanday.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kanday.yaml`](kanday.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "nasıl, ne tür?"; kan- soru gövdesinden
 - **Köken:** türkçe

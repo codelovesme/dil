@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: văy
+anlam: güç, kuvvet
+koken: belirsiz
+kavramlar:
+- guc
+etimoloji: Çuvaşça văy 'güç'. Kökeni baktığımız kaynaklarda bulunamadı.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: chv, bicim: văy, yazi: вӑй, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-chv-tat: көч; Wiktionary, ''strength'' maddesinin çeviri tablosu', not: Köken belirsiz., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine güç (küç)
+  aze: yerine güc (küç)
+  gag: yerine güç (küç)
+  tuk: yerine güyç (küç)
+  slr: yerine küş (küç)
+  klj: yerine küç (küç)
+  crh: yerine küç (küç)
+  kum: yerine güç (küç)
+  krc: yerine küç (küç)
+  kdr: yerine küç (küç)
+  nog: yerine küş (küç)
+  kaz: yerine küş (küç)
+  kaa: yerine küş (küç)
+  kir: yerine küç (küç)
+  alt: yerine küç (küç)
+  tat: yerine köç (küç)
+  bak: yerine kös (küç)
+  uzb: yerine kuç (küç)
+  uig: yerine küç (küç)
+  ybe: yerine kuş (küç)
+  sah: yerine küüs (küç)
+  dlg: yerine küüs (küç)
+  tyv: yerine küş (küç)
+  kim: yerine küş (küç)
+  kjh: yerine küs (küç)
+  cjs: yerine küş (küç)
+  atv: yerine küş (küç)
+tarihi_yok: {}

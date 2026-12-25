@@ -36,6 +36,7 @@ kokler:
     tyv: çüg
 - kok: kanat
   koken: türkçe
+  ana_turkce: '*kanat'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/kanat.yaml).
   bicimler:

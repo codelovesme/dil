@@ -1,6 +1,6 @@
 # safra
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`safra.yaml`](safra.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`safra.yaml`](safra.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öd, safra
 - **Köken:** alıntı:ar

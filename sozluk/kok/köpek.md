@@ -1,6 +1,6 @@
 # köpek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köpek.yaml`](köpek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köpek.yaml`](köpek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "köpek"
 - **Köken:** türkçe

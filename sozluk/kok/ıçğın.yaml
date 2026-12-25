@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ıçğın
+anlam: elinden kaçırmak, yitirmek
+koken: türkçe
+kavramlar:
+- kaybet
+etimoloji: Clauson dönüşlü bir biçim sayar, yalın kökü bilinmiyor. Altay, Hakas, Tuva ve Tatar dillerinde
+  ıçkın-/ısxın-/ışkın- 'elden kaçırmak' olarak yaşar.
+kaynak: clauson; wilkens-eski-uygurca
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ıçğın, atif: 'Clauson 1972, madde ıçğın-; I E 6, I E 13; TT VII 37, 9-10 (tavar ıçğınguçı)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ıçğın, atif: 'Wilkens 2021, madde ıčgın-; "verlieren"', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: ıçğın, atif: 'Clauson 1972, madde ıçğın-; Kaş. I 253', anlam: elinden kaçırmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  tur: yerine kaybet (kaybet)
+  aze: yerine itir (yitür)
+  tuk: yerine yitir (yitür)
+  gag: yerine itir (yitür)
+  uzb: yerine yökot (yokat)
+  kir: yerine jogot (yokat)
+  kaa: yerine joğalt (yokat)
+  tyv: yerine çidir (yitür)
+  sah: yerine süter (yitür)
+  chv: yerine şĕter (yitür)
+  kaz: yerine joğalt (yokat)
+  tat: yerine yugalt (yokat)
+  bak: yerine yuğalt (yokat)
+  uig: yerine yokat (yokat)
+  alt: yerine yogolt (yokat)
+  crh: yerine coy (yod)
+  krc: yerine tas et (tas-kayıp)
+tarihi_yok: {}

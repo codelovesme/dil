@@ -29,7 +29,8 @@ kokler:
 - kok: teñri
   koken: türkçe
   ana_turkce: '*teŋri'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; elegant-lexicon; dankoff-kelly; gronbech-kuman;
+    northeuralex; wiktionary-ana-turkce; tdk-portal; nisanyan
   not: Tanıklar sözlük maddesinde (sozluk/kok/teñri.yaml).
   bicimler:
     kjh: tiger
@@ -38,6 +39,9 @@ kokler:
     alt: teñeri
     kim: deere
     tyv: deer
+    atv:
+      bicim: tegri
+      tercih: 0.5
 - kok: xallaan
   koken: türkçe
   kaynak: savelyev-turkic

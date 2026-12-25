@@ -1,6 +1,6 @@
 # tez
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tez.yaml`](tez.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tez.yaml`](tez.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaçmak
 - **Ana Türkçe:** *täŕ-

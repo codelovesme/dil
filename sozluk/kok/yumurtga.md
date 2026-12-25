@@ -1,6 +1,6 @@
 # yumurtga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yumurtga.yaml`](yumurtga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yumurtga.yaml`](yumurtga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yumurta"
 - **Ana Türkçe:** *yumurtga
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yumurta](../temel/yumurta.yaml)
 - **Etimoloji:** Ana Türkçe *yumurtga; Eski Türkçe yumurtğa. Baştaki y- dillere göre j-, ç-, ñ-, n-, d-, Sahacada s-, Çuvaşçada ş- olur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yumurta](../temel/yumurta.md) | En çok topluluğun kullandığı | yumurtğa | yumurtğa |
+| [yumurta](../temel/yumurta.md) | Ana Türkçe tahmini | yumurtğa | yumurtğa |
+| [yumurta](../temel/yumurta.md) | En çok kişinin anladığı | yumurta | yumurta |
 
 ## Kapsam
 

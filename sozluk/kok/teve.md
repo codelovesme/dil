@@ -1,6 +1,6 @@
 # teve
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teve.yaml`](teve.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teve.yaml`](teve.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** deve
 - **Ana Türkçe:** *tebe
@@ -8,6 +8,14 @@
 - **Kavramlar:** [deve](../temel/deve.yaml)
 - **Etimoloji:** Ana Türkçe *tebe 'deve' (Clauson s. 447; Wiktionary). Nişanyan Moğolca temegen ile eş kökenli sayar; bir dilden ötekine geçtiği gösterilemediği için Türkçe sayıldı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [deve](../temel/deve.md) | En çok topluluğun kullandığı | tävä | **teve** |
+| [deve](../temel/deve.md) | Ana Türkçe tahmini | tävä | tävä |
+| [deve](../temel/deve.md) | En çok kişinin anladığı | tävä | **teve** |
 
 ## Kapsam
 

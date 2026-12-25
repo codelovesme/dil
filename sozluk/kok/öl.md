@@ -1,6 +1,6 @@
 # öl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öl.yaml`](öl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öl.yaml`](öl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ölmek"
 - **Ana Türkçe:** *öl-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ol](../temel/ol.yaml)
 - **Etimoloji:** Ana Türkçe *öl-. Neredeyse bütün dillerde aynı; Kıpçak-Bulgar'da ö > ü (ül-), Çuvaşça vil-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öl-](../temel/ol.md) | En çok topluluğun kullandığı | öl | öl |
+| [öl-](../temel/ol.md) | Ana Türkçe tahmini | öl | öl |
+| [öl-](../temel/ol.md) | En çok kişinin anladığı | öl | öl |
 
 ## Kapsam
 

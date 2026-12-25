@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **eegi** | egi | [eyegü](../kok/eyegü.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eyegü** | eyegi | [eyegü](../kok/eyegü.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eyegü** | eyegü | [eyegü](../kok/eyegü.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **iyä** | iye | [eyegü](../kok/eyegü.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [eyegü](../kok/eyegü.md) (seviye 0), [kabırga](../kok/kabırga.md) (seviye 0), [oyoğos](../kok/oyoğos.md) (seviye 0), [ayak-pĕrçi](../kok/ayak-pĕrçi.md) (seviye 0), [jebra](../kok/jebra.md) (seviye 0), [ğoxğa](../kok/ğoxğa.md) (seviye 0) |
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eyegü](../kok/eyegü.md) | türkçe | -0.14 (*eegi*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~107 milyon (%55, *iyä*) | *eyegü |
+| [eyegü](../kok/eyegü.md) | türkçe | -0.14 (*eegi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~111 milyon (%57, *iyä*) | *eyegü |
 | [kabırga](../kok/kabırga.md) | belirsiz | seçilemez | | | |  |
 | [oyoğos](../kok/oyoğos.md) | türkçe | -0.40 (*oyoğos*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *oyoğos*) |  |
 | [ayak-pĕrçi](../kok/ayak-pĕrçi.md) | belirsiz | seçilemez | | | |  |

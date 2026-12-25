@@ -1,6 +1,6 @@
 # çukandı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çukandı.yaml`](çukandı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çukandı.yaml`](çukandı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eyer
 - **Köken:** belirsiz

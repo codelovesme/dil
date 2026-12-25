@@ -5,7 +5,7 @@
 - **Anlam:** Sıçramak, atlamak.
 - **İngilizce:** jump
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sekir](../kok/sekir.md) | türkçe | 0.55 (*sekir*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~119 milyon (%61, *sekir*) | *sekir- |
-| [atla](../kok/atla.md) | türkçe | -0.25 (*atla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *atla*) |  |
-| [bök](../kok/bök.md) | türkçe | -0.41 (*bök*) | Çuvaşça %0 | Türkmence (1 hat) | ~91 milyon (%47, *bök*) |  |
-| [karğı](../kok/karğı.md) | türkçe | -0.49 (*karğı*) | Çuvaşça %0 | Nogayca (1 hat) | ~90 milyon (%47, *karğı*) |  |
-| [xalı](../kok/xalı.md) | türkçe | -0.42 (*xalı*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *xalı*) |  |
-| [şura](../kok/şura.md) | türkçe | -0.49 (*şura*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *şura*) |  |
+| [sekir](../kok/sekir.md) | türkçe | 0.56 (*sekir*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~119 milyon (%61, *sekir*) | *sekir- |
+| [atla](../kok/atla.md) | türkçe | -0.27 (*atla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *atla*) |  |
+| [bök](../kok/bök.md) | türkçe | -0.41 (*bök*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *bök*) |  |
+| [karğı](../kok/karğı.md) | türkçe | -0.49 (*karğı*) | Çuvaşça %0 | Nogayca (1 hat) | ~94 milyon (%48, *karğı*) |  |
+| [xalı](../kok/xalı.md) | türkçe | -0.41 (*xalı*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *xalı*) |  |
+| [şura](../kok/şura.md) | türkçe | -0.49 (*şura*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *şura*) |  |
 | [oy-sıçra](../kok/oy-sıçra.md) | türkçe | -0.39 (*oy*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *oy*) |  |
 
 **Büyük topluluklarda *sekir* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Sahaca %0, Tuvaca %0, Çuvaşça %72, Özbekçe %75, Uygurca %75, Başkurtça %80, Tatarca %85, Sibirya Tatarcası %95, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100.
@@ -70,15 +70,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | siker | siker | siker | siker |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | hiker | hiker | hiker | hiker |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | hiker | hiker | hiker | hiker |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *atla* (atla) | *atıl* (atla) | sekir |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | atla | atla | *atla* (atla) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | sekir | *atıl* (atla) | sekir |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *atla* (atla) | atla | *atla* (atla) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | atla | atla | atla | atla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | atla | atla | atla | atla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *sekir* (sekir) | *sekir* (sekir) | *sekir* (sekir) | sekir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sekir | sekir | sekir | sekir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | atla ↑ | atla ↑ | atla ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | atla ↑ | atla ↑ | atla ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *sekir* (sekir) | atıl | sekir |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | sekir | atıl | sekir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *atıl* (atla) | atıl | *atıl* (atla) | atıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | atıl | atıl | atıl | atıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | sekir | *sekir* (sekir) | sekir | sekir |

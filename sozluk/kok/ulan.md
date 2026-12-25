@@ -1,6 +1,6 @@
 # ulan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ulan.yaml`](ulan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ulan.yaml`](ulan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kullanmak
 - **Köken:** belirsiz

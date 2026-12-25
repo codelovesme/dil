@@ -1,6 +1,6 @@
 # çakın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çakın.yaml`](çakın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çakın.yaml`](çakın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek; kıvılcım
 - **Köken:** türkçe

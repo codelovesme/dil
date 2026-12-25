@@ -1,6 +1,6 @@
 # sivĕ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sivĕ.yaml`](sivĕ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sivĕ.yaml`](sivĕ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "soğuk"
 - **Köken:** türkçe

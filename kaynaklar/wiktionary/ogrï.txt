@@ -1,0 +1,84 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Alternative reconstructions===
+* {{l|trk-pro|*hogrï}}
+
+===Etymology===
+Likely related to {{m|trk-pro|*ogra-|t=to meet, to come by}} and {{m|trk-pro|*ugur|t=luck, fortune; opportunity; a specific time}}.
+
+===Adjective===
+{{head|trk-pro|adjective}}
+
+# [[thief]]
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[thief]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Derived terms====
+* {{l|trk-pro|*ogrïčak}}
+** {{desc|xgn-pro|*oxurcag|bor=1}}
+* {{l|trk-pro|*ogrïn|t=secretly}}
+** {{desc|az|oğrun}}
+** {{desc|tr|uğrun}}
+** {{desc|slr|oğrından}}
+** {{desc|tk|ogrȳn}}
+** {{desc|kk|ұрын}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|вӑрӑ}}
+** {{desc|hu|orv|bor=1}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|hoğrı}}
+* {{desc|trk-ogz-pro|*oɣrï}}
+** West Oghuz:
+*** {{desc|az|oğru}}
+*** {{desc|ota|اوغری|tr=oğrı}}
+**** {{desc|tr|uğru}}
+** East Oghuz:
+*** {{desc|slr|oğrı}}
+*** {{desc|tk|ogry}}
+* Karluk:
+** {{desc|xqa|اُغْریٖ|tr=oɣrï}} <ref>{{R:xqa:DLT|page=126}}</ref>
+*** {{desc|ug|ئوغرى}}
+*** {{desc|uz|oʻgʻri}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|уғры}}
+*** {{desc|tt|угры}}
+** West Kipchak:
+*** {{desc|kum|уручу}} {{q|< *ogrïčï}}
+** South Kipchak:
+*** {{desc|nog|уры}}
+*** {{desc|kk|ұры}}
+** East Kipchak:
+*** {{desc|ky|ууру}}
+*** {{desc|alt|уур|ууры}}
+* Siberian:
+** {{desc|otk|𐰆𐰍𐰺𐰃|tr=oɣrï}}
+** North Siberian:
+*** {{desc|dlg|уор|tr=uor}}
+*** {{desc|sah|уор}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|оору|tr=ooru}}
+**** {{desc|tyv|оор}}
+*** Yenisei:
+**** {{desc|kjh|оғыр}}
+*** {{desc|atv|угру|угручы}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|page=90}}
+* {{R:trk:ESTJa|page=412, 414|vol=1}}
+* {{R:TMN|page=77-78|vol=2}}

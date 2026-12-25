@@ -1,6 +1,6 @@
 # kıdığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıdığ.yaml`](kıdığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıdığ.yaml`](kıdığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kenar, kıyı"
 - **Ana Türkçe:** *kïdïg
@@ -9,9 +9,16 @@
 - **Etimoloji:** Ana Türkçe *kïdïg; Eski Türkçe kıdığ. -d- dillere göre y (kıyı, kıyır), z (Sarı Uygur kızığ), r (Hakas xırı, Kırgız-Altay kırı), t (Sahaca kıtıı) olur; Çuvaşça xĕrĕ.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kenar](../temel/kenar.md) | En çok topluluğun kullandığı | kıdığ | kıdığ |
+| [kenar](../temel/kenar.md) | Ana Türkçe tahmini | kıdığ | kıdığ |
+
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 17 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓4 ◑1 ◐12**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 20 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓4 ◑1 ◐15**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -42,10 +49,13 @@ Tanığı olmayan diller: Halaçça, Gagavuzca, Balkan Gagavuz Türkçesi, Irak 
 | Oğur kolu | Çuvaşça |  | **xĕrĕ** | хӗрӗ |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı | Oğur -r- (Ortak Türkçe -d-/-y-). |
 | Oğuz kolu | Türkiye Türkçesi |  | **kıyı** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) | Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi. |
 | Oğuz kolu | Salarca |  | **kırğı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Tatarca |  | **kırıy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Başkurtça |  | **kır** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Karayca |  | **kırıy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kumukça |  | **kırıy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | **kıyır** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Güney Altayca |  | **kırı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Karluk kolu | Özbekçe |  | **kirğok** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | **kıtıı** | кытыы |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Dolganca |  | **kırıı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **kızığ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -56,21 +66,18 @@ Tanığı olmayan diller: Halaçça, Gagavuzca, Balkan Gagavuz Türkçesi, Irak 
 | Sibirya kolu | Çulımca |  | **kır** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **kıy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine çit (çet) |
-| | Başkurtça | | — | | | | | kök yok: yerine sit (çet) |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine çet (çet) |
 | | Karakalpakça | | — | | | | | kök yok: yerine şet (çet) |
 | | Kazakça | | — | | | | | kök yok: yerine şet (çet) |
 | | Kırgızca | | — | | | | | kök yok: yerine çet (çet) |
 | | Nogayca | | — | | | | | kök yok: yerine şet (çet) |
-| | Tatarca | | — | | | | | kök yok: yerine çit (çet) |
 | | Türkmence | | — | | | | | kök yok: yerine çet (çet) |
 | | Uygurca | | — | | | | | kök yok: yerine çät (çet) |
-| | Özbekçe | | — | | | | | kök yok: yerine çet (çet) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine kırağ (kırağ) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 16 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 19 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

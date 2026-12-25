@@ -1,6 +1,6 @@
 # tiklem
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tiklem.yaml`](tiklem.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tiklem.yaml`](tiklem.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kadar
 - **Köken:** türkçe

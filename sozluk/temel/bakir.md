@@ -5,7 +5,7 @@
 - **Anlam:** Kızıl renkli maden.
 - **İngilizce:** copper
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %87 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,12 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bakır](../kok/bakır.md) | türkçe | 0.46 (*bakır*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~161 milyon (%83, *bakır*) | *bakïr |
+| [bakır](../kok/bakır.md) | türkçe | 0.42 (*bakır*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~161 milyon (%83, *bakır*) | *bakïr |
 | [mis](../kok/mis.md) | alıntı:fa | seçilemez | | | |  |
-| [yez](../kok/yez.md) | türkçe | -0.16 (*ces*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *yes*) | *yeŕ |
-| [altun](../kok/altun.md) | türkçe | -0.40 (*altan*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *altan*) | *altūn |
-| [kola](../kok/kola.md) | türkçe | -0.39 (*xola*) | Çuvaşça %0 | Güney Sibirya (3 hat) | ~71 milyon (%36, *kola*) | *kōla |
+| [yez](../kok/yez.md) | türkçe | -0.16 (*ces*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~71 milyon (%36, *yes*) | *yeŕ |
+| [altun](../kok/altun.md) | türkçe | -0.40 (*altan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *altan*) | *altūn |
+| [kola](../kok/kola.md) | türkçe | -0.39 (*xola*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~64 milyon (%33, *kola*) | *kōla |
 | [kazan-bakır](../kok/kazan-bakır.md) | belirsiz | seçilemez | | | |  |
+
+- ⚠ **Canlandırma:** *bakır* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
 **Büyük topluluklarda *bakır* biçiminin anlaşılırlığı:** Azerbaycan Türkçesi %0, Horasan Türkçesi %0, Özbekçe %0, Uygurca %0, Sahaca %0, Tuvaca %0, Türkmence %25, Karakalpakça %50, Kırgızca %50, Çuvaşça %78, Sibirya Tatarcası %91, Kumukça %95, Karaçay-Malkarca %95, Türkiye Türkçesi %100, Gagavuzca %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kazakça %100.
 
@@ -69,7 +71,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bakır | bakır | bakır | bakır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | bakır | bakır | bakır | bakır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bakır | bakır | bakır | bakır |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | bakır | bağır | bakır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | bağır | bağır | bakır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | bakır | bakır | bakır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | bakır | bakır | bakır | bakır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bakır | bakır | bakır | bakır |

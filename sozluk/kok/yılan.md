@@ -1,6 +1,6 @@
 # yılan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yılan.yaml`](yılan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yılan.yaml`](yılan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yılan"
 - **Ana Türkçe:** *yïlan
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yilan](../temel/yilan.yaml)
 - **Etimoloji:** Ana Türkçe *yïlan. Baştaki y- dillere göre j-, ç-, t-, d- olur ya da düşer (Azerbaycan ve Uygur ilan); Çuvaşça şĕlen.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yılan](../temel/yilan.md) | En çok topluluğun kullandığı | yılan | yılan |
+| [yılan](../temel/yilan.md) | Ana Türkçe tahmini | yılan | yılan |
+| [yılan](../temel/yilan.md) | En çok kişinin anladığı | yılan | yılan |
 
 ## Kapsam
 

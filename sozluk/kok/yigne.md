@@ -1,6 +1,6 @@
 # yigne
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yigne.yaml`](yigne.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yigne.yaml`](yigne.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** iğne
 - **Ana Türkçe:** *ignä
@@ -8,6 +8,14 @@
 - **Kavramlar:** [igne](../temel/igne.yaml)
 - **Etimoloji:** Ana Türkçe *ignä ~ *yignä 'iğne' (Clauson s. 110; Wiktionary); Nişanyan ig 'iğ, büyük iğne' sözünden türetir. Yenisey dillerindeki (Ketçe) benzer söz için alıntı görüşleri vardır (Wiktionary, Khabtagaeva'ya dayanarak).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iğne](../temel/igne.md) | En çok topluluğun kullandığı | ignä | **igne** |
+| [iğne](../temel/igne.md) | Ana Türkçe tahmini | yignä | yignä |
+| [iğne](../temel/igne.md) | En çok kişinin anladığı | igne | igne |
 
 ## Kapsam
 

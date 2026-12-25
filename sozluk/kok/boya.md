@@ -1,6 +1,6 @@
 # boya
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`boya.yaml`](boya.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`boya.yaml`](boya.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boya; renk
 - **Ana Türkçe:** *bodog

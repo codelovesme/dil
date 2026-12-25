@@ -1,6 +1,6 @@
 # uşak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uşak.yaml`](uşak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uşak.yaml`](uşak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "küçük; çocuk"
 - **Köken:** türkçe

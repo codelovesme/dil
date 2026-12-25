@@ -1,0 +1,92 @@
+kavram: göster-
+ingilizce: show
+anlam: Görmesini sağlamak.
+dogrulandi: false
+kokler:
+- kok: körset
+  koken: türkçe
+  kaynak: clauson; seyh-suleyman-durgut; abuska-atalay; yeni-tarama-sozlugu; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/körset.yaml).
+  tarihi:
+    qwm: köster
+    chg: körset
+    eski-anadolu: görset
+  bicimler:
+    tur: göster
+    aze: göstär
+    gag: göster
+    crh: köster
+    kum: görset
+    nog: körset
+    kaz: körset
+    kaa: körset
+    kir: körsöt
+    tat: kürsät
+    bak: kürhät
+    uzb: körsat
+    uig: körsät
+- kok: körgüz
+  koken: türkçe
+  kaynak: clauson; gronbech-kuman; abuska-atalay; seyh-suleyman-durgut; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/körgüz.yaml).
+  tarihi:
+    qwm: körgüz
+    chg: körgüz
+  bicimler:
+    tuk: görkez
+    krc: körgüz
+    kdr: körgüz
+    alt: körgüs
+    atv: körgüs
+    cjs: körgüs
+    kjh: körgis
+    tyv: körgüs
+    kir:
+      bicim: körgöz
+      tercih: 0.5
+    kaz:
+      bicim: körgiz
+      tercih: 0.25
+    kaa:
+      bicim: körgiz
+      tercih: 0.25
+    uzb:
+      bicim: körgaz
+      tercih: 0.25
+- kok: kördür
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kördür.yaml).
+  tarihi:
+    otk: kördür
+    qwm: kördür
+  bicimler:
+    sah: kördör
+    kjh: kördür
+    kir:
+      bicim: kördür
+      tercih: 0.25
+- kok: körgit
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/körgit.yaml).
+  tarihi:
+    otk: körgit
+    xqa: körgit
+  bicimler: {}
+- kok: körtgür
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/körtgür.yaml).
+  tarihi:
+    otk: körtgür
+    chg: körgür
+  bicimler: {}
+- kok: kătart
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kătart.yaml).
+  bicimler:
+    chv: kătart
+yok: []
+tarihi_yok: []

@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*ögüŕ'
 kavramlar:
 - irmak
-etimoloji: Ana Türkçe *ögüŕ 'ırmak'; Eski Türkçe ve Kuman ögüz. Sahaca örüs'ün bu köke bağlanması
-  tartışmalı.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca
+etimoloji: Ana Türkçe *ögüŕ 'ırmak' (StarLing); Wiktionary *ügüz 'küçük ırmak' kurar. Yazıtlarda 'ırmak'ın
+  olağan sözüdür (Clauson s. 119-120). Bugün Sarı Uygurca ügüz (Räsänen s. 369), Hakasçanın Kızıl ağzında
+  ve Çulımcada üüs, Tuvacanın Toju ağzında öös (Wiktionary). Sahaca örüs'ün bu köke bağlanması tartışmalı.
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; clauson; rasanen; starling; wiktionary-sozluk;
+  wiktionary-ana-turkce
 
 taniklar:
   - dil: qwm
@@ -29,6 +31,12 @@ taniklar:
     atif: 'clauson1972; Wilkens 2021, madde ügüz'
     not: 'Kısmen doğrulandı: kelime ve anlam Wilkens''te de var, ama okunuş ügüz.'
     denetim: {durum: kismen, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: ögüz, atif: 'Clauson s. 119-120, madde ögüz (Kaş.)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: ögüz, atif: 'Clauson s. 119-120, madde ögüz (KB 1735)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: ybe, bicim: ügüz, kaynak: rasanen; wiktionary-ana-turkce, atif: 'Räsänen s. 369; Wiktionary, ''Reconstruction:Proto-Turkic/ügüz'' maddesi', denetim: {durum: dogrulandi, bicim: [rasanen, wiktionary-ana-turkce], anlam: [rasanen, wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: üüs, yazi: ӱӱс, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ӱӱс'' maddesi', not: Yalnız Kızıl ağzında; yazı dilinde суғ., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: clw, bicim: üüs, yazi: ӱӱс, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary, ''Reconstruction:Proto-Turkic/ügüz'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: öös, yazi: өөс, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''өөс'' maddesi', anlam: küçük ırmak, not: Yalnız Toju ağzında ve su adlarında., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok:
   crh: yerine özen (özen)
@@ -42,16 +50,13 @@ yok:
   alt: yerine suu (sub)
   chv: yerine şıv (sub)
   krc: yerine suw (sub)
-  kjh: yerine suğ (sub)
   kir: yerine suu (sub)
   nog: yerine suw (sub)
-  ybe: yerine su (sub)
   cjs: yerine suğ (sub)
   uig: yerine su (sub)
   bak: yerine yılğa (yılğa)
   tat: yerine yılğa (yılğa)
   kim: yerine hem (kem)
-  tyv: yerine xem (kem)
   aze: yerine çay (çay)
   tur: yerine ırmak (ırmak)
   sah: yerine örüs (örüs)

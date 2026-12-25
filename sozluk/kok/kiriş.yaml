@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kiriş
+anlam: bir işe girişmek
+koken: türkçe
+kavramlar:
+- basla
+etimoloji: kir- 'girmek' + -iş- (işteşlik); 'bir işe girmek' > 'girişmek, başlamak' (Wiktionary, girişmek).
+  Bugün daha çok 'koyulmak' ayrıntısıyla ikincil kelimedir.
+kaynak: wiktionary-sozluk; apertium; northeuralex
+
+taniklar:
+  - {dil: tat, bicim: kereş, yazi: кереш, kaynak: apertium; northeuralex, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tur-tat: giriş; NorthEuraLex 815_start', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: kaz, bicim: kiris, yazi: кіріс, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-kaz-rus: начать', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: kiriş, yazi: кириш, kaynak: apertium, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: giriş', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: kiriş, yazi: kirish, kaynak: apertium, atif: 'apertium-tur-uzb: giriş', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: kiriş, yazi: كىرىش, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: giriş', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tur, bicim: giriş, kaynak: apertium, atif: 'apertium-tur.tur.lexc: anlamı "proceed"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: aze, bicim: giriş, kaynak: apertium, atif: 'apertium-aze.aze.lexc: anlamı "proceed"; apertium-tur-aze: giriş', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: giriş, kaynak: apertium, atif: 'apertium-crh-tur: giriş', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  gag: yerine başla (başla)
+  tuk: yerine başla (başla)
+  kum: yerine başla (başla)
+  krc: yerine başlan (başla)
+  nog: yerine basla (başla)
+  kaa: yerine basla (başla)
+  bak: yerine başla (başla)
+  alt: yerine başta (başla)
+  chv: yerine puşla (başla)
+  sah: yerine sağalaa (sağalaa)
+  tyv: yerine egele (egele)
+tarihi_yok: {}

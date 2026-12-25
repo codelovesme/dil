@@ -1,6 +1,6 @@
 # arı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`arı.yaml`](arı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`arı.yaml`](arı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arı; yaban arısı
 - **Ana Türkçe:** *ārï
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ari](../temel/ari.yaml)
 - **Etimoloji:** Ana Türkçe *ārï 'arı, yaban arısı' (Clauson s. 196-197; Räsänen s. 25; Wiktionary). Tatarintsev asıl anlamın 'vızıldayan böcek' olabileceğini düşünür. Wiktionary Sevortyan'a dayanarak Sanskritçe ali 'yaban arısı' sözünden alıntı olabileceğini yalnız olasılık olarak anar. Kazakça balara 'bal arısı' demektir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [arı](../temel/ari.md) | En çok topluluğun kullandığı | arı | arı |
+| [arı](../temel/ari.md) | Ana Türkçe tahmini | arı | arı |
+| [arı](../temel/ari.md) | En çok kişinin anladığı | arı | arı |
 
 ## Kapsam
 

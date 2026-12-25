@@ -1,6 +1,6 @@
 # anzĕr
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`anzĕr.yaml`](anzĕr.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`anzĕr.yaml`](anzĕr.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "dar"
 - **Köken:** türkçe

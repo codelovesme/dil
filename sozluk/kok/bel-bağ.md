@@ -1,12 +1,18 @@
 # bel-bağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bel-bağ.yaml`](bel-bağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bel-bağ.yaml`](bel-bağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kuşak, kemer
 - **Köken:** türkçe
 - **Kavramlar:** [kusak](../temel/kusak.yaml)
 - **Etimoloji:** bel ile bağ sözlerinden bileşik: 'bel bağı'. Kırgızca bel boo ayrı yazılır. Eşleme bizimdir.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kuşak](../temel/kusak.md) | En çok kişinin anladığı | belbav | **belbev** |
 
 ## Kapsam
 

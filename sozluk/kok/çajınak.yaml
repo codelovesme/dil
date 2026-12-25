@@ -4,8 +4,10 @@ anlam: şimşek
 koken: belirsiz
 kavramlar:
 - simsek
-etimoloji: Şorca ve Tuvaca çajınak 'şimşek'. Kökeni baktığımız kaynaklarda bulunamadı.
-kaynak: elegant-lexicon
+etimoloji: Şorca çajınak, Tuvaca çañnık 'şimşek'. StarLing Şorca çajın 'şimşek' biçimini yaşın köküne
+  (*jạĺ(č)-) koyar; -ak'lı biçimi ve Tuvaca sözü anmaz. Tuvaca sözün aynı kökten olup olmadığı gösterilemedi;
+  bu yüzden belirsiz yazıldı.
+kaynak: elegant-lexicon; starling
 
 taniklar:
   - {dil: cjs, bicim: çajınak, yazi: чажынақ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "lightning": чажынақ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

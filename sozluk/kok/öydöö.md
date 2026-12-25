@@ -1,6 +1,6 @@
 # öydöö
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öydöö.yaml`](öydöö.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öydöö.yaml`](öydöö.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** anlamak
 - **Köken:** belirsiz

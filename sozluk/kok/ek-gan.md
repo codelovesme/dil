@@ -1,6 +1,6 @@
 # ek-gan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-gan.yaml`](ek-gan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-gan.yaml`](ek-gan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "geçmiş sıfat-fiil ve zaman eki -GAn"
 - **Ana Türkçe:** *-GAn
@@ -8,6 +8,15 @@
 - **Kavramlar:** [ogrenilen-gecmis](../temel/ogrenilen-gecmis.yaml), [sifat-fiil](../temel/sifat-fiil.yaml)
 - **Etimoloji:** Kıpçak, Karluk ve Sibirya dillerinde geçmiş zaman ve sıfat-fiil; ünlüden sonra gan, ğan, ötümsüzden sonra kan, qan.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öğrenilen geçmiş zaman eki](../ek/ogrenilen-gecmis.md) | En çok topluluğun kullandığı | ğan | **ğan / gen / kan / ken** |
+| [sıfat-fiil eki](../ek/sifat-fiil.md) | En çok topluluğun kullandığı | ğan | **ğan / gen / kan / ken** |
+| [öğrenilen geçmiş zaman eki](../ek/ogrenilen-gecmis.md) | Ana Türkçe tahmini | ğan | **ğan / gen / kan / ken** |
+| [sıfat-fiil eki](../ek/sifat-fiil.md) | Ana Türkçe tahmini | ğan | **ğan / gen / kan / ken** |
 
 ## Kapsam
 

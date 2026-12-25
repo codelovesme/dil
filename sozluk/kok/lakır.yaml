@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: lakır
+anlam: konuşma, söz
+koken: belirsiz
+kavramlar:
+- konus
+etimoloji: Kumukça. Türkiye Türkçesindeki lakırdı ile ilişkisi okunan kaynaklarda bulunamadı.
+kaynak: wiktionary-sozluk
+
+taniklar:
+  - {dil: kum, bicim: lakır et, yazi: лакъыр эт, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''speak'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  crh: yerine söyleş (sözleş)
+  tur: yerine konuş (konuş)
+  kir: yerine süylöş (sözleş)
+  krc: yerine söleş (sözleş)
+  kaz: yerine söyles (sözleş)
+  kaa: yerine söyles (sözleş)
+  tat: yerine söyläş (sözleş)
+  bak: yerine höyläş (sözleş)
+  uzb: yerine gaplaş (geple)
+  uig: yerine sözlä (sözle)
+  alt: yerine söylö (sözle)
+  tuk: yerine gepleş (geple)
+  nog: yerine söyle (sözle)
+  gag: yerine lafet (laf)
+  aze: yerine danış (tanuş)
+  chv: yerine kalaş (kele)
+  slr: yerine kele (kele)
+  tyv: yerine çugaalaş (çugaala)
+  kjh: yerine çooxta (çooxta)
+  sah: yerine kepset (kepset)
+tarihi_yok: {}

@@ -34,7 +34,9 @@ kokler:
     uzb: yakin
 - kok: yağuk
   koken: türkçe
-  kaynak: savelyev-turkic
+  ana_turkce: '*yaguk'
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir;
+    nehcul-feradis-eckmann; toparli-kipcak; wiktionary-sozluk; wiktionary-madde; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/yağuk.yaml).
   tarihi:
     otk: yağuk

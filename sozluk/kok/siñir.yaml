@@ -4,8 +4,9 @@ anlam: '"sindirmek, yutmak"'
 koken: türkçe
 kavramlar:
 - yut
+- ofkelen
 etimoloji: siñ- 'sinmek' + -ir; Eski Uygurcada 'yutmak'.
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wilkens-eski-uygurca; apertium; wiktionary-sozluk
 
 taniklar:
   - dil: otk
@@ -15,6 +16,7 @@ taniklar:
     kaynak: savelyev-turkic; wilkens-eski-uygurca
     atif: 'clauson1972; Wilkens 2021, madde siŋir-'
     denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
+  - {dil: tur, bicim: sinirlen, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "get angry"; Wiktionary, ''anger'' maddesinin çeviri tablosu', anlam: öfkelenmek, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
 
 yok:
   sty-baraba: yerine yut (yut)
@@ -34,7 +36,6 @@ yok:
   kum: yerine yut (yut)
   nog: yerine yut (yut)
   tat: yerine yot (yut)
-  tur: yerine yut (yut)
   tuk: yerine yuwut (yut)
   uig: yerine jut (yut)
   uzb: yerine yut (yut)

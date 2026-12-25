@@ -5,7 +5,7 @@
 - **Anlam:** Olumsuz cevap.
 - **İngilizce:** no (answer)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %60 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yok](../kok/yok.md) | türkçe | 0.63 (*yok*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *yok*) | *yōk |
+| [yok](../kok/yok.md) | türkçe | 0.60 (*yok*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~151 milyon (%78, *yok*) | *yōk |
 | [hayır](../kok/hayır.md) | alıntı:ar | seçilemez | | | |  |
-| [yak-hayır](../kok/yak-hayır.md) | türkçe | -0.37 (*yak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~106 milyon (%55, *yak*) |  |
+| [yak-hayır](../kok/yak-hayır.md) | türkçe | -0.34 (*yak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~105 milyon (%54, *yak*) |  |
 | [uğay](../kok/uğay.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *yok* biçiminin anlaşılırlığı:** Karaçay-Malkarca %0, Karakalpakça %0, Uygurca %0, Azerbaycan Türkçesi %46, Türkiye Türkçesi %50, Sahaca %69, Çuvaşça %75, Tuvaca %83, Türkmence %88, Başkurtça %92, Kazakça %92, Özbekçe %92, Tatarca %92, Kırgızca %92, Gagavuzca %100, Kırım Tatarcası %100, Kumukça %100.

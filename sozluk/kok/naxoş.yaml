@@ -1,0 +1,30 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: naxoş
+anlam: hasta, keyifsiz
+koken: alıntı:fa
+kavramlar:
+- hasta
+etimoloji: Farsça nāxoş 'hoş olmayan; hasta' (Wiktionary, науқас ve naxoş maddeleri).
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: aze, bicim: naxoş, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: naukas, yazi: науқас, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "illness, sick person"; apertium-kaz-rus: больной; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kir, bicim: nookas, yazi: ноокас, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ill'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: nawkas, yazi: nawqas, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: Apertium anlamı vermiyor; yalnız biçim kanıtı., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: naukas, yazi: науҡаҫ, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var', not: Apertium anlamı vermiyor; yalnız biçim kanıtı., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tat: yerine avıru (ağrığ)
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  uig: yerine kesäl (kesel)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  tur: yerine hasta (hasta)
+  gag: yerine hasta (hasta)
+  crh: yerine hasta (hasta)
+  tuk: yerine sırkaw (sırkav)
+  uzb: yerine kasal (kesel)
+  chv: yerine çirlĕ (çer-hastalık)
+tarihi_yok: {}

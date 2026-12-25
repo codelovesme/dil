@@ -1,0 +1,50 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: konşı
+anlam: komşu
+koken: türkçe
+kavramlar:
+- komsu
+etimoloji: kon- 'konmak, gecelemek' kökünden; Clauson konuş- fiilinden kısalmış ad sayar, StarLing doğrudan
+  *Kon- köküne bağlar. Karahanlıca koşnı (DLT) ve bugünkü Özbekçe, Uygurca, Kırgızca biçimler göçüşmelidir
+  (-nş- > -şn-); DLT Oğuz biçimini konşı diye verir.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; apertium; wiktionary-sozluk;
+  yeni-tarama-sozlugu; seyh-suleyman-durgut
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: konşı, atif: 'Wilkens 2021, madde konšı', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: konşı, atif: 'Clauson 1972, madde konşı:; USp. 109b 8-9', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: koşnı, atif: DLT 219, not: Karahanlıca (Hakaniye) biçimi; aynı madde Oğuz biçimini konşı diye verir., denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: konşı, atif: DLT 219, not: Oğuzların biçimi., denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: koşnı, atif: 'Clauson 1972, madde konşı:; KB 140, 4097', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: konşı, atif: 'Clauson 1972, madde konşı:; Kutb 140, Nehcü''l-Feradis', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: konşı, atif: 'Grønbech, Kuman sözlüğü, madde konşı; 97, 21; 123, 23', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: konşı, atif: 'Clauson 1972, madde konşı:; Senglah 291v', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: kongsı, atif: 'Şeyh Süleyman, madde kongsi', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: konşu, atif: 'Yeni Tarama Sözlüğü, madde konşu [konşı, kogşı]', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: komşu, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tur.tur.lexc: anlamı "neighbor"; apertium-tur-tat: күрше; apertium-tur-kir: кошуна; Wiktionary, ''neighbour'' maddesinin çeviri tablosu; Wiktionary, ''komşu'' maddesi; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: aze, bicim: konşu, yazi: qonşu, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-aze.aze.lexc: sözlükte var; apertium-aze-tur: komşu; Wiktionary, ''neighbour'' maddesinin çeviri tablosu; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: tuk, bicim: goñşı, yazi: goňşy, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-tuk.tuk.lexc: anlamı "neighbour"; Wiktionary, ''neighbour'' maddesinin çeviri tablosu; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: gag, bicim: komşu, kaynak: apertium; starling, atif: 'apertium-gag.gag.lexc: sözlükte var; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: crh, bicim: komşu, yazi: qomşu, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "сосед"; apertium-crh-tur: komşu; Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kum, bicim: xonşu, yazi: хоншу, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "сосед"; StarLing turcet, *Kon-', not: StarLing xonšu., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: krc, bicim: xonşu, yazi: хоншу, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "сосед"', not: StarLing Balkarca biçimi qonšu diye verir., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: koşunçu, yazi: къошунчу, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "сосед"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kdr, bicim: konşı, yazi: qonšɨ, kaynak: starling, atif: 'StarLing turcet, *Kon-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: nog, bicim: koñısı, yazi: конъысы, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: anlamı "сосед"; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kaa, bicim: koñsı, yazi: qońsı, kaynak: apertium; starling, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaa-kaz: көрші; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kaz, bicim: koñsı, yazi: қоңсы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: koşuna, yazi: кошуна, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kir.kir.lexc: anlamı "neighbour, see коңшу"; apertium-kir-tur: komşu; apertium-kir-kaz: көрші; Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kir, bicim: koñşu, yazi: коңшу, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kir.kir.lexc: anlamı "neighbour (~dialectal), see кошуна"; apertium-kir-tur: komşu; apertium-kir-kaz: көрші; Wiktionary, ''neighbour'' maddesinin çeviri tablosu; StarLing turcet, *Kon-', not: 'Apertium: ağızlarda.', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: uzb, bicim: köşni, yazi: qoʻshni, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, ''neighbour'' maddesinin çeviri tablosu; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: uig, bicim: koşna, yazi: قوشنا, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: komşu; Wiktionary, ''neighbour'' maddesinin çeviri tablosu; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: uig, bicim: xoşna, yazi: خوشنا, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''neighbour'' maddesinin çeviri tablosu; StarLing turcet, *Kon-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kjh, bicim: xoncıx, yazi: xonǯɨx, kaynak: starling, atif: 'StarLing turcet, *Kon-', not: Yazı dilindeki yazımı görülmedi; StarLing çevriyazısı., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tat: yerine kürşe (körşi)
+  bak: yerine kürşe (körşi)
+  chv: yerine kürşĕ (körşi)
+  alt: yerine körüş (körşi)
+  sah: yerine ıal (ağıl)
+  tyv: yerine koja (koja-komşu)
+tarihi_yok: {}

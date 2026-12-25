@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: baş-yara
+anlam: yara
+koken: türkçe
+ana_turkce: '*bāĺ'
+kavramlar:
+- yara
+etimoloji: Ana Türkçe *bāĺ. baş 'kafa' ile eş sesli, ayrı köktür (uzun ünlü). Clauson balığ 'yaralı' ile
+  aynı *ba- köküne bağlar. Sonradan yerini yara ve cerahat almış.
+kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; starling; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: baş, atif: 'Wilkens 2021, madde baš (''Wunde'')', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: baş, atif: 'Clauson 1972, madde 2 ba:ş; Chuas. 52', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: baş, atif: 'Dankoff-Kelly, madde bāš (510)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: baş, atif: 'Clauson 1972, madde 2 ba:ş; KB 2580', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: baş, atif: 'Clauson 1972, madde 2 ba:ş; Qutb 28', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: baş, atif: 'Clauson 1972, madde 2 ba:ş; İd. 31', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: baş, atif: 'Clauson 1972, madde 2 ba:ş; TTS I 76; II 108', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sah, bicim: baas, yazi: баас, kaynak: northeuralex; apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 396_wound; apertium-sah.sah.lexc: anlamı "wound"; Wiktionary, ''wound'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/bāĺ', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: dlg, bicim: baas, yazi: баас, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/bāĺ; StarLing turcet, *biāĺč', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: tuk, bicim: baş, yazi: bāş, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/bāĺ; StarLing turcet, *biāĺč', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: tyv, bicim: bais, yazi: баис, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/bāĺ', not: StarLing baiś biçimini Castrén'in 'Krg.' kısaltmalı kaydından verir; bugünkü söz balıg., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: baş, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/bāĺ; StarLing turcet, *biāĺč', not: Ağızlarda., denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+
+yok:
+  aze: yerine yara (yara)
+  gag: yerine yara (yara)
+  crh: yerine yara (yara)
+  kum: yerine yara (yara)
+  krc: yerine jara (yara)
+  nog: yerine yara (yara)
+  tat: yerine yara (yara)
+  bak: yerine yara (yara)
+  kaz: yerine jara (yara)
+  kaa: yerine jara (yara)
+  kir: yerine jara (yara)
+  alt: yerine yara (yara)
+  uzb: yerine yara (yara)
+  uig: yerine yara (yara)
+  klj: yerine yara (yara)
+  kjh: yerine palığ (balığ)
+  chv: yerine suran (suran)
+  slr: yerine şañ (şañ)
+tarihi_yok: {}

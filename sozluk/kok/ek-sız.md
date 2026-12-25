@@ -1,6 +1,6 @@
 # ek-sız
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-sız.yaml`](ek-sız.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-sız.yaml`](ek-sız.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yoksunluk eki -sIz"
 - **Ana Türkçe:** *-sIz
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yoksunluk](../temel/yoksunluk.yaml)
 - **Etimoloji:** Bütün kollarda; Başkurtça hız, Çuvaşça săr (z > r). Sahacada eksiz yapı (… suox) kullanılır.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [-sIz eki (yoksunluk)](../ek/yoksunluk.md) | En çok topluluğun kullandığı | sız | **sız / siz / suz / süz** |
+| [-sIz eki (yoksunluk)](../ek/yoksunluk.md) | Ana Türkçe tahmini | sız | **sız / siz / suz / süz** |
+| [-sIz eki (yoksunluk)](../ek/yoksunluk.md) | En çok kişinin anladığı | sız | **sız / siz / suz / süz** |
 
 ## Kapsam
 

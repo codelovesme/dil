@@ -1,6 +1,6 @@
 # meyzı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`meyzı.yaml`](meyzı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`meyzı.yaml`](meyzı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buğday
 - **Köken:** alıntı:zh

@@ -6,7 +6,7 @@ ana_turkce: '*kȫr-'
 kavramlar: [gor, bak]
 etimoloji: Ana Türkçe *kȫr- (uzun ö). Oğuz'da k- > g- (gör-), Kıpçak-Bulgar'da ö > ü (kür-),
   Çuvaşça kur-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca
 
 taniklar:
   - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde kör-', bicim: kör, dil: qwm, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, not: Latin harfli yazım chor-., yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}

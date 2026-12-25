@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: gep
+anlam: söz, konuşma
+koken: alıntı:fa
+kavramlar:
+- soz
+etimoloji: Farsça gap 'söz, laf'. Sözlükteki geple- kökünün adı; köken kararı oradan, kaynakla denetlenmedi.
+kaynak: apertium
+
+taniklar:
+  - {dil: uig, bicim: gäp, yazi: گەپ, kaynak: apertium, atif: 'apertium-uig-tur: söz', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: gäp, yazi: гәп, kaynak: apertium, atif: 'apertium-tur-tat: söz', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine kelime (kelime)
+  aze: yerine söz (söz)
+  gag: yerine söz (söz)
+  tuk: yerine söz (söz)
+  slr: yerine söz (söz)
+  klj: yerine söz (söz)
+  crh: yerine söz (söz)
+  krc: yerine söz (söz)
+  kum: yerine söz (söz)
+  kdr: yerine söz (söz)
+  nog: yerine söz (söz)
+  kaz: yerine söz (söz)
+  kaa: yerine söz (söz)
+  kir: yerine söz (söz)
+  alt: yerine sös (söz)
+  atv: yerine süs (söz)
+  bak: yerine hüz (söz)
+  uzb: yerine söz (söz)
+  ybe: yerine söz (söz)
+  tyv: yerine sös (söz)
+  kjh: yerine sös (söz)
+  cjs: yerine sös (söz)
+  sah: yerine tıl (tıl)
+  dlg: yerine ös (söz)
+  chv: yerine sămax (sămax)
+  kim: yerine soot (soot)
+tarihi_yok: {}

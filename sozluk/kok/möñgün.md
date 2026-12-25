@@ -1,6 +1,6 @@
 # möñgün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`möñgün.yaml`](möñgün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`möñgün.yaml`](möñgün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gümüş
 - **Köken:** alıntı:mn

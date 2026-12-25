@@ -1,6 +1,6 @@
 # tıña
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tıña.yaml`](tıña.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tıña.yaml`](tıña.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** akciğer
 - **Köken:** belirsiz

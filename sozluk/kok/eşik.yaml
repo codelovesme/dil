@@ -5,10 +5,12 @@ koken: türkçe
 ana_turkce: '*ēĺik'
 kavramlar:
 - kapi
-etimoloji: Ana Türkçe *ēĺik (Wiktionary *ēĺü-k) 'eşik, kapı' (Clauson s. 260). Kıpçak, Karluk ve
-  Sibirya dillerinde 'kapı' olmuştur; Türkçede yalnız 'eşik' demektir. Çuvaşça alăk düzenli l taşır
-  (Wiktionary, алӑк maddesi).
-kaynak: clauson; elegant-lexicon; northeuralex; wiktionary-madde
+etimoloji: Ana Türkçe *ēĺik (Wiktionary *ēĺü-k). Asıl anlamı üzerinde kaynaklar ayrılıyor. Clauson (s.
+  260) 'eşik', Wiktionary 'kapı' der; ESTJa (I, s. 396-398) ilk anlam olarak 'kapı'yı yazar. Eski Uygurcada
+  'kapı, eşik' (Wilkens), Dîvânu Lugâti't-Türk ve Kutadgu Bilig'de yalnız 'eşik'tir. Kıpçak, Karluk ve
+  Sibirya dillerinde 'kapı' olmuştur; Türkçede yalnız 'eşik' demektir. Çuvaşça alăk düzenli l taşır (Wiktionary,
+  алӑк maddesi).
+kaynak: clauson; elegant-lexicon; northeuralex; wiktionary-madde; estja; wilkens-eski-uygurca
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: eşik, kaynak: clauson; elegant-lexicon, atif: 'Clauson s. 260; Elegant Lexicon, "door": ešik', anlam: eşik, denetim: {durum: dogrulandi, bicim: [clauson, elegant-lexicon], anlam: [clauson, elegant-lexicon]}}

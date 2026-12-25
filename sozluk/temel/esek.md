@@ -5,7 +5,7 @@
 - **Anlam:** Uzun kulaklı yük ve binek hayvanı.
 - **İngilizce:** donkey
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eşgek](../kok/eşgek.md) | türkçe | 0.88 (*eşek*) | Sahaca %0 | Ana Türkçe (2 hat) | ~184 milyon (%95, *eşek*) | *eĺčgek |
+| [eşgek](../kok/eşgek.md) | türkçe | 0.87 (*eşek*) | Sahaca %0 | Ana Türkçe (2 hat) | ~184 milyon (%95, *eşek*) | *eĺčgek |
 | [elcigen](../kok/elcigen.md) | alıntı:mn | seçilemez | | | |  |
 | [osyol](../kok/osyol.md) | alıntı:ru | seçilemez | | | |  |
 | [merkep](../kok/merkep.md) | alıntı:ar | seçilemez | | | |  |
@@ -94,7 +94,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eşek | eşek | eşek | eşek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | eştek | eştek | eştek | eştek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eştek | eştek | eştek | eştek |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | eşak | eşäk | eşak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | eşäk | eşäk | eşak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | eşak | eşak | eşak | eşak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eşak | eşak | eşak | eşak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | eşäk | eşäk | eşäk |  |

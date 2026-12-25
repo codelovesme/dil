@@ -1,6 +1,6 @@
 # zangori
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`zangori.yaml`](zangori.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`zangori.yaml`](zangori.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Özbekçede "mavi"
 - **Köken:** alıntı:fa

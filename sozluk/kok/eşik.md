@@ -1,13 +1,20 @@
 # eşik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eşik.yaml`](eşik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eşik.yaml`](eşik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kapı; eşik
 - **Ana Türkçe:** *ēĺik
 - **Köken:** türkçe
 - **Kavramlar:** [kapi](../temel/kapi.yaml)
-- **Etimoloji:** Ana Türkçe *ēĺik (Wiktionary *ēĺü-k) 'eşik, kapı' (Clauson s. 260). Kıpçak, Karluk ve Sibirya dillerinde 'kapı' olmuştur; Türkçede yalnız 'eşik' demektir. Çuvaşça alăk düzenli l taşır (Wiktionary, алӑк maddesi).
+- **Etimoloji:** Ana Türkçe *ēĺik (Wiktionary *ēĺü-k). Asıl anlamı üzerinde kaynaklar ayrılıyor. Clauson (s. 260) 'eşik', Wiktionary 'kapı' der; ESTJa (I, s. 396-398) ilk anlam olarak 'kapı'yı yazar. Eski Uygurcada 'kapı, eşik' (Wilkens), Dîvânu Lugâti't-Türk ve Kutadgu Bilig'de yalnız 'eşik'tir. Kıpçak, Karluk ve Sibirya dillerinde 'kapı' olmuştur; Türkçede yalnız 'eşik' demektir. Çuvaşça alăk düzenli l taşır (Wiktionary, алӑк maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kapı](../temel/kapi.md) | En çok topluluğun kullandığı | eşik | eşik |
+| [kapı](../temel/kapi.md) | Ana Türkçe tahmini | eşik | eşik |
 
 ## Kapsam
 

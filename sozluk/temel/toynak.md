@@ -5,7 +5,7 @@
 - **Anlam:** At, sığır gibi hayvanların tırnağı.
 - **İngilizce:** hoof
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %87 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tuyug](../kok/tuyug.md) | türkçe | 0.81 (*tuyak*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~170 milyon (%88, *tuyak*) | *tuńak |
+| [tuyug](../kok/tuyug.md) | türkçe | 0.81 (*tuyak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~170 milyon (%88, *tuyak*) | *tuńak |
 | [tırnak](../kok/tırnak.md) | türkçe | -0.22 (*tırnak*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~145 milyon (%75, *tırnak*) | *tïrŋak |
 | [kopıta](../kok/kopıta.md) | alıntı:ru | seçilemez | | | |  |
 | [sum-toynak](../kok/sum-toynak.md) | alıntı:fa | seçilemez | | | |  |

@@ -1,6 +1,6 @@
 # bağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bağ.yaml`](bağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bağ.yaml`](bağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bağ, ip"
 - **Ana Türkçe:** *bāg
@@ -8,6 +8,12 @@
 - **Kavramlar:** [ip](../temel/ip.yaml)
 - **Etimoloji:** Ana Türkçe *bāg 'bağ' (bā- 'bağlamak'); Kıpçak-Bulgar, Kıpçak ve Sibirya dillerinde 'ip' (baw, pağ, bıa); Çuvaşça păyav.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ip](../temel/ip.md) | En çok topluluğun kullandığı | bağ | bağ |
 
 ## Kapsam
 

@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: alış
+anlam: karşılıklı almak; değişmek
+koken: türkçe
+kavramlar:
+- degis
+etimoloji: al- 'almak' + -ış- (Clauson); dönüşlü alışın- 'değişmek'. Çuvaşça улшӑн- aynı yapıdadır.
+kaynak: clauson; gronbech-kuman; apertium; northeuralex
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: alış, atif: 'Clauson 1972, s. 152-153, madde alış- (Kaş. I 188)', anlam: karşılıklı almak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: alış, atif: 'Grønbech, Kuman sözlüğü, madde alış- ''tauschen, wechseln''; 13, 12-14', anlam: değiş tokuş etmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: alış, atif: 'Clauson 1972, s. 153 (San. 46v. 13)', anlam: takas etmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kum, bicim: alışın, yazi: алышын, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "перемениться, преобразиться, видоизмениться, измениться"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: alışın, yazi: алышын, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tur-tat: değiş', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: alışın, yazi: алышын, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: алышын', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: ulşăn, yazi: улшӑн, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: değiş; NorthEuraLex 685_change', not: 'Miras mı, Tatarca алышын-''dan geçiş mi olduğu kaynaklarda gösterilmiyor.', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+
+yok:
+  tur: yerine değiş (tegiş)
+  gag: yerine diiş (tegiş)
+  aze: yerine däyiş (tegiş)
+  tuk: yerine üytge (üytge)
+  kdr: yerine degiş (tegiş)
+  crh: yerine deñiş (tegiş)
+  uig: yerine özgär (özger)
+  kaz: yerine özger (özger)
+  kaa: yerine özger (özger)
+  kir: yerine özgör (özger)
+  uzb: yerine özgar (özger)
+  alt: yerine öskör (özger)
+  tyv: yerine ösker (özger)
+  krc: yerine almaş (almaş)
+  sah: yerine ularıy (ularıy)
+tarihi_yok: {}

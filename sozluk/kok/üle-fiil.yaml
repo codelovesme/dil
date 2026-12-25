@@ -1,0 +1,47 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: üle-fiil
+anlam: paylaştırmak, bölmek
+koken: türkçe
+ana_turkce: '*üle-'
+kavramlar:
+- bol-fiil
+etimoloji: Ana Türkçe *üle- 'bölmek, dağıtmak' (Wiktionary). Bugün çoğunlukla işteş üleş- biçimiyle; Sahacada
+  günlük kelime.
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: üle, atif: 'Clauson 1972, madde üle:-; TT III 109-110; USp. 9, 4', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ülä, atif: 'Wilkens 2021, madde ülä- ''austeilen, verteilen, aufteilen''', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: üle, atif: 'Clauson 1972, madde üle:- (Kaş. III 255, I 51)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: üle, atif: 'Clauson 1972, madde üle:- (KB 1112, 1034, 1564)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: üleş, atif: 'Grønbech, Kuman sözlüğü, madde üleş-; 18, 13-15', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: üle, atif: 'Clauson 1972, madde üle:- (İd. 20; Tuh. 30a. 5)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: üle, atif: 'Clauson 1972, madde üle:- (Qutb 197)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: üleş, atif: 'Clauson 1972, madde üleş- (San. 81v. 16)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sah, bicim: üller, yazi: үллэр, kaynak: apertium; northeuralex; wiktionary-ana-turkce, atif: 'apertium-sah.sah.lexc: anlamı "делить"; apertium-kaz-sah: бөл; NorthEuraLex 881_divide; Reconstruction:Proto-Turkic/üle-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-ana-turkce], anlam: [apertium, northeuralex, wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: üle, yazi: үле, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "делить"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: krc, bicim: üleş, yazi: юлеш, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: anlamı "делить"; Reconstruction:Proto-Turkic/üle-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: üleş, yazi: уьлеш, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/üle-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: üleş, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-tur.tur.lexc: sözlükte var; Wiktionary, ''bölmek'' maddesi; Reconstruction:Proto-Turkic/üle-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: üleş, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/üle-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: ulaş, yazi: ulash, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Reconstruction:Proto-Turkic/üle-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: üläş, yazi: ئۈلەش, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: paylaş; Reconstruction:Proto-Turkic/üle-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: üles, yazi: үлес, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaz.kaz.lexc: sözlükte var; Reconstruction:Proto-Turkic/üle-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: ülöş, yazi: үлөш, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/üle-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: öläş, yazi: өләш, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tat.tat.lexc: sözlükte var; Reconstruction:Proto-Turkic/üle-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: öläş, yazi: өләш, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; Reconstruction:Proto-Turkic/üle-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: üleş, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/üle-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: üle, yazi: ӱле, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/üle-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kjh, bicim: üli, yazi: ӱли, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/üle-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: cjs, bicim: üle, yazi: ӱле, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/üle-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: chv, bicim: valeş, yazi: валеҫ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tat: бүл; Reconstruction:Proto-Turkic/üle-', not: Wiktionary Ana Türkçe *üle-ş- karşılığı sayar; 'dağıtmak'., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok:
+  gag: yerine böl (böl)
+  aze: yerine böl (böl)
+  kdr: yerine böl (böl)
+  nog: yerine böl (böl)
+  kaa: yerine böl (böl)
+  kim: yerine böl (böl)
+  klj: yerine biel (böl)
+tarihi_yok: {}

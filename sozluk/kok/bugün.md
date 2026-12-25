@@ -1,12 +1,20 @@
 # bugün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bugün.yaml`](bugün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bugün.yaml`](bugün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bugün
 - **Köken:** türkçe
 - **Kavramlar:** [bugun](../temel/bugun.yaml)
 - **Etimoloji:** bu + kün 'gün'. Bütün öbeklerde aynı kuruluş var; Kıpçak ve Sibirya dillerinde ilk hece ince sıraya uymuştur (bügün).
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bugün](../temel/bugun.md) | En çok topluluğun kullandığı | bögün | bögün |
+| [bugün](../temel/bugun.md) | Ana Türkçe tahmini | bökün | bökün |
+| [bugün](../temel/bugun.md) | En çok kişinin anladığı | bugün | bugün |
 
 ## Kapsam
 

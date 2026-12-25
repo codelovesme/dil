@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sat](../kok/sat.md) | türkçe | 1.16 (*sat*) | Sahaca %57 | Ortak Türkçe (6 hat) | ~189 milyon (%98, *sat*) | *sat- |
+| [sat](../kok/sat.md) | türkçe | 1.16 (*sat*) | Sahaca %57 | Ana Türkçe (bilimsel kuruluş) | ~189 milyon (%98, *sat*) | *sat- |
 
 - ⚠ Çuvaşça'daki *sat* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ Halaçça'daki *sat* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.

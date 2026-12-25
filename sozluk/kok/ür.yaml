@@ -50,18 +50,18 @@ taniklar:
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: ür, anlam: ateşe üflemek, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 164 (Clauson, ür-); Dankoff & Kelly 1985, dizin, madde ür- 92', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yuzyil: 13, bicim: ür, anlam: körük üflemek, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 338 (Clauson, ür-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: ür, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Rifat 116 (Clauson, ür-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
+  - {dil: bak, bicim: ör, kaynak: savelyev-turkic, atif: uraksin1996;uraksin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaa, bicim: ürle, kaynak: savelyev-turkic, atif: baskakov1958;baskakov1967, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: ür, kaynak: savelyev-turkic, atif: baskakov1963;baskakov1956;kapajev2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tat, bicim: ör, kaynak: savelyev-turkic, atif: dmitrijev1955;osmanov1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine ĕs (es)
   aze: yerine äs (es)
-  bak: yerine iz (es)
   crh: yerine es (es)
   gag: yerine es (es)
-  kaa: yerine es (es)
   klj: yerine häs (es)
   kum: yerine eş (es)
-  nog: yerine es (es)
-  tat: yerine is (es)
   tur: yerine es (es)
   tuk: yerine ös (es)
   uig: yerine äs (es)

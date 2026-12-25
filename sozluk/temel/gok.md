@@ -22,10 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kök](../kok/kök.md) | türkçe | 0.52 (*kök*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~151 milyon (%78, *kök*) | *kȫk |
-| [teñri](../kok/teñri.md) | türkçe | -0.21 (*teñeri*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *teñir*) | *teŋri |
-| [xallaan](../kok/xallaan.md) | türkçe | -0.36 (*xallaan*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *xallaan*) |  |
-| [tüpe](../kok/tüpe.md) | türkçe | -0.33 (*tüpe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tüpe*) |  |
+| [kök](../kok/kök.md) | türkçe | 0.48 (*kök*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~151 milyon (%78, *kök*) | *kȫk |
+| [teñri](../kok/teñri.md) | türkçe | -0.18 (*teñeri*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *teñeri*) | *teŋri |
+| [xallaan](../kok/xallaan.md) | türkçe | -0.35 (*xallaan*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *xallaan*) |  |
+| [tüpe](../kok/tüpe.md) | türkçe | -0.31 (*tüpe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tüpe*) |  |
+
+- ⚠ **Canlandırma:** *kök* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
 **Büyük topluluklarda *kök* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %0, Azerbaycan Türkçesi %75, Başkurtça %92, Türkiye Türkçesi %92, Gagavuzca %92, Tatarca %92, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Sibirya Tatarcası %100, Kırgızca %100.
 
@@ -102,12 +104,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | kök ↑ | kök ↑ | kök ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kök ↑ | kök ↑ | kök ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | kök ↑ | kök ↑ | kök ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *deer* (teñri) | *deer* (teñri) | *xallaan* (xallaan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *deer* (teñri) | *tegri* (teñri) | *xallaan* (xallaan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *xallaan* (xallaan) | *xallaan* (xallaan) | xallaan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | xallaan | xallaan | xallaan | xallaan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xallaan | xallaan | xallaan | xallaan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | kallaan | kallaan | kallaan | kallaan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | deer | deer | *deer* (teñri) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | deer | tegri | *deer* (teñri) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | teñir | teñir | teñir | teñir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | deer | deer | deer |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | deer | deer | deer |  |
@@ -117,14 +119,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | deere | deere | deere | deere |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | deere ↑ | deere ↑ | deere ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | deere ↑ | deere ↑ | deere ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | tiger | tiger | tiger |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | tiger | tegri | tiger |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | tiger | tiger | tiger | tiger |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tiger | tiger | tiger | tiger |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | tegri | tegri | tegri | tegri |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tegri | tegri | tegri | tegri |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | tiger ↑ | tiger ↑ | tiger ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tiger ↑ | tiger ↑ | tiger ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | tiger ↑ | tiger ↑ | tiger ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | tiger ↑ | tegri ↑ | tiger ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tiger ↑ | tegri ↑ | tiger ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | tiger ↑ | tegri ↑ | tiger ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | *kök* (kök) | *kök* (kök) | *kök* (kök) | kök |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kök | kök | kök | kök |
 
@@ -153,7 +155,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Tofaca |  |  | deere |  |  |
 | Sibirya kolu | Hakasça |  |  | tiger |  |  |
 | Sibirya kolu | Şorca |  |  | tegri |  |  |
-| Sibirya kolu | Kuzey Altayca |  | kök |  |  |  |
+| Sibirya kolu | Kuzey Altayca |  | kök | tegri (tercih 0.5) |  |  |
 
 **Tarihî tanıklar:** Eski Türkçe *kök*; Kuman-Kıpçakça *kök*; Eski Anadolu Türkçesi *gök*.
 

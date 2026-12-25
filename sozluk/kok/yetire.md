@@ -1,6 +1,6 @@
 # yetire
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yetire.yaml`](yetire.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yetire.yaml`](yetire.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kadar
 - **Köken:** türkçe

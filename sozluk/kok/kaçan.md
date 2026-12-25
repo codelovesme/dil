@@ -1,6 +1,6 @@
 # kaçan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kaçan.yaml`](kaçan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kaçan.yaml`](kaçan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ne zaman"
 - **Ana Türkçe:** *kačan
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ne-zaman](../temel/ne-zaman.yaml)
 - **Etimoloji:** Ana Türkçe *kačan, soru gövdesi *ka- ile. Neredeyse bütün kollarda; Kıpçak'ta kaşan/kasan, Sahaca xahan, Çuvaşça xăşan, Azerbaycan ve Türkmen haçan.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ne zaman](../temel/ne-zaman.md) | En çok topluluğun kullandığı | kaçan | kaçan |
+| [ne zaman](../temel/ne-zaman.md) | Ana Türkçe tahmini | kaçan | kaçan |
+| [ne zaman](../temel/ne-zaman.md) | En çok kişinin anladığı | kaçan | kaçan |
 
 ## Kapsam
 

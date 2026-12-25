@@ -1,6 +1,6 @@
 # tokımak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tokımak.yaml`](tokımak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tokımak.yaml`](tokımak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tokmak; çekiç
 - **Köken:** türkçe

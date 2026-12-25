@@ -5,7 +5,7 @@
 - **Anlam:** Amaç ya da neden bildiren edat.
 - **İngilizce:** for, because of
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [üçün](../kok/üçün.md) | türkçe | 1.06 (*üçün*) | Kaşkayca %69 | Ana Türkçe (2 hat) | ~169 milyon (%87, *üçün*) | *üčün |
+| [üçün](../kok/üçün.md) | türkçe | 1.07 (*üçün*) | Kaşkayca %69 | Ana Türkçe (2 hat) | ~169 milyon (%87, *üçün*) | *üčün |
 
 **Büyük topluluklarda *üçün* biçiminin anlaşılırlığı:** Kaşkayca %69, Sahaca %69, Çuvaşça %72, Sibirya Tatarcası %75, Karakalpakça %78, Türkiye Türkçesi %81, Gagavuzca %81, Başkurtça %81, Tuvaca %81, Tatarca %84, Kazakça %84, Kumukça %88, Özbekçe %88, Türkmence %91, Kırım Tatarcası %91, Azerbaycan Türkçesi %100, Karaçay-Malkarca %100, Kırgızca %100, Uygurca %100.
 
@@ -59,7 +59,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | üçin ↑ | üçin ↑ | üçin ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | üçün | üçün | üçün | üçün |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | üçün | üçün | üçün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | ösön | öçen | öçen |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | öçen | öçen | öçen |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | öçen | öçen | öçen | öçen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öçen | öçen | öçen | öçen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | ösön | ösön | ösön | ösön |

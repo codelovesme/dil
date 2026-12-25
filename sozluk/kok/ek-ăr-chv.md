@@ -1,6 +1,6 @@
 # ek-ăr-chv
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ăr-chv.yaml`](ek-ăr-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ăr-chv.yaml`](ek-ăr-chv.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "2. çoğul iyelik eki"
 - **Köken:** türkçe

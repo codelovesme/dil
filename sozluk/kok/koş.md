@@ -1,12 +1,18 @@
 # koş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`koş.yaml`](koş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`koş.yaml`](koş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "koşmak"
 - **Köken:** türkçe
 - **Kavramlar:** [kos](../temel/kos.yaml)
 - **Etimoloji:** koş- 'koşmak'; Türkiye Türkçesinin asıl 'koşmak' fiili. 'Koşmak, eklemek' anlamlı koş- ile ilişkisi bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [koş-](../temel/kos.md) | En çok kişinin anladığı | koş | koş |
 
 ## Kapsam
 

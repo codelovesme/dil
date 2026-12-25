@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kadıt
+anlam: geri dönmek
+koken: türkçe
+kavramlar:
+- don-geri
+etimoloji: '*ka:d- + -(ı)t-; biçimce ettirgen, anlamca değil (Clauson, 2 kadıt-). Bugünkü biçimler -d-
+  > -y- ile kayt-, kayıt-.'
+kaynak: clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: kadıt, atif: 'Clauson 1972, madde 2 kadıt- (Uygurca Budacı metin, ké:rü: kadıt-; H II)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kadıt, atif: 'Dankoff & Kelly, dizin qadıt-, s. 416: “turn back, refrain”', not: Karşılaştığı bir engel yüzünden geri dönmek., denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: kayt, atif: 'Grønbech, Kuman sözlüğü, madde qajt-; 47, 20-22 (''reuerti'')', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: kayıt, atif: 'Clauson 1972, madde 2 kadıt-; İd. 77', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: kayt, atif: 'Clauson 1972, madde 2 kadıt-; Qutb 129; Nahc. 274, 5', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: kayt, atif: 'Clauson 1972, madde 2 kadıt-; Vel. 327-8; San. 279v. 22', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: kayt, atif: 'Şeyh Süleyman, madde kaytmak: “dönmek, avdet ve rücu itmek, girüye gitmek”', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: kayt, atif: 'Abuşka, madde kaytalı, kaytkalı: “döneli ve dönmek için demekdir”', denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: kayıt, atif: 'Yeni Tarama Sözlüğü, madde kayıtmak: “geri dönmek, geri gelmek”', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: kayıt, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''return'' maddesinin çeviri tablosu', not: Eskimiş; yazı dilinde dön- ya da geri dön-., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: kayıt, yazi: qayıt, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''return'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: gayt, yazi: gaýt, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "return"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: crh, bicim: kayt, yazi: qayt, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "return/вернуться"; apertium-crh-tur: dön', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: kayt, yazi: къайт, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "вернуться"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: nog, bicim: kayt, yazi: кайт, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "вернуться"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: kayt, yazi: қайт, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "return"; apertium-eng-kaz: return; Wiktionary, ''return'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: kaa, bicim: kayt, yazi: qayt, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: қайт', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: kayt, yazi: кайт, kaynak: apertium, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: dön', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: kayt, yazi: кайт, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "return"; apertium-tat-rus: возвращаться', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: bak, bicim: kayt, yazi: ҡайт, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''return'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: kayt, yazi: qayt, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var; apertium-tur-uzb: dön', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: kayt, yazi: قايت, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: dön', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: alt, bicim: kayt, yazi: кайдар, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''return'' maddesinin çeviri tablosu', not: Kaynak geniş zaman biçimini (кайдар) verir; ünlüler arasında -t- > -d-. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  gag: yerine dön (tön)
+  sah: yerine tönün (tön)
+  cjs: yerine nan (yan-dön)
+  kjh: yerine nan (yan-dön)
+  kim: yerine nyan (yan-dön)
+  ybe: yerine yan (yan-dön)
+  slr: yerine yan (yan-dön)
+  tyv: yerine eg (eg-dön)
+  chv: yerine tavrăn (tavrăn)
+tarihi_yok: {}

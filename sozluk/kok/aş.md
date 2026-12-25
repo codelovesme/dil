@@ -1,6 +1,6 @@
 # aş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aş.yaml`](aş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aş.yaml`](aş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aşmak, geçmek
 - **Ana Türkçe:** *āĺ-

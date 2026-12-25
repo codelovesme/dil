@@ -577,22 +577,33 @@ def kok_yasi(dugum: Dugum, kok, kv, h) -> tuple[int, int, Dugum] | None:
     return en_iyi
 
 
-def yas_etiketi(r, kok_dugum: Dugum) -> str:
+def yas_duzeyi(dugum: Dugum, kok, kv, h):
+    """kok_yasi + bilimsel kuruluş (yöntem sürüm 2): bilim insanlarının Ana Türkçeye götürdüğü kök
+    (`ana_turkce` dolu), Çuvaşçada yaşamasa da en tepede sayılır. (yaş, kuruluşla mı yükseldi)"""
+    r = kok_yasi(dugum, kok, kv, h)
+    if r and dugum.ust is None and kok.ana_turkce and (r[0], -r[1]) > (0, -2):
+        return (0, 2, dugum), True
+    return r, False
+
+
+def yas_etiketi(r, kok_dugum: Dugum, kurulus: bool = False) -> str:
     if r is None:
         return "—"
+    if kurulus:
+        return "Ana Türkçe (bilimsel kuruluş)"
     _, genislik, d = r
     ad = "Ana Türkçe" if d is kok_dugum else d.ad
     return f"{ad} ({genislik} hat)"
 
 
 def yas_anahtari(dugum, kok, kv, h):
-    r = kok_yasi(dugum, kok, kv, h)
+    r, _ = yas_duzeyi(dugum, kok, kv, h)
     if r is None:
         return None
     kollar = {L.kol for L in dugum.diller if dil_tanikliyor(L, kok, kv, h)}
     tanik_sira = min((t.sira for t in h.taniklar if t.altinda(dugum) and t.kod in kok.tarihi), default=99)
     dil_sayisi = sum(1 for L in dugum.diller if dil_tanikliyor(L, kok, kv, h))
-    return (r[0], -r[1], -len(kollar), tanik_sira, -dil_sayisi)
+    return (r[0], -r[1], tanik_sira, -len(kollar), -dil_sayisi)
 
 
 # ================================================================ seçim
@@ -758,10 +769,10 @@ def aday_olculeri(kv, agac, hedefler):
         en_dusuk = taban_acigi(agac, k, b1, kv, h1)[1]
         b3 = secilen(h3, lambda f: anlasilirlik(agac, k, f, kv, h3) or 0.0)
         kisi, bilinen = anlayan_kisi(agac, k, b3, kv, h3)
-        r = kok_yasi(agac, k, kv, h2)
+        r, kurulus = yas_duzeyi(agac, k, kv, h2)
         supheli = [(L, v) for L in agac.diller if (v := supheli_odunc(L, k, kv, h2))]
         sonuc.append((k, dict(b1=b1, p1=p1, en_dusuk=en_dusuk[0] if en_dusuk else None,
-                              yas=yas_etiketi(r, agac), b3=b3, kisi=kisi, bilinen=bilinen,
+                              yas=yas_etiketi(r, agac, kurulus), b3=b3, kisi=kisi, bilinen=bilinen,
                               supheli=supheli)))
     return sonuc
 
@@ -781,7 +792,8 @@ def kavram_raporu(kv, agac, hedefler, h, derinlik, agizlar):
     print(f"  {'kök':<9} {'1. yaygınlık puanı':<30} {'2. kök yaşı':<26} 3. anlayan kişi")
     for k, o in aday_olculeri(kv, agac, hedefler):
         if o is None:
-            print(f"  {k.kimlik:<9} (seçilemez: köken={k.koken})")
+            print(f"  {k.kimlik:<9} (seçilemez: " + ("bugün yaşayan biçimi yok" if k.koken == "türkçe"
+                                                  else f"köken={k.koken}") + ")")
             continue
         dusuk = f"en düşük: {_kisa_ad(o['en_dusuk'][0])} %{100 * o['en_dusuk'][1]:.0f}" if o["en_dusuk"] else ""
         p1 = f"{o['p1']:.2f} '{o['b1']}' {dusuk}"
@@ -826,7 +838,7 @@ def karsilastirma_raporu(kavramlar, agac, hedefler, md, tum=None):
         print("Üç hedef aynı kökü seçiyorsa **UYUŞUYOR**, farklı kök seçiyorsa **AYRIŞIYOR**. "
               "Ayrışan kavramlar tartışmaya açıktır. Hücrelerde biçim ve *(kök)* yazılıdır.\n")
         print("**Ses kurallarıyla** sütunu, o dilin kelimeleri kendi içinde tek bir ses düzenine uysaydı "
-              "seçilen biçimin nasıl okunacağını gösterir; değişenler kalındır. Kurallar ve sayımlar: "
+              "seçilen biçimin nasıl okunacağını gösterir; seçilen biçimden farklı olanlar kalındır. Kurallar ve sayımlar: "
               "[SES.md](SES.md).\n")
         ayrisan = sum(1 for *_, u in satirlar if u == "AYRIŞIYOR")
         print(f"Toplam {len(satirlar)} kavram, {ayrisan} tanesi ayrışıyor.\n")

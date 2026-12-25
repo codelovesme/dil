@@ -1,6 +1,6 @@
 # söp
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`söp.yaml`](söp.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`söp.yaml`](söp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** evet
 - **Köken:** alıntı:mn

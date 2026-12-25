@@ -1,6 +1,6 @@
 # kuziğı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuziğı.yaml`](kuziğı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuziğı.yaml`](kuziğı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** koca
 - **Köken:** belirsiz

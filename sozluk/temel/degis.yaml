@@ -1,0 +1,115 @@
+kavram: değiş-
+ingilizce: change (intransitive)
+anlam: Başka bir hâle gelmek, başkalaşmak.
+dogrulandi: false
+kokler:
+- kok: tegiş
+  koken: türkçe
+  ana_turkce: '*teg-'
+  kaynak: clauson; wilkens-eski-uygurca; starling; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tegiş.yaml).
+  tarihi:
+    otk: tegşil
+  bicimler:
+    tur: değiş
+    gag: diiş
+    aze: däyiş
+    tuk:
+      bicim: degiş
+      tercih: 0.5
+    kdr: degiş
+    crh: deñiş
+    uig:
+      bicim: tegiş
+      tercih: 0.25
+- kok: özger
+  koken: türkçe
+  kaynak: wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/özger.yaml).
+  bicimler:
+    kaz: özger
+    kaa: özger
+    kir: özgör
+    uzb: özgar
+    uig: özgär
+    tat: üzgär
+    bak: üzgär
+    alt: öskör
+    tyv: ösker
+    tuk:
+      bicim: özger
+      tercih: 0.5
+- kok: adna
+  koken: türkçe
+  kaynak: clauson; gronbech-kuman; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/adna.yaml).
+  tarihi:
+    xqa: adna
+    chg: ayna
+    qwm: aynı
+  bicimler: {}
+- kok: alış
+  koken: türkçe
+  kayma: asıl anlam 'karşılıklı almak, takas etmek' (Clauson s. 152-153; Grønbech 'tauschen'); 'başka
+    hâle gelmek' Eski Türkçede yok.
+  kaynak: clauson; gronbech-kuman; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/alış.yaml).
+  bicimler:
+    kum: alışın
+    tat:
+      bicim: alışın
+      tercih: 0.5
+    bak:
+      bicim: alışın
+      tercih: 0.5
+    chv: ulşăn
+- kok: almaş
+  koken: türkçe
+  kaynak: apertium; estja
+  not: Tanıklar sözlük maddesinde (sozluk/kok/almaş.yaml).
+  bicimler:
+    krc: almaş
+    kum:
+      bicim: almaşın
+      tercih: 0.5
+    tat:
+      bicim: almaş
+      tercih: 0.5
+    bak:
+      bicim: almaş
+      tercih: 0.25
+    kaz:
+      bicim: almas
+      tercih: 0.25
+    kaa:
+      bicim: almas
+      tercih: 0.25
+    kir:
+      bicim: almaş
+      tercih: 0.5
+    uig:
+      bicim: almaş
+      tercih: 0.25
+  kayma: asıl anlamı 'karşılıklı değiştirmek, takas etmek' (ESTJa I 137; Wiktionary, алмашыу maddesi).
+- kok: üytge
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üytge.yaml).
+  bicimler:
+    tuk: üytge
+- kok: kubul
+  koken: alıntı:mn
+  kaynak: northeuralex; apertium; estja; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kubul.yaml).
+  bicimler:
+    kaz:
+      bicim: kubıl
+      tercih: 0.5
+- kok: ularıy
+  koken: alıntı:mn
+  kaynak: northeuralex; apertium; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ularıy.yaml).
+  bicimler:
+    sah: ularıy
+yok: []
+tarihi_yok: []

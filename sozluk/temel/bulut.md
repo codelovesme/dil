@@ -5,14 +5,14 @@
 - **Anlam:** Bulut.
 - **İngilizce:** cloud
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bulut** | bulut | [bulıt](../kok/bulıt.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bulıt** | bulut | [bulıt](../kok/bulıt.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bulıt** | bulıt | [bulıt](../kok/bulıt.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **bulut** | bulut | [bulıt](../kok/bulıt.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [bulıt](../kok/bulıt.md) (seviye 0) |
 

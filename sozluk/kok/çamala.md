@@ -1,6 +1,6 @@
 # çamala
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çamala.yaml`](çamala.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çamala.yaml`](çamala.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tahmin etmek, ölçüp biçmek
 - **Köken:** belirsiz

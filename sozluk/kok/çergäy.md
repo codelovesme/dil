@@ -1,6 +1,6 @@
 # çergäy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çergäy.yaml`](çergäy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çergäy.yaml`](çergäy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Baraba ağzında "sinek"
 - **Köken:** türkçe

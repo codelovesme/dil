@@ -42,6 +42,7 @@ kokler:
     tur: çene
 - kok: erin
   koken: türkçe
+  ana_turkce: '*erin'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/erin.yaml).
   bicimler:

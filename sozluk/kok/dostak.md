@@ -1,6 +1,6 @@
 # dostak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`dostak.yaml`](dostak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`dostak.yaml`](dostak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "alın"
 - **Köken:** türkçe

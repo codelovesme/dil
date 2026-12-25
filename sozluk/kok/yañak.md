@@ -1,6 +1,6 @@
 # yañak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yañak.yaml`](yañak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yañak.yaml`](yañak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yanak"
 - **Ana Türkçe:** *yaŋak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yanak](../temel/yanak.yaml)
 - **Etimoloji:** Ana Türkçe *yaŋak 'yanak'. Bütün kollarda (yanak, yañak, yayak, çaak, naax); Dolganca hıñaak.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yanak](../temel/yanak.md) | En çok topluluğun kullandığı | yanak | yanak |
+| [yanak](../temel/yanak.md) | Ana Türkçe tahmini | yanak | yanak |
+| [yanak](../temel/yanak.md) | En çok kişinin anladığı | yanak | yanak |
 
 ## Kapsam
 

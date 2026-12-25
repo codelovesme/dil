@@ -1,6 +1,6 @@
 # yigit
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yigit.yaml`](yigit.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yigit.yaml`](yigit.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** genç (delikanlı)
 - **Ana Türkçe:** *yigit

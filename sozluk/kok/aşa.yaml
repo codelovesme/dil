@@ -7,7 +7,7 @@ kavramlar:
 - ye
 etimoloji: aş 'yemek, aş' adından türeyen fiil; Kıpçak-Bulgar, Kafkas Kıpçak, Kırım ve Sahaca-Dolgancada
   asıl 'yemek' fiili (aşa-, aha-).
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; clauson
 
 taniklar:
   - dil: qwm
@@ -39,6 +39,7 @@ taniklar:
   - {atif: 'dmitrijev1955, osmanov1966; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 239 kez; UD_Tatar-NMCTT: baş biçim; ASJP TATAR_2: aşau', bicim: aşa, dil: tat, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, yazi: аша-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA_2: aha', bicim: ahaa, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, not: s > h., yazi: аһаа-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: dmitrijeva1981, bicim: aşa, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: aşa, atif: 'Clauson s. 256, madde aşa:- (Kaş. III 253)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   atv: yerine ti (ye)

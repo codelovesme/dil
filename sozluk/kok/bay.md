@@ -1,6 +1,6 @@
 # bay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bay.yaml`](bay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bay.yaml`](bay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** zengin; koca
 - **Ana Türkçe:** *bāy
@@ -8,6 +8,14 @@
 - **Kavramlar:** [zengin](../temel/zengin.yaml), [koca](../temel/koca.yaml)
 - **Etimoloji:** Ana Türkçe *bāy 'zengin' (Clauson s. 384; Nişanyan; Wiktionary). Türkçede bugün yalnız hitap sözüdür; 'zengin' anlamı eskimiştir. Tatarintsev de sözü Türkçe sayar. Nogaycada kaynağımız 'koca' için de verir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [zengin](../temel/zengin.md) | En çok topluluğun kullandığı | bay | bay |
+| [zengin](../temel/zengin.md) | Ana Türkçe tahmini | bay | bay |
+| [zengin](../temel/zengin.md) | En çok kişinin anladığı | bay | bay |
 
 ## Kapsam
 

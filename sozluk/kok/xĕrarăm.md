@@ -1,6 +1,6 @@
 # xĕrarăm
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xĕrarăm.yaml`](xĕrarăm.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xĕrarăm.yaml`](xĕrarăm.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "kadın"
 - **Köken:** türkçe

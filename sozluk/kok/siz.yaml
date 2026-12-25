@@ -1,4 +1,4 @@
-# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14, şablon: .claude/skills/kelime-arastir/kok-sablon.yaml
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: siz
 anlam: ikinci çoğul şahıs zamiri ("siz"); birçok dilde saygı için tekil de
 koken: türkçe
@@ -10,7 +10,9 @@ etimoloji: >-
   dillerinde çokluk eki -lAr eklenmiş türev yaygındır (siler, sler, sirer); Sahaca ve
   Dolgancada genişlemiş biçim (ehigi). Saygı tekili olarak kullanımı 11. yüzyılda
   Kâşgarlı'da kayıtlıdır.
-kaynak: wiktionary-ana-turkce; clauson; dinar-2015; elegant-lexicon; eryigit-2023; gulensoy-1979; koc-2023; ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
+kaynak: wiktionary-ana-turkce; clauson; dinar-2015; elegant-lexicon; eryigit-2023; gulensoy-1979; koc-2023;
+  ozden-2018; sik-dinar-2023; tor-2014; yilmaz-cal-2024; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann;
+  toparli-kipcak; savelyev-turkic
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -178,6 +180,10 @@ taniklar:
   - {dil: kjh, bicim: sirer, yazi: сірер, kaynak: wiktionary-ana-turkce; apertium; tatoeba, atif: 'apertium-kjh.kjh.lexc: sözlükte var; tatoeba kjh_sentences: 2 kez', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, tatoeba], anlam: [wiktionary-ana-turkce]}}
   - {dil: cjs, bicim: siler, yazi: силер, kaynak: wiktionary-ana-turkce, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: atv, bicim: sner, yazi: снер, kaynak: wiktionary-ana-turkce, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: sty-baraba, bicim: silär, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: clw, bicim: slär, kaynak: savelyev-turkic, atif: savelyev2015, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: slr, bicim: seler, kaynak: savelyev-turkic, atif: tenisev1976, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: ybe, bicim: siler, kaynak: savelyev-turkic, atif: malov1957;tenisev1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok: {}
 tarihi_yok: {}

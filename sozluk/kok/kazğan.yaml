@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kazğan
+anlam: kazanmak, elde etmek
+koken: türkçe
+ana_turkce: '*kaŕgan-'
+kavramlar:
+- kazan
+etimoloji: Ana Türkçe *kaŕgan- (StarLing; Wiktionary). Clauson 'emekle ücret, ticaretle kâr kazanmak'
+  diye açıklar, dönüşlü bir fiil sayar. StarLing Çuvaşça xărxăn 'cimri' kelimesini de buraya bağlar.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; starling;
+  apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: kazğan, atif: 'Clauson 1972, madde kazğan-; I E 26-27, II E 22; PP 8, 3', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kazğan, atif: 'Wilkens 2021, madde kazgan-; "erwerben, ansammeln, kazanmak"', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kazğan, atif: 'Dankoff & Kelly 1985, dizin, madde qazγan- 391; Clauson 1972, madde kazğan-; Kaş. II 249', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: kazğan, atif: 'Clauson 1972, madde kazğan-; KB 189 (kümüş kazğanur)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: kazğan, atif: 'Clauson 1972, madde kazğan-; San. 273r', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: kazğan, atif: 'Şeyh Süleyman (Durgut), madde kazganmak: "kazanmak, iktisab itmek"', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: kazğan, atif: 'Grønbech, Kuman sözlüğü, madde qazγan-, qazan-; 7, 23 - 8, 2', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: tur, bicim: kazan, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "win"; Wiktionary, ''earn'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: kazan, yazi: qazan, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; apertium-tur-aze: kazan; Wiktionary, ''win'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: gag, bicim: kazan, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''kazanmaa'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tuk, bicim: gazan, kaynak: clauson; starling, atif: 'Clauson 1972, madde kazğan-: Tkm. ğazan-; StarLing turcet, *Kaŕgan-', denetim: {durum: dogrulandi, bicim: [clauson, starling], anlam: [clauson, starling]}}
+  - {dil: crh, bicim: kazan, yazi: qazan, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-tur-crh: kazan', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kum, bicim: kazan, yazi: къазан, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "зарабатывать"; StarLing turcet, *Kaŕgan-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: nog, bicim: kazan, yazi: казан, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: anlamı "получать"; StarLing turcet, *Kaŕgan-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: tat, bicim: kazan, yazi: казан, kaynak: apertium; starling, atif: 'apertium-tat-eng: achieve, acquire, gain, win; StarLing turcet, *Kaŕgan-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: bak, bicim: kazan, yazi: ҡаҙан, kaynak: apertium; starling, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-bak-tat: казан; StarLing turcet, *Kaŕgan-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uzb, bicim: kozon, yazi: qozon, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: anlamı "to earn, to win"; apertium-uzb-tur: kazan', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: kazan, yazi: قازان, kaynak: apertium; starling, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-tur-uig: kazan; StarLing turcet, *Kaŕgan-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: sah, bicim: xahaan, yazi: хаһаан, kaynak: apertium; starling, atif: 'apertium-sah.sah.lexc: sözlükte var; StarLing turcet, *Kaŕgan-', not: 'StarLing xahān- biçimini bu köke bağlar; Sahacadaki anlamı (''kazanmak'' mı, ''biriktirmek'' mi) gösterilemedi.', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: chv, bicim: xărxăn, kaynak: starling, atif: 'StarLing turcet, *Kaŕgan-', anlam: cimri, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  kaz: yerine tap (tap)
+  kir: yerine tap (tap)
+  kaa: yerine tap (tap)
+tarihi_yok: {}

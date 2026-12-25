@@ -40,7 +40,7 @@ kokler:
       tercih: 0.5
 - kok: hawa
   koken: belirsiz
-  kaynak: wiktionary-madde
+  kaynak: wiktionary-madde; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/hawa.yaml).
   bicimler:
     tuk: hawa

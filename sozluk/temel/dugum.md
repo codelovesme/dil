@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tügün](../kok/tügün.md) | türkçe | 0.77 (*tüyün*) | Sahaca %0 | Ana Türkçe (2 hat) | ~165 milyon (%85, *tügüm*) | *tügün |
-| [tümük](../kok/tümük.md) | belirsiz | seçilemez | | | |  |
+| [tügün](../kok/tügün.md) | türkçe | 0.76 (*tüyün*) | Sahaca %0 | Ana Türkçe (2 hat) | ~165 milyon (%85, *tügüm*) | *tügün |
+| [tümük](../kok/tümük.md) | türkçe | -0.38 (*tümük*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *tümük*) |  |
 | [düüşkün](../kok/düüşkün.md) | belirsiz | seçilemez | | | |  |
 | [yălă](../kok/yălă.md) | türkçe | -0.36 (*yălă*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *yălă*) |  |
-| [ilmek](../kok/ilmek.md) | türkçe | -0.49 (*ilmek*) | Çuvaşça %0 | Urumca (1 hat) | ~0 milyon (%0, *ilmek*) |  |
+| [ilmek](../kok/ilmek.md) | türkçe | -0.50 (*ilmek*) | Çuvaşça %0 | Urumca (1 hat) | ~50 milyon (%26, *ilmek*) |  |
 | [tokan](../kok/tokan.md) | belirsiz | seçilemez | | | |  |
 | [doñ](../kok/doñ.md) | belirsiz | seçilemez | | | |  |
 | [çüs](../kok/çüs.md) | belirsiz | seçilemez | | | |  |
@@ -108,12 +108,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tügüm | tügüm | tügüm | tügüm |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tügüm | tügüm | tügüm | tügüm |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tügüm ↑ | tügüm ↑ | tügüm ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tüün | tüün | tüün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | tüün ↑ | tüün ↑ | tüün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tüün ↑ | tüün ↑ | tüün ↑ | tümük |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tüün ↑ | tüün ↑ | tüün ↑ | tümük |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | tüün ↑ | tüün ↑ | tüün ↑ | tümük |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | tüün | tüün | tüün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *tümük* (tümük) | *tümük* (tümük) | *tümük* (tümük) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | tümük | tümük | tümük |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tümük | tümük | tümük | tümük |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tümük | tümük | tümük | tümük |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | tümük | tümük | tümük | tümük |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *tüün* (tügün) | *tüün* (tügün) | *tüün* (tügün) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | tüün ↑ | tüün ↑ | tüün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | tüün ↑ | tüün ↑ | tüün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | tüün ↑ | tüün ↑ | tüün ↑ |  |
@@ -136,7 +136,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | tügün | tümük (belirsiz) | düüşkün (belirsiz) | yălă | ilmek | tokan (belirsiz) | doñ (belirsiz) | çüs (belirsiz) | uktaa (belirsiz) | turvek (belirsiz) | çıymu (belirsiz) |
+| Kol | Dil | Ağız | tügün | tümük | düüşkün (belirsiz) | yălă | ilmek | tokan (belirsiz) | doñ (belirsiz) | çüs (belirsiz) | uktaa (belirsiz) | turvek (belirsiz) | çıymu (belirsiz) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | tĕvĕ |  |  | yălă |  |  |  |  |  |  |  |
 | Halaç kolu | Halaçça |  | tin |  |  |  |  |  |  |  |  |  |  |

@@ -1,6 +1,6 @@
 # buruo
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`buruo.yaml`](buruo.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`buruo.yaml`](buruo.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "duman"
 - **Köken:** türkçe

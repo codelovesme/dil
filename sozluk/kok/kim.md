@@ -1,6 +1,6 @@
 # kim
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kim.yaml`](kim.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kim.yaml`](kim.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kişiyi soran soru zamiri ("kim"); eski dilde ilgi zamiri ve bağlaç da
 - **Ana Türkçe:** *kem
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kim](../temel/kim.yaml)
 - **Etimoloji:** Ana Türkçe *kem, soru gövdesi *ka-'dan türemiştir (krş. kaç, kayu, kanı). Ortak Türkçede ünlü daralmış (kim), Kıpçak-Bulgar, Altay ve Yenisey dillerinde e korunmuş (kem); Çuvaşça kam, Volga Bulgarcası kem. Eski Türkçeden beri "kim ki, ki" anlamında ilgi zamiri ve bağlaç olarak da kullanılır (ki'nin kaynağı); kimse, kimerse, kimesne türevleri.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kim](../temel/kim.md) | En çok topluluğun kullandığı | kim | kim |
+| [kim](../temel/kim.md) | Ana Türkçe tahmini | kim | kim |
+| [kim](../temel/kim.md) | En çok kişinin anladığı | kim | kim |
 
 ## Kapsam
 

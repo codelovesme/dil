@@ -1,6 +1,6 @@
 # bugday
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bugday.yaml`](bugday.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bugday.yaml`](bugday.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buğday
 - **Ana Türkçe:** *bugday
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bugday](../temel/bugday.yaml)
 - **Etimoloji:** Ana Türkçe *bugday 'buğday' (Clauson s. 312; Wiktionary). Moğolca *buudaï Türkçeden alınmadır (Wiktionary, Nugteren'e dayanarak). Nişanyan budık 'dal, bacak' sözünden türemiş olabileceğini yazar, kesin bulmaz. Çuvaşça пӑри bu köke bağlanır, ama 'kızıl buğday (spelt)' demektir ve bağ tartışmalıdır; bu yüzden alınmadı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [buğday](../temel/bugday.md) | En çok topluluğun kullandığı | buğday | buğday |
+| [buğday](../temel/bugday.md) | Ana Türkçe tahmini | bugday | **buğday** |
+| [buğday](../temel/bugday.md) | En çok kişinin anladığı | buğday | buğday |
 
 ## Kapsam
 

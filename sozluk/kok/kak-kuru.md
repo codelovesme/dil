@@ -1,6 +1,6 @@
 # kak-kuru
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kak-kuru.yaml`](kak-kuru.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kak-kuru.yaml`](kak-kuru.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kurumuş, kuru"
 - **Köken:** türkçe

@@ -31,12 +31,16 @@ kokler:
     sty-baraba: yañak
 - kok: bet
   koken: türkçe
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; gronbech-kuman; seyh-suleyman-durgut; northeuralex; elegant-lexicon;
+    cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/bet.yaml).
   bicimler:
     kaz: bet
     kir: bet
     nog: bet
+    sty-baraba:
+      bicim: bit
+      tercih: 0.5
 - kok: yüz-ad
   koken: türkçe
   ana_turkce: '*yüŕ'

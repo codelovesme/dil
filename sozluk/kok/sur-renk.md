@@ -1,6 +1,6 @@
 # sur-renk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sur-renk.yaml`](sur-renk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sur-renk.yaml`](sur-renk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gri; açık kahverengi
 - **Ana Türkçe:** *sūr

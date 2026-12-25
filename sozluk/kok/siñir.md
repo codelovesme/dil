@@ -1,16 +1,16 @@
 # siñir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`siñir.yaml`](siñir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`siñir.yaml`](siñir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sindirmek, yutmak"
 - **Köken:** türkçe
-- **Kavramlar:** [yut](../temel/yut.yaml)
+- **Kavramlar:** [yut](../temel/yut.yaml), [ofkelen](../temel/ofkelen.yaml)
 - **Etimoloji:** siñ- 'sinmek' + -ir; Eski Uygurcada 'yutmak'.
 - **En eski tanık:** 8. yy
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 1 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓1**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 2 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓2**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -38,6 +38,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Oğuz kolu | Türkiye Türkçesi |  | **sinirlen** |  | öfkelenmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ✓ doğrulandı |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine yut (yut) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine yüt (yut) |
 | | Güney Altayca | | — | | | | | kök yok: yerine dut (yut) |
@@ -55,7 +56,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Kumukça | | — | | | | | kök yok: yerine yut (yut) |
 | | Nogayca | | — | | | | | kök yok: yerine yut (yut) |
 | | Tatarca | | — | | | | | kök yok: yerine yot (yut) |
-| | Türkiye Türkçesi | | — | | | | | kök yok: yerine yut (yut) |
 | | Türkmence | | — | | | | | kök yok: yerine yuwut (yut) |
 | | Uygurca | | — | | | | | kök yok: yerine jut (yut) |
 | | Özbekçe | | — | | | | | kök yok: yerine yut (yut) |
@@ -72,3 +72,5 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 1 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık

@@ -5,7 +5,7 @@
 - **Anlam:** Daha ileri bir zamanda.
 - **İngilizce:** after, later
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %40 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %41 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [soñ](../kok/soñ.md) | türkçe | 0.87 (*soñ*) | Özbekçe %38 | Ortak Türkçe (5 hat) | ~158 milyon (%81, *soñra*) |  |
-| [keyin](../kok/keyin.md) | türkçe | -0.01 (*kiyin*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~118 milyon (%61, *keyin*) |  |
+| [soñ](../kok/soñ.md) | türkçe | 0.85 (*soñ*) | Özbekçe %38 | Ortak Türkçe (5 hat) | ~157 milyon (%81, *soñra*) |  |
+| [keyin](../kok/keyin.md) | türkçe | 0.04 (*kiyin*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~118 milyon (%61, *keyin*) |  |
 
 **Büyük topluluklarda *soñ* biçiminin anlaşılırlığı:** Özbekçe %38, Uygurca %40, Gagavuzca %75, Azerbaycan Türkçesi %75, Karaçay-Malkarca %75, Türkiye Türkçesi %75, Türkmence %80, Başkurtça %83, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100.
 

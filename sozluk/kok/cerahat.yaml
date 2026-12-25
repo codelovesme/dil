@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: cerahat
+anlam: yara
+koken: alıntı:ar
+kavramlar:
+- yara
+etimoloji: Arapça carāḥa 'yara' (Wiktionary, жарақат ve jarohat maddeleri). Kazakça jara ile ilgisi yoktur.
+kaynak: wiktionary-sozluk; apertium; northeuralex
+
+taniklar:
+  - {dil: tat, bicim: cäräxät, yazi: җәрәхәт, kaynak: northeuralex; apertium; wiktionary-sozluk, atif: 'NorthEuraLex 396_wound; apertium-tat-rus: рана; Wiktionary, ''wound'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: bak, bicim: yäräxät, yazi: йәрәхәт, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 396_wound; Wiktionary, ''wound'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kaz, bicim: jarakat, yazi: жарақат, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 396_wound; Wiktionary, ''wound'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: kir, bicim: jarakat, yazi: жаракат, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''wound'' maddesinin çeviri tablosu', not: Tek kaynak. Tabloda жараат da var., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: jarohat, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''wound'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: carahät, yazi: جاراھەت, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''wound'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine yara (yara)
+  aze: yerine yara (yara)
+  gag: yerine yara (yara)
+  tuk: yerine yara (yara)
+  crh: yerine yara (yara)
+  kum: yerine yara (yara)
+  krc: yerine jara (yara)
+  nog: yerine yara (yara)
+  kaa: yerine jara (yara)
+  alt: yerine yara (yara)
+  klj: yerine yara (yara)
+  sah: yerine baas (baş-yara)
+  dlg: yerine baas (baş-yara)
+  tyv: yerine balıg (balığ)
+  kjh: yerine palığ (balığ)
+  chv: yerine suran (suran)
+  slr: yerine şañ (şañ)
+tarihi_yok: {}

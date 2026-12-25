@@ -54,5 +54,41 @@ kokler:
     cjs: töş
     kim: töş
     sah: tüös
+    sty-baraba:
+      bicim: tüş
+      tercih: 0.5
+    atv:
+      bicim: töş
+      tercih: 0.5
+    alt:
+      bicim: töş
+      tercih: 0.5
+    aze:
+      bicim: döş
+      tercih: 0.5
+    bak:
+      bicim: tüş
+      tercih: 0.5
+    krc:
+      bicim: töş
+      tercih: 0.5
+    kdr:
+      bicim: töş
+      tercih: 0.5
+    kaz:
+      bicim: tös
+      tercih: 0.5
+    kum:
+      bicim: töş
+      tercih: 0.5
+    ybe:
+      bicim: tos
+      tercih: 0.5
+    tat:
+      bicim: tüş
+      tercih: 0.5
+    tuk:
+      bicim: döş
+      tercih: 0.5
 yok: []
 tarihi_yok: []

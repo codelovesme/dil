@@ -2,10 +2,13 @@
 kok: öksür
 anlam: '"öksürmek"'
 koken: türkçe
+ana_turkce: '*üskür-'
 kavramlar:
 - oksur
-etimoloji: öksür-/öskür- 'öksürmek'; Oğuz dillerinde, Kuman ve Halaççada; Çuvaşça üzĕr-.
-kaynak: savelyev-turkic; gronbech-kuman
+etimoloji: 'Ana Türkçe *üskür- (StarLing; Wiktionary, öksürmek maddesi). öksür- ~ öskür- ''öksürmek'':
+  Oğuz dillerinde, Kumancada ve Halaççada; Çuvaşça üzĕr-. Clauson''a göre Orta Çağ''da yaygındır; daha
+  eski tanığı bulunamadı.'
+kaynak: savelyev-turkic; gronbech-kuman; starling; wiktionary-madde; clauson
 
 taniklar:
   - dil: qwm

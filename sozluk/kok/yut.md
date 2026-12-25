@@ -1,6 +1,6 @@
 # yut
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yut.yaml`](yut.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yut.yaml`](yut.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yutmak"
 - **Ana Türkçe:** *yut-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yut](../temel/yut.yaml)
 - **Etimoloji:** Ana Türkçe *yut- 'yutmak'. Oğuz, Kıpçak, Karluk, Kırgız ve Altay dillerinde (yut-, ud-, jut-, dut-); Çuvaşça şăt-.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yut-](../temel/yut.md) | En çok topluluğun kullandığı | yut | yut |
+| [yut-](../temel/yut.md) | Ana Türkçe tahmini | yut | yut |
+| [yut-](../temel/yut.md) | En çok kişinin anladığı | yut | yut |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # karakuş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karakuş.yaml`](karakuş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karakuş.yaml`](karakuş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kartal
 - **Köken:** türkçe

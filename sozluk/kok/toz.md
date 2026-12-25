@@ -1,6 +1,6 @@
 # toz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`toz.yaml`](toz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`toz.yaml`](toz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "toz"
 - **Ana Türkçe:** *tōŕ
@@ -9,9 +9,17 @@
 - **Etimoloji:** Ana Türkçe *tōŕ; çoğu dilde -An ekli türevle tozan, tuzan, tozın. Oğuz'da toz.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [toz](../temel/toz.md) | En çok topluluğun kullandığı | toz | toz |
+| [toz](../temel/toz.md) | Ana Türkçe tahmini | toz | toz |
+| [toz](../temel/toz.md) | En çok kişinin anladığı | toz | toz |
+
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 2/7 · tanık 17 (kaynaklı %100) · kaynak 6 · yabancı kayıt 1 · denetim ✓7 ◐10**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 2/7 · tanık 18 (kaynaklı %100) · kaynak 6 · yabancı kayıt 1 · denetim ✓7 ◐11**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -54,6 +62,7 @@ Notlar:
 | Kıpçak kolu | Kırım Tatarcası |  | **toz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karayca |  | **toz** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | **tos** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Karluk kolu | Uygurca |  | **tozañ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **doozun** | доозун |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **tozın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Şorca |  | **tozun** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -65,7 +74,6 @@ Notlar:
 | | Kumukça | | — | | | | | kök yok: yerine çañ (çañ) |
 | | Nogayca | | — | | | | | kök yok: yerine şañ (çañ) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine çam (çañ) |
-| | Uygurca | | — | | | | | kök yok: yerine çañ (çañ) |
 | | Özbekçe | | — | | | | | kök yok: yerine çañ (çañ) |
 | | Güney Altayca | | — | | | | | kök yok: yerine tobrax (toprak) |
 | | Halaçça | | — | | | | | kök yok: yerine turpaak (toprak) |
@@ -75,7 +83,7 @@ Notlar:
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 17 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 18 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 5 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık

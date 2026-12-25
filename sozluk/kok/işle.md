@@ -1,6 +1,6 @@
 # işle
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`işle.yaml`](işle.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`işle.yaml`](işle.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** işlemek, yapmak
 - **Köken:** türkçe

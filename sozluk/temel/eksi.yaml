@@ -6,7 +6,9 @@ kokler:
 - kok: açığ
   koken: türkçe
   ana_turkce: '*ačïg'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann;
+    toparli-kipcak; starling; apertium; northeuralex; wiktionary-sozluk; cuvasca-etimoloji; clauson; wilkens-eski-uygurca;
+    wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/açığ.yaml).
   bicimler:
     bak: äse
@@ -24,6 +26,12 @@ kokler:
     tyv: ajığ
     uig: aççik
     sah: ahıı
+    chv:
+      bicim: yüşĕ
+      miras: true
+  tarihi:
+    otk: açığ
+    xqa: açığ
 - kok: ekşi
   koken: türkçe
   ana_turkce: '*ekšig'
@@ -37,12 +45,6 @@ kokler:
     xqa: ekşig
     qwm: ekşi
     chg: ekşi
-- kok: yüşĕ
-  koken: türkçe
-  kaynak: savelyev-turkic
-  not: Tanıklar sözlük maddesinde (sozluk/kok/yüşĕ.yaml).
-  bicimler:
-    chv: yüşĕ
 - kok: kıçkıl
   koken: türkçe
   kaynak: savelyev-turkic
@@ -50,6 +52,9 @@ kokler:
   bicimler:
     kaz: kışkıl
     kir: kıçkıl
+    atv:
+      bicim: kıçkılak
+      tercih: 0.5
 - kok: mıstı
   koken: türkçe
   kaynak: savelyev-turkic

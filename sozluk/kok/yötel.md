@@ -1,19 +1,26 @@
 # yötel
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yötel.yaml`](yötel.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yötel.yaml`](yötel.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "öksürük; öksürmek"
 - **Ana Türkçe:** *yötel
 - **Köken:** türkçe
 - **Kavramlar:** [oksur](../temel/oksur.yaml)
-- **Etimoloji:** yötel 'öksürük' ve yötkür- 'öksürmek'. Kıpçak, Karluk, Kırgız, Sibirya dillerinde ve Sahada (jötel, yötkir-, çödür-, sötölün-).
-- **En eski tanık:** günümüz
+- **Etimoloji:** yötel 'öksürük' ve yötkür- 'öksürmek'. Kıpçak, Karluk, Kırgız ve Sibirya dillerinde ve Sahacada. Wiktionary (жөтел, йүтәл) Ana Türkçe *yötel, Eski Uygurca ve Sibirya biçimleri için *yötül kurar. Clauson Türkçe bir türetme göremez, alıntı olabileceğini yazar.
+- **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öksür-](../temel/oksur.md) | En çok topluluğun kullandığı | yötäl | **yötel** |
+| [öksür-](../temel/oksur.md) | Ana Türkçe tahmini | yötül | yötül |
 
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 0/7 · tanık 19 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓8 ◐11**
+**seviye 0 · diller 26/40 · ağızlar 0/89 · duraklar 1/7 · tanık 21 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓8 ◐13**
 
-- ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
 - · Volga Bulgarcası, 10-14. yy
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
@@ -26,6 +33,15 @@
 Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Salarca, Kırımçakça, Urumca, Sibirya Tatarcası, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Çulımca, Fuyu Kırgızcası, Kuzey Altayca.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
+
+## Zaman çizelgesi
+
+| Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
+|---|---|---|---|---|---|---|---|---|
+| 8.–14. yy | Eski Türkçe |  | **yötül** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yötül; TT VIII M.26; H II 22, 30 | ◐ tek kaynak |
+| 9.–14. yy | Eski Türkçe |  | **ötül** |  | Eski Uygurca metinler |  | [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Wilkens 2021, madde ötül (→ yötül) 'Husten' ve ötül- 'husten' | ◐ tek kaynak |
+
+🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 ## Yaşayan diller ve ağızlar
 
@@ -64,3 +80,5 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 8 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 1 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık

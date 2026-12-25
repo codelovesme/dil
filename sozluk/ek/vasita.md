@@ -5,7 +5,7 @@
 - **Anlam:** Vasıta ve birliktelik eki ya da edatı (ile).
 - **İngilizce:** instrumental / comitative
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %52 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %53 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-birle](../kok/ek-birle.md) | türkçe | 0.47 (*bilan*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~164 milyon (%84, *yla*) | *birle |
+| [ek-birle](../kok/ek-birle.md) | türkçe | 0.47 (*bilan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~164 milyon (%84, *yla*) | *birle |
 | [ek-nan](../kok/ek-nan.md) | türkçe | -0.37 (*nan*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *nan*) |  |
-| [ek-nañ](../kok/ek-nañ.md) | türkçe | -0.43 (*nañ*) | Çuvaşça %0 | Hakasça (1 hat) | ~15 milyon (%8, *nañ*) |  |
+| [ek-nañ](../kok/ek-nañ.md) | türkçe | -0.43 (*nañ*) | Çuvaşça %0 | Hakasça (1 hat) | ~14 milyon (%7, *nañ*) |  |
 | [ek-pa](../kok/ek-pa.md) | türkçe | -0.32 (*pa*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pa*) |  |
 
 **Büyük topluluklarda *bilan* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Kırım Tatarcası %65, Kazakça %65, Karakalpakça %68, Kırgızca %68, Başkurtça %68, Türkiye Türkçesi %70, Gagavuzca %70, Azerbaycan Türkçesi %70, Tatarca %88, Uygurca %95, Türkmence %95, Özbekçe %100.

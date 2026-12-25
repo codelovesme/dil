@@ -1,20 +1,27 @@
 # bedük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bedük.yaml`](bedük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bedük.yaml`](bedük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "büyük"
 - **Ana Türkçe:** *bedük
 - **Köken:** türkçe
 - **Kavramlar:** [buyuk](../temel/buyuk.yaml)
-- **Etimoloji:** bedük 'büyük'; Oğuz dillerinde (büyük, böyük, büük), Halaççada büdük; Çuvaşça pısăk ve Sarı Uygurca pezik'in bu köke bağlanması tartışmalı.
-- **En eski tanık:** günümüz
+- **Etimoloji:** bedü- 'büyümek' fiilinden (Clauson s. 302). Clauson'a göre bedük aslında gövdece büyük, uluğ daha geniş anlamda büyük demektir; metinlerde neredeyse eş anlamlıdırlar. Oğuz dillerinde büyük, böyük, büük, Halaççada büdük. Çuvaşça pısăk'ı Fedotov (I, s. 466, Yegorov'a göre) ve Wiktionary, Sarı Uygurca pezik'i Räsänen (s. 67) ve StarLing bu köke bağlar.
+- **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [büyük](../temel/buyuk.md) | Ana Türkçe tahmini | bedük | bedük |
+| [büyük](../temel/buyuk.md) | En çok kişinin anladığı | büyük | büyük |
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 7 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓5 ◐2**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 2/7 · tanık 10 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓5 ◐5**
 
-- ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
 - · Volga Bulgarcası, 10-14. yy
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
 - ✗ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy
@@ -26,6 +33,16 @@
 Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Kırımçakça, Urumca, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Fuyu Kırgızcası, Kuzey Altayca.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
+
+## Zaman çizelgesi
+
+| Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
+|---|---|---|---|---|---|---|---|---|
+| 8.–14. yy | Eski Türkçe |  | **bedük** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 302, madde bedük (Ongin 6; M I 16, 3-4) | ◐ tek kaynak |
+| 9.–14. yy | Eski Türkçe |  | **bedük** |  | Eski Uygurca metinler |  | [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Wilkens 2021, madde bädük ('groß, hoch') | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **bedük** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson s. 302, madde bedük (Kaş. I 385) | ◐ tek kaynak |
+
+🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
 ## Yaşayan diller ve ağızlar
 
@@ -68,3 +85,5 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 5 tanık
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 3 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık

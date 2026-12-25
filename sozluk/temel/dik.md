@@ -5,7 +5,7 @@
 - **Anlam:** Dikmek (dikiş).
 - **İngilizce:** sew
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tik](../kok/tik.md) | türkçe | 0.93 (*tik*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~185 milyon (%95, *tik*) | *tik- |
-| [köktö](../kok/köktö.md) | türkçe | -0.46 (*köktö*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~67 milyon (%34, *köktö*) |  |
-| [daara](../kok/daara.md) | türkçe | -0.42 (*daara*) | Çuvaşça %0 | Sayan (2 hat) | ~44 milyon (%22, *daara*) |  |
-| [şĕle](../kok/şĕle.md) | türkçe | -0.38 (*şĕle*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şĕle*) |  |
+| [tik](../kok/tik.md) | türkçe | 0.92 (*tik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~185 milyon (%95, *tik*) | *tik- |
+| [köktö](../kok/köktö.md) | türkçe | -0.47 (*köktö*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~68 milyon (%35, *köktö*) |  |
+| [daara](../kok/daara.md) | türkçe | -0.42 (*daara*) | Çuvaşça %0 | Sayan (2 hat) | ~34 milyon (%18, *daara*) |  |
+| [şĕle](../kok/şĕle.md) | türkçe | -0.37 (*şĕle*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şĕle*) |  |
 
 **Büyük topluluklarda *tik* biçiminin anlaşılırlığı:** Çuvaşça %0, Tuvaca %0, Tatarca %88, Başkurtça %88, Türkiye Türkçesi %92, Gagavuzca %92, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Sahaca %100.
 

@@ -63,8 +63,8 @@ kokler:
       bicim: urbaxa
       tercih: 0.5
 - kok: çamça
-  koken: belirsiz
-  kaynak: elegant-lexicon
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/çamça.yaml).
   bicimler:
     alt:

@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uluş
+anlam: ülke; şehir, köy
+koken: türkçe
+ana_turkce: '*ulu-ĺ'
+kavramlar:
+- koy-yerlesim
+- sehir
+- ulke
+etimoloji: StarLing *ulu-ĺ 'ülke, şehir'. Wiktionary (ulus) üleş- 'paylaşmak' ile bağını olası görür.
+  Moğolca ulus Türkçeden alınmış, sonra bugünkü ulus biçimiyle geri dönmüştür; o yüzden ulus ayrı köktür.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: uluş, atif: DLT 43, anlam: 'köy (Çiğilce); şehir (Balasagun, Argu)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: uluş, atif: DLT 43, anlam: 'şehir (Balasagun, Argu); köy (Çiğil)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: uluş, atif: 'Wilkens 2021, madde uluš', anlam: 'ülke, bölge; şehir', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: uluş, atif: 'Clauson 1972, madde uluş; KB 1043', anlam: 'şehir, ülke', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: uluş, atif: 'Clauson 1972, madde uluş; Kül Tigin K 12', anlam: ülke, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: uluş, atif: 'Clauson 1972, madde uluş', anlam: 'ülke, halk', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kdr, bicim: uluş, yazi: uluš, kaynak: starling, atif: 'StarLing turcet, *ulu-ĺ', anlam: ülke, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  kaz: yerine auıl (ağıl)
+  bak: yerine auıl (ağıl)
+  tat: yerine avıl (ağıl)
+  nog: yerine avıl (ağıl)
+  kaa: yerine awıl (ağıl)
+  uzb: yerine kişlok (kışlak)
+  kjh: yerine aal (ağıl)
+  cjs: yerine aal (ağıl)
+  atv: yerine aal (ağıl)
+  tyv: yerine suur (suur)
+  chv: yerine yal (ağıl)
+  kir: yerine ayıl (ayıl)
+  alt: yerine ayıl (ayıl)
+  tuk: yerine oba (oba)
+  aze: yerine känd (kent)
+  crh: yerine köy (köy)
+  tur: yerine köy (köy)
+  gag: yerine küü (köy)
+  uig: yerine yeza (yazı-ova)
+  kum: yerine yurt (yurt)
+  krc: yerine el (el)
+  sah: yerine deriebine (derevnä)
+tarihi_yok: {}

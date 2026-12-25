@@ -1,6 +1,6 @@
 # gaça
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`gaça.yaml`](gaça.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`gaça.yaml`](gaça.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kadar
 - **Köken:** türkçe

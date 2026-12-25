@@ -1,6 +1,6 @@
 # örümçek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`örümçek.yaml`](örümçek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`örümçek.yaml`](örümçek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** örümcek
 - **Ana Türkçe:** *ȫrmekči
@@ -8,6 +8,14 @@
 - **Kavramlar:** [orumcek](../temel/orumcek.yaml)
 - **Etimoloji:** ör- 'örmek' fiilinden (Clauson s. 231; Räsänen s. 375; Nişanyan; Wiktionary Ana Türkçe *ȫrmekči kurar). Dillerdeki örmekçi, örümçik, ürmäküç gibi biçimler aynı fiilden farklı eklerle kurulmuştur. Çuvaşça ereşmen de buraya bağlanır (Fedotov).
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [örümcek](../temel/orumcek.md) | En çok topluluğun kullandığı | örümçek | örümçek |
+| [örümcek](../temel/orumcek.md) | Ana Türkçe tahmini | örümçik | örümçik |
+| [örümcek](../temel/orumcek.md) | En çok kişinin anladığı | örümçek | örümçek |
 
 ## Kapsam
 

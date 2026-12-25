@@ -1,6 +1,6 @@
 # kayăk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kayăk.yaml`](kayăk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kayăk.yaml`](kayăk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "kuş"
 - **Köken:** türkçe

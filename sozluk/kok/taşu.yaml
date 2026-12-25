@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: taşu
+anlam: taşımak, bir yerden bir yere götürmek
+koken: türkçe
+kavramlar:
+- tasi
+etimoloji: Karahanlıca taşu:- 'taşımak' (Clauson). Wiktionary Ana Türkçe *taʦu- kurar. Bugün bütün kollarda
+  vardır; Tuvaca dajı-, Türkmence daşa-.
+kaynak: clauson; dankoff-kelly; wilkens-eski-uygurca; savelyev-turkic; wiktionary-madde; apertium; northeuralex;
+  wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: taşu, atif: 'Wilkens 2021, madde tašu-: “transportieren, tragen, befördern”', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: taşu, atif: 'Dankoff & Kelly, dizin tašu-, s. 561: “convey, transport”', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: clauson, bicim: taşı, atif: 'Clauson 1972, madde taşu:- (Kom. CCG)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: taşı, atif: 'Clauson 1972, madde taşu:-; İd. 63', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: taşı, atif: 'Clauson 1972, madde taşu:-; Qutb 173', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: taşı, atif: 'Clauson 1972, madde taşu:-; San. 155v. 20', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: taşı, kaynak: apertium; northeuralex; wiktionary-sozluk; savelyev-turkic, atif: 'apertium-tur.tur.lexc: anlamı "carry"; NorthEuraLex 873_carry; Wiktionary, ''carry'' maddesinin çeviri tablosu; baskakov1977, iz1992', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, savelyev-turkic], anlam: [apertium, northeuralex, wiktionary-sozluk, savelyev-turkic]}}
+  - {dil: aze, bicim: daşı, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; NorthEuraLex 873_carry; Wiktionary, ''carry'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: gag, bicim: taşı, kaynak: apertium; savelyev-turkic, atif: 'apertium-gag.gag.lexc: sözlükte var; baskakov1973, radova-karanastas2016', denetim: {durum: dogrulandi, bicim: [apertium, savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: daşa, kaynak: clauson, atif: 'Clauson 1972, madde taşu:- (“Tkm. daşa-”)', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: slr, bicim: taşı, kaynak: savelyev-turkic, atif: tenisev1976, not: 'Kaynakta kuşkulu işaretli (? ta:šï). Tek kaynak.', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uzb, bicim: taşi, yazi: tashi, kaynak: apertium; northeuralex; savelyev-turkic, atif: 'apertium-uzb.uzb.lexc: anlamı "to carry"; apertium-tur-uzb: taşı; NorthEuraLex 873_carry; awde2002, kary-nijazov1941, koscanov1983', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, savelyev-turkic], anlam: [apertium, northeuralex, savelyev-turkic]}}
+  - {dil: uig, bicim: toşu, yazi: توشۇ, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: taşı', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaz, bicim: tası, yazi: тасы, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "haul"; apertium-kaz-eng: bear', not: Tekrar tekrar ya da yük olarak taşımak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaa, bicim: tası, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: тасы', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: taşı, yazi: ташы, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "haul"; apertium-tur-kir: taşı', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: taşı, yazi: ташы, kaynak: apertium, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-rus: таскать', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: taşı, yazi: ташы, kaynak: apertium, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: ташы', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: alt, bicim: tajı, yazi: тажы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''carry'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tyv, bicim: dajı, yazi: дажы, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: anlamı "перетаскивать"; Wiktionary, ''carry'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: sah, bicim: tas, yazi: тас, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: anlamı "носить"; Wiktionary, ''carry'' maddesinin çeviri tablosu', not: Wiktionary Kırgızca ташуу ile kökteş sayar., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  krc: yerine elt (elt)
+  kdr: yerine elt (elt)
+  kum: yerine alıp bar (alıp bar)
+  nog: yerine alıp bar (alıp bar)
+  dlg: yerine ilt (elt)
+  ybe: yerine kötür (kötür)
+  chv: yerine şĕkle (yükle)
+  sty-baraba: yerine alıp bar (alıp bar)
+  atv: yerine apar (alıp bar)
+  cjs: yerine apar (alıp bar)
+tarihi_yok: {}

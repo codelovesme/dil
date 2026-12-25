@@ -1,6 +1,6 @@
 # küt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`küt.yaml`](küt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`küt.yaml`](küt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beklemek
 - **Ana Türkçe:** *kǖd-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bekle](../temel/bekle.yaml)
 - **Etimoloji:** Eski Türkçe küd- 'beklemek; gözetmek; (hayvan) gütmek' (Clauson s. 701). Ses gelişmesi d > y (küy-) ve d > t (küt-) olarak ikiye ayrılmıştır. Türkiye Türkçesinde güt- yalnız 'hayvan gütmek' anlamında kalmış, güy- 'beklemek' 16. yüzyıldan sonra yerini bekle-'ye bırakmıştır (Nişanyan). Azerbaycan, Gagavuz, Altay ve Hakas biçimleri 'gütmek' anlamında olduğu, Karay ve Karaçay-Malkar biçimlerinin ise anlamı doğrulanamadığı için yazılmadı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bekle-](../temel/bekle.md) | En çok topluluğun kullandığı | küt | küt |
+| [bekle-](../temel/bekle.md) | Ana Türkçe tahmini | küd | küd |
+| [bekle-](../temel/bekle.md) | En çok kişinin anladığı | küt | küt |
 
 ## Kapsam
 

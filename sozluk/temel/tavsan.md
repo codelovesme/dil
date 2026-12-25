@@ -5,7 +5,7 @@
 - **Anlam:** Uzun kulaklı, hızlı koşan küçük hayvan.
 - **İngilizce:** rabbit, hare
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %95 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %96 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [koyan](../kok/koyan.md) | türkçe | 0.31 (*kuyan*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~124 milyon (%64, *koyan*) | *kodan |
-| [tavışgan](../kok/tavışgan.md) | türkçe | 0.24 (*tavşan*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~163 milyon (%84, *tavşan*) | *tabïĺgan |
+| [koyan](../kok/koyan.md) | türkçe | 0.30 (*kuyan*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~142 milyon (%73, *koyan*) | *kodan |
+| [tavışgan](../kok/tavışgan.md) | türkçe | 0.23 (*tavşan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~163 milyon (%84, *tavşan*) | *tabïĺgan |
 | [kuobax](../kok/kuobax.md) | belirsiz | seçilemez | | | |  |
 | [mulkaç](../kok/mulkaç.md) | belirsiz | seçilemez | | | |  |
 | [xärguş](../kok/xärguş.md) | alıntı:fa | seçilemez | | | |  |
@@ -42,10 +42,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | kuyan | tavışgan ↑ | *kuyan* (koyan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kuyan | *kuyan* (koyan) | kuyan | mulkaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuyan | kuyan | kuyan | mulkaç |
-| &nbsp;&nbsp;**Ortak Türkçe** | koyan | tavışgan | tavşan |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *tovuşğan* (tavışgan) | tovuşğan | tovuşğan |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | *tavşan* (tavışgan) | tavışgan | tavşan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tovuşğan | tovuşğan | tovuşğan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tovuşğan | tovuşğan | tovuşğan | tovuşğan |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *towşan* (tavışgan) | tavşan | tavşan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | towşan | tavşan | tavşan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | tavşan | tavşan | tavşan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | tavşan | tavşan | tavşan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | tavşan | tavşan | tavşan | tavşan |
@@ -64,7 +64,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | towşan | towşan | towşan | towşan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | touşan | touşan | touşan | touşan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | toşen | toşen | toşen | toşen |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | koyan | *koyan* (koyan) | *koyan* (koyan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *koyan* (koyan) | *koyan* (koyan) | *koyan* (koyan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | kuyan | kuyan | kuyan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | kuyan | kuyan | kuyan | kuyan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuyan | kuyan | kuyan | kuyan |
@@ -98,14 +98,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koyon | koyon | koyon | koyon |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | koyon | koyon | koyon | koyon |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koyon | koyon | koyon | koyon |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *toşkan* (tavışgan) | *koyan* (koyan) | *kuyon* (koyan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | toşkan | *koyan* (koyan) | *kuyon* (koyan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | *kuyon* (koyan) | kuyon | kuyon | kuyon |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuyon | kuyon | kuyon | kuyon |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | toşkan | ku̇yan | *toşkan* (tavışgan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | toşkan | *toşkan* (tavışgan) | toşkan | toşkan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | toşkan | toşkan | toşkan | toşkan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | *ku̇yan* (koyan) | ku̇yan | *ku̇yan* (koyan) | ku̇yan |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | kozan | tabısxan | uskaan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *kozan* (koyan) | tabısxan | uskaan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *tabısxaan* (tavışgan) | tabısxaan | uskaan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tabısxaan | tabısxaan | tabısxaan | kuobax |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tabısxaan | tabısxaan | tabısxaan | kuobax |

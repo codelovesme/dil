@@ -1,6 +1,6 @@
 # sındır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sındır.yaml`](sındır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sındır.yaml`](sındır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kırmak"
 - **Ana Türkçe:** *sïndur-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [kir-fiil](../temel/kir-fiil.yaml)
 - **Etimoloji:** sın- 'kırılmak' + -dır-. Kıpçak, Karluk, Kırgız, Sibirya dillerinde ve Azerbaycan Türkçesinde asıl 'kırmak' fiili (sındır-, hındır-, sundur-).
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kır-](../temel/kir-fiil.md) | En çok topluluğun kullandığı | sındır | sındır |
+| [kır-](../temel/kir-fiil.md) | En çok kişinin anladığı | sındır | sındır |
 
 ## Kapsam
 

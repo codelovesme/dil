@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: közed
+anlam: gözetmek, korumak
+koken: türkçe
+kavramlar:
+- koru
+etimoloji: kö:z 'göz' + -(e)d- (Clauson). DLT'de ködez- ile yan yana. Bugün daha çok 'gözetmek, bekçilik
+  etmek'.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; northeuralex; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: közed, atif: 'Clauson 1972, madde kö:zed-; I W 1; PP 42, 3-4; TT I 42', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: küzed, atif: 'Wilkens 2021, madde küzäd- ~ küzät-; "behüten, beschützen, hüten"', not: Wilkens ilk ünlüyü ü okur., denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: közet, atif: 'Dankoff & Kelly 1985, dizin, madde köδäz- ~ közät- 312; "keep or guard"; Clauson 1972, madde kö:zed-', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: kaz, bicim: küzet, yazi: күзет, kaynak: apertium; northeuralex, atif: 'apertium-kaz.kaz.lexc: anlamı "guard"; apertium-rus-kaz: охранять; NorthEuraLex 927_guard', anlam: 'bekçilik etmek, korumak', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+  - {dil: tat, bicim: küzät, yazi: күзәт, kaynak: apertium, atif: 'apertium-kaz-tat: күзет', anlam: gözetmek, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: güzet, yazi: gúzet, kaynak: apertium, atif: 'apertium-kaz-kaa: күзет', anlam: bekçilik etmek, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tur, bicim: gözet, kaynak: northeuralex, atif: NorthEuraLex 927_guard, anlam: gözetmek, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+  - {dil: aze, bicim: gözät, yazi: gözət, kaynak: northeuralex, atif: NorthEuraLex 927_guard, anlam: gözetmek, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+
+yok:
+  gag: yerine koru (korı)
+  tuk: yerine gora (korı)
+  slr: yerine korı (korı)
+  crh: yerine koru (korı)
+  kum: yerine koru (korı)
+  krc: yerine cakla (yakla)
+  kdr: yerine koru (korı)
+  nog: yerine sakla (sakla)
+  kir: yerine korgo (korı)
+  bak: yerine hakla (sakla)
+  uzb: yerine himoya kil (himaya)
+  uig: yerine koğda (koğda)
+  alt: yerine korı (korı)
+  chv: yerine sıxla (sakla)
+  sah: yerine kömüskee (kömüskee)
+  tyv: yerine kamgala (kamgala)
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # güdeeriy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`güdeeriy.yaml`](güdeeriy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`güdeeriy.yaml`](güdeeriy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Dolgancada "yanmak"
 - **Köken:** türkçe

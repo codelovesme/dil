@@ -1,6 +1,6 @@
 # kin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kin.yaml`](kin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kin.yaml`](kin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "göbek"
 - **Ana Türkçe:** *kīn

@@ -24,7 +24,8 @@ kokler:
     sty-baraba: orman
 - kok: ığaç
   koken: türkçe
-  kaynak: savelyev-turkic
+  ana_turkce: '*ïgač'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
   not: Tanıklar sözlük maddesinde (sozluk/kok/ığaç.yaml).
   bicimler:
     krc: ağaç
@@ -44,6 +45,7 @@ kokler:
     slr: arığ
 - kok: tağ
   koken: türkçe
+  ana_turkce: '*tāg'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/tağ.yaml).
   bicimler:

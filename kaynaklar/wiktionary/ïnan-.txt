@@ -1,0 +1,56 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+Relation with {{noncog|trk-cmn-pro|*išän-|t=to believe, trust}} is not clear.
+
+===Verb===
+{{head|trk-pro|verb}}
+
+# {{lb|trk-pro|intransitive}} to [[believe]]; to [[trust]], [[rely]] on
+
+====Alternative reconstructions====
+* {{l|trk-pro|*inän-}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ӗнен}}
+* Common Turkic:
+** {{desc|mn|үнэн|t=reality, truth|bor=1}}
+{{top3}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|inanmaq}}
+*** {{desc|ota|اینانمق|tr=inanmak}}
+**** {{desc|tr|inanmak}}
+** {{desc|tk|ynanmak}}
+* Karluk:
+** {{desc|xqa||tr=ınanmaq}}
+*** {{desctree|chg|اینانماق|ts=ınanmaq}}
+* Kipchak:
+** North Kipchak:
+*** {{desc|ba|инаныу}}
+*** {{desc|tt|инанырга}}
+** West Kipchak:
+*** {{desc|crh|inanmaq}}
+*** {{desc|kum|инанмакъ}}
+*** {{desc|krc||tr=iynan-}}
+*** {{desc|kdr|инанмакъ}}
+** South Kipchak:
+*** Caspian:
+**** {{desc|kk|нану}}
+*** Kyrgyz-Kipchak:
+**** {{desc|ky|ынануу}}
+* Siberian:
+** {{desc|otk||tr=ınan-}}
+** {{desc|oui||tr=ınan-}}
+** South Siberian:
+*** Sayan:
+**** {{desc|tyv|ынаныш|der=1}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+{{top|trk-pro|Thinking}}

@@ -5,11 +5,14 @@ dogrulandi: false
 kokler:
 - kok: kayu
   koken: türkçe
-  ana_turkce: '*kayu'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  ana_turkce: '*kańu'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca; dankoff-kelly;
+    wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/kayu.yaml).
   tarihi:
     qwm: kayım
+    otk: kayu
+    xqa: kayu
   bicimler:
     aze: hansı
     bak: kayhı
@@ -39,11 +42,10 @@ kokler:
     sty-baraba: kaysı
 - kok: kañı
   koken: türkçe
-  ana_turkce: '*kaŋu'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; yeni-tarama-sozlugu; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/kañı.yaml).
   tarihi:
-    otk: kañı
+    eski-anadolu: kanğı
   bicimler:
     gag: angısı
     tur: hangi

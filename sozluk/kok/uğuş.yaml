@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uğuş
+anlam: geniş aile, soy; torun
+koken: türkçe
+kavramlar:
+- torun
+etimoloji: Eski Türkçe uğuş 'geniş aile'; sonradan 'nesil', Harezm ve Çağatay metinlerinde 'torun' (Clauson).
+kaynak: clauson
+
+taniklar:
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: uğuş, atif: 'Clauson 1972, madde uğuş; Rbğ. (R I 1620)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: uğuş, atif: 'Clauson 1972, madde uğuş; San. 77r. 6', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: oğuş, kaynak: clauson, atif: 'Clauson 1972, madde uğuş (Osm. Red. 258; Anadolu SDD 1085)', not: Ağızlarda., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: uğuş, atif: 'Clauson 1972, madde uğuş; I S 1, II N 1', anlam: 'geniş aile, soy', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: uğuş, atif: 'Clauson 1972, madde uğuş; Kaş. I 61', anlam: 'geniş aile, soy', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+
+yok:
+  ybe: yerine atı (atı)
+  bak: yerine yeyän (yegen)
+  sah: yerine sien (yegen)
+  kjh: yerine çeen (yegen)
+  cjs: yerine çeen (yegen)
+  kir: yerine nebire (nevere)
+  kaz: yerine nemere (nevere)
+  tyv: yerine oglunuñ oglu (oğul oğlı)
+  crh: yerine torun (torun)
+  tat: yerine onık (onık)
+  aze: yerine nävä (nevere)
+  klj: yerine nävä (nevere)
+  uzb: yerine nevara (nevere)
+  uig: yerine nävrä (nevere)
+  kaa: yerine aklık (aklık-torun)
+  chv: yerine mănuk (mănuk)
+  tuk: yerine agtık (agtık)
+tarihi_yok: {}

@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: koğda
+anlam: korumak
+koken: belirsiz
+kavramlar:
+- koru
+etimoloji: Uygurcanın günlük kelimesi. korı- ile ilişkisi düşünülebilir, ama gösteren kaynak bulunmadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: uig, bicim: koğda, yazi: قوغدا, kaynak: apertium, atif: 'apertium-tur-uig: koru', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine koru (korı)
+  aze: yerine koru (korı)
+  gag: yerine koru (korı)
+  tuk: yerine gora (korı)
+  slr: yerine korı (korı)
+  crh: yerine koru (korı)
+  kum: yerine koru (korı)
+  krc: yerine cakla (yakla)
+  kdr: yerine koru (korı)
+  nog: yerine sakla (sakla)
+  kaz: yerine korğa (korı)
+  kaa: yerine korğa (korı)
+  kir: yerine korgo (korı)
+  bak: yerine hakla (sakla)
+  uzb: yerine himoya kil (himaya)
+  alt: yerine korı (korı)
+  tat: yerine sakla (sakla)
+  chv: yerine sıxla (sakla)
+  sah: yerine kömüskee (kömüskee)
+  tyv: yerine kamgala (kamgala)
+tarihi_yok: {}

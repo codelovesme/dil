@@ -5,7 +5,7 @@
 - **Anlam:** Yer ya da zamanda varılan sınırı gösterir.
 - **İngilizce:** until, up to
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %55 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **değin** | tegin | [tegi](../kok/tegi.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tegi** | tegi | [tegi](../kok/tegi.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deyim** | teyim | [tegi](../kok/tegi.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **deyim** | deyim | [tegi](../kok/tegi.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kadar](../kok/kadar.md) (seviye 0), [tegi](../kok/tegi.md) (seviye 0), [tegrü](../kok/tegrü.md) (seviye 0), [yetire](../kok/yetire.md) (seviye 0), [gaça](../kok/gaça.md) (seviye 0), [çaklı](../kok/çaklı.md) (seviye 0), [çenli](../kok/çenli.md) (seviye 0), [çeyin](../kok/çeyin.md) (seviye 0), [tiklem](../kok/tiklem.md) (seviye 0), [taran](../kok/taran.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
@@ -23,14 +23,14 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [kadar](../kok/kadar.md) | alıntı:ar | seçilemez | | | |  |
-| [tegi](../kok/tegi.md) | türkçe | -0.16 (*değin*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~93 milyon (%48, *deyim*) | *tegi |
-| [tegrü](../kok/tegrü.md) | türkçe | -0.31 (*deyre*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *deri*) |  |
-| [yetire](../kok/yetire.md) | türkçe | -0.35 (*çedir*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%34, *jetire*) |  |
-| [gaça](../kok/gaça.md) | türkçe | -0.32 (*giçä*) | Çuvaşça %0 | Karluk kolu (2 hat) | ~99 milyon (%51, *gaça*) |  |
-| [çaklı](../kok/çaklı.md) | türkçe | -0.44 (*çaklı*) | Çuvaşça %0 | Tatarca (1 hat) | ~36 milyon (%19, *çaklı*) |  |
+| [tegi](../kok/tegi.md) | türkçe | -0.16 (*değin*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~95 milyon (%49, *deyim*) | *tegi |
+| [tegrü](../kok/tegrü.md) | türkçe | -0.30 (*deyre*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *deri*) |  |
+| [yetire](../kok/yetire.md) | türkçe | -0.35 (*çedir*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~68 milyon (%35, *jetire*) |  |
+| [gaça](../kok/gaça.md) | türkçe | -0.30 (*giçä*) | Çuvaşça %0 | Karluk kolu (2 hat) | ~100 milyon (%52, *gaça*) |  |
+| [çaklı](../kok/çaklı.md) | türkçe | -0.44 (*çaklı*) | Çuvaşça %0 | Tatarca (1 hat) | ~38 milyon (%20, *çaklı*) |  |
 | [çenli](../kok/çenli.md) | belirsiz | seçilemez | | | |  |
 | [çeyin](../kok/çeyin.md) | belirsiz | seçilemez | | | |  |
-| [tiklem](../kok/tiklem.md) | türkçe | -0.39 (*tiklem*) | Çuvaşça %0 | Başkurtça (1 hat) | ~55 milyon (%28, *tiklem*) |  |
+| [tiklem](../kok/tiklem.md) | türkçe | -0.41 (*tiklem*) | Çuvaşça %0 | Başkurtça (1 hat) | ~67 milyon (%34, *tiklem*) |  |
 | [taran](../kok/taran.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ **Canlandırma:** *tegi* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.

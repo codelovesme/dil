@@ -5,7 +5,7 @@
 - **Anlam:** Çokluk eki (isim).
 - **İngilizce:** plural suffix
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-lar](../kok/ek-lar.md) | türkçe | 0.87 (*lar*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~193 milyon (%99, *lar*) | *-lAr |
+| [ek-lar](../kok/ek-lar.md) | türkçe | 0.87 (*lar*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~193 milyon (%99, *lar*) | *-lAr |
 | [ek-sem](../kok/ek-sem.md) | türkçe | -0.37 (*sem*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *sem*) |  |
 
 - ⚠ Halaçça'daki *ek-lar* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.

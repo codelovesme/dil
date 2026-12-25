@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yağı](../kok/yağı.md) | türkçe | -0.03 (*yağı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~80 milyon (%41, *yağı*) | *yagï |
+| [yağı](../kok/yağı.md) | türkçe | -0.03 (*yağı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~83 milyon (%43, *yağı*) | *yagï |
 | [duşman](../kok/duşman.md) | alıntı:fa | seçilemez | | | |  |
 | [dayzın](../kok/dayzın.md) | alıntı:mn | seçilemez | | | |  |
-| [öçlüg](../kok/öçlüg.md) | türkçe | -0.34 (*öştü*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *öçtü*) |  |
+| [öçlüg](../kok/öçlüg.md) | türkçe | -0.34 (*öştüg*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~70 milyon (%36, *öçtü*) |  |
 | [ırçı](../kok/ırçı.md) | belirsiz | seçilemez | | | |  |
 | [vrag](../kok/vrag.md) | alıntı:ru | seçilemez | | | |  |
 | [kas-düşman](../kok/kas-düşman.md) | belirsiz | seçilemez | | | |  |

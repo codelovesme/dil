@@ -1,6 +1,6 @@
 # tälmäryen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tälmäryen.yaml`](tälmäryen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tälmäryen.yaml`](tälmäryen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kurbağa
 - **Köken:** belirsiz

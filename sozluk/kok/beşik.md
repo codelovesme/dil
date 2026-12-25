@@ -1,6 +1,6 @@
 # beşik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`beşik.yaml`](beşik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`beşik.yaml`](beşik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beşik
 - **Ana Türkçe:** *bēĺčik
@@ -8,6 +8,14 @@
 - **Kavramlar:** [besik](../temel/besik.yaml)
 - **Etimoloji:** Ana Türkçe *bēĺčik 'beşik' (Wiktionary); Macarca bölcső eski Bulgarcadan alıntıdır. Eren'in beşi- 'sallamak' fiili için inandırıcı kanıt yoktur (Nişanyan; Wiktionary). Sevortyan belemek ile birleştirir.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [beşik](../temel/besik.md) | En çok topluluğun kullandığı | beşik | beşik |
+| [beşik](../temel/besik.md) | Ana Türkçe tahmini | beşik | beşik |
+| [beşik](../temel/besik.md) | En çok kişinin anladığı | beşik | beşik |
 
 ## Kapsam
 

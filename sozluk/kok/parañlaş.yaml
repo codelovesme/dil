@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: parañlaş
+anlam: konuşmak, sohbet etmek
+koken: belirsiz
+kavramlar:
+- konus
+etimoloji: Uygurca parañ (söz, sohbet) + -laş-. Adın kökeni okunan kaynaklarda bulunamadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: uig, bicim: parañlaş, yazi: پاراڭلاش, kaynak: apertium, atif: 'apertium-uig-tur: konuş', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  crh: yerine söyleş (sözleş)
+  tur: yerine konuş (konuş)
+  kir: yerine süylöş (sözleş)
+  krc: yerine söleş (sözleş)
+  kaz: yerine söyles (sözleş)
+  kaa: yerine söyles (sözleş)
+  tat: yerine söyläş (sözleş)
+  bak: yerine höyläş (sözleş)
+  uzb: yerine gaplaş (geple)
+  alt: yerine söylö (sözle)
+  kum: yerine söyle (sözle)
+  tuk: yerine gepleş (geple)
+  nog: yerine söyle (sözle)
+  gag: yerine lafet (laf)
+  aze: yerine danış (tanuş)
+  chv: yerine kalaş (kele)
+  slr: yerine kele (kele)
+  tyv: yerine çugaalaş (çugaala)
+  kjh: yerine çooxta (çooxta)
+  sah: yerine kepset (kepset)
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # bunda
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bunda.yaml`](bunda.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bunda.yaml`](bunda.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "burada"
 - **Ana Türkçe:** *bunda
@@ -8,6 +8,14 @@
 - **Kavramlar:** [burada](../temel/burada.yaml)
 - **Etimoloji:** bu 'bu' zamirinin bulunma durumu (bunda, munda, eğik gövde m-'li). Kıpçak, Sibirya ve Eski Türkçede 'burada'; Sahaca manna, Çuvaşça kunta (ku 'bu' gövdesinden).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [burada](../temel/burada.md) | En çok topluluğun kullandığı | munda | munda |
+| [burada](../temel/burada.md) | Ana Türkçe tahmini | bunta | bunta |
+| [burada](../temel/burada.md) | En çok kişinin anladığı | munda | munda |
 
 ## Kapsam
 

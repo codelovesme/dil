@@ -1,6 +1,6 @@
 # şiş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şiş.yaml`](şiş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şiş.yaml`](şiş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "şişmek"
 - **Ana Türkçe:** *šiš-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sis](../temel/sis.yaml)
 - **Etimoloji:** şiş- 'şişmek'. Oğuz, Kıpçak-Bulgar ve Kafkas Kıpçak dillerinde (şiş-, şeş-, çiş-); Eski Uygurca sış-, Hakas sĕs-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [şiş-](../temel/sis.md) | En çok topluluğun kullandığı | şış | şış |
+| [şiş-](../temel/sis.md) | Ana Türkçe tahmini | sış | sış |
+| [şiş-](../temel/sis.md) | En çok kişinin anladığı | şiş | şiş |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # xereejen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xereejen.yaml`](xereejen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xereejen.yaml`](xereejen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "kadın"
 - **Köken:** türkçe

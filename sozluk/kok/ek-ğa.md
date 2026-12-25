@@ -1,6 +1,6 @@
 # ek-ğa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ğa.yaml`](ek-ğa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ğa.yaml`](ek-ğa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yönelme hâli eki -GA"
 - **Ana Türkçe:** *-GA
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yonelme](../temel/yonelme.yaml)
 - **Etimoloji:** Ana Türkçe *-GA. Kıpçak, Karluk ve Sibirya dillerinde ğa/ga; Oğuz'da ğ düşer (ünlüden sonra -ya). Çuvaşça -na/-a.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yönelme hâli eki](../ek/yonelme.md) | En çok topluluğun kullandığı | ğa | **ğa / ge / ka / ke** |
+| [yönelme hâli eki](../ek/yonelme.md) | Ana Türkçe tahmini | ğa | **ğa / ge / ka / ke** |
+| [yönelme hâli eki](../ek/yonelme.md) | En çok kişinin anladığı | ya | **a / e** |
 
 ## Kapsam
 

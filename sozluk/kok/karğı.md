@@ -1,6 +1,6 @@
 # karğı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karğı.yaml`](karğı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karğı.yaml`](karğı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Nogaycada "sıçramak"
 - **Köken:** türkçe

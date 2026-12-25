@@ -1,6 +1,6 @@
 # kıarağas
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıarağas.yaml`](kıarağas.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıarağas.yaml`](kıarağas.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "dar"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # zäñgiçä
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`zäñgiçä.yaml`](zäñgiçä.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`zäñgiçä.yaml`](zäñgiçä.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dirsek
 - **Köken:** belirsiz

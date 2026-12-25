@@ -1,6 +1,6 @@
 # tutak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tutak.yaml`](tutak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tutak.yaml`](tutak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dudak
 - **Ana Türkçe:** *tōtak
@@ -8,6 +8,12 @@
 - **Kavramlar:** [dudak](../temel/dudak.yaml)
 - **Etimoloji:** Oğuzca dudak ~ dodak; Wiktionary Ana Türkçe *tōtak kurar. Nişanyan (Vámbéry gibi) tut- fiilinden türetir. Çuvaşça tuta için Wiktionary Kumancadan alıntı görüşünü verir; Fedotov yalnız Oğuzca ve Çağatayca dudak ile karşılaştırır.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dudak](../temel/dudak.md) | En çok kişinin anladığı | dudak | dudak |
 
 ## Kapsam
 

@@ -5,7 +5,7 @@
 - **Anlam:** Miktarı az olan.
 - **İngilizce:** few, little (quantity)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [az](../kok/az.md) | türkçe | 1.06 (*az*) | Tuvaca %25 | Ortak Türkçe (7 hat) | ~185 milyon (%96, *az*) | *āŕ |
+| [az](../kok/az.md) | türkçe | 1.06 (*az*) | Tuvaca %25 | Ana Türkçe (bilimsel kuruluş) | ~185 milyon (%96, *az*) | *āŕ |
 
 **Büyük topluluklarda *az* biçiminin anlaşılırlığı:** Tuvaca %25, Özbekçe %81, Gagavuzca %83, Başkurtça %88, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100.
 

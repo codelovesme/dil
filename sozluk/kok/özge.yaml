@@ -22,6 +22,9 @@ taniklar:
     denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'baskakov1947; apertium-alt.alt.lexc: sözlükte var; tatoeba alt_sentences: 3 kez', bicim: öskö, dil: alt, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: öske, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: өске, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: öskö, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kum, bicim: özge, kaynak: savelyev-turkic, atif: adzijev1992;bammatov1960;bammatov1969, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kim, bicim: öske, kaynak: savelyev-turkic, atif: rassadin1971;rassadin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine paşka (başka)
@@ -35,19 +38,16 @@ yok:
   kaz: yerine baska (başka)
   kjh: yerine pasxa (başka)
   kir: yerine başka (başka)
-  kum: yerine başğa (başka)
   clw: yerine paska (başka)
   nog: yerine baska (başka)
   cjs: yerine paşka (başka)
   tat: yerine başka (başka)
-  kim: yerine baˁşka (başka)
   tur: yerine başka (başka)
   tuk: yerine başga (başka)
   uig: yerine başka (başka)
   uzb: yerine boşka (başka)
   dlg: yerine atın (adın)
   sah: yerine atın (adın)
-  atv: yerine artan (art)
   slr: yerine artı (art)
   chv: yerine urăx (urăx)
   klj: yerine iieza (iieza)

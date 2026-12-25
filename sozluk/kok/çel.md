@@ -1,6 +1,6 @@
 # çel
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çel.yaml`](çel.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çel.yaml`](çel.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Kuzey Altaycada "atmak"
 - **Köken:** türkçe

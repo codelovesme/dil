@@ -1,11 +1,11 @@
 # çamça
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çamça.yaml`](çamça.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çamça.yaml`](çamça.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gömlek
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [gomlek](../temel/gomlek.yaml)
-- **Etimoloji:** Altay ve Sayan dillerinde, Sarı Uygurcada çamça 'gömlek'. Moğolca цамц ile aynı söz görünür; yönünü ve kökenini söyleyen bir kaynağa ulaşılamadı.
+- **Etimoloji:** Moğolca čamča 'gömlek' sözünden (Räsänen s. 98: Altayca, Teleütçe, Sarı Uygurca biçimlerle). Bugünkü Moğolca цамц 'gömlek' (Wiktionary).
 - **En eski tanık:** günümüz
 
 ## Kapsam

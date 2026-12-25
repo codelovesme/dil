@@ -1,6 +1,6 @@
 # çörçä
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çörçä.yaml`](çörçä.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çörçä.yaml`](çörçä.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** fare
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # tuğan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuğan.yaml`](tuğan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tuğan.yaml`](tuğan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kardeş, akraba; doğan
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # altun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`altun.yaml`](altun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`altun.yaml`](altun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** altın; bakır
 - **Ana Türkçe:** *altūn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [altin](../temel/altin.yaml), [bakir](../temel/bakir.yaml)
 - **Etimoloji:** Ana Türkçe *altūn 'altın' (Clauson s. 131; Wiktionary). Moğolca altan ile eş kökenlidir. Sahaca ve Dolgancada altan 'bakır' anlamına geçmiştir (Wiktionary, алтан maddeleri).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [altın](../temel/altin.md) | En çok topluluğun kullandığı | altun | **altın** |
+| [altın](../temel/altin.md) | Ana Türkçe tahmini | altun | altun |
+| [altın](../temel/altin.md) | En çok kişinin anladığı | altın | altın |
 
 ## Kapsam
 

@@ -1,0 +1,71 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+{{number box|trk-pro|60}}
+
+===Etymology===
+From {{suffix|trk-pro|*altï|*-miĺ|alt1=*alt-|alt2=*-mïĺ}}.
+
+===Numeral===
+{{head|trk-pro|numeral}}
+
+# [[sixty]]
+
+====Related terms====
+* Proto-Siberian-Turkic: {{m|trk-pro|*altï ōn|lit=six tens}}
+** North Siberian:
+*** {{desc|dlg|алта уон|tr=alta uon}}
+*** {{desc|sah|алта уон}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|аълтан|tr=altan}}, {{l|kim|алтон|tr=alton}}
+**** {{desc|tyv|алдан}}
+*** Yenisei Turkic:
+**** {{desc|kjh|алтон}}
+**** {{desc|cjs|алтон}}
+**** {{desc|ybe|tr=a'ltun}}
+*** {{desc|alt|алтан|bor=1}}
+
+====Descendants====
+* Oghur:
+** {{desc|xbo-vol|اَلطْمُلِ|tr=altmulï|t=sixty}}
+*** {{desc|cv}}
+**** {{desc|cv-ana|утмӑл}}
+***** {{desc|cv-vir|отмӑл}}
+* {{desc|trk-cmn-pro|*altmïš}} {{top3}}
+** Arghu:
+*** {{desc|klj|altmış}}
+** {{desc|trk-ogz-pro|*altmïš}}
+*** West Oghuz:
+**** {{desc|trk-oat|tr=altmış}}
+***** {{desc|az|altmış}}
+***** {{desc|ota|آلتمش|tr=altmış}}
+****** {{desc|gag|altmış}}
+****** {{desc|tr|altmış}}
+*** {{desc|slr|altımış|atmış}}
+*** {{desc|tk|altmyş}}
+** Karluk:
+*** {{desc|xqa|اَلْتْمِشْ|tr=altmïš}}
+**** {{desc|zkh|tr=altmïš}}
+***** {{desc|chg|tr=altmïš}}
+****** {{desc|uz|oltmish}}
+****** {{desc|ug|ئاتمىش}}
+** Kipchak:
+*** {{desc|qwm|التمش|tr=altmış}}
+**** North Kipchak:
+***** {{desc|ba|алтмыш}}
+***** {{desc|tt|алтмыш}}
+**** West Kipchak:
+***** {{desc|crh|altmış}}
+***** {{desc|krc|алтмыш}}
+***** {{desc|kum|алтмыш}}
+**** South Kipchak:
+***** {{desc|kk|алпыс}}
+***** {{desc|kaa|алпыс|tr=alpıs}}
+***** {{desc|nog|алпыс}}
+**** East Kipchak:
+***** {{desc|ky|алтымыш}}
+** Siberian:
+*** {{desc|otk|𐰡𐰢𐱁|ts=altmïš}}
+*** {{desc|oui|𐽰𐽰𐾁𐾀𐽹𐽶𐽿𐾅|tr=altmïš}}
+{{bottom}}

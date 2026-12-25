@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çam
+anlam: kınama, iddia; darılmak
+koken: belirsiz
+ana_turkce: '*čAm'
+kavramlar:
+- ofkelen
+etimoloji: Eski Uygurca çam 'dava, itiraz' (Clauson s. 421; Wilkens 2021, 'çekişme, itiraz') ve türevi
+  çamla- ile ilgili görünür. StarLing biçimlerin en azından bir kısmının Çinceden gelebileceğini yazar;
+  kesinleşmiş değildir.
+kaynak: starling; clauson; wilkens-eski-uygurca
+
+taniklar:
+  - {dil: nog, bicim: şamlan, kaynak: starling, atif: 'StarLing turcet, *čAm', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: krc, bicim: çamlan, kaynak: starling, atif: 'StarLing turcet, *čAm', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kaa, bicim: şamlan, kaynak: starling, atif: 'StarLing turcet, *čAm', anlam: gücenmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tur: yerine öfkelen (öpkele)
+  aze: yerine acıklan (açığ)
+  chv: yerine şillen (şilĕ)
+  gag: yerine kız (kız-fiil)
+  crh: yerine açuvlan (açığ)
+  sah: yerine kııhır (kız-fiil)
+  kaz: yerine aşulan (açığ)
+  tat: yerine açulan (açığ)
+  bak: yerine asıulan (açığ)
+  kir: yerine açuulan (açığ)
+  kum: yerine açuvlan (açığ)
+  uig: yerine aççiklan (açığ)
+  uzb: yerine ğazablan (ğazab)
+  alt: yerine açu (açığ)
+  tuk: yerine gaharlı (kahr)
+  kdr: yerine kakı (kakı)
+  tyv: yerine xorada (xorada)
+tarihi_yok: {}

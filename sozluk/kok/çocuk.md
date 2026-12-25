@@ -1,12 +1,18 @@
 # çocuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çocuk.yaml`](çocuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çocuk.yaml`](çocuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çocuk"
 - **Köken:** türkçe
 - **Kavramlar:** [cocuk](../temel/cocuk.yaml)
 - **Etimoloji:** Türkiye Türkçesi çocuk; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çocuk](../temel/cocuk.md) | En çok kişinin anladığı | çocuk | çocuk |
 
 ## Kapsam
 

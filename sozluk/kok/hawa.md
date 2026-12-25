@@ -1,11 +1,11 @@
 # hawa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`hawa.yaml`](hawa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`hawa.yaml`](hawa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** evet
 - **Köken:** belirsiz
 - **Kavramlar:** [evet](../temel/evet.yaml)
-- **Etimoloji:** Türkmence hawa ve Karakalpakça awa 'evet'. Wiktionary awa'yı Kırgızca ooba ile aynı kökte toplar (*ebe 'iyi', EDAL'a dayanarak). Türkmence hawa'yı bağlayan ve ikinci bir kaynak bulunamadı.
+- **Etimoloji:** Türkmence hawa ve Karakalpakça awa 'evet'. Clauson (s. 935) Türkmence biçimi soru kaydıyla ('belki') yemet ~ evet sözüne bağlar. Wiktionary awa'yı Kırgızca ooba ile aynı kökte toplar (*ebe 'iyi', EDAL'a dayanarak). İki açıklama ayrı ve kesin olmadığı için belirsiz yazıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

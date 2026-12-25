@@ -1,0 +1,174 @@
+kavram: böl-
+ingilizce: divide
+anlam: Bir bütünü parçalara ayırmak.
+dogrulandi: false
+kokler:
+- kok: böl
+  koken: türkçe
+  ana_turkce: '*bȫl-'
+  kaynak: clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/böl.yaml).
+  tarihi:
+    otk: böl
+    chg: böl
+  bicimler:
+    tur: böl
+    gag: böl
+    aze: böl
+    tuk: böl
+    crh: böl
+    kdr: böl
+    kum: böl
+    krc: böl
+    nog: böl
+    kaz: böl
+    kaa: böl
+    kir: böl
+    tat: bül
+    bak: bül
+    uzb: böl
+    uig: böl
+    alt: böl
+    kjh: pöl
+    cjs: pöl
+    kim: böl
+    klj: biel
+    chv:
+      bicim: pül
+      tercih: 0.25
+- kok: üle-fiil
+  koken: türkçe
+  ana_turkce: '*üle-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üle-fiil.yaml).
+  tarihi:
+    otk: üle
+    xqa: üle
+    qwm: üleş
+    chg: üle
+  bicimler:
+    sah: üller
+    tyv:
+      bicim: üle
+      tercih: 0.5
+    krc:
+      bicim: üleş
+      tercih: 0.5
+    kum:
+      bicim: üleş
+      tercih: 0.25
+    tur:
+      bicim: üleş
+      tercih: 0.25
+    tuk:
+      bicim: üleş
+      tercih: 0.25
+    uzb:
+      bicim: ulaş
+      tercih: 0.25
+    uig:
+      bicim: üläş
+      tercih: 0.25
+    kaz:
+      bicim: üles
+      tercih: 0.25
+    kir:
+      bicim: ülöş
+      tercih: 0.25
+    tat:
+      bicim: öläş
+      tercih: 0.25
+    bak:
+      bicim: öläş
+      tercih: 0.25
+    crh:
+      bicim: üleş
+      tercih: 0.25
+    alt:
+      bicim: üle
+      tercih: 0.5
+    kjh:
+      bicim: üli
+      tercih: 0.5
+    cjs:
+      bicim: üle
+      tercih: 0.5
+    chv:
+      bicim: valeş
+      tercih: 0.5
+- kok: adır
+  koken: türkçe
+  ana_turkce: '*adïr-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; starling; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/adır.yaml).
+  tarihi:
+    otk: adır
+    xqa: adır
+    qwm: ayır
+    chg: ayır
+  bicimler:
+    tur:
+      bicim: ayır
+      tercih: 0.5
+    gag:
+      bicim: ayır
+      tercih: 0.5
+    aze:
+      bicim: ayır
+      tercih: 0.5
+    tuk:
+      bicim: ayır
+      tercih: 0.5
+    kum:
+      bicim: ayır
+      tercih: 0.5
+    krc:
+      bicim: ayır
+      tercih: 0.5
+    nog:
+      bicim: ayır
+      tercih: 0.5
+    kaz:
+      bicim: ayır
+      tercih: 0.5
+    kaa:
+      bicim: ayır
+      tercih: 0.5
+    kir:
+      bicim: ayır
+      tercih: 0.5
+    tat:
+      bicim: ayır
+      tercih: 0.5
+    bak:
+      bicim: ayır
+      tercih: 0.5
+    uzb:
+      bicim: ayir
+      tercih: 0.5
+    sah:
+      bicim: atır
+      tercih: 0.25
+    tyv:
+      bicim: adır
+      tercih: 0.25
+    kjh:
+      bicim: azır
+      tercih: 0.5
+    cjs:
+      bicim: azır
+      tercih: 0.5
+    kim:
+      bicim: adır
+      tercih: 0.5
+    chv:
+      bicim: uyăr
+      odunc: tat
+- kok: huva
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/huva.yaml).
+  bicimler:
+    tyv: xuvaa
+yok: []
+tarihi_yok: []

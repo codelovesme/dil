@@ -1,0 +1,140 @@
+kavram: güç, kuvvet
+ingilizce: strength, power
+anlam: İş yapabilme yeteneği; kuvvet.
+dogrulandi: false
+kokler:
+- kok: küç
+  koken: türkçe
+  ana_turkce: '*kǖč'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling;
+    apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küç.yaml).
+  tarihi:
+    otk: küç
+    xqa: küç
+    chg: küç
+    qwm: küç
+    eski-anadolu: güç
+  bicimler:
+    tur: güç
+    aze: güc
+    gag: güç
+    tuk: güyç
+    slr: küş
+    klj: küç
+    crh: küç
+    kum: güç
+    krc: küç
+    kdr: küç
+    nog: küş
+    kaz: küş
+    kaa: küş
+    kir: küç
+    alt: küç
+    tat: köç
+    bak: kös
+    uzb: kuç
+    uig: küç
+    ybe: kuş
+    sah: küüs
+    dlg: küüs
+    tyv: küş
+    kim: küş
+    kjh: küs
+    cjs: küş
+    atv: küş
+- kok: kuvvet
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; apertium; northeuralex; gronbech-kuman
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kuvvet.yaml).
+  tarihi:
+    qwm: kovat
+  bicimler:
+    tur: kuvvet
+    aze:
+      bicim: küvvät
+      tercih: 0.5
+    gag:
+      bicim: kuvet
+      tercih: 0.5
+    tuk:
+      bicim: kuwwat
+      tercih: 0.5
+    crh:
+      bicim: kuvet
+      tercih: 0.5
+    kum:
+      bicim: kuvvat
+      tercih: 0.5
+    uzb:
+      bicim: kuvvat
+      tercih: 0.5
+    uig:
+      bicim: kuvvät
+      tercih: 0.5
+    kir:
+      bicim: kubat
+      tercih: 0.5
+    kaz:
+      bicim: kuat
+      tercih: 0.25
+    kaa:
+      bicim: kuwat
+      tercih: 0.25
+    tat:
+      bicim: kuät
+      tercih: 0.25
+    bak:
+      bicim: keüät
+      tercih: 0.25
+    chv:
+      bicim: xăvat
+      tercih: 0.5
+- kok: hal-güç
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hal-güç.yaml).
+  bicimler:
+    kaz:
+      bicim: äl
+      tercih: 0.5
+    kir:
+      bicim: al
+      tercih: 0.5
+    tat:
+      bicim: xäl
+      tercih: 0.25
+    chv:
+      bicim: xal
+      tercih: 0.5
+- kok: derman
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/derman.yaml).
+  bicimler:
+    kaz:
+      bicim: därmen
+      tercih: 0.25
+    tat:
+      bicim: därman
+      tercih: 0.25
+- kok: văy
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/văy.yaml).
+  bicimler:
+    chv: văy
+- kok: erk
+  koken: türkçe
+  ana_turkce: '*erk'
+  kaynak: wilkens-eski-uygurca; gronbech-kuman; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/erk.yaml).
+  tarihi:
+    otk: erk
+    qwm: erk
+  bicimler:
+    tur:
+      bicim: erk
+      tercih: 0.25
+yok: []
+tarihi_yok: []

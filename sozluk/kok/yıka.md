@@ -1,6 +1,6 @@
 # yıka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yıka.yaml`](yıka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yıka.yaml`](yıka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yıkamak"
 - **Köken:** türkçe

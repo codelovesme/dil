@@ -1,6 +1,6 @@
 # aˁmā
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aˁmā.yaml`](aˁmā.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aˁmā.yaml`](aˁmā.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kör
 - **Köken:** alıntı:ar

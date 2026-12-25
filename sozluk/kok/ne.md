@@ -1,6 +1,6 @@
 # ne
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ne.yaml`](ne.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ne.yaml`](ne.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** nesneyi soran soru zamiri ("ne"); eski dilde "nasıl, niçin" anlamlarında da
 - **Ana Türkçe:** *nē
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ne](../temel/ne.yaml)
 - **Etimoloji:** Ana Türkçe *nē. Eski Türkçeden beri "ne?" sorusunun yanında ünlem, bağlaç ve ilgi zamiri olarak da kullanılır. Birçok dilde -mA ile genişlemiş biçim asıl kelime olmuştur: nemä, nime, näme, nima, emne (Kırgızca, ön ses n- düşerek). Kıpçak-Bulgar dillerinde ünlü daralmış (ni). Bu çalışmada genişlemiş biçimler aynı kökte toplandı.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ne](../temel/ne.md) | En çok topluluğun kullandığı | ne | ne |
+| [ne](../temel/ne.md) | Ana Türkçe tahmini | ne | ne |
+| [ne](../temel/ne.md) | En çok kişinin anladığı | ne | ne |
 
 ## Kapsam
 

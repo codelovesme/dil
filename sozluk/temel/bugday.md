@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bugday](../kok/bugday.md) | türkçe | 0.83 (*buğday*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~184 milyon (%95, *buğday*) | *bugday |
-| [tarı](../kok/tarı.md) | türkçe | -0.40 (*tarığ*) | Çuvaşça %0 | Güney Sibirya (2 hat) | ~71 milyon (%37, *tarığ*) | *tarïg |
+| [bugday](../kok/bugday.md) | türkçe | 0.81 (*buğday*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~184 milyon (%95, *buğday*) | *bugday |
+| [tarı](../kok/tarı.md) | türkçe | -0.39 (*tarığ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~64 milyon (%33, *tarığ*) | *tarïg |
 | [tulă](../kok/tulă.md) | belirsiz | seçilemez | | | |  |
 | [seliehiney](../kok/seliehiney.md) | belirsiz | seçilemez | | | |  |
 | [şeniise](../kok/şeniise.md) | alıntı:ru | seçilemez | | | |  |

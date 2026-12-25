@@ -1,6 +1,6 @@
 # kemik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kemik.yaml`](kemik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kemik.yaml`](kemik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kemik; ilik
 - **Köken:** türkçe

@@ -1,11 +1,11 @@
 # bolja
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bolja.yaml`](bolja.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bolja.yaml`](bolja.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tahmin etmek, önceden kestirmek
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [tahmin](../temel/tahmin.yaml)
-- **Etimoloji:** Kazakça, Karakalpakça bolja-, Kırgızca bojomol, Altayca molco-. Moğolca bolca- ile ilişkisi bu çalışmada araştırılmadı.
+- **Etimoloji:** Moğolca bolca- 'sözleşmek, süre belirlemek' fiilinden: Räsänen (s. 79: Kazakça bolža, Kırgızca bolžo, Hakasça molca) ve Wiktionary (Kazakça болжау maddesi; Kırgızca болжоо aynı kökten). Kırgızca bojomol'u anan kaynak görülmedi; o eşleme bizimdir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -1,6 +1,6 @@
 # ek-ivat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-ivat.yaml`](ek-ivat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-ivat.yaml`](ek-ivat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Uygurcada "sürmekte olan şimdiki zaman eki -ivat"
 - **Köken:** türkçe

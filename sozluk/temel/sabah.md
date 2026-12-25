@@ -5,7 +5,7 @@
 - **Anlam:** Günün başlangıcı.
 - **İngilizce:** morning
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %55 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [erte](../kok/erte.md) | türkçe | 0.53 (*erten*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~114 milyon (%59, *erten*) | *ẹrte |
-| [tañ](../kok/tañ.md) | türkçe | -0.15 (*tañ*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~84 milyon (%44, *tañ*) | *tāŋ |
+| [erte](../kok/erte.md) | türkçe | 0.54 (*erten*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~117 milyon (%60, *erten*) | *ẹrte |
+| [tañ](../kok/tañ.md) | türkçe | -0.15 (*tañ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~90 milyon (%47, *tañ*) | *tāŋ |
 | [sabah](../kok/sabah.md) | alıntı:ar | seçilemez | | | |  |
 | [sarsın](../kok/sarsın.md) | türkçe | -0.38 (*sarsıarda*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *sarsıarda*) |  |
 

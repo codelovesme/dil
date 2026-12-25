@@ -1,6 +1,6 @@
 # karak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karak.yaml`](karak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karak.yaml`](karak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "göz bebeği; göz"
 - **Ana Türkçe:** *karak

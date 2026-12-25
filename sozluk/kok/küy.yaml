@@ -43,6 +43,9 @@ taniklar:
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: küy, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 106; Nehcü''l-Feradis (Clauson, kün-); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 130', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: küyün, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk (Clauson, kün-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde köyün- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: kelime ve anlam Toparlı''da de var, ama okunuş köyün-''dür; ayrıca aynı 1931 yayınını kullanır.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: küy, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Abuşka 375-6, Senglâh 310v (Clauson, kün-); Abuşka (Güzeldir 2002), madde Köydi', not: 'Abuşka yan- ile açıklar. Kısmen doğrulandı: kelime ve anlam Güzeldir''in Abuşka okumasında de var, ama okunuş köy-''dür; Arap harfli yazı ö/ü ayırmaz.', denetim: {durum: kismen, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
+  - {dil: kir, bicim: küy, kaynak: savelyev-turkic, atif: 'judakhin1985, judakhin1957', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: küv, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: köy, kaynak: savelyev-turkic, atif: nadzip1968, not: Savelyev soru işaretiyle verir., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine yan (yan)
@@ -52,15 +55,12 @@ yok:
   crh: yerine yan (yan)
   gag: yerine yan (yan)
   kaa: yerine jan (yan)
-  kdr: yerine yan (yan)
   kaz: yerine jan (yan)
-  kir: yerine can (yan)
   kum: yerine yan (yan)
   nog: yerine yan (yan)
   tat: yerine yan (yan)
   tur: yerine yan (yan)
   tuk: yerine yan (yan)
-  uig: yerine yan (yan)
   uzb: yerine yon (yan)
   kim: yerine kıp (kıp)
   tyv: yerine kıp (kıp)

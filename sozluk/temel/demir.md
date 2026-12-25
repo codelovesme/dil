@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **temir** | temir | [temür](../kok/temür.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tämir** | temir | [temür](../kok/temür.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tämir** | tämir | [temür](../kok/temür.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **temir** | temir | [temür](../kok/temür.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [temür](../kok/temür.md) (seviye 0), [ahan](../kok/ahan.md) (seviye 0) |
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [temür](../kok/temür.md) | türkçe | 1.07 (*temir*) | Horasan Türkçesi %0 | Ortak Türkçe (6 hat) | ~184 milyon (%95, *temir*) | *tämür |
+| [temür](../kok/temür.md) | türkçe | 1.06 (*temir*) | Horasan Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~184 milyon (%95, *temir*) | *tämür |
 | [ahan](../kok/ahan.md) | alıntı:fa | seçilemez | | | |  |
 
 - ⚠ Çuvaşça'daki *temür* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
@@ -44,7 +44,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tämir | tämir ↑ | tämir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tämir | tämir | tämir | tämir |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | dämir | demir | demir |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | demir | demir | demir |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | dämir | demir | demir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | demir | demir | demir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | demir | demir | demir | demir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | demir | demir | demir | demir |

@@ -1,6 +1,6 @@
 # misafir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`misafir.yaml`](misafir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`misafir.yaml`](misafir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuk, misafir
 - **Köken:** alıntı:ar

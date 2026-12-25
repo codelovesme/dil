@@ -1,6 +1,6 @@
 # sămsa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sămsa.yaml`](sămsa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sămsa.yaml`](sămsa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gaga
 - **Köken:** belirsiz

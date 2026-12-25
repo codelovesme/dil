@@ -1,0 +1,47 @@
+{{reconstruction}}
+==Proto-Turkic==
+
+===Etymology===
+EDAL reconstructs it as ''*bāĺč'' on the basis of {{noncog|cv|пиҫӗк|t=inflammation}}, however per Yegorov and Fedotov, that is from {{m|cv|пиҫ|t=to cook}} from {{m|trk-pro|*biĺč-}}.<ref>{{R:cv:Fedotov|page=435|vol=I|пиҫ}}</ref><ref>{{R:cv:Yegorov|page=162|пиҫ}}</ref>
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic}} [[wound]]
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Derived terms====
+* {{desc|trk-cmn-pro|*bālïk-|t=to wound|nolang=1|der=1}}<ref name="erdal">{{R:otk:Erdal:1991}}</ref>
+* {{desc|trk-cmn-pro|*bālïg|t=wound|nolang=1|der=1}}<ref name="erdal"/>
+
+====Descendants====
+Common Turkic:
+{{top2}}
+* Oghuz:
+** {{desc|ota|باش|tr=baş}}
+*** {{desc|tr|baş}}
+** {{desc|tk|bāş}}
+* Karluk:
+** {{desc|xqa|tr=bāş}}
+* Siberian:
+** Old Turkic:
+*** {{desc|oui|bʾš}}
+** North Siberian:
+*** {{desc|dlg|баас}}
+*** {{desc|sah|баас}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|tyv|баис}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|pages=376|entry=ba:ş}}
+* {{R:trk:VEWT|pages=65}}
+* {{R:trk:ESTJa|page=88|vol=II}}
+* {{R:trk-pro:SDM|*biāĺč|655}}
+* {{R:trk:Tekin:1995|page=172}}
+
+{{c|trk-pro|Injuries}}

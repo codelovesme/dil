@@ -1,6 +1,6 @@
 # aç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aç.yaml`](aç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aç.yaml`](aç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "açmak"
 - **Ana Türkçe:** *āč-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ac](../temel/ac.yaml)
 - **Etimoloji:** Ana Türkçe *āč- (Halaççada h- ön sesi). Kıpçak'ta aş-, Başkurt ve Hakas as-, Tuvaca ajıt- (ettirgen), Çuvaşça uş-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [aç-](../temel/ac.md) | En çok topluluğun kullandığı | aç | aç |
+| [aç-](../temel/ac.md) | Ana Türkçe tahmini | aç | aç |
+| [aç-](../temel/ac.md) | En çok kişinin anladığı | aç | aç |
 
 ## Kapsam
 

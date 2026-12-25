@@ -1,6 +1,6 @@
 # kuurussa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuurussa.yaml`](kuurussa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuurussa.yaml`](kuurussa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tavuk
 - **Köken:** alıntı:ru

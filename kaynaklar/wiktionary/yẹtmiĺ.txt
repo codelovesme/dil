@@ -1,0 +1,66 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+{{number box|trk-pro|70}}
+
+===Etymology===
+From {{suffix|trk-pro|*yẹt(t)i|*-miĺ|alt1=*yẹt-|alt2=*-miĺ}}.
+
+===Numeral===
+{{head|trk-pro|numeral}}
+
+# [[seventy]]
+
+====Related terms====
+* Proto-Siberian: {{m|trk-pro|*yẹti ōn|lit=seven tens}}
+** {{desc|oui|}}
+*** {{desc|ybe|tr=yitun}}
+** North Siberian:
+*** {{desc|dlg|һэттэ уон}}
+*** {{desc|sah|сэттэ уон}}
+** South Siberian:
+*** Sayan Turkic:
+**** {{desc|kim|чедон}}
+**** {{desc|tyv|чеден}}
+*** Yenisei Turkic:
+**** {{desc|kjh|читон}}
+**** {{desc|cjs|четтон}}
+*** {{desc|alt|јетен|bor=1}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|ҫитмӗл}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|yêtmiş}}
+* Oghuz:
+** {{desc|trk-oat|}}
+*** {{desc|az|yetmiş}}
+*** {{desc|ota|یتمش|tr=yetmiş}}
+**** {{desc|tr|yetmiş}}
+**** {{desc|gag|etmiş}}
+** {{desc|slr|yetmiş}}
+** {{desc|tk|ýetmiş}}
+* Kipchak:
+** West Kipchak:
+*** {{desc|crh|yetmiş}}
+*** {{desc|krc|джетмиш}}
+*** {{desc|kum|етмиш}}
+** North Kipchak:
+*** {{desc|ba|етмеш}}
+*** {{desc|tt|җитмеш}}
+** South Kipchak:
+*** {{desc|kk|жетпіс}}
+*** {{desc|kaa|jetpis}}
+*** {{desc|nog|етпис}}
+** Kyrgyz-Kipchak:
+*** {{desc|ky|жетимиш}}
+* Karluk:
+** {{desc|chg|}}
+*** {{desc|uz|yetmish}}
+*** {{desc|ug|يەتمىش}}
+* {{desc|trk-sib}}
+** {{desc|otk|𐰘𐱅𐰢𐰾|tr=yätmiš}}
+** {{desc|oui|𐽶𐽶𐾀𐽹𐽶𐽿𐾅|𐽶𐽶𐾀𐽹𐽶𐽿}}
+{{bottom}}

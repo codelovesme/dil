@@ -1,6 +1,6 @@
 # ek-a-zarf
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-a-zarf.yaml`](ek-a-zarf.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-a-zarf.yaml`](ek-a-zarf.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "zarf-fiil eki -A, -y"
 - **Ana Türkçe:** *-A
@@ -8,6 +8,14 @@
 - **Kavramlar:** [zarf-fiil-a](../temel/zarf-fiil-a.yaml)
 - **Etimoloji:** Kıpçak, Karluk, Sibirya ve Saha dillerinde; ünlüden sonra -y. Türkiye Türkçesinde yalnız kalıplaşmış ikilemelerde (gide gide).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [zarf-fiil eki -A](../ek/zarf-fiil-a.md) | En çok topluluğun kullandığı | a | **a / e** |
+| [zarf-fiil eki -A](../ek/zarf-fiil-a.md) | Ana Türkçe tahmini | a | **a / e** |
+| [zarf-fiil eki -A](../ek/zarf-fiil-a.md) | En çok kişinin anladığı | a | **a / e** |
 
 ## Kapsam
 

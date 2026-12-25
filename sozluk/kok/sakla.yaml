@@ -4,40 +4,46 @@ anlam: '"saklamak, korumak"'
 koken: türkçe
 kavramlar:
 - sakla
+- koru
 etimoloji: sak 'uyanık, dikkatli' + -la-; Türkiye, Gagauz ve Kırım Tatar dillerinde 'gizlemek'.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; clauson; gronbech-kuman; apertium; northeuralex; starling
 
 taniklar:
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: sakla, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: sakla, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 39 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: sakla, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: sakla, atif: 'Clauson 1972, madde sakla:-; KB 2220 (kişi iş küdüg saklar)', anlam: 'gözetmek, korumak', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: sakla, atif: 'Clauson 1972, madde sakla:-; Qutb 153; Nahc. 237, 12', anlam: korumak; (sözü) tutmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: sakla, atif: 'Grønbech, Kuman sözlüğü, madde sakla-; 11, 1-3', anlam: 'saklamak, korumak', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: sakla, atif: 'Clauson 1972, madde sakla:-; İd. 50', anlam: 'korumak, bekçilik etmek', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: sakla, atif: 'Yeni Tarama Sözlüğü, madde saklamak', anlam: 'muhafaza etmek, korumak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tat, bicim: sakla, yazi: сакла, kaynak: apertium; northeuralex, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-eng-tat: protect; NorthEuraLex 929_defend', anlam: korumak; saklamak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: bak, bicim: hakla, yazi: һаҡла, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; NorthEuraLex 928_protect; Wiktionary, ''guard'' maddesinin çeviri tablosu', anlam: korumak; saklamak, denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: nog, bicim: sakla, yazi: сакла, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "защищать"', anlam: korumak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: sakla, yazi: сакъла, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "защищать"', anlam: korumak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: sakta, yazi: сақта, kaynak: apertium, atif: 'apertium-rus-kaz: охранять, беречь', anlam: korumak; saklamak, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: sakla, yazi: ساقلا, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-tur-uig: koru', anlam: korumak; saklamak, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: sıxla, yazi: сыхла, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: korumak; NorthEuraLex 928_protect', anlam: korumak, not: 'StarLing Çuvaşça sıxă ''bekçi'' biçimini *sạk- altında verir; sıxla- fiilinin miras mı, Tatarca sakla-''dan mı olduğu kaynakla kesinleşmedi.', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
 
 yok:
   sty-baraba: yerine yäşär (yaşır)
   alt: yerine dajır (yaşır)
-  bak: yerine yäşer (yaşır)
   kaa: yerine jasır (yaşır)
   krc: yerine caşır (yaşır)
   kdr: yerine yaşır (yaşır)
   kjh: yerine çazır (yaşır)
   kir: yerine jaşır (yaşır)
-  kum: yerine yaşır (yaşır)
   clw: yerine çaazır (yaşır)
-  nog: yerine yasır (yaşır)
   slr: yerine yaşir (yaşır)
   ybe: yerine yaşır (yaşır)
   cjs: yerine çajır (yaşır)
-  tat: yerine yäşer (yaşır)
   kim: yerine çaahır (yaşır)
   tuk: yerine yığşır (yaşır)
   tyv: yerine çajır (yaşır)
-  uig: yerine yoşur (yaşır)
   uzb: yerine yaşir (yaşır)
   aze: yerine gizlän (gizle)
-  kaz: yerine tık (tık)
   atv: yerine suk (sok)
   sah: yerine kistee (kistee)
   dlg: yerine kistee (kistee)
   klj: yerine küöşü (küöşü)
-  chv: yerine pıtar (pıtar)
 tarihi_yok: {}

@@ -1,6 +1,6 @@
 # gri
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`gri.yaml`](gri.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`gri.yaml`](gri.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gri
 - **Köken:** alıntı:fr

@@ -1,6 +1,6 @@
 # ter
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ter.yaml`](ter.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ter.yaml`](ter.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ter
 - **Ana Türkçe:** *tẹr
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ter](../temel/ter.yaml)
 - **Etimoloji:** Ana Türkçe *tẹr 'ter' (Clauson s. 528; Nişanyan; Räsänen s. 474; Wiktionary, ter ve тар maddeleri). Çuvaşça tar düzenli denktir (Fedotov, ТАР maddesi). Karahanlıcada 'ücret' anlamı da vardır.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ter](../temel/ter.md) | En çok topluluğun kullandığı | ter | ter |
+| [ter](../temel/ter.md) | Ana Türkçe tahmini | ter | ter |
+| [ter](../temel/ter.md) | En çok kişinin anladığı | ter | ter |
 
 ## Kapsam
 

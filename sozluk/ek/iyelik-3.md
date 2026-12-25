@@ -5,7 +5,7 @@
 - **Anlam:** Üçüncü kişi iyelik eki (onun …).
 - **İngilizce:** 3rd person possessive
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-sı](../kok/ek-sı.md) | türkçe | 0.70 (*sı*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~186 milyon (%96, *sı*) | *-(s)I |
+| [ek-sı](../kok/ek-sı.md) | türkçe | 0.69 (*sı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~186 milyon (%96, *sı*) | *-(s)I |
 | [ek-ta](../kok/ek-ta.md) | türkçe | -0.38 (*ta*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *ta*) |  |
-| [ek-i-chv](../kok/ek-i-chv.md) | türkçe | -0.36 (*i*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *i*) |  |
+| [ek-i-chv](../kok/ek-i-chv.md) | türkçe | -0.35 (*i*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *i*) |  |
 
 **Büyük topluluklarda *sı* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Başkurtça %88, Özbekçe %88, Uygurca %88, Tuvaca %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100.
 

@@ -1,6 +1,6 @@
 # çöp
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çöp.yaml`](çöp.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çöp.yaml`](çöp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çöp; ot"
 - **Köken:** türkçe

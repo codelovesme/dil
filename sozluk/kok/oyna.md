@@ -1,6 +1,6 @@
 # oyna
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oyna.yaml`](oyna.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oyna.yaml`](oyna.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "oynamak"
 - **Ana Türkçe:** *oyna-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [oyna](../temel/oyna.yaml)
 - **Etimoloji:** Ana Türkçe *oyna- (oyun ile). Bütün kollarda; Saha oonnyoo-, Çuvaşça vıla- (ön ses v- ile).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [oyna-](../temel/oyna.md) | En çok topluluğun kullandığı | oyna | oyna |
+| [oyna-](../temel/oyna.md) | Ana Türkçe tahmini | oyna | oyna |
+| [oyna-](../temel/oyna.md) | En çok kişinin anladığı | oyna | oyna |
 
 ## Kapsam
 

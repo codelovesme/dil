@@ -1,6 +1,6 @@
 # per
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`per.yaml`](per.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`per.yaml`](per.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sarı Uygurcada "vurmak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # tuyug
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tuyug.yaml`](tuyug.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tuyug.yaml`](tuyug.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** toynak
 - **Ana Türkçe:** *tuńak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [toynak](../temel/toynak.yaml)
 - **Etimoloji:** Ana Türkçe *tuńak 'toynak' (Räsänen s. 499-500; Wiktionary; Tatarintsev, дуюг maddesi). Tırnak ile bağı belirsizdir (Nişanyan). Güney Sibirya biçimlerinde (tuygak) ayrı bir ek vardır.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [toynak](../temel/toynak.md) | En çok topluluğun kullandığı | tuyak | tuyak |
+| [toynak](../temel/toynak.md) | Ana Türkçe tahmini | tuyug | **tuyuğ** |
+| [toynak](../temel/toynak.md) | En çok kişinin anladığı | tuyak | tuyak |
 
 ## Kapsam
 

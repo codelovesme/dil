@@ -4,20 +4,12 @@ anlam: '"uzak"'
 koken: türkçe
 kavramlar:
 - uzak
+- yavas
 etimoloji: uzak (uza- 'uzamak' + -k; uzun ile aynı kökten). Oğuz, Karluk, Kıpçak ve Altay
   dillerinde.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu
+kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu; starling; apertium
 
 taniklar:
-  - dil: eski-anadolu
-    atif: 'Wiktionary Reconstruction:Proto-Turkic/ïrak; sayfanın kaynakları: clauson; Yeni Tarama Sözlüğü (1983), madde ırak'
-    yuzyil: 13-15
-    bicim: ırak
-    metin: Eski Anadolu Türkçesi metinleri
-    kaynak: wiktionary-ana-turkce; yeni-tarama-sozlugu
-    yazi: ایراق
-    not: 'Wiktionary''nin Arap harfli yazıdan okuduğu biçim Yeni Tarama Sözlüğü''nde de var; sözlük 13-19. yüzyılı birlikte verir, yüzyılı ayırmaz.'
-    denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, yeni-tarama-sozlugu], anlam: [wiktionary-ana-turkce, yeni-tarama-sozlugu]}
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006', bicim: uzağ, dil: aze, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 3 kez', bicim: uzak, dil: crh, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: uzak, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -31,6 +23,7 @@ taniklar:
   - {atif: 'baskakov1968, khamzajev1968; apertium-tuk.tuk.lexc: sözlükte var; tatoeba tuk_sentences: 6 kez', bicim: uzak, dil: tuk, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 6 kez; UD_Uyghur-UDT: baş biçim', bicim: uzak, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, not: Savelyev soru işaretiyle., denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: uzok, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: chv, bicim: vărax, yazi: вӑрах, kaynak: apertium; starling, atif: 'apertium-tat-chv: акрын; StarLing turcet, *uŕa', anlam: uzun süren; ağır ağır, not: r~z denkliği (vărax ~ uzak) mirası gösterir., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
 
 yok:
   sty-baraba: yerine ırak (ırak)
@@ -49,5 +42,4 @@ yok:
   tyv: yerine ırak (ırak)
   sah: yerine ıraax (ırak)
   kaz: yerine kaşık (kaşık-uzak)
-  chv: yerine inşe (inşe)
 tarihi_yok: {}

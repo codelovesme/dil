@@ -1,0 +1,55 @@
+{{reconstructed}}
+
+==Proto-Turkic==
+
+===Etymology===
+{{rfe|trk-pro}}
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[bridegroom]], [[son-in-law]]
+#: {{syn|trk-pro|*yeŕne}}
+
+====Declension====
+{{trk-pro-decl-noun|ü}}
+
+====Descendants====
+* Oghur:
+** {{desc|cv|кӗрӳ}}
+* Common Turkic:
+{{top3}}
+* Arghu:
+** {{desc|klj|küdəyi}}
+* Oghuz:
+** {{desc|trk-oat|كويكو|tr=güyägü|كویاكو|tr2=güyägü}}<ref> Taş, isa (2021) “''Eski̇ Anadolu Türkçesi̇ Meti̇nleri̇nde İyeli̇k Ve Hâl Ekleri̇yle Bi̇rleşen Çeki̇m Edatlarinin İncelenmesi̇''”[https://www.academia.edu/53268344/ESK%C4%B0_ANADOLU_T%C3%9CRK%C3%87ES%C4%B0_MET%C4%B0NLER%C4%B0NDE_%C4%B0YEL%C4%B0K_VE_H%C3%82L_EKLER%C4%B0YLE_B%C4%B0RLE%C5%9EEN_%C3%87EK%C4%B0M_EDATLARININ_%C4%B0NCELENMES%C4%B0], Thesis, Ankara, Gazi University, pp. 41, 113.</ref>
+*** {{desc|az|giyəv}}
+*** {{desc|gag|güvää}}
+*** {{desctree|ota|كویكی|tr=güveği, güveyi}}
+** {{desc|slr|güy|t=husband}}
+** {{desc|tk|giýew}}
+* Karluk:
+** {{desc|xqa|}}
+*** {{desctree|chg|كویاكو|tr=küyägü}}
+**** {{desc|uz|kuyov}}
+* {{desctree|qwm|كویاكو|tr=küyägü}}
+* Siberian:
+** {{desc|oui||tr=küdegü||tr2=küden}}
+*** {{desc|ybe|küzegi}}
+** North Siberian:
+*** {{desc|dlg||tr=kütüö}}
+*** {{desc|sah|күтүөт}}
+** South Siberian:
+*** Sayan:
+**** {{desc|kim||tr=hüdää}}
+**** {{desc|tyv|күдээ}}
+*** Yenisei:
+**** {{desc|cjs|}}
+**** {{desc|kjh|кізӧ}}
+*** {{desc|atv|кӱйе}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+{{top|trk-pro|Male family members|Marriage}}

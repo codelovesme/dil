@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: asta
+anlam: yavaş, yavaşça
+koken: alıntı:fa
+kavramlar:
+- yavas
+etimoloji: Farsça āhista (Wiktionary, Azerbaycanca madde).
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: uzb, bicim: asta, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: anlamı "slowly"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: asta, yazi: ئاستا, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: sözlükte var; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: asta, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kum, bicim: asta, yazi: аста, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "тихий"', anlam: 'sessiz, yavaş', not: Aynı sözlükte асталашдыр 'yavaşlatmak'; asıl söz sayılması buna dayanır., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tuk, bicim: assa, kaynak: apertium, atif: 'apertium-tuk.tuk.lexc: anlamı "slowly"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  kaz: yerine akırın (akru)
+  kaa: yerine akırın (akru)
+  kir: yerine jay (jay-yavaş)
+  krc: yerine akırın (akru)
+  crh: yerine yavaş (yavaş)
+  tat: yerine äkren (akru)
+  bak: yerine akrın (akru)
+  kdr: yerine arkıtın (akru)
+  alt: yerine akkırın (akru)
+  kjh: yerine aaırın (akru)
+  cjs: yerine ağırın (akru)
+  sah: yerine bıtaan (bıtaan)
+  tur: yerine yavaş (yavaş)
+  gag: yerine yavaş (yavaş)
+  chv: yerine xullen (xullen)
+  tyv: yerine oojum (oojum)
+tarihi_yok: {}

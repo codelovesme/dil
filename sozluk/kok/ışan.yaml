@@ -1,0 +1,49 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ışan
+anlam: inanmak, güvenmek
+koken: türkçe
+ana_turkce: '*ɨĺan-'
+kavramlar:
+- um
+- inan
+etimoloji: Karahanlıca işen- 'güvenmek'. Kalın ünlülü ışan- biçimini Clauson ınan-'ın etkisine bağlar;
+  ikisinin ilişkisi belli değil (Wiktionary).
+kaynak: starling; clauson; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce; apertium
+
+taniklar:
+  - {dil: krc, bicim: ışan, yazi: ышан, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "надеяться"', anlam: ummak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: alt, bicim: ijen, yazi: ижен, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; StarLing turcet, *ɨĺan-', anlam: ummak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kir, bicim: işen, yazi: ишен, kaynak: wiktionary-sozluk; wiktionary-madde, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; Wiktionary, ишенүү maddesi', anlam: ummak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-madde], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: kaz, bicim: sen, yazi: сен, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; apertium-rus-kaz: надеяться', anlam: ummak, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: şan, yazi: шан, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-chv-tat: өметлән; Reconstruction:Proto-Turkic/išän-', anlam: ummak, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: işen, atif: 'Dankoff & Kelly 1985, dizin, madde išän- 110', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: işen, atif: 'Clauson 1972, madde işen-; KB 3894', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: ışan, atif: 'Grønbech, Kuman sözlüğü, madde yšan-; 15, 22', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 15, metin: et-Tuhfetü'z-Zekiyye, yabanci: true, kaynak: clauson, bicim: ışan, atif: 'Clauson 1972, madde işen-; Tuh. 10b. 9', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: ışan, atif: 'Clauson 1972, madde işen-; Kutb 206', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: işen, atif: 'Clauson 1972, madde işen- (San.)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tat, bicim: ışan, yazi: ышан, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: anlamı "believe"; apertium-tat-rus: верить; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: bak, bicim: ışan, yazi: ышан, kaynak: northeuralex; wiktionary-sozluk; starling, atif: 'NorthEuraLex 994_believe; Wiktionary, ''believe'' maddesinin çeviri tablosu; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, starling], anlam: [northeuralex, wiktionary-sozluk, starling]}}
+  - {dil: kir, bicim: işen, yazi: ишен, kaynak: apertium; wiktionary-sozluk; starling, atif: 'apertium-kir.kir.lexc: anlamı "believe"; Wiktionary, ''believe'' maddesinin çeviri tablosu; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, starling], anlam: [apertium, wiktionary-sozluk, starling]}}
+  - {dil: kaz, bicim: sen, yazi: сен, kaynak: wiktionary-sozluk; apertium; starling, atif: 'Wiktionary, ''believe'' maddesinin çeviri tablosu; apertium-rus-kaz: верить; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kaa, bicim: isen, kaynak: apertium; starling, atif: 'apertium-kaz-kaa: сен; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: nog, bicim: sen, yazi: сен, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: sözlükte var; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uzb, bicim: işon, yazi: ishon, kaynak: northeuralex; apertium; starling, atif: 'NorthEuraLex 994_believe; apertium-uzb.uzb.lexc: anlamı "to believe"; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, starling], anlam: [northeuralex, apertium, starling]}}
+  - {dil: uig, bicim: işän, yazi: ئىشەن, kaynak: wiktionary-sozluk; apertium; starling, atif: 'Wiktionary, ''believe'' maddesinin çeviri tablosu; apertium-uig-tur: inan; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kdr, bicim: ışan, kaynak: starling, atif: 'StarLing turcet, *ɨĺan-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: crh, bicim: ışan, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/išän-', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: ışan, yazi: yşan, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/išän-; StarLing turcet, *ɨĺan-', not: Konuşma dilinde., denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: tur, bicim: ışan, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/išän-; StarLing turcet, *ɨĺan-', not: Ağızlarda., denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: alt, bicim: ijen, yazi: ижен, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''believe'' maddesinin çeviri tablosu; StarLing turcet, *ɨĺan-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: kjh, bicim: izen, kaynak: starling, atif: 'StarLing turcet, *ɨĺan-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: ybe, bicim: isen, kaynak: starling, atif: 'StarLing turcet, *ɨĺan-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sah, bicim: isen, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/išän-; StarLing turcet, *ɨĺan-', not: Pekarskiy; eskimiş., denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: chv, bicim: şan, yazi: шан, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-chv-tur: inan; Reconstruction:Proto-Turkic/išän-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok:
+  aze: yerine ümid et (ümid)
+  gag: yerine umutlan (ümid)
+  kum: yerine umut (ümid)
+  tyv: yerine idege (itege)
+  dlg: yerine erebil (eren-um)
+tarihi_yok: {}

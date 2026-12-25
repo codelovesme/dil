@@ -1,6 +1,6 @@
 # sinnyiges
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sinnyiges.yaml`](sinnyiges.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sinnyiges.yaml`](sinnyiges.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "ince"
 - **Köken:** türkçe

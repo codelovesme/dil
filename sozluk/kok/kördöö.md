@@ -1,6 +1,6 @@
 # kördöö
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kördöö.yaml`](kördöö.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kördöö.yaml`](kördöö.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "aramak, istemek" (Sahaca)
 - **Köken:** türkçe

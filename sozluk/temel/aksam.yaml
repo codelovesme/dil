@@ -6,7 +6,7 @@ kokler:
 - kok: keçe
   koken: türkçe
   ana_turkce: '*kēčä'
-  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly
   not: Tanıklar sözlük maddesinde (sozluk/kok/keçe.yaml).
   tarihi:
     otk: keçe

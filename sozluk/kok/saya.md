@@ -1,6 +1,6 @@
 # saya
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`saya.yaml`](saya.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`saya.yaml`](saya.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gölge
 - **Köken:** alıntı:fa

@@ -26,6 +26,9 @@ kokler:
     uig: ot
     uzb: öt
     sah: ot
+    crh:
+      bicim: ot
+      tercih: 0.5
 - kok: ölen
   koken: türkçe
   ana_turkce: '*ölä-ŋ'

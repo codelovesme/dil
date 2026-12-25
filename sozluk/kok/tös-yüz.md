@@ -1,10 +1,9 @@
 # tös-yüz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tös-yüz.yaml`](tös-yüz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tös-yüz.yaml`](tös-yüz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yüz (surat)
 - **Köken:** belirsiz
-- **Kavramlar:** [yuz](../temel/yuz.yaml)
 - **Etimoloji:** Başkurtça tös 'yüz, görünüş'. Kökeni baktığımız kaynaklarda bulunamadı.
 - **En eski tanık:** günümüz
 

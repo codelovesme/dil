@@ -1,6 +1,6 @@
 # laşa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`laşa.yaml`](laşa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`laşa.yaml`](laşa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "at"
 - **Köken:** türkçe

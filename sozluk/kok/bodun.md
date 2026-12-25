@@ -1,6 +1,6 @@
 # bodun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bodun.yaml`](bodun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bodun.yaml`](bodun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** halk, kavim
 - **Ana Türkçe:** *bodun

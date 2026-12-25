@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yazı-ova
+anlam: ova, kır; köy
+koken: türkçe
+ana_turkce: '*yaŕï'
+kavramlar:
+- koy-yerlesim
+etimoloji: Eski Türkçe yazı 'ova' (Clauson yaz- 'yaymak, açmak' fiilinden türetir).
+kaynak: clauson; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: uig, bicim: yeza, yazi: يېزا, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: anlamı "village"; apertium-uig-tur: köy; apertium-uig-kaz: ауыл; Wiktionary, ''village'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  kaz: yerine auıl (ağıl)
+  bak: yerine auıl (ağıl)
+  tat: yerine avıl (ağıl)
+  nog: yerine avıl (ağıl)
+  kaa: yerine awıl (ağıl)
+  uzb: yerine kişlok (kışlak)
+  kjh: yerine aal (ağıl)
+  cjs: yerine aal (ağıl)
+  atv: yerine aal (ağıl)
+  tyv: yerine suur (suur)
+  chv: yerine yal (ağıl)
+  kir: yerine ayıl (ayıl)
+  alt: yerine ayıl (ayıl)
+  tuk: yerine oba (oba)
+  aze: yerine känd (kent)
+  crh: yerine köy (köy)
+  tur: yerine köy (köy)
+  gag: yerine küü (köy)
+  kum: yerine yurt (yurt)
+  krc: yerine el (el)
+  sah: yerine deriebine (derevnä)
+tarihi_yok: {}

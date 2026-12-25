@@ -1,6 +1,6 @@
 # karışkır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karışkır.yaml`](karışkır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karışkır.yaml`](karışkır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kurt (hayvan)
 - **Ana Türkçe:** *karïškïr

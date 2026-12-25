@@ -1,10 +1,9 @@
 # xöy
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xöy.yaml`](xöy.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xöy.yaml`](xöy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "çok"
 - **Köken:** türkçe
-- **Kavramlar:** [cok](../temel/cok.yaml)
 - **Etimoloji:** Tuvaca xöy; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: moga
+anlam: yorulmak
+koken: belirsiz
+kavramlar:
+- yorul
+etimoloji: Tuvaca moga- 'yorulmak'. Kaynaklar kök dilinde ayrılıyor. Räsänen (VEWT s. 340) ve Rassadin
+  Moğolcadan alıntı sayar (ESTJa VI, s. 44-46 da bu görüşü aktarır); Tatarintsev Türkçeyi birincil görür.
+  Bu yüzden belirsiz.
+kaynak: apertium; rasanen; tatarintsev-tuvaca
+
+taniklar:
+  - {dil: tyv, bicim: moga, yazi: мога, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "уставать"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  bak: yerine arı (ar-yorul)
+  tat: yerine arı (ar-yorul)
+  kaz: yerine şarşa (çarça)
+  kir: yerine çarça (çarça)
+  kaa: yerine şarşa (çarça)
+  nog: yerine arı (ar-yorul)
+  kum: yerine arı (ar-yorul)
+  krc: yerine arı (ar-yorul)
+  alt: yerine arı (ar-yorul)
+  uzb: yerine çarça (çarça)
+  uig: yerine har (ar-yorul)
+  tuk: yerine yada (yada)
+  tur: yerine yorul (yorul)
+  klj: yerine harkan (ar-yorul)
+  chv: yerine ĕşen (ĕşen)
+  aze: yerine yorul (yorul)
+  gag: yerine yorul (yorul)
+  crh: yerine yorul (yorul)
+  kdr: yerine yorul (yorul)
+  sah: yerine sılay (sılay)
+tarihi_yok: {}

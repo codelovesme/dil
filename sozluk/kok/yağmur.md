@@ -1,6 +1,6 @@
 # yağmur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yağmur.yaml`](yağmur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yağmur.yaml`](yağmur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yağmur"
 - **Ana Türkçe:** *yagmur
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yagmur](../temel/yagmur.yaml)
 - **Etimoloji:** Ana Türkçe *yagmur (yağ- 'yağmak' fiilinden). Kıpçak'ta yamğır, jañbır; Güney Sibirya'da nañmır, nağbur; Sahaca samıır; Çuvaşça şumăr.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yağmur](../temel/yagmur.md) | En çok topluluğun kullandığı | yağmır | yağmır |
+| [yağmur](../temel/yagmur.md) | Ana Türkçe tahmini | yağmur | yağmur |
+| [yağmur](../temel/yagmur.md) | En çok kişinin anladığı | yağmur | yağmur |
 
 ## Kapsam
 

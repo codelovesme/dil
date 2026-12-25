@@ -1,6 +1,6 @@
 # al
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`al.yaml`](al.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`al.yaml`](al.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "almak"
 - **Ana Türkçe:** *al-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [al](../temel/al.yaml)
 - **Etimoloji:** Ana Türkçe *al-. Neredeyse bütün dillerde aynı; Özbekçe ol-, Sahaca ve Dolganca ıl-, Çuvaşça il-.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [al-](../temel/al.md) | En çok topluluğun kullandığı | al | al |
+| [al-](../temel/al.md) | Ana Türkçe tahmini | al | al |
+| [al-](../temel/al.md) | En çok kişinin anladığı | al | al |
 
 ## Kapsam
 

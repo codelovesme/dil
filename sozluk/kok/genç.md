@@ -1,6 +1,6 @@
 # genç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`genç.yaml`](genç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`genç.yaml`](genç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** genç; yavru
 - **Ana Türkçe:** *kǟnč

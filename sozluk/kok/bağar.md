@@ -1,6 +1,6 @@
 # bağar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bağar.yaml`](bağar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bağar.yaml`](bağar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** istemek
 - **Köken:** alıntı:mn

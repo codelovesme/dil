@@ -1,6 +1,6 @@
 # çörek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çörek.yaml`](çörek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çörek.yaml`](çörek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ekmek; yuvarlak ekmek
 - **Ana Türkçe:** *čörek

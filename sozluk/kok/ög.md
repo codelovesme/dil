@@ -1,6 +1,6 @@
 # ög
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ög.yaml`](ög.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ög.yaml`](ög.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "anne" (Eski Türkçe)
 - **Ana Türkçe:** *ȫg

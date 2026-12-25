@@ -1,6 +1,6 @@
 # sele
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sele.yaml`](sele.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sele.yaml`](sele.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eyer
 - **Köken:** alıntı:fr

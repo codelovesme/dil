@@ -1,6 +1,6 @@
 # sarımsak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sarımsak.yaml`](sarımsak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sarımsak.yaml`](sarımsak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sarımsak
 - **Ana Türkçe:** *sarïmsak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sarimsak](../temel/sarimsak.yaml)
 - **Etimoloji:** Ana Türkçe *sarïmsak 'sarımsak' (Wiktionary; Räsänen s. 404). Clauson (s. 853) Türkçe türetme sayar. Nişanyan Sanskritçeden, Wiktionary İranî bir dilden alıntı olabileceğini söyler, ikisi de kesin bulmaz; Çuvaşçada ve Sibirya'da eski izi yoktur.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sarımsak](../temel/sarimsak.md) | En çok topluluğun kullandığı | sarımsak | sarımsak |
+| [sarımsak](../temel/sarimsak.md) | Ana Türkçe tahmini | sarumsak | sarumsak |
+| [sarımsak](../temel/sarimsak.md) | En çok kişinin anladığı | sarımsak | sarımsak |
 
 ## Kapsam
 

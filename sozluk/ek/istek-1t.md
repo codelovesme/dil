@@ -5,7 +5,7 @@
 - **Anlam:** Birinci tekil kişi istek eki (alayım).
 - **İngilizce:** 1sg optative
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %47 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %48 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-ayın](../kok/ek-ayın.md) | türkçe | 0.66 (*ayım*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~173 milyon (%90, *ayım*) | *-AyIn |
-| [ek-ım-aze](../kok/ek-ım-aze.md) | türkçe | -0.41 (*ım*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *ım*) |  |
-| [ek-am-chv](../kok/ek-am-chv.md) | türkçe | -0.31 (*am*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *am*) |  |
+| [ek-ayın](../kok/ek-ayın.md) | türkçe | 0.64 (*ayım*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~173 milyon (%90, *ayım*) | *-AyIn |
+| [ek-ım-aze](../kok/ek-ım-aze.md) | türkçe | -0.41 (*ım*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *ım*) |  |
+| [ek-am-chv](../kok/ek-am-chv.md) | türkçe | -0.30 (*am*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *am*) |  |
 
 **Büyük topluluklarda *ayım* biçiminin anlaşılırlığı:** Çuvaşça %0, Azerbaycan Türkçesi %0, Özbekçe %75, Uygurca %75, Türkmence %94, Kazakça %94, Karakalpakça %94, Kırgızca %94, Tuvaca %94, Türkiye Türkçesi %100, Gagavuzca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100.
 

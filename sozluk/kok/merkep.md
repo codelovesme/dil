@@ -1,6 +1,6 @@
 # merkep
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`merkep.yaml`](merkep.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`merkep.yaml`](merkep.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eşek
 - **Köken:** alıntı:ar

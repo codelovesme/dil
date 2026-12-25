@@ -1,6 +1,6 @@
 # ot
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ot.yaml`](ot.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ot.yaml`](ot.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ateş"
 - **Ana Türkçe:** *ōt
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ates](../temel/ates.yaml)
 - **Etimoloji:** Ana Türkçe *ōt (uzun o: Türkmence oot, Sahaca uot, Halaçça huot). Neredeyse bütün dillerde 'ateş'; Türkiye Türkçesinde Farsça ateş'e yerini bırakmış, od ve ocak'ta yaşar. Çuvaşça vut.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ateş](../temel/ates.md) | En çok topluluğun kullandığı | ot | ot |
+| [ateş](../temel/ates.md) | Ana Türkçe tahmini | ot | ot |
+| [ateş](../temel/ates.md) | En çok kişinin anladığı | ot | ot |
 
 ## Kapsam
 

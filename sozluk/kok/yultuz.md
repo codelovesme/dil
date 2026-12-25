@@ -1,6 +1,6 @@
 # yultuz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yultuz.yaml`](yultuz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yultuz.yaml`](yultuz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yıldız"
 - **Ana Türkçe:** *yultuŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yildiz](../temel/yildiz.yaml)
 - **Etimoloji:** Ana Türkçe *yultuŕ; Eski Türkçe yultuz. Oğuz'da yıldız, ulduz; Kıpçak'ta juldız, yoldız; Sibirya'da çıltıs, sıldıs, sulus; Çuvaşça şăltăr (Oğur -r).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yıldız](../temel/yildiz.md) | En çok topluluğun kullandığı | yultuz | yultuz |
+| [yıldız](../temel/yildiz.md) | Ana Türkçe tahmini | yultuz | yultuz |
+| [yıldız](../temel/yildiz.md) | En çok kişinin anladığı | yulduz | yulduz |
 
 ## Kapsam
 

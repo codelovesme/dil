@@ -1,6 +1,6 @@
 # eñek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eñek.yaml`](eñek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eñek.yaml`](eñek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çene"
 - **Ana Türkçe:** *eŋek
@@ -8,6 +8,14 @@
 - **Kavramlar:** [cene](../temel/cene.yaml)
 - **Etimoloji:** Ana Türkçe *eŋek 'çene'. Eski Uygurca eñek; Kıpçak, Karluk, Kırgız, Sibirya dillerinde (iyek, eyäk, eek); Saha señiye, Dolgan häñiyä.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çene](../temel/cene.md) | En çok topluluğun kullandığı | eñek | eñek |
+| [çene](../temel/cene.md) | Ana Türkçe tahmini | eñek | eñek |
+| [çene](../temel/cene.md) | En çok kişinin anladığı | eñek | eñek |
 
 ## Kapsam
 

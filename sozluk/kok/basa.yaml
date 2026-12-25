@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: basa
+anlam: yine; sonra, ayrıca
+koken: belirsiz
+kavramlar:
+- yine
+etimoloji: 'Kaynaklar kök dilinde ayrılıyor: Clauson bas- fiilinin zarf-fiili sayar; Wilkens Soğdca psʾ
+  sözünden alıntı der, Wiktionary Tuvaca maddesinde Soğdcayı gösterir.'
+kaynak: clauson; wilkens-eski-uygurca; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: basa, atif: 'Wilkens 2021, madde basa (wieder, erneut)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: basa, atif: 'Dankoff & Kelly 1985, dizin, madde basa 544', anlam: sonra, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: alt, bicim: baza, yazi: база, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''again'' maddesinin çeviri tablosu; apertium-alt.alt.lexc: anlamı "also"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: atv, bicim: paza, yazi: паза, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''again'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tyv, bicim: baza, yazi: база, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "и"', anlam: 've, ayrıca', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine yine (yana)
+  aze: yerine yenä (yana)
+  gag: yerine genä (yana)
+  tuk: yerine yene (yana)
+  crh: yerine kene (yana)
+  uzb: yerine yana (yana)
+  uig: yerine yänä (yana)
+  tat: yerine yänä (yana)
+  bak: yerine yänä (yana)
+  kir: yerine dağı (takı)
+  kaa: yerine tağı (takı)
+  nog: yerine tağı (takı)
+  kdr: yerine yana (yana)
+  slr: yerine nene (yana)
+  kaz: yerine kayta (kayta)
+  kum: yerine dağı (takı)
+  krc: yerine dağıda (takı)
+  ybe: yerine dağı (takı)
+  klj: yerine takı (takı)
+  chv: yerine kallex (kallex)
+  sah: yerine emie (emie)
+tarihi_yok: {}

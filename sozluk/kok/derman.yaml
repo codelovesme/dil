@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: derman
+anlam: güç, derman
+koken: alıntı:fa
+kavramlar:
+- guc
+etimoloji: Farsça darmān 'çare, ilaç' (Wiktionary, дәрмен maddesi).
+kaynak: wiktionary-sozluk; apertium; northeuralex
+
+taniklar:
+  - {dil: kaz, bicim: därmen, yazi: дәрмен, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz-rus: сила; Wiktionary, ''strength'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tat, bicim: därman, yazi: дәрман, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 392_strength; apertium-tat-eng: power', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+
+yok:
+  tur: yerine güç (küç)
+  aze: yerine güc (küç)
+  gag: yerine güç (küç)
+  tuk: yerine güyç (küç)
+  slr: yerine küş (küç)
+  klj: yerine küç (küç)
+  crh: yerine küç (küç)
+  kum: yerine güç (küç)
+  krc: yerine küç (küç)
+  kdr: yerine küç (küç)
+  nog: yerine küş (küç)
+  kaa: yerine küş (küç)
+  kir: yerine küç (küç)
+  alt: yerine küç (küç)
+  bak: yerine kös (küç)
+  uzb: yerine kuç (küç)
+  uig: yerine küç (küç)
+  ybe: yerine kuş (küç)
+  sah: yerine küüs (küç)
+  dlg: yerine küüs (küç)
+  tyv: yerine küş (küç)
+  kim: yerine küş (küç)
+  kjh: yerine küs (küç)
+  cjs: yerine küş (küç)
+  atv: yerine küş (küç)
+  chv: yerine văy (văy)
+tarihi_yok: {}

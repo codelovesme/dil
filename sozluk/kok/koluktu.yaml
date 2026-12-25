@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: koluktu
+anlam: gelin (düğünü olan kız)
+koken: belirsiz
+kavramlar:
+- gelin
+etimoloji: Kökeni okunan kaynaklarda verilmiyor.
+kaynak: wiktionary-sozluk
+
+taniklar:
+  - {dil: kir, bicim: koluktu, yazi: колукту, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''bride'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: alt, bicim: koltu, yazi: колту, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''bride'' maddesinin çeviri tablosu', not: Tek kaynak; Kırgızca koluktu ile aynı kök olduğu varsayımdır., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine gelin (kelin)
+  aze: yerine gälin (kelin)
+  gag: yerine gelin (kelin)
+  tuk: yerine gelin (kelin)
+  slr: yerine kiyn (kelin)
+  klj: yerine kälin (kelin)
+  crh: yerine kelin (kelin)
+  kum: yerine gelin (kelin)
+  krc: yerine kelin (kelin)
+  kdr: yerine kilen (kelin)
+  jct: yerine kelin (kelin)
+  nog: yerine kelin (kelin)
+  kaz: yerine kelin (kelin)
+  kaa: yerine kelin (kelin)
+  tat: yerine kilen (kelin)
+  bak: yerine kilen (kelin)
+  uzb: yerine kelin (kelin)
+  uig: yerine kelin (kelin)
+  atv: yerine kelin (kelin)
+  cjs: yerine kelin (kelin)
+  kjh: yerine kilen (kelin)
+  tyv: yerine kelin (kelin)
+  kim: yerine helin (kelin)
+  ybe: yerine kelin (kelin)
+  sah: yerine kiyiit (kelin)
+  chv: yerine kin (kelin)
+tarihi_yok: {}

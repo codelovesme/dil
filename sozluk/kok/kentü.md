@@ -1,6 +1,6 @@
 # kentü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kentü.yaml`](kentü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kentü.yaml`](kentü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kendi
 - **Ana Türkçe:** *kentü

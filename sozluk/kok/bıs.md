@@ -1,6 +1,6 @@
 # bıs
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bıs.yaml`](bıs.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bıs.yaml`](bıs.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "kesmek"
 - **Ana Türkçe:** *bïč-

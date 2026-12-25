@@ -5,7 +5,7 @@
 - **Anlam:** Kırk (sayı).
 - **İngilizce:** forty
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %63 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %64 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 

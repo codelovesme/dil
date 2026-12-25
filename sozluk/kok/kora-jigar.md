@@ -1,6 +1,6 @@
 # kora-jigar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kora-jigar.yaml`](kora-jigar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kora-jigar.yaml`](kora-jigar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dalak
 - **Köken:** alıntı:fa

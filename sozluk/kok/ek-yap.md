@@ -1,6 +1,6 @@
 # ek-yap
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-yap.yaml`](ek-yap.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-yap.yaml`](ek-yap.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Özbekçede "sürmekte olan şimdiki zaman eki -yap"
 - **Köken:** türkçe

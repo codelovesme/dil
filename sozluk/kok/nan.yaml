@@ -14,6 +14,7 @@ taniklar:
   - {atif: 'baskakov1953, cankov1961, subrakova2006', bicim: -nañ, dil: kjh, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: savelyev2015, bicim: -nañ, dil: clw, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972', bicim: nan, dil: sah, kaynak: savelyev-turkic, yazi: нан, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: crh, bicim: nen, kaynak: savelyev-turkic, atif: useinov2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   atv: yerine bla (birle)
@@ -29,7 +30,6 @@ yok:
   nog: yerine man (birle)
   alt: yerine -la (birle)
   aze: yerine ilä (birle)
-  crh: yerine ile (birle)
   klj: yerine -la (birle)
   slr: yerine -la (birle)
   tur: yerine ile (birle)

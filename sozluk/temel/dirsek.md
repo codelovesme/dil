@@ -14,7 +14,7 @@
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tirsek** | tirsek | [tirsgek](../kok/tirsgek.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tirsgek** | tirsgek | [tirsgek](../kok/tirsgek.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tirsek** | tirsek | [tirsgek](../kok/tirsgek.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tirsgek](../kok/tirsgek.md) (seviye 0), [çıkanak](../kok/çıkanak.md) (seviye 0), [çavsa](../kok/çavsa.md) (seviye 0), [toñonok](../kok/toñonok.md) (seviye 0), [ārenc](../kok/ārenc.md) (seviye 0), [zäñgiçä](../kok/zäñgiçä.md) (seviye 0), [cäynäk](../kok/cäynäk.md) (seviye 0), [bilek](../kok/bilek.md) (seviye 0), [lokot](../kok/lokot.md) (seviye 0) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tirsgek](../kok/tirsgek.md) (seviye 0), [çıkanak](../kok/çıkanak.md) (seviye 0), [çavsa](../kok/çavsa.md) (seviye 0), [toñonok](../kok/toñonok.md) (seviye 0), [ārenc](../kok/ārenc.md) (seviye 0), [zäñgiçä](../kok/zäñgiçä.md) (seviye 0), [bilek](../kok/bilek.md) (seviye 0), [lokot](../kok/lokot.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -22,14 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tirsgek](../kok/tirsgek.md) | türkçe | 0.58 (*tirsek*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~173 milyon (%89, *tirsek*) | *tīrsgäk |
-| [çıkanak](../kok/çıkanak.md) | türkçe | -0.15 (*şığanak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~92 milyon (%48, *şıganak*) | *čïkanak |
+| [tirsgek](../kok/tirsgek.md) | türkçe | 0.53 (*tirsek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~173 milyon (%89, *tirsek*) | *tīrsgäk |
+| [çıkanak](../kok/çıkanak.md) | türkçe | -0.06 (*çıkanak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~102 milyon (%52, *cäynäk*) | *čïkanak |
 | [çavsa](../kok/çavsa.md) | belirsiz | seçilemez | | | |  |
 | [toñonok](../kok/toñonok.md) | belirsiz | seçilemez | | | |  |
 | [ārenc](../kok/ārenc.md) | alıntı:fa | seçilemez | | | |  |
 | [zäñgiçä](../kok/zäñgiçä.md) | belirsiz | seçilemez | | | |  |
-| [cäynäk](../kok/cäynäk.md) | belirsiz | seçilemez | | | |  |
-| [bilek](../kok/bilek.md) | türkçe | -0.48 (*bilek*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~17 milyon (%9, *bilek*) |  |
+| [bilek](../kok/bilek.md) | türkçe | -0.49 (*bilek*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~50 milyon (%26, *bilek*) |  |
 | [lokot](../kok/lokot.md) | alıntı:ru | seçilemez | | | |  |
 
 - ⚠ Halaçça'daki *tirsgek* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
@@ -57,7 +56,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | dirsek | dirsek | dirsek | dirsek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dirsek | dirsek | dirsek | dirsek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | dirsek ↑ | dirsek ↑ | dirsek ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | dirseg | dirsäk | dirsäk |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | dirsäk | dirsäk | dirsäk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | dirsäk | dirsäk | dirsäk | dirsäk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dirsäk | dirsäk | dirsäk | dirsäk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | dirseg | dirseg | dirseg | dirseg |
@@ -104,10 +103,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | tirsak | tirsek | tirsak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | tirsak | tirsak | tirsak | tirsak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tirsak | tirsak | tirsak | tirsak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | tirsak ↑ | tirsek ↑ | tirsak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tirsak ↑ | tirsek ↑ | tirsak ↑ | cäynäk |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tirsak ↑ | tirsek ↑ | tirsak ↑ | cäynäk |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tirsak ↑ | tirsek ↑ | tirsak ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *cäynäk* (çıkanak) | *cäynäk* (çıkanak) | *cäynäk* (çıkanak) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | cäynäk | cäynäk | cäynäk | cäynäk |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | cäynäk | cäynäk | cäynäk | cäynäk |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | cäynäk ↑ | cäynäk ↑ | cäynäk ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *şığanak* (çıkanak) | *şığanak* (çıkanak) | *şenek* (çıkanak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | şığanak ↑ | şığanak ↑ | şenek ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | şığanak ↑ | şığanak ↑ | şenek ↑ | toñolox |
@@ -136,41 +135,41 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | tirsgek | çıkanak | çavsa (belirsiz) | toñonok (belirsiz) | ārenc (alıntı:fa) | zäñgiçä (belirsiz) | cäynäk (belirsiz) | bilek | lokot (alıntı:ru) |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Oğur kolu | Çuvaşça |  |  |  | çavsa |  |  |  |  |  |  |
-| Halaç kolu | Halaçça |  | tirsäk |  |  |  | aränc |  |  |  |  |
-| Oğuz kolu | Türkiye Türkçesi |  | dirsek |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Gagavuzca |  | dirsek |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Azerbaycan Türkçesi |  | dirsäk |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | dirseg |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Kaşkayca |  | dirsäg |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Türkmence |  | tirsek |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Horasan Türkçesi |  | dirsäk |  |  |  |  | zäñgiçä |  |  |  |
-| Kıpçak kolu | Tatarca |  | tersäk |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Başkurtça |  | terhäk |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  | tirsek |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Karayca |  |  |  |  |  |  |  |  |  | lokot |
-| Kıpçak kolu | Urumca |  | tirsek |  |  |  |  |  |  | bilek (tercih 0.5) |  |
-| Kıpçak kolu | Kumukça |  | tirsek |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Kazakça |  | tirsek (tercih 0.5) | şıntak |  |  |  |  |  |  |  |
-| Kıpçak kolu | Karakalpakça |  |  | şığanak |  |  |  |  |  |  |  |
-| Kıpçak kolu | Nogayca |  |  | şıganak |  |  |  |  |  |  |  |
-| Kıpçak kolu | Sibirya Tatarcası |  | tersäk |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Kırgızca |  | tirsek (tercih 0.5) | çıkanak |  |  |  |  |  |  |  |
-| Kıpçak kolu | Güney Altayca |  | tirsek (tercih 0.5) | çakanak |  |  |  |  |  | bilek (tercih 0.25) |  |
-| Karluk kolu | Özbekçe |  | tirsak |  |  |  |  |  |  |  |  |
-| Karluk kolu | Uygurca |  |  |  |  |  |  |  | cäynäk |  |  |
-| Sibirya kolu | Sahaca (Yakutça) |  |  |  |  | toñolox |  |  |  |  |  |
-| Sibirya kolu | Dolganca |  |  |  |  | togonok |  |  |  |  |  |
-| Sibirya kolu | Sarı Uygurca |  |  | çikinik |  |  |  |  |  |  |  |
-| Sibirya kolu | Tuvaca |  |  | şenek |  |  |  |  |  |  |  |
-| Sibirya kolu | Tofaca |  |  | çehenek |  |  |  |  |  |  |  |
-| Sibirya kolu | Soyotça |  |  | şenäk |  |  |  |  |  |  |  |
-| Sibirya kolu | Hakasça |  |  | sığanax |  |  |  |  |  |  |  |
-| Sibirya kolu | Şorca |  |  | şığanak |  |  |  |  |  |  |  |
-| Sibirya kolu | Çulımca |  |  | şığanak |  |  |  |  |  |  |  |
-| Sibirya kolu | Kuzey Altayca |  |  | şanaak |  |  |  |  |  |  |  |
+| Kol | Dil | Ağız | tirsgek | çıkanak | çavsa (belirsiz) | toñonok (belirsiz) | ārenc (alıntı:fa) | zäñgiçä (belirsiz) | bilek | lokot (alıntı:ru) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Oğur kolu | Çuvaşça |  |  |  | çavsa |  |  |  |  |  |
+| Halaç kolu | Halaçça |  | tirsäk |  |  |  | aränc |  |  |  |
+| Oğuz kolu | Türkiye Türkçesi |  | dirsek |  |  |  |  |  |  |  |
+| Oğuz kolu | Gagavuzca |  | dirsek |  |  |  |  |  |  |  |
+| Oğuz kolu | Azerbaycan Türkçesi |  | dirsäk |  |  |  |  |  |  |  |
+| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | dirseg |  |  |  |  |  |  |  |
+| Oğuz kolu | Kaşkayca |  | dirsäg |  |  |  |  |  |  |  |
+| Oğuz kolu | Türkmence |  | tirsek |  |  |  |  |  |  |  |
+| Oğuz kolu | Horasan Türkçesi |  | dirsäk |  |  |  |  | zäñgiçä |  |  |
+| Kıpçak kolu | Tatarca |  | tersäk |  |  |  |  |  |  |  |
+| Kıpçak kolu | Başkurtça |  | terhäk |  |  |  |  |  |  |  |
+| Kıpçak kolu | Kırım Tatarcası |  | tirsek |  |  |  |  |  |  |  |
+| Kıpçak kolu | Karayca |  |  |  |  |  |  |  |  | lokot |
+| Kıpçak kolu | Urumca |  | tirsek |  |  |  |  |  | bilek (tercih 0.5) |  |
+| Kıpçak kolu | Kumukça |  | tirsek |  |  |  |  |  |  |  |
+| Kıpçak kolu | Kazakça |  | tirsek (tercih 0.5) | şıntak |  |  |  |  |  |  |
+| Kıpçak kolu | Karakalpakça |  |  | şığanak |  |  |  |  |  |  |
+| Kıpçak kolu | Nogayca |  |  | şıganak |  |  |  |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası |  | tersäk |  |  |  |  |  |  |  |
+| Kıpçak kolu | Kırgızca |  | tirsek (tercih 0.5) | çıkanak |  |  |  |  |  |  |
+| Kıpçak kolu | Güney Altayca |  | tirsek (tercih 0.5) | çakanak |  |  |  |  | bilek (tercih 0.25) |  |
+| Karluk kolu | Özbekçe |  | tirsak |  |  |  |  |  |  |  |
+| Karluk kolu | Uygurca |  |  | cäynäk |  |  |  |  |  |  |
+| Sibirya kolu | Sahaca (Yakutça) |  |  |  |  | toñolox |  |  |  |  |
+| Sibirya kolu | Dolganca |  |  |  |  | togonok |  |  |  |  |
+| Sibirya kolu | Sarı Uygurca |  |  | çikinik |  |  |  |  |  |  |
+| Sibirya kolu | Tuvaca |  |  | şenek |  |  |  |  |  |  |
+| Sibirya kolu | Tofaca |  |  | çehenek |  |  |  |  |  |  |
+| Sibirya kolu | Soyotça |  |  | şenäk |  |  |  |  |  |  |
+| Sibirya kolu | Hakasça |  |  | sığanax |  |  |  |  |  |  |
+| Sibirya kolu | Şorca |  |  | şığanak |  |  |  |  |  |  |
+| Sibirya kolu | Çulımca |  |  | şığanak |  |  |  |  |  |  |
+| Sibirya kolu | Kuzey Altayca |  |  | şanaak |  |  |  |  |  |  |
 
 **Tarihî tanıklar:** Karahanlıca *tirsgek*; Harezm Türkçesi ve Çağatayca *tirsek*.
 

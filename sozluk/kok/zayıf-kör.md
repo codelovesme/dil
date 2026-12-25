@@ -1,6 +1,6 @@
 # zayıf-kör
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`zayıf-kör.yaml`](zayıf-kör.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`zayıf-kör.yaml`](zayıf-kör.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kör
 - **Köken:** alıntı:ar

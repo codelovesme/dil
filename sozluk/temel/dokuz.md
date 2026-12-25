@@ -5,7 +5,7 @@
 - **Anlam:** Dokuz (sayı).
 - **İngilizce:** nine
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **toğuz** | toğuz | [tokuz](../kok/tokuz.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tokuz** | tokuz | [tokuz](../kok/tokuz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dokuz** | tokuz | [tokuz](../kok/tokuz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **dokuz** | dokuz | [tokuz](../kok/tokuz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tokuz](../kok/tokuz.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tokuz](../kok/tokuz.md) | türkçe | 1.06 (*toğuz*) | Çuvaşça %67 | Ana Türkçe (2 hat) | ~177 milyon (%91, *dokuz*) | *tokuŕ |
+| [tokuz](../kok/tokuz.md) | türkçe | 1.05 (*toğuz*) | Çuvaşça %67 | Ana Türkçe (2 hat) | ~177 milyon (%91, *dokuz*) | *tokuŕ |
 
 **Büyük topluluklarda *toğuz* biçiminin anlaşılırlığı:** Çuvaşça %67, Tuvaca %75, Özbekçe %77, Tatarca %82, Azerbaycan Türkçesi %83, Başkurtça %88, Uygurca %88, Türkiye Türkçesi %90, Gagavuzca %90, Türkmence %90, Kırım Tatarcası %90, Karakalpakça %92, Kazakça %93, Sahaca %95, Kırgızca %95, Karaçay-Malkarca %100.
 

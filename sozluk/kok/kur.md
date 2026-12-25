@@ -1,6 +1,6 @@
 # kur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kur.yaml`](kur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kur.yaml`](kur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kuşak, kemer
 - **Ana Türkçe:** *kur
@@ -8,6 +8,13 @@
 - **Kavramlar:** [kusak](../temel/kusak.yaml)
 - **Etimoloji:** Ana Türkçe *kur 'kuşak' (Clauson s. 642; Räsänen s. 301; Tatarintsev, кур maddesi). Samoyedce kura 'ip, kuşak' ile karşılaştırılır (Wiktionary). Türkçe kuşak ve kuşan- bu kökten gelişmiştir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kuşak](../temel/kusak.md) | En çok topluluğun kullandığı | kur | kur |
+| [kuşak](../temel/kusak.md) | Ana Türkçe tahmini | kur | kur |
 
 ## Kapsam
 

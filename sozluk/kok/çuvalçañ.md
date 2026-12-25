@@ -1,6 +1,6 @@
 # çuvalçañ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çuvalçañ.yaml`](çuvalçañ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çuvalçañ.yaml`](çuvalçañ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Özbekçede "solucan"
 - **Köken:** türkçe

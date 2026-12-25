@@ -1,6 +1,6 @@
 # çobra
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çobra.yaml`](çobra.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çobra.yaml`](çobra.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ağaç kabuğu"
 - **Köken:** türkçe

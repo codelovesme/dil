@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: teñe
+anlam: değer biçmek; denemek
+koken: türkçe
+kavramlar:
+- dene
+etimoloji: teŋ 'eşit, denk' + -e- (Clauson; Wiktionary, denemek). Gagavuzca maddesi Orta Oğuzca däŋämäk
+  'tartmak, denemek' biçimini verir (Wiktionary). teŋ için Çince köken de önerilmiştir; Clauson bunu reddeder.
+kaynak: clauson; wiktionary-sozluk; apertium; northeuralex
+
+taniklar:
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: teñe, atif: 'Clauson 1972, madde teŋe:- (Zt. 97-98)', anlam: 'değer biçmek, eşitlemek', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: dene, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "try"; NorthEuraLex 787_try; Wiktionary, ''try'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: gag, bicim: dene, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''try'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: dene, kaynak: apertium, atif: 'apertium-aze.aze.lexc: anlamı "try"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tuk: yerine sına (sına)
+  crh: yerine sına (sına)
+  kum: yerine sına (sına)
+  krc: yerine sına (sına)
+  nog: yerine sına (sına)
+  kaz: yerine sına (sına)
+  kaa: yerine sına (sına)
+  kir: yerine sına (sına)
+  tat: yerine sına (sına)
+  bak: yerine hına (sına)
+  uzb: yerine sina (sına)
+  uig: yerine sina (sına)
+  alt: yerine sına (sına)
+  kjh: yerine sına (sına)
+  klj: yerine siinä (sına)
+  chv: yerine săna (sına)
+  tyv: yerine şene (şene)
+  sah: yerine sorun (sorun-dene)
+tarihi_yok: {}

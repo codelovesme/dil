@@ -1,0 +1,45 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: um
+anlam: ummak, istemek
+koken: türkçe
+ana_turkce: '*um-'
+kavramlar:
+- um
+etimoloji: Eski Türkçe um- 'istemek, ummak'. Clauson asıl anlamı 'istemek, göz dikmek' sayar ve 'ummak'
+  anlamında Farsça umīd'in etkisini görür; Wilkens Eski Uygurcada da 'ummak' verir.
+kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+  yeni-tarama-sozlugu; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: um, atif: 'Wilkens 2021, madde um-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: um, atif: 'Dankoff & Kelly 1985, dizin, madde um- 94', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: um, atif: 'Clauson 1972, madde um-', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: umunç, anlam: umut, not: İsim; Grønbech umund okur., atif: 'Clauson 1972, madde umunç (CCG); Grønbech, Kuman sözlüğü, madde umund', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: um, atif: 'Clauson 1972, madde um-; İd. 23', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: uman, atif: 'Clauson 1972, madde umun-; Kutb 198', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: um, atif: 'Şeyh Süleyman, Lügat-i Çağatay (Durgut 1995), madde ummak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: um, atif: 'Yeni Tarama Sözlüğü, madde ummak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: um, kaynak: wiktionary-sozluk; starling; apertium, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; StarLing turcet, *um-; apertium-tur.tur.lexc: anlamı "expect"', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling, apertium], anlam: [wiktionary-sozluk, starling, apertium]}}
+  - {dil: aze, bicim: um, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''hope'' maddesinin çeviri tablosu; StarLing turcet, *um-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: crh, bicim: um, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "сподіватися"; apertium-crh-tur: um', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: gag, bicim: um, kaynak: starling, atif: 'StarLing turcet, *um-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kdr, bicim: um, kaynak: starling, atif: 'StarLing turcet, *um-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kir, bicim: umu, kaynak: starling, atif: 'StarLing turcet, *um-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: uzb, bicim: um, kaynak: starling, atif: 'StarLing turcet, *um-', not: Harezm ağzında., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tat, bicim: omtıl, kaynak: starling, atif: 'StarLing turcet, *um-', not: StarLing omtɨ-l-., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kjh, bicim: umzan, kaynak: starling, atif: 'StarLing turcet, *um-', not: Verbitskiy sözlüğünden., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: ămsan, yazi: ӑмсан, kaynak: starling; apertium, atif: 'StarLing turcet, *um-; apertium-chv.chv.lexc: sözlükte var', anlam: 'imrenmek, kıskanmak', kavram_disi: true, not: Miras mı ödünç mü denetlenmedi; anlamı farklı., denetim: {durum: dogrulandi, bicim: [starling, apertium], anlam: [starling]}}
+  - {dil: sah, bicim: umsuguy, kaynak: starling, atif: 'StarLing turcet, *um-', anlam: düşkün olmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tuk: yerine umıt et (ümid)
+  kaz: yerine ümitten (ümid)
+  kaa: yerine ümitlen (ümid)
+  bak: yerine ömötlän (ümid)
+  uig: yerine ümid kıl (ümid)
+  kum: yerine umut (ümid)
+  krc: yerine ışan (ışan)
+  alt: yerine ijen (ışan)
+  tyv: yerine idege (itege)
+  dlg: yerine erebil (eren-um)
+tarihi_yok: {}

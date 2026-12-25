@@ -6,7 +6,7 @@ ana_turkce: '*ur-'
 kavramlar:
 - vur
 etimoloji: Ana Türkçe *ur-. Oğuz'da v- ön sesiyle vur-, Kıpçak ve Karluk'ta ur-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca
 
 taniklar:
   - dil: qwm
@@ -29,25 +29,28 @@ taniklar:
   - {atif: 'baskakov1968, khamzajev1968', bicim: ur, dil: tuk, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 1 kez; UD_Uyghur-UDT: baş biçim', bicim: ur, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', bicim: ur, dil: uzb, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ur, atif: 'Clauson s. 194-195, madde ur- (Kül Tigin D 33, 36)', anlam: vurmak; koymak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: ur, atif: 'Clauson s. 194-195, madde ur- (Kaş. I 165)', anlam: vurmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: ur, atif: 'Clauson s. 194-195, madde ur-', anlam: vurmak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kdr, bicim: ur, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: ur, kaynak: savelyev-turkic, atif: bektaev1995;bekturov2001;sauranbaev1954, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kir, bicim: ur, kaynak: savelyev-turkic, atif: judakhin1985;judakhin1957, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: slr, bicim: vur, kaynak: savelyev-turkic, atif: tenisev1976, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine sok (sok)
   atv: yerine sok (sok)
   alt: yerine sok (sok)
   bak: yerine huğ (sok)
-  kaz: yerine sok (sok)
-  kir: yerine sok (sok)
   clw: yerine sok (sok)
   nog: yerine sok (sok)
   tat: yerine suk (sok)
   tyv: yerine sok (sok)
   chv: yerine şap (çap)
   kjh: yerine sap (çap)
-  slr: yerine çap (çap)
   cjs: yerine şap (çap)
   dlg: yerine oğus (oğus)
   sah: yerine oğus (oğus)
-  kdr: yerine yanç (yanç)
   gag: yerine döv (döv)
   ybe: yerine per (per)
   kim: yerine kak (kak)

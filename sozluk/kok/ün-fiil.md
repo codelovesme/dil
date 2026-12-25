@@ -1,6 +1,6 @@
 # ün-fiil
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ün-fiil.yaml`](ün-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ün-fiil.yaml`](ün-fiil.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çıkmak, yetişmek
 - **Ana Türkçe:** *ün-
@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 4 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓1 ◐3**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 5 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓1 ◐4**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -35,6 +35,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Sibirya kolu | Dolganca |  | **üün** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **ün** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Tuvaca |  | **ün** | үнер |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak |  |
+| Sibirya kolu | Tofaca |  | **ün** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine ös (ös) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine ös (ös) |
 | | Güney Altayca | | — | | | | | kök yok: yerine ös (ös) |
@@ -52,7 +53,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Nogayca | | — | | | | | kök yok: yerine ös (ös) |
 | | Şorca | | — | | | | | kök yok: yerine ös (ös) |
 | | Tatarca | | — | | | | | kök yok: yerine üs (ös) |
-| | Tofaca | | — | | | | | kök yok: yerine ös (ös) |
 | | Türkmence | | — | | | | | kök yok: yerine ös (ös) |
 | | Uygurca | | — | | | | | kök yok: yerine ös (ös) |
 | | Özbekçe | | — | | | | | kök yok: yerine ös (ös) |
@@ -63,6 +63,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 4 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

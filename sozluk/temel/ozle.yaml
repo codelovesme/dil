@@ -1,0 +1,78 @@
+kavram: özle-
+ingilizce: miss, long for
+anlam: Uzaktaki birini görmek istemek.
+dogrulandi: false
+kokler:
+- kok: özle
+  koken: türkçe
+  kaynak: clauson; apertium; wiktionary-madde; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/özle.yaml).
+  bicimler:
+    tur: özle
+    gag: özlä
+- kok: sakın
+  koken: türkçe
+  ana_turkce: '*sakïn-'
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; starling; clauson; apertium; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sakın.yaml).
+  bicimler:
+    kaz: sağın
+    kaa: sağın
+    nog: sağın
+    krc: sağın
+    kum: sağın
+    kdr: sağın
+    kir: sagın
+    tat: sagın
+    bak: hağın
+    uzb: sogin
+    uig: seğin
+    tuk: sağın
+    kjh: sağın
+    alt: sagın
+    tyv: sagın
+    sah: ağın
+    dlg: agın
+    tur:
+      bicim: sağın
+      tercih: 0.25
+- kok: tarık
+  koken: türkçe
+  kayma: daralmak, sıkılmak (Clauson; Dankoff & Kelly); 'özlemek' yalnız Azerbaycan Türkçesinde.
+  kaynak: clauson; wiktionary-madde; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tarık.yaml).
+  bicimler:
+    aze: darıx
+- kok: küse
+  koken: türkçe
+  ana_turkce: '*küse-'
+  kaynak: clauson; elegant-lexicon; tatoeba; wilkens-eski-uygurca; gronbech-kuman; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/küse.yaml).
+  tarihi:
+    otk: küse
+    qwm: küse
+  bicimler: {}
+- kok: komı
+  koken: türkçe
+  ana_turkce: '*Kom-'
+  kaynak: clauson; dankoff-kelly; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/komı.yaml).
+  tarihi:
+    xqa: komı
+  bicimler: {}
+- kok: tunsăx
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tunsăx.yaml).
+  bicimler:
+    chv: tunsăxla
+- kok: hasrat
+  koken: alıntı:ar
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hasrat.yaml).
+  bicimler:
+    aze:
+      bicim: xäsrät çäk
+      tercih: 0.5
+yok: []
+tarihi_yok: []

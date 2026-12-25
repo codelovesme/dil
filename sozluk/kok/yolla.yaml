@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yolla
+anlam: göndermek, yola çıkarmak
+koken: türkçe
+kavramlar:
+- gonder
+etimoloji: yol + -la-. Eski Uygurcada yola- 'yol almak' vardır; -la- ekli biçim bugünkü dillerin bir kısmındadır
+  (Clauson).
+kaynak: clauson; yeni-tarama-sozlugu; apertium; northeuralex; wiktionary-sozluk
+
+taniklar:
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: yolla, atif: 'Yeni Tarama Sözlüğü, madde yollamak: “uğurlamak, teşyi etmek”', anlam: uğurlamak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: yolla, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "send"; NorthEuraLex 882_send; Wiktionary, ''send'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: yolla, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur-aze: yolla; NorthEuraLex 882_send; Wiktionary, ''send'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: gag, bicim: yolla, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: Apertium yalnız biçimi gösterir., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: yolla, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: yolla; Wiktionary, ''send'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: yolla, yazi: يوللا, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: yolla', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: yolla, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var', not: Apertium yalnız biçimi gösterir., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kum, bicim: yolla, yazi: ёлла, kaynak: apertium, atif: 'apertium-kum.kum.lexc: anlamı "сплавить II, слать"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kaz, bicim: jolda, yazi: жолда, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-rus-kaz: посылать', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: jolla, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: жолда', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: joldo, yazi: жолдо, kaynak: apertium, atif: 'apertium-kir.kir.lexc: sözlükte var; apertium-tur-kir: yolla', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  sah: yerine ııt (ıd)
+  dlg: yerine ııt (ıd)
+  tyv: yerine ıt (ıd)
+  kim: yerine ıt (ıd)
+  kjh: yerine ıs (ıd)
+  cjs: yerine ıs (ıd)
+  alt: yerine iy (ıd)
+  krc: yerine ciber (yiber)
+  kdr: yerine yeber (yiber)
+  tuk: yerine iber (yiber)
+  chv: yerine yar (ıd)
+  tat: yerine cibär (yiber)
+  bak: yerine yebär (yiber)
+  nog: yerine yiber (yiber)
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # ılga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ılga.yaml`](ılga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ılga.yaml`](ılga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Türkmencede "koşmak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # eşt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eşt.yaml`](eşt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eşt.yaml`](eşt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuva ve Tofacada "yüzmek"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # kini
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kini.yaml`](kini.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kini.yaml`](kini.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahaca ve Dolgancada "o" kişi zamiri; çoğulu kiniler
 - **Köken:** türkçe

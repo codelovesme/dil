@@ -6,7 +6,8 @@ kokler:
 - kok: yap
   koken: türkçe
   ana_turkce: '*yap-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan; gronbech-kuman; yeni-tarama-sozlugu; clauson;
+    dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/yap.yaml).
   tarihi:
     qwm: yap
@@ -37,12 +38,19 @@ kokler:
 - kok: ört
   koken: türkçe
   ana_turkce: '*ört-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/ört.yaml).
   bicimler:
     aze: ört
     gag: ört
     tur: ört
+    crh:
+      bicim: ört
+      tercih: 0.5
+    slr: öt
+    tuk:
+      bicim: ört
+      tercih: 0.5
 - kok: kap
   koken: türkçe
   kaynak: savelyev-turkic

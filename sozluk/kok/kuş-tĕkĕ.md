@@ -1,6 +1,6 @@
 # kuş-tĕkĕ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuş-tĕkĕ.yaml`](kuş-tĕkĕ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuş-tĕkĕ.yaml`](kuş-tĕkĕ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kirpik
 - **Köken:** türkçe

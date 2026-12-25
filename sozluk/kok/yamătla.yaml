@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yamătla
+anlam: hazırlamak, yemek yapmak
+koken: belirsiz
+kavramlar:
+- pisir
+etimoloji: Çuvaşçada "hazırlamak"; kökenini veren kaynak bulunmadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: chv, bicim: yamătla, yazi: ямӑтла, kaynak: apertium, atif: 'apertium-chv.chv.lexc: anlamı "готовить, приготовить"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine pişir (bışur)
+  aze: yerine bişir (bışur)
+  tuk: yerine bişir (bışur)
+  crh: yerine pişir (bışur)
+  kum: yerine bişir (bışur)
+  kaz: yerine pisir (bışur)
+  kaa: yerine pisir (bışur)
+  kir: yerine bışır (bışur)
+  tat: yerine peşer (bışur)
+  bak: yerine beşer (bışur)
+  uzb: yerine pişir (bışur)
+  uig: yerine pişur (bışur)
+  alt: yerine bıjır (bışur)
+  tyv: yerine dül (dül)
+  sah: yerine buhar (bışur)
+tarihi_yok: {}

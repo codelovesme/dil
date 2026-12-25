@@ -1,0 +1,51 @@
+kavram: çal-
+ingilizce: steal
+anlam: Başkasının malını gizlice almak, hırsızlık etmek.
+dogrulandi: false
+kokler:
+- kok: oğurla
+  koken: türkçe
+  ana_turkce: '*ogrï'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; yeni-tarama-sozlugu;
+    wiktionary-ana-turkce; starling; apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oğurla.yaml).
+  tarihi:
+    otk: oğurla
+    xqa: oğrıla
+    chg: oğurla
+    qwm: oğrula
+    eski-anadolu: oğurla
+  bicimler:
+    aze: oğurla
+    tuk: ogurla
+    kaz: urla
+    kaa: urla
+    kir: uurda
+    kum: urla
+    tat: urla
+    bak: urla
+    uzb: öğirla
+    uig: oğrila
+    alt: uurda
+    atv: oorla
+    tyv: oorla
+    sah: uor
+    dlg: uor
+    chv:
+      bicim: vărla
+      miras: true
+- kok: çal-fiil
+  koken: türkçe
+  ana_turkce: '*čal-'
+  kayma: asıl anlam 'vurmak, yere çalmak' (Clauson; StarLing); Eski Türkçede 'hırsızlık' anlamı yok.
+  kaynak: clauson; dankoff-kelly; gronbech-kuman; starling; apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çal-fiil.yaml).
+  bicimler:
+    tur: çal
+    gag: çal
+    crh: çal
+    aze:
+      bicim: çal
+      tercih: 0.5
+yok: []
+tarihi_yok: []

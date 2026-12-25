@@ -1,6 +1,6 @@
 # çeçek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çeçek.yaml`](çeçek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çeçek.yaml`](çeçek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çiçek"
 - **Ana Türkçe:** *čečäk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [cicek](../temel/cicek.yaml)
 - **Etimoloji:** Ana Türkçe *čečäk; Eski Türkçe çeçek. Oğuz'da çiçek, Kıpçak-Bulgar çäçäk/säskä, Nogay şeşekey.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çiçek](../temel/cicek.md) | En çok topluluğun kullandığı | çeçek | çeçek |
+| [çiçek](../temel/cicek.md) | Ana Türkçe tahmini | çeçek | çeçek |
+| [çiçek](../temel/cicek.md) | En çok kişinin anladığı | çeçek | çeçek |
 
 ## Kapsam
 

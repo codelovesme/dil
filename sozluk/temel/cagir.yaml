@@ -1,0 +1,130 @@
+kavram: çağır-
+ingilizce: call, summon
+anlam: Birinin gelmesini istemek.
+dogrulandi: false
+kokler:
+- kok: çağır
+  koken: türkçe
+  kaynak: clauson; gronbech-kuman; seyh-suleyman-durgut; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çağır.yaml).
+  tarihi:
+    qwm: çağır
+    chg: çağır
+    eski-anadolu: çığır
+  bicimler:
+    tur: çağır
+    aze: çağır
+    tuk: çagır
+    gag: çaar
+    crh: çağır
+    krc: çakır
+    kum: çakır
+    nog: şakır
+    kaz: şakır
+    kaa: şakır
+    kir: çakır
+    tat: çakır
+    bak: sakır
+    uzb: çakir
+    uig: çakir
+- kok: ünde
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly; yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ünde.yaml).
+  tarihi:
+    otk: ünde
+    xqa: ünde
+    qwm: ünde
+    chg: ünde
+    eski-anadolu: ünde
+  bicimler:
+    tat:
+      bicim: öndä
+      tercih: 0.5
+    bak:
+      bicim: öndä
+      tercih: 0.25
+    kaz:
+      bicim: ünde
+      tercih: 0.25
+    kir:
+      bicim: ündö
+      tercih: 0.25
+- kok: okı
+  koken: türkçe
+  ana_turkce: '*okï-'
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; wiktionary-ana-turkce; tdk-portal;
+    nisanyan; dankoff-kelly; yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/okı.yaml).
+  tarihi:
+    otk: okı
+    xqa: okı
+    eski-anadolu: oku
+  bicimler:
+    sah:
+      bicim: uguy
+      tercih: 0.5
+- kok: däş
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/däş.yaml).
+  bicimler:
+    tat: däş
+    bak:
+      bicim: däş
+      tercih: 0.5
+- kok: çĕn
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çĕn.yaml).
+  bicimler:
+    chv: çĕn
+- kok: yıxăr
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yıxăr.yaml).
+  bicimler:
+    chv:
+      bicim: yıxăr
+      tercih: 0.5
+- kok: ıñır-çağır
+  koken: belirsiz
+  kaynak: northeuralex; apertium; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ıñır-çağır.yaml).
+  bicimler:
+    sah: ıñır
+- kok: çala-davet
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çala-davet.yaml).
+  bicimler:
+    tyv:
+      bicim: çala
+      tercih: 0.5
+- kok: davet
+  koken: alıntı:ar
+  kaynak: northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/davet.yaml).
+  bicimler:
+    tur:
+      bicim: davet et
+      tercih: 0.5
+    aze:
+      bicim: dävät et
+      tercih: 0.5
+    crh:
+      bicim: davet et
+      tercih: 0.5
+- kok: taklif
+  koken: alıntı:ar
+  kaynak: northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/taklif.yaml).
+  bicimler:
+    uzb:
+      bicim: taklif kil
+      tercih: 0.5
+    uig:
+      bicim: täklip kil
+      tercih: 0.5
+yok: []
+tarihi_yok: []

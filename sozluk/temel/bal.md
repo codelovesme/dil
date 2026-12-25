@@ -5,7 +5,7 @@
 - **Anlam:** Arıların yaptığı tatlı besin.
 - **İngilizce:** honey
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bal](../kok/bal.md) | türkçe | 0.88 (*bal*) | Sahaca %0 | Ana Türkçe (2 hat) | ~172 milyon (%89, *bal*) | *bal |
+| [bal](../kok/bal.md) | türkçe | 0.85 (*bal*) | Sahaca %0 | Ana Türkçe (2 hat) | ~171 milyon (%88, *bal*) | *bal |
 | [möt](../kok/möt.md) | alıntı:ru | seçilemez | | | |  |
 | [asal](../kok/asal.md) | alıntı:ar | seçilemez | | | |  |
 
@@ -94,7 +94,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bal | bal | bal | bal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | bal | bal | bal | möt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bal | bal | bal | möt |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | bol | bal | bal |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | bal | bal | bal |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | bol | bol | bol | asal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bol | bol | bol | asal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | bal | bal | bal |  |

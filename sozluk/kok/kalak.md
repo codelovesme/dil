@@ -1,6 +1,6 @@
 # kalak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kalak.yaml`](kalak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kalak.yaml`](kalak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaşık; kepçe, kürek
 - **Ana Türkçe:** *kalgak

@@ -1,6 +1,6 @@
 # keebiğ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`keebiğ.yaml`](keebiğ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`keebiğ.yaml`](keebiğ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Orta Çulımcada "kuru"
 - **Köken:** türkçe

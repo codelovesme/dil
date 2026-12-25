@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: terk
+anlam: çabuk, hemen
+koken: belirsiz
+kavramlar:
+- cabuk
+etimoloji: Kaynaklar kök dilinde ayrılıyor. Clauson (madde terk) ve Räsänen (VEWT s. 475) Türkçe sözler
+  arasında verir, alıntı demez; Wiktionary *teŕ- 'kaçmak' köküne bağlar. Wilkens ise Partça tirγ sözünden
+  alıntı sayar. Bu yüzden belirsiz. Arapçadan gelen terk 'bırakma' ayrı sözdür.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; rasanen
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: terk, atif: 'Clauson 1972, madde terk; Suv. 448, 1', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: terk, atif: 'Wilkens 2021, madde t(ä)rk', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: terk, atif: 'Dankoff & Kelly 1985, dizin, madde tärk 176', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: terk, atif: 'Grønbech, Kuman sözlüğü, madde terk; 77, 14 ve 59, 16', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: terk, atif: 'Clauson 1972, madde terk; Nahc. 32, 5', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kdr, bicim: terk, kaynak: clauson, atif: 'Clauson 1972, madde terk (Karayca, Luck ve Trakay)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: krc, bicim: terk, yazi: терк, kaynak: apertium, atif: 'apertium-krc.krc.lexc: sözlükte var', not: Apertium yalnız biçimi gösterir (sıfat); 'çabuk' anlamı kaynakla doğrulanmadı., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  cjs: yerine tabırak (tavrak)
+  kim: yerine dıırak (tavrak)
+  kir: yerine tez (tez-çabuk)
+  kaz: yerine tez (tez-çabuk)
+  kaa: yerine tez (tez-çabuk)
+  bak: yerine tiz (tez-çabuk)
+  uig: yerine tez (tez-çabuk)
+  uzb: yerine tez (tez-çabuk)
+  tuk: yerine tiz (tez-çabuk)
+  alt: yerine ıltam (yıldam)
+  sah: yerine türgän (türgen)
+  aze: yerine tez (tez-çabuk)
+  nog: yerine tez (tez-çabuk)
+  kum: yerine tez (tez-çabuk)
+  crh: yerine tez (tez-çabuk)
+  tat: yerine tiz (tez-çabuk)
+  tur: yerine çabuk (çabuk)
+  gag: yerine çabuk (çabuk)
+  tyv: yerine dürgen (türgen)
+  chv: yerine xăvărt (xăvărt)
+tarihi_yok: {}

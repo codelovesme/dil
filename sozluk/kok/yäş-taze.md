@@ -1,6 +1,6 @@
 # yäş-taze
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yäş-taze.yaml`](yäş-taze.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yäş-taze.yaml`](yäş-taze.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Baraba ağzında "çiğ, taze"
 - **Köken:** türkçe

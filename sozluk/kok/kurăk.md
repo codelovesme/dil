@@ -1,6 +1,6 @@
 # kurăk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kurăk.yaml`](kurăk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kurăk.yaml`](kurăk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "ot"
 - **Köken:** türkçe

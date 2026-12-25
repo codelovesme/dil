@@ -1,6 +1,6 @@
 # imik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`imik.yaml`](imik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`imik.yaml`](imik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beyin
 - **Köken:** belirsiz

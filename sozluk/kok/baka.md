@@ -1,6 +1,6 @@
 # baka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`baka.yaml`](baka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`baka.yaml`](baka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kurbağa; kaplumbağa
 - **Ana Türkçe:** *bāka
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kurbaga](../temel/kurbaga.yaml)
 - **Etimoloji:** Ana Türkçe *bāka 'kurbağa; kaplumbağa' (Clauson s. 311; Tatarintsev, пага maddesi; Wiktionary). Kurbağa, Kaşgarlı'nın da verdiği kur baka birleşiğidir; Nişanyan kur parçasını belirsiz bulur, belki 'kuru' der.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kurbağa](../temel/kurbaga.md) | En çok topluluğun kullandığı | baka | baka |
+| [kurbağa](../temel/kurbaga.md) | Ana Türkçe tahmini | baka | baka |
+| [kurbağa](../temel/kurbaga.md) | En çok kişinin anladığı | kurbaka | kurbaka |
 
 ## Kapsam
 

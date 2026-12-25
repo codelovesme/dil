@@ -1,6 +1,6 @@
 # süt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`süt.yaml`](süt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`süt.yaml`](süt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** süt
 - **Ana Türkçe:** *sǖt
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sut](../temel/sut.yaml)
 - **Etimoloji:** Ana Türkçe *sǖt 'süt' (Clauson s. 798; Wiktionary). Bütün dallarda yaşar; Sahaca ve Dolgancada baştaki s- düşmüştür (üüt), Çuvaşça sĕt düzenlidir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [süt](../temel/sut.md) | En çok topluluğun kullandığı | süt | süt |
+| [süt](../temel/sut.md) | Ana Türkçe tahmini | süt | süt |
+| [süt](../temel/sut.md) | En çok kişinin anladığı | süt | süt |
 
 ## Kapsam
 

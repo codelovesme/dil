@@ -1,6 +1,6 @@
 # pilik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`pilik.yaml`](pilik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`pilik.yaml`](pilik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kirpik
 - **Köken:** alıntı:fa

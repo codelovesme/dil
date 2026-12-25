@@ -1,6 +1,6 @@
 # kızıl
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kızıl.yaml`](kızıl.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kızıl.yaml`](kızıl.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kızıl, kırmızı"
 - **Ana Türkçe:** *kïŕïl
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kizil](../temel/kizil.yaml), [altin](../temel/altin.yaml)
 - **Etimoloji:** Ana Türkçe *kïŕïl. Kıpçak, Karluk ve Sibirya dillerinde 'kırmızı'; Sahaca kıhıl, Çuvaşça xĕrlĕ (Oğur -r-). Türkiye Türkçesinde kızıl ikincil. Azerbaycancada 'altın' için de kullanılır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kızıl](../temel/kizil.md) | En çok topluluğun kullandığı | kızıl | kızıl |
+| [kızıl](../temel/kizil.md) | Ana Türkçe tahmini | kızıl | kızıl |
+| [kızıl](../temel/kizil.md) | En çok kişinin anladığı | kızıl | kızıl |
 
 ## Kapsam
 

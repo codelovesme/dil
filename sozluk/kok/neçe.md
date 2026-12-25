@@ -1,6 +1,6 @@
 # neçe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`neçe.yaml`](neçe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`neçe.yaml`](neçe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaç, ne kadar
 - **Ana Türkçe:** *nǟčä
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kac](../temel/kac.yaml)
 - **Etimoloji:** ne + -çe 'ne kadar, kaç' (Clauson s. 775; Wiktionary). Doğu Oğuz, Kıpçak ve Karluk dillerinde sayı sormak için günlük kelimedir. Türkiye Türkçesinde nice 'pek çok' anlamına kaymıştır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaç](../temel/kac.md) | En çok topluluğun kullandığı | neçe | neçe |
+| [kaç](../temel/kac.md) | Ana Türkçe tahmini | neçe | neçe |
+| [kaç](../temel/kac.md) | En çok kişinin anladığı | neçe | neçe |
 
 ## Kapsam
 

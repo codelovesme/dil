@@ -5,15 +5,13 @@ dogrulandi: false
 kokler:
 - kok: ben
   koken: türkçe
-  ana_turkce: '*bẹ (*ben)'
-  kaynak: Wiktionary, Reconstruction:Proto-Turkic/be (Clauson 1972 s. 346; DLT s.
-    31, 339; Róna-Tas 1999). Ortak Türkçe *ben, eğik durum gövdesi *bẹn- üzerinden
-    geriye oluşum. Başta b- ~ m- değişimi Türk dillerinde düzenlidir (genizsil ünsüzden
-    önce b- > m-).
-  not: Wiktionary'de olmayan diller (Kerkük, Horasan, Sibirya Tatarcası, Urumca, Balkan
-    Gagavuz, Türkiye ağızları) genel Türkoloji bilgisine dayanır, ayrıca doğrulanmalıdır.
-    Sarı Uygurca, İli Türkçesi, Fuyu Kırgızcası, Duhaca, Soyotça bilinçli olarak boş
-    bırakıldı.
+  ana_turkce: '*bẹ, eğik gövde *bẹn-'
+  kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023;
+    ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar;
+    wilkens-eski-uygurca; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak; savelyev-turkic
+  not: Wiktionary'de olmayan diller (Kerkük, Horasan, Sibirya Tatarcası, Urumca, Balkan Gagavuz, Türkiye
+    ağızları) genel Türkoloji bilgisine dayanır, ayrıca doğrulanmalıdır. Sarı Uygurca, İli Türkçesi, Fuyu
+    Kırgızcası, Duhaca, Soyotça bilinçli olarak boş bırakıldı.
   tarihi:
     otk: bän
     xqa: män
@@ -70,3 +68,6 @@ kokler:
     cjs: men
     clw: män
     atv: men
+    sty-baraba: min
+    ybe: men
+yok: []

@@ -1,6 +1,6 @@
 # dayzın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`dayzın.yaml`](dayzın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`dayzın.yaml`](dayzın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düşman
 - **Köken:** alıntı:mn

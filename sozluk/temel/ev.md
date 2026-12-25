@@ -5,7 +5,7 @@
 - **Anlam:** Ev.
 - **İngilizce:** house
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,9 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eb](../kok/eb.md) | türkçe | 0.69 (*ev*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~158 milyon (%82, *ev*) | *eb |
-| [tura](../kok/tura.md) | türkçe | -0.41 (*tura*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%35, *tura*) |  |
+| [eb](../kok/eb.md) | türkçe | 0.68 (*ev*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~158 milyon (%82, *ev*) | *eb |
+| [tura](../kok/tura.md) | türkçe | -0.40 (*tura*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~68 milyon (%35, *tura*) |  |
 | [yurt](../kok/yurt.md) | türkçe | -0.36 (*şurt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şurt*) |  |
+
+- ⚠ *tura* kökünün anlamı bu kavrama sonradan kaymış: asıl anlam 'siper, kale' (Clauson, 2 tura:); 'ev' anlamı Sibirya'da sonradan. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
 **Büyük topluluklarda *ev* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %56, Başkurtça %56, Kumukça %56, Karaçay-Malkarca %56, Kazakça %56, Karakalpakça %56, Sibirya Tatarcası %56, Kırgızca %56, Özbekçe %56, Uygurca %56, Tuvaca %56, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Kırım Tatarcası %100.
 
@@ -66,7 +68,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öy | öy | öy | öy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | öy | öy | öy | öy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öy | öy | öy | öy |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | ev | üy | ev |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | üv | üy | ev |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | ev | ev | ev |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | ev | ev | ev | ev |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ev | ev | ev | ev |
@@ -157,7 +159,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Hakasça |  |  | tura |  |
 | Sibirya kolu | Şorca |  | em |  |  |
 | Sibirya kolu | Çulımca |  | äp |  |  |
-| Sibirya kolu | Kuzey Altayca |  | üy |  |  |
+| Sibirya kolu | Kuzey Altayca |  | üy | tura (tercih 0.5) |  |
 
 **Tarihî tanıklar:** Eski Türkçe *ev*; Kuman-Kıpçakça *öw*.
 

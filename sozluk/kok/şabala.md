@@ -1,11 +1,11 @@
 # şabala
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şabala.yaml`](şabala.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şabala.yaml`](şabala.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaşık, kepçe
 - **Köken:** belirsiz
 - **Kavramlar:** [kasik](../temel/kasik.yaml)
-- **Etimoloji:** Sibirya Tatarcası şabala, Şorca şabla. Kökeni baktığımız kaynaklarda bulunamadı.
+- **Etimoloji:** Sibirya Tatarcası şabala, Şorca şabla. Räsänen (VEWT s. 94) Altay ve Tatar ağızları ile Çuvaşça biçimlerini bir arada verir, alıntı demez; Rusça şabala Türkçeden alınmıştır. Kökenini açıkça veren ikinci kaynak bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

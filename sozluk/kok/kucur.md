@@ -1,6 +1,6 @@
 # kucur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kucur.yaml`](kucur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kucur.yaml`](kucur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Karaycada "ekşi"
 - **Köken:** türkçe

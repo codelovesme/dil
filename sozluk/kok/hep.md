@@ -1,6 +1,6 @@
 # hep
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`hep.yaml`](hep.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`hep.yaml`](hep.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** hep, hepsi
 - **Köken:** alıntı:fa

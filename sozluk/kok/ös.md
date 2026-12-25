@@ -1,6 +1,6 @@
 # ös
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ös.yaml`](ös.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ös.yaml`](ös.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "büyümek"
 - **Ana Türkçe:** *ös-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [buyu](../temel/buyu.yaml)
 - **Etimoloji:** Ana Türkçe *ös- 'büyümek' olarak verilir. Kıpçak, Karluk, Kırgız, Sibirya ve Türkmen dillerinde (ös-, üs-, üz-); Çuvaşça üs-. Tartışmalı: Clauson bu fiili Moğolca ös- 'büyümek' fiilinden ödünç sayar; Eski Uygurcadaki iki okumanın hatalı olduğunu, eski Türkçede tanıklanmadığını yazar. Çuvaşçada da bulunması ödünç görüşüne karşı bir kanıttır. Kesin karar verilmedi.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [büyü-](../temel/buyu.md) | En çok topluluğun kullandığı | ös | ös |
+| [büyü-](../temel/buyu.md) | Ana Türkçe tahmini | ös | ös |
+| [büyü-](../temel/buyu.md) | En çok kişinin anladığı | ös | ös |
 
 ## Kapsam
 

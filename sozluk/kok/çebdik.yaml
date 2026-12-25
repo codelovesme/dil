@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: çebdik
+anlam: sağlıklı; taze, dinç
+koken: belirsiz
+kavramlar:
+- saglikli
+etimoloji: Sahaca çebdik. Wiktionary kökenini bilinmiyor diye verir.
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: sah, bicim: çebdik, yazi: чэбдик, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: anlamı "healthy"; Wiktionary, ''чэбдик'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  tur: yerine sağlıklı (sağ)
+  aze: yerine sağlam (sağ)
+  gag: yerine saa (sağ)
+  crh: yerine sağlam (sağ)
+  tuk: yerine sağ (sağ)
+  slr: yerine sıx (sağ)
+  klj: yerine sağ (sağ)
+  kum: yerine sav (sağ)
+  krc: yerine sau (sağ)
+  kdr: yerine saw (sağ)
+  nog: yerine sav (sağ)
+  kaz: yerine sau (sağ)
+  kaa: yerine saw (sağ)
+  kir: yerine soo (sağ)
+  alt: yerine su (sağ)
+  atv: yerine sag (sağ)
+  tat: yerine sau (sağ)
+  bak: yerine hau (sağ)
+  uzb: yerine soğlom (sağ)
+  uig: yerine sağlam (sağ)
+  ybe: yerine sağ (sağ)
+  chv: yerine sıvă (sağ)
+  kjh: yerine izen (esen)
+  tyv: yerine kadık (katığ)
+tarihi_yok: {}

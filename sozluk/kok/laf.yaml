@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: laf
+anlam: söz, laf
+koken: alıntı:fa
+kavramlar:
+- konus
+- soz
+etimoloji: Farsça lāf (Wiktionary, laf). Fiil laf et- / lafet-.
+kaynak: wiktionary-madde; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: crh, bicim: laf et, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''speak'' maddesinin çeviri tablosu', anlam: konuşmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: gag, bicim: lafet, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', anlam: konuşmak, not: Apertium anlamı yazmıyor., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: gag, bicim: laf, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''word'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: laf, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "statement"; Wiktionary, ''word'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: crh, bicim: laf, kaynak: apertium, atif: 'apertium-crh-tur: laf', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  kir: yerine süylöş (sözleş)
+  krc: yerine söleş (sözleş)
+  kaz: yerine söyles (sözleş)
+  kaa: yerine söyles (sözleş)
+  tat: yerine söyläş (sözleş)
+  bak: yerine höyläş (sözleş)
+  uzb: yerine gaplaş (geple)
+  uig: yerine sözlä (sözle)
+  alt: yerine söylö (sözle)
+  kum: yerine söyle (sözle)
+  tuk: yerine gepleş (geple)
+  nog: yerine söyle (sözle)
+  aze: yerine danış (tanuş)
+  chv: yerine kalaş (kele)
+  slr: yerine kele (kele)
+  tyv: yerine çugaalaş (çugaala)
+  kjh: yerine çooxta (çooxta)
+  sah: yerine kepset (kepset)
+tarihi_yok: {}

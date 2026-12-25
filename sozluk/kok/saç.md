@@ -1,6 +1,6 @@
 # saç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`saç.yaml`](saç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`saç.yaml`](saç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "saç"
 - **Ana Türkçe:** *sāč
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sac](../temel/sac.yaml)
 - **Etimoloji:** Ana Türkçe *sāč. Oğuz'da saç, Kıpçak'ta şaş/çaç, Başkurt säs, Hakas sas, Sahaca as (s- düşer), Çuvaşça şüş.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [saç](../temel/sac.md) | En çok topluluğun kullandığı | saç | saç |
+| [saç](../temel/sac.md) | Ana Türkçe tahmini | saç | saç |
+| [saç](../temel/sac.md) | En çok kişinin anladığı | saç | saç |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # luk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`luk.yaml`](luk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`luk.yaml`](luk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** soğan
 - **Köken:** alıntı:ru

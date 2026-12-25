@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: şene
+anlam: denemek
+koken: belirsiz
+kavramlar:
+- dene
+etimoloji: Tuvaca шене-; okunan kaynaklar kökenini vermiyor.
+kaynak: apertium
+
+taniklar:
+  - {dil: tyv, bicim: şene, yazi: шене, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "пробовать"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine dene (teñe)
+  aze: yerine sına (sına)
+  tuk: yerine sına (sına)
+  crh: yerine sına (sına)
+  kum: yerine sına (sına)
+  krc: yerine sına (sına)
+  nog: yerine sına (sına)
+  kaz: yerine sına (sına)
+  kaa: yerine sına (sına)
+  kir: yerine sına (sına)
+  tat: yerine sına (sına)
+  bak: yerine hına (sına)
+  uzb: yerine sina (sına)
+  uig: yerine sina (sına)
+  alt: yerine sına (sına)
+  kjh: yerine sına (sına)
+  klj: yerine siinä (sına)
+  chv: yerine săna (sına)
+  gag: yerine dene (teñe)
+  sah: yerine sorun (sorun-dene)
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # oñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oñ.yaml`](oñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oñ.yaml`](oñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sağ (yön)"
 - **Ana Türkçe:** *oŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sag](../temel/sag.yaml)
 - **Etimoloji:** Ana Türkçe *oŋ 'sağ; uygun, iyi'. Eski Türkçeden beri; Kıpçak, Karluk, Kırgız, Sibirya ve Sahada (oñ, uñ, uña).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sağ (yön)](../temel/sag.md) | En çok topluluğun kullandığı | oñ | oñ |
+| [sağ (yön)](../temel/sag.md) | Ana Türkçe tahmini | oñ | oñ |
+| [sağ (yön)](../temel/sag.md) | En çok kişinin anladığı | oñ | oñ |
 
 ## Kapsam
 

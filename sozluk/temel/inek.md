@@ -5,7 +5,7 @@
 - **Anlam:** Dişi sığır, inek.
 - **İngilizce:** cow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ingek](../kok/ingek.md) | türkçe | 0.57 (*inek*) | Türkmence %0 | Ana Türkçe (2 hat) | ~163 milyon (%84, *inek*) | *ingek |
-| [sığır](../kok/sığır.md) | türkçe | 0.32 (*sığır*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~123 milyon (%63, *sığır*) | *sïgïr |
-| [ud](../kok/ud.md) | türkçe | -0.27 (*uy*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~88 milyon (%45, *uy*) | *ūd |
+| [ingek](../kok/ingek.md) | türkçe | 0.60 (*inek*) | Türkmence %0 | Ana Türkçe (2 hat) | ~163 milyon (%84, *inek*) | *ingek |
+| [sığır](../kok/sığır.md) | türkçe | 0.30 (*sığır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~132 milyon (%68, *sığır*) | *sïgïr |
+| [ud](../kok/ud.md) | türkçe | -0.26 (*uy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *uy*) | *ūd |
 
 - ⚠ Halaçça'daki *sığır* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 
@@ -68,15 +68,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sıyer | sıyer | sıyer | sıyer |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | hıyır | hıyır | hıyır | hıyır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | hıyır | hıyır | hıyır | hıyır |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | sığır | *sıyır* (sığır) | sıyır |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | sığır | sığır | sıyır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *inek* (ingek) | *sıyır* (sığır) | sıyır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *sıyır* (sığır) | sığır | sıyır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | sıyır | sıyır | sıyır | sıyır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sıyır | sıyır | sıyır | sıyır |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | sığır ↑ | sığır ↑ | sıyır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sığır ↑ | sığır ↑ | sıyır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | sığır ↑ | sığır ↑ | sıyır ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | sıyır ↑ | sığır ↑ | sıyır ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sıyır ↑ | sığır ↑ | sıyır ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | sıyır ↑ | sığır ↑ | sıyır ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | sığır | sığır | sığır | sığır |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *inek* (ingek) | *inek* (ingek) | *iynek* (ingek) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | inek | *inek* (ingek) | *iynek* (ingek) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *sıyır* (sığır) | *sıyır* (sığır) | *sıyır* (sığır) | sıyır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sıyır | sıyır | sıyır | sıyır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | iynek | iynek | iynek | iynek |

@@ -1,6 +1,6 @@
 # xazan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xazan.yaml`](xazan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xazan.yaml`](xazan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** güz; yaprak dökümü
 - **Köken:** alıntı:fa

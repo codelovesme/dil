@@ -1,6 +1,6 @@
 # kufa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kufa.yaml`](kufa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kufa.yaml`](kufa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yuva
 - **Köken:** belirsiz

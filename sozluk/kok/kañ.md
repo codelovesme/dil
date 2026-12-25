@@ -1,6 +1,6 @@
 # kañ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kañ.yaml`](kañ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kañ.yaml`](kañ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "baba" (Eski Türkçe)
 - **Ana Türkçe:** *kaŋ

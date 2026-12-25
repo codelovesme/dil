@@ -5,7 +5,7 @@
 - **Anlam:** İkinci çoğul şahıs zamiri; birçok dilde saygı için tekil de.
 - **İngilizce:** you (plural; polite)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %97 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [siz](../kok/siz.md) | türkçe | 1.08 (*siz*) | Sahaca %65 | Ana Türkçe (2 hat) | ~192 milyon (%99, *siz*) | *siŕ |
+| [siz](../kok/siz.md) | türkçe | 1.05 (*siz*) | Sahaca %65 | Ana Türkçe (2 hat) | ~192 milyon (%99, *siz*) | *siŕ |
 
-**Büyük topluluklarda *siz* biçiminin anlaşılırlığı:** Sahaca %65, Tuvaca %70, Kırgızca %70, Çuvaşça %75, Başkurtça %79, Tatarca %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Irak Türkmencesi %100, Kaşkayca %100, Türkmence %100, Horasan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Özbekçe %100, Uygurca %100.
+**Büyük topluluklarda *siz* biçiminin anlaşılırlığı:** Sahaca %65, Tuvaca %70, Sibirya Tatarcası %70, Kırgızca %70, Çuvaşça %75, Başkurtça %79, Tatarca %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Irak Türkmencesi %100, Kaşkayca %100, Türkmence %100, Horasan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Özbekçe %100, Uygurca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -72,7 +72,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | siz | siz | siz | siz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | siz | siz | siz | siz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | siz | siz | siz | siz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | siz ↑ | siz ↑ | siz ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | seler | seler | seler | seler |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | siz | siz | siz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | sez | sez | sez |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | sez | sez | sez | sez |
@@ -99,9 +99,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | siz | siz | siz | siz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | siz | siz | siz | siz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | siz | siz | siz | siz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | siz ↑ | siz ↑ | siz ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | siz ↑ | siz ↑ | siz ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | sler | siler | siler |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | silär | silär | silär |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | silär ↑ | silär ↑ | silär ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | silär | silär | silär | silär |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | siler | siler | siler |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | siler | siler | siler | siler |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | siler | siler | siler | siler |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | sler | sler | sler | sler |
@@ -119,7 +120,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ehigi | ehigi | ehigi | ehigi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ehigi | ehigi | ehigi | ehigi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | siler | siler | siler |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | siler ↑ | siler ↑ | siler ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | siler | siler | siler | siler |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | siler | siler | siler |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | siler | siler | siler |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | siler | siler | siler | siler |
@@ -133,8 +134,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sirer | sirer | sirer | sirer |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | siler | siler | siler | siler |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | siler | siler | siler | siler |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | sirer ↑ | sirer ↑ | sirer ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sirer ↑ | sirer ↑ | sirer ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | slär | slär | slär | slär |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | slär | slär | slär | slär |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | sirer ↑ | sirer ↑ | sirer ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | sner | sner | sner | sner |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sner | sner | sner | sner |
@@ -163,6 +164,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Kaşkayca |  | siz |
 | Oğuz kolu | Türkmence |  | siz |
 | Oğuz kolu | Horasan Türkçesi |  | siz |
+| Oğuz kolu | Salarca |  | seler |
 | Kıpçak kolu | Tatarca |  | sez |
 | Kıpçak kolu | Başkurtça |  | hez |
 | Kıpçak kolu | Kırım Tatarcası |  | siz |
@@ -174,16 +176,19 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kazakça |  | siz |
 | Kıpçak kolu | Karakalpakça |  | siz |
 | Kıpçak kolu | Nogayca |  | siz |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | silär |
 | Kıpçak kolu | Kırgızca |  | siler |
 | Kıpçak kolu | Güney Altayca |  | sler |
 | Karluk kolu | Özbekçe |  | siz |
 | Karluk kolu | Uygurca |  | siz |
 | Sibirya kolu | Sahaca (Yakutça) |  | ehigi |
 | Sibirya kolu | Dolganca |  | ehigi |
+| Sibirya kolu | Sarı Uygurca |  | siler |
 | Sibirya kolu | Tuvaca |  | siler |
 | Sibirya kolu | Tofaca |  | siler |
 | Sibirya kolu | Hakasça |  | sirer |
 | Sibirya kolu | Şorca |  | siler |
+| Sibirya kolu | Çulımca |  | slär |
 | Sibirya kolu | Kuzey Altayca |  | sner |
 
 **Tarihî tanıklar:** Eski Türkçe *siz*; Karahanlıca *siz*; Kuman-Kıpçakça *siz*; Eski Anadolu Türkçesi *siz*; Harezm Türkçesi ve Çağatayca *siz*.

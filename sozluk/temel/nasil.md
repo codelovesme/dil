@@ -5,14 +5,14 @@
 - **Anlam:** Durumu, biçimi soran soru sözü.
 - **İngilizce:** how
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **neçuk** | neçik | [neçük](../kok/neçük.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neçük** | neçik | [neçük](../kok/neçük.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **neçük** | neçük | [neçük](../kok/neçük.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **necä** | nece | [neçük](../kok/neçük.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [neçük](../kok/neçük.md) (seviye 0), [kalay](../kok/kalay.md) (seviye 0), [kanday](../kok/kanday.md) (seviye 0), [kaydı](../kok/kaydı.md) (seviye 0), [netäg](../kok/netäg.md) (seviye 0), [mĕnle](../kok/mĕnle.md) (seviye 0) |
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [neçük](../kok/neçük.md) | türkçe | 0.23 (*neçuk*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~126 milyon (%65, *necä*) | *ne-čük |
-| [kalay](../kok/kalay.md) | türkçe | -0.41 (*kalay*) | Çuvaşça %0 | Başkurtça (1 hat) | ~55 milyon (%28, *kalay*) |  |
-| [kanday](../kok/kanday.md) | türkçe | -0.16 (*kanday*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~112 milyon (%58, *kandak*) |  |
+| [neçük](../kok/neçük.md) | türkçe | 0.24 (*neçuk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~125 milyon (%65, *necä*) | *ne-čük |
+| [kalay](../kok/kalay.md) | türkçe | -0.43 (*kalay*) | Çuvaşça %0 | Başkurtça (1 hat) | ~67 milyon (%34, *kalay*) |  |
+| [kanday](../kok/kanday.md) | türkçe | -0.13 (*kanday*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~114 milyon (%59, *kanday*) |  |
 | [kaydı](../kok/kaydı.md) | türkçe | -0.33 (*haydah*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~60 milyon (%31, *kayde*) |  |
 | nasıl | alıntı:ar | seçilemez | | | |  |
 | nähili | belirsiz | seçilemez | | | |  |
-| [netäg](../kok/netäg.md) | türkçe | -0.44 (*nätäydä*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *nätäydä*) |  |
-| [mĕnle](../kok/mĕnle.md) | türkçe | -0.38 (*mĕnle*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *mĕnle*) |  |
+| [netäg](../kok/netäg.md) | türkçe | -0.44 (*nätäydä*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *nätäydä*) |  |
+| [mĕnle](../kok/mĕnle.md) | türkçe | -0.37 (*mĕnle*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *mĕnle*) |  |
 
 - ⚠ **Canlandırma:** *neçük* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -86,7 +86,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | neçik | neçik | neçik | neçik |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kalay | kalay | kalay | kalay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kalay | kalay | kalay | kalay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | näçik | kalay | kalay |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kalay | kalay | kalay |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | kalay | kalay | kalay | kalay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kalay | kalay | kalay | kalay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | kalay | kalay | kalay | kalay |

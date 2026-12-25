@@ -14,7 +14,7 @@
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yüz** | yüz | [yüz-ad](../kok/yüz-ad.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yüz** | yüz | [yüz-ad](../kok/yüz-ad.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yüz** | yüz | [yüz-ad](../kok/yüz-ad.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yüz-ad](../kok/yüz-ad.md) (seviye 0), [bet](../kok/bet.md) (seviye 0), [çıray](../kok/çıray.md) (seviye 0), [mäñiz](../kok/mäñiz.md) (seviye 0), [alın](../kok/alın.md) (seviye 0), [öñ-renk](../kok/öñ-renk.md) (seviye 0), [surat](../kok/surat.md) (seviye 0), [sıfat](../kok/sıfat.md) (seviye 0), [sıma](../kok/sıma.md) (seviye 0), [çehre](../kok/çehre.md) (seviye 0), [tös-yüz](../kok/tös-yüz.md) (seviye 0), [türsün](../kok/türsün.md) (seviye 0), [mīs](../kok/mīs.md) (seviye 0) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yüz-ad](../kok/yüz-ad.md) (seviye 0), [bet](../kok/bet.md) (seviye 0), [çıray](../kok/çıray.md) (seviye 0), [mäñiz](../kok/mäñiz.md) (seviye 0), [alın](../kok/alın.md) (seviye 0), [öñ-renk](../kok/öñ-renk.md) (seviye 0), [surat](../kok/surat.md) (seviye 0), [sıfat](../kok/sıfat.md) (seviye 0), [sıma](../kok/sıma.md) (seviye 0), [çehre](../kok/çehre.md) (seviye 0), [türsün](../kok/türsün.md) (seviye 0), [mīs](../kok/mīs.md) (seviye 0), [tüs](../kok/tüs.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
 
@@ -22,21 +22,22 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yüz-ad](../kok/yüz-ad.md) | türkçe | 0.75 (*yüz*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~182 milyon (%94, *yüz*) | *yüŕ |
-| [bet](../kok/bet.md) | türkçe | 0.23 (*bet*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~135 milyon (%70, *bet*) |  |
+| [yüz-ad](../kok/yüz-ad.md) | türkçe | 0.72 (*yüz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~182 milyon (%94, *yüz*) | *yüŕ |
+| [bet](../kok/bet.md) | türkçe | 0.22 (*bet*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~149 milyon (%77, *bet*) |  |
 | [çıray](../kok/çıray.md) | alıntı:mn | seçilemez | | | |  |
 | [mäñiz](../kok/mäñiz.md) | türkçe | -0.40 (*meñzi*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~55 milyon (%28, *meñzi*) |  |
-| [alın](../kok/alın.md) | türkçe | -0.43 (*arın*) | Çuvaşça %0 | Sayan (2 hat) | ~43 milyon (%22, *arın*) | *alïn |
-| [öñ-renk](../kok/öñ-renk.md) | türkçe | -0.48 (*öñ*) | Çuvaşça %0 | Karakalpakça (1 hat) | ~44 milyon (%23, *öñ*) | *öŋ |
+| [alın](../kok/alın.md) | türkçe | -0.42 (*arın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~34 milyon (%18, *alın*) | *alïn |
+| [öñ-renk](../kok/öñ-renk.md) | türkçe | -0.48 (*öñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~44 milyon (%23, *öñ*) | *öŋ |
 | [surat](../kok/surat.md) | alıntı:ar | seçilemez | | | |  |
 | [sıfat](../kok/sıfat.md) | alıntı:ar | seçilemez | | | |  |
 | [sıma](../kok/sıma.md) | alıntı:ar | seçilemez | | | |  |
 | [çehre](../kok/çehre.md) | alıntı:fa | seçilemez | | | |  |
-| [tös-yüz](../kok/tös-yüz.md) | belirsiz | seçilemez | | | |  |
 | [türsün](../kok/türsün.md) | belirsiz | seçilemez | | | |  |
 | [mīs](../kok/mīs.md) | belirsiz | seçilemez | | | |  |
+| [tüs](../kok/tüs.md) | türkçe | -0.46 (*tös*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~33 milyon (%17, *tös*) | *tǖs |
 
 - ⚠ Çuvaşça'daki *bet* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
+- ⚠ *tüs* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'renk' (Räsänen s. 507; Wiktionary, төҫ maddesi). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
 **Büyük topluluklarda *yüz* biçiminin anlaşılırlığı:** Çuvaşça %0, Karaçay-Malkarca %0, Karakalpakça %0, Sahaca %0, Tuvaca %0, Kaşkayca %71, Azerbaycan Türkçesi %83, Irak Türkmencesi %83, Horasan Türkçesi %83, Sibirya Tatarcası %85, Başkurtça %92, Kumukça %92, Kazakça %92, Özbekçe %92, Tatarca %92, Kırgızca %92, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Kırım Tatarcası %100, Uygurca %100.
 
@@ -141,7 +142,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | yüz-ad | bet | çıray (alıntı:mn) | mäñiz | alın | öñ-renk | surat (alıntı:ar) | sıfat (alıntı:ar) | sıma (alıntı:ar) | çehre (alıntı:fa) | tös-yüz (belirsiz) | türsün (belirsiz) | mīs (belirsiz) |
+| Kol | Dil | Ağız | yüz-ad | bet | çıray (alıntı:mn) | mäñiz | alın | öñ-renk | surat (alıntı:ar) | sıfat (alıntı:ar) | sıma (alıntı:ar) | çehre (alıntı:fa) | türsün (belirsiz) | mīs (belirsiz) | tüs |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | pit (ödünç: tat) |  |  |  |  |  |  |  |  |  |  |  |
 | Halaç kolu | Halaçça |  | yüz |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -154,13 +155,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Horasan Türkçesi |  | üz |  |  |  |  |  | surät |  |  |  |  |  |  |
 | Oğuz kolu | Salarca |  | yüz |  |  |  |  |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Tatarca |  | yöz | bit | çıray (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Başkurtça |  | yöz | bit | sıray (tercih 0.5) |  |  |  |  |  |  |  | tös (tercih 0.5) |  |  |
+| Kıpçak kolu | Başkurtça |  | yöz | bit | sıray (tercih 0.5) |  |  |  |  |  |  |  |  |  | tös (tercih 0.5) |
 | Kıpçak kolu | Kırım Tatarcası |  | yüz | bet |  |  |  |  |  |  | sıma (tercih 0.5) | çere (tercih 0.5) |  |  |  |
 | Kıpçak kolu | Karayca |  | yüz |  |  |  |  |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Kırımçakça |  | yüz | bet | çıray (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Urumca |  | yüz | bet |  |  |  |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Kumukça |  | yuz | bet | çıray (tercih 0.5) |  |  |  |  | sıpat (tercih 0.5) |  |  |  |  |  |
-| Kıpçak kolu | Karaçay-Malkarca |  |  | bet | çıray (tercih 0.5) |  |  |  |  | sıfat (tercih 0.5) |  |  |  | türsün (tercih 0.5) |  |
+| Kıpçak kolu | Karaçay-Malkarca |  |  | bet | çıray (tercih 0.5) |  |  |  |  | sıfat (tercih 0.5) |  |  | türsün (tercih 0.5) |  |  |
 | Kıpçak kolu | Kazakça |  | jüz | bet |  |  |  |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Karakalpakça |  |  | bet | şıray (tercih 0.5) |  |  | öñ (tercih 0.5) |  |  |  |  |  |  |  |
 | Kıpçak kolu | Nogayca |  | yuz | bet | şıray (tercih 0.5) |  |  |  |  | sıpat (tercih 0.5) |  |  |  |  |  |
@@ -179,8 +180,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Soyotça |  |  |  | şıray |  | alın |  |  |  |  |  |  |  |  |
 | Sibirya kolu | Hakasça |  |  |  | sıray |  |  |  |  |  |  |  |  |  |  |
 | Sibirya kolu | Şorca |  | çüs |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sibirya kolu | Çulımca |  |  |  |  | meñzi |  |  |  |  |  |  |  |  | meegis (tercih 0.5) |
-| Sibirya kolu | Fuyu Kırgızcası |  |  |  |  |  |  |  |  |  |  |  |  |  | mis |
+| Sibirya kolu | Çulımca |  |  |  |  | meñzi |  |  |  |  |  |  |  | meegis (tercih 0.5) |  |
+| Sibirya kolu | Fuyu Kırgızcası |  |  |  |  |  |  |  |  |  |  |  |  | mis |  |
 | Sibirya kolu | Kuzey Altayca |  | yüs |  | çirayi (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |
 
 **Tarihî tanıklar:** Eski Türkçe *yüz*; Eski Türkçe *bet*; Eski Türkçe *meñiz*; Karahanlıca *yüz*; Kuman-Kıpçakça *yüz*; Kuman-Kıpçakça *bet*; Kuman-Kıpçakça *çıray*; Harezm Türkçesi ve Çağatayca *yüz*; Harezm Türkçesi ve Çağatayca *bet*; Harezm Türkçesi ve Çağatayca *çıray*.

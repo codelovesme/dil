@@ -1,0 +1,33 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: nevere
+anlam: torun
+koken: alıntı:fa
+kavramlar:
+- torun
+etimoloji: Farsça nabīra, nave (Wiktionary, немере ve nəvə maddeleri; Kazakça maddede Özbekçe nabira,
+  nevara karşılaştırılır).
+kaynak: wiktionary-madde; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: aze, bicim: nävä, yazi: nəvə, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu; apertium-tur-aze: torun → nəvə; Wiktionary, nəvə maddesi', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: klj, bicim: nävä, yazi: nəvə, kaynak: wiktionary-madde, atif: 'Wiktionary, nəvə maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
+  - {dil: uzb, bicim: nevara, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: nabira, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: nävrä, yazi: نەۋرە, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu; apertium-uig.uig.lexc: anlamı "grandchild"; apertium-tur-uig: torun → نەۋرە', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk, apertium]}}
+  - {dil: kaz, bicim: nemere, yazi: немере, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu; apertium-kaz.kaz.lexc: anlamı "grandson,grandchild"; apertium-kaz-tat: немере → онык; Wiktionary, немере maddesi', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, apertium, wiktionary-madde]}}
+  - {dil: kaa, bicim: nemere, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: немере → nemere', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: nebire, yazi: небире, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu', not: Aynı tabloda мемире de var; başka kaynakta bulunamadı., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  ybe: yerine atı (atı)
+  bak: yerine yeyän (yegen)
+  sah: yerine sien (yegen)
+  kjh: yerine çeen (yegen)
+  cjs: yerine çeen (yegen)
+  tyv: yerine oglunuñ oglu (oğul oğlı)
+  tur: yerine torun (torun)
+  crh: yerine torun (torun)
+  tat: yerine onık (onık)
+  chv: yerine mănuk (mănuk)
+  tuk: yerine agtık (agtık)
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # ek-dan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-dan.yaml`](ek-dan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-dan.yaml`](ek-dan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ayrılma hâli eki -DAn"
 - **Ana Türkçe:** *-DAn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ayrilma](../temel/ayrilma.yaml)
 - **Etimoloji:** Bütün kollarda dan; Başkurtça ünlüden sonra nan, Altay ve Hakas dañ, Uygur din, Saha ttan; Çuvaşça -ran/-tan.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ayrılma hâli eki](../ek/ayrilma.md) | En çok topluluğun kullandığı | dan | **dan / den / tan / ten** |
+| [ayrılma hâli eki](../ek/ayrilma.md) | Ana Türkçe tahmini | dan | **dan / den / tan / ten** |
+| [ayrılma hâli eki](../ek/ayrilma.md) | En çok kişinin anladığı | dan | **dan / den / tan / ten** |
 
 ## Kapsam
 

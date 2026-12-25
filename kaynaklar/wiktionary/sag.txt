@@ -1,0 +1,65 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+According to Poppe, {{cog|xgn-pro|*sayïn|t=good}} is from an earlier form {{m|xgn-pro||*sagï̄n}} and related to this Turkic stem. However, a derivation from {{cog|trk-pro|*sā-|t=to know, count}} has also been proposed for Mongolic.
+
+===Adjective===
+{{head|trk-pro|adjective}}
+
+# [[healthy]]
+# {{lb|trk-pro|Oghuz}} [[right]] (side)
+
+====Declension====
+{{trk-pro-decl-noun|a}}
+
+====Derived terms====
+* {{l|trk-pro|*saglïk|t=health}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|cv-mid|*sɤ̂wə̑}}
+*** {{desc|cv|сывӑ}}
+*** {{desc|udm|сӧл|bor=1|q=dialectal}}
+* Common Turkic: {{top3}}
+** Arghu:
+*** {{desc|klj|sâğ}}
+** Oghuz:
+*** West Oghuz:
+**** {{desc|trk-oat}}
+***** {{desctree|az|sağ|t=healthy; right (side)}}
+***** {{desc|gag|saa|t=healthy; right (side)}}
+***** {{desctree|ota|صاغ|tr=sağ|t=healthy; right (side)}}
+*** East Oghuz:
+**** {{desc|tk|sag|t=healthy; right (side)}}
+*** {{desc|slr|sıx|t=healthy; right (side)}}
+** Karluk:
+*** {{desc|xqa|ساغْ|tr=sağ}}
+**** {{desc|ug|ساق}}
+**** {{desc|uz|sogʻ}}
+** Kipchak:
+*** North Kipchak:
+**** {{desc|ba|һау}}
+**** {{desc|tt|сау}}
+*** West Kipchak:
+**** {{desc|crh|sağ}}
+**** {{desc|krc|сау}}
+**** {{desc|kum|сав}}
+*** South Kipchak:
+**** {{desc|kaa|saw}}
+**** {{desc|kk|сау}}
+**** {{desc|nog|сав}}
+*** East Kipchak:
+**** {{desc|ky|соо}}
+**** {{desc|alt|су}}
+** Siberian:
+*** {{desc|otk|𐰽𐰍|ts=saɣ⁠}}
+**** Yenisei Turkic:
+***** {{desc|atv|саг}}
+
+===References===
+* {{R:xqa:DLT|vol=3|page=154}}
+* {{R:TMN|page=372|vol=I}}
+* {{R:TMN|pages=334-335|vol=III}}
+* {{R:trk:Clauson|page=803}}
+* {{R:trk-pro:SDM|*sag|198}}

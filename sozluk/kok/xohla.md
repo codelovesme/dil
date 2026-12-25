@@ -1,6 +1,6 @@
 # xohla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xohla.yaml`](xohla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xohla.yaml`](xohla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** istemek
 - **Köken:** alıntı:fa

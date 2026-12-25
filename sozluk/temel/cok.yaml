@@ -6,11 +6,14 @@ kokler:
 - kok: köp
   koken: türkçe
   ana_turkce: '*köp'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu; clauson; starling;
+    wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/köp.yaml).
   tarihi:
     qwm: köp
     eski-anadolu: köp
+    xqa: köp
+    chg: köp
   bicimler:
     bak: küp
     krc: köb
@@ -33,6 +36,7 @@ kokler:
     uig: köp
     uzb: köp
     sty-baraba: köp
+    tyv: xöy
 - kok: çok
   koken: türkçe
   kaynak: savelyev-turkic
@@ -45,18 +49,24 @@ kokler:
 - kok: üküş
   koken: türkçe
   ana_turkce: '*üküš'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; clauson; starling; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/üküş.yaml).
   tarihi:
     otk: üküş
+    xqa: üküş
+    chg: üküş
+    qwm: üküş
+    eski-anadolu: üküş
   bicimler:
     dlg: ügüs
-    sah: elbex
-- kok: xöy
-  koken: türkçe
-  kaynak: savelyev-turkic
-  not: Tanıklar sözlük maddesinde (sozluk/kok/xöy.yaml).
+    sah:
+      bicim: ügüs
+      tercih: 0.5
+- kok: elbex
+  koken: alıntı:mn
+  kaynak: wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/elbex.yaml).
   bicimler:
-    tyv: xöy
+    sah: elbex
 yok: []
 tarihi_yok: []

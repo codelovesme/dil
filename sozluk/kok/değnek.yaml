@@ -1,0 +1,16 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: değnek
+anlam: değnek, sopa
+koken: türkçe
+kavramlar:
+- degnek
+etimoloji: Osmanlıca değenek. Räsänen (täg- maddesi) ve Wiktionary değ- 'dokunmak' fiiline bağlar; Azerbaycan
+  Türkçesi däyänäk aynı yapıdadır (däy- + -änäk).
+kaynak: rasanen; wiktionary-madde
+
+taniklar:
+  - {dil: tur, bicim: değnek, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 304_stick; Wiktionary, ''stick'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: däyänäk, yazi: dəyənək, kaynak: northeuralex, atif: NorthEuraLex 304_stick, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+
+yok: {}
+tarihi_yok: {}

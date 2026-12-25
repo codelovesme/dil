@@ -1,15 +1,18 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: çugaala
 anlam: Tuvacada "söylemek"
-koken: türkçe
+koken: alıntı:mn
 kavramlar:
 - de
 - soyle
-etimoloji: 'Tuvaca çugaala-; çugaa ''söz, konuşma'' adından. '
-kaynak: savelyev-turkic
+- konus
+etimoloji: Tuvaca çugaala-, çugaa 'söz, konuşma' adından. Ad Orta Moğolca juɣa 'eğlence, sohbet'
+  sözünden alıntıdır (Wiktionary, чугаа maddesi).
+kaynak: savelyev-turkic; wiktionary-sozluk; apertium
 
 taniklar:
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: anlamı "сказать, говорить"', bicim: çugaala, dil: tyv, kaynak: savelyev-turkic; apertium, yazi: чугаала-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic, apertium]}}
+  - {dil: tyv, bicim: çugaalaş, yazi: чугаалаш, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "разговаривать друг с другом"', anlam: karşılıklı konuşmak, not: Wiktionary (чугаа) adı Orta Moğolca ǰuɣa'dan alıntı sayar; sözlükteki 'türkçe' kararı gözden geçirilmeli., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
 
 yok:
   sty-baraba: yerine äyt (ayt)

@@ -1,6 +1,6 @@
 # şa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şa.yaml`](şa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şa.yaml`](şa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Halaççada "yapmak"
 - **Köken:** türkçe

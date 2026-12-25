@@ -1,12 +1,18 @@
 # ek-an
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-an.yaml`](ek-an.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-an.yaml`](ek-an.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "Oğuz sıfat-fiil eki -(y)An"
 - **Köken:** türkçe
 - **Kavramlar:** [sifat-fiil](../temel/sifat-fiil.yaml)
 - **Etimoloji:** Wiktionary'ye göre Eski Anadolu Türkçesi -an, Ana Türkçe *-gan'dan (Oğuz'da g düşmüş); bu bağlantı burada ayrıca denetlenmediği için ek-gan'dan ayrı kök olarak tutuldu.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sıfat-fiil eki](../ek/sifat-fiil.md) | En çok kişinin anladığı | an | **an / en** |
 
 ## Kapsam
 

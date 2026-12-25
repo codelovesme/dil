@@ -1,6 +1,6 @@
 # kat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kat.yaml`](kat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kat.yaml`](kat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sayan dillerinde "rüzgâr"
 - **Köken:** türkçe

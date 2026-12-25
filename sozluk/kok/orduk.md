@@ -1,6 +1,6 @@
 # orduk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`orduk.yaml`](orduk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`orduk.yaml`](orduk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** daha çok, fazla
 - **Köken:** belirsiz

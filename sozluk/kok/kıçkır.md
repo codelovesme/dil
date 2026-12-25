@@ -1,6 +1,6 @@
 # kıçkır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kıçkır.yaml`](kıçkır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kıçkır.yaml`](kıçkır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** okumak (bağırmaktan)
 - **Ana Türkçe:** *kïčkïr-

@@ -1,6 +1,6 @@
 # ağız
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ağız.yaml`](ağız.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ağız.yaml`](ağız.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ağız"
 - **Ana Türkçe:** *āgïŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [agiz](../temel/agiz.yaml), [dudak](../temel/dudak.yaml)
 - **Etimoloji:** Ana Türkçe *āgïŕ (uzun a: Halaççada iz). Kıpçak'ta awız, Kırgız-Altay'da ooz/oos, Güney Sibirya'da aas; Çuvaşça şăvar (Oğur -r). Sahaca ayax ve Dolganca añak'ın bu köke bağlanması tartışmalı. Sahaca ve Dolganca uos 'dudak' da bu kökten sayılır (Wiktionary, уос maddesi: 'belki').
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ağız](../temel/agiz.md) | En çok topluluğun kullandığı | ağız | ağız |
+| [ağız](../temel/agiz.md) | Ana Türkçe tahmini | ağız | ağız |
+| [ağız](../temel/agiz.md) | En çok kişinin anladığı | ağız | ağız |
 
 ## Kapsam
 

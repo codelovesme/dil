@@ -5,14 +5,14 @@
 - **Anlam:** Irmak, akarsu.
 - **İngilizce:** river
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **suw** | suv | [sub](../kok/sub.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **su** | su | [sub](../kok/sub.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ögüz** | ögüz | [ögüz](../kok/ögüz.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ırmak** | ırmak | [ırmak](../kok/ırmak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [özen](../kok/özen.md) (seviye 0), [sub](../kok/sub.md) (seviye 0), [yılğa](../kok/yılğa.md) (seviye 0), [ögüz](../kok/ögüz.md) (seviye 0), [kem](../kok/kem.md) (seviye 0), [çay](../kok/çay.md) (seviye 0), [ırmak](../kok/ırmak.md) (seviye 0), [örüs](../kok/örüs.md) (seviye 0), [ebe](../kok/ebe.md) (seviye 0), [çaaban](../kok/çaaban.md) (seviye 0) |
 
@@ -22,16 +22,16 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [özen](../kok/özen.md) | türkçe | -0.25 (*özen*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~111 milyon (%57, *özen*) |  |
-| [sub](../kok/sub.md) | türkçe | 0.07 (*suw*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~105 milyon (%54, *su*) |  |
-| [yılğa](../kok/yılğa.md) | türkçe | -0.32 (*yılğa*) | Çuvaşça %0 | Kıpçak-Bulgar (Ural) (2 hat) | ~73 milyon (%38, *yılğa*) | *yïlga |
-| [ögüz](../kok/ögüz.md) | türkçe | seçilemez | | | | *ögüŕ |
-| [kem](../kok/kem.md) | türkçe | -0.41 (*xem*) | Çuvaşça %0 | Sayan (2 hat) | ~43 milyon (%22, *xem*) |  |
-| [çay](../kok/çay.md) | türkçe | -0.43 (*çay*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *çay*) |  |
-| [ırmak](../kok/ırmak.md) | türkçe | -0.42 (*ırmak*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%71, *ırmak*) |  |
-| [örüs](../kok/örüs.md) | türkçe | -0.40 (*örüs*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *örüs*) |  |
+| [özen](../kok/özen.md) | türkçe | -0.26 (*özen*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~114 milyon (%59, *özen*) |  |
+| [sub](../kok/sub.md) | türkçe | 0.08 (*suw*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~105 milyon (%54, *su*) | *sub |
+| [yılğa](../kok/yılğa.md) | türkçe | -0.29 (*yılğa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~77 milyon (%40, *yılğa*) | *yïlga |
+| [ögüz](../kok/ögüz.md) | türkçe | -0.25 (*ügüz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~32 milyon (%16, *ügüz*) | *ögüŕ |
+| [kem](../kok/kem.md) | türkçe | -0.40 (*xem*) | Çuvaşça %0 | Sayan (2 hat) | ~34 milyon (%18, *hem*) |  |
+| [çay](../kok/çay.md) | türkçe | -0.43 (*çay*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *çay*) |  |
+| [ırmak](../kok/ırmak.md) | türkçe | -0.43 (*ırmak*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%72, *ırmak*) |  |
+| [örüs](../kok/örüs.md) | türkçe | -0.39 (*örüs*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *örüs*) |  |
 | [ebe](../kok/ebe.md) | türkçe | -0.48 (*ebe*) | Çuvaşça %0 | Dolganca (1 hat) | ~0 milyon (%0, *ebe*) |  |
-| [çaaban](../kok/çaaban.md) | türkçe | -0.43 (*çaaban*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *çaaban*) |  |
+| [çaaban](../kok/çaaban.md) | türkçe | -0.44 (*çaaban*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *çaaban*) |  |
 
 - ⚠ **Canlandırma:** *sub* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -43,11 +43,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | suw | su | ırmak |  |
-| &nbsp;&nbsp;**Oğur kolu** | şıv | şıv | *şıv* (sub) |  |
+| **Türk dilleri** | suw | ögüz | ırmak |  |
+| &nbsp;&nbsp;**Oğur kolu** | şıv | *şıv* (sub) | *şıv* (sub) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şıv | şıv | şıv | şıv |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şıv | şıv | şıv | şıv |
-| &nbsp;&nbsp;**Ortak Türkçe** | su | su | ırmak |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | su | ögüz | ırmak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *çaaban* (çaaban) | *çaaban* (çaaban) | *çaaban* (çaaban) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | çaaban | çaaban | çaaban | çaaban |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *ırmak* (ırmak) | *uzen* (özen) | ırmak |  |
@@ -69,7 +69,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ırmak ↑ | uzen ↑ | ırmak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | ırmak ↑ | uzen ↑ | ırmak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *uzen* (özen) | uzen | *uzen* (özen) | uzen |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | suu | suu | *özen* (özen) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | suu | *suu* (sub) | *özen* (özen) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *yılğa* (yılğa) | *yılğa* (yılğa) | *yılğa* (yılğa) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yılğa | yılğa | yılğa | yılğa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yılğa | yılğa | yılğa | yılğa |
@@ -103,20 +103,20 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | suu | suu | suu | suu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | suu | suu | suu | suu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | suu | suu | suu | suu |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | su | su | *su* (sub) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | su | *su* (sub) | *su* (sub) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | su ↑ | su ↑ | su ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | su ↑ | su ↑ | su ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | su | su | su |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | su | su | su | su |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | su | su | su | su |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | su ↑ | su ↑ | su ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | suğ | suğ | *örüs* (örüs) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | suğ | üüs | *örüs* (örüs) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *örüs* (örüs) | *ebe* (ebe) | örüs |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | örüs | *örüs* (örüs) | örüs | örüs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | örüs | örüs | örüs | örüs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | *ebe* (ebe) | ebe | *ebe* (ebe) | ebe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *xem* (kem) | suğ | *xem* (kem) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | *su* (sub) | su | *su* (sub) | su |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *xem* (kem) | üüs | *xem* (kem) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | *su* (sub) | *su* (sub) | *su* (sub) | su |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | xem | *xem* (kem) | xem |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | xem | xem | xem |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | xem | xem | xem | xem |
@@ -125,13 +125,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | hem | hem | hem | hem |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | hem ↑ | hem ↑ | hem ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | hem ↑ | hem ↑ | hem ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *suğ* (sub) | suğ | *suğ* (sub) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *suğ* (sub) | *suğ* (sub) | *suğ* (sub) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | suğ | suğ | suğ | suğ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | suğ | suğ | suğ | suğ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | suğ | suğ | suğ | suğ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | suğ | suğ | suğ | suğ |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | suğ ↑ | suğ ↑ | suğ ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | suğ ↑ | suğ ↑ | suğ ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | *üüs* (ögüz) | *üüs* (ögüz) | *üüs* (ögüz) | üüs |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üüs | üüs | üüs | üüs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | suğ ↑ | suğ ↑ | suğ ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | suğ | suğ | suğ | suğ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | suğ | suğ | suğ | suğ |
@@ -154,18 +154,19 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kazakça |  | özen |  |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Karakalpakça |  | özek |  |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Nogayca |  |  | suw |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | su |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | su | yılğa (tercih 0.5) |  |  |  |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  |  | suu |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  | suu |  |  |  |  |  |  |  |  |
 | Karluk kolu | Uygurca |  |  | su |  |  |  |  |  |  |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  |  |  |  |  |  | örüs |  |  |
 | Sibirya kolu | Dolganca |  |  |  |  |  |  |  |  |  | ebe |  |
-| Sibirya kolu | Sarı Uygurca |  |  | su |  |  |  |  |  |  |  |  |
-| Sibirya kolu | Tuvaca |  |  |  |  |  | xem |  |  |  |  |  |
+| Sibirya kolu | Sarı Uygurca |  |  | su |  | ügüz (tercih 0.5) |  |  |  |  |  |  |
+| Sibirya kolu | Tuvaca |  |  |  |  | öös (tercih 0.25) | xem |  |  |  |  |  |
 | Sibirya kolu | Tofaca |  |  |  |  |  | hem |  |  |  |  |  |
-| Sibirya kolu | Hakasça |  |  | suğ |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Hakasça |  |  | suğ |  | üüs (tercih 0.25) |  |  |  |  |  |  |
 | Sibirya kolu | Şorca |  |  | suğ |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Çulımca |  |  |  |  | üüs (tercih 0.5) |  |  |  |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  |  | suğ |  |  |  |  |  |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *ögüz*; Kuman-Kıpçakça *ögüz*.
+**Tarihî tanıklar:** Eski Türkçe *ögüz*; Karahanlıca *ögüz*; Kuman-Kıpçakça *ögüz*.
 

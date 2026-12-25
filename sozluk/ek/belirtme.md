@@ -5,7 +5,7 @@
 - **Anlam:** Belirtme (yükleme) hâli eki.
 - **İngilizce:** accusative suffix
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-nı](../kok/ek-nı.md) | türkçe | 0.96 (*nı*) | Gagavuzca %75 | Ortak Türkçe (4 hat) | ~167 milyon (%86, *nı*) | *-(n)I |
+| [ek-nı](../kok/ek-nı.md) | türkçe | 0.96 (*nı*) | Gagavuzca %75 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *nı*) | *-(n)I |
 
 **Büyük topluluklarda *nı* biçiminin anlaşılırlığı:** Gagavuzca %75, Türkiye Türkçesi %75, Özbekçe %88, Uygurca %88, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Sahaca %100, Tuvaca %100.
 

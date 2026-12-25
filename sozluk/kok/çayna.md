@@ -1,6 +1,6 @@
 # çayna
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çayna.yaml`](çayna.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çayna.yaml`](çayna.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çiğnemek"
 - **Ana Türkçe:** *čaŋna-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [cigne](../temel/cigne.yaml)
 - **Etimoloji:** çayna- 'çiğnemek'. Bütün kollarda (çayna-, çeyne-, şayna-, Sibirya tayna-, dayna-).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çiğne-](../temel/cigne.md) | En çok topluluğun kullandığı | çayna | çayna |
+| [çiğne-](../temel/cigne.md) | Ana Türkçe tahmini | çayna | çayna |
+| [çiğne-](../temel/cigne.md) | En çok kişinin anladığı | çiyne | çiyne |
 
 ## Kapsam
 

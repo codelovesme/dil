@@ -1,6 +1,6 @@
 # aktar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aktar.yaml`](aktar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aktar.yaml`](aktar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** aramak
 - **Ana Türkçe:** *agtar-

@@ -1,6 +1,6 @@
 # kuzı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuzı.yaml`](kuzı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuzı.yaml`](kuzı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kuzu
 - **Ana Türkçe:** *koŕï
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kuzu](../temel/kuzu.yaml)
 - **Etimoloji:** Ana Türkçe *koŕï 'kuzu' (Clauson s. 681; Wiktionary, Kazakça қозы ve Uygurca قوزا maddeleri; Räsänen s. 285). Moğolca kurigan 'kuzu' ile ortaktır (Nişanyan).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kuzu](../temel/kuzu.md) | En çok topluluğun kullandığı | kuzı | **kuzu** |
+| [kuzu](../temel/kuzu.md) | Ana Türkçe tahmini | kuzı | kuzı |
+| [kuzu](../temel/kuzu.md) | En çok kişinin anladığı | kuzı | **kuzu** |
 
 ## Kapsam
 

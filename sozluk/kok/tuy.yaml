@@ -7,7 +7,7 @@ kavramlar:
 - duy
 etimoloji: 'Clauson: tuy- ''fark etmek, hissetmek''; kuzeydoğu dışında bütün büyük öbeklerde, güneybatıda
   duy- olarak yaşar (s. 567). Türkiye Türkçesinde anlamı ''işitmek''e de genişlemiştir.'
-kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; dankoff-kelly
+kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; dankoff-kelly; savelyev-turkic
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: tuy, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 567 (Tonyukuk 38; Irk Bitig 61); Wilkens 2021, madde tuy-', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -25,6 +25,7 @@ taniklar:
   - {dil: uzb, bicim: tuy, kaynak: apertium; universal-dependencies, atif: 'apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
   - {dil: uig, bicim: tuy, yazi: تۇي, kaynak: apertium; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
   - {dil: chv, bicim: tuy, yazi: туй, kaynak: northeuralex; apertium; tatoeba, atif: 'NorthEuraLex ''feel'': туй/сис; apertium-chv.chv.lexc: sözlükte var; tatoeba chv_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba], anlam: [northeuralex]}}
+  - {dil: ybe, bicim: tuy, kaynak: savelyev-turkic, atif: malov1957;tenisev1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok: {}
 tarihi_yok: {}

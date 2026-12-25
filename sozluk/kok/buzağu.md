@@ -1,6 +1,6 @@
 # buzağu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`buzağu.yaml`](buzağu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`buzağu.yaml`](buzağu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buzağı
 - **Ana Türkçe:** *buŕagu
@@ -8,6 +8,14 @@
 - **Kavramlar:** [buzagi](../temel/buzagi.yaml)
 - **Etimoloji:** Ana Türkçe *buŕagu 'buzağı' (Clauson s. 391; Wiktionary); Çuvaşça păru düzenli r taşır (Fedotov, ПАРУ maddesi). Moğolca biragu 'iki yaşında buzağı' ile ortaktır. Tatarintsev Sevortyan'ın 'doğurmak (inek için)' anlamlı fiilden türetmesini en olası görüş sayar. Uygurca mozay ve Kırgızca muzoo aynı köktendir (Wiktionary, موزاي maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [buzağı](../temel/buzagi.md) | En çok topluluğun kullandığı | buzau | **buzav** |
+| [buzağı](../temel/buzagi.md) | Ana Türkçe tahmini | buzağu | buzağu |
+| [buzağı](../temel/buzagi.md) | En çok kişinin anladığı | buzağı | buzağı |
 
 ## Kapsam
 

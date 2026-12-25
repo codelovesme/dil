@@ -45,6 +45,48 @@ kokler:
     kdr: inçke
     atv: çiçke
     tur: ince
+    chv:
+      bicim: şinşe
+      tercih: 0.5
+    crh:
+      bicim: ince
+      tercih: 0.5
+    kaa:
+      bicim: jiñişke
+      tercih: 0.5
+    krc:
+      bicim: iñiçke
+      tercih: 0.5
+    kjh:
+      bicim: neske
+      tercih: 0.5
+    kir:
+      bicim: içke
+      tercih: 0.5
+    nog:
+      bicim: yiñişke
+      tercih: 0.5
+    tat:
+      bicim: neçkä
+      tercih: 0.5
+    tuk:
+      bicim: inçe
+      tercih: 0.5
+    tyv:
+      bicim: çiñge
+      tercih: 0.5
+    uig:
+      bicim: inçike
+      tercih: 0.5
+    uzb:
+      bicim: iñiçka
+      tercih: 0.5
+    kaz:
+      bicim: jeñeşke
+      tercih: 0.5
+    kim:
+      bicim: niñge
+      tercih: 0.5
 - kok: sinnyiges
   koken: türkçe
   kaynak: savelyev-turkic

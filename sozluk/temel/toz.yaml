@@ -6,7 +6,7 @@ kokler:
 - kok: toz
   koken: türkçe
   ana_turkce: '*tōŕ'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/toz.yaml).
   tarihi:
     qwm: toz
@@ -27,6 +27,9 @@ kokler:
     tuk: tozan
     tyv: doozun
     sty-baraba: tos
+    uig:
+      bicim: tozañ
+      tercih: 0.5
 - kok: çañ
   koken: türkçe
   kaynak: savelyev-turkic

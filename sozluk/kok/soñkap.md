@@ -1,6 +1,6 @@
 # soñkap
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`soñkap.yaml`](soñkap.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`soñkap.yaml`](soñkap.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çekiç
 - **Köken:** belirsiz

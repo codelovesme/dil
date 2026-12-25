@@ -1,6 +1,6 @@
 # kan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kan.yaml`](kan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kan.yaml`](kan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kan"
 - **Ana Türkçe:** *kān
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kan](../temel/kan.yaml)
 - **Etimoloji:** Ana Türkçe *kān (uzun a: Sahaca, Dolganca, Halaçça, Türkmence). Sayan ve Hakasçada x- (xan).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kan](../temel/kan.md) | En çok topluluğun kullandığı | kan | kan |
+| [kan](../temel/kan.md) | Ana Türkçe tahmini | kan | kan |
+| [kan](../temel/kan.md) | En çok kişinin anladığı | kan | kan |
 
 ## Kapsam
 

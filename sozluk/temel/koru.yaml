@@ -1,0 +1,152 @@
+kavram: koru-
+ingilizce: protect
+anlam: Birini ya da bir şeyi zarardan, tehlikeden uzak tutmak.
+dogrulandi: false
+kokler:
+- kok: korı
+  koken: türkçe
+  ana_turkce: '*kōrï-'
+  kaynak: wiktionary-ana-turkce; starling; clauson; wilkens-eski-uygurca; dankoff-kelly; apertium; northeuralex;
+    wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/korı.yaml).
+  tarihi:
+    otk: korı
+    xqa: korı
+    chg: koru
+  bicimler:
+    tur: koru
+    aze: koru
+    gag: koru
+    tuk: gora
+    slr: korı
+    crh: koru
+    kum: koru
+    krc:
+      bicim: koru
+      tercih: 0.5
+    kdr: koru
+    nog:
+      bicim: korı
+      tercih: 0.5
+    kaz: korğa
+    kaa: korğa
+    kir: korgo
+    bak:
+      bicim: kurğa
+      tercih: 0.5
+    uzb:
+      bicim: köri
+      tercih: 0.5
+    uig:
+      bicim: koru
+      tercih: 0.5
+    alt: korı
+- kok: sakla
+  koken: türkçe
+  kaynak: savelyev-turkic; clauson; gronbech-kuman; apertium; northeuralex; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sakla.yaml).
+  tarihi:
+    xqa: sakla
+    chg: sakla
+    qwm: sakla
+    eski-anadolu: sakla
+  bicimler:
+    tat: sakla
+    bak: hakla
+    nog: sakla
+    kum:
+      bicim: sakla
+      tercih: 0.5
+    kaz:
+      bicim: sakta
+      tercih: 0.5
+    uig:
+      bicim: sakla
+      tercih: 0.5
+    chv: sıxla
+- kok: közed
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/közed.yaml).
+  tarihi:
+    otk: közed
+    xqa: közet
+  bicimler:
+    kaz:
+      bicim: küzet
+      tercih: 0.5
+    tat:
+      bicim: küzät
+      tercih: 0.25
+    kaa:
+      bicim: güzet
+      tercih: 0.25
+    tur:
+      bicim: gözet
+      tercih: 0.25
+    aze:
+      bicim: gözät
+      tercih: 0.25
+- kok: yakla
+  koken: türkçe
+  kaynak: wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yakla.yaml).
+  bicimler:
+    krc: cakla
+    kum:
+      bicim: yakla
+      tercih: 0.25
+    tat:
+      bicim: yakla
+      tercih: 0.5
+    bak:
+      bicim: yakla
+      tercih: 0.5
+    kaz:
+      bicim: jakta
+      tercih: 0.5
+- kok: koğda
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koğda.yaml).
+  bicimler:
+    uig: koğda
+- kok: himaya
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/himaya.yaml).
+  bicimler:
+    uzb: himoya kil
+- kok: asra
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; clauson; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/asra.yaml).
+  bicimler:
+    uig:
+      bicim: asra
+      tercih: 0.5
+    tat:
+      bicim: asra
+      tercih: 0.25
+- kok: kömüskee
+  koken: belirsiz
+  kaynak: apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kömüskee.yaml).
+  bicimler:
+    sah: kömüskee
+- kok: kamgala
+  koken: alıntı:mn
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kamgala.yaml).
+  bicimler:
+    tyv: kamgala
+- kok: xütĕle
+  koken: belirsiz
+  kaynak: apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xütĕle.yaml).
+  bicimler:
+    chv:
+      bicim: xütĕle
+      tercih: 0.5
+yok: []
+tarihi_yok: []

@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*yötel'
 kavramlar:
 - oksur
-etimoloji: yötel 'öksürük' ve yötkür- 'öksürmek'. Kıpçak, Karluk, Kırgız, Sibirya dillerinde
-  ve Sahada (jötel, yötkir-, çödür-, sötölün-).
-kaynak: savelyev-turkic
+etimoloji: yötel 'öksürük' ve yötkür- 'öksürmek'. Kıpçak, Karluk, Kırgız ve Sibirya dillerinde ve Sahacada.
+  Wiktionary (жөтел, йүтәл) Ana Türkçe *yötel, Eski Uygurca ve Sibirya biçimleri için *yötül kurar. Clauson
+  Türkçe bir türetme göremez, alıntı olabileceğini yazar.
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; wiktionary-madde
 
 taniklar:
   - {atif: 'uraksin1996, uraksin2005; apertium-bak.bak.lexc: sözlükte var', bicim: yütäl, dil: bak, kaynak: savelyev-turkic; apertium, not: yütker- de., yazi: йүтәл, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -29,6 +30,8 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', bicim: yötäl, dil: uig, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var', bicim: yötal, dil: uzb, kaynak: savelyev-turkic; apertium, yazi: yo'tal, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: sötölün, dil: sah, kaynak: savelyev-turkic; apertium, yazi: сөтөлүн-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yötül, atif: 'Clauson 1972, madde yötül; TT VIII M.26; H II 22, 30', anlam: öksürük, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ötül, atif: 'Wilkens 2021, madde ötül (→ yötül) ''Husten'' ve ötül- ''husten''', anlam: öksürük; öksürmek, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
 
 yok:
   aze: yerine öskür (öksür)

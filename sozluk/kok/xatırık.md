@@ -1,6 +1,6 @@
 # xatırık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xatırık.yaml`](xatırık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xatırık.yaml`](xatırık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Saha ve Dolgancada "ağaç kabuğu"
 - **Köken:** türkçe

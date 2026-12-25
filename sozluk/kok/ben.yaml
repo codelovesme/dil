@@ -1,4 +1,4 @@
-# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14, şablon: .claude/skills/kelime-arastir/kok-sablon.yaml
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 # Okunur sayfa bu dosyadan üretilir: python3 araclar/sozluk.py --yaz
 kok: ben
 anlam: birinci tekil şahıs zamiri ("ben")
@@ -11,7 +11,9 @@ etimoloji: >-
   dönemde kalın ünlülüdür (baŋa, maŋa). Başta b- > m- değişimi (genizsil ünsüzden önce)
   çok erken başlamıştır; Oğuz dışındaki dillerde men/min olmuştur. Çuvaşça epĕ
   b-'nin düştüğü ayrı bir gelişmedir.
-kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023; ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar; wilkens-eski-uygurca; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak
+kaynak: wiktionary-ana-turkce; clauson; acar-2025; dinar-2015; elegant-lexicon; kemik-jable-2025; koc-2023;
+  ozdemirel-2021; ozden-2018; sik-dinar-2023; sulcevsi-2013; tor-2014; yilmaz-cal-2024; yusupov-tatar;
+  wilkens-eski-uygurca; dankoff-kelly; bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak; savelyev-turkic
 
 taniklar:
   # ================================================ tarihî tanıklar
@@ -273,5 +275,8 @@ taniklar:
 
 # Araştırılıp bu kökün bulunamadığı diller ve duraklar (kod → açıklama). Hiç
 # bakılmamış olanlar buraya yazılmaz; kapsamda "eksik" görünür.
+  - {dil: sty-baraba, bicim: min, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: ybe, bicim: men, kaynak: savelyev-turkic, atif: malov1957;tenisev1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+
 yok: {}
 tarihi_yok: {}

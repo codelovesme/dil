@@ -1,6 +1,6 @@
 # ux-yut
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ux-yut.yaml`](ux-yut.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ux-yut.yaml`](ux-yut.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Salarcada "yutmak"
 - **Köken:** türkçe

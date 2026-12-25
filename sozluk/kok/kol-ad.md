@@ -1,13 +1,19 @@
 # kol-ad
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kol-ad.yaml`](kol-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kol-ad.yaml`](kol-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kol; el"
 - **Ana Türkçe:** *kol
 - **Köken:** türkçe
 - **Kavramlar:** [el](../temel/el.yaml)
-- **Etimoloji:** Ana Türkçe *kol 'kol'. Kıpçak, Karluk ve Sibirya dillerinde hem 'kol' hem 'el'; Oğuz dillerinde yalnız 'kol'.
+- **Etimoloji:** Ana Türkçe *kol. Clauson: asıl anlamı 'üst kol', el ve ön kol için elig kullanılırdı; Kâşgarlı da 'üst kol' diye açıklar. StarLing eski metinlerde yalnız 'kol' anlamını gösterir, 'el'i Çağataycadan başlatır. Wiktionary Ana Türkçe için iki anlamı birlikte verir ('kol; el'). Kıpçak, Karluk ve Sibirya dillerinde bugün hem 'kol' hem 'el', Oğuz dillerinde yalnız 'kol'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [el](../temel/el.md) | En çok topluluğun kullandığı | kol | kol |
 
 ## Kapsam
 

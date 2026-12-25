@@ -1,6 +1,6 @@
 # ek-sın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-sın.yaml`](ek-sın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-sın.yaml`](ek-sın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "3. kişi emir eki -sIn"
 - **Ana Türkçe:** *-zUn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [emir-3](../temel/emir-3.yaml)
 - **Etimoloji:** Bütün kollarda -sIn; Uygur -sun, Başkurt -hın, Altay ve Tuva -zın, Saha -tın.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [emir eki (3. kişi)](../ek/emir-3.md) | En çok topluluğun kullandığı | sın | **sın / sin / sun / sün** |
+| [emir eki (3. kişi)](../ek/emir-3.md) | Ana Türkçe tahmini | sın | **sın / sin / sun / sün** |
+| [emir eki (3. kişi)](../ek/emir-3.md) | En çok kişinin anladığı | sın | **sın / sin / sun / sün** |
 
 ## Kapsam
 

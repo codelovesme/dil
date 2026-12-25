@@ -1,6 +1,6 @@
 # hali
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`hali.yaml`](hali.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`hali.yaml`](hali.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimdi
 - **Köken:** alıntı:ar

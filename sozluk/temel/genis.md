@@ -5,7 +5,7 @@
 - **Anlam:** Geniş, enli.
 - **İngilizce:** wide
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [keñ](../kok/keñ.md) | türkçe | 0.89 (*keñ*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~155 milyon (%80, *keñ*) | *käŋ |
-| [çalbak](../kok/çalbak.md) | türkçe | -0.41 (*çalbax*) | Çuvaşça %0 | Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) (3 hat) | ~60 milyon (%31, *çalbak*) |  |
-| [aalhığ](../kok/aalhığ.md) | türkçe | -0.49 (*aalhığ*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *aalhığ*) |  |
-| [sarlaga](../kok/sarlaga.md) | türkçe | -0.37 (*sarlaga*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *sarlaga*) |  |
+| [keñ](../kok/keñ.md) | türkçe | 0.88 (*keñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~156 milyon (%80, *keñ*) | *käŋ |
+| [çalbak](../kok/çalbak.md) | türkçe | -0.37 (*yalbırsak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~60 milyon (%31, *çalbak*) |  |
+| [aalhığ](../kok/aalhığ.md) | türkçe | -0.49 (*aalhığ*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *aalhığ*) |  |
+| [sarlaga](../kok/sarlaga.md) | türkçe | -0.36 (*sarlaga*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *sarlaga*) |  |
 
 **Büyük topluluklarda *keñ* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %70, Gagavuzca %70, Azerbaycan Türkçesi %70, Türkmence %79, Tatarca %88, Başkurtça %88, Sahaca %88, Kumukça %92, Uygurca %92, Sibirya Tatarcası %92, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100.
 
@@ -147,9 +147,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kazakça |  | keñ |  |  |  |
 | Kıpçak kolu | Karakalpakça |  | keñ |  |  |  |
 | Kıpçak kolu | Nogayca |  | keñ |  |  |  |
-| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | käñ |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | käñ | yalbırsak (tercih 0.5) |  |  |
 | Kıpçak kolu | Kırgızca |  | keñ |  |  |  |
-| Kıpçak kolu | Güney Altayca |  | keñ |  |  |  |
+| Kıpçak kolu | Güney Altayca |  | keñ | yalbax (tercih 0.5) |  |  |
 | Karluk kolu | Özbekçe |  | keñ |  |  |  |
 | Karluk kolu | Uygurca |  | käñ |  |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | kieñ |  |  |  |

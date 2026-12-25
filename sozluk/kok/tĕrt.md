@@ -1,6 +1,6 @@
 # tĕrt
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tĕrt.yaml`](tĕrt.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tĕrt.yaml`](tĕrt.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "dokumak"
 - **Köken:** türkçe

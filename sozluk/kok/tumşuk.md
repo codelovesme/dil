@@ -1,6 +1,6 @@
 # tumşuk
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tumşuk.yaml`](tumşuk.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tumşuk.yaml`](tumşuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gaga; burun
 - **Ana Türkçe:** *tumšuk
@@ -8,6 +8,14 @@
 - **Kavramlar:** [burun](../temel/burun.yaml), [gaga](../temel/gaga.yaml)
 - **Etimoloji:** Ortak Türkçe *tumšuk 'gaga' (Clauson s. 509; Räsänen s. 499; Wiktionary). Clauson 'damlamak' anlamlı bir fiilden türetir, kesin değildir. Tuvaca dumçuk ve Güney Altayca tumçuk 'burun' için de kullanılır (Tatarintsev, думчук maddesi).
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gaga](../temel/gaga.md) | En çok topluluğun kullandığı | tumşuk | tumşuk |
+| [gaga](../temel/gaga.md) | Ana Türkçe tahmini | tumşuk | tumşuk |
+| [gaga](../temel/gaga.md) | En çok kişinin anladığı | tumşuk | tumşuk |
 
 ## Kapsam
 

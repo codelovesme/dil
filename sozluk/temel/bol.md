@@ -5,7 +5,7 @@
 - **Anlam:** Bir hâle gelmek; olmak.
 - **İngilizce:** be, become
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
+- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
 
 ## Dört hedef
 

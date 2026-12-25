@@ -1,6 +1,6 @@
 # yoğun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yoğun.yaml`](yoğun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yoğun.yaml`](yoğun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kalın, iri"
 - **Köken:** türkçe
@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 1 · yabancı kayıt 0 · denetim ◐3**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 10 (kaynaklı %100) · kaynak 1 · yabancı kayıt 0 · denetim ◐10**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -31,15 +31,19 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Halaç kolu | Halaçça |  | **yoğun** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | Savelyev soru işaretiyle. |
+| Oğuz kolu | Azerbaycan Türkçesi |  | **yoğun** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Oğuz kolu | Türkmence |  | **yoğın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Oğuz kolu | Salarca |  | **yoğan** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | Savelyev soru işaretiyle. |
+| Kıpçak kolu | Tatarca |  | **yuvan** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Başkurtça |  | **yıvan** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Karakalpakça |  | **juvan** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | **yuwan** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Karluk kolu | Özbekçe |  | **yoğon** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **çoon** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Güney Altayca | | — | | | | | kök yok: yerine kalın (kalın) |
-| | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine galın (kalın) |
-| | Başkurtça | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Çuvaşça | | — | | | | | kök yok: yerine xulăn (kalın) |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Gagavuzca | | — | | | | | kök yok: yerine kalın (kalın) |
-| | Karakalpakça | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Karaçay-Malkarca | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Karayca | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Kazakça | | — | | | | | kök yok: yerine kalıñ (kalın) |
@@ -49,16 +53,12 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Çulımca | | — | | | | | kök yok: yerine kaalıñ (kalın) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Şorca | | — | | | | | kök yok: yerine kalın (kalın) |
-| | Tatarca | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Tofaca | | — | | | | | kök yok: yerine hılın (kalın) |
 | | Türkiye Türkçesi | | — | | | | | kök yok: yerine kalın (kalın) |
-| | Türkmence | | — | | | | | kök yok: yerine galıñ (kalın) |
-| | Tuvaca | | — | | | | | kök yok: yerine kılın (kalın) |
 | | Uygurca | | — | | | | | kök yok: yerine kelin (kalın) |
-| | Özbekçe | | — | | | | | kök yok: yerine kalin (kalın) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine xalıñ (kalın) |
 | | Nogayca | | — | | | | | kök yok: yerine dombay (dombay) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 10 tanık

@@ -1,6 +1,6 @@
 # xarbaa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xarbaa.yaml`](xarbaa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xarbaa.yaml`](xarbaa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** süpürmek
 - **Köken:** belirsiz

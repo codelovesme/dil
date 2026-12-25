@@ -1,6 +1,6 @@
 # kapığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kapığ.yaml`](kapığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kapığ.yaml`](kapığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kapı
 - **Ana Türkçe:** *kapïg
@@ -8,6 +8,12 @@
 - **Kavramlar:** [kapi](../temel/kapi.yaml)
 - **Etimoloji:** Ana Türkçe *kap- 'kapamak' fiilinden *kapïg 'kapı' (Clauson s. 583; Nişanyan; Wiktionary kap- maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kapı](../temel/kapi.md) | En çok kişinin anladığı | kapı | kapı |
 
 ## Kapsam
 

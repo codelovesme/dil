@@ -1,10 +1,10 @@
 # sañar
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sañar.yaml`](sañar.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sañar.yaml`](sañar.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuşmak
 - **Köken:** belirsiz
-- **Kavramlar:** [soyle](../temel/soyle.yaml)
+- **Kavramlar:** [soyle](../temel/soyle.yaml), [konus](../temel/konus.yaml)
 - **Etimoloji:** Sahaca sañar- 'konuşmak', saña 'ses, söz' adından. Pekarski (sütun 2083) Türkçe yañğır- 'ses çıkarmak' ve Moğolca ǰaŋγura- 'bağırmak' ile karşılaştırır; Wiktionary de kararsızdır. Türkçe mi Moğolca mı olduğu çözülmedi.
 - **En eski tanık:** günümüz
 

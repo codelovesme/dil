@@ -1,6 +1,6 @@
 # aalhığ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`aalhığ.yaml`](aalhığ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`aalhığ.yaml`](aalhığ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "geniş"
 - **Köken:** türkçe

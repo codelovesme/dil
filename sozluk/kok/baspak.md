@@ -1,6 +1,6 @@
 # baspak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`baspak.yaml`](baspak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`baspak.yaml`](baspak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buzağı
 - **Köken:** belirsiz

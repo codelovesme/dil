@@ -1,6 +1,6 @@
 # arăm
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`arăm.yaml`](arăm.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`arăm.yaml`](arăm.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı, kadın
 - **Köken:** türkçe

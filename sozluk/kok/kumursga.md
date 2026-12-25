@@ -1,6 +1,6 @@
 # kumursga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kumursga.yaml`](kumursga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kumursga.yaml`](kumursga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "karınca"
 - **Ana Türkçe:** *kumursga
@@ -8,6 +8,14 @@
 - **Kavramlar:** [karinca](../temel/karinca.yaml)
 - **Etimoloji:** Ana Türkçe *kumursga; Eski Türkçe kumursğa. Kıpçak, Kırgız ve Sibirya dillerinde (kumırska, kırmıska, xımısxa); Sahaca kımırdağas.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [karınca](../temel/karinca.md) | En çok topluluğun kullandığı | kumurska | kumurska |
+| [karınca](../temel/karinca.md) | Ana Türkçe tahmini | kumursğa | kumursğa |
+| [karınca](../temel/karinca.md) | En çok kişinin anladığı | kumırska | **kumurska** |
 
 ## Kapsam
 

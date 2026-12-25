@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yitür
+anlam: yitirmek, kaybetmek
+koken: türkçe
+ana_turkce: '*jit-'
+kavramlar:
+- kaybet
+etimoloji: yit- 'kaybolmak' + ettirgen -ür- (Clauson). StarLing yalın kökü *jit- kurar ve Çuvaşça śət-,
+  Sahaca süt- ile birleştirir; ettirgen biçim Çuvaşça şĕter-, Sahaca süter-, Tuvaca çidir-.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; northeuralex; wiktionary-sozluk;
+  apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yitür, atif: 'Clauson 1972, madde yitür-; I E 7, II E 7', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yitür, atif: 'Wilkens 2021, madde yitür-; "verlieren, kaybetmek"', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yitür, atif: 'Dankoff & Kelly 1985, dizin, madde yitür- 473; "lose"; Clauson 1972, madde yitür-; Kaş. III 67', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: yitür, atif: 'Clauson 1972, madde yitür-; KB 799, 1497', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: itür, atif: 'Clauson 1972, madde yitür-; San. 94r', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: yitir, atif: 'Grønbech, Kuman sözlüğü, madde jitir-; 163, 11', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: yitür, atif: 'Clauson 1972, madde yitür-; İd. 91', anlam: yok etmek, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: yitür, atif: 'Clauson 1972, madde yitür-; TTS I 832, II 1055', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: yitir, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: sözlükte var; NorthEuraLex 832_lose; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: itir, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 832_lose; Wiktionary, ''lose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: yitir, yazi: ýitir, kaynak: wiktionary-sozluk; clauson, atif: 'Wiktionary, ''lose'' maddesinin çeviri tablosu; Clauson 1972, madde yitür-: Tkm. yitir-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, clauson], anlam: [wiktionary-sozluk, clauson]}}
+  - {dil: gag, bicim: itir, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: Kaynak yalnız biçimi gösterir; anlam doğrulanmadı., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: yitir, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var', not: Kaynak yalnız biçimi gösterir., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: jitir, kaynak: clauson, atif: 'Clauson 1972, madde yitür-: Kır. jitir-', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaa, bicim: jitir, kaynak: clauson, atif: 'Clauson 1972, madde yitür-: Kk. jitir-', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tyv, bicim: çidir, yazi: чидир, kaynak: apertium; clauson, atif: 'apertium-tyv.tyv.lexc: anlamı "терять"; Clauson 1972, madde yitür-: Tuv. çidir-', denetim: {durum: dogrulandi, bicim: [apertium, clauson], anlam: [apertium, clauson]}}
+  - {dil: sah, bicim: süter, yazi: сүтэр, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: sözlükte var; NorthEuraLex 832_lose; Wiktionary, ''сүтэр'' maddesi', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: chv, bicim: şĕter, yazi: ҫӗтер, kaynak: apertium; northeuralex, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: kaybet, yitirmek; NorthEuraLex 832_lose', not: Söz başı ҫ- < *y- Oğur'a özgü; StarLing śət- biçimini *jit- altında verir., denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+
+yok:
+  kaz: yerine joğalt (yokat)
+  tat: yerine yugalt (yokat)
+  bak: yerine yuğalt (yokat)
+  uig: yerine yokat (yokat)
+  alt: yerine yogolt (yokat)
+  crh: yerine coy (yod)
+  krc: yerine tas et (tas-kayıp)
+tarihi_yok: {}

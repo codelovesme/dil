@@ -1,6 +1,6 @@
 # toñonok
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`toñonok.yaml`](toñonok.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`toñonok.yaml`](toñonok.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dirsek
 - **Köken:** belirsiz

@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: alıp yür
+anlam: yanında taşımak
+koken: türkçe
+kavramlar:
+- tasi
+etimoloji: al- + -ıp + yür-/yorı- 'yürümek'.
+kaynak: savelyev-turkic; northeuralex
+
+taniklar:
+  - {dil: kaz, bicim: alıp jür, yazi: алып жүр, kaynak: apertium; northeuralex; savelyev-turkic, atif: 'apertium-rus-kaz: нести; NorthEuraLex 873_carry; bektaev1995, bekturov2001, sauranbaev1954', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, savelyev-turkic], anlam: [northeuralex, savelyev-turkic]}}
+  - {dil: tyv, bicim: ap çoru, kaynak: savelyev-turkic, atif: 'harrison2002, mongus1988, tenisev1968', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+
+yok:
+  tur: yerine taşı (taşu)
+  aze: yerine daşı (taşu)
+  gag: yerine taşı (taşu)
+  tuk: yerine daşa (taşu)
+  slr: yerine taşı (taşu)
+  uzb: yerine taşi (taşu)
+  uig: yerine toşu (taşu)
+  kaa: yerine alıp bar (alıp bar)
+  kir: yerine taşı (taşu)
+  tat: yerine taşı (taşu)
+  bak: yerine alıp bar (alıp bar)
+  alt: yerine tajı (taşu)
+  sah: yerine tas (taşu)
+  krc: yerine elt (elt)
+  kdr: yerine elt (elt)
+  kum: yerine alıp bar (alıp bar)
+  nog: yerine alıp bar (alıp bar)
+  dlg: yerine ilt (elt)
+  ybe: yerine kötür (kötür)
+  chv: yerine şĕkle (yükle)
+  sty-baraba: yerine alıp bar (alıp bar)
+  atv: yerine apar (alıp bar)
+  cjs: yerine apar (alıp bar)
+tarihi_yok: {}

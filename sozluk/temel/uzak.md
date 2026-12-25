@@ -5,7 +5,7 @@
 - **Anlam:** Uzak.
 - **İngilizce:** far
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,14 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [uzak](../kok/uzak.md) | türkçe | 0.17 (*uzak*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~181 milyon (%93, *uzak*) |  |
-| [ırak](../kok/ırak.md) | türkçe | 0.31 (*ırak*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~106 milyon (%55, *ırak*) | *ïrak |
-| [kaşık-uzak](../kok/kaşık-uzak.md) | türkçe | -0.45 (*kaşık*) | Çuvaşça %0 | Kazakça (1 hat) | ~84 milyon (%44, *kaşık*) |  |
-| [inşe](../kok/inşe.md) | türkçe | -0.38 (*inşe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *inşe*) |  |
+| [uzak](../kok/uzak.md) | türkçe | 0.16 (*uzak*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~181 milyon (%93, *uzak*) |  |
+| [ırak](../kok/ırak.md) | türkçe | 0.38 (*ırak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~107 milyon (%55, *ırak*) | *ïrak |
+| [kaşık-uzak](../kok/kaşık-uzak.md) | türkçe | -0.45 (*kaşık*) | Çuvaşça %0 | Kazakça (1 hat) | ~90 milyon (%47, *kaşık*) |  |
+| [inşe](../kok/inşe.md) | türkçe | -0.37 (*inşe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *inşe*) |  |
 
-- ⚠ **Canlandırma:** *ırak* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
-
-**Büyük topluluklarda *ırak* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Özbekçe %0, Uygurca %0, Sahaca %85, Kırgızca %90, Tatarca %100, Başkurtça %100, Kumukça %100, Sibirya Tatarcası %100, Tuvaca %100.
+**Büyük topluluklarda *ırak* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Özbekçe %0, Uygurca %42, Gagavuzca %45, Sahaca %85, Kırgızca %90, Tatarca %100, Başkurtça %100, Kumukça %100, Sibirya Tatarcası %100, Tuvaca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -44,8 +42,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Ortak Türkçe** | ırak | ırak | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | hıraak | hıraak | *hıraak* (ırak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | hıraak | hıraak | hıraak | hıraak |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *uzak* (uzak) | *ırak* (uzak) | uzak |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | uzak | uzak | uzak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *uzak* (uzak) | ırak | uzak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | uzak | *uzak* (uzak) | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | uzak | uzak | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uzak | uzak | uzak | uzak |
@@ -58,11 +56,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | uzağ ↑ | uzağ ↑ | uzağ ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | uzak ↑ | ırak ↑ | uzak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | uzak ↑ | ırak ↑ | uzak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | uzak | uzak | uzak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | uzak | *uzak* (uzak) | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | uzak ↑ | uzak ↑ | uzak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *ıraxar* (ırak) | *ıraxar* (ırak) | *ıraxar* (ırak) | ıraxar |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *ıraxar* (ırak) | ıraxar | *ıraxar* (ırak) | ıraxar |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | ırak | ırak | *ırak* (ırak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | ırak | ırak | ırak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | ırak | ırak | ırak | ırak |
@@ -77,10 +75,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ırak | ırak | ırak | ırak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | uzak ↑ | uzak ↑ | uzak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | uzak ↑ | uzak ↑ | uzak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *ırak* (ırak) | uzak | ırak |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | ırak | *ırak* (ırak) | ırak | ırak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | uzak | uzak | ırak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *ırak* (ırak) | *ırak* (ırak) | ırak | ırak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ırak | ırak | ırak | ırak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | *uzak* (uzak) | uzak | *uzak* (uzak) | uzak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | uzak | uzak | *uzak* (uzak) | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | ırak | *uzak* (uzak) | *kaşık* (kaşık-uzak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | *kaşık* (kaşık-uzak) | *kaşık* (kaşık-uzak) | kaşık | kaşık |
@@ -92,15 +90,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ırak | *ırak* (ırak) | *ırak* (ırak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ırak ↑ | ırak ↑ | ırak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | ırak | ırak | ırak | ırak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | ıraak | *uzak* (uzak) | ıraak |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | ıraak | *ıraak* (ırak) | ıraak | ıraak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | ıraak | ıraak | ıraak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | ıraak | ıraak | ıraak | ıraak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ıraak | ıraak | ıraak | ıraak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *uzak* (uzak) | uzak | *uzak* (uzak) | uzak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *uzak* (uzak) | *uzak* (uzak) | *uzak* (uzak) | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uzak | uzak | uzak | uzak |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *uzok* (uzak) | *uzok* (uzak) | uzok |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | uzok | uzok | uzok | uzok |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *uzok* (uzak) | yırak | uzok |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | uzok | *uzok* (uzak) | uzok | uzok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uzok | uzok | uzok | uzok |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | uzak | uzak | uzak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | uzak | *uzak* (uzak) | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | uzak ↑ | uzak ↑ | uzak ↑ |  |
@@ -137,7 +135,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğur kolu | Çuvaşça |  |  |  |  | inşe |
 | Halaç kolu | Halaçça |  |  | hıraak |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | uzak |  |  |  |
-| Oğuz kolu | Gagavuzca |  | uzak |  |  |  |
+| Oğuz kolu | Gagavuzca |  | uzak | yırak (tercih 0.5) |  |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | uzağ |  |  |  |
 | Oğuz kolu | Türkmence |  | uzak |  |  |  |
 | Oğuz kolu | Salarca |  |  | ıraxar |  |  |
@@ -152,9 +150,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Nogayca |  | uzak |  |  |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | ırak |  |  |
 | Kıpçak kolu | Kırgızca |  |  | ıraak |  |  |
-| Kıpçak kolu | Güney Altayca |  | uzak |  |  |  |
+| Kıpçak kolu | Güney Altayca |  | uzak | ıraak (tercih 0.5) |  |  |
 | Karluk kolu | Özbekçe |  | uzok |  |  |  |
-| Karluk kolu | Uygurca |  | uzak |  |  |  |
+| Karluk kolu | Uygurca |  | uzak | yirak (tercih 0.5) |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  | ıraax |  |  |
 | Sibirya kolu | Dolganca |  |  | ıraak |  |  |
 | Sibirya kolu | Sarı Uygurca |  | uzak |  |  |  |
@@ -163,7 +161,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Hakasça |  |  | ırax |  |  |
 | Sibirya kolu | Şorca |  |  | ırak |  |  |
 | Sibirya kolu | Çulımca |  |  | ırak |  |  |
-| Sibirya kolu | Kuzey Altayca |  | uzak |  |  |  |
+| Sibirya kolu | Kuzey Altayca |  | uzak | rak (tercih 0.5) |  |  |
 
 **Tarihî tanıklar:** Eski Türkçe *ırak*; Karahanlıca *yırak*; Kuman-Kıpçakça *ırak*; Eski Anadolu Türkçesi *ırak*; Harezm Türkçesi ve Çağatayca *yırak*.
 

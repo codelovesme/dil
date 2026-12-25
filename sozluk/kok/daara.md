@@ -1,6 +1,6 @@
 # daara
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`daara.yaml`](daara.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`daara.yaml`](daara.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuva ve Tofacada "dikmek"
 - **Köken:** türkçe

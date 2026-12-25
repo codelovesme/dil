@@ -1,6 +1,6 @@
 # tilla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tilla.yaml`](tilla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tilla.yaml`](tilla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** altın
 - **Köken:** alıntı:fa

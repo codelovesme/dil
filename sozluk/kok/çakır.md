@@ -1,6 +1,6 @@
 # çakır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çakır.yaml`](çakır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çakır.yaml`](çakır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çakır, açık renkli"
 - **Köken:** türkçe

@@ -1,0 +1,112 @@
+kavram: seç-
+ingilizce: choose
+anlam: Birkaç şeyden birini ayırıp almak.
+dogrulandi: false
+kokler:
+- kok: seç
+  koken: türkçe
+  ana_turkce: '*seč-'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/seç.yaml).
+  tarihi:
+    otk: seç
+    xqa: seç
+    qwm: seç
+  bicimler:
+    tur: seç
+    gag: seç
+    aze: seç
+    tuk:
+      bicim: seç
+      tercih: 0.5
+    crh:
+      bicim: seç
+      tercih: 0.5
+    kdr: seç
+- kok: sayla
+  koken: belirsiz
+  kaynak: apertium; northeuralex; wiktionary-sozluk; seyh-suleyman-durgut; rasanen; estja
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sayla.yaml).
+  tarihi:
+    chg: sayla
+  bicimler:
+    tat: sayla
+    bak: hayla
+    kaz:
+      bicim: sayla
+      tercih: 0.5
+    kaa:
+      bicim: sayla
+      tercih: 0.5
+    crh: sayla
+    krc: sayla
+    nog: sayla
+    kum: sayla
+    uzb:
+      bicim: sayla
+      tercih: 0.5
+    uig:
+      bicim: sayla
+      tercih: 0.5
+    tuk: sayla
+    kir:
+      bicim: şayla
+      tercih: 0.5
+    alt: sayla
+    tur:
+      bicim: sayla
+      tercih: 0.25
+    chv: suyla
+- kok: tañla
+  koken: türkçe
+  kayma: 'asıl anlam ''şaşmak, hayran kalmak'' (Clauson, madde 2 taŋla:-: taŋ + -la-; Kaş. III 403 yalnız
+    ''şaşmak''; Wilkens). ''Seçmek'' anlamı Kuman ve Çağatay çağından beri var.'
+  kaynak: clauson; gronbech-kuman; apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tañla.yaml).
+  tarihi:
+    qwm: tañla
+    chg: tañla
+  bicimler:
+    kaz: tañda
+    kaa: tañla
+    kir: tanda
+    uzb: tanla
+    kum:
+      bicim: tañla
+      tercih: 0.5
+    nog:
+      bicim: tañla
+      tercih: 0.5
+- kok: talula
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/talula.yaml).
+  tarihi:
+    otk: talula
+    xqa: talula
+  bicimler:
+    uig: talla
+    kaa:
+      bicim: talla
+      tercih: 0.25
+    sah: tal
+- kok: üdür
+  koken: türkçe
+  ana_turkce: '*üdür-'
+  kaynak: clauson; wilkens-eski-uygurca; starling; yeni-tarama-sozlugu
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üdür.yaml).
+  tarihi:
+    otk: üdür
+    xqa: üdür
+    chg: üdür
+    eski-anadolu: ür
+  bicimler:
+    kjh: üzür
+- kok: şili
+  koken: belirsiz
+  kaynak: apertium; estja
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şili.yaml).
+  bicimler:
+    tyv: şili
+yok: []
+tarihi_yok: []

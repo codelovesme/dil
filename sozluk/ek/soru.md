@@ -5,7 +5,7 @@
 - **Anlam:** Evet-hayır soru eki (mI).
 - **İngilizce:** question particle
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %60 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-mı](../kok/ek-mı.md) | türkçe | 0.62 (*mı*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~182 milyon (%94, *mı*) |  |
+| [ek-mı](../kok/ek-mı.md) | türkçe | 0.61 (*mı*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~182 milyon (%94, *mı*) |  |
 | [ek-duo](../kok/ek-duo.md) | türkçe | -0.39 (*duo*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *duo*) |  |
-| [ek-i-soru](../kok/ek-i-soru.md) | türkçe | -0.35 (*i*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *i*) |  |
+| [ek-i-soru](../kok/ek-i-soru.md) | türkçe | -0.34 (*i*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *i*) |  |
 
 **Büyük topluluklarda *mı* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %56, Kırgızca %75, Kazakça %81, Karakalpakça %81, Uygurca %81, Özbekçe %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100.
 

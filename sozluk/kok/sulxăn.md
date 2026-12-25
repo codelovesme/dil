@@ -1,6 +1,6 @@
 # sulxăn
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sulxăn.yaml`](sulxăn.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sulxăn.yaml`](sulxăn.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gölge; serinlik
 - **Köken:** belirsiz

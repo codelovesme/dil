@@ -1,6 +1,6 @@
 # teşik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teşik.yaml`](teşik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teşik.yaml`](teşik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "delik"
 - **Ana Türkçe:** *teĺik
@@ -8,6 +8,13 @@
 - **Kavramlar:** [delik](../temel/delik.yaml)
 - **Etimoloji:** Ana Türkçe *teĺik (teĺ- 'delmek' fiilinden). Oğuz'da deşik, Kıpçak'ta tesik/teşik, Kıpçak-Bulgar tişek, Güney Sibirya tejik/dejik.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [delik](../temel/delik.md) | En çok topluluğun kullandığı | teşik | teşik |
+| [delik](../temel/delik.md) | En çok kişinin anladığı | deşik | deşik |
 
 ## Kapsam
 

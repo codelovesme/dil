@@ -7,7 +7,7 @@ kavramlar:
 - bak
 etimoloji: Ana Türkçe *bak-. Oğuz dillerinde ve Kuman'da asıl 'bakmak' fiili; Halaçça vak-,
   Salarca pax-, Çuvaşça păx-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca; dankoff-kelly
 
 taniklar:
   - dil: qwm
@@ -39,6 +39,11 @@ taniklar:
   - {atif: tenisev1976, bicim: pax, dil: slr, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 899 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: bak, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1968, khamzajev1968; apertium-tuk.tuk.lexc: sözlükte var', bicim: bak, dil: tuk, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: bak, atif: 'Wilkens 2021, madde bak- (''blicken, schauen, sehen'')', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: bak, atif: 'Dankoff & Kelly 1985, dizin, 272 (''look'')', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: bak, atif: 'Clauson, madde bak- (KB 81)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: bak, atif: 'Clauson, madde bak- (Vel. 131)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: atv, bicim: bak, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine kara (kara)
@@ -53,7 +58,6 @@ yok:
   tat: yerine kara (kara)
   uig: yerine kara (kara)
   uzb: yerine kara (kara)
-  atv: yerine kör (kör)
   alt: yerine kör (kör)
   dlg: yerine kör (kör)
   kjh: yerine kör (kör)

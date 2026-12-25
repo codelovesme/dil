@@ -1,6 +1,6 @@
 # cebe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`cebe.yaml`](cebe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`cebe.yaml`](cebe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ok; ok ucu
 - **Köken:** alıntı:mn

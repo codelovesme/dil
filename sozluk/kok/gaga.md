@@ -1,11 +1,11 @@
 # gaga
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`gaga.yaml`](gaga.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`gaga.yaml`](gaga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gaga
 - **Köken:** belirsiz
 - **Kavramlar:** [gaga](../temel/gaga.yaml)
-- **Etimoloji:** Türkçe gaga. Nişanyan kuş sesinden türemiş olabileceğini söyler ama kesin bulmaz; Räsänen (s. 147) Arapça bir söze bağlar. Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
+- **Etimoloji:** Türkçe gaga. Nişanyan kuş sesinden türemiş olabileceğini söyler ama kesin bulmaz. Räsänen (s. 147) yalnız Bulgarca gaga ile eşitler, hangi dilin verdiğini yazmaz. Kök dili gösterilemediği için belirsiz yazıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

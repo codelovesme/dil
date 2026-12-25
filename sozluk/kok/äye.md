@@ -1,12 +1,18 @@
 # äye
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`äye.yaml`](äye.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`äye.yaml`](äye.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** evet
 - **Köken:** türkçe
 - **Kavramlar:** [evet](../temel/evet.yaml)
 - **Etimoloji:** Tatarca, Başkurtça äye, Kazakça iä, Altayca eye, Tuvaca iye 'evet'. Aynı kökten sayılırlar; Hakasça ize, Şorca eze ile düzenli y ~ z denkliği gösterirler. ESTJa I (s. 335) ve Wiktionary *edgü 'iyi' ile bağlar, ESTJa bunu 'olasılıkla' diye yazar. Tatarintsev (II, madde ийе) bir fiil kökü önerir. Kökün Türkçe olduğunda birleşirler, hangi kök olduğu kesin değildir.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [evet](../temel/evet.md) | En çok topluluğun kullandığı | äye | **eye** |
 
 ## Kapsam
 

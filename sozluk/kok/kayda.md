@@ -1,6 +1,6 @@
 # kayda
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kayda.yaml`](kayda.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kayda.yaml`](kayda.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "nerede?"; kayu "hangi" gövdesine bulunma eki
 - **Ana Türkçe:** *kayu-da
@@ -8,6 +8,14 @@
 - **Kavramlar:** [nere](../temel/nere.yaml)
 - **Etimoloji:** Soru gövdesi *ka- ile kurulan kayu "hangi"nin bulunma durumudur: kayuda > kayda. Kıpçak, Kırgız-Altay ve Sibirya dillerinde ortak soru sözü. Özbekçe kayerda ve Uygurca käyärdä "kay yerde" birleşiminden.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [nere](../temel/nere.md) | En çok topluluğun kullandığı | kayda | kayda |
+| [nere](../temel/nere.md) | Ana Türkçe tahmini | kayuda | kayuda |
+| [nere](../temel/nere.md) | En çok kişinin anladığı | kayda | kayda |
 
 ## Kapsam
 

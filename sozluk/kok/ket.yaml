@@ -13,19 +13,19 @@ taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; tatoeba aze_sentences: 27 kez; UD_Azerbaijani-TueCL: baş biçim', bicim: get, dil: aze, kaynak: savelyev-turkic; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016', bicim: git, dil: gag, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; tatoeba tur_sentences: 657 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: git, dil: tur, kaynak: savelyev-turkic; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: kit, kaynak: savelyev-turkic, atif: uraksin1996;uraksin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: ket, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: ket, kaynak: savelyev-turkic, atif: bektaev1995;bekturov2001;sauranbaev1954, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine bar (bar)
   atv: yerine par- ~ bar (bar)
   alt: yerine bar (bar)
-  bak: yerine bar (bar)
   chv: yerine pır (bar)
   crh: yerine bar (bar)
   dlg: yerine bar (bar)
   kaa: yerine ? bar (bar)
   krc: yerine bar (bar)
-  kdr: yerine bar (bar)
-  kaz: yerine bar (bar)
   kjh: yerine par (bar)
   klj: yerine var (bar)
   kir: yerine bar (bar)

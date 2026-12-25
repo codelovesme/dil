@@ -5,7 +5,7 @@
 - **Anlam:** Gökte çakan elektrik ışığı.
 - **İngilizce:** lightning
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -13,21 +13,21 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yaşın** | yaşın | [yaşın](../kok/yaşın.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yaşın** | yaşın | [yaşın](../kok/yaşın.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **şimşek** | şimşek | [şimşek](../kok/şimşek.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaşın** | yaşın | [yaşın](../kok/yaşın.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yaşın](../kok/yaşın.md) (seviye 0), [şimşek](../kok/şimşek.md) (seviye 0), [yıldırım](../kok/yıldırım.md) (seviye 0), [çakın](../kok/çakın.md) (seviye 0), [şişĕm](../kok/şişĕm.md) (seviye 0), [yalın-şimşek](../kok/yalın-şimşek.md) (seviye 0), [nayza-ğay](../kok/nayza-ğay.md) (seviye 0), [çakılğan](../kok/çakılğan.md) (seviye 0), [ätiñ-uota](../kok/ätiñ-uota.md) (seviye 0), [kızañnaaş](../kok/kızañnaaş.md) (seviye 0), [çajınak](../kok/çajınak.md) (seviye 0), [çimçirik](../kok/çimçirik.md) (seviye 0), [şıbıla](../kok/şıbıla.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yaşın](../kok/yaşın.md) | türkçe | 0.01 (*yaşın*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~97 milyon (%50, *yaşın*) | *yaĺčïn |
-| [şimşek](../kok/şimşek.md) | türkçe | -0.35 (*şemşek*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~142 milyon (%73, *şimşek*) |  |
-| [yıldırım](../kok/yıldırım.md) | türkçe | -0.31 (*yıldırım*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~102 milyon (%52, *ildırım*) |  |
-| [çakın](../kok/çakın.md) | türkçe | -0.25 (*çakın*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~90 milyon (%46, *çakın*) |  |
-| [şişĕm](../kok/şişĕm.md) | türkçe | -0.38 (*şişĕm*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şişĕm*) |  |
-| [yalın-şimşek](../kok/yalın-şimşek.md) | türkçe | -0.42 (*yalın*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~71 milyon (%37, *yaalın*) | *yalïn |
+| [yaşın](../kok/yaşın.md) | türkçe | -0.03 (*yaşın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~111 milyon (%57, *yaşın*) | *yaĺčïn |
+| [şimşek](../kok/şimşek.md) | türkçe | -0.36 (*şemşek*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~143 milyon (%74, *şimşek*) |  |
+| [yıldırım](../kok/yıldırım.md) | türkçe | -0.32 (*yıldırım*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~115 milyon (%59, *yıldırım*) |  |
+| [çakın](../kok/çakın.md) | türkçe | -0.23 (*çakın*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~92 milyon (%47, *çakın*) |  |
+| [şişĕm](../kok/şişĕm.md) | türkçe | -0.37 (*şişĕm*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şişĕm*) |  |
+| [yalın-şimşek](../kok/yalın-şimşek.md) | türkçe | -0.42 (*jalkın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~69 milyon (%36, *yaalın*) | *yalïn |
 | [nayza-ğay](../kok/nayza-ğay.md) | alıntı:fa | seçilemez | | | |  |
 | [çakılğan](../kok/çakılğan.md) | alıntı:mn | seçilemez | | | |  |
 | [ätiñ-uota](../kok/ätiñ-uota.md) | belirsiz | seçilemez | | | |  |
@@ -46,14 +46,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | yaşın | yaşın | şimşek |  |
+| **Türk dilleri** | yaşın | yaşın | yaşın |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şişĕm* (şişĕm) | *şişĕm* (şişĕm) | *şişĕm* (şişĕm) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şişĕm | şişĕm | şişĕm | şişĕm |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şişĕm | şişĕm | şişĕm | şişĕm |
-| &nbsp;&nbsp;**Ortak Türkçe** | yaşın | yaşın | şimşek |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | yaşın | yaşın | yaşın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *çakın* (çakın) | *çakın* (çakın) | *çakın* (çakın) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | çakın | çakın | çakın | çakın |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *yildırcan* (yıldırım) | *yıldırım* (yıldırım) | şimşek |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *yildırcan* (yıldırım) | *yıldırım* (yıldırım) | *şimşek* (şimşek) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *şimşek* (şimşek) | *şimşek* (şimşek) | şimşek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | şimşek | *çak* (çakın) | şimşek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | şimşek | *şimşek* (şimşek) | şimşek | şimşek |
@@ -72,7 +72,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yıldırım | yıldırım | yıldırım | yıldırım |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yıldırım ↑ | yıldırım ↑ | yıldırım ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | yildırcan | yildırcan | *yildırcan* (yıldırım) | yildırcan |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yaşın | yaşın | *yaşın* (yaşın) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yaşın | yaşın | yaşın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yaşen | yaşen | yaşen |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yaşen | yaşen | yaşen | yaşen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaşen | yaşen | yaşen | yaşen |
@@ -91,9 +91,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaşmın | yaşmın | yaşmın | yaşmın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | yaşmın ↑ | yaşmın ↑ | yaşmın ↑ | şıbıla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yaşmın ↑ | yaşmın ↑ | yaşmın ↑ | şıbıla |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | yäşen | yasın | yasın |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | yäşen ↑ | yasın ↑ | yasın ↑ | nayzağay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yäşen ↑ | yasın ↑ | yasın ↑ | nayzağay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | jasıl | yasın | yasın |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | jasıl ↑ | yasın ↑ | yasın ↑ | nayzağay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jasıl ↑ | yasın ↑ | yasın ↑ | nayzağay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | jasıl | *jıldırım* (yıldırım) | jasıl | nayzağay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jasıl | jıldırım | jasıl | nayzağay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | yasın | yasın | yasın | yasın |
@@ -112,7 +112,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | çakmak | çakmak | çakmak | çakmak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çakmak | çakmak | çakmak | çakmak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | çakmak ↑ | çakmak ↑ | çakmak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | sağın | *çalın* (yalın-şimşek) | *sağın* (yaşın) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | sağın | *çalın* (yalın-şimşek) | sağın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | sağın ↑ | çalın ↑ | sağın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | sağın ↑ | çalın ↑ | sağın ↑ | çağılğan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sağın ↑ | çalın ↑ | sağın ↑ | çağılğan |

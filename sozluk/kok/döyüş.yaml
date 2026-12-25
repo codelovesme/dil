@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: döyüş
+anlam: çarpışma, dövüş
+koken: türkçe
+ana_turkce: '*tȫg-'
+kavramlar:
+- savas
+etimoloji: döy- 'dövmek' + -üş (Wiktionary, döyüş).
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: aze, bicim: döyüş, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''döyüş'' maddesi', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine savaş (savaş)
+  tuk: yerine söweş (savaş)
+  gag: yerine cenk (cenk)
+  uzb: yerine uruş (uruş)
+  uig: yerine uruş (uruş)
+  kir: yerine soguş (sokuş)
+  alt: yerine yuu (yağı)
+  krc: yerine uruş (uruş)
+  crh: yerine muarebe (harb)
+  kaz: yerine soğıs (sokuş)
+  tat: yerine sugış (sokuş)
+  chv: yerine vărşă (uruş)
+  bak: yerine huğış (sokuş)
+  kaa: yerine soğıs (sokuş)
+  nog: yerine sogıs (sokuş)
+  tyv: yerine çaa (yağı)
+  kjh: yerine çaa (yağı)
+  atv: yerine du (yağı)
+  cjs: yerine çaa (yağı)
+  kim: yerine çaa (yağı)
+  sah: yerine serii (çerig)
+  dlg: yerine herii (çerig)
+  kum: yerine dav (dav-savaş)
+tarihi_yok: {}

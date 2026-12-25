@@ -1,12 +1,18 @@
 # işlet
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`işlet.yaml`](işlet.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`işlet.yaml`](işlet.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** çalıştırmak; kullanmak
 - **Köken:** türkçe
 - **Kavramlar:** [kullan](../temel/kullan.yaml)
 - **Etimoloji:** işle- + ettirgen -t-. Eski Uygurcada 'kullanmak, uygulamak' (Wilkens); Karahanlıcada 'çalıştırmak, kullanmak' (ista'mala). Kumukça, Özbekçe ve Uygurcada 'kullanmak'; başka dillerde 'çalıştırmak'.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kullan-](../temel/kullan.md) | Ana Türkçe tahmini | işlät | işlät |
 
 ## Kapsam
 

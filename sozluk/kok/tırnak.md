@@ -1,6 +1,6 @@
 # tırnak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tırnak.yaml`](tırnak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tırnak.yaml`](tırnak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tırnak; toynak
 - **Ana Türkçe:** *tïrŋak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [tirnak](../temel/tirnak.yaml), [toynak](../temel/toynak.yaml)
 - **Etimoloji:** Ana Türkçe *tïrŋak. Bütün kollarda; Eski Uygurca tırñak/tıñrak, Sibirya'da tırğak, dırgak, Saha tıñırax, Çuvaşça çĕrne. Kırgız, Uygur, Altay tırmak biçimleri tarmak 'pençe' ile karışmış olabilir. Azerbaycan Türkçesi, Gagavuzca, Özbekçe ve Çuvaşçada 'toynak' için de kullanılır (Fedotov, ЧЁРНЕ maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tırnak](../temel/tirnak.md) | En çok topluluğun kullandığı | tırnak | tırnak |
+| [tırnak](../temel/tirnak.md) | Ana Türkçe tahmini | tırñak | tırñak |
+| [tırnak](../temel/tirnak.md) | En çok kişinin anladığı | tırnak | tırnak |
 
 ## Kapsam
 

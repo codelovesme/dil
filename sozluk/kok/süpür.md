@@ -1,6 +1,6 @@
 # süpür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`süpür.yaml`](süpür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`süpür.yaml`](süpür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** süpürmek
 - **Ana Türkçe:** *sipür-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [supur](../temel/supur.yaml)
 - **Etimoloji:** Ana Türkçe *sipür- 'süpürmek' (Clauson s. 791; Wiktionary). Moğolca *sixür- Türkçeden eski bir alıntı sayılır (Wiktionary, Clauson 1962'ye dayanarak). Çuvaşçada yalnız şăpăr 'süpürge' adı yaşar.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [süpür-](../temel/supur.md) | En çok topluluğun kullandığı | sipir | sipir |
+| [süpür-](../temel/supur.md) | Ana Türkçe tahmini | sipir | sipir |
+| [süpür-](../temel/supur.md) | En çok kişinin anladığı | süpür | süpür |
 
 ## Kapsam
 

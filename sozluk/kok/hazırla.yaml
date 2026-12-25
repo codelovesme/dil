@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: hazırla
+anlam: hazırlamak; yemek yapmak
+koken: alıntı:ar
+kavramlar:
+- pisir
+etimoloji: Arapça ḥāżir 'hazır' + -la-. Kıpçak dillerinde ilk ses düşer (äzirle, äzerlä).
+kaynak: apertium; northeuralex
+
+taniklar:
+  - {dil: tur, bicim: hazırla, kaynak: northeuralex, atif: NorthEuraLex 960_cook, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
+  - {dil: kaz, bicim: äzirle, yazi: әзірле, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "готовить,подготавливать,приготавливать"; apertium-rus-kaz: готовить', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tat, bicim: äzerlä, yazi: әзерлә, kaynak: apertium, atif: 'apertium-tat.tat.lexc: anlamı "готовить,подготавливать,приготавливать"; apertium-eng-tat: cook', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  aze: yerine bişir (bışur)
+  tuk: yerine bişir (bışur)
+  crh: yerine pişir (bışur)
+  kum: yerine bişir (bışur)
+  kaa: yerine pisir (bışur)
+  kir: yerine bışır (bışur)
+  bak: yerine beşer (bışur)
+  uzb: yerine pişir (bışur)
+  uig: yerine pişur (bışur)
+  alt: yerine bıjır (bışur)
+  tyv: yerine dül (dül)
+  sah: yerine buhar (bışur)
+  chv: yerine pĕşer (bışur)
+tarihi_yok: {}

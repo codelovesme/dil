@@ -8,7 +8,7 @@ kavramlar:
 etimoloji: Ana Türkçe *torgay 'küçük kuş, tarla kuşu' (Clauson s. 550; Räsänen s. 490; Wiktionary,
   торғай maddesi). Kazakça, Başkurtça, Nogayca ve Kırım Tatarcasında 'serçe', başka dillerde 'tarla
   kuşu'.
-kaynak: seyh-suleyman-durgut; elegant-lexicon
+kaynak: seyh-suleyman-durgut; elegant-lexicon; clauson; dankoff-kelly; starling; wiktionary-ana-turkce
 
 taniklar:
   - {dil: chg, yuzyil: 15-19, metin: Çağatay metinleri, bicim: turgay, kaynak: seyh-suleyman-durgut, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde korkulday (açıklamada turğay)', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}

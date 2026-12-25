@@ -1,6 +1,6 @@
 # tamak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tamak.yaml`](tamak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tamak.yaml`](tamak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "boğaz, gırtlak"
 - **Ana Türkçe:** *tamgak
@@ -8,6 +8,12 @@
 - **Kavramlar:** [bogaz](../temel/bogaz.yaml)
 - **Etimoloji:** tamğak 'boğaz' (Eski Uygurca); bugün Kıpçak, Karluk, Kırgız ve Sibirya dillerinde tamak/tamax; Türkiye ağızlarında damak.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [boğaz](../temel/bogaz.md) | En çok topluluğun kullandığı | tamak | tamak |
 
 ## Kapsam
 

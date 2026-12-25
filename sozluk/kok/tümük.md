@@ -1,11 +1,11 @@
 # tümük
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tümük.yaml`](tümük.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tümük.yaml`](tümük.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düğüm
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [dugum](../temel/dugum.yaml)
-- **Etimoloji:** Sahaca ve Dolganca tümük 'düğüm': Sahaca tüm- 'bağlamak, toplamak' fiilinden (Wiktionary, түмүк maddesi). Fiilin daha eski kökeni bulunamadı.
+- **Etimoloji:** Sahaca tüm- 'düğüm atmak, bağlamak' fiilinden (Wiktionary, түмүк maddesi); bu fiil Ana Türkçe *tüg- 'düğümlemek' kökündendir (Räsänen s. 503; StarLing *düg-, Dolganca tümük ile). Türkçe düğüm ile aynı fiilden, ayrı ekle.
 - **En eski tanık:** günümüz
 
 ## Kapsam

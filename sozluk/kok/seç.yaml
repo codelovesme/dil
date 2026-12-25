@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: seç
+anlam: seçmek, ayırt etmek
+koken: türkçe
+ana_turkce: '*seč-'
+kavramlar:
+- sec
+etimoloji: Ana Türkçe *seč- 'seçmek' (Wiktionary, StarLing). Bugün Oğuz dillerinde, Kırım Tatarcasında
+  ve Karaycada. Wiktionary Kırgızca чеч-, Kazakça шеш- 'çözmek' biçimlerini de buraya koyar; anlamları
+  ayrı olduğu için alınmadı.
+kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; starling; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: seç, atif: 'Clauson 1972, s. 794-795, madde seç-; Hüen-ts. 253-254', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: säç, atif: 'Wilkens 2021, madde säč- ''auswählen''', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: seç, atif: 'Clauson 1972, s. 795 (KB 148, 329, 2220)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: seç, atif: 'Clauson 1972, s. 795 (İd. 51 ''birbirinden ayırmak'')', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: seç, kaynak: apertium; northeuralex; wiktionary-sozluk; wiktionary-ana-turkce; starling, atif: 'apertium-tur.tur.lexc: anlamı "choose"; NorthEuraLex 888_choose, 889_select; Wiktionary, ''choose'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/seč-; StarLing turcet, *sEč-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce, starling]}}
+  - {dil: gag, bicim: seç, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-gag.gag.lexc: sözlükte var; Reconstruction:Proto-Turkic/seč-; StarLing turcet, *sEč-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: aze, bicim: seç, kaynak: apertium; northeuralex; wiktionary-sozluk; wiktionary-ana-turkce; starling, atif: 'apertium-aze.aze.lexc: anlamı "choose"; apertium-tur-aze: seç; NorthEuraLex 888_choose; Wiktionary, ''choose'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/seč-; StarLing turcet, *sEč-', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce, starling], anlam: [apertium, northeuralex, wiktionary-sozluk, wiktionary-ana-turkce, starling]}}
+  - {dil: tuk, bicim: seç, kaynak: wiktionary-sozluk; wiktionary-ana-turkce; starling, atif: 'Wiktionary, ''choose'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/seč-; StarLing turcet, *sEč-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce, starling], anlam: [wiktionary-sozluk, wiktionary-ana-turkce, starling]}}
+  - {dil: crh, bicim: seç, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: seç', not: Tek kaynak., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kdr, bicim: seç, kaynak: starling, atif: 'StarLing turcet, *sEč-', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tat: yerine sayla (sayla)
+  bak: yerine hayla (sayla)
+  kaz: yerine tañda (tañla)
+  kaa: yerine tañla (tañla)
+  krc: yerine sayla (sayla)
+  nog: yerine sayla (sayla)
+  kum: yerine sayla (sayla)
+  uzb: yerine tanla (tañla)
+  uig: yerine talla (talula)
+  kir: yerine tanda (tañla)
+  alt: yerine sayla (sayla)
+  chv: yerine suyla (sayla)
+  sah: yerine tal (talula)
+  kjh: yerine üzür (üdür)
+  tyv: yerine şili (şili)
+tarihi_yok: {}

@@ -5,7 +5,7 @@
 - **Anlam:** Birinci çoğul kişi eki (yüklemde: öğretmeniz, geliriz).
 - **İngilizce:** 1pl personal ending
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %50 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-bız](../kok/ek-bız.md) | türkçe | 0.77 (*bız*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~168 milyon (%87, *yız*) | *-bIz |
-| [ek-ık](../kok/ek-ık.md) | türkçe | -0.41 (*yık*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *yık*) |  |
+| [ek-bız](../kok/ek-bız.md) | türkçe | 0.76 (*bız*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~169 milyon (%87, *yız*) | *-bIz |
+| [ek-ık](../kok/ek-ık.md) | türkçe | -0.41 (*yık*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *yık*) |  |
 
 **Büyük topluluklarda *bız* biçiminin anlaşılırlığı:** Azerbaycan Türkçesi %0, Çuvaşça %62, Özbekçe %75, Uygurca %75, Türkiye Türkçesi %83, Gagavuzca %83, Kırım Tatarcası %83, Kazakça %83, Karakalpakça %83, Sahaca %83, Tatarca %100, Başkurtça %100, Kumukça %100, Karaçay-Malkarca %100, Kırgızca %100.
 

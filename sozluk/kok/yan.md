@@ -1,31 +1,53 @@
 # yan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yan.yaml`](yan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yan.yaml`](yan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yanmak"
 - **Ana Türkçe:** *yan-
 - **Köken:** türkçe
 - **Kavramlar:** [yan](../temel/yan.yaml)
-- **Etimoloji:** Ana Türkçe *yan-. Oğuz, Kıpçak ve Karluk dillerinde; Kazak ve Karakalpak jan-; Çuvaşça şun-.
-- **En eski tanık:** günümüz
+- **Etimoloji:** Ana Türkçe *yan- (Wiktionary). Eski Türkçe metinlerde yok; ilk tanık DLT III 65, Kıpçakça (Clauson, 2 yan-). Eski Türkçede 'yanmak' küy- idi. Oğuz, Kıpçak ve Karluk dillerinde; Çuvaşça şun-.
+- **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yan-](../temel/yan.md) | En çok topluluğun kullandığı | yan | yan |
+| [yan-](../temel/yan.md) | En çok kişinin anladığı | yan | yan |
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 17 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓14 ◐3**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 4/7 · tanık 21 (kaynaklı %100) · kaynak 6 · yabancı kayıt 1 · denetim ✓14 ◐7**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
 - · Volga Bulgarcası, 10-14. yy
-- ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
-- ✗ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy
+- ✓ Harezm ve Altın Orda Türkçesi, 13-14. yy (1 tanık)
+- ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (1 tanık)
 - ✗ Eski Anadolu Türkçesi, 13-15. yy
-- ✗ Çağatayca, 15-19. yy
+- ✓ Çağatayca, 15-19. yy (1 tanık)
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
 Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Horasan Türkçesi, Kırımçakça, Urumca, İli Türkçesi, Duhaca (Tsaatan), Soyotça, Fuyu Kırgızcası.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
+
+## Zaman çizelgesi
+
+| Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
+|---|---|---|---|---|---|---|---|---|
+| 11. yy | Karahanlıca |  | **yan** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 2 yan-; Kaş. III 65 | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Memlük Mısırı | **yan** |  | Kitâbu'l-İdrâk | Ebû Hayyân 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 2 yan-; İd. 99 | ◐ tek kaynak |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **yan** |  | Harezm Türkçesi metinleri (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 2 yan-; Kutb 66, Nahc. 165 | ◐ tek kaynak |
+| 15.–19. yy | Harezm Türkçesi ve Çağatayca |  | **yan** |  | Çağatayca metinler (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 2 yan-; San. 337v | ◐ tek kaynak |
+
+🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
+
+Notlar:
+
+- 11. yy, Karahanlıca: Kâşgarlı Kıpçakça der.
 
 ## Yaşayan diller ve ağızlar
 
@@ -68,3 +90,4 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 6 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 5 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 4 tanık

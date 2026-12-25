@@ -5,7 +5,7 @@
 - **Anlam:** İçinde bulunulan gün.
 - **İngilizce:** today
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %60 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [bugün](../kok/bugün.md) | türkçe | 0.98 (*bögün*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~188 milyon (%97, *bugün*) |  |
-| [payan](../kok/payan.md) | türkçe | -0.35 (*payan*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *payan*) |  |
+| [payan](../kok/payan.md) | türkçe | -0.34 (*payan*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *payan*) |  |
 
 **Büyük topluluklarda *bögün* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %88, Kazakça %88, Karakalpakça %88, Özbekçe %90, Başkurtça %95, Kırım Tatarcası %95, Kumukça %95, Uygurca %95, Sahaca %95, Türkiye Türkçesi %95, Gagavuzca %95, Azerbaycan Türkçesi %95, Türkmence %95, Karaçay-Malkarca %95, Kırgızca %95, Tuvaca %100.
 

@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: huva
+anlam: bölmek (Tuvaca)
+koken: belirsiz
+kavramlar:
+- bol-fiil
+etimoloji: Tuvaca хуваа-; Moğolca хуваах 'bölmek' ile aynı görünür, ama okunan kaynaklar yönü vermiyor.
+kaynak: apertium
+
+taniklar:
+  - {dil: tyv, bicim: xuvaa, yazi: хуваа, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "делить"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine böl (böl)
+  gag: yerine böl (böl)
+  aze: yerine böl (böl)
+  tuk: yerine böl (böl)
+  crh: yerine böl (böl)
+  kdr: yerine böl (böl)
+  kum: yerine böl (böl)
+  krc: yerine böl (böl)
+  nog: yerine böl (böl)
+  kaz: yerine böl (böl)
+  kaa: yerine böl (böl)
+  kir: yerine böl (böl)
+  tat: yerine bül (böl)
+  bak: yerine bül (böl)
+  uzb: yerine böl (böl)
+  uig: yerine böl (böl)
+  alt: yerine böl (böl)
+  kjh: yerine pöl (böl)
+  cjs: yerine pöl (böl)
+  kim: yerine böl (böl)
+  klj: yerine biel (böl)
+  chv: yerine uyăr (adır)
+  sah: yerine üller (üle-fiil)
+tarihi_yok: {}

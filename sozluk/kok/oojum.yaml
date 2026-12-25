@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: oojum
+anlam: yavaş
+koken: belirsiz
+kavramlar:
+- yavas
+etimoloji: Tuvaca söz; kökenini açıklayan kaynak görülmedi.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: tyv, bicim: oojum, yazi: оожум, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tyv.tyv.lexc: sözlükte var; Wiktionary, ''slow'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  kaz: yerine akırın (akru)
+  kaa: yerine akırın (akru)
+  kir: yerine jay (jay-yavaş)
+  krc: yerine akırın (akru)
+  crh: yerine yavaş (yavaş)
+  tat: yerine äkren (akru)
+  bak: yerine akrın (akru)
+  kdr: yerine arkıtın (akru)
+  alt: yerine akkırın (akru)
+  kjh: yerine aaırın (akru)
+  cjs: yerine ağırın (akru)
+  sah: yerine bıtaan (bıtaan)
+  tur: yerine yavaş (yavaş)
+  aze: yerine yavaş (yavaş)
+  gag: yerine yavaş (yavaş)
+  tuk: yerine hayal (hayal-yavaş)
+  kum: yerine asta (asta)
+  chv: yerine xullen (xullen)
+  uzb: yerine asta (asta)
+  uig: yerine asta (asta)
+tarihi_yok: {}

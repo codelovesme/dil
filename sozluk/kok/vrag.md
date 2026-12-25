@@ -1,6 +1,6 @@
 # vrag
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`vrag.yaml`](vrag.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`vrag.yaml`](vrag.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** düşman
 - **Köken:** alıntı:ru

@@ -1,6 +1,6 @@
 # müñüz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`müñüz.yaml`](müñüz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`müñüz.yaml`](müñüz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "boynuz"
 - **Ana Türkçe:** *müŋüŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [boynuz](../temel/boynuz.yaml)
 - **Etimoloji:** Ana Türkçe *müŋüŕ; Eski Türkçe müyüz. Oğuz dillerinde boyun'a benzetilerek boynuz; Kıpçak müyiz, Kıpçak-Bulgar mögöz, Sibirya müüs, Sahaca muos; Çuvaşça măyraka.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [boynuz](../temel/boynuz.md) | En çok topluluğun kullandığı | müyüz | müyüz |
+| [boynuz](../temel/boynuz.md) | Ana Türkçe tahmini | müyüz | müyüz |
+| [boynuz](../temel/boynuz.md) | En çok kişinin anladığı | müyüz | müyüz |
 
 ## Kapsam
 

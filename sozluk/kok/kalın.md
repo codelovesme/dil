@@ -1,6 +1,6 @@
 # kalın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kalın.yaml`](kalın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kalın.yaml`](kalın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kalın"
 - **Ana Türkçe:** *kalïŋ
@@ -9,9 +9,17 @@
 - **Etimoloji:** Ana Türkçe *kalïŋ. Göktürkçeden beri; bütün kollarda (kalıñ, xalın, kılın); Çuvaşça xulăn.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kalın](../temel/kalin.md) | En çok topluluğun kullandığı | kalın | kalın |
+| [kalın](../temel/kalin.md) | Ana Türkçe tahmini | kalın | kalın |
+| [kalın](../temel/kalin.md) | En çok kişinin anladığı | kalın | kalın |
+
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 6/7 · tanık 33 (kaynaklı %100) · kaynak 13 · yabancı kayıt 1 · denetim ✓20 ◑1 ◐12**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 6/7 · tanık 34 (kaynaklı %100) · kaynak 13 · yabancı kayıt 1 · denetim ✓20 ◑1 ◐13**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (3 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -67,6 +75,7 @@ Notlar:
 | Kıpçak kolu | Karaçay-Malkarca |  | **kalın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kazakça |  | **kalıñ** | қалың |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karakalpakça |  | **kalın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Kıpçak kolu | Nogayca |  | **kalın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırgızca |  | **kalın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Güney Altayca |  | **kalın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Karluk kolu | Özbekçe |  | **kalin** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
@@ -81,11 +90,10 @@ Notlar:
 | | Baraba ağzı | | — | | | | | kök yok: yerine yuwan (yoğun) |
 | | Halaçça | | — | | | | | kök yok: yerine yoğun (yoğun) |
 | | Salarca | | — | | | | | kök yok: yerine yoğan (yoğun) |
-| | Nogayca | | — | | | | | kök yok: yerine dombay (dombay) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 25 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 26 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 13 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 7 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 4 tanık

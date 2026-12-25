@@ -1,6 +1,6 @@
 # ufak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ufak.yaml`](ufak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ufak.yaml`](ufak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ufak"
 - **Köken:** türkçe

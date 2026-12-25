@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: täü
+anlam: ilk, önceki
+koken: belirsiz
+kavramlar:
+- ilk
+etimoloji: Wiktionary (Başkurtça тәү) *teb 'zaman'dan sayar; Ahmetyanov varsayımsal *täg'i önerir. Tek
+  sayfada iki ayrı açıklama olduğu için belirsiz bırakıldı.
+kaynak: wiktionary-sozluk; northeuralex; apertium
+
+taniklar:
+  - {dil: bak, bicim: täüge, yazi: тәүге, kaynak: northeuralex; wiktionary-sozluk; apertium, atif: 'NorthEuraLex 579_first; Wiktionary, ''тәүге'' maddesi; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, apertium], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tat, bicim: täüge, yazi: тәүге, kaynak: apertium, atif: 'apertium-rus-tat: первый; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine ilk (ilk)
+  aze: yerine birinci (birinç)
+  tuk: yerine birinji (birinç)
+  gag: yerine birinci (birinç)
+  crh: yerine birinci (birinç)
+  uzb: yerine birinçi (birinç)
+  uig: yerine birinçi (birinç)
+  kum: yerine birinçi (birinç)
+  krc: yerine birinçi (birinç)
+  kdr: yerine ilk (ilk)
+  nog: yerine birinşi (birinç)
+  kaz: yerine birinşi (birinç)
+  kaa: yerine birinşi (birinç)
+  kir: yerine birinçi (birinç)
+  alt: yerine birinçi (birinç)
+  atv: yerine pirinçi (birinç)
+  kjh: yerine pastağı (baştınkı)
+  cjs: yerine paştapkı (baştınkı)
+  sah: yerine mañnaygı (mañnay)
+  dlg: yerine mañnaygı (mañnay)
+  chv: yerine pĕrremĕş (pĕrremĕş)
+  tyv: yerine baştaygı (baştınkı)
+tarihi_yok: {}

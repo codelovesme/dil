@@ -1,12 +1,19 @@
 # kullan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kullan.yaml`](kullan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kullan.yaml`](kullan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kullanmak
 - **Köken:** türkçe
 - **Kavramlar:** [kullan](../temel/kullan.yaml)
 - **Etimoloji:** Çoğu dilde kol 'el, kol' + -lan- görünümünde ('ele almak'): Özbekçe köllan-, Uygurca kollan-, Kazakça koldan-. Türkçe, Tatarca ve Başkurtçadaki u'nun açıklaması bu çalışmada araştırılmadı. Clauson'da 13. yüzyıl öncesi tanık bulunamadı.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kullan-](../temel/kullan.md) | En çok topluluğun kullandığı | kullan | kullan |
+| [kullan-](../temel/kullan.md) | En çok kişinin anladığı | kullan | kullan |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # añla
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`añla.yaml`](añla.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`añla.yaml`](añla.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** anlamak
 - **Ana Türkçe:** *āŋla-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [anla](../temel/anla.yaml)
 - **Etimoloji:** *āŋ 'akıl, anlayış' + -la-. Eski Türkçede seyrek, olağan fiil uk- (Clauson); Kâşgarlı Oğuzlara bağlar. 13. yüzyıldan sonra yaygınlaşmış. Uygurca ve Sarı Uygurcada anlam 'işitmek'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [anla-](../temel/anla.md) | En çok topluluğun kullandığı | añla | añla |
+| [anla-](../temel/anla.md) | Ana Türkçe tahmini | añla | añla |
+| [anla-](../temel/anla.md) | En çok kişinin anladığı | añla | añla |
 
 ## Kapsam
 

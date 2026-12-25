@@ -1,6 +1,6 @@
 # silek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`silek.yaml`](silek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`silek.yaml`](silek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kirpik
 - **Köken:** belirsiz

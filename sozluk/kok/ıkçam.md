@@ -1,6 +1,6 @@
 # ıkçam
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıkçam.yaml`](ıkçam.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıkçam.yaml`](ıkçam.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Kuzey Altaycada "dar"
 - **Köken:** türkçe

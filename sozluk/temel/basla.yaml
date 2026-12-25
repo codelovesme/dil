@@ -1,0 +1,78 @@
+kavram: başla-
+ingilizce: begin, start
+anlam: Bir işe girişmek, bir şeyi yapmaya koyulmak.
+dogrulandi: false
+kokler:
+- kok: başla
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; northeuralex; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/başla.yaml).
+  tarihi:
+    otk: başla
+    xqa: başla
+    qwm: başla
+    chg: başla
+    eski-anadolu: başla
+  bicimler:
+    tur: başla
+    gag: başla
+    aze: başla
+    tuk: başla
+    crh: başla
+    kum: başla
+    krc: başlan
+    nog: basla
+    kaz: basta
+    kaa: basla
+    kir: başta
+    tat: başla
+    bak: başla
+    uzb: boşla
+    uig: başla
+    alt: başta
+    chv:
+      bicim: puşla
+      miras: true
+- kok: kiriş
+  koken: türkçe
+  kaynak: wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kiriş.yaml).
+  bicimler:
+    tat:
+      bicim: kereş
+      tercih: 0.5
+    kaz:
+      bicim: kiris
+      tercih: 0.5
+    kir:
+      bicim: kiriş
+      tercih: 0.5
+    uzb:
+      bicim: kiriş
+      tercih: 0.5
+    uig:
+      bicim: kiriş
+      tercih: 0.5
+    tur:
+      bicim: giriş
+      tercih: 0.5
+    aze:
+      bicim: giriş
+      tercih: 0.25
+    crh:
+      bicim: giriş
+      tercih: 0.25
+- kok: sağalaa
+  koken: belirsiz
+  kaynak: northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sağalaa.yaml).
+  bicimler:
+    sah: sağalaa
+- kok: egele
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/egele.yaml).
+  bicimler:
+    tyv: egele
+yok: []
+tarihi_yok: []

@@ -12,25 +12,25 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **er** | er | [er](../kok/er.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **aşşak** | aşşak | [abuçka](../kok/abuçka.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **er** | er | [er](../kok/er.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **er** | er | [er](../kok/er.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [er](../kok/er.md) (seviye 0), [koca](../kok/koca.md) (seviye 0), [abuçka](../kok/abuçka.md) (seviye 0), [öbögön](../kok/öbögön.md) (seviye 0), [kişi](../kok/kişi.md) (seviye 0), [küdegü](../kok/küdegü.md) (seviye 0), [kergen](../kok/kergen.md) (seviye 0), [akay](../kok/akay.md) (seviye 0), [bay](../kok/bay.md) (seviye 0), [ādam-koca](../kok/ādam-koca.md) (seviye 0), [yoldaş](../kok/yoldaş.md) (seviye 0), [refik](../kok/refik.md) (seviye 0), [mard](../kok/mard.md) (seviye 0), [kuziğı](../kok/kuziğı.md) (seviye 0), [xarsı](../kok/xarsı.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [er](../kok/er.md) | türkçe | 0.73 (*er*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~167 milyon (%86, *er*) | *ẹr |
+| [er](../kok/er.md) | türkçe | 0.73 (*er*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *er*) | *ẹr |
 | [koca](../kok/koca.md) | alıntı:fa | seçilemez | | | |  |
-| [abuçka](../kok/abuçka.md) | türkçe | -0.33 (*upăşka*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~44 milyon (%23, *aşak*) | *abučka |
-| [öbögön](../kok/öbögön.md) | belirsiz | seçilemez | | | |  |
-| [kişi](../kok/kişi.md) | türkçe | -0.38 (*kişi*) | Çuvaşça %0 | Oğuz kolu (3 hat) | ~47 milyon (%24, *kişi*) | *kiĺi |
-| [küdegü](../kok/küdegü.md) | türkçe | -0.40 (*küyeö*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~89 milyon (%46, *küyöö*) | *küdegü |
+| [abuçka](../kok/abuçka.md) | türkçe | -0.32 (*upăşka*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~35 milyon (%18, *aşnak*) | *abučka |
+| [öbögön](../kok/öbögön.md) | alıntı:mn | seçilemez | | | |  |
+| [kişi](../kok/kişi.md) | türkçe | -0.39 (*kişi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~63 milyon (%32, *kişi*) | *kiĺi |
+| [küdegü](../kok/küdegü.md) | türkçe | -0.39 (*küyeö*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~92 milyon (%47, *küyöö*) | *küdegü |
 | [kergen](../kok/kergen.md) | alıntı:mn | seçilemez | | | |  |
 | [akay](../kok/akay.md) | belirsiz | seçilemez | | | |  |
-| [bay](../kok/bay.md) | türkçe | -0.50 (*bay*) | Çuvaşça %0 | Nogayca (1 hat) | ~45 milyon (%23, *bay*) | *bāy |
+| [bay](../kok/bay.md) | türkçe | -0.49 (*bay*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~47 milyon (%24, *bay*) | *bāy |
 | [ādam-koca](../kok/ādam-koca.md) | alıntı:ar | seçilemez | | | |  |
 | [yoldaş](../kok/yoldaş.md) | türkçe | -0.45 (*yoldaş*) | Çuvaşça %0 | Türkmence (1 hat) | ~46 milyon (%24, *yoldaş*) |  |
 | [refik](../kok/refik.md) | alıntı:ar | seçilemez | | | |  |
@@ -38,6 +38,7 @@
 | [kuziğı](../kok/kuziğı.md) | belirsiz | seçilemez | | | |  |
 | [xarsı](../kok/xarsı.md) | belirsiz | seçilemez | | | |  |
 
+- ⚠ *abuçka* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'yaşlı adam'; 'koca' anlamı sonradan gelişmiştir (Clauson, madde avıçğa; ESTJa I 60). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 - ⚠ *küdegü* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'güveyi' (Clauson s. 703; Wiktionary *küdägü). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
 **Büyük topluluklarda *er* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Tuvaca %0, Tatarca %81, Başkurtça %81, Sibirya Tatarcası %83, Azerbaycan Türkçesi %88, Kaşkayca %88, Türkmence %88, Irak Türkmencesi %100, Horasan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Sahaca %100.
@@ -48,11 +49,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | er | aşşak | er |  |
-| &nbsp;&nbsp;**Oğur kolu** | *upăşka* (abuçka) | upăşka | *upăşka* (abuçka) |  |
+| **Türk dilleri** | er | er | er |  |
+| &nbsp;&nbsp;**Oğur kolu** | *upăşka* (abuçka) | *upăşka* (abuçka) | *upăşka* (abuçka) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | upăşka | upăşka | upăşka | upăşka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | upăşka | upăşka | upăşka | upăşka |
-| &nbsp;&nbsp;**Ortak Türkçe** | er | *er* (er) | er |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | er | er | er |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | här | här | här |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | här | här | här | här |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | er | är | er |  |
@@ -122,14 +123,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | är | är | är | är |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *aşak* (abuçka) | er | er |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | aşak ↑ | er ↑ | er ↑ | kuziğı |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | aşak | *aşşak* (abuçka) | *aşak* (abuçka) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | aşak | aşak | aşak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | aşak | er | *aşak* (abuçka) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | aşak | *aşak* (abuçka) | aşak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | aşak | aşak | aşak | aşak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | aşak | aşak | aşak | aşak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | aşşak | aşşak | *er* (er) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | *er* (er) | *er* (er) | er | er |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | aşşak | aşşak | *aşşak* (abuçka) | aşşak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | *er* (er) | *er* (er) | er | er |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | aşşak | er | *er* (er) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | *er* (er) | er | er | er |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | aşşak | *aşşak* (abuçka) | *aşşak* (abuçka) | aşşak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | *er* (er) | er | er | er |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *er* (er) | er | iri |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | iri | iri | iri | iri |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | iri | iri | iri | iri |
@@ -143,7 +144,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | er | koca (alıntı:fa) | abuçka | öbögön (belirsiz) | kişi | küdegü | kergen (alıntı:mn) | akay (belirsiz) | bay | ādam-koca (alıntı:ar) | yoldaş | refik (alıntı:ar) | mard (alıntı:fa) | kuziğı (belirsiz) | xarsı (belirsiz) |
+| Kol | Dil | Ağız | er | koca (alıntı:fa) | abuçka | öbögön (alıntı:mn) | kişi | küdegü | kergen (alıntı:mn) | akay (belirsiz) | bay | ādam-koca (alıntı:ar) | yoldaş | refik (alıntı:ar) | mard (alıntı:fa) | kuziğı (belirsiz) | xarsı (belirsiz) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  | upăşka |  |  |  |  |  |  |  |  |  |  |  |  |
 | Halaç kolu | Halaçça |  | här |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

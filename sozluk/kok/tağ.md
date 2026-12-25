@@ -1,6 +1,6 @@
 # tağ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tağ.yaml`](tağ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tağ.yaml`](tağ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "dağ"
 - **Ana Türkçe:** *tāg
@@ -8,6 +8,14 @@
 - **Kavramlar:** [dag](../temel/dag.yaml), [orman](../temel/orman.yaml)
 - **Etimoloji:** Ana Türkçe *tāg (uzun a: Halaççada iz). Oğuz'da dağ, Kıpçak'ta taw, Kırgızca too, Güney Sibirya'da tağ; Çuvaşça tu.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dağ](../temel/dag.md) | En çok topluluğun kullandığı | tağ | tağ |
+| [dağ](../temel/dag.md) | Ana Türkçe tahmini | tağ | tağ |
+| [dağ](../temel/dag.md) | En çok kişinin anladığı | tağ | tağ |
 
 ## Kapsam
 

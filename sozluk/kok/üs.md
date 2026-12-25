@@ -1,6 +1,6 @@
 # üs
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üs.yaml`](üs.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üs.yaml`](üs.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "yağ"
 - **Köken:** türkçe

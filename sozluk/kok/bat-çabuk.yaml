@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: bat-çabuk
+anlam: çabuk, hemen
+koken: türkçe
+ana_turkce: '*biāt'
+kavramlar:
+- cabuk
+etimoloji: 'Clauson: düşen şeyin sesini anlatan yansımadan ''çabucak''. StarLing Ana Türkçe *biāt kurar.'
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: bat, atif: 'Clauson 1972, madde 1 bat; TT VII 28, 28', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: bat, atif: 'Wilkens 2021, madde bat (schnell, sofort)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: bat, atif: 'Dankoff & Kelly 1985, dizin, madde bat 161', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: bat, atif: 'Clauson 1972, madde 1 bat; San. 119v. 13', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kir, bicim: bat, yazi: бат, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "fast"; apertium-tur-kir: hızlı', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uig, bicim: pat, yazi: پات, kaynak: apertium; starling, atif: 'apertium-tur-uig: hızlı; StarLing turcet, *biāt', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: uzb, bicim: bot, kaynak: starling, atif: 'StarLing turcet, *biāt', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tuk, bicim: bada, yazi: bāda, kaynak: starling, atif: 'StarLing turcet, *biāt', anlam: hemen, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tyv, bicim: pat, yazi: пат, kaynak: starling, atif: 'StarLing turcet, *biāt', anlam: son derece, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: pitĕ, yazi: питӗ, kaynak: starling, atif: 'StarLing turcet, *biāt', anlam: 'çok, pek', not: StarLing soru işaretiyle bağlar., kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  cjs: yerine tabırak (tavrak)
+  kim: yerine dıırak (tavrak)
+  kaz: yerine tez (tez-çabuk)
+  kaa: yerine tez (tez-çabuk)
+  bak: yerine tiz (tez-çabuk)
+  alt: yerine ıltam (yıldam)
+  sah: yerine türgän (türgen)
+  kdr: yerine terk (terk)
+  krc: yerine terk (terk)
+  aze: yerine tez (tez-çabuk)
+  nog: yerine tez (tez-çabuk)
+  kum: yerine tez (tez-çabuk)
+  crh: yerine tez (tez-çabuk)
+  tat: yerine tiz (tez-çabuk)
+  tur: yerine çabuk (çabuk)
+  gag: yerine çabuk (çabuk)
+tarihi_yok: {}

@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: uvtan
+anlam: utanmak
+koken: türkçe
+kavramlar:
+- utan
+etimoloji: uvut 'utanç' + -an-. Clauson'a göre erken dönemde utan- biçimine kısalmış. StarLing *ubut 'utanç'
+  altında verir; uya- (uyal-, uyat) ile karıştırılır ama ayrı köktür.
+kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-madde; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: uvtan, atif: 'Wilkens 2021, madde uvtan-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 12-13, metin: Atebetü'l-Hakayık, kaynak: clauson, bicim: uvtan, atif: 'Clauson 1972, madde uvtan-; At. 57', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: oguz, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: utan, boy: Oğuz, atif: 'Dankoff & Kelly 1985, dizin, madde utan- 108; Clauson 1972, madde uvtan-', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: uvtan, not: Nehcü'l-Feradis'te uftan-., atif: 'Clauson 1972, madde uvtan- (Kutb)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: oguz, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: uftan, boy: Türkmen, not: Ebû Hayyân kelimeyi Türkmenlere bağlar; Kıpçaklar için uyal- verir., atif: 'Clauson 1972, madde uvtan-; İd. 27', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: utan, kaynak: starling; wiktionary-sozluk; apertium, atif: 'StarLing turcet, *ubut; Wiktionary, ''be ashamed'' maddesinin çeviri tablosu; apertium-tur.tur.lexc: anlamı "shy"', denetim: {durum: dogrulandi, bicim: [starling, wiktionary-sozluk, apertium], anlam: [starling, wiktionary-sozluk, apertium]}}
+  - {dil: aze, bicim: utan, kaynak: starling; wiktionary-madde, atif: 'StarLing turcet, *ubut; Wiktionary, utanmaq maddesi', denetim: {durum: dogrulandi, bicim: [starling, wiktionary-madde], anlam: [starling, wiktionary-madde]}}
+  - {dil: tuk, bicim: utan, kaynak: starling, atif: 'StarLing turcet, *ubut', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: gag, bicim: utan, kaynak: starling, atif: 'StarLing turcet, *ubut', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: crh, bicim: utan, kaynak: apertium, atif: 'apertium-crh-tur: utan; apertium-crh.crh.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: chv, bicim: vătan, yazi: вӑтан, kaynak: apertium, atif: 'apertium-chv-tur: utan; sıkılmak; çekinmek; apertium-chv.chv.lexc: sözlükte var', not: 'Miras mı ödünç mü belli değil: söz başı v- ödünçlerde de görülür (vărman < Tatarca urman) ve Clauson Kazan Tatarcasında oftan- verir. Kökle bağını gösteren kaynak da okunmadı; ses bakımından utan- ile uyuşur.', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tat: yerine oyal (uya-utan)
+  bak: yerine oyal (uya-utan)
+  kaz: yerine uyal (uya-utan)
+  kaa: yerine uyal (uya-utan)
+  nog: yerine uyal (uya-utan)
+  krc: yerine uyal (uya-utan)
+  kdr: yerine uyal (uya-utan)
+  kum: yerine uyat (uya-utan)
+  kir: yerine uyal (uya-utan)
+  uzb: yerine uyal (uya-utan)
+  uig: yerine uyal (uya-utan)
+  alt: yerine uyal (uya-utan)
+  kjh: yerine uyat (uya-utan)
+  tyv: yerine ıyat (uya-utan)
+  sah: yerine saat (yas)
+tarihi_yok: {}

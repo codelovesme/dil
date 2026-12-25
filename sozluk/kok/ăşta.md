@@ -1,6 +1,6 @@
 # ăşta
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ăşta.yaml`](ăşta.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ăşta.yaml`](ăşta.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "nerede"
 - **Köken:** türkçe

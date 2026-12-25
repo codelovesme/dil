@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sarımsak** | sarımsak | [sarımsak](../kok/sarımsak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sarumsak** | sarımsak | [sarımsak](../kok/sarımsak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sarumsak** | sarumsak | [sarımsak](../kok/sarımsak.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **sarımsak** | sarımsak | [sarımsak](../kok/sarımsak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sarımsak](../kok/sarımsak.md) (seviye 0), [çesnok](../kok/çesnok.md) (seviye 0), [sīr](../kok/sīr.md) (seviye 0), [mañır](../kok/mañır.md) (seviye 0), [sasık-pıyaz](../kok/sasık-pıyaz.md) (seviye 0), [koş-soguna](../kok/koş-soguna.md) (seviye 0), [suanda](../kok/suanda.md) (seviye 0), [ıxra](../kok/ıxra.md) (seviye 0), [uskum](../kok/uskum.md) (seviye 0), [pağırğan](../kok/pağırğan.md) (seviye 0), [çama-sarımsak](../kok/çama-sarımsak.md) (seviye 0), [çoçunaax](../kok/çoçunaax.md) (seviye 0), [sañsirik](../kok/sañsirik.md) (seviye 0) |
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sarımsak](../kok/sarımsak.md) | türkçe | 0.77 (*sarımsak*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~188 milyon (%97, *sarımsak*) | *sarïmsak |
+| [sarımsak](../kok/sarımsak.md) | türkçe | 0.75 (*sarımsak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~188 milyon (%97, *sarımsak*) | *sarïmsak |
 | [çesnok](../kok/çesnok.md) | alıntı:ru | seçilemez | | | |  |
 | [sīr](../kok/sīr.md) | alıntı:fa | seçilemez | | | |  |
 | [mañır](../kok/mañır.md) | alıntı:mn | seçilemez | | | |  |
 | [sasık-pıyaz](../kok/sasık-pıyaz.md) | alıntı:fa | seçilemez | | | |  |
-| [koş-soguna](../kok/koş-soguna.md) | türkçe | -0.45 (*koş soguna*) | Çuvaşça %0 | Tuvaca (1 hat) | ~21 milyon (%11, *koş soguna*) |  |
+| [koş-soguna](../kok/koş-soguna.md) | türkçe | -0.44 (*koş soguna*) | Çuvaşça %0 | Tuvaca (1 hat) | ~4 milyon (%2, *koş soguna*) |  |
 | [suanda](../kok/suanda.md) | belirsiz | seçilemez | | | |  |
 | [ıxra](../kok/ıxra.md) | belirsiz | seçilemez | | | |  |
 | [uskum](../kok/uskum.md) | belirsiz | seçilemez | | | |  |

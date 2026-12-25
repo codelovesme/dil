@@ -1,6 +1,6 @@
 # atır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`atır.yaml`](atır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`atır.yaml`](atır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** öküz
 - **Köken:** belirsiz

@@ -11,8 +11,8 @@
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tilki** | tilki | [tilkü](../kok/tilkü.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tilkü** | tilki | [tilkü](../kok/tilkü.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tülkü** | tülkü | [tilkü](../kok/tilkü.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tilkü** | tilkü | [tilkü](../kok/tilkü.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tilki** | tilki | [tilkü](../kok/tilkü.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tilkü](../kok/tilkü.md) (seviye 0), [sahıl](../kok/sahıl.md) (seviye 0), [rūbā](../kok/rūbā.md) (seviye 0) |
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tilkü](../kok/tilkü.md) | türkçe | 1.00 (*tilki*) | Sahaca %0 | Ana Türkçe (2 hat) | ~182 milyon (%94, *tilki*) | *tilkü |
-| [sahıl](../kok/sahıl.md) | türkçe | -0.41 (*sahıl*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *sahıl*) | *yāĺïl |
+| [tilkü](../kok/tilkü.md) | türkçe | 1.00 (*tülkü*) | Sahaca %0 | Ana Türkçe (2 hat) | ~182 milyon (%94, *tilki*) | *tilkü |
+| [sahıl](../kok/sahıl.md) | türkçe | -0.41 (*sahıl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *sahıl*) | *yāĺïl |
 | [rūbā](../kok/rūbā.md) | alıntı:fa | seçilemez | | | |  |
 
 - ⚠ Halaçça'daki *tilkü* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 
-**Büyük topluluklarda *tilki* biçiminin anlaşılırlığı:** Sahaca %0, Sibirya Tatarcası %80, Çuvaşça %82, Azerbaycan Türkçesi %85, Irak Türkmencesi %85, Tatarca %85, Başkurtça %85, Kumukça %85, Karaçay-Malkarca %85, Kırgızca %85, Uygurca %85, Tuvaca %90, Horasan Türkçesi %92, Karakalpakça %92, Kazakça %93, Özbekçe %93, Türkiye Türkçesi %100, Gagavuzca %100, Kaşkayca %100, Türkmence %100, Kırım Tatarcası %100.
+**Büyük topluluklarda *tülkü* biçiminin anlaşılırlığı:** Sahaca %0, Çuvaşça %75, Tuvaca %75, Türkiye Türkçesi %85, Gagavuzca %85, Kaşkayca %85, Türkmence %85, Kırım Tatarcası %85, Sibirya Tatarcası %85, Tatarca %88, Özbekçe %88, Başkurtça %90, Horasan Türkçesi %92, Karakalpakça %92, Kazakça %93, Uygurca %93, Azerbaycan Türkçesi %100, Irak Türkmencesi %100, Kumukça %100, Karaçay-Malkarca %100, Kırgızca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -36,7 +36,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tilki | tilkü | tilki |  |
+| **Türk dilleri** | tülkü | tilkü | tilki |  |
 | &nbsp;&nbsp;**Oğur kolu** | tilĕ | tilĕ | tilĕ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | tilĕ | tilĕ | tilĕ | tilĕ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tilĕ | tilĕ | tilĕ | tilĕ |

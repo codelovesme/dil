@@ -1,6 +1,6 @@
 # koğuş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`koğuş.yaml`](koğuş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`koğuş.yaml`](koğuş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boş, kovuk
 - **Ana Türkçe:** *koguĺ

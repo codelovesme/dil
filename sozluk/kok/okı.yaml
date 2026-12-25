@@ -6,10 +6,11 @@ ana_turkce: '*okï-'
 kavramlar:
 - oku
 - ogren
+- cagir
 etimoloji: Ana Türkçe *okï- 'çağırmak, okumak' (Clauson s. 79; Wilkens okı-; Wiktionary). Kuzey ve
   Orta Asya dillerinde 'öğrenim görmek' anlamı da vardır. Sahaca aax başka köktendir (say-).
 kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; northeuralex; wiktionary-ana-turkce; tdk-portal;
-  nisanyan
+  nisanyan; dankoff-kelly; yeni-tarama-sozlugu
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: okı, kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon, atif: 'Clauson s. 79; Wilkens 2021, madde okı-; Elegant Lexicon, "read": okı', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca, elegant-lexicon], anlam: [clauson, wilkens-eski-uygurca, elegant-lexicon]}}
@@ -40,6 +41,11 @@ taniklar:
   - {dil: kerkuk, bicim: oxu, yazi: oḫṷ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": oḫṷ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: ili, bicim: oku, yazi: ȯqu̇, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": ȯqu̇', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: uzb, bicim: öki, yazi: oʻqi, kaynak: northeuralex; elegant-lexicon; apertium; tatoeba; universal-dependencies; wiktionary-ana-turkce, atif: 'NorthEuraLex ''read'': o''qimoq; Elegant Lexicon, "read": oʻqi; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 1 kez; UD_Uzbek-UzUDT/UT: baş biçim; Wiktionary Reconstruction:Proto-Turkic/okï-; sayfanın kaynakları: clauson, estja, rasanen', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, tatoeba, universal-dependencies, wiktionary-ana-turkce], anlam: [northeuralex, elegant-lexicon, wiktionary-ana-turkce]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: okı, atif: 'Wilkens 2021, madde okı-', anlam: 'çağırmak, davet etmek; okumak', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: okı, atif: 'DLT III 254; Dankoff & Kelly 1985, dizin, madde okı- 556', anlam: çağırmak; okumak, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: okı, atif: 'Clauson 1972, madde 1 okı:-; KB 75, 257', anlam: 'çağırmak, seslenmek; okumak', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: oku, atif: 'Tarama Sözlüğü, madde okumak 1', anlam: 'çağırmak, davet etmek', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: sah, bicim: uguy, yazi: угуй, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''call'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/okï-', anlam: 'çağırmak, davet etmek', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
 
 yok: {}
 tarihi_yok: {}

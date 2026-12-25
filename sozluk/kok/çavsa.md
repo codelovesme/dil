@@ -1,6 +1,6 @@
 # çavsa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çavsa.yaml`](çavsa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çavsa.yaml`](çavsa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dirsek
 - **Köken:** belirsiz

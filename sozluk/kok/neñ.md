@@ -1,6 +1,6 @@
 # neñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`neñ.yaml`](neñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`neñ.yaml`](neñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şey; (olumsuzla) hiç
 - **Ana Türkçe:** *nǟŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [hic](../temel/hic.yaml)
 - **Etimoloji:** Eski Türkçe neŋ 'şey'; Göktürkçe ve Eski Uygurcada olumsuz fiille 'hiç' (Clauson s. 778; ne: ile ilişkilendirir). Karahanlıcada yalnız 'şey, mal' anlamı vardır. Bugün yalnız Salarcada ve belki Çuvaşçada kalmıştır; hiç'e karşı bulduğumuz tek Türkçe adaydır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [hiç](../temel/hic.md) | En çok topluluğun kullandığı | nim | nim |
+| [hiç](../temel/hic.md) | Ana Türkçe tahmini | neñ | neñ |
+| [hiç](../temel/hic.md) | En çok kişinin anladığı | nañ | nañ |
 
 ## Kapsam
 

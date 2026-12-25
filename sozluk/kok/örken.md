@@ -1,6 +1,6 @@
 # örken
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`örken.yaml`](örken.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`örken.yaml`](örken.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ip" (Kuman)
 - **Köken:** türkçe

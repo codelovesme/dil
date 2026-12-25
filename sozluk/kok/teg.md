@@ -1,6 +1,6 @@
 # teg
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teg.yaml`](teg.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teg.yaml`](teg.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gibi
 - **Ana Türkçe:** *teg
@@ -8,6 +8,12 @@
 - **Kavramlar:** [gibi](../temel/gibi.yaml)
 - **Etimoloji:** Eski Türkçenin 'dört eski edatından' biri (Clauson s. 475). Clauson'a göre güneybatı dışındaki bütün öbeklerde yaşar; çoğu dilde ekleşmiştir (-dek, -dey).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gibi](../temel/gibi.md) | Ana Türkçe tahmini | teg | teg |
 
 ## Kapsam
 

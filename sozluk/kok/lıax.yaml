@@ -4,8 +4,9 @@ anlam: kelebek
 koken: belirsiz
 kavramlar:
 - kelebek
-etimoloji: Sahaca lıax, Dolganca lax 'kelebek'. Kökeni baktığımız kaynaklarda bulunamadı.
-kaynak: elegant-lexicon; northeuralex
+etimoloji: Sahaca lıax, Dolganca lax 'kelebek'. Wiktionary (лыах maddesi) Mansice loarx ile ilgili olabileceğini
+  söyler; doğrulayan ikinci kaynak bulunamadı.
+kaynak: elegant-lexicon; northeuralex; wiktionary-madde
 
 taniklar:
   - {dil: dlg, bicim: lax, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "butterfly": lax', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

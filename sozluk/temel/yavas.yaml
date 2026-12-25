@@ -1,0 +1,142 @@
+kavram: yavaş
+ingilizce: slow
+anlam: Hızı az olan; hızlı olmayan.
+dogrulandi: false
+kokler:
+- kok: akru
+  koken: türkçe
+  ana_turkce: '*(i)akuru-'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; yeni-tarama-sozlugu;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/akru.yaml).
+  tarihi:
+    otk: akuru
+    xqa: akru
+    qwm: akrın
+    chg: akrun
+    eski-anadolu: arkun
+  bicimler:
+    kaz: akırın
+    kaa: akırın
+    kir:
+      bicim: akırın
+      tercih: 0.5
+    krc: akırın
+    crh:
+      bicim: akırın
+      tercih: 0.5
+    tat: äkren
+    bak: akrın
+    kdr: arkıtın
+    alt: akkırın
+    kjh: aaırın
+    cjs: ağırın
+    sah:
+      bicim: orğuuy
+      tercih: 0.5
+- kok: yavaş
+  koken: türkçe
+  ana_turkce: '*jabaĺ'
+  kaynak: clauson; wilkens-eski-uygurca; starling; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yavaş.yaml).
+  bicimler:
+    tur: yavaş
+    aze: yavaş
+    gag: yavaş
+    crh: yavaş
+    tuk:
+      bicim: yuvaş
+      tercih: 0.5
+    kum:
+      bicim: yavaş
+      tercih: 0.5
+- kok: ağır
+  koken: türkçe
+  ana_turkce: '*agïr'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly;
+    dts; bulut-idrak; nehcul-feradis-eckmann; senglah-heyet; toparli-kipcak; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ağır.yaml).
+  bicimler:
+    tur:
+      bicim: ağır
+      tercih: 0.5
+- kok: uzak
+  koken: türkçe
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu; starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uzak.yaml).
+  bicimler:
+    chv:
+      bicim: vărax
+      tercih: 0.5
+      miras: true
+- kok: asta
+  koken: alıntı:fa
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/asta.yaml).
+  bicimler:
+    uzb: asta
+    uig: asta
+    aze:
+      bicim: asta
+      tercih: 0.5
+    kum: asta
+    tuk:
+      bicim: assa
+      tercih: 0.5
+- kok: sekin
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sekin.yaml).
+  bicimler:
+    uzb:
+      bicim: sekin
+      tercih: 0.5
+- kok: jay-yavaş
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/jay-yavaş.yaml).
+  bicimler:
+    kir: jay
+    kaz:
+      bicim: jay
+      tercih: 0.5
+    kaa:
+      bicim: jay
+      tercih: 0.5
+    bak:
+      bicim: yay
+      tercih: 0.5
+- kok: bayau
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bayau.yaml).
+  bicimler:
+    kaz:
+      bicim: bayau
+      tercih: 0.5
+- kok: hayal-yavaş
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hayal-yavaş.yaml).
+  bicimler:
+    tuk: hayal
+- kok: bıtaan
+  koken: alıntı:mn
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bıtaan.yaml).
+  bicimler:
+    sah: bıtaan
+- kok: oojum
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/oojum.yaml).
+  bicimler:
+    tyv: oojum
+- kok: xullen
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/xullen.yaml).
+  bicimler:
+    chv: xullen
+yok: []
+tarihi_yok: []

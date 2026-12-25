@@ -1,6 +1,6 @@
 # zaˁīfa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`zaˁīfa.yaml`](zaˁīfa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`zaˁīfa.yaml`](zaˁīfa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
 - **Köken:** alıntı:ar

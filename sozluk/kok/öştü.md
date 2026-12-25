@@ -1,6 +1,6 @@
 # öştü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`öştü.yaml`](öştü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`öştü.yaml`](öştü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Şor ve Tofacada "omuz"
 - **Köken:** türkçe

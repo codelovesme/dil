@@ -1,6 +1,6 @@
 # yaşın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaşın.yaml`](yaşın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaşın.yaml`](yaşın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek, yıldırım
 - **Ana Türkçe:** *yaĺčïn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [simsek](../temel/simsek.yaml)
 - **Etimoloji:** Ana Türkçe *yaĺčïn 'şimşek' (Wiktionary, йәшен maddesi); yaşu- 'parıldamak' fiilindendir (Clauson s. 979).
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [şimşek](../temel/simsek.md) | En çok topluluğun kullandığı | yaşın | yaşın |
+| [şimşek](../temel/simsek.md) | Ana Türkçe tahmini | yaşın | yaşın |
+| [şimşek](../temel/simsek.md) | En çok kişinin anladığı | yaşın | yaşın |
 
 ## Kapsam
 

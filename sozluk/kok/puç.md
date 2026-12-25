@@ -1,6 +1,6 @@
 # puç
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`puç.yaml`](puç.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`puç.yaml`](puç.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** boş
 - **Köken:** belirsiz

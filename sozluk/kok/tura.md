@@ -1,16 +1,23 @@
 # tura
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tura.yaml`](tura.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tura.yaml`](tura.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "ev; kale"
 - **Köken:** türkçe
-- **Kavramlar:** [ev](../temel/ev.yaml)
-- **Etimoloji:** tura 'kale, sığınak'; Hakasça ve Güney Altaycada 'ev'.
+- **Kavramlar:** [ev](../temel/ev.yaml), [sehir](../temel/sehir.yaml)
+- **Etimoloji:** Karahanlıca tura 'siper, sığınılacak yer; kale' (Kâşgarlı); kuzeydoğu dillerinde 'şehir', sonra 'ev' (Clauson, 2 tura:). Wiktionary Hakasça ve Altayca biçimleri Rusça tura 'kule' sözünden sayar; 11. yüzyıl tanığı daha eski olduğu için Clauson'un açıklaması yeğlendi.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [şehir, kent](../temel/sehir.md) | En çok topluluğun kullandığı | tura | tura |
+| [şehir, kent](../temel/sehir.md) | En çok kişinin anladığı | tura | tura |
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 1/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓2**
+**seviye 0 · diller 27/40 · ağızlar 1/89 · duraklar 0/7 · tanık 8 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓3 ◐5**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -30,10 +37,15 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Kıpçak kolu | Sibirya Tatarcası |  | **tora** | тора | şehir | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak | Wiktionary (тура) bu sözleri Rusça tura 'kule'den alıntı sayar; Clauson 2 tura 'siper, sığınak' sözünün devamı sayar. Çelişki kökün bütün 'şehir' tanıklarını ilgilendirir. |
 | Kıpçak kolu | Güney Altayca |  | **tura** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Kıpçak kolu | Güney Altayca |  | **tura** | тура | şehir; ev | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ✓ doğrulandı |  |
 | Sibirya kolu | Hakasça |  | **tura** | тура |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Sibirya kolu | Hakasça |  | **tura** | тура | şehir (eski); ev | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak |  |
+| Sibirya kolu | Şorca |  | **tura** | тура | şehir | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **tura** | тура | şehir; ev | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **tura** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine ü (eb) |
-| | Kuzey Altayca | | — | | | | | kök yok: yerine üy (eb) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine ev (eb) |
 | | Başkurtça | | — | | | | | kök yok: yerine öy (eb) |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine ev (eb) |
@@ -49,7 +61,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Nogayca | | — | | | | | kök yok: yerine üy (eb) |
 | | Salarca | | — | | | | | kök yok: yerine öy (eb) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine üy (eb) |
-| | Şorca | | — | | | | | kök yok: yerine em (eb) |
 | | Tatarca | | — | | | | | kök yok: yerine öy (eb) |
 | | Tofaca | | — | | | | | kök yok: yerine öğ (eb) |
 | | Türkiye Türkçesi | | — | | | | | kök yok: yerine ev (eb) |
@@ -60,6 +71,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 2 tanık
+- [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 5 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık

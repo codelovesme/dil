@@ -1,0 +1,34 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: puskil
+anlam: komşu
+koken: belirsiz
+kavramlar:
+- komsu
+etimoloji: Baktığımız kaynaklarda kökeni bulunamadı.
+kaynak: apertium
+
+taniklar:
+  - {dil: chv, bicim: puskil, yazi: пускил, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: komşu; apertium-chv-tat: күрше', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  tur: yerine komşu (konşı)
+  aze: yerine konşu (konşı)
+  tuk: yerine goñşı (konşı)
+  gag: yerine komşu (konşı)
+  crh: yerine komşu (konşı)
+  kum: yerine xonşu (konşı)
+  krc: yerine xonşu (konşı)
+  kdr: yerine konşı (konşı)
+  nog: yerine koñısı (konşı)
+  kaa: yerine koñsı (konşı)
+  kaz: yerine körşi (körşi)
+  kir: yerine koşuna (konşı)
+  uzb: yerine köşni (konşı)
+  uig: yerine koşna (konşı)
+  kjh: yerine xoncıx (konşı)
+  tat: yerine kürşe (körşi)
+  bak: yerine kürşe (körşi)
+  alt: yerine körüş (körşi)
+  sah: yerine ıal (ağıl)
+  tyv: yerine koja (koja-komşu)
+tarihi_yok: {}

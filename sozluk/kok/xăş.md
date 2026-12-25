@@ -1,6 +1,6 @@
 # xăş
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xăş.yaml`](xăş.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xăş.yaml`](xăş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bazı
 - **Köken:** türkçe

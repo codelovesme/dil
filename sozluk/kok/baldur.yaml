@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: baldur
+anlam: erken, önce
+koken: belirsiz
+kavramlar:
+- erken
+etimoloji: Yeni Uygurca günlük söz. DLT'de bir kez geçen baldır 'ilkbahar başında, ilk fırsatta yapılan
+  (ekin, kuzu)' ile ilgili olabilir (Clauson, 2 baldır), ama bu bağı kuran kaynak görülmedi.
+kaynak: wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: uig, bicim: baldur, yazi: بالدۇر, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''early'' maddesinin çeviri tablosu; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+
+yok:
+  kaz: yerine erte (erte)
+  kir: yerine erte (erte)
+  kaa: yerine erte (erte)
+  nog: yerine erte (erte)
+  kum: yerine erte (erte)
+  krc: yerine ertde (erte)
+  crh: yerine erte (erte)
+  kdr: yerine erte (erte)
+  tat: yerine irtä (erte)
+  bak: yerine irtä (erte)
+  uzb: yerine erta (erte)
+  alt: yerine erte (erte)
+  tyv: yerine erte (erte)
+  ybe: yerine erte (erte)
+  sah: yerine erdä (erte)
+  tur: yerine erken (er-erken)
+  aze: yerine erkän (er-erken)
+  gag: yerine erken (er-erken)
+  tuk: yerine ir (er-erken)
+  slr: yerine er (er-erken)
+  chv: yerine ir (er-erken)
+  dlg: yerine erçin (er-erken)
+tarihi_yok: {}

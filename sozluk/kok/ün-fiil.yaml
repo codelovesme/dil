@@ -15,6 +15,7 @@ taniklar:
   - {atif: 'malov1957, tenisev1966', bicim: ün, dil: ybe, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; UD_Yakut-YKTDT: baş biçim', bicim: üün, dil: sah, kaynak: savelyev-turkic; apertium; universal-dependencies, yazi: үүн-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {dil: tyv, bicim: ün, yazi: үнер, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "уходить, выходить"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kim, bicim: ün, kaynak: savelyev-turkic, atif: rassadin1971;rassadin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine ös (ös)
@@ -34,7 +35,6 @@ yok:
   nog: yerine ös (ös)
   cjs: yerine ös (ös)
   tat: yerine üs (ös)
-  kim: yerine ös (ös)
   tuk: yerine ös (ös)
   uig: yerine ös (ös)
   uzb: yerine ös (ös)

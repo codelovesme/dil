@@ -60,7 +60,8 @@ kokler:
 - kok: sana
   koken: türkçe
   ana_turkce: '*sana-'
-  kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; elegant-lexicon
+  kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; elegant-lexicon; wiktionary-madde; northeuralex;
+    apertium
   not: Tanıklar sözlük maddesinde (sozluk/kok/sana.yaml).
   bicimler:
     clw: sana

@@ -1,0 +1,31 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: as
+anlam: asmak
+koken: türkçe
+ana_turkce: '*as-'
+kavramlar:
+- pisir
+etimoloji: Ana Türkçe *as- 'asmak'. Kazakçada 'yemek pişirmek' (ет асу) anlamını da almıştır.
+kaynak: clauson; starling; apertium; northeuralex
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: as, atif: 'Clauson 1972, madde as-', anlam: asmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaz, bicim: as, yazi: ас, kaynak: apertium; northeuralex, atif: 'apertium-kaz.kaz.lexc: anlamı "prepare food"; apertium-rus-kaz: варить; NorthEuraLex 961_boil', anlam: '(et, yemek) pişirmek', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [apertium, northeuralex]}}
+
+yok:
+  tur: yerine pişir (bışur)
+  aze: yerine bişir (bışur)
+  tuk: yerine bişir (bışur)
+  crh: yerine pişir (bışur)
+  kum: yerine bişir (bışur)
+  kaa: yerine pisir (bışur)
+  kir: yerine bışır (bışur)
+  tat: yerine peşer (bışur)
+  bak: yerine beşer (bışur)
+  uzb: yerine pişir (bışur)
+  uig: yerine pişur (bışur)
+  alt: yerine bıjır (bışur)
+  tyv: yerine dül (dül)
+  sah: yerine buhar (bışur)
+  chv: yerine pĕşer (bışur)
+tarihi_yok: {}

@@ -56,6 +56,7 @@ taniklar:
   - {atif: 'baskakov1968, khamzajev1968', bicim: yağ, dil: tuk, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: yoğ, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim', bicim: sıa, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, yazi: сыа, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: yağ, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine may (may)
@@ -66,6 +67,5 @@ yok:
   kum: yerine may (may)
   nog: yerine may (may)
   tat: yerine may (may)
-  uig: yerine may (may)
   tyv: yerine üs (üs)
 tarihi_yok: {}

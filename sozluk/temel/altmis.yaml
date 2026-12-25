@@ -1,0 +1,49 @@
+kavram: altmış
+ingilizce: sixty
+anlam: Altı kere on; 60 sayısı.
+dogrulandi: false
+kokler:
+- kok: altmış
+  koken: türkçe
+  ana_turkce: '*altmïĺ'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; gronbech-kuman; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/altmış.yaml).
+  tarihi:
+    otk: altmış
+    qwm: altmış
+  bicimler:
+    tur: altmış
+    aze: altmış
+    tuk: altmış
+    gag: altmış
+    crh: altmış
+    kum: altmış
+    krc: altmış
+    nog: alpıs
+    kaz: alpıs
+    kaa: alpıs
+    kir: altımış
+    tat: altmış
+    bak: altmış
+    uzb: oltmiş
+    uig: atmiş
+    chv:
+      bicim: utmăl
+      miras: true
+    klj: altmış
+    slr: altımış
+- kok: altı on
+  koken: türkçe
+  ana_turkce: '*altï ōn'
+  kaynak: wiktionary-ana-turkce; clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/altı on.yaml).
+  bicimler:
+    sah: alta uon
+    dlg: alta uon
+    kim: alton
+    tyv: aldan
+    kjh: alton
+    cjs: alton
+    alt: altan
+yok: []
+tarihi_yok: []

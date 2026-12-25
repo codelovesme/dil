@@ -1,0 +1,127 @@
+kavram: sağlıklı, sağ
+ingilizce: healthy
+anlam: Hastalığı olmayan.
+dogrulandi: false
+kokler:
+- kok: sağ
+  koken: türkçe
+  ana_turkce: '*sāg'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; starling; clauson; gronbech-kuman; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sağ.yaml).
+  tarihi:
+    xqa: sağ
+    qwm: sağ
+    chg: sağ
+    eski-anadolu: sağ
+  bicimler:
+    tur: sağlıklı
+    aze: sağlam
+    gag: saa
+    crh: sağlam
+    tuk: sağ
+    slr: sıx
+    klj: sağ
+    kum: sav
+    krc: sau
+    kdr: saw
+    nog: sav
+    kaz: sau
+    kaa: saw
+    kir: soo
+    alt: su
+    atv: sag
+    tat: sau
+    bak: hau
+    uzb: soğlom
+    uig: sağlam
+    ybe: sağ
+    chv:
+      bicim: sıvă
+      miras: true
+- kok: esen
+  koken: türkçe
+  ana_turkce: '*esen'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-sozluk; yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/esen.yaml).
+  tarihi:
+    otk: esen
+    xqa: esen
+    qwm: esen
+    chg: esen
+    eski-anadolu: esen
+  bicimler:
+    tur:
+      bicim: esen
+      tercih: 0.25
+    krc:
+      bicim: esen
+      tercih: 0.5
+    kum:
+      bicim: esen
+      tercih: 0.25
+    kir:
+      bicim: esen
+      tercih: 0.25
+    tat:
+      bicim: isän
+      tercih: 0.5
+    bak:
+      bicim: isän
+      tercih: 0.5
+    alt:
+      bicim: ezen
+      tercih: 0.5
+    kjh: izen
+    uzb:
+      bicim: eson
+      tercih: 0.25
+- kok: katığ
+  koken: türkçe
+  ana_turkce: '*katïg'
+  kayma: Asıl anlamı 'katı, sert' (Wiktionary, кадык ve кадыг maddeleri; sözlükteki katığ maddesinin kaynakları).
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir;
+    bulut-idrak; nehcul-feradis-eckmann; toparli-kipcak; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/katığ.yaml).
+  bicimler:
+    tyv: kadık
+- kok: selamet
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; apertium; clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/selamet.yaml).
+  bicimler:
+    tuk:
+      bicim: salaamatlı
+      tercih: 0.5
+    tat:
+      bicim: sälamät
+      tercih: 0.5
+    bak:
+      bicim: sälamät
+      tercih: 0.5
+    kaz:
+      bicim: sälemet
+      tercih: 0.25
+- kok: taza
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/taza.yaml).
+  bicimler:
+    tat:
+      bicim: taza
+      tercih: 0.25
+- kok: doruobay
+  koken: alıntı:ru
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/doruobay.yaml).
+  bicimler:
+    sah: doruobay
+- kok: çebdik
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çebdik.yaml).
+  bicimler:
+    sah:
+      bicim: çebdik
+      tercih: 0.5
+yok: []
+tarihi_yok: []

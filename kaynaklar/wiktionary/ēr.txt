@@ -1,0 +1,37 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Unrelated to {{m|trk-pro|*ärkän|t=while}}, which is from {{m|trk-pro|*är-|t=to be}}.<ref>{{R:trk:Clauson|entry=erken|page=224}}</ref>
+
+===Adverb===
+{{head|trk-pro|adverb}}
+
+# [[early]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Derived terms====
+* {{l|trk-pro|*ērtä|t=morning}}
+
+====Descendants====
+* Oghur:
+** {{desc|xbo-vol|*ار|ارلا|tr=er|tr2=erle}}
+*** {{desc|cv|ир|ирлесе}}
+*** {{desc|mhr|эр|t=morning|bor=1}}
+* {{desc|trk-cmn-pro}}
+{{top3}}
+* Oghuz:
+** {{desctree|trk-oat|ایر|tr=ẹr}}
+** {{desc|slr|er}}
+** {{desc|tk|īr|īrki}}
+{{bottom}}
+
+===References===
+{{reflist}}
+* {{R:trk:Clauson|pages=202-203}}
+* {{R:trk:ESTJa|vol=I|pages=302-306, 369-370}}
+* {{R:trk:SIGTJa|page=79}}
+* {{R:trk:VEWT|page=46}}
+* {{R:trk-pro:SDM|*ẹ̄r|304}}

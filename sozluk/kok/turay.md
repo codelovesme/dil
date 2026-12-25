@@ -1,6 +1,6 @@
 # turay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`turay.yaml`](turay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`turay.yaml`](turay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tofacada "yarın"
 - **Köken:** türkçe

@@ -5,7 +5,7 @@
 - **Anlam:** Birinci çoğul kişi istek eki (alalım).
 - **İngilizce:** 1pl optative
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %45 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %46 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-alım](../kok/ek-alım.md) | türkçe | -0.14 (*alı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~152 milyon (%78, *alım*) |  |
-| [ek-ayık](../kok/ek-ayık.md) | türkçe | 0.07 (*ayık*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~114 milyon (%59, *ayık*) |  |
-| [ek-aylı](../kok/ek-aylı.md) | türkçe | -0.24 (*aylik*) | Çuvaşça %0 | Karluk kolu (2 hat) | ~106 milyon (%55, *ayli*) |  |
-| [ek-ak-aze](../kok/ek-ak-aze.md) | türkçe | -0.41 (*ak*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *ak*) |  |
-| [ek-ar-chv](../kok/ek-ar-chv.md) | türkçe | -0.31 (*ar*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ar*) |  |
+| [ek-alım](../kok/ek-alım.md) | türkçe | -0.16 (*alı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~151 milyon (%78, *alım*) |  |
+| [ek-ayık](../kok/ek-ayık.md) | türkçe | 0.04 (*ayık*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~117 milyon (%60, *ayık*) |  |
+| [ek-aylı](../kok/ek-aylı.md) | türkçe | -0.20 (*aylik*) | Çuvaşça %0 | Karluk kolu (2 hat) | ~105 milyon (%54, *ayli*) |  |
+| [ek-ak-aze](../kok/ek-ak-aze.md) | türkçe | -0.40 (*ak*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *ak*) |  |
+| [ek-ar-chv](../kok/ek-ar-chv.md) | türkçe | -0.30 (*ar*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ar*) |  |
 
 - ⚠ **Canlandırma:** *ek-ayık* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

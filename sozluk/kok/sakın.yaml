@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*sakïn-'
 kavramlar:
 - dusun
+- ozle
 etimoloji: sakın- 'düşünmek, özlemek' (sak 'uyanık' ile). Eski Uygurcadan beri; Karay, Hakas,
   Tofa, Sarı Uygur dillerinde 'düşünmek'; Türkiye Türkçesinde 'sakınmak'.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; starling; clauson; apertium; wiktionary-madde
 
 taniklar:
   - dil: qwm
@@ -33,28 +34,32 @@ taniklar:
   - {atif: doerfer1980, bicim: san, dil: klj, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'malov1957, tenisev1966', bicim: sakın, dil: ybe, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'rassadin1971, rassadin2005', bicim: sağın, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: sağın, yazi: сағын, kaynak: apertium; starling, atif: 'apertium-kaz.kaz.lexc: anlamı "miss"; apertium-kaz-rus: скучать; StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kaa, bicim: sağın, yazi: saǵın, kaynak: apertium; starling, atif: 'apertium-kaz-kaa: сағын; StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: nog, bicim: sağın, kaynak: starling, atif: 'StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: krc, bicim: sağın, yazi: сагъын, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "скучать"', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kum, bicim: sağın, yazi: сагъын, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "скучать"; StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kdr, bicim: sağın, kaynak: starling, atif: 'StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kir, bicim: sagın, yazi: сагын, kaynak: apertium; starling, atif: 'apertium-kir-tur: özle; StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tat, bicim: sagın, yazi: сагын, kaynak: apertium; starling, atif: 'apertium-tat.tat.lexc: anlamı "miss"; apertium-tat-rus: скучать; StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: bak, bicim: hağın, yazi: һағын, kaynak: starling, atif: 'StarLing turcet, *siāk-', anlam: özlemek, not: apertium-tat-bak сағын yazar; Başkurtçada söz başı h- StarLing'dendir., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: uzb, bicim: sogin, kaynak: apertium; starling, atif: 'apertium-uzb.uzb.lexc: anlamı "to miss"; apertium-tur-uzb: özle; StarLing turcet, *siāk-', anlam: özlemek, not: Yazı dilinde sogʻin-., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: uig, bicim: seğin, yazi: سېغىن, kaynak: apertium; starling, atif: 'apertium-uig-tur: özle; StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: tuk, bicim: sağın, kaynak: starling, atif: 'StarLing turcet, *siāk-', anlam: özlemek, not: 'Clauson Türkmence sa:ğın- için ''durup düşünmek'' der; Türkmencede asıl kelime denetlenmeli.', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kjh, bicim: sağın, kaynak: starling, atif: 'StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: sagın, yazi: сагын, kaynak: wiktionary-madde, atif: 'Wiktionary, сагынар maddesi', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
+  - {dil: tyv, bicim: sagın, yazi: сагын, kaynak: wiktionary-madde; starling; apertium, atif: 'Wiktionary, сактыр maddesi; StarLing turcet, *siāk-; apertium-tyv.tyv.lexc: anlamı "вспоминать"', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [wiktionary-madde, starling, apertium], anlam: [wiktionary-madde, starling, apertium]}}
+  - {dil: sah, bicim: ağın, yazi: аҕын, kaynak: wiktionary-madde; starling; apertium, atif: 'Wiktionary, аҕын maddesi; StarLing turcet, *siāk-; apertium-sah.sah.lexc: sözlükte var', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [wiktionary-madde, starling, apertium], anlam: [wiktionary-madde, starling]}}
+  - {dil: dlg, bicim: agın, kaynak: starling, atif: 'StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tur, bicim: sağın, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''miss'' maddesinin çeviri tablosu', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: atv, bicim: sağın, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: clw, bicim: sağen, kaynak: savelyev-turkic, atif: savelyev2015, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine oyla (oyla)
-  bak: yerine uyla (oyla)
   crh: yerine oyla (oyla)
-  kaa: yerine oyla (oyla)
-  krc: yerine oyla (oyla)
-  kaz: yerine oyla (oyla)
-  kir: yerine oyla (oyla)
-  kum: yerine oylaş (oyla)
-  nog: yerine oyla (oyla)
-  tat: yerine uyla (oyla)
-  uig: yerine oyla (oyla)
-  uzb: yerine öyla (oyla)
   aze: yerine düşün (düşün)
   gag: yerine düşün (düşün)
-  tur: yerine düşün (düşün)
-  atv: yerine sana (sana)
-  alt: yerine sana (sana)
-  sah: yerine sana (sana)
-  clw: yerine pöögün (pögün)
   cjs: yerine pögün (pögün)
-  tyv: yerine boda (boda)
   chv: yerine şuxăşla (şuxăşla)
 tarihi_yok: {}

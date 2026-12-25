@@ -1,6 +1,6 @@
 # miñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`miñ.yaml`](miñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`miñ.yaml`](miñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "bin (sayı)"
 - **Ana Türkçe:** *bïŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bin](../temel/bin.yaml)
 - **Etimoloji:** Ana Türkçe *bïŋ. Bütün kollarda; çoğunda baştaki b- > m- (miñ, meñ, mıñ, muñ); Türkiye ve Gagauz bin; Çuvaşça pin.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bin](../temel/bin.md) | En çok topluluğun kullandığı | miñ | miñ |
+| [bin](../temel/bin.md) | Ana Türkçe tahmini | biñ | biñ |
+| [bin](../temel/bin.md) | En çok kişinin anladığı | bin | bin |
 
 ## Kapsam
 

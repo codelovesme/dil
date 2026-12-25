@@ -1,6 +1,6 @@
 # er
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`er.yaml`](er.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`er.yaml`](er.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** er, erkek; koca
 - **Ana Türkçe:** *ẹr
@@ -8,6 +8,17 @@
 - **Kavramlar:** [er](../temel/er.yaml), [koca](../temel/koca.yaml)
 - **Etimoloji:** Ana Türkçe *ẹr 'erkek, er'. Tek başına (er, ir, här) ya da türevleriyle (erkek, erkişi, er kişi) bütün kollarda; Çuvaşça ar-şın. Karahanlıcada ve bugünkü dillerin çoğunda 'koca' anlamı da vardır (Clauson s. 192).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [er (erkek)](../temel/er.md) | En çok topluluğun kullandığı | er | er |
+| [koca](../temel/koca.md) | En çok topluluğun kullandığı | er | er |
+| [er (erkek)](../temel/er.md) | Ana Türkçe tahmini | er | er |
+| [koca](../temel/koca.md) | Ana Türkçe tahmini | er | er |
+| [er (erkek)](../temel/er.md) | En çok kişinin anladığı | erkek | erkek |
+| [koca](../temel/koca.md) | En çok kişinin anladığı | er | er |
 
 ## Kapsam
 

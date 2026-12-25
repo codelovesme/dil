@@ -18,7 +18,7 @@ kokler:
 - kok: maska
   koken: türkçe
   ana_turkce: '*baska'
-  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  kaynak: elegant-lexicon; tatarintsev-tuvaca; rasanen; starling; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/maska.yaml).
   bicimler:
     alt: maska
@@ -27,8 +27,8 @@ kokler:
     tyv: maska
 - kok: çeküç
   koken: belirsiz
-  kaynak: clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; tdk-portal;
-    nisanyan
+  kaynak: clauson; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; tdk-portal; nisanyan;
+    rasanen; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/çeküç.yaml).
   tarihi:
     xqa: çekük

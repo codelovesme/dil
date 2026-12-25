@@ -1,6 +1,6 @@
 # ernek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ernek.yaml`](ernek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ernek.yaml`](ernek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** parmak
 - **Ana Türkçe:** *erŋek
@@ -8,6 +8,12 @@
 - **Kavramlar:** [parmak](../temel/parmak.yaml)
 - **Etimoloji:** Eski Türkçe erŋek 'parmak' (Clauson s. 234; Wilkens; Räsänen s. 47). Bugün Tofaca, Soyotça ve Duhacada yaşar.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [parmak](../temel/parmak.md) | Ana Türkçe tahmini | erñek | erñek |
 
 ## Kapsam
 

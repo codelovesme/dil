@@ -1,6 +1,6 @@
 # yaman
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yaman.yaml`](yaman.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yaman.yaml`](yaman.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kötü"
 - **Ana Türkçe:** *yaman
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kotu](../temel/kotu.yaml)
 - **Etimoloji:** yaman 'kötü'; Kıpçak, Karluk, Oğuz (Azerbaycan, Türkmen) ve Altay dillerinde asıl 'kötü' kelimesi.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kötü](../temel/kotu.md) | En çok topluluğun kullandığı | yaman | yaman |
+| [kötü](../temel/kotu.md) | Ana Türkçe tahmini | yaman | yaman |
+| [kötü](../temel/kotu.md) | En çok kişinin anladığı | yaman | yaman |
 
 ## Kapsam
 

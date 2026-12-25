@@ -1,6 +1,6 @@
 # bir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bir.yaml`](bir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bir.yaml`](bir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** bir sayısı (bir)
 - **Ana Türkçe:** *bīr
@@ -8,6 +8,14 @@
 - **Kavramlar:** [bir](../temel/bir.yaml)
 - **Etimoloji:** Ana Türkçe *bīr (uzun ünlü Halaççada ve Türkmencede korunur). Ortak Türkçe bir; Kıpçak-Bulgar dillerinde ünlü daralması (ber), Güney Sibirya'da başta p- (pir), Çuvaşça pĕr(re).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bir](../temel/bir.md) | En çok topluluğun kullandığı | bir | bir |
+| [bir](../temel/bir.md) | Ana Türkçe tahmini | bir | bir |
+| [bir](../temel/bir.md) | En çok kişinin anladığı | bir | bir |
 
 ## Kapsam
 

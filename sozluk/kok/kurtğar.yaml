@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kurtğar
+anlam: kurtarmak; bitirmek
+koken: türkçe
+kavramlar:
+- bit-fiil
+etimoloji: '*kurt- (kurtul- ile ortak taban) + ettirgen ek (Clauson). Azerbaycan Türkçesi ve Nogaycada
+  ''bitirmek, bitmek'' anlamı sonradandır; Türkmence gutar- da buraya konuldu.'
+kaynak: clauson; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: kurtğar, atif: 'Clauson 1972, madde kurtğar-; PP 51, 7', anlam: kurtarmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: kutğar, atif: 'Clauson 1972, madde kurtğar- (Kaş. II 192)', anlam: kurtarmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tuk, bicim: gutar, kaynak: bilgi, not: Doğrulanmadı. Türkmencenin günlük kelimesi olarak bilinir; okunan kaynaklarda bu anlamıyla bulunamadı., denetim: {durum: dogrulanmadi}}
+  - {dil: aze, bicim: kurtar, yazi: qurtar, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; Wiktionary, ''finish'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: nog, bicim: kutar, yazi: кутар, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "кончать"', not: 'Geçişli: ''bitirmek''. Tek kaynak.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine bit (büt)
+  gag: yerine bit (büt)
+  crh: yerine bit (büt)
+  kdr: yerine bit (büt)
+  kum: yerine bit (büt)
+  krc: yerine bit (büt)
+  kaz: yerine bit (büt)
+  kaa: yerine pit (büt)
+  kir: yerine büt (büt)
+  tat: yerine bet (büt)
+  bak: yerine böt (büt)
+  uzb: yerine bit (büt)
+  uig: yerine tügi (tüke)
+  alt: yerine büt (büt)
+  sah: yerine büt (büt)
+  dlg: yerine büt (büt)
+  tyv: yerine tön (tön-bit)
+  kim: yerine büt (büt)
+  ybe: yerine pıt (büt)
+  klj: yerine bit (büt)
+  chv: yerine pĕt (büt)
+  kjh: yerine tügel (tüke)
+  cjs: yerine tügen (tüke)
+tarihi_yok: {}

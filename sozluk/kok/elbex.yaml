@@ -1,0 +1,14 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: elbex
+anlam: çok
+koken: alıntı:mn
+kavramlar:
+- cok
+etimoloji: Moğolca elbeg 'bol' sözünden (Wiktionary, элбэх maddesi). Alıntı olduğu için seçilmez.
+kaynak: wiktionary-madde
+
+taniklar:
+  - {dil: sah, bicim: elbex, yazi: элбэх, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: sözlükte var; Wiktionary, ''many'' maddesinin çeviri tablosu', anlam: çok, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok: {}
+tarihi_yok: {}

@@ -1,6 +1,6 @@
 # taarıx
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`taarıx.yaml`](taarıx.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`taarıx.yaml`](taarıx.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Salarcada "toz"
 - **Köken:** türkçe

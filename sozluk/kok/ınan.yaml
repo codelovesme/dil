@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ınan
+anlam: inanmak, güvenmek
+koken: türkçe
+ana_turkce: '*ïnan-'
+kavramlar:
+- um
+- inan
+etimoloji: '*ïna- ''güvenmek'' fiilinin dönüşlüsü (Clauson; StarLing *ɨna-).'
+kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+  wiktionary-ana-turkce; apertium
+
+taniklar:
+  - {dil: tyv, bicim: ınan, yazi: ынан, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "надеяться"', anlam: ummak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ınan, atif: 'Wilkens 2021, madde ınan-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: ınan, atif: 'Dankoff & Kelly 1985, dizin, madde inan- 111; Clauson 1972, madde ınan-', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: ınan, atif: 'Clauson 1972, madde ınan-; KB 666', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: ınan, atif: 'Grønbech, Kuman sözlüğü, madde ynan-; 13, 22-24', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: ınan, atif: 'Clauson 1972, madde ınan-; İd. 24', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: ınan, atif: 'Clauson 1972, madde ınan- (Kutb)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: ınan, atif: 'Clauson 1972, madde ınan- (San.)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: inan, atif: 'Şeyh Süleyman, Lügat-i Çağatay (Durgut 1995), madde inanmak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: inan, atif: 'Yeni Tarama Sözlüğü, madde inanmak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: inan, kaynak: northeuralex; apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 994_believe; apertium-tur.tur.lexc: anlamı "believe"; Wiktionary, ''believe'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: inan, kaynak: northeuralex; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 994_believe; Wiktionary, ''believe'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: ınan, yazi: ynan, kaynak: wiktionary-sozluk; starling; wiktionary-ana-turkce, atif: 'Wiktionary, ''believe'' maddesinin çeviri tablosu; StarLing turcet, *ɨna-; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, starling, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: inan, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: inan, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-crh-tur: inan; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: inan, yazi: инан, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kum.kum.lexc: anlamı "верить"; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: iynan, yazi: ийнан, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: anlamı "believe"; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kdr, bicim: inan, yazi: инан, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: nan, yazi: нан, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex 994_believe; apertium-rus-kaz: верить; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: inan, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: inan, yazi: инан, kaynak: northeuralex; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 994_believe; Wiktionary, ''believe'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: inan, yazi: инан, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: ınan, yazi: ынан, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kir-tur: inan; Reconstruction:Proto-Turkic/ïnan-', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: inon, kaynak: wiktionary-sozluk; apertium, atif: 'Wiktionary, ''trust'' maddesinin çeviri tablosu; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium], anlam: [wiktionary-sozluk]}}
+  - {dil: uig, bicim: inan, yazi: ئىنان, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var', not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: alt, bicim: ınan, yazi: ынан, kaynak: wiktionary-madde, atif: 'Wiktionary, ынанар maddesi', not: Eskimiş., denetim: {durum: tek-kaynak, bicim: [wiktionary-madde], anlam: [wiktionary-madde]}}
+  - {dil: chv, bicim: ĕnen, yazi: ӗнен, kaynak: northeuralex; wiktionary-ana-turkce; starling; apertium, atif: 'NorthEuraLex 994_believe; Reconstruction:Proto-Turkic/ïnan-; StarLing turcet, *ɨna-; apertium-chv.chv.lexc: sözlükte var', not: Wiktionary Ana Türkçeden miras sayar; StarLing nen- biçimini verir. Ses değişmesi ayırt edici değil., denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-ana-turkce, starling, apertium], anlam: [northeuralex, wiktionary-ana-turkce, starling]}}
+
+yok:
+  kjh: yerine umzan (um)
+  sah: yerine eren (eren-um)
+  dlg: yerine erebil (eren-um)
+tarihi_yok: {}

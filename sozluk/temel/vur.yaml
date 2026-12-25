@@ -6,10 +6,13 @@ kokler:
 - kok: ur
   koken: türkçe
   ana_turkce: '*ur-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/ur.yaml).
   tarihi:
     qwm: ur
+    otk: ur
+    xqa: ur
+    chg: ur
   bicimler:
     aze: vur
     crh: ur
@@ -23,6 +26,18 @@ kokler:
     tuk: ur
     uig: ur
     uzb: ur
+    kdr:
+      bicim: ur
+      tercih: 0.5
+    kaz:
+      bicim: ur
+      tercih: 0.5
+    kir:
+      bicim: ur
+      tercih: 0.5
+    slr:
+      bicim: vur
+      tercih: 0.5
 - kok: sok
   koken: türkçe
   ana_turkce: '*sok-'
@@ -41,6 +56,7 @@ kokler:
     sty-baraba: sok
 - kok: çap
   koken: türkçe
+  ana_turkce: '*čap-'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/çap.yaml).
   bicimler:
@@ -48,6 +64,12 @@ kokler:
     kjh: sap
     slr: çap
     cjs: şap
+    kdr:
+      bicim: çap
+      tercih: 0.5
+    clw:
+      bicim: sap
+      tercih: 0.5
 - kok: tokı
   koken: türkçe
   ana_turkce: '*tokï-'

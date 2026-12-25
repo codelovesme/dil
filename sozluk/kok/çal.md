@@ -1,6 +1,6 @@
 # çal
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çal.yaml`](çal.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çal.yaml`](çal.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kır, gri (saç, kıl)
 - **Ana Türkçe:** *čāl

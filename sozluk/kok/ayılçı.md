@@ -1,6 +1,6 @@
 # ayılçı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ayılçı.yaml`](ayılçı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ayılçı.yaml`](ayılçı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** konuk, misafir
 - **Köken:** türkçe

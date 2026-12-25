@@ -58,6 +58,7 @@ kokler:
     chv: purăn
 - kok: olur
   koken: türkçe
+  ana_turkce: '*olur-'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/olur.yaml).
   bicimler:
@@ -65,6 +66,7 @@ kokler:
     sah: olor
 - kok: yat
   koken: türkçe
+  ana_turkce: '*yat-'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/yat.yaml).
   bicimler:

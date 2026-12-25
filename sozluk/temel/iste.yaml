@@ -5,7 +5,8 @@ dogrulandi: false
 kokler:
 - kok: iste
   koken: türkçe
-  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly;
+    senglah-heyet; elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/iste.yaml).
   tarihi:
     otk: iste
@@ -25,7 +26,8 @@ kokler:
 - kok: tile
   koken: türkçe
   ana_turkce: '*tile-'
-  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; dankoff-kelly; abuska-guzeldir;
+    elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/tile.yaml).
   tarihi:
     otk: tile
@@ -52,7 +54,7 @@ kokler:
       tercih: 0.5
 - kok: izle
   koken: türkçe
-  kaynak: ''
+  kaynak: elegant-lexicon; northeuralex; savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/izle.yaml).
   bicimler:
     tuk: isle

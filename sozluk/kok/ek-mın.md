@@ -1,6 +1,6 @@
 # ek-mın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-mın.yaml`](ek-mın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-mın.yaml`](ek-mın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "1. tekil kişi eki -(y)Im, -mIn"
 - **Ana Türkçe:** *-bIn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kisi-1t](../temel/kisi-1t.yaml)
 - **Etimoloji:** Ben, men zamirinden. Oğuz -(y)Im, Azerbaycan -(y)Am; Kıpçak mın, man; Karluk man, män; Saha ve Hakas bın; Çuvaş -ăp. Hepsinin bu köke bağlanması yaygın görüştür; bu çalışmada ayrı bir kaynakla denetlenmedi.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kişi eki (1. tekil)](../ek/kisi-1t.md) | En çok topluluğun kullandığı | mın | **mın / min / mun / mün** |
+| [kişi eki (1. tekil)](../ek/kisi-1t.md) | Ana Türkçe tahmini | man | **man / men** |
+| [kişi eki (1. tekil)](../ek/kisi-1t.md) | En çok kişinin anladığı | yım | **ım / im / um / üm** |
 
 ## Kapsam
 

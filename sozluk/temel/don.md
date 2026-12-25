@@ -5,7 +5,7 @@
 - **Anlam:** Donmak.
 - **İngilizce:** freeze
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [toñ](../kok/toñ.md) | türkçe | 0.64 (*toñ*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~159 milyon (%82, *toñ*) | *toŋ |
-| [buzla](../kok/buzla.md) | türkçe | -0.12 (*buzla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~123 milyon (%63, *buzla*) |  |
+| [toñ](../kok/toñ.md) | türkçe | 0.65 (*toñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~159 milyon (%82, *toñ*) | *toŋ |
+| [buzla](../kok/buzla.md) | türkçe | -0.14 (*muzla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~126 milyon (%65, *buzla*) |  |
 | [şăn](../kok/şăn.md) | türkçe | -0.37 (*şăn*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şăn*) |  |
 
 **Büyük topluluklarda *toñ* biçiminin anlaşılırlığı:** Çuvaşça %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Özbekçe %0, Türkiye Türkçesi %83, Gagavuzca %83, Azerbaycan Türkçesi %83, Başkurtça %92, Tuvaca %92, Türkmence %92, Tatarca %92, Kırgızca %100, Uygurca %100, Sahaca %100.
@@ -41,7 +41,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Ortak Türkçe** | toñ | toñ | toñ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | toñ ↑ | toñ ↑ | toñ ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | toñ ↑ | toñ ↑ | toñ ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | doñ | doñ | don |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | toñ | doñ | don |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | don | don | don |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | don | don | don |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | don | don | don | don |
@@ -53,8 +53,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | don | don | don | don |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | don | don | don | don |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | don ↑ | don ↑ | don ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | doñ ↑ | doñ ↑ | don ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | doñ ↑ | doñ ↑ | don ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | toñ ↑ | doñ ↑ | don ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | toñ ↑ | doñ ↑ | don ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | doñ | doñ | doñ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | doñ | doñ | doñ | doñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | doñ | doñ | doñ | doñ |
@@ -79,7 +79,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | buzla | buzla | buzla | buzla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | buzla | buzla | buzla | buzla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | buzla | buzla | buzla | buzla |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *pustan* (buzla) | muz kat | *muz kat* (buzla) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *muzla* (buzla) | muz kat | *muz kat* (buzla) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | muz kat | muz kat | muz kat | muz kat |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | muz kat | muz kat | muz kat | muz kat |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | muzla | muzla | muzla | muzla |

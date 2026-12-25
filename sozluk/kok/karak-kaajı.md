@@ -1,6 +1,6 @@
 # karak-kaajı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`karak-kaajı.yaml`](karak-kaajı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`karak-kaajı.yaml`](karak-kaajı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaş
 - **Köken:** türkçe

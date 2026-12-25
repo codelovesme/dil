@@ -5,7 +5,7 @@
 - **Anlam:** Kuşların yumurtlayıp yavrularını büyüttüğü yer.
 - **İngilizce:** nest
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [uya](../kok/uya.md) | türkçe | 0.97 (*uya*) | Türkmence %0 | Ana Türkçe (2 hat) | ~159 milyon (%82, *uya*) | *uya |
+| [uya](../kok/uya.md) | türkçe | 0.98 (*uya*) | Türkmence %0 | Ana Türkçe (2 hat) | ~159 milyon (%82, *uya*) | *uya |
 | [höwürtge](../kok/höwürtge.md) | belirsiz | seçilemez | | | |  |
-| [in-yuva](../kok/in-yuva.md) | türkçe | -0.47 (*in*) | Çuvaşça %0 | Kırım Tatarcası (1 hat) | ~51 milyon (%26, *in*) | *īn |
+| [in-yuva](../kok/in-yuva.md) | türkçe | -0.48 (*in*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~53 milyon (%27, *in*) | *īn |
 | [oşyon](../kok/oşyon.md) | alıntı:fa | seçilemez | | | |  |
 | [filla](../kok/filla.md) | belirsiz | seçilemez | | | |  |
 | [kufa](../kok/kufa.md) | belirsiz | seçilemez | | | |  |

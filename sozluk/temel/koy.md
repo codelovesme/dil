@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeyi bir yere koymak.
 - **İngilizce:** put
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kod](../kok/kod.md) | türkçe | 0.84 (*koy*) | Sahaca %0 | Ana Türkçe (2 hat) | ~188 milyon (%97, *koy*) | *kōd- |
-| [sal](../kok/sal.md) | türkçe | 0.13 (*sal*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~88 milyon (%46, *sal*) | *sal- |
+| [kod](../kok/kod.md) | türkçe | 0.83 (*koy*) | Sahaca %0 | Ana Türkçe (2 hat) | ~188 milyon (%97, *koy*) | *kōd- |
+| [sal](../kok/sal.md) | türkçe | 0.12 (*sal*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%45, *sal*) | *sal- |
 | [ur-koy](../kok/ur-koy.md) | türkçe | -0.30 (*uur*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~0 milyon (%0, *uur*) |  |
 
 **Büyük topluluklarda *koy* biçiminin anlaşılırlığı:** Sahaca %0, Tuvaca %0, Çuvaşça %67, Başkurtça %92, Özbekçe %92, Türkmence %92, Tatarca %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100.

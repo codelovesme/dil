@@ -1,0 +1,35 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: nisf
+anlam: yarım
+koken: alıntı:ar
+kavramlar:
+- yarim
+etimoloji: Arapça niṣf 'yarım'. Köken bizim bilgimizdir; Clauson aynı Arapça kelimeyi eski sözlüklerin
+  açıklaması olarak verir.
+kaynak: apertium
+
+taniklar:
+  - {dil: uig, bicim: nisp, yazi: نىسپ, kaynak: apertium, atif: 'apertium-uig.uig.lexc: anlamı "half"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine yarım (yarım)
+  aze: yerine yarım (yarım)
+  tuk: yerine yarım (yarım)
+  gag: yerine yarım (yarım)
+  crh: yerine yarım (yarım)
+  kum: yerine yartı (yarım)
+  krc: yerine carım (yarım)
+  nog: yerine yarım (yarım)
+  kaz: yerine jartı (yarım)
+  kaa: yerine jartı (yarım)
+  kir: yerine jarım (yarım)
+  tat: yerine yartı (yarım)
+  bak: yerine yartı (yarım)
+  uzb: yerine yarim (yarım)
+  alt: yerine yarım (yarım)
+  kjh: yerine çarım (yarım)
+  tyv: yerine çartık (yarım)
+  chv: yerine şură (yarım)
+  sah: yerine añar (sıñar)
+  dlg: yerine añar (sıñar)
+tarihi_yok: {}

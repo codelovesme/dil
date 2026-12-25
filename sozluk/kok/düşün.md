@@ -1,6 +1,6 @@
 # düşün
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`düşün.yaml`](düşün.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`düşün.yaml`](düşün.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "düşünmek"
 - **Köken:** türkçe
@@ -8,9 +8,15 @@
 - **Etimoloji:** düşün- 'düşünmek' (düş 'rüya' ile ilgili olabilir); Oğuz dillerinde.
 - **En eski tanık:** günümüz
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [düşün-](../temel/dusun.md) | En çok kişinin anladığı | düşün | düşün |
+
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 11 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓10 ◑1**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 12 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓10 ◑1 ◐1**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -36,13 +42,13 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Oğuz kolu | Türkmence |  | **düşün** |  | anlamak | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Kıpçak kolu | Tatarca |  | **töşen** | төшен | anlamak | [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Başkurtça |  | **töşön** | төшөн | anlamak | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Kıpçak kolu | Kırım Tatarcası |  | **tüsün** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kazakça |  | **tüsin** | түсін | anlamak | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karakalpakça |  | **tüsin** | túsin | anlamak | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
 | Kıpçak kolu | Kırgızca |  | **tüşün** | түшүн | anlamak | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ✓ doğrulandı |  |
 | Karluk kolu | Özbekçe |  | **tuşun** | tushun | anlamak | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **çüşän** | چۈشەن | anlamak | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ✓ doğrulandı |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine oyla (oyla) |
-| | Kırım Tatarcası | | — | | | | | kök yok: yerine oyla (oyla) |
 | | Karaçay-Malkarca | | — | | | | | kök yok: yerine oyla (oyla) |
 | | Kumukça | | — | | | | | kök yok: yerine oylaş (oyla) |
 | | Nogayca | | — | | | | | kök yok: yerine oyla (oyla) |
@@ -63,7 +69,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 9 tanık
 - [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 5 tanık
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 4 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 2 tanık

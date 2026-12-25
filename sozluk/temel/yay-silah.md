@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ya](../kok/ya.md) | türkçe | 0.76 (*ya*) | Sibirya Tatarcası %0 | Ana Türkçe (2 hat) | ~182 milyon (%94, *yay*) | *yā |
+| [ya](../kok/ya.md) | türkçe | 0.77 (*ya*) | Sibirya Tatarcası %0 | Ana Türkçe (2 hat) | ~182 milyon (%94, *yay*) | *yā |
 | [sadak](../kok/sadak.md) | alıntı:mn | seçilemez | | | |  |
-| [ok](../kok/ok.md) | türkçe | -0.28 (*ox*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~72 milyon (%37, *ok*) | *ok |
+| [ok](../kok/ok.md) | türkçe | -0.27 (*ox*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~64 milyon (%33, *ok*) | *ok |
 | [kamān](../kok/kamān.md) | alıntı:fa | seçilemez | | | |  |
 
 **Büyük topluluklarda *ya* biçiminin anlaşılırlığı:** Sibirya Tatarcası %0, Çuvaşça %27, Kazakça %38, Karakalpakça %65, Başkurtça %69, Özbekçe %71, Tatarca %75, Kumukça %75, Karaçay-Malkarca %75, Kırgızca %75, Tuvaca %75, Türkiye Türkçesi %83, Gagavuzca %83, Azerbaycan Türkçesi %83, Irak Türkmencesi %83, Türkmence %83, Kırım Tatarcası %83, Sahaca %83, Uygurca %100.
@@ -67,7 +67,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | cäya | cäya | cäya | cäya |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | yäyä | yäyä | yäyä | yäyä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yäyä | yäyä | yäyä | yäyä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | yay | yay | jaya |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | caya | yay | jaya |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | yay | yay | yay |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | yay | yay | yay | yay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yay | yay | yay | yay |

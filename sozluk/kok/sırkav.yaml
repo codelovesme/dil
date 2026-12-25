@@ -1,0 +1,32 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: sırkav
+anlam: hasta, hastalıklı
+koken: belirsiz
+kavramlar:
+- hasta
+etimoloji: Türkmence sırkaw, Tatarca sırxau, Kırgızca sırkoo, Kazakça sırkat. ESTJa (VII 446-448) sırka-
+  'hastalanmak' fiilinden sayar ve kökü olasılıkla Türkçe görür; Räsänen (s. 419) Moğolca šarqa 'yara'
+  sözünden, Wiktionary Kazakça сырқат'ı Arapça saraka sözünden getirir. Kaynaklar ayrıldığı için belirsiz.
+kaynak: wiktionary-sozluk; apertium; northeuralex; estja; rasanen
+
+taniklar:
+  - {dil: tuk, bicim: sırkaw, yazi: syrkaw, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: anlamı "sick"; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tat, bicim: sırxau, yazi: сырхау, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 554_sickill; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: bak, bicim: sırxau, yazi: сырхау, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaz, bicim: sırkat, yazi: сырқат, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: sözlükte var; apertium-kaz-rus: больной; Wiktionary, ''ill'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: sırkooluu, yazi: сыркоолуу, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ill'' maddesinin çeviri tablosu', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kaa, bicim: sırkaw, yazi: sırqaw, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: Apertium anlamı vermiyor; yalnız biçim kanıtı., denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  uig: yerine kesäl (kesel)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  tur: yerine hasta (hasta)
+  aze: yerine xästä (hasta)
+  gag: yerine hasta (hasta)
+  crh: yerine hasta (hasta)
+  uzb: yerine kasal (kesel)
+  chv: yerine çirlĕ (çer-hastalık)
+tarihi_yok: {}

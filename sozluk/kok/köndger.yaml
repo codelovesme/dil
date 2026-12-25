@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: köndger
+anlam: doğrultmak; göndermek
+koken: türkçe
+kavramlar:
+- gonder
+etimoloji: kön- 'doğru olmak' ailesinden (Clauson kóndger-). DLT'de 'doğrultmak; doğru yola iletmek',
+  Oğuzcada 'göndermek' olmuştur.
+kaynak: clauson; yeni-tarama-sozlugu; apertium; northeuralex
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: köndger, atif: 'Clauson 1972, madde kóndger-; Kaş. III 423', anlam: doğrultmak; doğru yola iletmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: göndür, atif: 'Yeni Tarama Sözlüğü, madde göndürmek: “uğurlamak; göndermek”', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: gönder, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "send"; NorthEuraLex 882_send; Wiktionary, ''send'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [apertium, northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: göndär, yazi: göndər, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: sözlükte var; NorthEuraLex 882_send; Wiktionary, ''send'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: tuk, bicim: gönder, kaynak: clauson, atif: 'Clauson 1972, madde kóndger- (“Tkm. gönder-”)', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kdr, bicim: könder, kaynak: clauson, atif: 'Clauson 1972, madde kóndger- (Karayca, Radloff II 1247)', anlam: 'yol göstermek, çıkarmak, sürmek', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok:
+  sah: yerine ııt (ıd)
+  dlg: yerine ııt (ıd)
+  tyv: yerine ıt (ıd)
+  kim: yerine ıt (ıd)
+  kjh: yerine ıs (ıd)
+  cjs: yerine ıs (ıd)
+  alt: yerine iy (ıd)
+  kir: yerine jiber (yiber)
+  krc: yerine ciber (yiber)
+  chv: yerine yar (ıd)
+  kaz: yerine jiber (yiber)
+  kaa: yerine jiber (yiber)
+  tat: yerine cibär (yiber)
+  bak: yerine yebär (yiber)
+  nog: yerine yiber (yiber)
+  kum: yerine yiber (yiber)
+  crh: yerine yiber (yiber)
+  uzb: yerine yubor (yiber)
+  uig: yerine ävät (ävät)
+  gag: yerine yolla (yolla)
+tarihi_yok: {}

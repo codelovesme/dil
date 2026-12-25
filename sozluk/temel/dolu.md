@@ -5,7 +5,7 @@
 - **Anlam:** Dolu.
 - **İngilizce:** full
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tolu](../kok/tolu.md) | türkçe | 1.08 (*tolu*) | Karakalpakça %77 | Ana Türkçe (2 hat) | ~175 milyon (%90, *tolu*) | *tolu |
+| [tolu](../kok/tolu.md) | türkçe | 1.07 (*tolu*) | Karakalpakça %77 | Ana Türkçe (2 hat) | ~175 milyon (%90, *tolu*) | *tolu |
 
 **Büyük topluluklarda *tolu* biçiminin anlaşılırlığı:** Karakalpakça %77, Çuvaşça %78, Kırgızca %79, Sahaca %83, Türkmence %84, Tatarca %84, Başkurtça %84, Özbekçe %84, Uygurca %90, Kazakça %91, Türkiye Türkçesi %94, Gagavuzca %94, Azerbaycan Türkçesi %94, Tuvaca %94, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Sibirya Tatarcası %100.
 
@@ -39,7 +39,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Ortak Türkçe** | tolu | tolu | tolu |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tuola | tuola | tuola |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tuola | tuola | tuola | tuola |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | dolu | dolu | dolu |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | tolu | dolu | dolu |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | dolu | dolu | dolu |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | dolu | dolu | dolu |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | dolu | dolu | dolu | dolu |
@@ -51,8 +51,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | dolu | dolu | dolu | dolu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dolu | dolu | dolu | dolu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | dolu ↑ | dolu ↑ | dolu ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | dolu ↑ | dolu ↑ | dolu ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | dolu ↑ | dolu ↑ | dolu ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | tolu ↑ | dolu ↑ | dolu ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | tolu ↑ | dolu ↑ | dolu ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | dolı | dolı | dolı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | dolı | dolı | dolı | dolı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dolı | dolı | dolı | dolı |
@@ -92,7 +92,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | toltura | toltura | toltura | toltura |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | tolo | tolo | tolo | tolo |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tolo | tolo | tolo | tolo |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | töla | toluk | töla |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | toluk | toluk | töla |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | töla | töla | töla | töla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | töla | töla | töla | töla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | toluk | toluk | toluk |  |

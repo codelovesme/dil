@@ -1,6 +1,6 @@
 # zıbka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`zıbka.yaml`](zıbka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`zıbka.yaml`](zıbka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beşik
 - **Köken:** alıntı:ru

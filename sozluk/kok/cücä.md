@@ -1,6 +1,6 @@
 # cücä
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`cücä.yaml`](cücä.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`cücä.yaml`](cücä.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** civciv; tavuk
 - **Köken:** alıntı:fa

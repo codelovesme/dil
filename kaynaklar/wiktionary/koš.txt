@@ -1,0 +1,65 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+Likely related to {{m|trk-pro|*koš-|t=to pair; to unite, bind two things)}}.<ref>{{R:trk:Clauson|page=670|ko:ş}}</ref> According to Doerfer, the word initially meant "two united things", and is derived from {{m|trk-pro|*ko-|t=to unite}}, whence he derives {{m|trk-pro|*kop|t=united, all}}.<ref>{{R:TMN|vol=III|page=363}}</ref>
+
+===Noun===
+{{head|trk-cmn-pro|noun}}
+
+# {{lb|trk-pro|Common Turkic}} [[pair]], [[double]]
+
+====Reconstruction notes====
+Karakhanid and Mamluk-Kipchak point to a long vowel, while Yakut and Turkmen point to a short one. The word is listed with a short vowel, following ESTJa.
+
+====Alternative reconstructions====
+* {{alt|trk-pro|*kōš||following Karakhanid and Mamluk-Kipchak}}
+
+====Derived terms====
+{{col|trk-pro
+|*košug<t:ballad>
+}}
+
+====Descendants====
+* {{desc|xgn-pro|*koš|bor=1}} {{see desc}}
+{{top3}}
+* {{desc|trk-ogz}}
+** {{desc|trk-oat|قوشه|tr=qoşa}}
+*** {{desc|az|qoşa}}
+*** {{desc|ota|قوش|tr=koş}}
+**** {{desc|tr|koş|koşa}} <!-- someone properly sort kos and kosa please -->
+*** {{desc|tk|goşa}}
+*** {{desc|slr|qoş}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|ҡуш}}
+*** {{desc|tt|куш}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam|ts=qōš}}
+*** {{desc|crh|qoş}}
+** {{desc|trk-kno}}
+*** {{desc|kk|қос}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|кош}}
+*** {{desc|alt|кош}}
+* Karluk:
+** {{desc|xqa|قُوشْ|ts=qōš}}
+*** {{desc|chg|قوش|tr=qoš}}
+**** {{desc|ug|قوش}}
+**** {{desc|uz|qoʻsh}}
+* {{desc|trk-sib}}
+** {{desctree|oui|𐽲𐽳𐽿|ts=ḳoş}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|хос}}
+** {{desc|trk-ssb}}
+*** Yenisei:
+**** {{desc|cjs|хос}}
+{{bottom}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:tr:Tietze|page=378|vol=IV|koş}}
+* {{R:trk:ESTJa|page=89|vol=VI|ҚОШ}}
+* {{R:trk:Räsänen|page=283|koš}}

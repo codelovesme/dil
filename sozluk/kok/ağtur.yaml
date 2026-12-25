@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ağtur
+anlam: yukarı çıkarmak, kaldırmak
+koken: türkçe
+kavramlar:
+- kaldir
+etimoloji: ağ- 'yükselmek' + -tur- (Clauson ağtur-).
+kaynak: clauson; wilkens-eski-uygurca; yeni-tarama-sozlugu
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ağtur, atif: 'Clauson 1972, madde ağtur-; Tonyukuk 25', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ağdur, atif: 'Yeni Tarama Sözlüğü, madde ağdurmak: “kaldırmak, yukarı çıkarmak, yükseltmek”', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+
+yok:
+  tuk: yerine göter (kötür)
+  crh: yerine köter (kötür)
+  kum: yerine göter (kötür)
+  krc: yerine kötür (kötür)
+  kdr: yerine köter (kötür)
+  nog: yerine köter (kötür)
+  kaz: yerine köter (kötür)
+  kaa: yerine köter (kötür)
+  kir: yerine kötör (kötür)
+  tat: yerine kütär (kötür)
+  bak: yerine kütär (kötür)
+  uzb: yerine kötar (kötür)
+  uig: yerine kötür (kötür)
+  ybe: yerine küter (kötür)
+  alt: yerine ködür (kötür)
+  kjh: yerine ködir (kötür)
+  cjs: yerine ködür (kötür)
+  tyv: yerine ködür (kötür)
+  kim: yerine kötür (kötür)
+  klj: yerine ketir (kötür)
+  tur: yerine kaldır (kaldur)
+  aze: yerine kaldır (kaldur)
+  gag: yerine kaldır (kaldur)
+  chv: yerine şĕkle (yükle)
+  sah: yerine kötöx (kötöx)
+tarihi_yok: {}

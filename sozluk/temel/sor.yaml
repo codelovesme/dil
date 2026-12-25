@@ -6,12 +6,13 @@ kokler:
 - kok: sora
   koken: türkçe
   ana_turkce: '*sora-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; starling;
+    gronbech-kuman
   not: Tanıklar sözlük maddesinde (sozluk/kok/sora.yaml).
   bicimler:
     aze:
       bicim: soruş
-      tercih: 0.5
+      tercih: 1
     bak: hora
     crh: sora
     kaa: sora
@@ -29,47 +30,81 @@ kokler:
     uig: sora
     uzb: sora
     sty-baraba: sora
+    krc: sor
+    gag: sor
+    kdr: sor
+    slr: sor
+    kum: sora
+    ybe:
+      bicim: sura
+      tercih: 0.5
+  tarihi:
+    otk: sor
+    xqa: sor
+    qwm: sor
+    chg: sor
 - kok: tile
   koken: türkçe
   ana_turkce: '*tile-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; dankoff-kelly; abuska-guzeldir;
+    elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/tile.yaml).
-  tarihi:
-    otk: tile
   bicimler:
-    aze: dilä
-    krc: tile
-    kum: tile
+    krc:
+      bicim: tile
+      tercih: 0.5
+    kum:
+      bicim: tile
+      tercih: 0.5
     ybe: tele
     kim: tile
-    tyv: dile
+  kayma: aramak, istemek; birinden bir şey dilemek (Clauson s. 492; StarLing); 'soru sormak' değil.
 - kok: iste
   koken: türkçe
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly;
+    senglah-heyet; elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/iste.yaml).
   bicimler:
-    gag: iste
+    gag:
+      bicim: iste
+      tercih: 0.5
 - kok: kol
   koken: türkçe
   ana_turkce: '*kōl-'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/kol.yaml).
-  tarihi:
-    qwm: kol
   bicimler:
-    kdr: kol
+    kdr:
+      bicim: kol
+      tercih: 0.5
+  kayma: dilemek, rica etmek (Clauson, kol- 'to ask for'; Wilkens, bošug kol- 'um Erlaubnis bitten');
+    'soru sormak' değil.
 - kok: kördöö
   koken: türkçe
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; elegant-lexicon; northeuralex
   not: Tanıklar sözlük maddesinde (sozluk/kok/kördöö.yaml).
   bicimler:
-    dlg: kördöö
-    sah: kördöö
-- kok: ıyt
+    dlg:
+      bicim: kördöö
+      tercih: 0.5
+    sah:
+      bicim: kördöö
+      tercih: 0.5
+- kok: ayt
   koken: türkçe
-  kaynak: savelyev-turkic
-  not: Tanıklar sözlük maddesinde (sozluk/kok/ıyt.yaml).
+  ana_turkce: '*ayt-'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca; dankoff-kelly;
+    starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayt.yaml).
   bicimler:
-    chv: ıyt
+    chv:
+      bicim: ıyt
+      miras: true
+    sah: ıyıt
+    dlg: ıyıt
+    tyv: aytır
+  tarihi:
+    otk: ayıt
+    xqa: ayıt
 yok: []
 tarihi_yok: []

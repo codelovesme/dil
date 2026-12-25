@@ -1,6 +1,6 @@
 # toñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`toñ.yaml`](toñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`toñ.yaml`](toñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "donmuş; buz"
 - **Ana Türkçe:** *toŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [buz](../temel/buz.yaml), [don](../temel/don.yaml)
 - **Etimoloji:** toñ 'donmuş'; Salarcada toñsı 'buz'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [don-](../temel/don.md) | En çok topluluğun kullandığı | toñ | toñ |
+| [don-](../temel/don.md) | Ana Türkçe tahmini | toñ | toñ |
+| [don-](../temel/don.md) | En çok kişinin anladığı | toñ | toñ |
 
 ## Kapsam
 

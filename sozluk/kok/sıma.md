@@ -1,6 +1,6 @@
 # sıma
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sıma.yaml`](sıma.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sıma.yaml`](sıma.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yüz (surat)
 - **Köken:** alıntı:ar

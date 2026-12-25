@@ -1,0 +1,37 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: körşi
+anlam: komşu
+koken: türkçe
+kavramlar:
+- komsu
+etimoloji: Büyük olasılıkla görüş- 'birbirini görmek' fiilinden (Räsänen ile Ahmetyanov, Wiktionary күрше
+  ve көрші maddelerinden). StarLing Karahanlıca kirdeş 'aynı evde oturan komşu' sözünün bu etkiyle değişmiş
+  biçimi olabileceğini söyler. İki açıklama da Türkçe içindedir. Moğolca körşi buradan alınmıştır (StarLing).
+  Kazakça biçim -ş- yüzünden başka bir Türk dilinden alıntı sayılır (Wiktionary).
+kaynak: wiktionary-sozluk; starling; apertium
+
+taniklar:
+  - {dil: kaz, bicim: körşi, yazi: көрші, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-kaz.kaz.lexc: anlamı "neighbour"; apertium-kaz-eng: neighbour; apertium-kaz-rus: сосед; Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tat, bicim: kürşe, yazi: күрше, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: neighbor; apertium-tat-rus: сосед; Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: bak, bicim: kürşe, yazi: күрше, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-bak.bak.lexc: sözlükte var; apertium-bak-tat: күрше; Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: kürşĕ, yazi: кӳршӗ, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: komşu; apertium-chv-tat: күрше', not: 'Tatarcadan ödünç (Wiktionary кӳршӗ; Fedotov I 325, Yegorov 124).', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: alt, bicim: körüş, yazi: кӧрӱш, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kir, bicim: körşu, yazi: көршу, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''neighbour'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tur: yerine komşu (konşı)
+  aze: yerine konşu (konşı)
+  tuk: yerine goñşı (konşı)
+  gag: yerine komşu (konşı)
+  crh: yerine komşu (konşı)
+  kum: yerine xonşu (konşı)
+  krc: yerine xonşu (konşı)
+  kdr: yerine konşı (konşı)
+  nog: yerine koñısı (konşı)
+  kaa: yerine koñsı (konşı)
+  uzb: yerine köşni (konşı)
+  uig: yerine koşna (konşı)
+  kjh: yerine xoncıx (konşı)
+  sah: yerine ıal (ağıl)
+  tyv: yerine koja (koja-komşu)
+tarihi_yok: {}

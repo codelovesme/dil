@@ -5,9 +5,12 @@ koken: türkçe
 ana_turkce: '*sora-'
 kavramlar:
 - sor
-etimoloji: Ana Türkçe *sora- (Türkiye Türkçesi sor-). Kıpçak ve Altay'da sura-, Başkurtça
-  hora-.
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+etimoloji: Ana Türkçe *sōr(a)- 'sormak' (StarLing; Wiktionary *sora-). Karahanlıca Oğuzların sor- fiili
+  'haber sormak' (Dankoff ve Kelly, madde 524); Eski Uygurcada geç ve seyrek (Clauson s. 843-844; Wilkens).
+  Kıpçak ve Altay dillerinde sura-, Başkurtça hora-. Clauson ünlüyle biten sora-/sura- biçimlerini Moğolcaya
+  geçip geri alınmış görür.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; starling;
+  gronbech-kuman
 
 taniklar:
   - {dil: aze, bicim: soruş, kaynak: apertium; tatoeba, atif: apertium-aze.aze.lexc; Tatoeba metinlerinde 5 kez, not: Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi., denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
@@ -28,15 +31,21 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 5 kez', bicim: sora, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var', bicim: sora, dil: uzb, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: sora, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: sor, atif: 'Wilkens 2021, madde sor- (''fragen, nachfragen'')', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: sor, atif: 'Dankoff & Kelly 1985, dizin, 524 (''ask news'', Oğuzca)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: sor, atif: 'Clauson s. 843-844 (KB 328, 1038)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: sor, atif: 'Grønbech, Kuman sözlüğü, madde sor- (''fragen''); 123,17', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: sor, atif: Clauson s. 843-844 (San. 239v), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: krc, bicim: sor, yazi: сор, kaynak: apertium; starling, atif: 'apertium-krc.krc.lexc: anlamı "спрашивать"; StarLing turcet, *sōr(a)-, Balkar sor-', denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: gag, bicim: sor, kaynak: starling, atif: 'StarLing turcet, *sōr(a)-, Gagauz sor-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kdr, bicim: sor, kaynak: starling, atif: 'StarLing turcet, *sōr(a)-, Karaim sor-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: slr, bicim: sor, kaynak: starling, atif: 'StarLing turcet, *sōr(a)-, Salar sor-, sur-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kum, bicim: sora, kaynak: starling, atif: 'StarLing turcet, *sōr(a)-, Kumyk sora-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: ybe, bicim: sura, kaynak: starling, atif: 'StarLing turcet, *sōr(a)-, Sary-Yughur sura-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
 
 yok:
-  krc: yerine tile (tile)
-  kum: yerine tile (tile)
-  ybe: yerine tele (tile)
   kim: yerine tile (tile)
   tyv: yerine dile (tile)
-  gag: yerine iste (iste)
-  kdr: yerine kol (kol)
   dlg: yerine kördöö (kördöö)
   sah: yerine kördöö (kördöö)
   chv: yerine ıyt (ıyt)

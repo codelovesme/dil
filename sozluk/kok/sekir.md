@@ -1,6 +1,6 @@
 # sekir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sekir.yaml`](sekir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sekir.yaml`](sekir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sıçramak"
 - **Ana Türkçe:** *sekir-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sicra](../temel/sicra.yaml)
 - **Etimoloji:** sekir- 'sıçramak' (Eski Uygurca sekri-). Kıpçak, Karluk, Kırgız, Altay dillerinde (sekir-, siker-, hiker-, sakra-); Çuvaşça sik-. Türkiye Türkçesinde sek- 'sekmek'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sıçra-](../temel/sicra.md) | En çok topluluğun kullandığı | sekir | sekir |
+| [sıçra-](../temel/sicra.md) | Ana Türkçe tahmini | sekri | sekri |
+| [sıçra-](../temel/sicra.md) | En çok kişinin anladığı | sekir | sekir |
 
 ## Kapsam
 

@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ikiz
+anlam: ikiz; çift
+koken: türkçe
+ana_turkce: '*ẹk(k)iŕ'
+kavramlar:
+- cift
+etimoloji: 'iki + -z. Clauson: ''ikiz'', bazen yalnızca ''bir çift''. Çuvaşça -r Ortak Türkçe -z''nin
+  karşılığıdır.'
+kaynak: clauson; yeni-tarama-sozlugu; wiktionary-sozluk; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ikiz, atif: 'Clauson 1972, madde ekkiz; Yenisey, Mal. 29, 2', anlam: ikiz, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: ekkiz, atif: 'Dankoff & Kelly 1985, dizin, madde ekkiz 83', anlam: ikiz, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: egiz, atif: 'Grønbech, Kuman sözlüğü, madde egiz; 160, 15', anlam: ikiz, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ikiz, atif: 'Yeni Tarama Sözlüğü, madde ikiz: bir çift, aynı cinsten iki tane', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: ikiz, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''ikiz'' maddesi', anlam: ikiz, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: yĕkĕr, yazi: йӗкӗр, kaynak: apertium, atif: 'apertium-tat-chv: пар; apertium-chv.chv.lexc: sözlükte var', not: '-r < *-ŕ; ikiz ile eşleme bizimdir, Çuvaşça bir etimoloji sözlüğünde denetlenmedi.', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  aze: yerine cüt (cuft)
+  tuk: yerine jübüt (cuft)
+  crh: yerine çift (cuft)
+  kdr: yerine koş (koş-çift)
+  nog: yerine kos (koş-çift)
+  kaz: yerine jup (cuft)
+  kaa: yerine jup (cuft)
+  kir: yerine jup (cuft)
+  tat: yerine par (par)
+  bak: yerine par (par)
+  uzb: yerine juft (cuft)
+  uig: yerine cüp (cuft)
+  alt: yerine koş (koş-çift)
+  kjh: yerine xos (koş-çift)
+  cjs: yerine xos (koş-çift)
+  slr: yerine koş (koş-çift)
+  ybe: yerine kos (koş-çift)
+  gag: yerine çift (cuft)
+  kum: yerine çer (çer-çift)
+  sah: yerine paara (par)
+  atv: yerine töy (töy)
+  tyv: yerine ejeş (ejeş)
+tarihi_yok: {}

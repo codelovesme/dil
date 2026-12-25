@@ -5,28 +5,28 @@
 - **Anlam:** Isırmak.
 - **İngilizce:** bite
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tişle** | tişle | [tişle](../kok/tişle.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tişle** | tişle | [tişle](../kok/tişle.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ısır** | ısır | [ısır](../kok/ısır.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tişle** | tişle | [tişle](../kok/tişle.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ısır](../kok/ısır.md) (seviye 0), [tişle](../kok/tişle.md) (seviye 0), [kap](../kok/kap.md) (seviye 0), [tala](../kok/tala.md) (seviye 0), [şırt](../kok/şırt.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ısır](../kok/ısır.md) | türkçe | -0.06 (*ısır*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~141 milyon (%72, *ısır*) | *ïsïr- |
+| [ısır](../kok/ısır.md) | türkçe | 0.03 (*ısır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~141 milyon (%72, *ısır*) | *ïsïr- |
 | [tişle](../kok/tişle.md) | türkçe | 0.51 (*tişle*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~146 milyon (%75, *tişle*) |  |
-| [kap](../kok/kap.md) | türkçe | -0.40 (*kap*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~98 milyon (%51, *xap*) |  |
-| [tala](../kok/tala.md) | türkçe | -0.45 (*dala*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~105 milyon (%54, *dala*) |  |
-| [şırt](../kok/şırt.md) | türkçe | -0.37 (*şırt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şırt*) |  |
+| [kap](../kok/kap.md) | türkçe | -0.40 (*kap*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~101 milyon (%52, *xap*) |  |
+| [tala](../kok/tala.md) | türkçe | -0.46 (*dala*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~110 milyon (%57, *dala*) |  |
+| [şırt](../kok/şırt.md) | türkçe | -0.36 (*şırt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şırt*) |  |
 
 **Büyük topluluklarda *tişle* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Kumukça %0, Karaçay-Malkarca %0, Sahaca %0, Tuvaca %0, Kırgızca %82, Kazakça %85, Uygurca %85, Tatarca %88, Başkurtça %88, Azerbaycan Türkçesi %90, Özbekçe %95, Türkmence %95, Karakalpakça %95, Kırım Tatarcası %100.
 
@@ -36,22 +36,22 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tişle | tişle | tişle |  |
+| **Türk dilleri** | tişle | ısır | tişle |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şırt* (şırt) | *şırt* (şırt) | *şırt* (şırt) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şırt | şırt | şırt | şırt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şırt | şırt | şırt | şırt |
-| &nbsp;&nbsp;**Ortak Türkçe** | tişle | tişle | tişle |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tişle | *tişle* (tişle) | tişle |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tişle ↑ | tişle ↑ | tişle ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tişle ↑ | tişle ↑ | tişle ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | dişle | dişle | *ısır* (ısır) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | dişlä | *dala* (tala) | ısır |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | *ısır* (ısır) | dala | ısır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *ısır* (ısır) | *dala* (tala) | ısır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | ısır | dala | ısır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | ısır | *ısır* (ısır) | ısır | ısır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ısır | ısır | ısır | ısır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | *dala* (tala) | dala | *dala* (tala) | dala |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dala | dala | dala | dala |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | ısır ↑ | dala ↑ | ısır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | dişlä | *dişlä* (tişle) | *dişlä* (tişle) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | *dişlä* (tişle) | *dişlä* (tişle) | *dişlä* (tişle) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | dişlä | dişlä | dişlä | dişlä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dişlä | dişlä | dişlä | dişlä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | dişlä ↑ | dişlä ↑ | dişlä ↑ |  |
@@ -161,5 +161,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Çulımca |  |  |  | kap |  |  |
 | Sibirya kolu | Kuzey Altayca |  |  | tişte |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *tişle*; Karahanlıca *ısır*; Karahanlıca *tişle*; Kuman-Kıpçakça *ısır*; Kuman-Kıpçakça *tişla*; Harezm Türkçesi ve Çağatayca *ısur*; Harezm Türkçesi ve Çağatayca *tişle*.
+**Tarihî tanıklar:** Eski Türkçe *ısır*; Eski Türkçe *tişle*; Karahanlıca *ısır*; Karahanlıca *tişle*; Kuman-Kıpçakça *ısır*; Kuman-Kıpçakça *tişla*; Harezm Türkçesi ve Çağatayca *ısur*; Harezm Türkçesi ve Çağatayca *tişle*.
 

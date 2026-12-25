@@ -1,6 +1,6 @@
 # bal-çıbın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`bal-çıbın.yaml`](bal-çıbın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`bal-çıbın.yaml`](bal-çıbın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arı
 - **Köken:** türkçe

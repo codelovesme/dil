@@ -1,6 +1,6 @@
 # kiliep
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kiliep.yaml`](kiliep.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kiliep.yaml`](kiliep.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ekmek
 - **Köken:** alıntı:ru

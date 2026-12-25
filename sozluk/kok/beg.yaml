@@ -1,0 +1,40 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: beg
+anlam: bey, ileri gelen
+koken: belirsiz
+ana_turkce: '*bēg'
+kavramlar:
+- guvey
+etimoloji: Ana Türkçe *bēg 'bey'. Daha eski kökeni için Orta Çince ve İran dilleri (Soğdca) önerilir (Wiktionary,
+  *bēg sayfası; Çince için Clauson s. 322); kaynaklar ayrıldığı için belirsiz.
+kaynak: wiktionary-madde; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: aze, bicim: bäy, yazi: bəy, kaynak: wiktionary-sozluk; wiktionary-madde, atif: 'Wiktionary, ''bridegroom'' maddesinin çeviri tablosu; Wiktionary, bəy maddesi', anlam: güvey (düğündeki), not: Asıl anlamı 'bey'; düğündeki güvey için de kullanılır., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-madde], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+
+yok:
+  tur: yerine damat (damat)
+  gag: yerine güvää (küdegü)
+  tuk: yerine giyew (küdegü)
+  klj: yerine küdäyi (küdegü)
+  crh: yerine kiyev (küdegü)
+  kum: yerine giev (küdegü)
+  nog: yerine kiev (küdegü)
+  kaz: yerine küyeu (küdegü)
+  kaa: yerine küyew (küdegü)
+  kir: yerine küyöö (küdegü)
+  tat: yerine kiyaü (küdegü)
+  bak: yerine keyäü (küdegü)
+  uzb: yerine kuyov (küdegü)
+  uig: yerine küyoğul (küdegü)
+  alt: yerine küyü (küdegü)
+  atv: yerine küye (küdegü)
+  kjh: yerine kizö (küdegü)
+  cjs: yerine küze (küdegü)
+  tyv: yerine küdee (küdegü)
+  kim: yerine hüdee (küdegü)
+  ybe: yerine küzegi (küdegü)
+  sah: yerine kütüöt (küdegü)
+  dlg: yerine kütüö (küdegü)
+  chv: yerine kĕrü (küdegü)
+tarihi_yok: {}

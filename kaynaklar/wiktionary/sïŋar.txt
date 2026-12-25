@@ -1,0 +1,80 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+{{uncertain|trk-pro}}. Erdal suggests that the word may represent a fossilized dative form of an ancient third-person pronoun, remnants of which are preserved in the third-person possessive suffix {{m|trk-pro|*-si}}.<ref>Erdal, Marcel (2004), ''A Grammar of Old Turkic'', Brill, pages 178, 207–208, 332.</ref> Stachowski proposes a derivation from earlier ''*sïn-ga'' > ''*sïŋa'' with the directive suffix ''*-r'', alongside ''*sïŋaru'' with ''*-ru''. Alternatively, possibly related to {{m|trk-pro|*sïn-|t=to break}}.<ref>Stachowski, Marek (2012), “[https://ruj.uj.edu.pl/bitstreams/a8af0f30-5cd4-47e8-9400-30f81eb6d485/download On the Origins of the Turkic Directive Suffixes -jar(y) and -sar(y)]”, in ''Studia Etymologica Cracoviensia'', volume 17, pages 127–135.</ref>
+
+===Noun===
+{{head|trk-cmn-pro|noun}} {{lb|trk-pro|Common Turkic}}
+
+# one of a [[pair]], [[counterpart]]
+# [[half]]
+# [[side]], [[part]]
+# [[direction]]
+
+====Derived terms====
+{{col|trk-cmn-pro
+|*sïŋarla-<t:to halve, divide into two>
+|*sïŋarsok<t:one-sided; place behind a rider on horseback>
+|*sïŋarï<t:like, similar to>
+}}
+
+====Descendants====
+{{top3}}
+* {{desc|klj-arg}}
+** {{desc|klj|sıyâr}}
+* {{desc|trk-ogz}}
+** {{desc|ota|صینار<tr:synʾr><ts:sınar>}}
+*** {{desc|tr|l=dialectal|sınar|pos=Aydın, Denizli, Kocaeli dialects}}
+** {{desc|slr|sıñar}}
+* {{desc|trk-kip}}
+** {{desc|trk-kbu}}
+*** {{desc|ba|һыңар|һынар}}
+*** {{desc|tt|сыңар|сынар|сынгар}}
+*** {{desc|mhr|сынар|bor=1|t=like, resembling}} {{q|Baltach dialect}}
+** {{desc|trk-kcu}}
+*** {{desc|qwm-mam||tr=sanar}}
+*** {{desc|crh|sıñar}}
+*** {{desc|kum|сынгар}} {{q|obsolete}}
+** {{desc|trk-kno}}
+*** {{desc|kk|сыңар}}
+*** {{desc|nog|сынъар}}
+*** {{desc|sty|сынар}}
+** {{desc|trk-kkp}}
+*** {{desc|ky|сыңар}}
+*** {{desc|alt|сыҥар}}
+* {{desc|trk-kar}}
+** {{desc|ug|سىڭار}}
+** {{desc|uz||tr=siŋar}}
+* {{desc|trk-sib}}
+** {{desc|trk-nsb}}
+*** {{desc|sah|аҥар}}
+*** {{desc|dlg|аӈар}}
+** {{desc|trk-ssb}}
+**** {{desc|otk-ork|𐰽𐰃𐰭𐰺|ts=sïŋar}}
+**** {{desc|oui|𐽻𐽶𐽺𐽷𐽰𐽾|ts=sïŋar}}
+***** {{desc|ybe|səŋar|tr=sïŋar}}
+**** {{desc|xqa|سِنكَارْ|tr=sinkaʾr·|ts=sïŋar}}
+***** {{desc|zkh||tr=sïŋar}}
+*** Sayan Turkic:
+**** {{desc|tyv|саар}}
+*** Yenisei Turkic:
+**** {{desc|cjs|саар}}
+*** {{desc|atv|саар}}
+{{bottom}}
+
+===Postposition===
+{{head|trk-cmn-pro|postposition}} {{lb|trk-pro|Common Turkic}}
+
+# [[towards]], in the [[direction]] of
+
+====Related terms====
+* {{l|trk-cmn-pro|*sïŋaru|t=towards}}
+
+===References===
+<references/>
+* {{R:trk:Clauson|entry=sıŋar|pages=840–841}}
+* {{R:trk:Rasanen|page=417}}
+* {{R:trk:ESTJa|vol=VII|pages=406–407}}
+* {{R:otk:DTS|sïŋar|page=504}}
+* Wilkens, Jens (2021), ''Handwörterbuch des Altuigurischen'', page 610.

@@ -1,6 +1,6 @@
 # eyegü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eyegü.yaml`](eyegü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eyegü.yaml`](eyegü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaburga; yan
 - **Ana Türkçe:** *eyegü
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kaburga](../temel/kaburga.yaml)
 - **Etimoloji:** Ana Türkçe *eyegü 'kaburga' (Clauson s. 272; Räsänen s. 38; Wiktionary). Tuvaca eegi, Karaçay-Balkarca iegi, Gagavuzca iyä ile yaşar. Sarı Uygurca yikı da buradan görünür; o eşleme bizimdir.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kaburga](../temel/kaburga.md) | En çok topluluğun kullandığı | eegi | **egi** |
+| [kaburga](../temel/kaburga.md) | Ana Türkçe tahmini | eyegü | eyegü |
+| [kaburga](../temel/kaburga.md) | En çok kişinin anladığı | iyä | **iye** |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # tegi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tegi.yaml`](tegi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tegi.yaml`](tegi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kadar, değin (yer ve zaman)
 - **Ana Türkçe:** *tegi
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kadar](../temel/kadar.yaml)
 - **Etimoloji:** teg- 'ulaşmak' fiilinin zarf-fiili: 'ulaşarak' (Clauson s. 477); sondaki -n sonradan eklenmiştir (değin).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kadar](../temel/kadar.md) | En çok topluluğun kullandığı | değin | **tegin** |
+| [kadar](../temel/kadar.md) | Ana Türkçe tahmini | tegi | tegi |
+| [kadar](../temel/kadar.md) | En çok kişinin anladığı | deyim | deyim |
 
 ## Kapsam
 

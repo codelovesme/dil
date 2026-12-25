@@ -1,6 +1,6 @@
 # dombay
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`dombay.yaml`](dombay.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`dombay.yaml`](dombay.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Nogaycada "kalın"
 - **Köken:** türkçe

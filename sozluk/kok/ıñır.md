@@ -1,6 +1,6 @@
 # ıñır
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ıñır.yaml`](ıñır.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ıñır.yaml`](ıñır.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** eyer; yük eyeri
 - **Ana Türkçe:** *ïŋïr

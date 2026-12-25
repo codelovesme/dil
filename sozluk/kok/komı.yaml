@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: komı
+anlam: özlemek, coşmak
+koken: türkçe
+ana_turkce: '*Kom-'
+kavramlar:
+- ozle
+etimoloji: Karahanlıca komı- 'özlemek' (Clauson; StarLing *Kom-). Bugün yaşamıyor.
+kaynak: clauson; dankoff-kelly; starling
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: komı, atif: 'Dankoff & Kelly 1985, dizin, madde qomi- 564; Clauson 1972, madde komı:-', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+
+yok:
+  tur: yerine özle (özle)
+  gag: yerine özlä (özle)
+  kaz: yerine sağın (sakın)
+  kaa: yerine sağın (sakın)
+  nog: yerine sağın (sakın)
+  krc: yerine sağın (sakın)
+  kum: yerine sağın (sakın)
+  kdr: yerine sağın (sakın)
+  kir: yerine sagın (sakın)
+  tat: yerine sagın (sakın)
+  bak: yerine hağın (sakın)
+  uzb: yerine sogin (sakın)
+  uig: yerine seğin (sakın)
+  tuk: yerine sağın (sakın)
+  kjh: yerine sağın (sakın)
+  alt: yerine sagın (sakın)
+  tyv: yerine sagın (sakın)
+  sah: yerine ağın (sakın)
+  dlg: yerine agın (sakın)
+  aze: yerine darıx (tarık)
+  chv: yerine tunsăxla (tunsăx)
+tarihi_yok: {}

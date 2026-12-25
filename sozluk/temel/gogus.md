@@ -5,14 +5,14 @@
 - **Anlam:** Göğüs.
 - **İngilizce:** breast, chest
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kökräk** | kökrek | [kökrek](../kok/kökrek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kökräk** | kökrek | [kökrek](../kok/kökrek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kögüz** | kögüz | [kögüz](../kok/kögüz.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kögüs** | kögüs | [kögüz](../kok/kögüz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kögüz](../kok/kögüz.md) (seviye 0), [kökrek](../kok/kökrek.md) (seviye 0), [töş](../kok/töş.md) (seviye 0) |
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kögüz](../kok/kögüz.md) | türkçe | 0.08 (*kögüs*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~140 milyon (%72, *kögüs*) | *kȫküŕ |
+| [kögüz](../kok/kögüz.md) | türkçe | 0.07 (*kögüs*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~140 milyon (%72, *kögüs*) | *kȫküŕ |
 | [kökrek](../kok/kökrek.md) | türkçe | 0.37 (*kökräk*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~131 milyon (%67, *kökräk*) |  |
-| [töş](../kok/töş.md) | türkçe | -0.36 (*tüös*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~61 milyon (%31, *töş*) | *töš |
+| [töş](../kok/töş.md) | türkçe | -0.10 (*tüş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *döş*) | *töš |
 
 **Büyük topluluklarda *kökräk* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Sahaca %0, Çuvaşça %73, Kırgızca %88, Kumukça %89, Karaçay-Malkarca %89, Kazakça %89, Karakalpakça %89, Türkmence %92, Tatarca %96, Başkurtça %96, Özbekçe %96, Sibirya Tatarcası %100, Uygurca %100.
 
@@ -34,11 +34,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kökräk | kökräk | kögüs |  |
-| &nbsp;&nbsp;**Oğur kolu** | kăkăr | kăkăr | *kăkăr* (kökrek) |  |
+| **Türk dilleri** | kökräk | kögüz | kögüs |  |
+| &nbsp;&nbsp;**Oğur kolu** | kăkăr | *kăkăr* (kökrek) | *kăkăr* (kökrek) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kăkăr | kăkăr | kăkăr | kăkăr |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kăkăr | kăkăr | kăkăr | kăkăr |
-| &nbsp;&nbsp;**Ortak Türkçe** | kökräk | *kögüz* (kögüz) | kögüs |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kökräk | kögüz | kögüs |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *kies* (kögüz) | kies | kies |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kies | kies | kies | kies |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *göğüs* (kögüz) | *kükrek* (kökrek) | göğüs |  |
@@ -101,14 +101,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | kökräk | kökräk | kökräk | kökräk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kökräk | kökräk | kökräk | kökräk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | kökräk ↑ | kökräk ↑ | kökräk ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *tüös* (töş) | *tüös* (töş) | *tüös* (töş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *tös* (töş) | *töş* (töş) | *tüös* (töş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | tüös | tüös | tüös |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tüös | tüös | tüös | tüös |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tüös | tüös | tüös | tüös |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | tüös | tüös | tüös | tüös |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *kögüs* (kögüz) | *kögüs* (kögüz) | *kögĕs* (kögüz) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | gös | gös | gös | gös |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | *töş* (töş) | *töş* (töş) | *töş* (töş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *kögüs* (kögüz) | töş | *kögĕs* (kögüz) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | gös | *gös* (kögüz) | gös | gös |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | *töş* (töş) | töş | *töş* (töş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | töş ↑ | töş ↑ | töş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | töş ↑ | töş ↑ | töş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | töş ↑ | töş ↑ | töş ↑ |  |
@@ -116,15 +116,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | töş | töş | töş | töş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | töş ↑ | töş ↑ | töş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | töş ↑ | töş ↑ | töş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | kögüs | kögüs | kögĕs |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | kögĕs | kögĕs | kögĕs | kögĕs |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | kögüs | töş | kögĕs |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | kögĕs | *kögĕs* (kögüz) | kögĕs | kögĕs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kögĕs | kögĕs | kögĕs | kögĕs |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | *töş* (töş) | *töş* (töş) | *töş* (töş) | töş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | *töş* (töş) | töş | *töş* (töş) | töş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | töş | töş | töş | töş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | *tös* (töş) | *tös* (töş) | *tös* (töş) | tös |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | *tös* (töş) | tös | *tös* (töş) | tös |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tös | tös | tös | tös |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | kögüs ↑ | kögüs ↑ | kögĕs ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | kögüs | kögüs | kögüs | kögüs |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | kögüs ↑ | töş ↑ | kögĕs ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | kögüs | *kögüs* (kögüz) | kögüs | kögüs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kögüs | kögüs | kögüs | kögüs |
 
 ## Dillerdeki biçimler
@@ -135,31 +135,31 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Halaç kolu | Halaçça |  | kies |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | göğüs |  |  |
 | Oğuz kolu | Gagavuzca |  | güüs |  |  |
-| Oğuz kolu | Azerbaycan Türkçesi |  | köks |  |  |
-| Oğuz kolu | Türkmence |  |  | kükrek |  |
+| Oğuz kolu | Azerbaycan Türkçesi |  | köks |  | döş (tercih 0.5) |
+| Oğuz kolu | Türkmence |  |  | kükrek | döş (tercih 0.5) |
 | Oğuz kolu | Salarca |  |  | küpräx |  |
-| Kıpçak kolu | Tatarca |  |  | kükräk |  |
-| Kıpçak kolu | Başkurtça |  |  | kükräk |  |
+| Kıpçak kolu | Tatarca |  |  | kükräk | tüş (tercih 0.5) |
+| Kıpçak kolu | Başkurtça |  |  | kükräk | tüş (tercih 0.5) |
 | Kıpçak kolu | Kırım Tatarcası |  | köküs |  |  |
-| Kıpçak kolu | Karayca |  |  | kökräk |  |
-| Kıpçak kolu | Kumukça |  |  | kökürek |  |
-| Kıpçak kolu | Karaçay-Malkarca |  |  | kökürek |  |
-| Kıpçak kolu | Kazakça |  |  | kökirek |  |
+| Kıpçak kolu | Karayca |  |  | kökräk | töş (tercih 0.5) |
+| Kıpçak kolu | Kumukça |  |  | kökürek | töş (tercih 0.5) |
+| Kıpçak kolu | Karaçay-Malkarca |  |  | kökürek | töş (tercih 0.5) |
+| Kıpçak kolu | Kazakça |  |  | kökirek | tös (tercih 0.5) |
 | Kıpçak kolu | Karakalpakça |  |  | kökürek |  |
 | Kıpçak kolu | Nogayca |  |  | kökirek |  |
-| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | kökräk |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | kökräk | tüş (tercih 0.5) |
 | Kıpçak kolu | Kırgızca |  |  | kökürök |  |
-| Kıpçak kolu | Güney Altayca |  | kögüs |  |  |
+| Kıpçak kolu | Güney Altayca |  | kögüs |  | töş (tercih 0.5) |
 | Karluk kolu | Özbekçe |  |  | kökrak |  |
 | Karluk kolu | Uygurca |  |  | kökräk |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  | tüös |
 | Sibirya kolu | Dolganca |  |  |  | tüös |
-| Sibirya kolu | Sarı Uygurca |  | gös |  |  |
+| Sibirya kolu | Sarı Uygurca |  | gös |  | tos (tercih 0.5) |
 | Sibirya kolu | Tofaca |  |  |  | töş |
 | Sibirya kolu | Hakasça |  | kögĕs |  |  |
 | Sibirya kolu | Şorca |  |  |  | töş |
 | Sibirya kolu | Çulımca |  |  |  | tös |
-| Sibirya kolu | Kuzey Altayca |  | kögüs |  |  |
+| Sibirya kolu | Kuzey Altayca |  | kögüs |  | töş (tercih 0.5) |
 
 **Tarihî tanıklar:** Eski Türkçe *kögüz*; Kuman-Kıpçakça *kögis*.
 

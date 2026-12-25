@@ -1,6 +1,6 @@
 # sausak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sausak.yaml`](sausak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sausak.yaml`](sausak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** parmak
 - **Köken:** alıntı:mn

@@ -1,6 +1,6 @@
 # uzan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`uzan.yaml`](uzan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`uzan.yaml`](uzan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "uzanmak"
 - **Köken:** türkçe

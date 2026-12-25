@@ -1,0 +1,38 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: harb
+anlam: savaş
+koken: alıntı:ar
+kavramlar:
+- savas
+etimoloji: Arapça ḥarb ve aynı kökten muḥāraba (Wiktionary, hərb ve müharibə).
+kaynak: wiktionary-sozluk; northeuralex
+
+taniklar:
+  - {dil: aze, bicim: härb, yazi: hərb, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 435_war; Wiktionary, ''hərb'' maddesi', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: aze, bicim: müharibä, yazi: müharibə, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 435_war; Wiktionary, ''war'' maddesinin çeviri tablosu; Wiktionary, ''müharibə'' maddesi', denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: uzb, bicim: harb, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-uzb.uzb.lexc: sözlükte var; NorthEuraLex 435_war; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: crh, bicim: muarebe, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: sözlükte var; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: tur, bicim: harp, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "battle"; apertium-tur-kir: согуш; Wiktionary, ''war'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  tuk: yerine söweş (savaş)
+  gag: yerine cenk (cenk)
+  uig: yerine uruş (uruş)
+  kir: yerine soguş (sokuş)
+  alt: yerine yuu (yağı)
+  krc: yerine uruş (uruş)
+  kaz: yerine soğıs (sokuş)
+  tat: yerine sugış (sokuş)
+  chv: yerine vărşă (uruş)
+  bak: yerine huğış (sokuş)
+  kaa: yerine soğıs (sokuş)
+  nog: yerine sogıs (sokuş)
+  tyv: yerine çaa (yağı)
+  kjh: yerine çaa (yağı)
+  atv: yerine du (yağı)
+  cjs: yerine çaa (yağı)
+  kim: yerine çaa (yağı)
+  sah: yerine serii (çerig)
+  dlg: yerine herii (çerig)
+  kum: yerine dav (dav-savaş)
+tarihi_yok: {}

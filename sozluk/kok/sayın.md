@@ -1,6 +1,6 @@
 # sayın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sayın.yaml`](sayın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sayın.yaml`](sayın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** her (isimden sonra)
 - **Ana Türkçe:** *sāyïn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [her](../temel/her.yaml)
 - **Etimoloji:** Clauson: sayu, sa:- 'saymak' fiilinin zarf-fiili; asıl anlamı 'sayarak', isimden sonra gelerek 'her' demektir (s. 858). İsimden sonra kullanıldığı için her ile aynı yerde durmaz: kün sayın 'her gün'.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [her](../temel/her.md) | En çok topluluğun kullandığı | sayın | sayın |
+| [her](../temel/her.md) | Ana Türkçe tahmini | sayu | sayu |
+| [her](../temel/her.md) | En çok kişinin anladığı | sayın | sayın |
 
 ## Kapsam
 

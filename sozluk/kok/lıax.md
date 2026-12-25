@@ -1,11 +1,11 @@
 # lıax
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`lıax.yaml`](lıax.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`lıax.yaml`](lıax.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kelebek
 - **Köken:** belirsiz
 - **Kavramlar:** [kelebek](../temel/kelebek.yaml)
-- **Etimoloji:** Sahaca lıax, Dolganca lax 'kelebek'. Kökeni baktığımız kaynaklarda bulunamadı.
+- **Etimoloji:** Sahaca lıax, Dolganca lax 'kelebek'. Wiktionary (лыах maddesi) Mansice loarx ile ilgili olabileceğini söyler; doğrulayan ikinci kaynak bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

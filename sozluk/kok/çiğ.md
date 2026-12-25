@@ -1,12 +1,20 @@
 # çiğ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çiğ.yaml`](çiğ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çiğ.yaml`](çiğ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çiğ, ham"
 - **Köken:** türkçe
 - **Kavramlar:** [cig](../temel/cig.yaml)
 - **Etimoloji:** çiğ/çığ 'çiğ, ham; nem'. Clauson'a göre orta dönemden önce görülmez ve ses yapısı karışıktır; daha eski kelime çı:. Bugün bütün kollarda (çiy, şiki, çig; Saha siikey).
 - **En eski tanık:** 13. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çiğ](../temel/cig.md) | En çok topluluğun kullandığı | çiy | çiy |
+| [çiğ](../temel/cig.md) | Ana Türkçe tahmini | çiyg | çiyg |
+| [çiğ](../temel/cig.md) | En çok kişinin anladığı | çiğ | **çig** |
 
 ## Kapsam
 

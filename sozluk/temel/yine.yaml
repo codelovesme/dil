@@ -1,0 +1,202 @@
+kavram: yine, tekrar
+ingilizce: again
+anlam: Bir kez daha; yeniden.
+dogrulandi: false
+kokler:
+- kok: yana
+  koken: türkçe
+  ana_turkce: '*yana'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-ana-turkce; northeuralex;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yana.yaml).
+  tarihi:
+    otk: yana
+    xqa: yana
+    qwm: yana
+    chg: yana
+  bicimler:
+    tur: yine
+    aze: yenä
+    gag: genä
+    tuk: yene
+    crh: kene
+    uzb: yana
+    uig: yänä
+    tat: yänä
+    bak: yänä
+    kir:
+      bicim: jana
+      tercih: 0.5
+    kaa:
+      bicim: jänä
+      tercih: 0.5
+    nog:
+      bicim: yana
+      tercih: 0.5
+    kdr: yana
+    slr: nene
+- kok: takı
+  koken: türkçe
+  ana_turkce: '*takï'
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; nisanyan; northeuralex; apertium;
+    dankoff-kelly; abuska-guzeldir; starling; wiktionary-sozluk; savelyev-turkic
+  not: Tanıklar sözlük maddesinde (sozluk/kok/takı.yaml).
+  bicimler:
+    tur:
+      bicim: daha
+      tercih: 0.25
+    gag:
+      bicim: taa
+      tercih: 0.5
+    kaz:
+      bicim: tağı
+      tercih: 0.5
+    kir: dağı
+    kaa: tağı
+    tat: tağın
+    bak: tağı
+    nog: tağı
+    kum: dağı
+    krc: dağıda
+    kdr:
+      bicim: dağın
+      tercih: 0.5
+    uzb:
+      bicim: tağin
+      tercih: 0.5
+    uig:
+      bicim: texi
+      tercih: 0.5
+    ybe: dağı
+    slr:
+      bicim: taxi
+      tercih: 0.5
+    klj: takı
+- kok: kayta
+  koken: türkçe
+  kaynak: clauson; seyh-suleyman-durgut; northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kayta.yaml).
+  bicimler:
+    kaz: kayta
+    kaa:
+      bicim: kayta
+      tercih: 0.5
+    kir:
+      bicim: kayra
+      tercih: 0.5
+    uzb:
+      bicim: kayta
+      tercih: 0.5
+    uig:
+      bicim: kayta
+      tercih: 0.5
+    tat:
+      bicim: kaytadan
+      tercih: 0.5
+    bak:
+      bicim: kaytanan
+      tercih: 0.5
+    nog:
+      bicim: kaytadan
+      tercih: 0.5
+- kok: yañı
+  koken: türkçe
+  ana_turkce: '*yaŋï'
+  kayma: asıl anlam 'yeni' (Clauson; StarLing); 'yeniden' sözü çıkma ekiyle dillerde sonradan, ayrı ayrı
+    türemiştir.
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; northeuralex;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yañı.yaml).
+  bicimler:
+    tur:
+      bicim: yeniden
+      tercih: 0.5
+    aze:
+      bicim: yenidän
+      tercih: 0.5
+    gag:
+      bicim: enidän
+      tercih: 0.5
+    crh:
+      bicim: yañıdan
+      tercih: 0.5
+    kaz:
+      bicim: jañadan
+      tercih: 0.5
+    kir:
+      bicim: jañıdan
+      tercih: 0.5
+    kum:
+      bicim: yañıdan
+      tercih: 0.5
+    bak:
+      bicim: yañınan
+      tercih: 0.5
+    alt:
+      bicim: yañıdañ
+      tercih: 0.5
+    chv:
+      bicim: şĕnĕren
+      tercih: 0.5
+      miras: true
+- kok: basa
+  koken: belirsiz
+  kaynak: clauson; wilkens-eski-uygurca; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/basa.yaml).
+  tarihi:
+    otk: basa
+  bicimler:
+    alt: baza
+    atv: paza
+- kok: tekrar
+  koken: alıntı:ar
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tekrar.yaml).
+  bicimler:
+    tur: tekrar
+    aze:
+      bicim: täkrar
+      tercih: 0.5
+    gag:
+      bicim: tekrar
+      tercih: 0.5
+    crh:
+      bicim: tekrar
+      tercih: 0.5
+    uzb:
+      bicim: takroran
+      tercih: 0.5
+    uig:
+      bicim: täkrar
+      tercih: 0.25
+- kok: kabat-yine
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kabat-yine.yaml).
+  bicimler:
+    tat:
+      bicim: kabat
+      tercih: 0.5
+    bak:
+      bicim: kabat
+      tercih: 0.5
+- kok: emie
+  koken: belirsiz
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/emie.yaml).
+  bicimler:
+    sah: emie
+- kok: kallex
+  koken: belirsiz
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kallex.yaml).
+  bicimler:
+    chv: kallex
+- kok: entda
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/entda.yaml).
+  bicimler:
+    krc: entda
+yok: []
+tarihi_yok: []

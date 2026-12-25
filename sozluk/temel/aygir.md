@@ -5,7 +5,7 @@
 - **Anlam:** Damızlık erkek at.
 - **İngilizce:** stallion
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [adgır](../kok/adgır.md) | türkçe | 1.06 (*aygır*) | Karaçay-Malkarca %0 | Ortak Türkçe (6 hat) | ~186 milyon (%96, *aygır*) | *adgïr |
+| [adgır](../kok/adgır.md) | türkçe | 1.05 (*aygır*) | Karaçay-Malkarca %0 | Ana Türkçe (bilimsel kuruluş) | ~186 milyon (%96, *aygır*) | *adgïr |
 | [acir](../kok/acir.md) | alıntı:mn | seçilemez | | | |  |
-| [at-hayvan](../kok/at-hayvan.md) | türkçe | -0.50 (*at*) | Çuvaşça %0 | Karayca (1 hat) | ~49 milyon (%25, *at*) | *at |
-| [erkek-at](../kok/erkek-at.md) | türkçe | -0.45 (*ärkäk at*) | Çuvaşça %0 | Uygurca (1 hat) | ~50 milyon (%26, *ärkäk at*) |  |
+| [at-hayvan](../kok/at-hayvan.md) | türkçe | -0.50 (*at*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~48 milyon (%25, *at*) | *at |
+| [erkek-at](../kok/erkek-at.md) | türkçe | -0.43 (*ärkäk at*) | Çuvaşça %0 | Uygurca (1 hat) | ~49 milyon (%25, *ärkäk at*) |  |
 | [hergele](../kok/hergele.md) | alıntı:fa | seçilemez | | | |  |
 
 - ⚠ Çuvaşça'daki *adgır* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.

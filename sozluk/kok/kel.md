@@ -1,6 +1,6 @@
 # kel
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kel.yaml`](kel.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kel.yaml`](kel.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "gelmek"
 - **Ana Türkçe:** *kel-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [gel](../temel/gel.yaml)
 - **Etimoloji:** Ana Türkçe *kel-. Oğuz dillerinde k- > g- (gel-), Kıpçak-Bulgar ve Çuvaşçada e > i (kil-).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [gel-](../temel/gel.md) | En çok topluluğun kullandığı | kel | kel |
+| [gel-](../temel/gel.md) | Ana Türkçe tahmini | kel | kel |
+| [gel-](../temel/gel.md) | En çok kişinin anladığı | kel | kel |
 
 ## Kapsam
 

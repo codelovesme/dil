@@ -10,9 +10,9 @@ kaynak: savelyev-turkic
 taniklar:
   - {atif: savelyev2015, bicim: sıkta, dil: clw, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: sıkta, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: sıkta, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  atv: yerine ıla (ığla)
   alt: yerine ıyla (ığla)
   bak: yerine ila (ığla)
   kaa: yerine jıla (ığla)

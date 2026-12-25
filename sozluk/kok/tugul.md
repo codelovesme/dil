@@ -1,6 +1,6 @@
 # tugul
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tugul.yaml`](tugul.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tugul.yaml`](tugul.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** buzağı
 - **Köken:** belirsiz

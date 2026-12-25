@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [çiğ](../kok/çiğ.md) | türkçe | 0.70 (*çiy*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~157 milyon (%81, *çiğ*) |  |
+| [çiğ](../kok/çiğ.md) | türkçe | 0.71 (*çiy*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~156 milyon (%80, *çiğ*) |  |
 | [yig](../kok/yig.md) | türkçe | seçilemez | | | |  |
-| [yäş-taze](../kok/yäş-taze.md) | türkçe | -0.41 (*yäş*) | Çuvaşça %0 | Sibirya Tatarcası (1 hat) | ~11 milyon (%6, *yäş*) |  |
-| [çĕrĕ](../kok/çĕrĕ.md) | türkçe | -0.35 (*çĕrĕ*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *çĕrĕ*) |  |
+| [yäş-taze](../kok/yäş-taze.md) | türkçe | -0.43 (*yäş*) | Çuvaşça %0 | Sibirya Tatarcası (1 hat) | ~69 milyon (%35, *yäş*) |  |
+| [çĕrĕ](../kok/çĕrĕ.md) | türkçe | -0.33 (*çĕrĕ*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *çĕrĕ*) |  |
 
 **Büyük topluluklarda *çiy* biçiminin anlaşılırlığı:** Çuvaşça %0, Sibirya Tatarcası %0, Kazakça %69, Sahaca %71, Karakalpakça %75, Başkurtça %79, Kırgızca %80, Türkiye Türkçesi %83, Gagavuzca %83, Türkmence %83, Tatarca %83, Tuvaca %83, Azerbaycan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100.
 
@@ -62,7 +62,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | çiğ ↑ | çiğ ↑ | çiğ ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | çiğ ↑ | çiğ ↑ | çiğ ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | çiy | çiyg | çiyki |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | sey | çi | çi |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | çi | çi | çi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | çi | çi | çi | çi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çi | çi | çi | çi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | sey | sey | sey | sey |

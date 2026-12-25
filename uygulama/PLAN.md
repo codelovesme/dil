@@ -62,7 +62,7 @@ bir web sitesi olarak yayınlama planı. Henüz kod yok; aşamalar en altta.
 
 | Çıktı | Bugün | Yapılacak |
 |---|---|---|
-| `sozluk/kok/<kök>.md` | var (`sozluk.py --yaz`) | — |
+| `sozluk/kok/<kök>.md` | var (`yayinla.py`) | — |
 | `sozluk/SOZLUK.md` | var | — |
 | `sozluk/temel/<kavram>.md` | **yok** | Kavram sayfası: dört hedefin seçimi, adaylar ve ölçüleri, alttan yukarı ağaç, dil tablosu |
 | `KARSILASTIRMA.md`, `AGIRLIKLAR.md`, `kaynaklar/KAYNAKLAR.md` | var | — |

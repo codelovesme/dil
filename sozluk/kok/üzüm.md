@@ -1,6 +1,6 @@
 # üzüm
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üzüm.yaml`](üzüm.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üzüm.yaml`](üzüm.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** üzüm
 - **Ana Türkçe:** *üŕüm
@@ -8,6 +8,14 @@
 - **Kavramlar:** [uzum](../temel/uzum.yaml)
 - **Etimoloji:** Ana Türkçe *üŕ- 'koparmak' fiilinden *üŕüm 'üzüm' (Clauson s. 288; Nişanyan; Wiktionary). Kıpçak dillerindeki baştaki y-/j- sonradan çıkmıştır.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [üzüm](../temel/uzum.md) | En çok topluluğun kullandığı | üzüm | üzüm |
+| [üzüm](../temel/uzum.md) | Ana Türkçe tahmini | üzüm | üzüm |
+| [üzüm](../temel/uzum.md) | En çok kişinin anladığı | üzüm | üzüm |
 
 ## Kapsam
 

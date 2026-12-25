@@ -1,6 +1,6 @@
 # sımnağas
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sımnağas.yaml`](sımnağas.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sımnağas.yaml`](sımnağas.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "yumuşak"
 - **Köken:** türkçe

@@ -1,6 +1,6 @@
 # kuhağan
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuhağan.yaml`](kuhağan.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuhağan.yaml`](kuhağan.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "kötü"
 - **Köken:** türkçe

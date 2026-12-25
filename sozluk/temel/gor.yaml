@@ -6,7 +6,7 @@ kokler:
 - kok: kör
   koken: türkçe
   ana_turkce: '*kȫr-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/kör.yaml).
   tarihi:
     qwm: kör

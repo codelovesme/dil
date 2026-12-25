@@ -5,7 +5,7 @@
 - **Anlam:** Yazdan sonra, kıştan önce gelen mevsim.
 - **İngilizce:** autumn
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %92 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %93 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [küz](../kok/küz.md) | türkçe | 0.84 (*küz*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~148 milyon (%77, *küz*) | *kǖŕ |
+| [küz](../kok/küz.md) | türkçe | 0.84 (*küz*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *küz*) | *kǖŕ |
 | [payız](../kok/payız.md) | alıntı:fa | seçilemez | | | |  |
 | [sonbahar](../kok/sonbahar.md) | alıntı:fa | seçilemez | | | |  |
 | [xazan](../kok/xazan.md) | alıntı:fa | seçilemez | | | |  |

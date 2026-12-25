@@ -1,6 +1,6 @@
 # baltu
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`baltu.yaml`](baltu.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`baltu.yaml`](baltu.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** balta
 - **Ana Türkçe:** *baltu
@@ -8,6 +8,14 @@
 - **Kavramlar:** [balta](../temel/balta.yaml)
 - **Etimoloji:** Ana Türkçe *baltu 'balta' (Clauson s. 333; Wiktionary). Çok eski bir gezgin söz olabilir, ama kaynaklar verici dilde ayrılıyor: Wilkens (balto maddesi) Eski İranca *partu-'dan alıntı sayar (krş. Sanskritçe paraśu), Nişanyan ise Poppe ve Menges'e dayanarak Akatça pāltu 'çift ağızlı balta' ile karşılaştırır; Wiktionary kökenini belirsiz bırakır. Verici dil gösterilemediği ve söz Ana Türkçeye yeniden kurulduğu için Türkçe sayıldı (ILKELER.md).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [balta](../temel/balta.md) | En çok topluluğun kullandığı | balta | balta |
+| [balta](../temel/balta.md) | Ana Türkçe tahmini | baltu | baltu |
+| [balta](../temel/balta.md) | En çok kişinin anladığı | balta | balta |
 
 ## Kapsam
 

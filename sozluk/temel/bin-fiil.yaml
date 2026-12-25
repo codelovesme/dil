@@ -1,0 +1,76 @@
+kavram: bin-
+ingilizce: ride
+anlam: Ata ya da araca çıkmak, üstüne oturup gitmek.
+dogrulandi: false
+kokler:
+- kok: bin
+  koken: türkçe
+  ana_turkce: '*bīn-'
+  kaynak: starling; clauson; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman;
+    apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bin.yaml).
+  tarihi:
+    otk: bin
+    xqa: mün
+    qwm: min
+    chg: min
+    eski-anadolu: bin
+  bicimler:
+    tur: bin
+    aze: min
+    gag: pin
+    tuk: mün
+    slr: min
+    crh: min
+    kum: min
+    krc: min
+    kdr: min
+    nog: min
+    kaz: min
+    kaa: min
+    kir: min
+    bak: men
+    tat:
+      bicim: men
+      tercih: 0.5
+    uzb: min
+    uig: min
+    ybe: min
+    alt: min
+    atv: mün
+    kjh: mün
+    cjs: mün
+    tyv: mun
+    kim: mun
+    sah: miin
+    dlg: miin
+- kok: atlan
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; wilkens-eski-uygurca; gronbech-kuman; yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/atlan.yaml).
+  tarihi:
+    otk: atlan
+    xqa: atlan
+    qwm: atlan
+    chg: atlan
+    eski-anadolu: atlan
+  bicimler:
+    tat: atlan
+    bak:
+      bicim: atlan
+      tercih: 0.5
+    crh:
+      bicim: atlan
+      tercih: 0.25
+    kaa:
+      bicim: atlan
+      tercih: 0.25
+    uig:
+      bicim: atlan
+      tercih: 0.25
+    tur:
+      bicim: atlan
+      tercih: 0.25
+    chv: utlan
+yok: []
+tarihi_yok: []

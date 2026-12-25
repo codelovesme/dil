@@ -1,6 +1,6 @@
 # yelek
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yelek.yaml`](yelek.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yelek.yaml`](yelek.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tüy" (Türkmence)
 - **Köken:** türkçe

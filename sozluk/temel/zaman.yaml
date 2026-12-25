@@ -1,0 +1,206 @@
+kavram: zaman, çağ
+ingilizce: time
+anlam: Olayların geçtiği süre; vakit.
+dogrulandi: false
+kokler:
+- kok: öd-zaman
+  koken: türkçe
+  ana_turkce: '*öd'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öd-zaman.yaml).
+  tarihi:
+    otk: öd
+    xqa: öd
+  bicimler:
+    alt: öy
+    tyv:
+      bicim: öy
+      tercih: 0.25
+- kok: çak
+  koken: belirsiz
+  ana_turkce: '*čāk'
+  kaynak: wiktionary-ana-turkce; starling; clauson; wilkens-eski-uygurca; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çak.yaml).
+  tarihi:
+    otk: çağ
+    qwm: çak
+    chg: çağ
+    eski-anadolu: çağ
+  bicimler:
+    tur:
+      bicim: çağ
+      tercih: 0.5
+    aze:
+      bicim: çağ
+      tercih: 0.5
+    crh:
+      bicim: çağ
+      tercih: 0.5
+    tuk:
+      bicim: çağ
+      tercih: 0.25
+    kaz:
+      bicim: şak
+      tercih: 0.5
+    kir:
+      bicim: çak
+      tercih: 0.5
+    nog:
+      bicim: şak
+      tercih: 0.5
+    krc:
+      bicim: çak
+      tercih: 0.25
+    tat:
+      bicim: çak
+      tercih: 0.5
+    bak:
+      bicim: sak
+      tercih: 0.5
+    uzb:
+      bicim: çoğ
+      tercih: 0.25
+    uig:
+      bicim: çağ
+      tercih: 0.5
+    alt:
+      bicim: çak
+      tercih: 0.5
+    atv: şak
+    tyv:
+      bicim: şag
+      tercih: 0.5
+    sah:
+      bicim: sax
+      tercih: 0.25
+    chv:
+      bicim: çux
+      tercih: 0.5
+- kok: teb-zaman
+  koken: türkçe
+  ana_turkce: '*Teb'
+  kaynak: starling; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/teb-zaman.yaml).
+  bicimler:
+    cjs: tem
+- kok: uğur-zaman
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/uğur-zaman.yaml).
+  tarihi:
+    otk: uğur
+    xqa: uğur
+  bicimler: {}
+- kok: kez-kere
+  koken: türkçe
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kez-kere.yaml).
+  bicimler:
+    kaz:
+      bicim: kez
+      tercih: 0.5
+- kok: zaman
+  koken: alıntı:ar
+  kaynak: apertium; northeuralex; wiktionary-sozluk; gronbech-kuman
+  not: Tanıklar sözlük maddesinde (sozluk/kok/zaman.yaml).
+  tarihi:
+    qwm: zamana
+  bicimler:
+    tur: zaman
+    gag: zaman
+    krc: zaman
+    kum: zaman
+    nog: zaman
+    aze:
+      bicim: zaman
+      tercih: 0.5
+    tuk:
+      bicim: zaman
+      tercih: 0.5
+    crh:
+      bicim: zaman
+      tercih: 0.5
+    tat:
+      bicim: zaman
+      tercih: 0.5
+    bak:
+      bicim: zaman
+      tercih: 0.5
+    kaz:
+      bicim: zaman
+      tercih: 0.5
+    kaa:
+      bicim: zaman
+      tercih: 0.5
+    kir:
+      bicim: zaman
+      tercih: 0.5
+    uzb:
+      bicim: zamon
+      tercih: 0.5
+    uig:
+      bicim: zaman
+      tercih: 0.5
+    alt:
+      bicim: saman
+      tercih: 0.5
+    chv:
+      bicim: samana
+      tercih: 0.5
+- kok: vakit
+  koken: alıntı:ar
+  kaynak: apertium; northeuralex; wiktionary-sozluk; gronbech-kuman
+  not: Tanıklar sözlük maddesinde (sozluk/kok/vakit.yaml).
+  tarihi:
+    qwm: oğt
+  bicimler:
+    aze: vaxt
+    tuk: wagt
+    crh: vakıt
+    uum: vaxıt
+    tat: vakıt
+    bak: vakıt
+    kaz: uakıt
+    kaa: wakıt
+    kir: ubakıt
+    uzb: vakt
+    uig: vakit
+    chv: văxăt
+    tur:
+      bicim: vakit
+      tercih: 0.5
+    gag:
+      bicim: vakıt
+      tercih: 0.5
+    nog:
+      bicim: vakıt
+      tercih: 0.5
+    kum:
+      bicim: vakti
+      tercih: 0.5
+- kok: üye-zaman
+  koken: alıntı:mn
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/üye-zaman.yaml).
+  bicimler:
+    tyv: üe
+- kok: tus-zaman
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tus-zaman.yaml).
+  bicimler:
+    kjh: tus
+- kok: kem-zaman
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kem-zaman.yaml).
+  bicimler:
+    sah: käm
+- kok: birieme
+  koken: alıntı:ru
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/birieme.yaml).
+  bicimler:
+    sah: biriämä
+yok: []
+tarihi_yok: []

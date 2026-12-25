@@ -1,6 +1,6 @@
 # börü
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`börü.yaml`](börü.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`börü.yaml`](börü.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kurt (hayvan)
 - **Ana Türkçe:** *bȫrü
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kurt](../temel/kurt.yaml)
 - **Etimoloji:** Ana Türkçe *bȫrü 'kurt'. Clauson'a göre Azerbaycan ve Osmanlı Türkçesi dışında bütün Türk dillerinde yaşar; bu ikisinde yerini kurt (asıl anlamı 'böcek') almıştır. Kazak, Kırgız, Karakalpak ve Nogaycada yanında kaskır/karışkır vardır. Bu yer değiştirmeler korkulan hayvanın adını anmama (tabu) ile açıklanır (Wiktionary; Nişanyan).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kurt (hayvan)](../temel/kurt.md) | En çok topluluğun kullandığı | böri | **börü** |
+| [kurt (hayvan)](../temel/kurt.md) | Ana Türkçe tahmini | böri | böri |
+| [kurt (hayvan)](../temel/kurt.md) | En çok kişinin anladığı | böri | **börü** |
 
 ## Kapsam
 

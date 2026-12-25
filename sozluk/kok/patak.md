@@ -1,6 +1,6 @@
 # patak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`patak.yaml`](patak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`patak.yaml`](patak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "değnek"
 - **Köken:** türkçe

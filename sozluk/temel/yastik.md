@@ -5,14 +5,14 @@
 - **Anlam:** Yatarken başın altına konan yumuşak eşya.
 - **İngilizce:** pillow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yastık** | yastık | [yastuk](../kok/yastuk.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yastuk** | yastık | [yastuk](../kok/yastuk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yastuk** | yastuk | [yastuk](../kok/yastuk.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yastık** | yastık | [yastuk](../kok/yastuk.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yastuk](../kok/yastuk.md) (seviye 0), [mendär](../kok/mendär.md) (seviye 0), [balış](../kok/balış.md) (seviye 0), [poduşka](../kok/poduşka.md) (seviye 0) |
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yastuk](../kok/yastuk.md) | türkçe | 1.04 (*yastık*) | Tatarca %0 | Ana Türkçe (2 hat) | ~186 milyon (%96, *yastık*) | *yaŕtuk |
+| [yastuk](../kok/yastuk.md) | türkçe | 1.03 (*yastık*) | Tatarca %0 | Ana Türkçe (2 hat) | ~186 milyon (%96, *yastık*) | *yaŕtuk |
 | [mendär](../kok/mendär.md) | belirsiz | seçilemez | | | |  |
 | [balış](../kok/balış.md) | alıntı:fa | seçilemez | | | |  |
 | [poduşka](../kok/poduşka.md) | alıntı:ru | seçilemez | | | |  |

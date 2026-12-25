@@ -1,0 +1,38 @@
+{{reconstructed}}
+==Proto-Turkic==
+
+===Etymology===
+A [[Lallwort|lallwort]].
+
+===Noun===
+{{head|trk-pro|noun}}
+
+# [[elder sister]]
+
+====Declension====
+{{trk-pro-decl-noun|e}}
+
+====Descendants====
+* {{desc|trk-ogr}}
+** {{desc|cv|акка}}
+{{top2}}
+* {{desc|klj-arg}}
+** {{desc|klj|der=1|əkəçi}}
+* {{desc|trk-kar}}
+** {{desc|xqa|اَكَا|tr=ʾkʾ|ts=äkǟ}}
+* {{desc|trk-sib}}
+** {{desc|otk}}
+*** {{desctree|oui|𐽰𐽷𐽰<ts:äkä>}}
+{{bottom}}
+
+====See also====
+* {{l|trk-pro|*āka|t=elder brother}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:trk:Clauson|page=100|entry=[Dis. EGE] eke:}}
+* {{R:otk:DTS|page=167|entry=ekä}}
+
+{{C|trk-pro|Female family members}}

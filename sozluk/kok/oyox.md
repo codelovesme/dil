@@ -1,6 +1,6 @@
 # oyox
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`oyox.yaml`](oyox.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`oyox.yaml`](oyox.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
 - **Köken:** belirsiz

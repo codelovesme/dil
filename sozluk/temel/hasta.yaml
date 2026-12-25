@@ -1,0 +1,181 @@
+kavram: hasta
+ingilizce: sick, ill
+anlam: Sağlığı bozuk olan.
+dogrulandi: false
+kokler:
+- kok: ağrığ
+  koken: türkçe
+  ana_turkce: '*agrïg'
+  kaynak: wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly; apertium;
+    northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ağrığ.yaml).
+  tarihi:
+    qwm: ağrık
+  bicimler:
+    tat: avıru
+    bak: auırıu
+    kaz: auru
+    kaa: awrıw
+    kir: ooruluu
+    alt: ooru
+    krc: auruulu
+    uig:
+      bicim: ağrik
+      tercih: 0.5
+    sah: ıalcar
+    tyv: aarıg
+- kok: hasta
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hasta.yaml).
+  bicimler:
+    tur: hasta
+    aze: xästä
+    gag: hasta
+    crh: hasta
+    tuk:
+      bicim: hassa
+      tercih: 0.5
+    uzb:
+      bicim: xasta
+      tercih: 0.5
+    uig:
+      bicim: xästä
+      tercih: 0.25
+    tat:
+      bicim: xasta
+      tercih: 0.25
+    bak:
+      bicim: xästä
+      tercih: 0.25
+- kok: kesel
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kesel.yaml).
+  bicimler:
+    uzb: kasal
+    uig: kesäl
+    kaz:
+      bicim: keseldi
+      tercih: 0.25
+    tuk:
+      bicim: kesel
+      tercih: 0.25
+    kaa:
+      bicim: keselli
+      tercih: 0.25
+- kok: sırkav
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium; northeuralex; estja; rasanen
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sırkav.yaml).
+  bicimler:
+    tuk: sırkaw
+    tat:
+      bicim: sırxau
+      tercih: 0.25
+    bak:
+      bicim: sırxau
+      tercih: 0.25
+    kaz:
+      bicim: sırkat
+      tercih: 0.5
+    kir:
+      bicim: sırkooluu
+      tercih: 0.5
+    kaa:
+      bicim: sırkaw
+      tercih: 0.5
+- kok: naxoş
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/naxoş.yaml).
+  bicimler:
+    aze:
+      bicim: naxoş
+      tercih: 0.5
+    kaz:
+      bicim: naukas
+      tercih: 0.5
+    kir:
+      bicim: nookas
+      tercih: 0.5
+    kaa:
+      bicim: nawkas
+      tercih: 0.5
+    bak:
+      bicim: naukas
+      tercih: 0.25
+- kok: bemor
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; apertium; clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/bemor.yaml).
+  bicimler:
+    uzb:
+      bicim: bemor
+      tercih: 0.5
+- kok: çer-hastalık
+  koken: türkçe
+  ana_turkce: '*čẹr'
+  kaynak: starling; dankoff-kelly; apertium; northeuralex
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çer-hastalık.yaml).
+  bicimler:
+    tat:
+      bicim: çirle
+      tercih: 0.5
+    bak:
+      bicim: sirle
+      tercih: 0.5
+    chv:
+      bicim: çirlĕ
+      odunc: tat
+- kok: iglig
+  koken: türkçe
+  ana_turkce: '*īg'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-ana-turkce
+  not: Tanıklar sözlük maddesinde (sozluk/kok/iglig.yaml).
+  tarihi:
+    otk: iglig
+    xqa: iglig
+    chg: iglig
+    eski-anadolu: iglü
+  bicimler:
+    tur:
+      bicim: igli
+      tercih: 0.25
+- kok: sökel
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; yeni-tarama-sozlugu; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sökel.yaml).
+  tarihi:
+    xqa: sökel
+    chg: sökel
+    qwm: sökel
+    eski-anadolu: sökel
+  bicimler:
+    tur:
+      bicim: sökel
+      tercih: 0.25
+- kok: sayrı
+  koken: belirsiz
+  kaynak: yeni-tarama-sozlugu; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sayrı.yaml).
+  tarihi:
+    eski-anadolu: sayru
+  bicimler:
+    tur:
+      bicim: sayrı
+      tercih: 0.25
+    aze:
+      bicim: sayrı
+      tercih: 0.25
+- kok: sıvmar
+  koken: türkçe
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sıvmar.yaml).
+  bicimler:
+    chv:
+      bicim: sıvmar
+      tercih: 0.5
+      miras: true
+yok: []
+tarihi_yok: []

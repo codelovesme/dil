@@ -1,6 +1,6 @@
 # kulkak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kulkak.yaml`](kulkak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kulkak.yaml`](kulkak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kulak"
 - **Ana Türkçe:** *kulkak
@@ -8,6 +8,14 @@
 - **Kavramlar:** [kulak](../temel/kulak.yaml)
 - **Etimoloji:** Ana Türkçe *kulkak; Eski Türkçe kulkak. Ortak Türkçede -l- sonrası k düşmüş (kulak); Sahaca kulgaax ve Çuvaşça xălxa eski yapıyı korur.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kulak](../temel/kulak.md) | En çok topluluğun kullandığı | kulak | kulak |
+| [kulak](../temel/kulak.md) | Ana Türkçe tahmini | kulkak | kulkak |
+| [kulak](../temel/kulak.md) | En çok kişinin anladığı | kulak | kulak |
 
 ## Kapsam
 

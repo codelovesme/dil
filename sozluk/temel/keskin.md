@@ -5,7 +5,7 @@
 - **Anlam:** Keskin.
 - **İngilizce:** sharp
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yitig](../kok/yitig.md) | türkçe | 0.36 (*yiti*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~127 milyon (%66, *iti*) | *yitig |
-| [ötkür](../kok/ötkür.md) | türkçe | 0.04 (*ötkür*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~117 milyon (%60, *ötkür*) |  |
-| [keskin](../kok/keskin.md) | türkçe | -0.34 (*keskin*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *keskin*) |  |
+| [yitig](../kok/yitig.md) | türkçe | 0.37 (*yiti*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~125 milyon (%65, *iti*) | *yitig |
+| [ötkür](../kok/ötkür.md) | türkçe | 0.05 (*ötkür*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~121 milyon (%62, *ötkir*) |  |
+| [keskin](../kok/keskin.md) | türkçe | -0.34 (*keskin*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~149 milyon (%77, *keskin*) |  |
 
 **Büyük topluluklarda *yiti* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Kırgızca %0, Özbekçe %0, Uygurca %0, Çuvaşça %62, Sahaca %70, Kumukça %75, Tuvaca %75, Azerbaycan Türkçesi %88, Karaçay-Malkarca %94, Türkmence %100.
 
@@ -39,8 +39,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şivĕç | şivĕç | şivĕç | şivĕç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şivĕç | şivĕç | şivĕç | şivĕç |
 | &nbsp;&nbsp;**Ortak Türkçe** | yiti | yiti | iti |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yitdi | yitdi | yitdi |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yitdi | yitdi | yitdi | yitdi |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yitdi | *käsgili* (keskin) | yitdi |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yitdi | *yitdi* (yitig) | yitdi | yitdi |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yiti | yiti | *keskin* (keskin) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *keskin* (keskin) | *keskin* (keskin) | keskin |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | keskin | keskin | keskin |  |
@@ -60,7 +60,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yiti | yiti | yiti | yiti |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yiti ↑ | yiti ↑ | yiti ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | yiti ↑ | yiti ↑ | keskin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *ütker* (ötkür) | *ötkir* (ötkür) | *ötkir* (ötkür) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *ötkir* (ötkür) | *ötkir* (ötkür) | *ötkir* (ötkür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | ütker | ütken | ütken |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | ütken | ütken | ütken | ütken |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ütken | ütken | ütken | ütken |
@@ -131,7 +131,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kol | Dil | Ağız | yitig | ötkür | keskin |
 |---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | şivĕç |  |  |
-| Halaç kolu | Halaçça |  | yitdi |  |  |
+| Halaç kolu | Halaçça |  | yitdi |  | käsgili (tercih 0.5) |
 | Oğuz kolu | Türkiye Türkçesi |  |  |  | keskin |
 | Oğuz kolu | Gagavuzca |  |  |  | keskin |
 | Oğuz kolu | Azerbaycan Türkçesi |  | iti |  |  |

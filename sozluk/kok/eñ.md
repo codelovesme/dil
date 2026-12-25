@@ -1,6 +1,6 @@
 # eñ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`eñ.yaml`](eñ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`eñ.yaml`](eñ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** üstünlük bildiren söz: en (çok)
 - **Ana Türkçe:** *äŋ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [en](../temel/en.yaml)
 - **Etimoloji:** Ana Türkçe *äŋ (Wiktionary). Clauson: sıfatın önüne gelip üstünlük kurar; bütün büyük dil gruplarında yaşar. Dudak ünsüzünden önce em biçimi (Codex em burun, Karaçayca em).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [en (üstünlük)](../temel/en.md) | En çok topluluğun kullandığı | eñ | eñ |
+| [en (üstünlük)](../temel/en.md) | Ana Türkçe tahmini | eñ | eñ |
+| [en (üstünlük)](../temel/en.md) | En çok kişinin anladığı | eñ | eñ |
 
 ## Kapsam
 

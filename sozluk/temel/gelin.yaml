@@ -1,0 +1,81 @@
+kavram: gelin
+ingilizce: bride, daughter-in-law
+anlam: Evlenen kadın; oğlun karısı.
+dogrulandi: false
+kokler:
+- kok: kelin
+  koken: türkçe
+  ana_turkce: '*kẹlin'
+  kaynak: elegant-lexicon; wiktionary-ana-turkce; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman;
+    starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kelin.yaml).
+  tarihi:
+    otk: kelin
+    xqa: kelin
+    chg: kelin
+    qwm: kelin
+  bicimler:
+    tur: gelin
+    aze: gälin
+    gag: gelin
+    tuk: gelin
+    slr: kiyn
+    klj:
+      bicim: kälin
+      miras: true
+    crh: kelin
+    kum: gelin
+    krc: kelin
+    kdr: kilen
+    jct: kelin
+    nog: kelin
+    kaz: kelin
+    kaa: kelin
+    kir: kelin
+    tat: kilen
+    bak: kilen
+    uzb: kelin
+    uig: kelin
+    alt: kelin
+    atv: kelin
+    cjs: kelin
+    kjh: kilen
+    tyv: kelin
+    kim: helin
+    ybe: kelin
+    sah: kiyiit
+    chv:
+      bicim: kin
+      miras: true
+- kok: käläş
+  koken: türkçe
+  kaynak: starling; wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/käläş.yaml).
+  bicimler:
+    tat:
+      bicim: käläş
+      tercih: 0.5
+    bak:
+      bicim: käläş
+      tercih: 0.5
+- kok: kalıñdık
+  koken: türkçe
+  kaynak: wiktionary-madde; starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kalıñdık.yaml).
+  bicimler:
+    kaz:
+      bicim: kalıñdık
+      tercih: 0.5
+- kok: koluktu
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koluktu.yaml).
+  bicimler:
+    kir:
+      bicim: koluktu
+      tercih: 0.5
+    alt:
+      bicim: koltu
+      tercih: 0.5
+yok: []
+tarihi_yok: []

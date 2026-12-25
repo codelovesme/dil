@@ -52,6 +52,9 @@ kokler:
   bicimler:
     gag: kır
     tur: kır
+    aze:
+      bicim: gır
+      tercih: 0.5
 - kok: döv
   koken: türkçe
   kaynak: savelyev-turkic

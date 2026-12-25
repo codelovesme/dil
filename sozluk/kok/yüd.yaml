@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yüd
+anlam: yük taşımak
+koken: türkçe
+ana_turkce: '*yü-'
+kavramlar:
+- tasi
+etimoloji: '*yü- + -d-; yük ile aynı kökten (Clauson yü:d-; StarLing *jü-).'
+kaynak: clauson; starling; wilkens-eski-uygurca; dankoff-kelly
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yüd, atif: 'Wilkens 2021, madde yüd-: “aufladen, tragen, transportieren”', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yüd, atif: 'Dankoff & Kelly, dizin 30 (Carry): “carry, load” yüd-; Clauson 1972, madde yü:d-; Kaş. III 434', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: yüd, atif: 'Clauson 1972, madde yü:d-; KB 59, 543', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: alt, bicim: yüy, kaynak: starling, atif: 'StarLing turcet, *jü-', not: Clauson yalnız Telengit ağzından bilir. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sah, bicim: sük, kaynak: starling, atif: 'StarLing turcet, *jü-', not: '''Yüklemek, sırtlamak''. Tek kaynak.', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+
+yok:
+  tur: yerine taşı (taşu)
+  aze: yerine daşı (taşu)
+  gag: yerine taşı (taşu)
+  tuk: yerine daşa (taşu)
+  slr: yerine taşı (taşu)
+  uzb: yerine taşi (taşu)
+  uig: yerine toşu (taşu)
+  kaz: yerine alıp jür (alıp yür)
+  kaa: yerine alıp bar (alıp bar)
+  kir: yerine taşı (taşu)
+  tat: yerine taşı (taşu)
+  bak: yerine alıp bar (alıp bar)
+  tyv: yerine ap çoru (alıp yür)
+  krc: yerine elt (elt)
+  kdr: yerine elt (elt)
+  kum: yerine alıp bar (alıp bar)
+  nog: yerine alıp bar (alıp bar)
+  dlg: yerine ilt (elt)
+  ybe: yerine kötür (kötür)
+  chv: yerine şĕkle (yükle)
+  sty-baraba: yerine alıp bar (alıp bar)
+  atv: yerine apar (alıp bar)
+  cjs: yerine apar (alıp bar)
+tarihi_yok: {}

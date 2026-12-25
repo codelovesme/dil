@@ -1,0 +1,36 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kem-zaman
+anlam: zaman, süre, sınır
+koken: belirsiz
+kavramlar:
+- zaman
+etimoloji: Sahaca söz; kökenini açıklayan kaynak görülmedi.
+kaynak: apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: sah, bicim: käm, yazi: кэм, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: anlamı "время; граница, предел"; Wiktionary, ''time'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+
+yok:
+  alt: yerine öy (öd-zaman)
+  tyv: yerine üe (üye-zaman)
+  tur: yerine zaman (zaman)
+  aze: yerine vaxt (vakit)
+  crh: yerine vakıt (vakit)
+  tuk: yerine wagt (vakit)
+  kaz: yerine uakıt (vakit)
+  kir: yerine ubakıt (vakit)
+  nog: yerine zaman (zaman)
+  krc: yerine zaman (zaman)
+  tat: yerine vakıt (vakit)
+  bak: yerine vakıt (vakit)
+  uzb: yerine vakt (vakit)
+  uig: yerine vakit (vakit)
+  atv: yerine şak (çak)
+  chv: yerine văxăt (vakit)
+  cjs: yerine tem (teb-zaman)
+  gag: yerine zaman (zaman)
+  kum: yerine zaman (zaman)
+  kaa: yerine wakıt (vakit)
+  uum: yerine vaxıt (vakit)
+  kjh: yerine tus (tus-zaman)
+tarihi_yok: {}

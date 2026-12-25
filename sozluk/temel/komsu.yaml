@@ -1,0 +1,117 @@
+kavram: komşu
+ingilizce: neighbour (neighbor)
+anlam: Yakın evde oturan kişi.
+dogrulandi: false
+kokler:
+- kok: konşı
+  koken: türkçe
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; starling; apertium; wiktionary-sozluk;
+    yeni-tarama-sozlugu; seyh-suleyman-durgut
+  not: Tanıklar sözlük maddesinde (sozluk/kok/konşı.yaml).
+  tarihi:
+    otk: konşı
+    xqa: koşnı
+    chg: konşı
+    qwm: konşı
+    eski-anadolu: konşu
+  bicimler:
+    tur: komşu
+    aze: konşu
+    tuk: goñşı
+    gag: komşu
+    crh: komşu
+    kum: xonşu
+    krc: xonşu
+    kdr: konşı
+    nog: koñısı
+    kaa: koñsı
+    kaz:
+      bicim: koñsı
+      tercih: 0.25
+    kir: koşuna
+    uzb: köşni
+    uig: koşna
+    kjh: xoncıx
+- kok: körşi
+  koken: türkçe
+  kaynak: wiktionary-sozluk; starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/körşi.yaml).
+  bicimler:
+    kaz: körşi
+    tat: kürşe
+    bak: kürşe
+    chv:
+      bicim: kürşĕ
+      odunc: tat
+    alt: körüş
+    kir:
+      bicim: körşu
+      tercih: 0.25
+- kok: kirdeş
+  koken: türkçe
+  ana_turkce: '*Kir-deĺ'
+  kaynak: clauson; dankoff-kelly; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kirdeş.yaml).
+  tarihi:
+    xqa: kirdeş
+  bicimler: {}
+- kok: ağıl
+  koken: türkçe
+  ana_turkce: '*āgïl'
+  kayma: '''hayvan ağılı'' (Clauson s. 83; DLT 49; Wilkens 2021). Eski metinlerde ''köy'' anlamı yoktur;
+    ''komşu'' anlamı yalnız Sahacadadır.'
+  kaynak: wiktionary-ana-turkce; clauson; dankoff-kelly; wilkens-eski-uygurca; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ağıl.yaml).
+  bicimler:
+    sah: ıal
+- kok: ayıldaş
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ayıldaş.yaml).
+  bicimler:
+    alt:
+      bicim: ayıldaş
+      tercih: 0.5
+- kok: hemsaye
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; clauson; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/hemsaye.yaml).
+  bicimler:
+    uzb:
+      bicim: hamsoya
+      tercih: 0.5
+    tuk:
+      bicim: hemsaya
+      tercih: 0.5
+- kok: cukaax
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/cukaax.yaml).
+  bicimler:
+    sah:
+      bicim: cukaax
+      tercih: 0.5
+- kok: puskil
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/puskil.yaml).
+  bicimler:
+    chv:
+      bicim: puskil
+      tercih: 0.5
+- kok: koja-komşu
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koja-komşu.yaml).
+  bicimler:
+    tyv: koja
+- kok: kadı-komşu
+  koken: belirsiz
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kadı-komşu.yaml).
+  bicimler:
+    tyv:
+      bicim: kadı
+      tercih: 0.5
+yok: []
+tarihi_yok: []

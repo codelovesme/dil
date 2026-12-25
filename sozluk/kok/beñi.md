@@ -1,6 +1,6 @@
 # beñi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`beñi.yaml`](beñi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`beñi.yaml`](beñi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** beyin
 - **Ana Türkçe:** *beńi
@@ -8,6 +8,14 @@
 - **Kavramlar:** [beyin](../temel/beyin.yaml)
 - **Etimoloji:** Ana Türkçe *beńi 'beyin' (Nişanyan; Wiktionary). Eski Türkçe meyi ~ meñi (Clauson s. 348-349), Oğuz dillerinde beyni; Çuvaşça mime aynı köktendir (Fedotov, МИМЕ maddesi; Wiktionary). Tatarintsev (мээ maddesi) iki heceli biçimlerin iyelik eki taşıdığı görüşünü anar, kökenini açık bulmaz.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [beyin](../temel/beyin.md) | En çok topluluğun kullandığı | meye | meye |
+| [beyin](../temel/beyin.md) | Ana Türkçe tahmini | meyi | meyi |
+| [beyin](../temel/beyin.md) | En çok kişinin anladığı | beyin | beyin |
 
 ## Kapsam
 

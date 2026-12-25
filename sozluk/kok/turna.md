@@ -1,6 +1,6 @@
 # turna
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`turna.yaml`](turna.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`turna.yaml`](turna.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** turna
 - **Ana Türkçe:** *turńa
@@ -8,6 +8,14 @@
 - **Kavramlar:** [turna](../temel/turna.yaml)
 - **Etimoloji:** Ana Türkçe *turńa 'turna' (Clauson s. 551; Räsänen s. 501; Wiktionary). Çuvaşça tărna aynı köktendir (Fedotov, ТАРНА maddesi). Sahaca turuya'yı Fedotov Tunguzcadan alıntı sayar, Wiktionary miras sayar. Eski Uygurcada küvüz de 'turna' demektir (Wilkens).
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [turna](../temel/turna.md) | En çok topluluğun kullandığı | turna | turna |
+| [turna](../temel/turna.md) | Ana Türkçe tahmini | turya | turya |
+| [turna](../temel/turna.md) | En çok kişinin anladığı | turna | turna |
 
 ## Kapsam
 

@@ -1,6 +1,6 @@
 # şăkăr
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şăkăr.yaml`](şăkăr.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şăkăr.yaml`](şăkăr.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ekmek
 - **Köken:** belirsiz

@@ -1,6 +1,6 @@
 # burada
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`burada.yaml`](burada.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`burada.yaml`](burada.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "burada"
 - **Köken:** türkçe

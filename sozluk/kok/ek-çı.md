@@ -1,6 +1,6 @@
 # ek-çı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ek-çı.yaml`](ek-çı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ek-çı.yaml`](ek-çı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "meslek eki -CI"
 - **Ana Türkçe:** *-čI
@@ -8,6 +8,14 @@
 - **Kavramlar:** [meslek](../temel/meslek.yaml)
 - **Etimoloji:** Ünlüden sonra Türkiye ve Gagauz cı, Azerbaycan ve Kıpçak çı, Kazak şı, Başkurt sı, Özbek ve Uygur çi.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [-CI eki (meslek, uğraş)](../ek/meslek.md) | En çok topluluğun kullandığı | çı | **çı / çi / çu / çü** |
+| [-CI eki (meslek, uğraş)](../ek/meslek.md) | Ana Türkçe tahmini | çı | **çı / çi / çu / çü** |
+| [-CI eki (meslek, uğraş)](../ek/meslek.md) | En çok kişinin anladığı | çı | **çı / çi / çu / çü** |
 
 ## Kapsam
 

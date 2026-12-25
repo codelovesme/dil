@@ -5,7 +5,7 @@
 - **Anlam:** Korkmak.
 - **İngilizce:** fear
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [kork](../kok/kork.md) | türkçe | 1.02 (*kork*) | Sahaca %0 | Ana Türkçe (2 hat) | ~187 milyon (%97, *kork*) | *kork- |
-| [kuttan](../kok/kuttan.md) | türkçe | -0.40 (*kuttan*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kuttan*) |  |
+| [kuttan](../kok/kuttan.md) | türkçe | -0.39 (*kuttan*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kuttan*) |  |
 
 **Büyük topluluklarda *kork* biçiminin anlaşılırlığı:** Sahaca %0, Çuvaşça %72, Tatarca %85, Tuvaca %88, Azerbaycan Türkçesi %94, Türkmence %94, Başkurtça %94, Özbekçe %94, Türkiye Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Uygurca %100.
 

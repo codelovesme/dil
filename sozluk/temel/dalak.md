@@ -5,26 +5,26 @@
 - **Anlam:** Midenin solundaki kan organı.
 - **İngilizce:** spleen
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **talak** | talak | [dalak](../kok/dalak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **solak** | solak | [solak](../kok/solak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **talak** | talak | [dalak](../kok/dalak.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **talak** | talak | [dalak](../kok/dalak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [dalak](../kok/dalak.md) (seviye 0), [solak](../kok/solak.md) (seviye 0), [kök-bağır](../kok/kök-bağır.md) (seviye 0), [delün](../kok/delün.md) (seviye 0), [ṭiḥāl](../kok/ṭiḥāl.md) (seviye 0), [sipurz](../kok/sipurz.md) (seviye 0), [kora-jigar](../kok/kora-jigar.md) (seviye 0), [çıhal](../kok/çıhal.md) (seviye 0), [pasır](../kok/pasır.md) (seviye 0), [zad](../kok/zad.md) (seviye 0), [temey](../kok/temey.md) (seviye 0), [çavana](../kok/çavana.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [dalak](../kok/dalak.md) | türkçe | 0.82 (*talak*) | Kırgızca %0 | Ortak Türkçe (6 hat) | ~181 milyon (%93, *talak*) | *tālak |
+| [dalak](../kok/dalak.md) | türkçe | 0.80 (*talak*) | Kırgızca %0 | Ana Türkçe (bilimsel kuruluş) | ~181 milyon (%93, *talak*) | *tālak |
 | [solak](../kok/solak.md) | türkçe | -0.31 (*sula*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~1 milyon (%1, *sula*) | *solak |
-| [kök-bağır](../kok/kök-bağır.md) | türkçe | -0.42 (*kökbauır*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~88 milyon (%45, *kök boor*) |  |
+| [kök-bağır](../kok/kök-bağır.md) | türkçe | -0.42 (*kökbauır*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~91 milyon (%47, *kök boor*) |  |
 | [delün](../kok/delün.md) | alıntı:mn | seçilemez | | | |  |
 | [ṭiḥāl](../kok/ṭiḥāl.md) | alıntı:ar | seçilemez | | | |  |
 | [sipurz](../kok/sipurz.md) | alıntı:fa | seçilemez | | | |  |
@@ -46,11 +46,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | talak | solak | talak |  |
-| &nbsp;&nbsp;**Oğur kolu** | *sula* (solak) | sula | *sula* (solak) |  |
+| **Türk dilleri** | talak | talak | talak |  |
+| &nbsp;&nbsp;**Oğur kolu** | *sula* (solak) | *sula* (solak) | *sula* (solak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | sula | sula | sula | sula |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sula | sula | sula | sula |
-| &nbsp;&nbsp;**Ortak Türkçe** | talak | *talak* (dalak) | talak |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | talak | talak | talak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | taᵃlak | talak ↑ | taᵃlak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | taᵃlak | taᵃlak | taᵃlak | taᵃlak |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | dalak | dalak | dalak |  |

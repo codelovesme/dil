@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-çı](../kok/ek-çı.md) | türkçe | 0.80 (*çı*) | Sahaca %0 | Ortak Türkçe (4 hat) | ~174 milyon (%90, *çı*) | *-čI |
+| [ek-çı](../kok/ek-çı.md) | türkçe | 0.80 (*çı*) | Sahaca %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *çı*) | *-čI |
 | [ek-hıt](../kok/ek-hıt.md) | türkçe | -0.36 (*hıt*) | Türkiye Türkçesi %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *hıt*) |  |
 
 **Büyük topluluklarda *çı* biçiminin anlaşılırlığı:** Sahaca %0, Türkiye Türkçesi %88, Gagavuzca %88, Başkurtça %88, Kırım Tatarcası %88, Kazakça %88, Özbekçe %88, Uygurca %88, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Kumukça %100, Karaçay-Malkarca %100, Kırgızca %100, Tuvaca %100.

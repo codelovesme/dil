@@ -1,6 +1,6 @@
 # erin
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`erin.yaml`](erin.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`erin.yaml`](erin.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dudak; (Tofacada) çene
 - **Ana Türkçe:** *erin
@@ -8,6 +8,13 @@
 - **Kavramlar:** [cene](../temel/cene.yaml), [dudak](../temel/dudak.yaml)
 - **Etimoloji:** Ana Türkçe *erin 'dudak' (Clauson s. 232-233; Räsänen s. 48; Wiktionary). Codex Cumanicus'ta 'diş eti, burun deliği' anlamıyla geçer.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dudak](../temel/dudak.md) | En çok topluluğun kullandığı | erin | erin |
+| [dudak](../temel/dudak.md) | Ana Türkçe tahmini | erin | erin |
 
 ## Kapsam
 

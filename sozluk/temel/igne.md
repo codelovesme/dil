@@ -5,14 +5,14 @@
 - **Anlam:** Dikiş dikmeye yarayan ince, sivri araç.
 - **İngilizce:** needle
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %96 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %97 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ignä** | igne | [yigne](../kok/yigne.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yignä** | yigne | [yigne](../kok/yigne.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yignä** | yignä | [yigne](../kok/yigne.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **igne** | igne | [yigne](../kok/yigne.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yigne](../kok/yigne.md) (seviye 0), [yĕp](../kok/yĕp.md) (seviye 0), [temen](../kok/temen.md) (seviye 0) |
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yigne](../kok/yigne.md) | türkçe | 0.92 (*ignä*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~172 milyon (%89, *igne*) | *ignä |
+| [yigne](../kok/yigne.md) | türkçe | 0.92 (*ignä*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~172 milyon (%89, *igne*) | *ignä |
 | [yĕp](../kok/yĕp.md) | belirsiz | seçilemez | | | |  |
-| [temen](../kok/temen.md) | türkçe | -0.43 (*teben*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~21 milyon (%11, *teben*) |  |
+| [temen](../kok/temen.md) | türkçe | -0.43 (*teben*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~23 milyon (%12, *teben*) |  |
 
 - ⚠ Halaçça'daki *yigne* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 
@@ -51,7 +51,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | iinä | iinä | iinä | iinä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | iinä | iinä | iinä | iinä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | iğne ↑ | iğne ↑ | iğne ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | igne | igne | iynä |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | iynä | igne | iynä |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | iynä | iynä | iynä | iynä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | iynä | iynä | iynä | iynä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | igne | igne | igne | igne |
@@ -69,12 +69,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | enä | enä | enä | enä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | enä | enä | enä | enä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | ine | ine | ine |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | yine | yine | ine |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | ine | yine | ine |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | ine | ine | ine | ine |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ine | ine | ine | ine |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | ina | ina | ina | ina |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ina | ina | ina | ina |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | yine ↑ | yine ↑ | ine ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | ine ↑ | yine ↑ | ine ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | yine | yine | yine | yine |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | iyne | ine | ine |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | ine | ine | ine | ine |
@@ -95,7 +95,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | iyne | iyne | iyne | iyne |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | iyne | iyne | iyne | iyne |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | iyne | iyne | iyne | iyne |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | igna | yiñnä | igna |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yiñnä | yiñnä | igna |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | igna | igna | igna | igna |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | igna | igna | igna | igna |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | yiñnä | yiñnä | yiñnä |  |

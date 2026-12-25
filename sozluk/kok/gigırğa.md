@@ -1,6 +1,6 @@
 # gigırğa
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`gigırğa.yaml`](gigırğa.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`gigırğa.yaml`](gigırğa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** tavuk
 - **Köken:** belirsiz

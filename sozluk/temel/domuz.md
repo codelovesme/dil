@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **doñuz** | toñuz | [toñuz](../kok/toñuz.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **toñuz** | toñuz | [toñuz](../kok/toñuz.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **doñuz** | toñuz | [toñuz](../kok/toñuz.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **doñuz** | doñuz | [toñuz](../kok/toñuz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [toñuz](../kok/toñuz.md) (seviye 0), [çoçka](../kok/çoçka.md) (seviye 0), [sısna](../kok/sısna.md) (seviye 0), [haban](../kok/haban.md) (seviye 0), [gakay](../kok/gakay.md) (seviye 0), [svinya](../kok/svinya.md) (seviye 0), [xūk](../kok/xūk.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [toñuz](../kok/toñuz.md) | türkçe | 0.49 (*doñuz*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~168 milyon (%86, *doñuz*) | *toŋuŕ |
-| [çoçka](../kok/çoçka.md) | türkçe | -0.07 (*çoçka*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~115 milyon (%59, *çoşka*) | *čōčka |
-| [sısna](../kok/sısna.md) | türkçe | -0.39 (*sısna*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *sısna*) |  |
+| [toñuz](../kok/toñuz.md) | türkçe | 0.47 (*doñuz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~168 milyon (%86, *doñuz*) | *toŋuŕ |
+| [çoçka](../kok/çoçka.md) | türkçe | -0.05 (*çoçka*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~114 milyon (%59, *çoşka*) | *čōčka |
+| [sısna](../kok/sısna.md) | türkçe | -0.38 (*sısna*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *sısna*) |  |
 | [haban](../kok/haban.md) | belirsiz | seçilemez | | | |  |
 | [gakay](../kok/gakay.md) | alıntı:mn | seçilemez | | | |  |
 | [svinya](../kok/svinya.md) | alıntı:ru | seçilemez | | | |  |
@@ -46,7 +46,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | toñğuz | toñğuz | toñğuz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | toñğuz | toñğuz | toñğuz | toñğuz |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | doñuz | domuz | domuz |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | donuz | domuz | domuz |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | domuz | domuz | domuz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | domuz | domuz | domuz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | domuz | domuz | domuz | domuz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | domuz | domuz | domuz | domuz |
@@ -70,7 +70,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | duñgız | duñgız | duñgız | duñgız |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | duñğız | duñğız | duñğız | duñğız |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | duñğız | duñğız | duñğız | duñğız |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | doñuz | domuz | doñuz |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | toñuz | domuz | doñuz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | domuz | domuz | domuz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | domuz | domuz | domuz | domuz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | domuz | domuz | domuz | domuz |
@@ -104,13 +104,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | çoşka | *çoşka* (çoçka) | *çoşka* (çoçka) | çoşka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çoşka | çoşka | çoşka | çoşka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | *tȯññu̇z* (toñuz) | tȯññu̇z | tȯññu̇z | tȯññu̇z |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *çoçka* (çoçka) | *şoşka* (çoçka) | *şoşka* (çoçka) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | çoçka ↑ | şoşka ↑ | şoşka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | çoçka ↑ | şoşka ↑ | şoşka ↑ | sibiinnye |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çoçka ↑ | şoşka ↑ | şoşka ↑ | sibiinnye |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | çoçka ↑ | şoşka ↑ | şoşka ↑ | hibinnä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | çoçka | şoşka | şoşka |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | çoçka ↑ | şoşka ↑ | şoşka ↑ | kawan |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *şoşka* (çoçka) | *şoşka* (çoçka) | *şoşka* (çoçka) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | şoşka ↑ | şoşka ↑ | şoşka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | şoşka ↑ | şoşka ↑ | şoşka ↑ | sibiinnye |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şoşka ↑ | şoşka ↑ | şoşka ↑ | sibiinnye |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | şoşka ↑ | şoşka ↑ | şoşka ↑ | hibinnä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | şoşka | şoşka | şoşka |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | şoşka ↑ | şoşka ↑ | şoşka ↑ | kawan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | şoşka | şoşka | şoşka |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | şoşka ↑ | şoşka ↑ | şoşka ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | şoşka ↑ | şoşka ↑ | şoşka ↑ | xavan |

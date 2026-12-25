@@ -1,6 +1,6 @@
 # kañrık
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kañrık.yaml`](kañrık.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kañrık.yaml`](kañrık.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sarı Uygurcada "burun"
 - **Köken:** türkçe

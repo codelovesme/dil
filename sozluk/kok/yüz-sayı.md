@@ -1,6 +1,6 @@
 # yüz-sayı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yüz-sayı.yaml`](yüz-sayı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yüz-sayı.yaml`](yüz-sayı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yüz (sayı)"
 - **Ana Türkçe:** *yǖŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yuz-sayi](../temel/yuz-sayi.yaml)
 - **Etimoloji:** Ana Türkçe *yǖz. Bütün kollarda (yüz, jüz, yöz, çüs; Saha süüs); Çuvaşça şĕr.
 - **En eski tanık:** 16. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yüz (sayı)](../temel/yuz-sayi.md) | En çok topluluğun kullandığı | yüz | yüz |
+| [yüz (sayı)](../temel/yuz-sayi.md) | Ana Türkçe tahmini | yüz | yüz |
+| [yüz (sayı)](../temel/yuz-sayi.md) | En çok kişinin anladığı | yüz | yüz |
 
 ## Kapsam
 

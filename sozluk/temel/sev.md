@@ -5,7 +5,7 @@
 - **Anlam:** Sevgi duymak.
 - **İngilizce:** love
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %64 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
+- **Veri kapsaması:** %65 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sev](../kok/sev.md) | türkçe | 0.79 (*sav*) | Sahaca %0 | Ana Türkçe (2 hat) | ~179 milyon (%93, *sev*) | *säb- |
-| [yarat-sev](../kok/yarat-sev.md) | türkçe | -0.17 (*yarat*) | Türkiye Türkçesi %0 | Kıpçak-Bulgar (Ural) (2 hat) | ~73 milyon (%38, *yarat*) |  |
+| [sev](../kok/sev.md) | türkçe | 0.80 (*sav*) | Sahaca %0 | Ana Türkçe (2 hat) | ~179 milyon (%93, *sev*) | *säb- |
+| [yarat-sev](../kok/yarat-sev.md) | türkçe | -0.18 (*yarat*) | Türkiye Türkçesi %0 | Kıpçak-Bulgar (Ural) (2 hat) | ~78 milyon (%40, *yarat*) |  |
 | [tapta](../kok/tapta.md) | türkçe | -0.39 (*taptaa*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *taptaa*) |  |
 
 - ⚠ Halaçça'daki *sev* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.

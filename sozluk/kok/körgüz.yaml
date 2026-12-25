@@ -1,0 +1,42 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: körgüz
+anlam: göstermek
+koken: türkçe
+kavramlar:
+- goster
+etimoloji: kör- 'görmek' + ettirgen -güz-. Clauson, orta dönemde çıkan bu biçimi körtgür-'ün ikincil biçimi
+  sayar.
+kaynak: clauson; gronbech-kuman; abuska-atalay; seyh-suleyman-durgut; apertium; wiktionary-sozluk
+
+taniklar:
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: körgüz, atif: 'Grønbech, Kuman sözlüğü, madde körgüz-; 35, 23-25; 38, 19-21', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: körgüz, atif: 'Clauson 1972, madde körtgür-; İd. 81', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: körgüz, atif: 'Clauson 1972, madde körtgür-; Kutb 101', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: körgüz, atif: 'Abuşka (Atalay), madde körgüzür', denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: görküz, atif: 'Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde görküzmek', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: tuk, bicim: görkez, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tuk.tuk.lexc: anlamı "show"; Wiktionary, ''show'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: krc, bicim: körgüz, yazi: кёргюз, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "показывать"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kdr, bicim: körgüz, kaynak: clauson, atif: 'Clauson 1972, madde körtgür- (Karaim T. kórgüz-; R II 1262)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: alt, bicim: körgüs, yazi: кӧргӱз, kaynak: wiktionary-sozluk; clauson, atif: 'Wiktionary, ''show'' maddesinin çeviri tablosu; Clauson 1972, madde körtgür-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, clauson], anlam: [wiktionary-sozluk, clauson]}}
+  - {dil: atv, bicim: körgüs, kaynak: clauson, atif: 'Clauson 1972, madde körtgür- (Leb. kórgüs-)', not: Lebed ağzı., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: cjs, bicim: körgüs, kaynak: clauson, atif: 'Clauson 1972, madde körtgür- (Şor kórgüs-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kjh, bicim: körgis, kaynak: clauson, atif: 'Clauson 1972, madde körtgür- (Khak. kórdür-/kórgis-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tyv, bicim: körgüs, yazi: көргүс, kaynak: apertium; clauson, atif: 'apertium-tyv.tyv.lexc: anlamı "показывать"; Clauson 1972, madde körtgür-', denetim: {durum: dogrulandi, bicim: [apertium, clauson], anlam: [apertium, clauson]}}
+  - {dil: kir, bicim: körgöz, yazi: көргөз, kaynak: wiktionary-sozluk; clauson, atif: 'Wiktionary, ''show'' maddesinin çeviri tablosu; Clauson 1972, madde körtgür-', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, clauson], anlam: [wiktionary-sozluk, clauson]}}
+  - {dil: kaz, bicim: körgiz, kaynak: clauson, atif: 'Clauson 1972, madde körtgür- (Kzx. kórgiz-/kórset-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: kaa, bicim: körgiz, yazi: kórgiz, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var', not: Apertium anlamı yazmıyor., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: körgaz, yazi: koʻrgaz, kaynak: apertium; clauson, atif: 'apertium-uzb-kaa: kórgez; Clauson 1972, madde körtgür-', denetim: {durum: dogrulandi, bicim: [apertium, clauson], anlam: [clauson]}}
+
+yok:
+  tur: yerine göster (körset)
+  aze: yerine göstär (körset)
+  gag: yerine göster (körset)
+  crh: yerine köster (körset)
+  kum: yerine görset (körset)
+  nog: yerine körset (körset)
+  tat: yerine kürsät (körset)
+  bak: yerine kürhät (körset)
+  uig: yerine körsät (körset)
+  sah: yerine kördör (kördür)
+  chv: yerine kătart (kătart)
+tarihi_yok: {}

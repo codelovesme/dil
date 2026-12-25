@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: tön
+anlam: geri dönmek; dönmek
+koken: türkçe
+ana_turkce: '*tȫn-'
+kavramlar:
+- don-geri
+etimoloji: Asıl anlamı 'geri dönmek', sonra 'kendi çevresinde dönmek, bir şeye dönüşmek' (Clauson, tö:n-).
+  Kâşgarlı Oğuzca der; Eski Uygurcada (Wilkens) ve Sahacada (төнүн) da vardır.
+kaynak: clauson; dankoff-kelly; wilkens-eski-uygurca; wiktionary-madde; apertium
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: tön, atif: 'Wilkens 2021, madde tön-: “zurückkehren, sich umwenden”', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: tön, atif: 'Dankoff & Kelly, dizin tön-, s. 526: “return” (Oğuz)', boy: Oğuz, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: dön, atif: 'Clauson 1972, madde tö:n-; İd. 50', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: tön, atif: 'Grønbech, Kuman sözlüğü, madde tön-; 139, 16', anlam: bir şeye dönüşmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: dön, atif: 'Yeni Tarama Sözlüğü, madde döne gelmek: “geri gelmek, dönüp gelmek”', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: dön, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "turn"; apertium-tur-tat: кайт; Wiktionary, ''return'' maddesinin çeviri tablosu', not: Çoğunlukla geri dön-., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: dön, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-aze.aze.lexc: anlamı "turn"; Wiktionary, ''return'' maddesinin çeviri tablosu', not: geri dönmək., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: gag, bicim: dön, kaynak: apertium, atif: 'apertium-gag.gag.lexc: sözlükte var', not: Apertium yalnız biçimi gösterir., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: dön, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-crh-tur: dön', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tuk, bicim: dön, kaynak: clauson, atif: 'Clauson 1972, madde tö:n- (“dö:n- in Tkm.”)', not: 'Clauson biçimi verir, bugünkü anlamı ayrıca belirtmez; günlük kelime gaýt-.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sah, bicim: tönün, yazi: төнүн, kaynak: apertium, atif: 'apertium-sah.sah.lexc: anlamı "возвращаться; to return"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  kum: yerine kayt (kadıt)
+  nog: yerine kayt (kadıt)
+  kaz: yerine kayt (kadıt)
+  kaa: yerine kayt (kadıt)
+  kir: yerine kayt (kadıt)
+  tat: yerine kayt (kadıt)
+  bak: yerine kayt (kadıt)
+  uzb: yerine kayt (kadıt)
+  uig: yerine kayt (kadıt)
+  alt: yerine kayt (kadıt)
+  cjs: yerine nan (yan-dön)
+  kjh: yerine nan (yan-dön)
+  kim: yerine nyan (yan-dön)
+  ybe: yerine yan (yan-dön)
+  slr: yerine yan (yan-dön)
+  tyv: yerine eg (eg-dön)
+  chv: yerine tavrăn (tavrăn)
+tarihi_yok: {}

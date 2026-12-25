@@ -5,7 +5,7 @@
 - **Anlam:** Asmanın salkım salkım yemişi.
 - **İngilizce:** grape
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [üzüm](../kok/üzüm.md) | türkçe | 0.89 (*üzüm*) | Sahaca %0 | Ana Türkçe (2 hat) | ~184 milyon (%95, *üzüm*) | *üŕüm |
+| [üzüm](../kok/üzüm.md) | türkçe | 0.88 (*üzüm*) | Sahaca %0 | Ana Türkçe (2 hat) | ~184 milyon (%95, *üzüm*) | *üŕüm |
 | [vinograd](../kok/vinograd.md) | alıntı:ru | seçilemez | | | |  |
 | [añgur](../kok/añgur.md) | alıntı:fa | seçilemez | | | |  |
 | [borla](../kok/borla.md) | belirsiz | seçilemez | | | |  |

@@ -1,6 +1,6 @@
 # boda
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`boda.yaml`](boda.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`boda.yaml`](boda.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "düşünmek"
 - **Köken:** türkçe

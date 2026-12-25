@@ -1,0 +1,125 @@
+kavram: um-, umut et-
+ingilizce: hope
+anlam: Bir şeyin olmasını istemek ve beklemek.
+dogrulandi: false
+kokler:
+- kok: um
+  koken: türkçe
+  ana_turkce: '*um-'
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    yeni-tarama-sozlugu; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/um.yaml).
+  tarihi:
+    otk: um
+    xqa: um
+    qwm: umunç
+    chg: uman
+    eski-anadolu: um
+  bicimler:
+    tur: um
+    aze:
+      bicim: um
+      tercih: 0.5
+    crh: um
+    gag:
+      bicim: um
+      tercih: 0.5
+    kdr: um
+    kir:
+      bicim: umu
+      tercih: 0.25
+    uzb:
+      bicim: um
+      tercih: 0.25
+    tat:
+      bicim: omtıl
+      tercih: 0.25
+    kjh:
+      bicim: umzan
+      tercih: 0.25
+- kok: ümid
+  koken: alıntı:fa
+  kaynak: starling; apertium; wiktionary-sozluk; gronbech-kuman
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ümid.yaml).
+  tarihi:
+    qwm: ömed
+  bicimler:
+    tur: umut et
+    aze: ümid et
+    tuk: umıt et
+    gag: umutlan
+    kaz: ümitten
+    kaa: ümitlen
+    kir: ümüttön
+    tat: ömetlän
+    bak: ömötlän
+    chv:
+      bicim: ĕmĕtlen
+      odunc: tat
+    uzb: umid kıl
+    uig: ümid kıl
+    kum: umut
+    krc:
+      bicim: umut
+      tercih: 0.5
+- kok: ışan
+  koken: türkçe
+  ana_turkce: '*ɨĺan-'
+  kayma: inanmak, güvenmek (Clauson; StarLing).
+  kaynak: starling; clauson; dankoff-kelly; gronbech-kuman; wiktionary-ana-turkce; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ışan.yaml).
+  bicimler:
+    krc: ışan
+    alt: ijen
+    kir:
+      bicim: işen
+      tercih: 0.5
+    kaz:
+      bicim: sen
+      tercih: 0.5
+    chv:
+      bicim: şan
+      tercih: 0.5
+      odunc: tat
+- kok: ınan
+  koken: türkçe
+  ana_turkce: '*ïnan-'
+  kayma: inanmak, güvenmek (Clauson; StarLing).
+  kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut;
+    wiktionary-ana-turkce; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ınan.yaml).
+  bicimler:
+    tyv:
+      bicim: ınan
+      tercih: 0.5
+- kok: itege
+  koken: alıntı:mn
+  kaynak: wiktionary-madde; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/itege.yaml).
+  bicimler:
+    tyv: idege
+- kok: eren-um
+  koken: belirsiz
+  kaynak: wiktionary-madde; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eren-um.yaml).
+  bicimler:
+    sah: eren
+    dlg: erebil
+- kok: däme
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/däme.yaml).
+  bicimler:
+    kaz:
+      bicim: dämelen
+      tercih: 0.5
+- kok: tama
+  koken: alıntı:ar
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tama.yaml).
+  bicimler:
+    tuk:
+      bicim: tama et
+      tercih: 0.5
+yok: []
+tarihi_yok: []

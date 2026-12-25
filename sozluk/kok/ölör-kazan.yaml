@@ -1,0 +1,29 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: ölör-kazan
+anlam: kazanmak; çok çalışıp üretmek
+koken: belirsiz
+kavramlar:
+- kazan
+etimoloji: Saha. Aynı yazılan ölör- 'öldürmek' ile bağı gösterilemedi; Apertium ayrı madde yapar.
+kaynak: apertium
+
+taniklar:
+  - {dil: sah, bicim: ölör, yazi: өлөр, kaynak: apertium, atif: 'apertium-sah.sah.lexc: anlamı "earn, gain;  overwork, produce"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine kazan (kazğan)
+  aze: yerine kazan (kazğan)
+  gag: yerine kazan (kazğan)
+  tuk: yerine gazan (kazğan)
+  crh: yerine kazan (kazğan)
+  kum: yerine kazan (kazğan)
+  nog: yerine kazan (kazğan)
+  tat: yerine kazan (kazğan)
+  bak: yerine kazan (kazğan)
+  uzb: yerine kozon (kazğan)
+  uig: yerine kazan (kazğan)
+  kaz: yerine tap (tap)
+  kir: yerine tap (tap)
+  kaa: yerine tap (tap)
+  chv: yerine tuyan (tuyan)
+tarihi_yok: {}

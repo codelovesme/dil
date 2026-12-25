@@ -1,6 +1,6 @@
 # ud
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ud.yaml`](ud.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ud.yaml`](ud.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** sığır; inek
 - **Ana Türkçe:** *ūd

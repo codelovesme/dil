@@ -1,12 +1,20 @@
 # tükür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`tükür.yaml`](tükür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`tükür.yaml`](tükür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "tükürmek"
 - **Köken:** türkçe
 - **Kavramlar:** [tukur](../temel/tukur.yaml)
 - **Etimoloji:** tükür- 'tükürmek'; Clauson'a göre ilk kez İbn Mühennâ'da ve Kıpçak kaynaklarında görülür, eski so:d- fiilinin yerini alır. Bugün neredeyse bütün dillerde (tüpür-, tökör-, tükir-).
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [tükür-](../temel/tukur.md) | En çok topluluğun kullandığı | tükür | tükür |
+| [tükür-](../temel/tukur.md) | Ana Türkçe tahmini | tükür | tükür |
+| [tükür-](../temel/tukur.md) | En çok kişinin anladığı | tükür | tükür |
 
 ## Kapsam
 

@@ -1,0 +1,124 @@
+kavram: söz, kelime
+ingilizce: word
+anlam: Anlamı olan dil birimi.
+dogrulandi: false
+kokler:
+- kok: söz
+  koken: türkçe
+  ana_turkce: '*söŕ'
+  kaynak: wiktionary-ana-turkce; starling; clauson; wilkens-eski-uygurca; gronbech-kuman; dankoff-kelly;
+    northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/söz.yaml).
+  tarihi:
+    otk: söz
+    xqa: söz
+    qwm: söz
+    chg: söz
+    eski-anadolu: söz
+  bicimler:
+    tur:
+      bicim: söz
+      tercih: 0.5
+    aze: söz
+    gag: söz
+    tuk: söz
+    slr: söz
+    klj: söz
+    crh: söz
+    krc: söz
+    kum: söz
+    kdr: söz
+    nog: söz
+    kaz: söz
+    kaa: söz
+    kir: söz
+    alt: sös
+    atv: süs
+    tat: süz
+    bak: hüz
+    uzb: söz
+    uig: söz
+    ybe: söz
+    tyv: sös
+    kjh: sös
+    cjs: sös
+    sah:
+      bicim: ös
+      tercih: 0.5
+    dlg: ös
+- kok: tıl
+  koken: türkçe
+  ana_turkce: '*tïl'
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; northeuralex;
+    apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tıl.yaml).
+  bicimler:
+    sah: tıl
+- kok: sav
+  koken: türkçe
+  ana_turkce: '*sāb'
+  kaynak: clauson; starling; wilkens-eski-uygurca; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sav.yaml).
+  tarihi:
+    otk: sav
+    xqa: sav
+  bicimler: {}
+- kok: çoox
+  koken: türkçe
+  kaynak: starling; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/çoox.yaml).
+  bicimler:
+    kjh:
+      bicim: çoox
+      tercih: 0.5
+- kok: sămax
+  koken: belirsiz
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/sămax.yaml).
+  bicimler:
+    chv: sămax
+- kok: soot
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/soot.yaml).
+  bicimler:
+    kim: soot
+- kok: kelime
+  koken: alıntı:ar
+  kaynak: northeuralex; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kelime.yaml).
+  bicimler:
+    tur: kelime
+    aze:
+      bicim: kälmä
+      tercih: 0.5
+    crh:
+      bicim: kelime
+      tercih: 0.5
+- kok: laf
+  koken: alıntı:fa
+  kaynak: wiktionary-madde; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/laf.yaml).
+  bicimler:
+    gag:
+      bicim: laf
+      tercih: 0.5
+    tur:
+      bicim: laf
+      tercih: 0.25
+    crh:
+      bicim: laf
+      tercih: 0.25
+- kok: gep
+  koken: alıntı:fa
+  kaynak: apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/gep.yaml).
+  bicimler:
+    uig:
+      bicim: gäp
+      tercih: 0.5
+    tat:
+      bicim: gäp
+      tercih: 0.25
+yok: []
+tarihi_yok: []

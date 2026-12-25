@@ -5,33 +5,35 @@
 - **Anlam:** İnsanlara yakın yaşayan küçük kuş.
 - **İngilizce:** sparrow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %87 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **çıpçık** | çıpçık | [çıpçık](../kok/çıpçık.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kuşgaç** | kuşğaç | [kuşgaç](../kok/kuşgaç.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **çıpçırga** | çıpçırğa | [çıpçık](../kok/çıpçık.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **jımçık** | çımçık | [çıpçık](../kok/çıpçık.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [torgay](../kok/torgay.md) (seviye 0), [serçe](../kok/serçe.md) (seviye 0), [çıpçık](../kok/çıpçık.md) (seviye 0), [kuşgaç](../kok/kuşgaç.md) (seviye 0), [kuş](../kok/kuş.md) (seviye 0), [barabıay](../kok/barabıay.md) (seviye 0), [bora-xökpeş](../kok/bora-xökpeş.md) (seviye 0), [cur](../kok/cur.md) (seviye 0), [tarançı](../kok/tarançı.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [torgay](../kok/torgay.md) | türkçe | -0.25 (*torğay*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~107 milyon (%55, *torğay*) | *torgay |
+| [torgay](../kok/torgay.md) | türkçe | -0.29 (*torğay*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~115 milyon (%59, *torğay*) | *torgay |
 | [serçe](../kok/serçe.md) | belirsiz | seçilemez | | | |  |
-| [çıpçık](../kok/çıpçık.md) | türkçe | -0.13 (*çıpçık*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~114 milyon (%59, *jımçık*) |  |
-| [kuşgaç](../kok/kuşgaç.md) | türkçe | -0.16 (*koşkaç*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~99 milyon (%51, *koşkaç*) |  |
-| [kuş](../kok/kuş.md) | türkçe | -0.42 (*ğuş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~41 milyon (%21, *ğuş*) | *kuĺ |
+| [çıpçık](../kok/çıpçık.md) | türkçe | -0.12 (*çıpçık*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~117 milyon (%60, *jımçık*) | *čɨpčɨk |
+| [kuşgaç](../kok/kuşgaç.md) | türkçe | -0.15 (*koşkaç*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~98 milyon (%51, *koşkaç*) |  |
+| [kuş](../kok/kuş.md) | türkçe | -0.42 (*ğuş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~42 milyon (%22, *ğuş*) | *kuĺ |
 | [barabıay](../kok/barabıay.md) | alıntı:ru | seçilemez | | | |  |
 | [bora-xökpeş](../kok/bora-xökpeş.md) | belirsiz | seçilemez | | | |  |
 | [cur](../kok/cur.md) | belirsiz | seçilemez | | | |  |
 | [tarançı](../kok/tarançı.md) | belirsiz | seçilemez | | | |  |
 
+- ⚠ *torgay* kökünün anlamı bu kavrama sonradan kaymış: tarla kuşu, küçük kuş (Clauson s. 550 'sky-lark'; Dankoff ve Kelly, torığa; StarLing *torgaj; Wiktionary *torgay); 'serçe' yalnız Kıpçak dillerinde. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
+- ⚠ *kuş* kökünün anlamı bu kavrama sonradan kaymış: kuş (genel ad; Wiktionary *kuĺ; Clauson; Wilkens); 'serçe' yalnız Halaçça ve komşu ağızda. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 - ⚠ **Canlandırma:** *çıpçık* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
 **Büyük topluluklarda *çıpçık* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Azerbaycan Türkçesi %0, Türkmence %0, Başkurtça %0, Kırım Tatarcası %0, Kazakça %0, Sibirya Tatarcası %0, Kırgızca %0, Uygurca %0, Sahaca %0, Tuvaca %0, Horasan Türkçesi %38, Karaçay-Malkarca %73, Özbekçe %79, Karakalpakça %83, Kumukça %88, Tatarca %100.
@@ -42,59 +44,59 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | çıpçık | kuşgaç | jımçık |  |
-| &nbsp;&nbsp;**Oğur kolu** | çıpçık ↑ | kuşgaç ↑ | jımçık ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çıpçık ↑ | kuşgaç ↑ | jımçık ↑ | şerşi |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çıpçık ↑ | kuşgaç ↑ | jımçık ↑ | şerşi |
-| &nbsp;&nbsp;**Ortak Türkçe** | çıpçık | kuşgaç | jımçık |  |
+| **Türk dilleri** | çıpçık | çıpçırga | jımçık |  |
+| &nbsp;&nbsp;**Oğur kolu** | çıpçık ↑ | çıpçırga ↑ | jımçık ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çıpçık ↑ | çıpçırga ↑ | jımçık ↑ | şerşi |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çıpçık ↑ | çıpçırga ↑ | jımçık ↑ | şerşi |
+| &nbsp;&nbsp;**Ortak Türkçe** | çıpçık | *kuşgaç* (kuşgaç) | jımçık |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *ğuş* (kuş) | *ğuş* (kuş) | *ğuş* (kuş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ğuş | ğuş | ğuş | ğuş |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | çumçux | *ğuş* (kuş) | çumçux |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | çumçux ↑ | ğuş ↑ | çumçux ↑ | serçe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çumçux ↑ | ğuş ↑ | çumçux ↑ | serçe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | çumçux ↑ | ğuş ↑ | çumçux ↑ | särçä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çumçux ↑ | ğuş ↑ | çumçux ↑ | särçä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | çumçux ↑ | ğuş ↑ | çumçux ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | çumçux | ğuş | çumçux |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | çumçux ↑ | ğuş ↑ | çumçux ↑ | serçe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çumçux ↑ | ğuş ↑ | çumçux ↑ | serçe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | çumçux | *çumçux* (çıpçık) | çumçux | ğuş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | çumçux ↑ | ğuş ↑ | çumçux ↑ | seci |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | çumçux | *çumçux* (çıpçık) | çumçux |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | çumçux ↑ | çumçux ↑ | çumçux ↑ | serçe |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çumçux ↑ | çumçux ↑ | çumçux ↑ | serçe |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | çumçux ↑ | çumçux ↑ | çumçux ↑ | särçä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çumçux ↑ | çumçux ↑ | çumçux ↑ | särçä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | çumçux ↑ | çumçux ↑ | çumçux ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | çumçux | çumçux | çumçux |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | çumçux ↑ | çumçux ↑ | çumçux ↑ | serçe |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çumçux ↑ | çumçux ↑ | çumçux ↑ | serçe |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | çumçux | çumçux | çumçux | ğuş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | çumçux ↑ | çumçux ↑ | çumçux ↑ | seci |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *torğay* (torgay) | *çıpçık* (çıpçık) | şımşık |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | turğay | *turğay* (torgay) | çıpçık |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | *çıpçık* (çıpçık) | *çıpçık* (çıpçık) | çıpçık | çıpçık |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *çıpçık* (çıpçık) | çıpçık | çıpçık |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | çıpçık | çıpçık | çıpçık | çıpçık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çıpçık | çıpçık | çıpçık | çıpçık |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | turğay | turğay | *turğay* (torgay) | turğay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | *turğay* (torgay) | *turğay* (torgay) | *turğay* (torgay) | turğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | turğay | turğay | turğay | turğay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *jımçık* (çıpçık) | *torğay* (torgay) | jımçık |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *torğay* (torgay) | torğay | *torğay* (torgay) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *jımçık* (çıpçık) | jımçık | jımçık |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *torğay* (torgay) | *torğay* (torgay) | *torğay* (torgay) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | torğay | torğay | torğay | serçe |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | torğay | torğay | torğay | serçe |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | torğay | torğay | torğay | torğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | torğay | torğay | torğay | torğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | torğay ↑ | torğay ↑ | torğay ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | torğay | torğay | torğay | torğay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | jımçık | *jımçık* (çıpçık) | jımçık |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | şorbat çıpçık | jımçık | jımçık |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | jımçık | jımçık | jımçık | jımçık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jımçık | jımçık | jımçık | jımçık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | şorbat çıpçık | şorbat çıpçık | şorbat çıpçık | şorbat çıpçık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şorbat çıpçık | şorbat çıpçık | şorbat çıpçık | şorbat çıpçık |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | torğay | *torğay* (torgay) | şımşık |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | torğay | torğay | *torğay* (torgay) | torğay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | torğay | *koçkaçak* (kuşgaç) | şımşık |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | torğay | *torğay* (torgay) | *torğay* (torgay) | torğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | torğay | torğay | torğay | torğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | *şımşık* (çıpçık) | *şımşık* (çıpçık) | şımşık | şımşık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şımşık | şımşık | şımşık | şımşık |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | torgay | torgay | *torgay* (torgay) | torgay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | torgay | *torgay* (torgay) | *torgay* (torgay) | torgay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | torgay | torgay | torgay | torgay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | turğay | turğay | *turğay* (torgay) | turğay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | turğay | *turğay* (torgay) | *turğay* (torgay) | turğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | turğay | turğay | turğay | turğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | *koçkaçak* (kuşgaç) | *koçkaçak* (kuşgaç) | *koçkaçak* (kuşgaç) | koçkaçak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *boro kuşkaş* (kuşgaç) | *boro kuşkaş* (kuşgaç) | *boro kuşkaş* (kuşgaç) |  |

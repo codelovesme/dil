@@ -1,6 +1,6 @@
 # kuzgun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuzgun.yaml`](kuzgun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuzgun.yaml`](kuzgun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kuzgun; karga
 - **Ana Türkçe:** *kuzgun

@@ -1,6 +1,6 @@
 # yilik
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yilik.yaml`](yilik.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yilik.yaml`](yilik.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ilik
 - **Ana Türkçe:** *yilik
@@ -8,6 +8,14 @@
 - **Kavramlar:** [ilik](../temel/ilik.yaml)
 - **Etimoloji:** Ana Türkçe *yilik 'kemik iliği' (Clauson s. 927; Nişanyan; Wiktionary, ilik ve жилик maddeleri). Kırgızca jilik bugün 'uzun kemik' anlamına da gelir; Kırgızca, Kumukça ve Nogaycada ilik anlamı 'yağ' ya da 'çuçuk' gibi ikinci bir sözle verilir.
 - **En eski tanık:** 9. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ilik](../temel/ilik.md) | En çok topluluğun kullandığı | yilik | yilik |
+| [ilik](../temel/ilik.md) | Ana Türkçe tahmini | yilik | yilik |
+| [ilik](../temel/ilik.md) | En çok kişinin anladığı | ilik | ilik |
 
 ## Kapsam
 

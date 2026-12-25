@@ -5,7 +5,7 @@
 - **Anlam:** Kaşımak.
 - **İngilizce:** scratch
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kaşı](../kok/kaşı.md) | türkçe | 0.52 (*kaşı*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~185 milyon (%95, *kaşı*) | *kašï- |
-| [tırma](../kok/tırma.md) | türkçe | -0.11 (*tırba*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~76 milyon (%39, *tırna*) |  |
+| [kaşı](../kok/kaşı.md) | türkçe | 0.53 (*kaşı*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~185 milyon (%95, *kaşı*) | *kašï- |
+| [tırma](../kok/tırma.md) | türkçe | -0.09 (*tirmakla*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~73 milyon (%37, *tırba*) |  |
 
 **Büyük topluluklarda *kaşı* biçiminin anlaşılırlığı:** Başkurtça %0, Sahaca %0, Çuvaşça %72, Uygurca %82, Türkmence %84, Kazakça %84, Tatarca %91, Azerbaycan Türkçesi %94, Kumukça %94, Karakalpakça %94, Türkiye Türkçesi %100, Gagavuzca %100, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kırgızca %100, Özbekçe %100.
 
@@ -78,15 +78,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xaşı | xaşı | xaşı | xaşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kaşı | kaşı | kaşı | kaşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaşı | kaşı | kaşı | kaşı |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kasu | kası | kasu |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kası | kası | kasu |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | kasu | kasu | kasu | kasu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kasu | kasu | kasu | kasu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | kası | kası | kası | kası |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kası | kası | kası | kası |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | kası | kası | kası | kası |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kası | kası | kası | kası |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | kasu ↑ | kası ↑ | kasu ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kasu ↑ | kası ↑ | kasu ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | kası ↑ | kası ↑ | kasu ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kası ↑ | kası ↑ | kasu ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | kaşı | kaşı | kaşı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | kaşı | kaşı | kaşı | kaşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaşı | kaşı | kaşı | kaşı |
@@ -147,7 +147,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kırgızca |  | kaşı |  |
 | Kıpçak kolu | Güney Altayca |  |  | tırma |
 | Karluk kolu | Özbekçe |  | kaşı |  |
-| Karluk kolu | Uygurca |  | kaşla |  |
+| Karluk kolu | Uygurca |  | kaşla | tirmakla (tercih 0.5) |
 | Sibirya kolu | Sahaca (Yakutça) |  |  | tarbaa |
 | Sibirya kolu | Sarı Uygurca |  |  | tırna |
 | Sibirya kolu | Hakasça |  |  | tırba |

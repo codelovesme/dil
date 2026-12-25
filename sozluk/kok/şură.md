@@ -1,6 +1,6 @@
 # şură
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şură.yaml`](şură.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şură.yaml`](şură.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "beyaz"
 - **Köken:** türkçe

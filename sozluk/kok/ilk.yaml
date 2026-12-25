@@ -4,9 +4,11 @@ anlam: ilk; önce
 koken: türkçe
 kavramlar:
 - once
+- ilk
 etimoloji: 'ilk ''birinci, önce'' ile aynı kök görünür: Tatarca-Başkurtça elek, Çuvaşça ĕlĕk ''önceden''.
   Uygurca ilgiri ''ileri'' de buraya konuldu; bağlantılar denetlenmedi.'
-kaynak: clauson; northeuralex; wilkens-eski-uygurca; dankoff-kelly
+kaynak: clauson; northeuralex; wilkens-eski-uygurca; dankoff-kelly; wiktionary-ana-turkce; starling; apertium;
+  yeni-tarama-sozlugu; wiktionary-sozluk
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: ilk, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 140 (USp. 55, 20); Wilkens 2021, madde ilk', anlam: ilk, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -15,6 +17,21 @@ taniklar:
   - {dil: tat, bicim: elek, yazi: элек, kaynak: northeuralex; apertium; tatoeba; universal-dependencies, atif: 'NorthEuraLex ''before'': элек; apertium-tat.tat.lexc: anlamı "earlier"; tatoeba tat_sentences: 412 kez; UD_Tatar-NMCTT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, tatoeba, universal-dependencies], anlam: [northeuralex, apertium]}}
   - {dil: chv, bicim: ĕlĕk, yazi: ӗлӗк, kaynak: apertium, atif: 'apertium-chv.chv.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
   - {dil: uig, bicim: ilgiri, yazi: ئىلگىرى, kaynak: apertium; tatoeba, atif: 'apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 11 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ilki, atif: 'Wilkens 2021, madde ilki: erster; ilk, birinci', anlam: ilk, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ilki, atif: 'Clauson 1972, madde ilk; Kül Tigin D 32, Bilge Kağan G 1', anlam: ilk, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: ilk, atif: 'Clauson 1972, madde ilk; Senglah 113r. 5', anlam: ilk, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 15, metin: et-Tuhfetü'z-Zekiyye, yabanci: true, kaynak: clauson, bicim: ilk, atif: 'Clauson 1972, madde ilk; Tuhfe 3b. 10', anlam: ilk, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ilk, atif: 'Yeni Tarama Sözlüğü, madde ilk: ilkin; Clauson 1972, madde ilk (TTS II 530)', anlam: ilk, denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: ilk, kaynak: northeuralex; apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'NorthEuraLex 579_first; apertium-tur.tur.lexc: anlamı "first"; Wiktionary, ''first'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/ilki', anlam: ilk, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: ilk, kaynak: wiktionary-sozluk; apertium; wiktionary-ana-turkce, atif: 'Wiktionary, ''first'' maddesinin çeviri tablosu; apertium-aze.aze.lexc: sözlükte var; Reconstruction:Proto-Turkic/ilki', anlam: ilk, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: ilki, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tuk.tuk.lexc: anlamı "first"; Reconstruction:Proto-Turkic/ilki', anlam: ilk, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: ilk, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/ilki; apertium-gag.gag.lexc: sözlükte var', anlam: ilk, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: ilk, kaynak: apertium, atif: 'apertium-crh.crh.lexc: anlamı "первый"; apertium-tur-crh: ilk', anlam: ilk, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: uzb, bicim: ilk, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/ilki; apertium-uzb.uzb.lexc: sözlükte var; apertium-tur-uzb: ilk', anlam: ilk, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: ilk, yazi: ئىلك, kaynak: wiktionary-ana-turkce; apertium, atif: 'Reconstruction:Proto-Turkic/ilki; apertium-uig.uig.lexc: sözlükte var', anlam: ilk, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kum, bicim: ilk, yazi: илк, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/ilki', anlam: ilk, not: Tek kaynak; sayfa ayrı anlam vermez., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: krc, bicim: ilk, yazi: илк, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/ilki', anlam: ilk, not: Tek kaynak; sayfa ayrı anlam vermez., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kdr, bicim: ilk, yazi: илк, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/ilki; StarLing turcet, *il(i)k', anlam: ilk, not: Kaynaklar Karayca için ayrı anlam vermez., denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
 
 yok: {}
 tarihi_yok: {}

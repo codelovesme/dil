@@ -1,6 +1,6 @@
 # yakın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yakın.yaml`](yakın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yakın.yaml`](yakın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yakın"
 - **Ana Türkçe:** *yakïn
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yakin](../temel/yakin.yaml)
 - **Etimoloji:** Ana Türkçe *yakïn (*yak- 'yaklaşmak' fiilinden). Oğuz, Kıpçak, Karluk, Kırgız ve Altay dillerinde (yaxın, jakın, çağın, tağın).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yakın](../temel/yakin.md) | En çok topluluğun kullandığı | yakın | yakın |
+| [yakın](../temel/yakin.md) | Ana Türkçe tahmini | yakın | yakın |
+| [yakın](../temel/yakin.md) | En çok kişinin anladığı | yakın | yakın |
 
 ## Kapsam
 

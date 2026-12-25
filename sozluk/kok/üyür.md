@@ -1,6 +1,6 @@
 # üyür
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`üyür.yaml`](üyür.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`üyür.yaml`](üyür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** darı
 - **Ana Türkçe:** *ügür

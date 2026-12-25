@@ -1,44 +1,67 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: aga
 anlam: '"ağabey; baba"'
-koken: türkçe
+koken: belirsiz
 ana_turkce: '*aka'
 kavramlar:
 - ata
-etimoloji: aga 'ağabey'; Sahaca ve Dolgancada 'baba'.
-kaynak: savelyev-turkic
+- agabey
+- amca
+etimoloji: aga 'ağabey, amca'; Sahaca ve Dolgancada 'baba'. Kaynaklar kök dilinde ayrılıyor. Clauson,
+  Wilkens ve Doerfer (TMEN I, no. 22) Moğolca aka/ağa sözünden alıntı sayar; Doerfer sözün Türkçede ancak
+  Moğol çağından sonra geçtiğini, eski eçi'nin yerini aldığını yazar. StarLing ve Räsänen (VEWT s. 13)
+  *āka kurar; ESTJa (I, s. 70, 121) Moğolcadan alıntı sayılmasını kanıtsız bulur. Bu yüzden belirsiz (ILKELER
+  §14).
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk; wiktionary-ana-turkce;
+  gronbech-kuman; abuska-atalay; yeni-tarama-sozlugu; apertium; northeuralex; doerfer-tmen; estja; rasanen
 
 taniklar:
   - {atif: 'aksenova1992, stachowski1993', bicim: aga, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972', bicim: aga, dil: sah, kaynak: savelyev-turkic, yazi: аҕа, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: aka, atif: 'Wilkens 2021, madde 1 aka (< Mo. aqa; älterer Bruder)', anlam: ağabey, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: ağa, atif: 'Clauson 1972, madde ini:; Oğuz Kağan 331 (ağaları inileri)', anlam: ağabey, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: ağa, atif: 'Grønbech, Kuman sözlüğü, madde aγa ((älterer) Bruder); 130, 16', anlam: ağabey, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 16, metin: Abuşka, kaynak: abuska-atalay, bicim: aga, atif: 'Abuşka (Atalay 1970), madde aga: büyük kardaş', anlam: ağabey, denetim: {durum: tek-kaynak, bicim: [abuska-atalay], anlam: [abuska-atalay]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ağa, atif: 'Yeni Tarama Sözlüğü (1983), madde ağa: Ağabey, büyük oğul, büyük erkek kardeş', anlam: ağabey, denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: tur, bicim: ağabey, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-tur.tur.lexc: anlamı "big brother"; apertium-tat-tur: абый → ağabey; Wiktionary, ağabey maddesi', anlam: ağabey, not: ağa + bey; konuşmada abi., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, apertium, wiktionary-madde]}}
+  - {dil: tur, bicim: abi, kaynak: wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-tur.tur.lexc: anlamı "elder brother"; Wiktionary, abi maddesi', anlam: ağabey, not: ağabey'in büzülmüşü., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-sozluk, apertium, wiktionary-madde]}}
+  - {dil: gag, bicim: aga, kaynak: wiktionary-ana-turkce; apertium; starling, atif: 'Reconstruction:Proto-Turkic/āka; apertium-gag.gag.lexc: sözlükte var; StarLing turcet, *(i)āka', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: tuk, bicim: aga, kaynak: wiktionary-ana-turkce; apertium; starling, atif: 'Reconstruction:Proto-Turkic/āka; apertium-tuk.tuk.lexc: anlamı "older brother"; StarLing turcet, *(i)āka', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, starling], anlam: [wiktionary-ana-turkce, apertium, starling]}}
+  - {dil: crh, bicim: ağa, kaynak: wiktionary-ana-turkce; apertium; wiktionary-madde, atif: 'Reconstruction:Proto-Turkic/āka; apertium-crh.crh.lexc: anlamı "брат"; Wiktionary, ağa maddesi', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, wiktionary-madde], anlam: [wiktionary-ana-turkce, apertium, wiktionary-madde]}}
+  - {dil: crh, bicim: abiy, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''older brother'' maddesinin çeviri tablosu', anlam: ağabey, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: kum, bicim: ağa, yazi: агъа, kaynak: wiktionary-ana-turkce; wiktionary-sozluk; starling; wiktionary-madde, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''older brother'' maddesinin çeviri tablosu; StarLing turcet, *(i)āka; Wiktionary, агъа maddesi', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk, starling, wiktionary-madde], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, starling, wiktionary-madde]}}
+  - {dil: nog, bicim: ağa, yazi: aɣa, kaynak: starling, atif: 'StarLing turcet, *(i)āka', anlam: ağabey, not: 'Tek kaynak; apertium-nog yalnız ака verir, anlamı yok.', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kaz, bicim: ağa, yazi: аға, kaynak: wiktionary-ana-turkce; wiktionary-sozluk; apertium; starling, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-kaz.kaz.lexc: anlamı "older brother"; StarLing turcet, *(i)āka', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk, apertium, starling], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, apertium, starling]}}
+  - {dil: kaa, bicim: ajağa, yazi: ajaǵa, kaynak: apertium, atif: 'apertium-uzb-kaa: aka → ajaǵa', anlam: ağabey, not: Tek kaynak; aǵa'nın birleşiği sayıldı (ön öge açıklanmadı)., denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: aga, yazi: ага, kaynak: wiktionary-ana-turkce; wiktionary-sozluk; apertium; starling, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-kir.kir.lexc: sözlükte var; StarLing turcet, *(i)āka', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk, apertium, starling], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, starling]}}
+  - {dil: tat, bicim: aga, yazi: ага, kaynak: wiktionary-ana-turkce; apertium; starling, atif: 'Reconstruction:Proto-Turkic/āka; apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: ага → elder brother; StarLing turcet, *(i)āka', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, apertium, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: bak, bicim: ağay, yazi: ағай, kaynak: wiktionary-ana-turkce; wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-bak.bak.lexc: sözlükte var; apertium-tat-bak: абый → ағай; Wiktionary, ағай maddesi', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: uzb, bicim: aka, kaynak: wiktionary-ana-turkce; wiktionary-sozluk; apertium; wiktionary-madde, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-uzb.uzb.lexc: sözlükte var; Wiktionary, aka maddesi', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk, apertium, wiktionary-madde], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: uig, bicim: aka, yazi: ئاكا, kaynak: wiktionary-ana-turkce; wiktionary-sozluk; apertium, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-uig.uig.lexc: sözlükte var; apertium-tur-uig: ağabey → ئاكا', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk, apertium], anlam: [wiktionary-ana-turkce, wiktionary-sozluk]}}
+  - {dil: ybe, bicim: aka, yazi: aqa, kaynak: starling, atif: 'StarLing turcet, *(i)āka', anlam: ağabey, not: Wiktionary *āka sayfasında ahɢa., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: alt, bicim: aga, yazi: ага, kaynak: wiktionary-ana-turkce; starling; wiktionary-madde, atif: 'Reconstruction:Proto-Turkic/āka; StarLing turcet, *(i)āka; Wiktionary, ага maddesi', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling, wiktionary-madde], anlam: [wiktionary-ana-turkce, starling, wiktionary-madde]}}
+  - {dil: atv, bicim: aka, yazi: ака, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/āka', anlam: ağabey, not: Anlam ayrıca verilmiyor., denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tyv, bicim: akı, yazi: акы, kaynak: wiktionary-ana-turkce; wiktionary-sozluk; apertium; starling, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''older brother'' maddesinin çeviri tablosu; apertium-tyv.tyv.lexc: anlamı "старший брат"; StarLing turcet, *(i)āka', anlam: ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk, apertium, starling], anlam: [wiktionary-ana-turkce, wiktionary-sozluk, apertium, starling]}}
+  - {dil: kim, bicim: ağa, yazi: aɣa, kaynak: starling, atif: 'StarLing turcet, *(i)āka', anlam: ağabey, not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: aze, bicim: ağa, kaynak: wiktionary-ana-turkce; wiktionary-madde, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ağa maddesi', anlam: 'efendi, bey', not: Konuşmada baba ya da ağabeye seslenme sözü., kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-madde], anlam: [wiktionary-ana-turkce, wiktionary-madde]}}
+  - {dil: klj, bicim: ağa, yazi: aɣa, kaynak: starling, atif: 'StarLing turcet, *(i)āka', anlam: saygı sözü, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kjh, bicim: ağa, yazi: aɣa, kaynak: starling, atif: 'StarLing turcet, *(i)āka', anlam: babanın babası, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: cjs, bicim: akka, yazi: aqqa, kaynak: starling, atif: 'StarLing turcet, *(i)āka', anlam: babanın babası, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tuk, bicim: aga, kaynak: wiktionary-ana-turkce; wiktionary-sozluk, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''uncle'' maddesinin çeviri tablosu', anlam: amca; ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk], anlam: [wiktionary-ana-turkce, wiktionary-sozluk]}}
+  - {dil: kaz, bicim: ağa, yazi: аға, kaynak: wiktionary-ana-turkce; wiktionary-madde, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, аға maddesi', anlam: amca; ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-madde], anlam: [wiktionary-ana-turkce, wiktionary-madde]}}
+  - {dil: crh, bicim: ağa, kaynak: wiktionary-sozluk; wiktionary-madde, atif: 'Wiktionary, ''uncle'' maddesinin çeviri tablosu; Wiktionary, ağa maddesi', anlam: amca; ağabey, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-madde], anlam: [wiktionary-sozluk, wiktionary-madde]}}
+  - {dil: kum, bicim: ağa, yazi: агъа, kaynak: wiktionary-ana-turkce; wiktionary-sozluk, atif: 'Reconstruction:Proto-Turkic/āka; Wiktionary, ''uncle'' maddesinin çeviri tablosu', anlam: babanın ağabeyi, not: атасыны агъасы 'babasının ağabeyi' tamlamasında; babanın küçüğüne атасыны иниси denir., denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, wiktionary-sozluk], anlam: [wiktionary-ana-turkce, wiktionary-sozluk]}}
+  - {dil: nog, bicim: agay, yazi: агай, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "дядя"', anlam: 'amca, dayı', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: aga, yazi: ага, kaynak: apertium; wiktionary-madde, atif: 'apertium-kir.kir.lexc: sözlükte var; Wiktionary, ага maddesi', anlam: amca; ağabey, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-madde], anlam: [wiktionary-madde]}}
+  - {dil: bak, bicim: ağay, yazi: ағай, kaynak: apertium; northeuralex; wiktionary-madde, atif: 'apertium-bak.bak.lexc: sözlükte var; NorthEuraLex 208_uncle; Wiktionary, ағай maddesi', anlam: 'amca, dayı; ağabey', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-madde], anlam: [northeuralex, wiktionary-madde]}}
+  - {dil: tat, bicim: aga, yazi: ага, kaynak: apertium, atif: 'apertium-tat-eng: ага → uncle', anlam: amca; ağabey, denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: alt, bicim: aga, yazi: ага, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''uncle'' maddesinin çeviri tablosu', anlam: amca; ağabey, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
 
 yok:
   sty-baraba: yerine ata (ata)
-  atv: yerine ada (ata)
-  alt: yerine ada (ata)
-  aze: yerine ata (ata)
-  bak: yerine ata (ata)
   chv: yerine atte (ata)
-  kaa: yerine ata (ata)
   krc: yerine ata (ata)
   kdr: yerine ata (ata)
-  kir: yerine ata (ata)
-  kum: yerine ata (ata)
   clw: yerine ada (ata)
-  nog: yerine ata (ata)
-  cjs: yerine ada (ata)
-  tat: yerine ata (ata)
-  kim: yerine ata (ata)
-  tuk: yerine ata (ata)
-  tyv: yerine ada (ata)
-  uig: yerine ata (ata)
-  uzb: yerine ota (ata)
-  tur: yerine baba (baba, belirsiz)
-  crh: yerine baba (baba, belirsiz)
-  gag: yerine boba (baba, belirsiz)
-  kjh: yerine paba (baba, belirsiz)
-  klj: yerine baaba (baba, belirsiz)
-  kaz: yerine äke (äke)
   slr: yerine apa (apa)
-  ybe: yerine aça (ača)
 tarihi_yok: {}

@@ -5,9 +5,11 @@ koken: türkçe
 ana_turkce: '*köp'
 kavramlar:
 - cok
-etimoloji: Ana Türkçe *köp. Kıpçak, Karluk ve Sibirya dillerinde ve Türkmencede asıl 'çok'
-  kelimesi; Kıpçak-Bulgar küp.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu
+etimoloji: Ana Türkçe *köp (StarLing; Wiktionary). Clauson'a göre asıl anlamı 'gür, bol'; Eski Uygurcada
+  da 'gür', Karahanlıcada 'bol', 13. yüzyıldan sonra 'çok'. Kıpçak, Karluk ve Sibirya dillerinde ve Türkmencede
+  asıl 'çok' sözü. Tuvaca xöy *köpey biçimindendir (StarLing).
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu; clauson; starling;
+  wiktionary-madde
 
 taniklar:
   - dil: qwm
@@ -50,6 +52,10 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 139 kez; UD_Uyghur-UDT: baş biçim', bicim: köp, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 11 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: köp, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: köp, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tyv, bicim: xöy, yazi: хөй, kaynak: savelyev-turkic; apertium; starling; wiktionary-madde, atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var; StarLing turcet, *köp; Wiktionary, хөй maddesi', anlam: çok, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, starling, wiktionary-madde], anlam: [savelyev-turkic, starling, wiktionary-madde]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: köp, atif: 'Clauson 1972, madde köp (Kaş. I 319); Dankoff & Kelly 1985, dizin, madde köp 160', anlam: 'gür, bol', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: köp, atif: 'Clauson 1972, madde köp; Qutb 100', anlam: çok, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: köp, atif: 'Clauson 1972, madde köp; San. 302r. 21; Vel. 326', anlam: çok, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   aze: yerine çox (çok)
@@ -58,5 +64,4 @@ yok:
   tur: yerine çok (çok)
   dlg: yerine ügüs (üküş)
   sah: yerine elbex (üküş)
-  tyv: yerine xöy (xöy)
 tarihi_yok: {}

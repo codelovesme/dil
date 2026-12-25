@@ -1,6 +1,6 @@
 # yüz-ad
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yüz-ad.yaml`](yüz-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yüz-ad.yaml`](yüz-ad.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yüz, surat
 - **Ana Türkçe:** *yüŕ
@@ -8,6 +8,14 @@
 - **Kavramlar:** [yanak](../temel/yanak.yaml), [yuz](../temel/yuz.yaml)
 - **Etimoloji:** Ana Türkçe *yüŕ 'yüz, surat' (Clauson s. 983; Nişanyan; Wiktionary). Özbekçede 'yanak' için de. Moğolca nigur 'yüz' ile ilgili sayılır (Clauson; Nişanyan). Çuvaşça ner 'görünüş, güzellik' sözünü Clauson aynı kökten bir biçim olarak anar.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yüz (surat)](../temel/yuz.md) | En çok topluluğun kullandığı | yüz | yüz |
+| [yüz (surat)](../temel/yuz.md) | Ana Türkçe tahmini | yüz | yüz |
+| [yüz (surat)](../temel/yuz.md) | En çok kişinin anladığı | yüz | yüz |
 
 ## Kapsam
 

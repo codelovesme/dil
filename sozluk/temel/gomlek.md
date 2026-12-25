@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **köylek** | köylek | [köñlek](../kok/köñlek.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köñlek** | köñlek | [köñlek](../kok/köñlek.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **gömlek** | kömlek | [köñlek](../kok/köñlek.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **gömlek** | gömlek | [köñlek](../kok/köñlek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [köñlek](../kok/köñlek.md) (seviye 0), [kĕpe](../kok/kĕpe.md) (seviye 0), [ırbaaxı](../kok/ırbaaxı.md) (seviye 0), [çamça](../kok/çamça.md) (seviye 0), [pirän](../kok/pirän.md) (seviye 0), [jeyde](../kok/jeyde.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [köñlek](../kok/köñlek.md) | türkçe | 0.80 (*köylek*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~174 milyon (%90, *gömlek*) | *köŋläk |
-| [kĕpe](../kok/kĕpe.md) | türkçe | -0.40 (*kĕpe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kĕpe*) | *küpe |
+| [köñlek](../kok/köñlek.md) | türkçe | 0.79 (*köylek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *gömlek*) | *köŋläk |
+| [kĕpe](../kok/kĕpe.md) | türkçe | -0.39 (*kĕpe*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~1 milyon (%1, *kĕpe*) | *küpe |
 | [ırbaaxı](../kok/ırbaaxı.md) | alıntı:ru | seçilemez | | | |  |
-| [çamça](../kok/çamça.md) | belirsiz | seçilemez | | | |  |
+| [çamça](../kok/çamça.md) | alıntı:mn | seçilemez | | | |  |
 | [pirän](../kok/pirän.md) | alıntı:fa | seçilemez | | | |  |
 | [jeyde](../kok/jeyde.md) | alıntı:mn | seçilemez | | | |  |
 
@@ -131,7 +131,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | köñlek | kĕpe | ırbaaxı (alıntı:ru) | çamça (belirsiz) | pirän (alıntı:fa) | jeyde (alıntı:mn) |
+| Kol | Dil | Ağız | köñlek | kĕpe | ırbaaxı (alıntı:ru) | çamça (alıntı:mn) | pirän (alıntı:fa) | jeyde (alıntı:mn) |
 |---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | kĕpe |  |  |  |  |
 | Halaç kolu | Halaçça |  |  |  |  |  | pirän |  |

@@ -1,6 +1,6 @@
 # sipurz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sipurz.yaml`](sipurz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sipurz.yaml`](sipurz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** dalak
 - **Köken:** alıntı:fa

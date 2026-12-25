@@ -1,6 +1,6 @@
 # şamka
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`şamka.yaml`](şamka.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`şamka.yaml`](şamka.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "alın"
 - **Köken:** türkçe

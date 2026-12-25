@@ -1,11 +1,11 @@
 # çajınak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çajınak.yaml`](çajınak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çajınak.yaml`](çajınak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** şimşek
 - **Köken:** belirsiz
 - **Kavramlar:** [simsek](../temel/simsek.yaml)
-- **Etimoloji:** Şorca ve Tuvaca çajınak 'şimşek'. Kökeni baktığımız kaynaklarda bulunamadı.
+- **Etimoloji:** Şorca çajınak, Tuvaca çañnık 'şimşek'. StarLing Şorca çajın 'şimşek' biçimini yaşın köküne (*jạĺ(č)-) koyar; -ak'lı biçimi ve Tuvaca sözü anmaz. Tuvaca sözün aynı kökten olup olmadığı gösterilemedi; bu yüzden belirsiz yazıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

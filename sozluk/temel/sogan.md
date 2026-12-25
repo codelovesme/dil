@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sogan](../kok/sogan.md) | türkçe | 0.81 (*sogan*) | Karakalpakça %0 | Ana Türkçe (2 hat) | ~177 milyon (%91, *soğan*) | *sōgun |
+| [sogan](../kok/sogan.md) | türkçe | 0.80 (*sogan*) | Karakalpakça %0 | Ana Türkçe (2 hat) | ~177 milyon (%91, *soğan*) | *sōgun |
 | [piyaz](../kok/piyaz.md) | alıntı:fa | seçilemez | | | |  |
 | [luk](../kok/luk.md) | alıntı:ru | seçilemez | | | |  |
 | [oksum](../kok/oksum.md) | belirsiz | seçilemez | | | |  |

@@ -5,14 +5,14 @@
 - **Anlam:** Birinci tekil şahıs zamiri; konuşan kişinin kendisi.
 - **İngilizce:** I
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %93 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %97 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **män** | men | [ben](../kok/ben.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bän** | ben | [ben](../kok/ben.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bän** | bän | [ben](../kok/ben.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ben** | ben | [ben](../kok/ben.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ben](../kok/ben.md) (seviye 0) |
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ben](../kok/ben.md) | türkçe | 1.09 (*män*) | Çuvaşça %50 | Ana Türkçe (2 hat) | ~174 milyon (%90, *ben*) | *bẹ (*ben) |
+| [ben](../kok/ben.md) | türkçe | 1.09 (*män*) | Çuvaşça %50 | Ana Türkçe (2 hat) | ~174 milyon (%90, *ben*) | *bẹ, eğik gövde *bẹn- |
 
 **Büyük topluluklarda *män* biçiminin anlaşılırlığı:** Çuvaşça %50, Türkiye Türkçesi %75, Gagavuzca %83, Tatarca %88, Başkurtça %88, Sibirya Tatarcası %88, Sahaca %88, Kırım Tatarcası %92, Kumukça %92, Kazakça %92, Özbekçe %92, Tuvaca %92, Irak Türkmencesi %92, Türkmence %92, Horasan Türkçesi %92, Karaçay-Malkarca %92, Karakalpakça %92, Kırgızca %92, Azerbaycan Türkçesi %100, Kaşkayca %100, Uygurca %100.
 
@@ -36,12 +36,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | epĕ | epĕ | epĕ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | epĕ | epĕ | epĕ | epĕ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | epĕ | epĕ | epĕ | epĕ |
-| &nbsp;&nbsp;**Ortak Türkçe** | män | bän | ben |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | men | bän | ben |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | män | män | män |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | män | män | män | män |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | men | bän | ben |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | bän | ben | ben |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | bän | ben | ben |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | ben | ben | ben |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | ben | ben | ben | ben |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ben | ben | ben | ben |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Anadolu ağızları | ben | ben | ben |  |
@@ -101,6 +101,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | men | men | men | men |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | min | min | min | min |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | min | min | min | min |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | min | min | min | min |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | men | men | men |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | men | men | men | men |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | men | men | men | men |
@@ -119,7 +120,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | min | min | min | min |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | min | min | min | min |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | men | men | men |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | men ↑ | men ↑ | men ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | men | men | men | men |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | men | men | men |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | men | men | men |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | men | men | men | men |
@@ -176,12 +177,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Karakalpakça |  | men |
 | Kıpçak kolu | Nogayca |  | men |
 | Kıpçak kolu | Sibirya Tatarcası |  | min |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | min |
 | Kıpçak kolu | Kırgızca |  | men |
 | Kıpçak kolu | Güney Altayca |  | men |
 | Karluk kolu | Özbekçe |  | men |
 | Karluk kolu | Uygurca |  | män |
 | Sibirya kolu | Sahaca (Yakutça) |  | min |
 | Sibirya kolu | Dolganca |  | min |
+| Sibirya kolu | Sarı Uygurca |  | men |
 | Sibirya kolu | Tuvaca |  | men |
 | Sibirya kolu | Tofaca |  | men |
 | Sibirya kolu | Hakasça |  | min |

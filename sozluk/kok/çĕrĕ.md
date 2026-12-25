@@ -1,6 +1,6 @@
 # çĕrĕ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çĕrĕ.yaml`](çĕrĕ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çĕrĕ.yaml`](çĕrĕ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Çuvaşçada "çiğ; diri"
 - **Köken:** türkçe

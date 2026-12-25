@@ -5,25 +5,25 @@
 - **Anlam:** Yakın.
 - **İngilizce:** near
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yakın** | yakın | [yakın](../kok/yakın.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yağuk** | yağık | [yağuk](../kok/yağuk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yakın** | yakın | [yakın](../kok/yakın.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yakın** | yakın | [yakın](../kok/yakın.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yakın](../kok/yakın.md) (seviye 0), [yağuk](../kok/yağuk.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yakın](../kok/yakın.md) | türkçe | 0.62 (*yakın*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~187 milyon (%96, *yakın*) | *yakïn |
-| [yağuk](../kok/yağuk.md) | türkçe | 0.14 (*yuwuk*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~102 milyon (%53, *yuwuk*) |  |
+| [yakın](../kok/yakın.md) | türkçe | 0.62 (*yakın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~186 milyon (%96, *yakın*) | *yakïn |
+| [yağuk](../kok/yağuk.md) | türkçe | 0.14 (*yuwuk*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~105 milyon (%54, *yuwuk*) | *yaguk |
 
 **Büyük topluluklarda *yakın* biçiminin anlaşılırlığı:** Çuvaşça %0, Kumukça %0, Karaçay-Malkarca %0, Sibirya Tatarcası %0, Sahaca %0, Tuvaca %0, Uygurca %90, Kırım Tatarcası %93, Kazakça %95, Özbekçe %95, Azerbaycan Türkçesi %95, Karakalpakça %95, Kırgızca %95, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100.
 
@@ -33,11 +33,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | yakın | yağuk | yakın |  |
-| &nbsp;&nbsp;**Oğur kolu** | *şıvăx* (yağuk) | şıvăx | *şıvăx* (yağuk) |  |
+| **Türk dilleri** | yakın | yakın | yakın |  |
+| &nbsp;&nbsp;**Oğur kolu** | *şıvăx* (yağuk) | *şıvăx* (yağuk) | *şıvăx* (yağuk) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şıvăx | şıvăx | şıvăx | şıvăx |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şıvăx | şıvăx | şıvăx | şıvăx |
-| &nbsp;&nbsp;**Ortak Türkçe** | yakın | *yakın* (yakın) | yakın |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | yakın | yakın | yakın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yakın ↑ | yakın ↑ | yakın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yakın ↑ | yakın ↑ | yakın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yakın | yakın | yakın |  |

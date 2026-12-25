@@ -1,0 +1,31 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: davet
+anlam: davet
+koken: alıntı:ar
+kavramlar:
+- cagir
+etimoloji: Arapça da‘wat + et-.
+kaynak: northeuralex; wiktionary-sozluk
+
+taniklar:
+  - {dil: tur, bicim: davet et, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''invite'' maddesinin çeviri tablosu', anlam: resmî olarak çağırmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: dävät et, yazi: dəvət et, kaynak: northeuralex; wiktionary-sozluk, atif: 'NorthEuraLex 916_invite; Wiktionary, ''invite'' maddesinin çeviri tablosu', anlam: resmî olarak çağırmak, denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}
+  - {dil: crh, bicim: davet et, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''invite'' maddesinin çeviri tablosu', anlam: resmî olarak çağırmak, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+
+yok:
+  tuk: yerine çagır (çağır)
+  gag: yerine çaar (çağır)
+  krc: yerine çakır (çağır)
+  kum: yerine çakır (çağır)
+  nog: yerine şakır (çağır)
+  kaz: yerine şakır (çağır)
+  kaa: yerine şakır (çağır)
+  kir: yerine çakır (çağır)
+  tat: yerine çakır (çağır)
+  bak: yerine sakır (çağır)
+  uzb: yerine çakir (çağır)
+  uig: yerine çakir (çağır)
+  sah: yerine ıñır (ıñır-çağır)
+  chv: yerine çĕn (çĕn)
+  tyv: yerine çala (çala-davet)
+tarihi_yok: {}

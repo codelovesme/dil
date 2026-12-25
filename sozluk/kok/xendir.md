@@ -1,6 +1,6 @@
 # xendir
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`xendir.yaml`](xendir.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`xendir.yaml`](xendir.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Tuvacada "ip"
 - **Köken:** türkçe

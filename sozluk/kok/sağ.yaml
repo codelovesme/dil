@@ -5,8 +5,9 @@ koken: türkçe
 ana_turkce: '*sāg'
 kavramlar:
 - sag
+- saglikli
 etimoloji: sağ 'sağlam, iyi; sağ (yön)'. Oğuz dillerinde ve Salarcada asıl 'sağ (yön)' kelimesi.
-kaynak: savelyev-turkic
+kaynak: savelyev-turkic; wiktionary-ana-turkce; starling; clauson; gronbech-kuman; apertium; wiktionary-sozluk
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var; tatoeba aze_sentences: 25 kez', bicim: sağ, dil: aze, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
@@ -14,31 +15,47 @@ taniklar:
   - {atif: tenisev1976, bicim: sıx, dil: slr, kaynak: savelyev-turkic, not: ağızlarda sax., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 403 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: sağ, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1968, khamzajev1968', bicim: sağ, dil: tuk, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: sağ, atif: 'Clauson 1972, madde 1 sa:ğ; Kaş. III 154', boy: Oğuz, anlam: 'sağlık, esenlik; sağlam', not: 'Kâşgarlı bu anlamı yalnız Oğuzlara verir; öteki Türklerde ''temiz, arı'' (sağ yağ, sağ köñül).', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: sağ, atif: 'Clauson 1972, madde 1 sa:ğ; TM IV 252, 22', anlam: 'arı, saf (sağ yağ)', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: sağ, atif: 'Clauson 1972, madde 1 sa:ğ; İd. 58', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: sağ, atif: 'Grønbech, Kuman sözlüğü, madde saγ, sav (''heil, gesund''); 124, 37; 125, 15', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: sağ, atif: 'Clauson 1972, madde 1 sa:ğ; San. 232r. 24', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: sağ, atif: 'Clauson 1972, madde 1 sa:ğ; TTS I 586', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: sağlıklı, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "healthy"; Wiktionary, ''healthy'' maddesinin çeviri tablosu', anlam: sağlıklı, not: sağlık + -lı., denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: tur, bicim: sağ, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-tur.tur.lexc: anlamı "alive"; Wiktionary, ''sağ'' maddesi', anlam: sağlıklı; hayatta, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: aze, bicim: sağlam, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''healthy'' maddesinin çeviri tablosu', anlam: sağlıklı, not: sağ ya da *sağla- fiilinden (Wiktionary)., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: aze, bicim: sağ, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-aze.aze.lexc: anlamı "alive"; Wiktionary, ''sağ'' maddesi; Reconstruction:Proto-Turkic/sag', anlam: sağlıklı; hayatta, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [apertium, wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: saa, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-gag.gag.lexc: sözlükte var; Wiktionary, ''saa'' maddesi; Reconstruction:Proto-Turkic/sag', anlam: sağlıklı; hayatta, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: sağlam, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: anlamı "закаленный, здоровый"; Wiktionary, ''sağlam'' maddesi', anlam: sağlıklı, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}
+  - {dil: crh, bicim: sağ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-crh.crh.lexc: anlamı "бодрый"; Reconstruction:Proto-Turkic/sag', anlam: 'sağlıklı, dinç', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: sağ, yazi: sag, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/sag; StarLing turcet, *sạg', anlam: sağlıklı, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: slr, bicim: sıx, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/sag', anlam: sağlıklı, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: klj, bicim: sağ, yazi: sâğ, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/sag; StarLing turcet, *sạg', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kum, bicim: sav, yazi: сав, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/sag; StarLing turcet, *sạg', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: krc, bicim: sau, yazi: сау, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-krc.krc.lexc: sözlükte var; Wiktionary, ''сау'' maddesi; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: kdr, bicim: saw, kaynak: starling, atif: 'StarLing turcet, *sạg', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: nog, bicim: sav, yazi: сав, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/sag; StarLing turcet, *sạg', denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: kaz, bicim: sau, yazi: сау, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaz.kaz.lexc: anlamı "healthy"; apertium-eng-kaz: healthy; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: saw, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-kaz-kaa: сау; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: soo, yazi: соо, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: anlamı "sober, healthy"; apertium-kaz-kir: сау; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: alt, bicim: su, yazi: су, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''healthy'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: sag, yazi: саг, kaynak: wiktionary-sozluk; wiktionary-ana-turkce, atif: 'Wiktionary, ''healthy'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: sau, yazi: сау, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-rus: здоровый; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: bak, bicim: hau, yazi: һау, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''һау'' maddesi; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: uzb, bicim: soğlom, yazi: sogʻlom, kaynak: apertium, atif: 'apertium-uzb.uzb.lexc: sözlükte var; apertium-tur-uzb: sağlam', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: soğ, yazi: sogʻ, kaynak: apertium; wiktionary-ana-turkce; starling, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Reconstruction:Proto-Turkic/sag; StarLing turcet, *sạg', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: uig, bicim: sağlam, yazi: ساغلام, kaynak: apertium, atif: 'apertium-uig.uig.lexc: sözlükte var; apertium-uig-tur: sağlam', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: sak, yazi: ساق, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: sözlükte var; Wiktionary, ''ساق'' maddesi; Reconstruction:Proto-Turkic/sag', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: ybe, bicim: sağ, kaynak: starling, atif: 'StarLing turcet, *sạg', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: chv, bicim: sıvă, yazi: сывӑ, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-chv.chv.lexc: sözlükte var; apertium-chv-tur: sağlıklı; Wiktionary, ''сывӑ'' maddesi; Reconstruction:Proto-Turkic/sag', not: 'Düzenli gelişme: *sag > orta Çuvaşça *sɤ̂wə̑ > сывӑ (Wiktionary).', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
 
 yok:
   sty-baraba: yerine oñ (oñ)
-  atv: yerine oñ (oñ)
-  alt: yerine oñ (oñ)
-  bak: yerine uñ (oñ)
-  crh: yerine oñ (oñ)
   dlg: yerine uña (oñ)
-  kaa: yerine oñ (oñ)
-  krc: yerine oñ (oñ)
-  kdr: yerine oñ (oñ)
-  kaz: yerine oñ (oñ)
   kjh: yerine oñ (oñ)
-  kir: yerine oñ (oñ)
-  kum: yerine oñ (oñ)
   clw: yerine oñ (oñ)
-  nog: yerine oñ (oñ)
-  ybe: yerine oñ (oñ)
   cjs: yerine oñ (oñ)
-  tat: yerine uñ (oñ)
   kim: yerine oñ (oñ)
   tyv: yerine oñ (oñ)
-  uig: yerine oñ (oñ)
-  uzb: yerine oñ (oñ)
   sah: yerine uña (oñ)
-  klj: yerine bod (bod)
-  chv: yerine sıltăm (sıltăm)
 tarihi_yok: {}

@@ -1,0 +1,41 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yezne
+anlam: ablanın kocası, enişte
+koken: türkçe
+ana_turkce: '*yeŕne'
+kavramlar:
+- guvey
+etimoloji: Eski Türkçeden beri 'ablanın kocası' (Clauson, yezne:; StarLing *jeŕne).
+kaynak: clauson; dankoff-kelly; starling; apertium
+
+taniklar:
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yezne, atif: 'Dankoff & Kelly 1985, dizin, madde yäznä 459; Clauson 1972, madde yezne:', anlam: ablanın kocası, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: yezne, atif: 'Clauson 1972, madde yezne:; CCI, CCG', anlam: kayınbirader, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: aze, bicim: yeznä, yazi: yeznə, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''son-in-law'' maddesinin çeviri tablosu; StarLing turcet, *jeŕne', anlam: güvey; kız kardeşin kocası, denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: chv, bicim: yısna, yazi: йысна, kaynak: apertium, atif: 'apertium-chv.chv.lexc: anlamı "зять"', anlam: 'kız kardeşin kocası, enişte', not: 'Miras mı ödünç mü, araştırılmadı.', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tyv, bicim: çeste, yazi: честе, kaynak: apertium; starling, atif: 'apertium-tyv.tyv.lexc: anlamı "зять"; StarLing turcet, *jeŕne', anlam: kız kardeşin kocası, not: Rusça зять hem 'güvey' hem 'enişte'dir; StarLing 'kız kardeşin kocası' da verir., kavram_disi: true, denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kaz, bicim: jezde, yazi: жезде, kaynak: apertium, atif: 'apertium-kaz.kaz.lexc: anlamı "husband of older sister"', anlam: ablanın kocası, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: kir, bicim: jezde, yazi: жезде, kaynak: apertium, atif: 'apertium-kir.kir.lexc: anlamı "husband of older sister"', anlam: ablanın kocası, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tur: yerine damat (damat)
+  gag: yerine güvää (küdegü)
+  tuk: yerine giyew (küdegü)
+  klj: yerine küdäyi (küdegü)
+  crh: yerine kiyev (küdegü)
+  kum: yerine giev (küdegü)
+  nog: yerine kiev (küdegü)
+  kaa: yerine küyew (küdegü)
+  tat: yerine kiyaü (küdegü)
+  bak: yerine keyäü (küdegü)
+  uzb: yerine kuyov (küdegü)
+  uig: yerine küyoğul (küdegü)
+  alt: yerine küyü (küdegü)
+  atv: yerine küye (küdegü)
+  kjh: yerine kizö (küdegü)
+  cjs: yerine küze (küdegü)
+  kim: yerine hüdee (küdegü)
+  ybe: yerine küzegi (küdegü)
+  sah: yerine kütüöt (küdegü)
+  dlg: yerine kütüö (küdegü)
+tarihi_yok: {}

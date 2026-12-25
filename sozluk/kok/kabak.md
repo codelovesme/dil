@@ -1,6 +1,6 @@
 # kabak
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kabak.yaml`](kabak.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kabak.yaml`](kabak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** göz kapağı; alın; kaş
 - **Köken:** türkçe

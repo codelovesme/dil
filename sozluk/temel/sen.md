@@ -5,14 +5,14 @@
 - **Anlam:** İkinci tekil şahıs zamiri; konuşulan kişi.
 - **İngilizce:** you (singular)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %94 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %93 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sen** | sen | sen |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sän** | sen | sen |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sän** | sän | sen |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **sen** | sen | sen |
 
 İlk üç hedef **uyuşuyor**.
@@ -40,7 +40,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | sän | sän | sän | sän |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | sän | sän | sen |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | sän | sen | sen |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | sän | sen | sen |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | sen | sen | sen |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | sen | sen | sen | sen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sen | sen | sen | sen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Anadolu ağızları | sen | sen | sen |  |

@@ -1,0 +1,39 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: iglig
+anlam: hasta
+koken: türkçe
+ana_turkce: '*īg'
+kavramlar:
+- hasta
+etimoloji: ig 'hastalık' (Ana Türkçe *īg) + -lig. 14. yüzyıla kadar bütün tarihî dillerde olağan 'hasta'
+  sözü; bugün yalnız Anadolu ağızlarında (Clauson).
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-ana-turkce
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: iglig, atif: 'Wilkens 2021, madde iglig (''krank'')', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: iglig, atif: 'Clauson 1972, madde iglig; TT VIII M 35; Suv. 585, 13', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: iglig, atif: 'Dankoff-Kelly, madde iglig (52, 140, 438)', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: iglig, atif: 'Clauson 1972, madde iglig; KB 157', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: iglig, atif: 'Clauson 1972, madde iglig; Qutb 57', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: iglig, atif: 'Clauson 1972, madde iglig; San. 109r. 9', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: iglü, atif: 'Clauson 1972, madde iglig; TTS II 520; IV 411', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: tur, bicim: igli, kaynak: clauson, atif: 'Clauson 1972, madde iglig; SDD 763, 782', not: Anadolu ağızlarında; yazı dilinde yok., denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chv, bicim: yăxlă, yazi: йӑхлӑ, kaynak: apertium, atif: 'apertium-chv.chv.lexc: anlamı "больной болезнью йӑх; гниляк"', anlam: 'yăx hastalığına (sıraca, cüzzam) tutulmuş', kavram_disi: true, not: 'yăx, Wiktionary ve StarLing''de *īg altında; anlamı tek bir hastalığa daralmış.', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+
+yok:
+  tat: yerine avıru (ağrığ)
+  bak: yerine auırıu (ağrığ)
+  kaz: yerine auru (ağrığ)
+  kaa: yerine awrıw (ağrığ)
+  kir: yerine ooruluu (ağrığ)
+  alt: yerine ooru (ağrığ)
+  krc: yerine auruulu (ağrığ)
+  uig: yerine kesäl (kesel)
+  sah: yerine ıalcar (ağrığ)
+  tyv: yerine aarıg (ağrığ)
+  aze: yerine xästä (hasta)
+  gag: yerine hasta (hasta)
+  crh: yerine hasta (hasta)
+  tuk: yerine sırkaw (sırkav)
+  uzb: yerine kasal (kesel)
+tarihi_yok: {}

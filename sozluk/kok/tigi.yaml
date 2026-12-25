@@ -7,7 +7,7 @@ kavramlar:
 - su-isaret
 etimoloji: Ana Türkçe *te 'o, öteki'; bazı biçimler *te-ki türevine dayanır (Wiktionary, Räsänen
   s. 479). Konuşandan uzaktakini gösterir.
-kaynak: wiktionary-ana-turkce
+kaynak: wiktionary-ana-turkce; savelyev-turkic
 
 taniklar:
   - {dil: bak, bicim: tege, yazi: теге, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/te; sayfanın kaynakları: rasanen', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}

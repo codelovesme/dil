@@ -1,6 +1,6 @@
 # çuñkur
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çuñkur.yaml`](çuñkur.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çuñkur.yaml`](çuñkur.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "derin; çukur"
 - **Köken:** türkçe

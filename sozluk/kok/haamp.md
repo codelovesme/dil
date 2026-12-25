@@ -1,6 +1,6 @@
 # haamp
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`haamp.yaml`](haamp.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`haamp.yaml`](haamp.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "yürümek"
 - **Köken:** türkçe

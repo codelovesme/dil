@@ -1,6 +1,6 @@
 # kuş-xarşi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kuş-xarşi.yaml`](kuş-xarşi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kuş-xarşi.yaml`](kuş-xarşi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaş
 - **Köken:** belirsiz

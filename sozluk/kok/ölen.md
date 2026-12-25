@@ -1,6 +1,6 @@
 # ölen
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ölen.yaml`](ölen.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ölen.yaml`](ölen.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çimen, ot"
 - **Ana Türkçe:** *ölä-ŋ

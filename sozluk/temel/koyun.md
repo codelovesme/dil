@@ -5,25 +5,25 @@
 - **Anlam:** Koyun.
 - **İngilizce:** sheep
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **koy** | koy | [koyn](../kok/koyn.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sarık** | sarık | [sarık](../kok/sarık.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **koñ** | koñ | [koyn](../kok/koyn.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **koyun** | koyun | [koyn](../kok/koyn.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [koyn](../kok/koyn.md) (seviye 0), [sarık](../kok/sarık.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [koyn](../kok/koyn.md) | türkçe | 0.88 (*koy*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~174 milyon (%90, *koyun*) | *koń |
-| [sarık](../kok/sarık.md) | türkçe | -0.23 (*sarık*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~73 milyon (%38, *sarık*) | *sarïk |
+| [koyn](../kok/koyn.md) | türkçe | 0.89 (*koy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *koyun*) | *koń |
+| [sarık](../kok/sarık.md) | türkçe | -0.24 (*sarık*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~77 milyon (%40, *sarık*) | *sarïk |
 
 **Büyük topluluklarda *koy* biçiminin anlaşılırlığı:** Çuvaşça %0, Başkurtça %46, Tatarca %46, Kaşkayca %75, Türkmence %75, Türkiye Türkçesi %80, Gagavuzca %80, Azerbaycan Türkçesi %80, Özbekçe %92, Tuvaca %92, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100.
 
@@ -33,11 +33,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | koy | sarık | koyun |  |
-| &nbsp;&nbsp;**Oğur kolu** | *surăx* (sarık) | surăx | *surăx* (sarık) |  |
+| **Türk dilleri** | koy | koñ | koyun |  |
+| &nbsp;&nbsp;**Oğur kolu** | *surăx* (sarık) | *surăx* (sarık) | *surăx* (sarık) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | surăx | surăx | surăx | surăx |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | surăx | surăx | surăx | surăx |
-| &nbsp;&nbsp;**Ortak Türkçe** | koy | *koñ* (koyn) | koyun |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | koy | koñ | koyun |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kon | kon | kon |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kon | kon | kon | kon |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | koyun | koyun | koyun |  |

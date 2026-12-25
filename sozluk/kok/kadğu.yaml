@@ -1,0 +1,43 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kadğu
+anlam: kaygı, keder; (kadğur-) kederlenmek
+koken: türkçe
+ana_turkce: '*Kadgu'
+kavramlar:
+- uzul
+etimoloji: Eski Türkçe kadğu 'keder', kadğur- 'kederlenmek' (Clauson; StarLing *Kadgu).
+kaynak: starling; clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; yeni-tarama-sozlugu; apertium;
+  wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kadğur, atif: 'Wilkens 2021, madde kadgur-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kadğur, atif: 'Dankoff & Kelly 1985, dizin, madde qadyur- 363; Clauson 1972, madde kadğur-', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: kayğır, atif: 'Grønbech, Kuman sözlüğü, madde qajyyr-; 123, 20', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: oguz, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: kayğur, boy: Türkmen, not: Ebû Hayyân Türkmenlere bağlar., atif: 'Clauson 1972, madde kadğur-; İd. 24', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: kadğur, atif: 'Clauson 1972, madde kadğur-; Kutb 128', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: kayğur, atif: 'Clauson 1972, madde kadğur-; Vel. 329', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: kayğur, atif: 'Şeyh Süleyman, Lügat-i Çağatay (Durgut 1995), madde kaygurmak', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: kayğur, atif: 'Yeni Tarama Sözlüğü, madde kayğurmak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: kaz, bicim: kayğır, yazi: қайғыр, kaynak: apertium, atif: 'apertium-kaz-rus: грустить; apertium-eng-kaz: grieve', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kaa, bicim: kayğır, yazi: qayǵır, kaynak: apertium, atif: 'apertium-kaz-kaa: қайғыр; apertium-kaa.kaa.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: tat, bicim: kaygır, yazi: кайгыр, kaynak: apertium, atif: 'apertium-tat-eng: grieve; apertium-tat.tat.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: bak, bicim: kayğır, yazi: ҡайғыр, kaynak: apertium, atif: 'apertium-tat-bak: кайғыр; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uig, bicim: kayğur, yazi: قايغۇر, kaynak: apertium, atif: 'apertium-kaz-uig: қайғыр; apertium-uig.uig.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: uzb, bicim: kayğur, yazi: qaygʻur, kaynak: apertium, atif: 'apertium-uzb-kaa: qayǵır; apertium-uzb.uzb.lexc: sözlükte var', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: crh, bicim: kayğır, yazi: qayğır, kaynak: apertium, atif: 'apertium-crh.crh.lexc: sözlükte var', not: 'Kaynak biçimi gösterir, anlamı göstermez.', denetim: {durum: kismen, bicim: [apertium]}}
+  - {dil: kir, bicim: kaygı, yazi: кайгы, kaynak: wiktionary-sozluk; apertium; starling, atif: 'Wiktionary, ''sorrow'' maddesinin çeviri tablosu; apertium-kir.kir.lexc: sözlükte var; StarLing turcet, *Kadgu', anlam: keder, not: Kaynakta yalnız isim bulundu., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, apertium, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: alt, bicim: kaygı, yazi: кайгы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''sorrow'' maddesinin çeviri tablosu', anlam: keder, not: Kaynakta yalnız isim bulundu. Tek kaynak., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: nog, bicim: kaygı, yazi: кайгы, kaynak: apertium; starling, atif: 'apertium-nog.nog.lexc: sözlükte var; StarLing turcet, *Kadgu', anlam: keder, not: Kaynakta yalnız isim bulundu., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [starling]}}
+  - {dil: kum, bicim: kayğı, yazi: къайгъы, kaynak: apertium; starling, atif: 'apertium-kum.kum.lexc: anlamı "горесть, беда, скорбь, грусть"; StarLing turcet, *Kadgu', anlam: keder, not: Kaynakta yalnız isim bulundu., denetim: {durum: dogrulandi, bicim: [apertium, starling], anlam: [apertium, starling]}}
+  - {dil: kdr, bicim: kayğı, kaynak: starling, atif: 'StarLing turcet, *Kadgu', anlam: keder, not: Kaynakta yalnız isim bulundu., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tuk, bicim: gaygılı, yazi: gaýgyly, kaynak: wiktionary-sozluk; starling, atif: 'Wiktionary, ''sad'' maddesinin çeviri tablosu; StarLing turcet, *Kadgu', anlam: üzgün, not: Sıfat; fiil bulunamadı., denetim: {durum: dogrulandi, bicim: [wiktionary-sozluk, starling], anlam: [wiktionary-sozluk, starling]}}
+  - {dil: krc, bicim: kayğır, yazi: къайгъыр, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "тревожиться"', anlam: kaygılanmak, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: tur, bicim: kaygılan, kaynak: apertium, atif: 'apertium-tur.tur.lexc: anlamı "worry about"', anlam: endişelenmek, kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: chv, bicim: xuyxăr, yazi: хуйхӑр, kaynak: apertium, atif: 'apertium-chv-tur: kederlen; tasalan; apertium-chv.chv.lexc: sözlükte var', not: '-d- > -y- Kıpçak özelliğidir, Çuvaşça miras sözde -r- beklenirdi; ödünç sayıldı. StarLing (Fedotov) ismi *Kadgu altında verir.', denetim: {durum: kismen, bicim: [apertium]}}
+
+yok:
+  kjh: yerine puzux (bud)
+  tyv: yerine buuk (bud)
+  sah: yerine sanaarğaa (sana)
+  aze: yerine kämgin (gam)
+tarihi_yok: {}

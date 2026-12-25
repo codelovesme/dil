@@ -1,12 +1,18 @@
 # omuz
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`omuz.yaml`](omuz.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`omuz.yaml`](omuz.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "omuz"
 - **Köken:** türkçe
 - **Kavramlar:** [omuz](../temel/omuz.yaml)
 - **Etimoloji:** omuz; Türkiye, Gagauz ve Kırım Tatar dillerinde.
 - **En eski tanık:** günümüz
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [omuz](../temel/omuz.md) | En çok kişinin anladığı | omuz | omuz |
 
 ## Kapsam
 

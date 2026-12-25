@@ -1,0 +1,231 @@
+kavram: arkadaş, dost
+ingilizce: friend
+anlam: Sevilen, güvenilen yakın kişi.
+dogrulandi: false
+kokler:
+- kok: arkadaş
+  koken: türkçe
+  kaynak: wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/arkadaş.yaml).
+  bicimler:
+    tur: arkadaş
+    gag: arkadaş
+    crh:
+      bicim: arkadaş
+      tercih: 0.5
+    tat:
+      bicim: arkadaş
+      tercih: 0.25
+- kok: eş
+  koken: türkçe
+  ana_turkce: '*ẹ̄ĺ'
+  kaynak: clauson; elegant-lexicon; apertium; wilkens-eski-uygurca; dankoff-kelly; yeni-tarama-sozlugu;
+    starling; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/eş.yaml).
+  tarihi:
+    otk: eş
+    xqa: eş
+    chg: eş
+    qwm: eş
+    eski-anadolu: eş
+  bicimler:
+    tyv: eş
+    alt:
+      bicim: eş
+      tercih: 0.5
+    atv: eş
+    kir:
+      bicim: eş
+      tercih: 0.25
+    kim: eş
+- kok: adaş
+  koken: türkçe
+  ana_turkce: '*ădaĺ'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/adaş.yaml).
+  tarihi:
+    otk: adaş
+    xqa: adaş
+    chg: adaş
+  bicimler:
+    sah:
+      bicim: atas
+      tercih: 0.5
+    dlg: atas
+    uig:
+      bicim: adaş
+      tercih: 0.5
+- kok: yoldaş
+  koken: türkçe
+  kaynak: elegant-lexicon; dankoff-kelly; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yoldaş.yaml).
+  tarihi:
+    eski-anadolu: yoldaş
+    chg: yoldaş
+  bicimler:
+    tuk:
+      bicim: yoldaş
+      tercih: 0.5
+    kum: yoldaş
+    alt: yoldoş
+    kaz:
+      bicim: joldas
+      tercih: 0.5
+    kir:
+      bicim: joldoş
+      tercih: 0.5
+    crh:
+      bicim: yoldaş
+      tercih: 0.25
+    kaa:
+      bicim: joldas
+      tercih: 0.5
+    uig:
+      bicim: yoldaş
+      tercih: 0.25
+    tat:
+      bicim: yuldaş
+      tercih: 0.25
+    bak:
+      bicim: yuldaş
+      tercih: 0.25
+    chv:
+      bicim: yultaş
+      tercih: 0.5
+      odunc: tat
+    aze:
+      bicim: yoldaş
+      tercih: 0.5
+- kok: koldaş
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly; abuska-atalay; yeni-tarama-sozlugu; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/koldaş.yaml).
+  tarihi:
+    xqa: koldaş
+    chg: koldaş
+    eski-anadolu: koldaş
+  bicimler:
+    uig:
+      bicim: koldaş
+      tercih: 0.25
+- kok: kurdaş
+  koken: türkçe
+  kaynak: clauson; yeni-tarama-sozlugu; apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kurdaş.yaml).
+  bicimler:
+    kum:
+      bicim: kurdaş
+      tercih: 0.5
+- kok: arkış
+  koken: türkçe
+  kayma: '''kervan, elçi'' (Clauson, arkış; DLT). Kuzeydoğu dillerinde ''yol arkadaşı, dost'' olmuştur.'
+  kaynak: clauson; wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/arkış.yaml).
+  bicimler:
+    kjh: arğıs
+    cjs: arğış
+    atv:
+      bicim: argış
+      tercih: 0.5
+- kok: yağuk
+  koken: türkçe
+  ana_turkce: '*yaguk'
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir;
+    nehcul-feradis-eckmann; toparli-kipcak; wiktionary-sozluk; wiktionary-madde; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yağuk.yaml).
+  bicimler:
+    kum:
+      bicim: yuvuk
+      tercih: 0.25
+- kok: dost
+  koken: alıntı:fa
+  kaynak: wiktionary-sozluk; gronbech-kuman; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/dost.yaml).
+  tarihi:
+    qwm: dost
+  bicimler:
+    tur:
+      bicim: dost
+      tercih: 0.5
+    aze: dost
+    tuk: dost
+    uzb: döst
+    uig: dost
+    kaz: dos
+    kir: dos
+    kaa: dos
+    nog: dos
+    kum:
+      bicim: dost
+      tercih: 0.5
+    tat: dus
+    bak: dus
+    chv: tus
+    crh: dost
+    gag:
+      bicim: dost
+      tercih: 0.5
+- kok: nöker
+  koken: alıntı:mn
+  kaynak: wiktionary-sozluk; gronbech-kuman; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nöker.yaml).
+  tarihi:
+    qwm: nöger
+  bicimler:
+    krc: nöger
+    alt:
+      bicim: nökör
+      tercih: 0.5
+- kok: nancı
+  koken: alıntı:mn
+  kaynak: apertium; wiktionary-sozluk; rasanen; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/nancı.yaml).
+  bicimler:
+    kjh: nancı
+    cjs:
+      bicim: nançı
+      tercih: 0.5
+    atv:
+      bicim: nayıdjı
+      tercih: 0.5
+- kok: doğor
+  koken: alıntı:tunguz
+  kaynak: wiktionary-sozluk; northeuralex; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/doğor.yaml).
+  bicimler:
+    sah: doğor
+- kok: öñnük
+  koken: belirsiz
+  kaynak: apertium; wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/öñnük.yaml).
+  bicimler:
+    tyv: öñnük
+- kok: şuyox
+  koken: belirsiz
+  kaynak: wiktionary-sozluk
+  not: Tanıklar sözlük maddesinde (sozluk/kok/şuyox.yaml).
+  bicimler:
+    krc:
+      bicim: şuyox
+      tercih: 0.5
+- kok: ağine
+  koken: türkçe
+  kaynak: wiktionary-sozluk; apertium; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/ağine.yaml).
+  bicimler:
+    uig:
+      bicim: ağinä
+      tercih: 0.5
+- kok: iptäş
+  koken: belirsiz
+  kaynak: wiktionary-sozluk; apertium
+  not: Tanıklar sözlük maddesinde (sozluk/kok/iptäş.yaml).
+  bicimler:
+    bak:
+      bicim: iptäş
+      tercih: 0.5
+    tat:
+      bicim: iptäş
+      tercih: 0.5
+yok: []
+tarihi_yok: []

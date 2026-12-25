@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaşuk** | kaşık | [kaşuk](../kok/kaşuk.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaşuk** | kaşık | [kaşuk](../kok/kaşuk.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaşuk** | kaşuk | [kaşuk](../kok/kaşuk.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kaşık** | kaşık | [kaşuk](../kok/kaşuk.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kaşuk](../kok/kaşuk.md) (seviye 0), [kalak](../kok/kalak.md) (seviye 0), [kalbak](../kok/kalbak.md) (seviye 0), [omaaş](../kok/omaaş.md) (seviye 0), [luoska](../kok/luoska.md) (seviye 0), [çömüç](../kok/çömüç.md) (seviye 0), [çemçe](../kok/çemçe.md) (seviye 0), [şabala](../kok/şabala.md) (seviye 0), [şoplak](../kok/şoplak.md) (seviye 0) |
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kaşuk](../kok/kaşuk.md) | türkçe | 0.73 (*kaşuk*) | Türkmence %0 | Ortak Türkçe (6 hat) | ~183 milyon (%94, *kaşık*) | *kaĺuk |
-| [kalak](../kok/kalak.md) | türkçe | -0.40 (*kalak*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~57 milyon (%30, *kalak*) | *kalgak |
-| [kalbak](../kok/kalbak.md) | belirsiz | seçilemez | | | |  |
-| [omaaş](../kok/omaaş.md) | türkçe | -0.42 (*omaaş*) | Çuvaşça %0 | Sayan (2 hat) | ~42 milyon (%22, *omaaş*) | *omač |
+| [kaşuk](../kok/kaşuk.md) | türkçe | 0.73 (*kaşuk*) | Türkmence %0 | Ana Türkçe (bilimsel kuruluş) | ~183 milyon (%94, *kaşık*) | *kaĺuk |
+| [kalak](../kok/kalak.md) | türkçe | -0.42 (*kalak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~67 milyon (%34, *kalak*) | *kalgak |
+| [kalbak](../kok/kalbak.md) | alıntı:mn | seçilemez | | | |  |
+| [omaaş](../kok/omaaş.md) | türkçe | -0.41 (*omaaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~9 milyon (%4, *omaaş*) | *omač |
 | [luoska](../kok/luoska.md) | alıntı:ru | seçilemez | | | |  |
 | [çömüç](../kok/çömüç.md) | belirsiz | seçilemez | | | |  |
 | [çemçe](../kok/çemçe.md) | alıntı:fa | seçilemez | | | |  |
@@ -138,7 +138,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | kaşuk | kalak | kalbak (belirsiz) | omaaş | luoska (alıntı:ru) | çömüç (belirsiz) | çemçe (alıntı:fa) | şabala (belirsiz) | şoplak (belirsiz) |
+| Kol | Dil | Ağız | kaşuk | kalak | kalbak (alıntı:mn) | omaaş | luoska (alıntı:ru) | çömüç (belirsiz) | çemçe (alıntı:fa) | şabala (belirsiz) | şoplak (belirsiz) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | kaşăk |  |  |  |  |  |  |  |  |
 | Halaç kolu | Halaçça |  | kaşuk |  |  |  |  |  |  |  |  |

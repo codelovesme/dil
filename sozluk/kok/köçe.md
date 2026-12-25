@@ -1,6 +1,6 @@
 # köçe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`köçe.yaml`](köçe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`köçe.yaml`](köçe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arpa
 - **Köken:** belirsiz

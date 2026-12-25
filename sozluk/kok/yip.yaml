@@ -5,8 +5,10 @@ koken: türkçe
 ana_turkce: '*yip'
 kavramlar:
 - ip
-etimoloji: Ana Türkçe *yip. Oğuz'da ip, Türkmence yüp, Kırgızca jip.
-kaynak: savelyev-turkic
+etimoloji: 'Ana Türkçe *yip. Eski Uygurcada ''iplik'' (Wilkens, yip: Faden, Garn); Karahanlıcadan beri
+  ''ip'' de demektir (Clauson, 2 yıp: al-habl); Clauson''a göre uruk ve bağ''dan ince olanıdır. Oğuz''da
+  ip, Türkmence yüp, Kırgızca jip.'
+kaynak: savelyev-turkic; clauson
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var', bicim: ip, dil: aze, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -15,6 +17,13 @@ taniklar:
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 75 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: ip, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1968, khamzajev1968', bicim: yüp, dil: tuk, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: yip, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: yip, atif: 'Clauson 1972, madde 2 yıp; Kaş. III 3', anlam: iplik; ip, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: yip, atif: 'Clauson 1972, madde 2 yıp; İd. 7', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: yip, atif: 'Clauson 1972, madde 2 yıp; San. 347v', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: crh, bicim: yip, kaynak: savelyev-turkic, atif: useinov2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: ybe, bicim: yip, kaynak: savelyev-turkic, atif: 'malov1957, tenisev1966', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaa, bicim: jip, kaynak: savelyev-turkic, atif: 'baskakov1958, baskakov1967', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: jip, kaynak: savelyev-turkic, atif: 'bektaev1995, bekturov2001, sauranbaev1954', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   atv: yerine pağ (bağ)
@@ -22,17 +31,13 @@ yok:
   bak: yerine bav (bağ)
   chv: yerine păyav (bağ)
   dlg: yerine bıa (bağ)
-  kaa: yerine baw (bağ)
-  kaz: yerine baw (bağ)
   kjh: yerine pağ (bağ)
   clw: yerine pağ (bağ)
   nog: yerine baw (bağ)
-  ybe: yerine pağ (bağ)
   cjs: yerine pağ (bağ)
   tat: yerine bav (bağ)
   kim: yerine bağ (bağ)
   sah: yerine bıa (bağ)
-  crh: yerine arkan (arkan)
   kum: yerine arkan (arkan)
   uzb: yerine arkon (arkan)
   slr: yerine uruxan (arkan)

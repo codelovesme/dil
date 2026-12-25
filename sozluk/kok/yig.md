@@ -1,6 +1,6 @@
 # yig
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`yig.yaml`](yig.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`yig.yaml`](yig.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "çiğ" (Eski Türkçe)
 - **Köken:** türkçe

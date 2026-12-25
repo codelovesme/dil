@@ -1,6 +1,6 @@
 # es
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`es.yaml`](es.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`es.yaml`](es.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "esmek, üflemek"
 - **Ana Türkçe:** *ēs-
@@ -8,6 +8,13 @@
 - **Kavramlar:** [ufle](../temel/ufle.yaml)
 - **Etimoloji:** Ana Türkçe *ēs- 'esmek'. Oğuz, Kıpçak ve Karluk dillerinde (es-, is-, äs-, ös-); Halaçça häs-.
 - **En eski tanık:** 11. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [üfle-](../temel/ufle.md) | En çok topluluğun kullandığı | es | es |
+| [üfle-](../temel/ufle.md) | En çok kişinin anladığı | es | es |
 
 ## Kapsam
 

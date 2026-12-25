@@ -1,6 +1,6 @@
 # örüs
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`örüs.yaml`](örüs.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`örüs.yaml`](örüs.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Sahacada "ırmak"
 - **Köken:** türkçe

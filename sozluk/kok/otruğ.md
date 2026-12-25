@@ -1,6 +1,6 @@
 # otruğ
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`otruğ.yaml`](otruğ.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`otruğ.yaml`](otruğ.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** ada
 - **Ana Türkçe:** *otrug
@@ -8,6 +8,13 @@
 - **Kavramlar:** [ada](../temel/ada.yaml)
 - **Etimoloji:** Eski Türkçe otrug 'ada' (Clauson s. 65; Wilkens; Wiktionary, Başkurtça утрау maddesi). Güney Sibirya'daki ortuluk ~ ortolık ve oltırıx biçimleri de bu köke bağlanır: Räsänen bunları orta sözüyle karışma sayar; Tatarintsev (ортулук maddesi) Moğolca oltrig üzerinden geri alıntı olduklarını, Moğolca sözün ise Türkçe otrug'dan geldiğini yazar. Çuvaşça utrav Tatarca biçime çok yakındır ve Tatarcadan alıntı olmalıdır; bu son görüş bizimdir.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ada](../temel/ada.md) | En çok topluluğun kullandığı | otraç | otraç |
+| [ada](../temel/ada.md) | Ana Türkçe tahmini | otrug | **otruğ** |
 
 ## Kapsam
 

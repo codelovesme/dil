@@ -1,6 +1,6 @@
 # sat
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`sat.yaml`](sat.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`sat.yaml`](sat.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** satmak
 - **Ana Türkçe:** *sat-
@@ -8,6 +8,14 @@
 - **Kavramlar:** [sat](../temel/sat.yaml)
 - **Etimoloji:** Eski Türkçe sat- 'satmak' (Clauson s. 798); Clauson ve Nişanyan sa- 'saymak' fiilinin ettirgeni sayar. Sahaca atıılaa- atıı 'ticaret' (< *satıg) adından yeniden türemiştir (Wiktionary, атыылаа maddesi).
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sat-](../temel/sat.md) | En çok topluluğun kullandığı | sat | sat |
+| [sat-](../temel/sat.md) | Ana Türkçe tahmini | sat | sat |
+| [sat-](../temel/sat.md) | En çok kişinin anladığı | sat | sat |
 
 ## Kapsam
 

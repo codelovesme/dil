@@ -1,6 +1,6 @@
 # ürümeççi
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ürümeççi.yaml`](ürümeççi.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ürümeççi.yaml`](ürümeççi.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kelebek
 - **Köken:** türkçe

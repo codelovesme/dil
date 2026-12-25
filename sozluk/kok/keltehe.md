@@ -1,6 +1,6 @@
 # keltehe
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`keltehe.yaml`](keltehe.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`keltehe.yaml`](keltehe.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arpa
 - **Köken:** belirsiz

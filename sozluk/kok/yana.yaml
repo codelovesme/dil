@@ -1,0 +1,46 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: yana
+anlam: yine, bir daha; ve yine
+koken: türkçe
+ana_turkce: '*yana'
+kavramlar:
+- yine
+etimoloji: yan- 'geri dönmek' + -a zarf-fiili (Clauson, Wiktionary). İnce ünlülü yene biçimini Clauson
+  yeme 'dahi' sözünün etkisine bağlar. Türkçe ve Gagavuzca gene, Kırım Tatarcası kene de Clauson'a ve
+  Wiktionary'ye göre bu sözdür; StarLing onları ayrı bir *gEne köküne koyar.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; starling; wiktionary-ana-turkce; northeuralex; apertium;
+  wiktionary-sozluk
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: yana, atif: 'Clauson 1972, s. 943, madde yana:; IrkB 44', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: yänä, atif: 'Wilkens 2021, madde yänä (wieder)', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: yana, atif: 'Dankoff & Kelly 1985, dizin, madde yana 455; Kaş. III 26', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: yana, atif: 'Grønbech, Kuman sözlüğü, madde jana; 61, 16', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: chg, yuzyil: 19, metin: Lügat-i Çağatay ve Türkî-i Osmânî, kaydeden: Şeyh Süleyman Efendi, kaynak: seyh-suleyman-durgut, bicim: yana, atif: 'Şeyh Süleyman Lügati, madde yana', denetim: {durum: tek-kaynak, bicim: [seyh-suleyman-durgut], anlam: [seyh-suleyman-durgut]}}
+  - {dil: tur, bicim: yine, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tur.tur.lexc: anlamı "again"; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: tur, bicim: gene, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tur.tur.lexc: anlamı "again"; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: aze, bicim: yenä, yazi: yenə, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex 628_again; apertium-aze.aze.lexc: sözlükte var; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, wiktionary-ana-turkce]}}
+  - {dil: gag, bicim: genä, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-gag.gag.lexc: sözlükte var; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: tuk, bicim: yene, yazi: ýene, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-tuk.tuk.lexc: sözlükte var; Wiktionary, ''again'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: crh, bicim: kene, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-crh.crh.lexc: sözlükte var; apertium-tur-crh: yine; Wiktionary, ''again'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: uzb, bicim: yana, kaynak: northeuralex; apertium; wiktionary-ana-turkce, atif: 'NorthEuraLex 628_again; apertium-uzb.uzb.lexc: anlamı "again"; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium, wiktionary-ana-turkce], anlam: [northeuralex, apertium, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: yänä, yazi: يەنە, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uig.uig.lexc: anlamı "again"; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: tat, bicim: yänä, yazi: янә, kaynak: northeuralex; apertium, atif: 'NorthEuraLex 628_again; apertium-tat.tat.lexc: anlamı "again"', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: bak, bicim: yänä, yazi: йәнә, kaynak: apertium; wiktionary-sozluk; wiktionary-ana-turkce, atif: 'apertium-bak.bak.lexc: sözlükte var; Wiktionary, ''again'' maddesinin çeviri tablosu; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk, wiktionary-ana-turkce], anlam: [wiktionary-sozluk, wiktionary-ana-turkce]}}
+  - {dil: kir, bicim: jana, yazi: жана, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-tur-kir: yine; Reconstruction:Proto-Turkic/yana', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaa, bicim: jänä, yazi: jáne, kaynak: starling; apertium, atif: 'StarLing turcet, *jAn-; apertium-kaa-uzb: yana', denetim: {durum: dogrulandi, bicim: [starling, apertium], anlam: [starling]}}
+  - {dil: nog, bicim: yana, kaynak: starling, atif: 'StarLing turcet, *jAn-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kdr, bicim: yana, kaynak: starling, atif: 'StarLing turcet, *jAn-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: slr, bicim: nene, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yana', denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: kaz, bicim: jänä, yazi: және, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/yana; StarLing turcet, *jAn-', anlam: ve, kavram_disi: true, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
+  - {dil: alt, bicim: yanı, yazi: јаны, kaynak: wiktionary-ana-turkce, atif: 'Reconstruction:Proto-Turkic/yana', anlam: 'geri, yine', not: Kaynak anlamı ayrıca vermez., kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+
+yok:
+  kum: yerine dağı (takı)
+  krc: yerine dağıda (takı)
+  ybe: yerine dağı (takı)
+  klj: yerine takı (takı)
+  chv: yerine kallex (kallex)
+  atv: yerine paza (basa)
+  sah: yerine emie (emie)
+tarihi_yok: {}

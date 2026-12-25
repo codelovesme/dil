@@ -46,6 +46,12 @@ kokler:
     kjh: çalbax
     clw: çalbak
     cjs: çalbak
+    sty-baraba:
+      bicim: yalbırsak
+      tercih: 0.5
+    alt:
+      bicim: yalbax
+      tercih: 0.5
 - kok: aalhığ
   koken: türkçe
   kaynak: savelyev-turkic

@@ -6,7 +6,7 @@ kokler:
 - kok: karı
   koken: türkçe
   ana_turkce: '*karï'
-  kayma: "asıl anlamı 'yaşlı'; 'yaşlı kadın' ve 'karı' anlamı Oğuzcada gelişmiştir (Clauson s. 644; Nişanyan)."
+  kayma: asıl anlamı 'yaşlı'; 'yaşlı kadın' ve 'karı' anlamı Oğuzcada gelişmiştir (Clauson s. 644; Nişanyan).
   kaynak: savelyev-turkic; clauson; dankoff-kelly; elegant-lexicon; northeuralex; tdk-portal; nisanyan
   not: Tanıklar sözlük maddesinde (sozluk/kok/karı.yaml).
   bicimler:
@@ -57,7 +57,7 @@ kokler:
       tercih: 0.5
 - kok: ipçi
   koken: türkçe
-  kaynak: savelyev-turkic; elegant-lexicon; gronbech-kuman
+  kaynak: savelyev-turkic; elegant-lexicon; gronbech-kuman; wilkens-eski-uygurca; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/ipçi.yaml).
   tarihi:
     otk: evçi
@@ -128,7 +128,7 @@ kokler:
 - kok: kelin
   koken: türkçe
   ana_turkce: '*kẹlin'
-  kayma: "asıl anlamı 'gelin' (Clauson s. 719; Wiktionary *kelin)."
+  kayma: asıl anlamı 'gelin' (Clauson s. 719; Wiktionary *kelin).
   kaynak: elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/kelin.yaml).
   bicimler:
@@ -188,8 +188,8 @@ kokler:
       bicim: xanım
       tercih: 0.5
 - kok: emegen
-  koken: belirsiz
-  kaynak: elegant-lexicon
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/emegen.yaml).
   bicimler:
     alt:
@@ -204,13 +204,14 @@ kokler:
       bicim: kergen
       tercih: 0.5
 - kok: kurhayak
-  koken: belirsiz
-  kaynak: elegant-lexicon
+  koken: türkçe
+  kaynak: elegant-lexicon; rasanen; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/kurhayak.yaml).
   bicimler:
     kim: korhınak
     soyot: kurhayak
     fuyu: gurtuyax
+  kayma: asıl anlamı 'yaşlı kadın' (Clauson, madde kurtğa; Räsänen s. 304).
 - kok: apay
   koken: belirsiz
   kaynak: elegant-lexicon
@@ -219,15 +220,20 @@ kokler:
     crh:
       bicim: apay
       tercih: 0.5
-- kok: kişi
+- kok: yutuz
   koken: türkçe
-  ana_turkce: '*kiĺi'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly;
-    elegant-lexicon
-  not: Tanıklar sözlük maddesinde (sozluk/kok/kişi.yaml).
-  tarihi:
-    otk: kişi
-    xqa: kişi
+  kaynak: clauson; wilkens-eski-uygurca
+  not: Tanıklar sözlük maddesinde (sozluk/kok/yutuz.yaml).
   bicimler: {}
+  tarihi:
+    otk: yutuz
+- kok: kisi-karı
+  koken: türkçe
+  kaynak: clauson; dankoff-kelly
+  not: Tanıklar sözlük maddesinde (sozluk/kok/kisi-karı.yaml).
+  bicimler: {}
+  tarihi:
+    otk: kisi
+    xqa: kisi
 yok: []
 tarihi_yok: []

@@ -1,6 +1,6 @@
 # ırbaaxı
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`ırbaaxı.yaml`](ırbaaxı.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`ırbaaxı.yaml`](ırbaaxı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** gömlek
 - **Köken:** alıntı:ru

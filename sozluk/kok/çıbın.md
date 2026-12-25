@@ -1,6 +1,6 @@
 # çıbın
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çıbın.yaml`](çıbın.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çıbın.yaml`](çıbın.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sinek"
 - **Ana Türkçe:** *čïbïn
@@ -8,6 +8,13 @@
 - **Kavramlar:** [sinek](../temel/sinek.yaml)
 - **Etimoloji:** Ana Türkçe *čïbïn. Kıpçak, Kırgız-Altay, Kıpçak-Bulgar ve Uygur dillerinde (çıbın, şıbın, çımın, çeben, çivin); Çuvaşça şăna.
 - **En eski tanık:** 14. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sinek](../temel/sinek.md) | En çok topluluğun kullandığı | çibin | çibin |
+| [sinek](../temel/sinek.md) | Ana Türkçe tahmini | çibin | çibin |
 
 ## Kapsam
 

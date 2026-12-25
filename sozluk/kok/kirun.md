@@ -1,6 +1,6 @@
 # kirun
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kirun.yaml`](kirun.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kirun.yaml`](kirun.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** Halaççada "yüzmek"
 - **Köken:** türkçe

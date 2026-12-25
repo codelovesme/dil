@@ -1,6 +1,6 @@
 # çepçeki
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`çepçeki.yaml`](çepçeki.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`çepçeki.yaml`](çepçeki.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** akciğer
 - **Köken:** belirsiz

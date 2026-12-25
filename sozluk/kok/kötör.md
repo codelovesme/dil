@@ -1,6 +1,6 @@
 # kötör
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`kötör.yaml`](kötör.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`kötör.yaml`](kötör.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "kuş" (Sahaca)
 - **Köken:** türkçe

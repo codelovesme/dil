@@ -1,6 +1,6 @@
 # teri
 
-> Bu sayfa `python3 araclar/sozluk.py --yaz` ile [`teri.yaml`](teri.yaml) dosyasından üretilir; elle düzenlemeyin.
+> Bu sayfa `python3 araclar/yayinla.py` ile [`teri.yaml`](teri.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "deri"
 - **Ana Türkçe:** *tẹri
@@ -8,6 +8,14 @@
 - **Kavramlar:** [deri](../temel/deri.yaml)
 - **Etimoloji:** Ana Türkçe *tẹri. Oğuz'da deri, Kıpçak'ta teri, Kıpçak-Bulgar tire, Sahaca tirii.
 - **En eski tanık:** 8. yy
+
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [deri](../temel/deri.md) | En çok topluluğun kullandığı | teri | teri |
+| [deri](../temel/deri.md) | Ana Türkçe tahmini | teri | teri |
+| [deri](../temel/deri.md) | En çok kişinin anladığı | teri | teri |
 
 ## Kapsam
 

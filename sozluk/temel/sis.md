@@ -5,7 +5,7 @@
 - **Anlam:** Şişmek.
 - **İngilizce:** swell
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [şiş](../kok/şiş.md) | türkçe | 0.59 (*şış*) | Karaçay-Malkarca %0 | Ortak Türkçe (6 hat) | ~185 milyon (%95, *şiş*) | *šiš- |
-| [iş-şiş](../kok/iş-şiş.md) | türkçe | -0.17 (*is*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~102 milyon (%53, *işşä*) | *iš- |
-| [köp-fiil](../kok/köp-fiil.md) | türkçe | -0.39 (*köp*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~87 milyon (%45, *köp*) |  |
-| [tiji](../kok/tiji.md) | türkçe | -0.43 (*tiji*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *tiji*) |  |
+| [şiş](../kok/şiş.md) | türkçe | 0.56 (*şış*) | Karaçay-Malkarca %0 | Ana Türkçe (bilimsel kuruluş) | ~185 milyon (%95, *şiş*) | *šiš- |
+| [iş-şiş](../kok/iş-şiş.md) | türkçe | -0.15 (*is*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~101 milyon (%52, *işşä*) | *iš- |
+| [köp-fiil](../kok/köp-fiil.md) | türkçe | -0.37 (*köp*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *köp*) |  |
+| [tiji](../kok/tiji.md) | türkçe | -0.43 (*tiji*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~70 milyon (%36, *tiji*) |  |
 
 - ⚠ Çuvaşça'daki *şiş* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 
@@ -118,14 +118,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | ış | ış | ış | ış |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | ış ↑ | ış ↑ | ış ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | ış ↑ | ış ↑ | ış ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *sĕs* (şiş) | şiş | *sĕs* (şiş) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | sĕs | sĕs | sĕs | sĕs |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *sĕs* (şiş) | *köp* (köp-fiil) | *sĕs* (şiş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | sĕs | *sĕs* (şiş) | sĕs | sĕs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sĕs | sĕs | sĕs | sĕs |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | şiş | şiş | şiş | şiş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | şiş | *şiş* (şiş) | şiş | şiş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şiş | şiş | şiş | şiş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | *kop* (köp-fiil) | *kop* (köp-fiil) | *kop* (köp-fiil) | kop |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | *kop* (köp-fiil) | kop | *kop* (köp-fiil) | kop |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kop | kop | kop | kop |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | sĕs ↑ | şiş ↑ | sĕs ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | sĕs ↑ | köp ↑ | sĕs ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | *tiji* (tiji) | *tiji* (tiji) | *tiji* (tiji) | tiji |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tiji | tiji | tiji | tiji |
 
@@ -159,7 +159,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Hakasça |  | sĕs |  |  |  |
 | Sibirya kolu | Şorca |  | şiş |  |  |  |
 | Sibirya kolu | Çulımca |  |  |  | kop |  |
-| Sibirya kolu | Kuzey Altayca |  |  |  |  | tiji |
+| Sibirya kolu | Kuzey Altayca |  |  |  | köp (tercih 0.5) | tiji |
 
 **Tarihî tanıklar:** Eski Türkçe *sış*; Kuman-Kıpçakça *köp*.
 
