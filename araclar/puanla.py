@@ -589,10 +589,13 @@ def yas_anahtari(dugum, kok, kv, h):
     r = kok_yasi(dugum, kok, kv, h)
     if r is None:
         return None
+    # Bilim insanlarının Ana Türkçeye götürdüğü kök, Çuvaşçada yaşamasa da Ana Türkçe düzeyindedir
+    if dugum.ust is None and kok.ana_turkce and (r[0], -r[1]) > (0, -2):
+        r = (0, 2, dugum)
     kollar = {L.kol for L in dugum.diller if dil_tanikliyor(L, kok, kv, h)}
     tanik_sira = min((t.sira for t in h.taniklar if t.altinda(dugum) and t.kod in kok.tarihi), default=99)
     dil_sayisi = sum(1 for L in dugum.diller if dil_tanikliyor(L, kok, kv, h))
-    return (r[0], -r[1], -len(kollar), tanik_sira, -dil_sayisi)
+    return (r[0], -r[1], tanik_sira, -len(kollar), -dil_sayisi)
 
 
 # ================================================================ seçim

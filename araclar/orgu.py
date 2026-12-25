@@ -33,6 +33,7 @@ KOK = Path(__file__).resolve().parent.parent
 AG = KOK / "ag.yaml"
 RAPOR = KOK / "ORGU.md"
 EN_AZ_KAVRAM = 40        # bir çift için gereken ortak veri
+EN_AZ_UYDURMA = 150      # tahminlere uydurmaya katılmak için gereken ortak veri (yöntem sürüm 2)
 ESIK = 0.25              # bu beklenen değerin altındaki boş çiftler 0 kalır
 SAPMA = 0.12             # raporda "sapan tahmin" sayılan fark
 BAS, SON = "  # >>> veriden (araclar/orgu.py --yaz ile üretilir; elle düzenlemeyin)", "  # <<< veriden"
@@ -111,7 +112,8 @@ def elle_tahminler() -> dict[tuple[str, str], float]:
 
 
 def uydur(olcum, tahmin):
-    ortak = [(o * s, tahmin[k]) for k, (n, o, s) in olcum.items() if k in tahmin]
+    ortak = [(o * s, tahmin[k]) for k, (n, o, s) in olcum.items()
+             if k in tahmin and n >= EN_AZ_UYDURMA]
     xs, ys = zip(*ortak)
     mx, my = st.mean(xs), st.mean(ys)
     sxy = sum((x - mx) * (y - my) for x, y in ortak)
@@ -132,7 +134,8 @@ def rapor(veri, olcum, tahmin, a, b, r, n_ortak, dolan) -> str:
              "**Ölçü** = (asıl biçimleri aynı kökten olan kavramların oranı) × (o biçimlerin yazım benzerliği). "
              "Ölçü, ses düzenini ve dilbilgisini görmez ve çalışma yazımı farkları sildiği için benzerliği "
              "olduğundan yüksek gösterir; bu yüzden doğrudan değil, elle verilmiş tahminlere uydurularak kullanılır.", "",
-             f"Uydurma: **tahmin ≈ {a:.2f} · ölçü {b:+.2f}**, korelasyon **{r:.2f}** ({n_ortak} çift).", "",
+             f"Uydurma: **tahmin ≈ {a:.2f} · ölçü {b:+.2f}**, korelasyon **{r:.2f}** ({n_ortak} çift; "
+             f"en az {EN_AZ_UYDURMA} ortak kavramı olanlar, çünkü az verili küçük dillerin ölçüsü oynaktır).", "",
              "## Sapan tahminler", "",
              f"Elle verilen değerin veriden beklenenden {SAPMA} üzerinde farklı olduğu çiftler. "
              "Bu araç elle verilen değerleri değiştirmez; düzeltme ag.yaml'da gerekçesiyle yapılır.", "",
