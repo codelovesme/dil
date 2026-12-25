@@ -6,10 +6,12 @@ kokler:
 - kok: et
   koken: türkçe
   ana_turkce: '*ẹt-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/et.yaml).
   tarihi:
     qwm: et
+    xqa: et
+    chg: et
   bicimler:
     aze: et
     gag: et
@@ -23,20 +25,53 @@ kokler:
     tur: et
     uig: ät
     sty-baraba: et
+    atv:
+      bicim: et
+      tercih: 0.5
+    kaa:
+      bicim: et
+      tercih: 0.5
+    kdr:
+      bicim: et
+      tercih: 0.5
+    nog:
+      bicim: et
+      tercih: 0.5
+    tuk:
+      bicim: et
+      tercih: 0.5
 - kok: kıl
   koken: türkçe
   ana_turkce: '*kïl-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; northeuralex; wilkens-eski-uygurca; clauson; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/kıl.yaml).
   tarihi:
     otk: kıl
+    xqa: kıl
+    chg: kıl
+    qwm: kıl
+    eski-anadolu: kıl
   bicimler:
     tyv: kıl
     uzb: kil
+    sty-baraba:
+      bicim: kıl
+      tercih: 0.5
+    atv:
+      bicim: kıl
+      tercih: 0.5
+    kdr:
+      bicim: kıl
+      tercih: 0.5
+    kim:
+      bicim: kıl
+      tercih: 0.5
+    uig:
+      bicim: kil
+      tercih: 0.5
 - kok: yasa
-  koken: türkçe
-  ana_turkce: '*yasa-'
-  kaynak: savelyev-turkic
+  koken: belirsiz
+  kaynak: savelyev-turkic; northeuralex; clauson; estja; rasanen; doerfer-tmen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/yasa.yaml).
   bicimler:
     kdr: yasa
@@ -65,7 +100,8 @@ kokler:
 - kok: yap
   koken: türkçe
   ana_turkce: '*yap-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan; gronbech-kuman; yeni-tarama-sozlugu; clauson;
+    dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/yap.yaml).
   bicimler:
     crh: yap

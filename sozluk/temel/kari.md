@@ -14,7 +14,7 @@
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **karı** | karı | [karı](../kok/karı.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eş** | eş | [eş](../kok/eş.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **karı** | karı | [karı](../kok/karı.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [karı](../kok/karı.md) (seviye 0), [katun](../kok/katun.md) (seviye 0), [ipçi](../kok/ipçi.md) (seviye 0), [üy](../kok/üy.md) (seviye 0), [ayāl](../kok/ayāl.md) (seviye 0), [ˁavrat](../kok/ˁavrat.md) (seviye 0), [abakay](../kok/abakay.md) (seviye 0), [eş](../kok/eş.md) (seviye 0), [kelin](../kok/kelin.md) (seviye 0), [oyox](../kok/oyox.md) (seviye 0), [arăm](../kok/arăm.md) (seviye 0), [bisä](../kok/bisä.md) (seviye 0), [rafīqa](../kok/rafīqa.md) (seviye 0), [zaˁīfa](../kok/zaˁīfa.md) (seviye 0), [xanım](../kok/xanım.md) (seviye 0), [emegen](../kok/emegen.md) (seviye 0), [kergen-karı](../kok/kergen-karı.md) (seviye 0), [kurhayak](../kok/kurhayak.md) (seviye 0), [apay](../kok/apay.md) (seviye 0), [kişi](../kok/kişi.md) (seviye 0) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [karı](../kok/karı.md) (seviye 0), [katun](../kok/katun.md) (seviye 0), [ipçi](../kok/ipçi.md) (seviye 0), [üy](../kok/üy.md) (seviye 0), [ayāl](../kok/ayāl.md) (seviye 0), [ˁavrat](../kok/ˁavrat.md) (seviye 0), [abakay](../kok/abakay.md) (seviye 0), [eş](../kok/eş.md) (seviye 0), [kelin](../kok/kelin.md) (seviye 0), [oyox](../kok/oyox.md) (seviye 0), [arăm](../kok/arăm.md) (seviye 0), [bisä](../kok/bisä.md) (seviye 0), [rafīqa](../kok/rafīqa.md) (seviye 0), [zaˁīfa](../kok/zaˁīfa.md) (seviye 0), [xanım](../kok/xanım.md) (seviye 0), [emegen](../kok/emegen.md) (seviye 0), [kergen-karı](../kok/kergen-karı.md) (seviye 0), [kurhayak](../kok/kurhayak.md) (seviye 0), [apay](../kok/apay.md) (seviye 0), [yutuz](../kok/yutuz.md) (seviye 0), [kisi-karı](../kok/kisi-karı.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -37,14 +37,16 @@
 | [rafīqa](../kok/rafīqa.md) | alıntı:ar | seçilemez | | | |  |
 | [zaˁīfa](../kok/zaˁīfa.md) | alıntı:ar | seçilemez | | | |  |
 | [xanım](../kok/xanım.md) | belirsiz | seçilemez | | | |  |
-| [emegen](../kok/emegen.md) | belirsiz | seçilemez | | | |  |
+| [emegen](../kok/emegen.md) | alıntı:mn | seçilemez | | | |  |
 | [kergen-karı](../kok/kergen-karı.md) | alıntı:mn | seçilemez | | | |  |
-| [kurhayak](../kok/kurhayak.md) | belirsiz | seçilemez | | | |  |
+| [kurhayak](../kok/kurhayak.md) | türkçe | -0.48 (*gurtuyax*) | Çuvaşça %0 | Güney Sibirya (2 hat) | ~35 milyon (%18, *korhınak*) |  |
 | [apay](../kok/apay.md) | belirsiz | seçilemez | | | |  |
-| [kişi](../kok/kişi.md) | türkçe | seçilemez | | | | *kiĺi |
+| [yutuz](../kok/yutuz.md) | türkçe | seçilemez | | | |  |
+| [kisi-karı](../kok/kisi-karı.md) | türkçe | seçilemez | | | |  |
 
 - ⚠ *karı* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'yaşlı'; 'yaşlı kadın' ve 'karı' anlamı Oğuzcada gelişmiştir (Clauson s. 644; Nişanyan). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 - ⚠ *kelin* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'gelin' (Clauson s. 719; Wiktionary *kelin). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
+- ⚠ *kurhayak* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'yaşlı kadın' (Clauson, madde kurtğa; Räsänen s. 304). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 - ⚠ **Canlandırma:** *karı* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
 **Büyük topluluklarda *karı* biçiminin anlaşılırlığı:** Çuvaşça %0, Azerbaycan Türkçesi %0, Türkmence %0, Horasan Türkçesi %0, Tatarca %0, Başkurtça %0, Kumukça %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Özbekçe %0, Uygurca %0, Sahaca %0, Tuvaca %0, Kırım Tatarcası %50, Irak Türkmencesi %75, Kaşkayca %81, Türkiye Türkçesi %100, Gagavuzca %100.
@@ -127,68 +129,68 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | epçi ↑ | endegi ↑ | epçi ↑ | oyox |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | epçi ↑ | endegi ↑ | epçi ↑ | oyox |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | epçi ↑ | endegi ↑ | epçi ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | epçi | endegi | epçi |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | epçi | endegi | *korhınak* (kurhayak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | *keln* (kelin) | *keln* (kelin) | *keln* (kelin) | keln |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | *öğdääkii* (üy) | öğdääkii | *öğdääkii* (üy) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | öğdääkii ↑ | öğdääkii ↑ | öğdääkii ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | öğdääkii ↑ | öğdääkii ↑ | öğdääkii ↑ | kaday |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öğdääkii ↑ | öğdääkii ↑ | öğdääkii ↑ | kaday |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | öğdääkii | öğdääkii | öğdääkii |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | öğdääkii | öğdääkii | öğdääkii | korhınak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | öğdääkii ↑ | öğdääkii ↑ | öğdääkii ↑ | gatay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | öğdääkii ↑ | öğdääkii ↑ | öğdääkii ↑ | kurhayak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | epçi | *epçi* (ipçi) | epçi |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | *kurhayak* (kurhayak) | öğdääkii | korhınak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | kurhayak ↑ | öğdääkii ↑ | korhınak ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | kurhayak ↑ | öğdääkii ↑ | korhınak ↑ | kaday |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kurhayak ↑ | öğdääkii ↑ | korhınak ↑ | kaday |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | kurhayak | öğdääkii | korhınak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | korhınak | *korhınak* (kurhayak) | korhınak | korhınak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | kurhayak ↑ | öğdääkii ↑ | korhınak ↑ | gatay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | kurhayak | *kurhayak* (kurhayak) | kurhayak | kurhayak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | epçi | *epçi* (ipçi) | *epçi* (ipçi) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | epçi ↑ | epçi ↑ | epçi ↑ | xat |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | epçi ↑ | epçi ↑ | epçi ↑ | xat |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | epçi | epçi | epçi | kat |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | epçi | epçi | epçi | kat |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | epçi ↑ | epçi ↑ | epçi ↑ | ka dım |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | epçi ↑ | epçi ↑ | epçi ↑ | ka dım |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | ibdik | ibdik | ibdik | ibdik |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | ibdik | *gurtuyax* (kurhayak) | ibdik | ibdik |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | *eş* (eş) | *eş* (eş) | *eş* (eş) | kaat |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eş | eş | eş | kaat |
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | karı | katun (alıntı:sogd) | ipçi | üy | ayāl (alıntı:ar) | ˁavrat (alıntı:ar) | abakay (belirsiz) | eş | kelin | oyox (belirsiz) | arăm | bisä (belirsiz) | rafīqa (alıntı:ar) | zaˁīfa (alıntı:ar) | xanım (belirsiz) | emegen (belirsiz) | kergen-karı (alıntı:mn) | kurhayak (belirsiz) | apay (belirsiz) | kişi |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Oğur kolu | Çuvaşça |  |  |  |  |  |  |  |  |  |  |  | arăm |  |  |  |  |  |  |  |  |  |
-| Halaç kolu | Halaçça |  |  |  |  |  |  |  |  |  | kälün |  |  |  |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Türkiye Türkçesi |  | karı |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Gagavuzca |  | karı |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Azerbaycan Türkçesi |  |  |  |  |  |  | arvad |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | kerrï |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Kaşkayca |  | ğarï |  |  |  |  | arvad |  |  |  |  |  |  |  |  | xanım (tercih 0.5) |  |  |  |  |  |
-| Oğuz kolu | Türkmence |  |  |  |  |  | ayal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Oğuz kolu | Horasan Türkçesi |  |  |  |  |  |  |  |  |  | gelin (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Tatarca |  |  | xatın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Başkurtça |  |  | katın |  |  |  |  |  |  |  |  |  | bisä (tercih 0.5) |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  | karı (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | apay (tercih 0.5) |  |
-| Kıpçak kolu | Karayca |  |  | katın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Kırımçakça |  | karı (tercih 0.5) | kadın (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Urumca |  | xarı (tercih 0.5) | xatın (tercih 0.5) |  |  |  |  |  | exli (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Kumukça |  |  | katın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Karaçay-Malkarca |  |  | katın |  | üydegi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Kazakça |  |  |  |  |  | äyel |  |  |  |  |  |  |  |  | zayıp (tercih 0.5) |  |  |  |  |  |  |
-| Kıpçak kolu | Karakalpakça |  |  |  |  |  | hayal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Nogayca |  |  | xatın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Sibirya Tatarcası |  |  | katın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | katın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kıpçak kolu | Kırgızca |  |  | katın |  |  | ayal |  |  |  |  |  |  |  |  | zayı (tercih 0.5) |  |  |  |  |  |  |
-| Kıpçak kolu | Güney Altayca |  |  |  |  | üyi (tercih 0.5) |  |  | abakayı (tercih 0.5) | eji (tercih 0.5) |  |  |  |  |  |  |  | emegeni (tercih 0.5) |  |  |  |  |
-| Karluk kolu | Özbekçe |  |  |  |  |  | ayol |  |  |  |  |  |  |  | rafika (tercih 0.5) |  |  |  |  |  |  |  |
-| Karluk kolu | Uygurca |  |  | xotun |  |  |  |  |  |  |  |  |  |  | räpikä (tercih 0.5) |  |  |  |  |  |  |  |
-| Sibirya kolu | Sahaca (Yakutça) |  |  |  |  |  |  |  |  |  |  | oyox |  |  |  |  |  |  | kergen (tercih 0.5) |  |  |  |
-| Sibirya kolu | Sarı Uygurca |  |  |  |  |  |  |  |  |  | keln |  |  |  |  |  |  |  |  |  |  |  |
-| Sibirya kolu | Tuvaca |  |  | kaday |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sibirya kolu | Tofaca |  |  |  |  | öğdääkii (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  | korhınak |  |  |
-| Sibirya kolu | Duhaca (Tsaatan) |  |  | gatay |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sibirya kolu | Soyotça |  |  | kaday |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | kurhayak |  |  |
-| Sibirya kolu | Hakasça |  |  | xat |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sibirya kolu | Şorca |  |  | kat | epçi | endegi (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sibirya kolu | Çulımca |  |  | ka dım |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sibirya kolu | Fuyu Kırgızcası |  |  |  | ibdik |  |  |  |  |  |  |  |  |  |  |  |  |  |  | gurtuyax |  |  |
-| Sibirya kolu | Kuzey Altayca |  |  | kaat |  |  |  |  | abakay (tercih 0.5) | eş (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kol | Dil | Ağız | karı | katun (alıntı:sogd) | ipçi | üy | ayāl (alıntı:ar) | ˁavrat (alıntı:ar) | abakay (belirsiz) | eş | kelin | oyox (belirsiz) | arăm | bisä (belirsiz) | rafīqa (alıntı:ar) | zaˁīfa (alıntı:ar) | xanım (belirsiz) | emegen (alıntı:mn) | kergen-karı (alıntı:mn) | kurhayak | apay (belirsiz) | yutuz | kisi-karı |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Oğur kolu | Çuvaşça |  |  |  |  |  |  |  |  |  |  |  | arăm |  |  |  |  |  |  |  |  |  |  |
+| Halaç kolu | Halaçça |  |  |  |  |  |  |  |  |  | kälün |  |  |  |  |  |  |  |  |  |  |  |  |
+| Oğuz kolu | Türkiye Türkçesi |  | karı |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Oğuz kolu | Gagavuzca |  | karı |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Oğuz kolu | Azerbaycan Türkçesi |  |  |  |  |  |  | arvad |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Oğuz kolu | Irak Türkmencesi (Kerkük) |  | kerrï |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Oğuz kolu | Kaşkayca |  | ğarï |  |  |  |  | arvad |  |  |  |  |  |  |  |  | xanım (tercih 0.5) |  |  |  |  |  |  |
+| Oğuz kolu | Türkmence |  |  |  |  |  | ayal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Oğuz kolu | Horasan Türkçesi |  |  |  |  |  |  |  |  |  | gelin (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Tatarca |  |  | xatın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Başkurtça |  |  | katın |  |  |  |  |  |  |  |  |  | bisä (tercih 0.5) |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Kırım Tatarcası |  | karı (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | apay (tercih 0.5) |  |  |
+| Kıpçak kolu | Karayca |  |  | katın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Kırımçakça |  | karı (tercih 0.5) | kadın (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Urumca |  | xarı (tercih 0.5) | xatın (tercih 0.5) |  |  |  |  |  | exli (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Kumukça |  |  | katın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Karaçay-Malkarca |  |  | katın |  | üydegi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Kazakça |  |  |  |  |  | äyel |  |  |  |  |  |  |  |  | zayıp (tercih 0.5) |  |  |  |  |  |  |  |
+| Kıpçak kolu | Karakalpakça |  |  |  |  |  | hayal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Nogayca |  |  | xatın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası |  |  | katın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | katın |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kıpçak kolu | Kırgızca |  |  | katın |  |  | ayal |  |  |  |  |  |  |  |  | zayı (tercih 0.5) |  |  |  |  |  |  |  |
+| Kıpçak kolu | Güney Altayca |  |  |  |  | üyi (tercih 0.5) |  |  | abakayı (tercih 0.5) | eji (tercih 0.5) |  |  |  |  |  |  |  | emegeni (tercih 0.5) |  |  |  |  |  |
+| Karluk kolu | Özbekçe |  |  |  |  |  | ayol |  |  |  |  |  |  |  | rafika (tercih 0.5) |  |  |  |  |  |  |  |  |
+| Karluk kolu | Uygurca |  |  | xotun |  |  |  |  |  |  |  |  |  |  | räpikä (tercih 0.5) |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Sahaca (Yakutça) |  |  |  |  |  |  |  |  |  |  | oyox |  |  |  |  |  |  | kergen (tercih 0.5) |  |  |  |  |
+| Sibirya kolu | Sarı Uygurca |  |  |  |  |  |  |  |  |  | keln |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Tuvaca |  |  | kaday |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Tofaca |  |  |  |  | öğdääkii (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  | korhınak |  |  |  |
+| Sibirya kolu | Duhaca (Tsaatan) |  |  | gatay |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Soyotça |  |  | kaday |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | kurhayak |  |  |  |
+| Sibirya kolu | Hakasça |  |  | xat |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Şorca |  |  | kat | epçi | endegi (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Çulımca |  |  | ka dım |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sibirya kolu | Fuyu Kırgızcası |  |  |  | ibdik |  |  |  |  |  |  |  |  |  |  |  |  |  |  | gurtuyax |  |  |  |
+| Sibirya kolu | Kuzey Altayca |  |  | kaat |  |  |  |  | abakay (tercih 0.5) | eş (tercih 0.5) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *katun*; Eski Türkçe *evçi*; Eski Türkçe *eş*; Eski Türkçe *kişi*; Karahanlıca *katun*; Karahanlıca *kişi*; Kuman-Kıpçakça *epçi*; Harezm Türkçesi ve Çağatayca *hatun*.
+**Tarihî tanıklar:** Eski Türkçe *katun*; Eski Türkçe *evçi*; Eski Türkçe *eş*; Eski Türkçe *yutuz*; Eski Türkçe *kisi*; Karahanlıca *katun*; Karahanlıca *kisi*; Kuman-Kıpçakça *epçi*; Harezm Türkçesi ve Çağatayca *hatun*.
 

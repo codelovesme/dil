@@ -7,7 +7,7 @@ kavramlar:
 - iyi
 etimoloji: Ana Türkçe *edgü; Eski Türkçe edgü. Türkiye Türkçesi ve Gagavuzca iyi, Sayan eki/ekki
   bu kökten.
-kaynak: savelyev-turkic; wiktionary-madde; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-madde; wilkens-eski-uygurca; starling; clauson; dankoff-kelly; gronbech-kuman
 
 taniklar:
   - dil: otk
@@ -22,22 +22,28 @@ taniklar:
   - {atif: 'rassadin1971, rassadin2005', bicim: ekki, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 17564 kez; UD_Turkish-BOUN/IMST: baş biçim; ASJP TURKISH: iyi', bicim: iyi, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var; tatoeba tyv_sentences: 2 kez', bicim: eki, dil: tyv, kaynak: savelyev-turkic; apertium; tatoeba, yazi: эки, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
+  - {dil: krc, bicim: igi, kaynak: savelyev-turkic, atif: 'tenisev1989, sujuncev1965', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: iygi, kaynak: savelyev-turkic, atif: 'baskakov1963, baskakov1956, kapajev2007', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: sah, bicim: ütüö, yazi: үтүө, kaynak: starling; apertium, atif: 'StarLing turcet, *ed-gü; apertium-sah.sah.lexc: anlamı ''good, benevolent, kind''', anlam: 'iyi, iyiliksever', denetim: {durum: dogrulandi, bicim: [starling, apertium], anlam: [starling]}}
+  - {dil: dlg, bicim: ötüö, kaynak: starling, atif: 'StarLing turcet, *ed-gü', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: edgü, atif: 'Clauson 1972, madde edgü', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: edgü, atif: 'Clauson 1972, madde edgü:; Qutb 19', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: eygi, atif: 'Grønbech, Kuman sözlüğü, madde eygi', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: eyü, atif: 'Clauson 1972, madde edgü:; TTS I 290', anlam: iyi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: crh, bicim: eyi, kaynak: savelyev-turkic, atif: useinov2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine yakşı (yakşı)
   atv: yerine takşı (yakşı)
   alt: yerine daxşı (yakşı)
   bak: yerine yakşı (yakşı)
-  crh: yerine yaxşı (yakşı)
   kaa: yerine jakşı (yakşı)
-  krc: yerine aşxı (yakşı)
   kdr: yerine yaxşı (yakşı)
   kaz: yerine jakşı (yakşı)
   kjh: yerine çaxsı (yakşı)
   kir: yerine jakşı (yakşı)
   kum: yerine yaxşı (yakşı)
   clw: yerine çaksı (yakşı)
-  nog: yerine yaxşı (yakşı)
   slr: yerine yaxşi (yakşı)
   ybe: yerine yaxşı (yakşı)
   cjs: yerine çakşı (yakşı)
@@ -45,6 +51,4 @@ yok:
   tuk: yerine yağşı (yakşı)
   uig: yerine yaxşi (yakşı)
   uzb: yerine yaxşi (yakşı)
-  dlg: yerine üçügey (üçügey)
-  sah: yerine üçügey (üçügey)
 tarihi_yok: {}

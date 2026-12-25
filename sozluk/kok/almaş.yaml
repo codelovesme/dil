@@ -1,11 +1,12 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: almaş
 anlam: yer değiştirmek, değişmek
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - degis
-etimoloji: al- 'almak' ile ilgili görünür, ama okunan kaynaklar türetmeyi açıkça vermiyor.
-kaynak: apertium
+etimoloji: 'ESTJa (I 137): al- ''almak'' + sıklık eki -ma- + işteşlik eki -ş-. Bang almaşı alma ''değişme''
+  adından türetir; iki görüşte de Türkçedir. Yalnız Kıpçak ve Karluk dillerinde vardır.'
+kaynak: apertium; estja
 
 taniklar:
   - {dil: krc, bicim: almaş, yazi: алмаш, kaynak: apertium, atif: 'apertium-krc.krc.lexc: anlamı "меняться"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

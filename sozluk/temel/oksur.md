@@ -5,14 +5,14 @@
 - **Anlam:** Öksürmek.
 - **İngilizce:** cough
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yötäl** | yötel | [yötel](../kok/yötel.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **öskür** | öskür | [öksür](../kok/öksür.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yötül** | yötül | [yötel](../kok/yötel.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **öksür** | öksür | [öksür](../kok/öksür.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yötel](../kok/yötel.md) (seviye 0), [öksür](../kok/öksür.md) (seviye 0) |
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yötel](../kok/yötel.md) | türkçe | 0.39 (*yötäl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~121 milyon (%62, *yötkür*) | *yötel |
-| [öksür](../kok/öksür.md) | türkçe | 0.14 (*öskür*) | Tatarca %0 | Ana Türkçe (2 hat) | ~151 milyon (%78, *öksür*) |  |
+| [yötel](../kok/yötel.md) | türkçe | 0.54 (*yötäl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~119 milyon (%61, *yötal*) | *yötel |
+| [öksür](../kok/öksür.md) | türkçe | -0.01 (*öskür*) | Tatarca %0 | Ana Türkçe (2 hat) | ~151 milyon (%78, *öksür*) | *üskür- |
 
 **Büyük topluluklarda *yötäl* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Tuvaca %72, Sahaca %73, Karaçay-Malkarca %77, Kumukça %81, Tatarca %83, Kırgızca %88, Kazakça %90, Karakalpakça %90, Başkurtça %95, Özbekçe %95, Uygurca %100.
 
@@ -33,14 +33,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | yötäl | öskür | öksür |  |
-| &nbsp;&nbsp;**Oğur kolu** | *üzĕr* (öksür) | üzĕr | üzĕr |  |
+| **Türk dilleri** | yötäl | yötül | öksür |  |
+| &nbsp;&nbsp;**Oğur kolu** | *üzĕr* (öksür) | *üzĕr* (öksür) | üzĕr |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | üzĕr | üzĕr | üzĕr | üzĕr |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üzĕr | üzĕr | üzĕr | üzĕr |
-| &nbsp;&nbsp;**Ortak Türkçe** | yötäl | öskür | öksür |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *iesür* (öksür) | iesür | iesür |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | yötäl | yötül | öksür |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *iesür* (öksür) | *iesür* (öksür) | iesür |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | iesür | iesür | iesür | iesür |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *üsgür* (öksür) | öksür | öksür |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *üsgür* (öksür) | *öksür* (öksür) | öksür |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | öksür | öksür | öksür |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | öksür | öksür | öksür |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | öksür | öksür | öksür | öksür |
@@ -59,21 +59,21 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üsgür | üsgür | üsgür | üsgür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | üsgür ↑ | üsgür ↑ | üsgür ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | üsgür ↑ | öksür ↑ | öksür ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | jötel | *jötel* (yötel) | *jötel* (yötel) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yütäl | yötker | yötker |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | jötel | jötel | *jötel* (yötel) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yütäl | yütäl | yötker |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yötker | yötker | yötker | yötker |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yötker | yötker | yötker | yötker |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | yütäl | yütäl | yütäl | yütäl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yütäl | yütäl | yütäl | yütäl |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | cötgür | yötkür | *öksür* (öksür) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *öksür* (öksür) | ötkür | öksür |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | yötkür | yötkür | yötkür |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *öksür* (öksür) | ötkür | *öksür* (öksür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | öksür | *öksür* (öksür) | öksür | öksür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öksür | öksür | öksür | öksür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *ötkür* (yötel) | ötkür | *ötkür* (yötel) | ötkür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ötkür | ötkür | ötkür | ötkür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | öksür ↑ | ötkür ↑ | öksür ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | öksür ↑ | ötkür ↑ | öksür ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | cötgür | yötkür | *yötkür* (yötel) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | yötkür | yötkür | yötkür |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | yötkür | yötkür | yötkür | yötkür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yötkür | yötkür | yötkür | yötkür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | cötgür | cötgür | cötgür | cötgür |
@@ -92,14 +92,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jötöl | jötöl | jötöl | jötöl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | yödülde | yödülde | yödülde | yödülde |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yödülde | yödülde | yödülde | yödülde |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yötal | *yötal* (yötel) | *yötal* (yötel) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yötal | yötal | *yötal* (yötel) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | yötal | yötal | yötal | yötal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yötal | yötal | yötal | yötal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | yötäl | yötäl | yötäl |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yötäl | yötäl | yötäl | yötäl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yötäl | yötäl | yötäl | yötäl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yötäl ↑ | yötäl ↑ | yötäl ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | çödür | *çödür* (yötel) | *sötölün* (yötel) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | çödür | çödür | *sötölün* (yötel) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | sötölün | sötölün | sötölün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | sötölün | sötölün | sötölün | sötölün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sötölün | sötölün | sötölün | sötölün |
@@ -156,5 +156,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Hakasça |  | çidĕl |  |
 | Sibirya kolu | Şorca |  | çedir |  |
 
-**Tarihî tanıklar:** Kuman-Kıpçakça *öskür*.
+**Tarihî tanıklar:** Eski Türkçe *yötül*; Kuman-Kıpçakça *öskür*.
 

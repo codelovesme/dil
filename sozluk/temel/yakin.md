@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [yakın](../kok/yakın.md) | türkçe | 0.62 (*yakın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~186 milyon (%96, *yakın*) | *yakïn |
-| [yağuk](../kok/yağuk.md) | türkçe | 0.14 (*yuwuk*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~105 milyon (%54, *yuwuk*) |  |
+| [yağuk](../kok/yağuk.md) | türkçe | 0.14 (*yuwuk*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~105 milyon (%54, *yuwuk*) | *yaguk |
 
 **Büyük topluluklarda *yakın* biçiminin anlaşılırlığı:** Çuvaşça %0, Kumukça %0, Karaçay-Malkarca %0, Sibirya Tatarcası %0, Sahaca %0, Tuvaca %0, Uygurca %90, Kırım Tatarcası %93, Kazakça %95, Özbekçe %95, Azerbaycan Türkçesi %95, Karakalpakça %95, Kırgızca %95, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100.
 

@@ -17,6 +17,7 @@ taniklar:
   - {dil: tat, bicim: yuvan, kaynak: savelyev-turkic, atif: dmitrijev1955;osmanov1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: tuk, bicim: yoğın, kaynak: savelyev-turkic, atif: baskakov1968;khamzajev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: uzb, bicim: yoğon, kaynak: savelyev-turkic, atif: awde2002;kary-nijazov1941;koscanov1983, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tyv, bicim: çoon, kaynak: savelyev-turkic, atif: harrison2002;mongus1988;tenisev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   alt: yerine kalın (kalın)
@@ -34,7 +35,6 @@ yok:
   cjs: yerine kalın (kalın)
   kim: yerine hılın (kalın)
   tur: yerine kalın (kalın)
-  tyv: yerine kılın (kalın)
   uig: yerine kelin (kalın)
   sah: yerine xalıñ (kalın)
   nog: yerine dombay (dombay)

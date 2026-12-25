@@ -4,9 +4,10 @@ anlam: sarımsak
 koken: belirsiz
 kavramlar:
 - sarimsak
-etimoloji: Altayca uskum, Kuzey Altayca uksım, Şorca çer oksumu 'sarımsak'. Eski Uygurca osgun 'soğan,
-  sarımsak' (Wilkens) ile ilgisi araştırılmaya değer; bağ kuran bir kaynağa ulaşılamadı.
-kaynak: elegant-lexicon
+etimoloji: Altayca uksım ~ uskum, Şorca oksum, Hakasça uxsum 'soğan', Çuvaşça uksăm 'yabani soğan' ile
+  birdir (Räsänen s. 512). Kaynaklar daha eski bir kök ya da veren dil göstermez; Eski Uygurca osgun 'soğan,
+  sarımsak' (Wilkens) ile benzerliği dikkat çeker ama bağ kuran kaynak yoktur.
+kaynak: elegant-lexicon; rasanen
 
 taniklar:
   - {dil: alt, bicim: uskum, yazi: ускум, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "garlic": ускум', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

@@ -170,14 +170,14 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [dudak](temel/dudak.md) | lip | **erin** | erin | **erin** | erin | **dudak** | dudak | ayrişiyor |
 | [düğüm](temel/dugum.md) | knot | **tüyün** | tüyün | **tügün** | tügün | **tügüm** | tügüm | uyuşuyor |
 | [duman](temel/duman.md) | smoke | **tütün** | tütün | **tütün** | tütün | **tütün** | tütün | uyuşuyor |
-| [dün](temel/dun.md) | yesterday | **tünegün** | tünegün | **keşe** | keşe | **tünegün** | tünegün | ayrişiyor |
+| [dün](temel/dun.md) | yesterday | **tünegün** | tünegün | **tünekün** | tünekün | **tünegün** | tünegün | uyuşuyor |
 | [düş (rüya)](temel/dus-ruya.md) | dream | **tüş** | tüş | **tül** | tül | **tüş** | tüş | uyuşuyor |
 | [düş-](temel/dus.md) | fall | **tüş** | tüş | **tüş** | tüş | **düş** | düş | uyuşuyor |
 | [düşman](temel/dusman.md) | enemy | **yağı** | yağı | **yağı** | yağı | **yağı** | yağı | uyuşuyor |
 | [düşün-](temel/dusun.md) | think | **oyla** | oyla | **sakın** | sakın | **düşün** | düşün | ayrişiyor |
 | [duy- (hisset-)](temel/duy.md) | feel, sense | **tuy** | tuy | **tuy** | tuy | **tuy** | tuy | uyuşuyor |
 | [ekmek](temel/ekmek.md) | bread | **ötmek** | ötmek | **ötmäk** | ötmäk | **ekmek** | ekmek | uyuşuyor |
-| [ekşi](temel/eksi.md) | sour | **açığ** | açığ | **ekşig** | ekşig | **ekşi** | ekşi | ayrişiyor |
+| [ekşi](temel/eksi.md) | sour | **açığ** | açığ | **açığ** | açığ | **ekşi** | ekşi | ayrişiyor |
 | [el](temel/el.md) | hand, arm | **kol** | kol | **elig** | elig | **el** | el | ayrişiyor |
 | [elli](temel/elli.md) | fifty | **elli** | ellig | **ellig** | ellig | **elli** | elli | uyuşuyor |
 | [elma](temel/elma.md) | apple | **alma** | alma | **alımla** | alımla | **alma** | alma | uyuşuyor |
@@ -249,7 +249,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [iste-](temel/iste.md) | want | **istä** | iste | **tile** | tile | **iste** | iste | ayrişiyor |
 | [it-](temel/it-fiil.md) | push | **it** | it | **it** | it | **it** | it | uyuşuyor |
 | [it](temel/it.md) | dog | **it** | it | **ıt** | ıt | **it** | it | uyuşuyor |
-| [iyi](temel/iyi.md) | good | **yakşı** | yakşı | **edgü** | edgü | **yaxşı** | yakşı | ayrişiyor |
+| [iyi](temel/iyi.md) | good | **yaxşı** | yakşı | **edgü** | edgü | **yaxşı** | yakşı | ayrişiyor |
 | [kabuk](temel/kabuk.md) | bark | **kabuk** | kabuk | **kabuk** | kabuk | **kabuk** | kabuk | uyuşuyor |
 | [kaburga](temel/kaburga.md) | rib | **eegi** | egi | **eyegü** | eyegü | **iyä** | iye | uyuşuyor |
 | [kaç-](temel/kac-fiil.md) | flee, run away | **kaç** | kaç | **kaç** | kaç | **kaç** | kaç | uyuşuyor |
@@ -337,7 +337,7 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [öğret-](temel/ogret.md) | teach | **ögret** | ögret | **ögret** | ögret | **öğret** | ögret | uyuşuyor |
 | [oğul](temel/ogul.md) | son | **oğul** | oğul | **oğul** | oğul | **oğul** | oğul | uyuşuyor |
 | [ok](temel/ok.md) | arrow | **ok** | ok | **ok** | ok | **ok** | ok | uyuşuyor |
-| [öksür-](temel/oksur.md) | cough | **yötäl** | yötel | **öskür** | öskür | **öksür** | öksür | ayrişiyor |
+| [öksür-](temel/oksur.md) | cough | **yötäl** | yötel | **yötül** | yötül | **öksür** | öksür | ayrişiyor |
 | [oku-](temel/oku.md) | read | **okı** | oku | **okı** | okı | **oku** | oku | uyuşuyor |
 | [öküz](temel/okuz.md) | ox | **öküz** | öküz | **öküz** | öküz | **öküz** | öküz | uyuşuyor |
 | [öl-](temel/ol.md) | die | **öl** | öl | **öl** | öl | **öl** | öl | uyuşuyor |
@@ -440,10 +440,10 @@ Her kavramın sayfasında dört hedefin seçimi, adaylar ve ölçüleri, ağaç 
 | [yala-](temel/yala.md) | lick | **yala** | yala | **yalğa** | yalğa | **yala** | yala | uyuşuyor |
 | [yan-](temel/yan.md) | burn (intr.) | **yan** | yan | **küy** | küy | **yan** | yan | ayrişiyor |
 | [yanak](temel/yanak.md) | cheek | **yanak** | yanak | **yanak** | yanak | **yanak** | yanak | uyuşuyor |
-| [yap-](temel/yap.md) | make | **yasa** | yasa | **kil** | kil | **yap** | yap | ayrişiyor |
+| [yap-](temel/yap.md) | make | **kıl** | kıl | **kıl** | kıl | **yap** | yap | ayrişiyor |
 | [yaprak](temel/yaprak.md) | leaf | **yapırak** | yapırak | **yapırğak** | yapırğak | **yaprak** | yaprak | uyuşuyor |
 | [yara](temel/yara.md) | wound | **yara** | yara | **baş** | baş | **yara** | yara | ayrişiyor |
-| [yardım (et-)](temel/yardim.md) | help | **kömäk** | kömek | **kömek** | kömek | **kömek** | kömek | uyuşuyor |
+| [yardım (et-)](temel/yardim.md) | help | **kömäk** | kömek | **boluş** | boluş | **kömek** | kömek | ayrişiyor |
 | [yarım](temel/yarim.md) | half | **yarım** | yarım | **yarım** | yarım | **yarım** | yarım | uyuşuyor |
 | [yarın](temel/yarin.md) | tomorrow | **erten** | erten | **yarın** | yarın | **yarın** | yarın | ayrişiyor |
 | [yaşa-](temel/yasa.md) | live | **yaşa** | yaşa | **yaşa** | yaşa | **yaşa** | yaşa | uyuşuyor |

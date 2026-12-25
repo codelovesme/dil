@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 9 (kaynaklı %100) · kaynak 1 · yabancı kayıt 0 · denetim ◐9**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 0/7 · tanık 10 (kaynaklı %100) · kaynak 1 · yabancı kayıt 0 · denetim ◐10**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -39,6 +39,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Kıpçak kolu | Karakalpakça |  | **juvan** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | **yuwan** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Karluk kolu | Özbekçe |  | **yoğon** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **çoon** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Güney Altayca | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Çuvaşça | | — | | | | | kök yok: yerine xulăn (kalın) |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine kalın (kalın) |
@@ -54,11 +55,10 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Şorca | | — | | | | | kök yok: yerine kalın (kalın) |
 | | Tofaca | | — | | | | | kök yok: yerine hılın (kalın) |
 | | Türkiye Türkçesi | | — | | | | | kök yok: yerine kalın (kalın) |
-| | Tuvaca | | — | | | | | kök yok: yerine kılın (kalın) |
 | | Uygurca | | — | | | | | kök yok: yerine kelin (kalın) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine xalıñ (kalın) |
 | | Nogayca | | — | | | | | kök yok: yerine dombay (dombay) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 9 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 10 tanık

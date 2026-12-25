@@ -3,9 +3,10 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`yağuk.yaml`](yağuk.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "yakın"
+- **Ana Türkçe:** *yaguk
 - **Köken:** türkçe
 - **Kavramlar:** [yakin](../temel/yakin.yaml), [arkadas](../temel/arkadas.yaml)
-- **Etimoloji:** yağuk 'yakın; komşu, akraba' (yağu- 'yaklaşmak' fiilinden). Göktürkçeden beri; bugün Kumuk, Nogay, Karaçay, Güney Altay, Tuva ve Sahada (yuwuk, çook, çugas); Çuvaşça şıvăx.
+- **Etimoloji:** Ana Türkçe *yaguk (Wiktionary, ҫывӑх maddesi; StarLing *jagu-): yağu- 'yaklaşmak' fiilinden. 'Yakın; komşu, akraba'. Göktürkçeden beri; bugün Kıpçak dillerinde, Güney Altay, Tuva ve Sahada (yuwuk, çook, çugas); Çuvaşça şıvăx.
 - **En eski tanık:** 8. yy
 
 ## Kapsam

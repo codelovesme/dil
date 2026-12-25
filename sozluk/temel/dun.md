@@ -12,11 +12,11 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tünegün** | tünegün | [tünegün](../kok/tünegün.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **keşe** | keşe | [keçe](../kok/keçe.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tünekün** | tünekün | [tünegün](../kok/tünegün.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tünegün** | tünegün | [tünegün](../kok/tünegün.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tünegün](../kok/tünegün.md) (seviye 0), [keçe](../kok/keçe.md) (seviye 0), [begehee](../kok/begehee.md) (seviye 0), [äñgür](../kok/äñgür.md) (seviye 0), [ĕner](../kok/ĕner.md) (seviye 0), [tuğın](../kok/tuğın.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
@@ -29,6 +29,7 @@
 | [ĕner](../kok/ĕner.md) | türkçe | -0.37 (*ĕner*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ĕner*) |  |
 | [tuğın](../kok/tuğın.md) | türkçe | -0.45 (*tuğın*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *tuğın*) |  |
 
+- ⚠ *keçe* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'akşam, gece' (Clauson, madde kéçe; StarLing); 'dün' anlamı sonradan. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 - ⚠ **Canlandırma:** *tünegün* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
 **Büyük topluluklarda *tünegün* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %0, Başkurtça %0, Kazakça %0, Karakalpakça %0, Kırgızca %0, Özbekçe %0, Sahaca %0, Türkiye Türkçesi %68, Gagavuzca %68, Türkmence %68, Tuvaca %75, Azerbaycan Türkçesi %79, Karaçay-Malkarca %80, Kırım Tatarcası %88, Uygurca %95, Kumukça %100.
@@ -39,11 +40,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tünegün | keşe | tünegün |  |
+| **Türk dilleri** | tünegün | tünekün | tünegün |  |
 | &nbsp;&nbsp;**Oğur kolu** | *ĕner* (ĕner) | *ĕner* (ĕner) | *ĕner* (ĕner) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ĕner | ĕner | ĕner | ĕner |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ĕner | ĕner | ĕner | ĕner |
-| &nbsp;&nbsp;**Ortak Türkçe** | tünegün | *tünekün* (tünegün) | tünegün |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tünegün | tünekün | tünegün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *äñgür* (äñgür) | *äñgür* (äñgür) | *äñgür* (äñgür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | äñgür | äñgür | äñgür | äñgür |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | dün | dün | dün |  |
@@ -84,24 +85,24 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tünegün | tünegün | tünegün | tünegün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | tünene | tünene | tünene | tünene |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tünene | tünene | tünene | tünene |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | keşe | *keşe* (keçe) | tünegün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | keşe | keşe | *keşe* (keçe) | keşe |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | keşe | tünegün | tünegün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | keşe | *keşe* (keçe) | *keşe* (keçe) | keşe |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keşe | keşe | keşe | keşe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | keşe | keşe | *keşe* (keçe) | keşe |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | keşe | *keşe* (keçe) | *keşe* (keçe) | keşe |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keşe | keşe | keşe | keşe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | *tünegün* (tünegün) | *tünegün* (tünegün) | tünegün | tünegün |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | *tünegün* (tünegün) | tünegün | tünegün | tünegün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tünegün | tünegün | tünegün | tünegün |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | keşe ↑ | keşe ↑ | tünegün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keşe ↑ | keşe ↑ | tünegün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | keşe ↑ | tünegün ↑ | tünegün ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keşe ↑ | tünegün ↑ | tünegün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | keçe | *keçee* (keçe) | *keçee* (keçe) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | keçee | keçee | keçee | keçee |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keçee | keçee | keçee | keçee |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | keçe | keçe | keçe | keçe |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keçe | keçe | keçe | keçe |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *keça* (keçe) | *keça* (keçe) | *keça* (keçe) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | keça | keça | keça | keça |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *keça* (keçe) | tünügün | *keça* (keçe) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | keça | *keça* (keçe) | keça | keça |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keça | keça | keça | keça |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *tünügün* (tünegün) | *tünügün* (tünegün) | *tünügün* (tünegün) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *tünügün* (tünegün) | tünügün | *tünügün* (tünegün) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tünügün | tünügün | tünügün | tünügün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tünügün | tünügün | tünügün | tünügün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tünügün ↑ | tünügün ↑ | tünügün ↑ |  |
@@ -110,9 +111,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | begehee | begehee | begehee | begehee |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | begehee | begehee | begehee | begehee |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | begehee | begehee | begehee | begehee |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *düün* (tünegün) | *kicee* (keçe) | *düün* (tünegün) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *düün* (tünegün) | *düün* (tünegün) | *düün* (tünegün) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | *tuğın* (tuğın) | *tuğın* (tuğın) | *tuğın* (tuğın) | tuğın |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | düün | *düün* (tünegün) | düün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | düün | düün | düün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | düün | düün | düün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | düün | düün | düün | düün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | düün | düün | düün | düün |
@@ -120,7 +121,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | düün | düün | düün | düün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | düün ↑ | düün ↑ | düün ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | düün ↑ | düün ↑ | düün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *kece* (keçe) | kicee | *kicee* (keçe) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *kece* (keçe) | *kicee* (keçe) | *kicee* (keçe) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | kicee | kicee | kicee | kicee |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kicee | kicee | kicee | kicee |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | keçe | keçe | keçe | keçe |

@@ -5,7 +5,7 @@ dogrulandi: false
 kokler:
 - kok: boluş
   koken: türkçe
-  kaynak: clauson; gronbech-kuman; apertium; wiktionary-sozluk
+  kaynak: clauson; gronbech-kuman; apertium; wiktionary-sozluk; cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/boluş.yaml).
   tarihi:
     xqa: boluş
@@ -28,7 +28,9 @@ kokler:
     tyv:
       bicim: boluş
       tercih: 0.25
-    chv: pulăş
+    chv:
+      bicim: pulăş
+      miras: true
 - kok: kömek
   koken: türkçe
   ana_turkce: '*kömek'
@@ -68,7 +70,7 @@ kokler:
   bicimler: {}
 - kok: yardım
   koken: belirsiz
-  kaynak: clauson; wiktionary-madde; northeuralex; apertium
+  kaynak: clauson; wiktionary-madde; northeuralex; apertium; estja; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/yardım.yaml).
   tarihi:
     eski-anadolu: yardım

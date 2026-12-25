@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *üküš
 - **Köken:** türkçe
 - **Kavramlar:** [cok](../temel/cok.yaml)
-- **Etimoloji:** Eski Türkçe üküş 'çok'; Dolganca ügüs.
+- **Etimoloji:** Ana Türkçe *ȫküĺ (StarLing; Wiktionary, үгүс maddesi): ük- 'yığmak' fiilinden (Clauson). Eski Türkçenin asıl 'çok' sözü, 16. yüzyıla kadar yaygın; bugün Sahaca ve Dolganca ügüs ile Anadolu ağızlarında öğüş kalmıştır.
 - **En eski tanık:** 8. yy
 
 ## Üç dilde
@@ -17,14 +17,14 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓1 ◑1 ◐1**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 5/7 · tanık 9 (kaynaklı %100) · kaynak 5 · yabancı kayıt 1 · denetim ✓2 ◐7**
 
-- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
 - · Volga Bulgarcası, 10-14. yy
-- ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
-- ✗ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy
-- ✗ Eski Anadolu Türkçesi, 13-15. yy
+- ✓ Harezm ve Altın Orda Türkçesi, 13-14. yy (1 tanık)
+- ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (1 tanık)
+- ✓ Eski Anadolu Türkçesi, 13-15. yy (1 tanık)
 - ✗ Çağatayca, 15-19. yy
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
@@ -38,6 +38,12 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **üküş** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — clauson1972; Wilkens 2021, madde üküš | ✓ doğrulandı |
+| 8.–14. yy | Eski Türkçe |  | **üküş** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde üküş; Kül Tigin Güney 6, Ongin 7 | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **üküş** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde üküş (Kaş. I 62) | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **üküş** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde üküş; KB 160, 1034 | ◐ tek kaynak |
+| 14. yy | Kuman-Kıpçakça | Memlük Mısırı | **üküş** |  | Kitâbu'l-İdrâk | Ebû Hayyân 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde üküş; İd. 18 | ◐ tek kaynak |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **üküş** |  | Harezm Türkçesi metinleri (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde üküş; Qutb 122 | ◐ tek kaynak |
+| 14.–15. yy | Eski Anadolu Türkçesi |  | **üküş** |  | Eski Anadolu Türkçesi metinleri |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde üküş; TTS I 561 | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -45,7 +51,7 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
-| Sibirya kolu | Sahaca (Yakutça) |  | **elbex** |  |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) | Sahacada ügüs ve elbex. Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi. |
+| Sibirya kolu | Sahaca (Yakutça) |  | **ügüs** | үгүс | çok | [starling](../../kaynaklar/KAYNAKLAR.md#starling), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ✓ doğrulandı |  |
 | Sibirya kolu | Dolganca |  | **ügüs** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine köp (köp) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine köp (köp) |
@@ -76,8 +82,8 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Balkan Gagavuz Türkçesi, Irak
 
 ## Kaynakça
 
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 6 tanık
 - [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 2 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık
-- [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
-- [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
-- [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [StarLing — Türk etimoloji veritabanı (Starostin, Dybo, Mudrak)](../../kaynaklar/KAYNAKLAR.md#starling) — 1 tanık
+- [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık

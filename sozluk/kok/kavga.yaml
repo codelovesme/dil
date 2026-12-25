@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: kavga
 anlam: savaş, kavga
-koken: belirsiz
+koken: alıntı:fa
 kavramlar:
 - savas
-etimoloji: Nogayca biçim için köken veren kaynak görülmedi.
-kaynak: apertium
+etimoloji: Farsça ğavğā 'gürültü, kavga' sözünden (Wiktionary, qovğa maddesi). Alıntı olduğu için seçilmez.
+kaynak: apertium; wiktionary-madde
 
 taniklar:
   - {dil: nog, bicim: kavga, yazi: кавга, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "война"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

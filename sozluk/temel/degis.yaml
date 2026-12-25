@@ -64,8 +64,8 @@ kokler:
       tercih: 0.5
     chv: ulşăn
 - kok: almaş
-  koken: belirsiz
-  kaynak: apertium
+  koken: türkçe
+  kaynak: apertium; estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/almaş.yaml).
   bicimler:
     krc: almaş
@@ -90,6 +90,7 @@ kokler:
     uig:
       bicim: almaş
       tercih: 0.25
+  kayma: asıl anlamı 'karşılıklı değiştirmek, takas etmek' (ESTJa I 137; Wiktionary, алмашыу maddesi).
 - kok: üytge
   koken: belirsiz
   kaynak: wiktionary-sozluk
@@ -97,16 +98,16 @@ kokler:
   bicimler:
     tuk: üytge
 - kok: kubul
-  koken: belirsiz
-  kaynak: northeuralex; apertium
+  koken: alıntı:mn
+  kaynak: northeuralex; apertium; estja; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/kubul.yaml).
   bicimler:
     kaz:
       bicim: kubıl
       tercih: 0.5
 - kok: ularıy
-  koken: belirsiz
-  kaynak: northeuralex; apertium
+  koken: alıntı:mn
+  kaynak: northeuralex; apertium; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/ularıy.yaml).
   bicimler:
     sah: ularıy

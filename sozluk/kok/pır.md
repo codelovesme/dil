@@ -4,7 +4,6 @@
 
 - **Anlam:** Çuvaşçada "boğaz"
 - **Köken:** türkçe
-- **Kavramlar:** [bogaz](../temel/bogaz.yaml)
 - **Etimoloji:** Çuvaşça; *bogaz ile bağlantısı bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

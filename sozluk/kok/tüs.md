@@ -5,13 +5,13 @@
 - **Anlam:** renk
 - **Ana Türkçe:** *tǖs
 - **Köken:** türkçe
-- **Kavramlar:** [renk](../temel/renk.yaml)
+- **Kavramlar:** [renk](../temel/renk.yaml), [yuz](../temel/yuz.yaml)
 - **Etimoloji:** Ana Türkçe *tǖs 'renk' (Räsänen s. 507; Wiktionary). Tatarca, Başkurtça ve Çuvaşça biçimler düzenlidir. 'Düş, rüya' anlamındaki tüş ile ilgisi yoktur.
 - **En eski tanık:** günümüz
 
 ## Kapsam
 
-**seviye 0 · diller 11/40 · ağızlar 0/89 · duraklar 0/7 · tanık 11 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓7 ◐4**
+**seviye 0 · diller 11/40 · ağızlar 0/89 · duraklar 0/7 · tanık 12 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓7 ◐5**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -34,6 +34,7 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 | Oğur kolu | Çuvaşça |  | **tĕs** | тӗс |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Tatarca |  | **tös** | төс |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Kıpçak kolu | Başkurtça |  | **tös** | төҫ |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Kıpçak kolu | Başkurtça |  | **tös** | төҫ | yüz, görünüş | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **tüs** |  |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Kıpçak kolu | Urumca |  | **tüs** | тӱс |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kumukça |  | **tüs** | тюс |  | [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) | ◐ tek kaynak |  |
@@ -45,7 +46,7 @@ Tanığı olmayan diller: Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gaga
 
 ## Kaynakça
 
-- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 11 tanık
+- [Elegant Lexicon — Turkic database (C. A. Straughn)](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — 12 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 6 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık

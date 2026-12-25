@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [adağ](../kok/adağ.md) | türkçe | -0.09 (*atav*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~160 milyon (%82, *ada*) | *ātag |
+| [adağ](../kok/adağ.md) | türkçe | -0.06 (*atav*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~160 milyon (%82, *ada*) | *ātag |
 | [otruğ](../kok/otruğ.md) | türkçe | 0.17 (*otraç*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~100 milyon (%51, *otraç*) | *otrug |
 | [aral](../kok/aral.md) | alıntı:mn | seçilemez | | | |  |
 | [ayrımkan](../kok/ayrımkan.md) | türkçe | -0.44 (*ayrımkan*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~88 milyon (%45, *ayrımkan*) |  |
@@ -39,8 +39,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | otraç | otrug | ada |  |
-| &nbsp;&nbsp;**Oğur kolu** | utrav | otrug ↑ | *utrav* (otruğ) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | utrav | utrav | utrav | utrav |
+| &nbsp;&nbsp;**Oğur kolu** | utrav | *ută* (adağ) | *utrav* (otruğ) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | utrav | *utrav* (otruğ) | utrav | utrav |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | utrav | utrav | utrav | utrav |
 | &nbsp;&nbsp;**Ortak Türkçe** | ortuluk | otrug | ada |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | ortuluk ↑ | otrug ↑ | ada ↑ |  |
@@ -134,7 +134,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Kol | Dil | Ağız | adağ | otruğ | aral (alıntı:mn) | ayrımkan |
 |---|---|---|---|---|---|---|
-| Oğur kolu | Çuvaşça |  |  | utrav (ödünç: tat) |  |  |
+| Oğur kolu | Çuvaşça |  | ută (tercih 0.5) | utrav (ödünç: tat) |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | ada |  |  |  |
 | Oğuz kolu | Gagavuzca |  | ada |  |  |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | ada |  |  |  |

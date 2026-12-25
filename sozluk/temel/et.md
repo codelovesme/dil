@@ -5,7 +5,7 @@
 - **Anlam:** Yapmak, etmek.
 - **İngilizce:** do, make
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [et](../kok/et.md) | türkçe | 0.08 (*et*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~165 milyon (%85, *et*) | *ẹt- |
-| [kıl](../kok/kıl.md) | türkçe | -0.18 (*kıl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~101 milyon (%52, *kil*) | *kïl- |
-| [yasa](../kok/yasa.md) | türkçe | -0.13 (*yasa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~111 milyon (%57, *yasa*) | *yasa- |
+| [et](../kok/et.md) | türkçe | 0.24 (*et*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~165 milyon (%85, *et*) | *ẹt- |
+| [kıl](../kok/kıl.md) | türkçe | -0.04 (*kıl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~101 milyon (%52, *kil*) | *kïl- |
+| [yasa](../kok/yasa.md) | belirsiz | seçilemez | | | |  |
 | [işle](../kok/işle.md) | türkçe | -0.43 (*eşlä*) | Çuvaşça %0 | Başkurtça (1 hat) | ~67 milyon (%34, *eşlä*) |  |
 | [oñor](../kok/oñor.md) | türkçe | -0.40 (*oñor*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *oñor*) |  |
 | [yap](../kok/yap.md) | türkçe | -0.47 (*yap*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~105 milyon (%54, *yap*) | *yap- |
@@ -33,7 +33,7 @@
 
 - ⚠ **Canlandırma:** *et* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
-**Büyük topluluklarda *et* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkmence %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Kırgızca %0, Özbekçe %0, Sahaca %0, Tuvaca %0, Uygurca %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Kumukça %100, Karaçay-Malkarca %100, Sibirya Tatarcası %100.
+**Büyük topluluklarda *et* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kazakça %0, Kırgızca %0, Özbekçe %0, Sahaca %0, Tuvaca %0, Türkmence %50, Karakalpakça %50, Uygurca %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Kumukça %100, Karaçay-Malkarca %100, Sibirya Tatarcası %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -45,11 +45,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | *tu* (tu) | *tu* (tu) | *tu* (tu) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | tu | tu | tu | tu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tu | tu | tu | tu |
-| &nbsp;&nbsp;**Ortak Türkçe** | et | *et* (et) | et |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | et | kıl | et |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *şa* (şa) | *şa* (şa) | *şa* (şa) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | şa | şa | şa | şa |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | et | *yasa* (yasa) | et |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | et | *et* (et) | et |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | et | *et* (et) | et |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | et | et | et |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | et | et | et |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | et |
@@ -60,55 +60,55 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | et ↑ | et ↑ | et ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | et ↑ | yasa ↑ | et ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | et ↑ | yasa ↑ | et ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *yasa* (yasa) | yasa | *yasa* (yasa) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | yasa | yasa | yasa | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yasa | yasa | yasa | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yasa ↑ | yasa ↑ | yasa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *yasa* (yasa) | yasa | *yasa* (yasa) | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *jasa* (yasa) | et | *jasa* (yasa) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *eşlä* (işle) | *eşlä* (işle) | yasa |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | *yasa* (yasa) | *yasa* (yasa) | yasa | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yasa | yasa | yasa | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | eşlä | eşlä | *eşlä* (işle) | eşlä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | et ↑ | et ↑ | et ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | et ↑ | et ↑ | et ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | et | et | et |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | et | et | et | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | et ↑ | et ↑ | et ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | et ↑ | et ↑ | et ↑ | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | et | *et* (et) | et |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *eşlä* (işle) | *eşlä* (işle) | *eşlä* (işle) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | eşlä ↑ | eşlä ↑ | eşlä ↑ | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eşlä ↑ | eşlä ↑ | eşlä ↑ | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | eşlä | eşlä | eşlä | eşlä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eşlä | eşlä | eşlä | eşlä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *et* (et) | et | *et* (et) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *yap* (yap) | *yap* (yap) | *yap* (yap) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | yap | yap | yap | yap |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | et | et | et |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *yap* (yap) | et | *yap* (yap) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | yap | *yap* (yap) | yap | yap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yap | yap | yap | yap |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *yasa* (yasa) | *yasa* (yasa) | *yasa* (yasa) | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yasa | yasa | yasa | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | yap ↑ | yap ↑ | yap ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | yap ↑ | yap ↑ | yap ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *kıl* (kıl) | *kıl* (kıl) | *et* (et) | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kıl | kıl | *kıl* (kıl) | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | yap ↑ | et ↑ | yap ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | yap ↑ | et ↑ | yap ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | et | et | et |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | et |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | jasa | *jasa* (yasa) | jasa |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | jasa | jasa | jasa | jasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jasa | jasa | jasa | jasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | jasa | jasa | jasa | jasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jasa | jasa | jasa | jasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | yasa | yasa | yasa | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yasa | yasa | yasa | yasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | *et* (et) | *et* (et) | *et* (et) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | et | et | et |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | et ↑ | et ↑ | et ↑ | jasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et ↑ | et ↑ | et ↑ | jasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | et | et | et | jasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | jasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | et | et | et | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | yasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | et | et | et |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et ↑ | et ↑ | et ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | et | et | et | et |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | jasa | et | jasa |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | jasa | *jasa* (yasa) | jasa | jasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jasa | jasa | jasa | jasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *et* (et) | et | *et* (et) | et |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | et | et | et |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | et ↑ | et ↑ | et ↑ | jasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et ↑ | et ↑ | et ↑ | jasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | et |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *kil* (kıl) | *kil* (kıl) | *kil* (kıl) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *kil* (kıl) | kıl | *kil* (kıl) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | kil | kil | kil | kil |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kil | kil | kil | kil |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *ät* (et) | *ät* (et) | *ät* (et) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | ät | ät | ät | ät |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ät | ät | ät | ät |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | ät ↑ | ät ↑ | ät ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *kıl* (kıl) | et | *kıl* (kıl) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *kıl* (kıl) | *et* (et) | *kıl* (kıl) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *oñor* (oñor) | *oñor* (oñor) | *oñor* (oñor) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | oñor | oñor | oñor | oñor |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | oñor | oñor | oñor | oñor |
@@ -119,55 +119,55 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | kıl | kıl | kıl |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | kıl | kıl | kıl | kıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kıl | kıl | kıl | kıl |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | *çaasa* (yasa) | *çaasa* (yasa) | *çaasa* (yasa) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | çaasa | çaasa | çaasa | çaasa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | çaasa ↑ | çaasa ↑ | çaasa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | çaasa ↑ | çaasa ↑ | çaasa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *it* (et) | it | *it* (et) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | kıl | kıl | kıl |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | kıl | kıl | kıl | çaasa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | kıl ↑ | kıl ↑ | kıl ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | kıl ↑ | kıl ↑ | kıl ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *et* (et) | et | *it* (et) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | it | it | it | it |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | it | it | it | it |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | et | et | et | et |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | ät | ät | ät | ät |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ät | ät | ät | ät |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | it ↑ | it ↑ | it ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | *taza* (yasa) | *taza* (yasa) | *taza* (yasa) | taza |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | taza | taza | taza | taza |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | et ↑ | et ↑ | it ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | *kıl* (kıl) | *kıl* (kıl) | et | taza |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kıl | kıl | *kıl* (kıl) | taza |
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | et | kıl | yasa | işle | oñor | yap | tu | şa |
+| Kol | Dil | Ağız | et | kıl | yasa (belirsiz) | işle | oñor | yap | tu | şa |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  |  |  |  |  | tu |  |
 | Halaç kolu | Halaçça |  |  |  |  |  |  |  |  | şa |
 | Oğuz kolu | Türkiye Türkçesi |  | et |  |  |  |  |  |  |  |
 | Oğuz kolu | Gagavuzca |  | et |  |  |  |  |  |  |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | et |  |  |  |  |  |  |  |
-| Oğuz kolu | Türkmence |  |  |  | yasa |  |  |  |  |  |
+| Oğuz kolu | Türkmence |  | et (tercih 0.5) |  | yasa |  |  |  |  |  |
 | Oğuz kolu | Salarca |  |  |  | yasa |  |  |  |  |  |
 | Kıpçak kolu | Tatarca |  |  |  | yasa |  |  |  |  |  |
 | Kıpçak kolu | Başkurtça |  |  |  |  | eşlä |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  |  |  |  |  |  | yap |  |  |
-| Kıpçak kolu | Karayca |  |  |  | yasa |  |  |  |  |  |
+| Kıpçak kolu | Karayca |  | et (tercih 0.5) | kıl (tercih 0.5) | yasa |  |  |  |  |  |
 | Kıpçak kolu | Kumukça |  | et |  |  |  |  |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | et |  |  |  |  |  |  |  |
 | Kıpçak kolu | Kazakça |  |  |  | jasa |  |  |  |  |  |
-| Kıpçak kolu | Karakalpakça |  |  |  | jasa |  |  |  |  |  |
-| Kıpçak kolu | Nogayca |  |  |  | yasa |  |  |  |  |  |
-| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | et |  |  |  |  |  |  |  |
+| Kıpçak kolu | Karakalpakça |  | et (tercih 0.5) |  | jasa |  |  |  |  |  |
+| Kıpçak kolu | Nogayca |  | et (tercih 0.5) |  | yasa |  |  |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | et | kıl (tercih 0.5) |  |  |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  |  |  | jasa |  |  |  |  |  |
 | Kıpçak kolu | Güney Altayca |  | et |  |  |  |  |  |  |  |
 | Karluk kolu | Özbekçe |  |  | kil |  |  |  |  |  |  |
-| Karluk kolu | Uygurca |  | ät |  |  |  |  |  |  |  |
+| Karluk kolu | Uygurca |  | ät | kil (tercih 0.5) |  |  |  |  |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  |  |  | oñor |  |  |  |
 | Sibirya kolu | Dolganca |  |  |  |  |  | oñor |  |  |  |
 | Sibirya kolu | Sarı Uygurca |  | et |  |  |  |  |  |  |  |
 | Sibirya kolu | Tuvaca |  |  | kıl |  |  |  |  |  |  |
-| Sibirya kolu | Tofaca |  |  |  | çaasa |  |  |  |  |  |
+| Sibirya kolu | Tofaca |  |  | kıl (tercih 0.5) | çaasa |  |  |  |  |  |
 | Sibirya kolu | Hakasça |  | it |  |  |  |  |  |  |  |
 | Sibirya kolu | Şorca |  | et |  |  |  |  |  |  |  |
 | Sibirya kolu | Çulımca |  | ät |  |  |  |  |  |  |  |
-| Sibirya kolu | Kuzey Altayca |  |  |  | taza |  |  |  |  |  |
+| Sibirya kolu | Kuzey Altayca |  | et (tercih 0.5) | kıl (tercih 0.5) | taza |  |  |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *kıl*; Kuman-Kıpçakça *et*.
+**Tarihî tanıklar:** Eski Türkçe *kıl*; Karahanlıca *et*; Karahanlıca *kıl*; Kuman-Kıpçakça *et*; Kuman-Kıpçakça *kıl*; Eski Anadolu Türkçesi *kıl*; Harezm Türkçesi ve Çağatayca *et*; Harezm Türkçesi ve Çağatayca *kıl*.
 

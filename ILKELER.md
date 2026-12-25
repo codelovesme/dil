@@ -671,7 +671,7 @@ eski tanığın yüzyılı gösterilir. Dizin: [`sozluk/SOZLUK.md`](sozluk/SOZLU
 ## 15. Yöntem sürümü
 
 **Sürüm 1 — 2026-11-13** (197 kavramda yapılan ilk büyük gözden geçirmeden
-sonra; bkz. [`GOZDEN-GECIRME.md`](GOZDEN-GECIRME.md)).
+sonra; bkz. [`GOZDEN-GECIRME-1.md`](GOZDEN-GECIRME-1.md)).
 
 **Sürüm 2 — 2026-12-25** (477 kayıtta yapılan ikinci büyük gözden geçirmeden sonra;
 bkz. [`GOZDEN-GECIRME.md`](GOZDEN-GECIRME.md)). Değişen kurallar:

@@ -1,0 +1,18 @@
+# Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
+kok: kisi-karı
+anlam: karı, evli kadın
+koken: türkçe
+kavramlar:
+- kari
+etimoloji: Eski Türkçe kisi, Dîvân'da kis 'karı' (Clauson). Yazısı kişi 'insan' ile kolay karıştığından
+  sonraki metinlerde ve sözlüklerde kişi diye de okunur; Clauson ikisini ayrı söz sayar. Bugün yaşamıyor.
+kaynak: clauson; dankoff-kelly
+
+taniklar:
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: kisi, atif: 'Clauson 1972, madde kisi; Irk Bitig 29; U III 81; Suv. 554', anlam: karı, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: kişi, atif: 'Wilkens 2021, madde 2 kiši (Frau, Ehefrau)', anlam: karı, not: Clauson'a göre asıl okunuş kisi., denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: kisi, atif: 'Dankoff & Kelly 1985, dizin, madde kis 166 ''wife''; Clauson 1972, madde kis (Kaş. I 329)', anlam: karı, not: Kis ~ kisi., denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: kisi, atif: 'Clauson 1972, madde kisi; KB 4479 ve sonrası', anlam: karı, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+
+yok: {}
+tarihi_yok: {}

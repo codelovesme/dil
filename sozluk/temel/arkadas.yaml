@@ -60,7 +60,6 @@ kokler:
   kaynak: elegant-lexicon; dankoff-kelly; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium; wiktionary-sozluk
   not: Tanıklar sözlük maddesinde (sozluk/kok/yoldaş.yaml).
   tarihi:
-    xqa: yoldaş
     eski-anadolu: yoldaş
     chg: yoldaş
   bicimler:
@@ -94,6 +93,9 @@ kokler:
       bicim: yultaş
       tercih: 0.5
       odunc: tat
+    aze:
+      bicim: yoldaş
+      tercih: 0.5
 - kok: koldaş
   koken: türkçe
   kaynak: clauson; dankoff-kelly; abuska-atalay; yeni-tarama-sozlugu; apertium
@@ -127,8 +129,9 @@ kokler:
       tercih: 0.5
 - kok: yağuk
   koken: türkçe
+  ana_turkce: '*yaguk'
   kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir;
-    nehcul-feradis-eckmann; toparli-kipcak; wiktionary-sozluk
+    nehcul-feradis-eckmann; toparli-kipcak; wiktionary-sozluk; wiktionary-madde; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/yağuk.yaml).
   bicimler:
     kum:
@@ -174,8 +177,8 @@ kokler:
       bicim: nökör
       tercih: 0.5
 - kok: nancı
-  koken: belirsiz
-  kaynak: apertium; wiktionary-sozluk
+  koken: alıntı:mn
+  kaynak: apertium; wiktionary-sozluk; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/nancı.yaml).
   bicimler:
     kjh: nancı
@@ -206,8 +209,8 @@ kokler:
       bicim: şuyox
       tercih: 0.5
 - kok: ağine
-  koken: belirsiz
-  kaynak: wiktionary-sozluk; apertium
+  koken: türkçe
+  kaynak: wiktionary-sozluk; apertium; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/ağine.yaml).
   bicimler:
     uig:

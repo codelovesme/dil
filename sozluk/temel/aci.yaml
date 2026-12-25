@@ -6,7 +6,9 @@ kokler:
 - kok: açığ
   koken: türkçe
   ana_turkce: '*ačïg'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann;
+    toparli-kipcak; starling; apertium; northeuralex; wiktionary-sozluk; cuvasca-etimoloji; clauson; wilkens-eski-uygurca;
+    wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/açığ.yaml).
   tarihi:
     qwm: açı

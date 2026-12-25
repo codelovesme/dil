@@ -10,20 +10,20 @@ Parantezde o dildeki örnek sayısı var. Kural için en az 8 örnek ve üçte i
 
 | Soru | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı |
 |---|---|---|---|
-| Geniş ön ünlü | **e** (101), ä (13) | kural yok: e (106), ä (16) | **e** (108), ä (9) |
-| Kısa ĕ (Çuvaşça biçimlerde) | **e** (101), ĕ (0) | **e** (106), ĕ (0) | **e** (108), ĕ (0) |
-| Kısa ă (Çuvaşça biçimlerde) | **a** (217), ă (0) | **a** (184), ă (0) | **a** (219), ă (0) |
-| Hırıltılı x | **k** (179), x (0) | **k** (178), x (0) | **k** (189), x (1) |
+| Geniş ön ünlü | **e** (101), ä (13) | kural yok: e (103), ä (16) | **e** (108), ä (9) |
+| Kısa ĕ (Çuvaşça biçimlerde) | **e** (101), ĕ (0) | **e** (103), ĕ (0) | **e** (108), ĕ (0) |
+| Kısa ă (Çuvaşça biçimlerde) | **a** (215), ă (0) | **a** (185), ă (0) | **a** (219), ă (0) |
+| Hırıltılı x | **k** (179), x (1) | **k** (174), x (0) | **k** (189), x (1) |
 | Dudak ünsüzü v / w | **v** (6), w (3) | kural yok: v (6), w (0) | **v** (10), w (3) |
-| Kelime başında k- / h- | **k-** (88), h- (0) | **k-** (88), h- (0) | kural yok: k- (90), h- (0) |
-| Kelime başında t- / d- | **t-** (54), d- (4) | **t-** (56), d- (1) | kural yok: t- (47), d- (13) |
-| Kelime başında k- / g- | **k-** (88), g- (1) | **k-** (88), g- (0) | kural yok: k- (90), g- (3) |
-| Kelime başında b- / p- | **b-** (50), p- (0) | **b-** (54), p- (0) | **b-** (50), p- (1) |
-| Kelime başında y- / j- | **y-** (59), j- (2) | **y-** (58), j- (0) | **y-** (59), j- (0) |
+| Kelime başında k- / h- | **k-** (89), h- (0) | **k-** (86), h- (0) | kural yok: k- (90), h- (0) |
+| Kelime başında t- / d- | **t-** (54), d- (4) | **t-** (57), d- (1) | kural yok: t- (47), d- (13) |
+| Kelime başında k- / g- | **k-** (89), g- (1) | **k-** (86), g- (0) | kural yok: k- (90), g- (3) |
+| Kelime başında b- / p- | **b-** (50), p- (0) | **b-** (55), p- (0) | **b-** (50), p- (1) |
+| Kelime başında y- / j- | **y-** (58), j- (2) | **y-** (59), j- (0) | **y-** (59), j- (0) |
 | Kelime başında ç- / j- | **ç-** (8), j- (0) | kural yok: ç- (6), j- (0) | **ç-** (8), j- (1) |
 | Yan yana iki ünlü | **yok** (437), var (5) | **yok** (442), var (0) | **yok** (441), var (1) |
-| Kalınlık-incelik uyumu | **uyar** (249), uymaz (7) | **uyar** (255), uymaz (1) | **uyar** (257), uymaz (4) |
-| o, u, ö, ü'den sonraki dar ünlü | **u/ü** (45), ı/i (6) | kural yok: u/ü (52), ı/i (16) | **u/ü** (53), ı/i (3) |
+| Kalınlık-incelik uyumu | **uyar** (248), uymaz (7) | **uyar** (255), uymaz (1) | **uyar** (257), uymaz (4) |
+| o, u, ö, ü'den sonraki dar ünlü | **u/ü** (45), ı/i (6) | kural yok: u/ü (53), ı/i (16) | **u/ü** (53), ı/i (3) |
 | a, ı, e, i'den sonraki dar ünlü | **ı/i** (85), u/ü (4) | kural yok: ı/i (84), u/ü (21) | **ı/i** (82), u/ü (1) |
 | a'dan sonra, arada b, p, m, v varsa | kural yok: ı (5), u (1) | kural yok: ı (4), u (2) | kural yok: ı (5), u (3) |
 | Çok heceli kelimede eski sondaki -ğ/-g | **korunur** (11), düşer (4) | **korunur** (19), düşer (1) | **düşer** (13), korunur (1) |
@@ -38,7 +38,7 @@ Birleşik kelimelerde (bugün, hangi, karakuş…) ünlü uyumu aranmaz. Ekler g
 
 ## En çok topluluğun kullandığı
 
-442 kelimenin 49 tanesinde okunuş seçilen biçimden farklı; kalanlarda ikisi aynı. Seçilen biçimler yerinde durur.
+442 kelimenin 50 tanesinde okunuş seçilen biçimden farklı; kalanlarda ikisi aynı. Seçilen biçimler yerinde durur.
 
 ## Ana Türkçe tahmini
 

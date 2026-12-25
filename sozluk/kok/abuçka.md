@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *abučka
 - **Köken:** türkçe
 - **Kavramlar:** [koca](../temel/koca.yaml)
-- **Etimoloji:** Ana Türkçe *abučka 'koca, yaşlı adam' (Wiktionary, упӑшка ve ашак maddeleri). Tatarintsev (ашак maddesi) Tuvaca aşak ile Kırgızca abışka gibi biçimleri aba sözüne bağlar.
+- **Etimoloji:** Ana Türkçe *abučka (Wiktionary, упӑшка maddesi). En eski biçim avıçga 'yaşlı adam' (Eski Uygurca, Dîvân; Clauson). ESTJa (I 58-60) aba 'baba, ata' sözünden küçültme sayar ve 'koca' anlamını geç bulur; Tatarintsev de Tuvaca aşak sözünü aba'ya bağlar.
 - **En eski tanık:** günümüz
 
 ## Kapsam

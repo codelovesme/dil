@@ -5,7 +5,7 @@
 - **Anlam:** yardım
 - **Köken:** belirsiz
 - **Kavramlar:** [yardim](../temel/yardim.yaml)
-- **Etimoloji:** Kaynaklar ayrılıyor: Clauson (madde yartım) ve ESTJa IV 142-143'e göre çoğu araştırmacı Farsça yār 'dost' sözünden türetir; az tanıklı bir *yar- fiili de önerilmiştir (Wiktionary, yardım).
+- **Etimoloji:** Kaynaklar kök dilinde ayrılıyor. ESTJa (IV 142-143) araştırmacıların çoğunun Farsça yār 'dost, yardımcı' sözünden türettiğini yazar; Clauson (madde yartım) ve Räsänen (s. 190) da böyle düşünür. Vámbéry ve Eren sözü Türkçe yar- 'yararlı olmak' fiiline bağlar. Uzlaşma olmadığı için belirsiz yazıldı.
 - **En eski tanık:** 13. yy
 
 ## Kapsam

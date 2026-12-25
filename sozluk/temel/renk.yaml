@@ -6,7 +6,7 @@ kokler:
 - kok: tüs
   koken: türkçe
   ana_turkce: '*tǖs'
-  kaynak: elegant-lexicon
+  kaynak: elegant-lexicon; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/tüs.yaml).
   bicimler:
     bak: tös

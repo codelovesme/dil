@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *čAm
 - **Köken:** belirsiz
 - **Kavramlar:** [ofkelen](../temel/ofkelen.yaml)
-- **Etimoloji:** StarLing'e göre biçimlerin en azından bir kısmı Çinceden gelebilir.
+- **Etimoloji:** Eski Uygurca çam 'dava, itiraz' (Clauson s. 421; Wilkens 2021, 'çekişme, itiraz') ve türevi çamla- ile ilgili görünür. StarLing biçimlerin en azından bir kısmının Çinceden gelebileceğini yazar; kesinleşmiş değildir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

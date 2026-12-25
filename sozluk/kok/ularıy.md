@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`ularıy.yaml`](ularıy.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** değişmek (Sahaca)
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [degis](../temel/degis.yaml)
-- **Etimoloji:** Sahaca уларый-; Moğolca alıntı olabilir, okunan kaynaklar kökenini vermiyor.
+- **Etimoloji:** Moğolca ulari- 'değişmek' fiilinden (Räsänen s. 513). Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

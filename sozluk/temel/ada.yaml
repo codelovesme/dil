@@ -6,7 +6,7 @@ kokler:
 - kok: adağ
   koken: türkçe
   ana_turkce: '*ātag'
-  kaynak: rasanen; northeuralex; elegant-lexicon; tdk-portal; nisanyan; wiktionary-madde
+  kaynak: rasanen; northeuralex; elegant-lexicon; tdk-portal; nisanyan; wiktionary-madde; starling; cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/adağ.yaml).
   tarihi:
     qwm: atov
@@ -25,6 +25,10 @@ kokler:
     kaz:
       bicim: atau
       tercih: 0.25
+    chv:
+      bicim: ută
+      tercih: 0.5
+      miras: true
 - kok: otruğ
   koken: türkçe
   ana_turkce: '*otrug'

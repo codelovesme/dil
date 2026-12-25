@@ -40,7 +40,8 @@ kokler:
   ana_turkce: '*ačïg'
   kayma: acı (Clauson; StarLing); 'öfke' sonradan.
   kaynak: savelyev-turkic; gronbech-kuman; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann;
-    toparli-kipcak; starling; apertium; northeuralex; wiktionary-sozluk
+    toparli-kipcak; starling; apertium; northeuralex; wiktionary-sozluk; cuvasca-etimoloji; clauson; wilkens-eski-uygurca;
+    wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/açığ.yaml).
   bicimler:
     kaz: aşulan
@@ -107,7 +108,7 @@ kokler:
 - kok: çam
   koken: belirsiz
   ana_turkce: '*čAm'
-  kaynak: starling
+  kaynak: starling; clauson; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/çam.yaml).
   bicimler:
     nog: şamlan

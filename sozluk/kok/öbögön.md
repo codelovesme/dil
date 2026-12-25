@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`öbögön.yaml`](öbögön.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** koca
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [koca](../temel/koca.yaml)
-- **Etimoloji:** Altayca öbögön 'koca, yaşlı adam'. Räsänen (s. 34) Uygurca äbügän 'ata, dede' sözünü verir. Moğolca övgön 'yaşlı adam' ile aynı görünür; alıntı olduğunu söyleyen bir kaynağa ulaşılamadı.
+- **Etimoloji:** Moğolca ebügen 'yaşlı adam' sözünden (Räsänen s. 34; Moğolca söz için Wiktionary, өвгөн maddesi). Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -81,6 +81,12 @@ kokler:
     uzb:
       bicim: iñiçka
       tercih: 0.5
+    kaz:
+      bicim: jeñeşke
+      tercih: 0.5
+    kim:
+      bicim: niñge
+      tercih: 0.5
 - kok: sinnyiges
   koken: türkçe
   kaynak: savelyev-turkic

@@ -216,6 +216,7 @@ def _baslik(metin: str, yedek: str) -> str:
 def site_json(ciktilar: dict[Path, str], kavramlar, agac, hedefler, b, maddeler) -> str:
     sabit = [("README.md", "Proje", "proje"), ("ILKELER.md", "İlkeler", "ilke"),
              ("sozluk/SIRA.md", "Çalışma sırası", "dizin"), ("GOZDEN-GECIRME.md", "Gözden geçirme", "proje"),
+             ("GOZDEN-GECIRME-1.md", "Gözden geçirme 1", "proje"),
              ("ORGU.md", "Örgü denetimi", "proje"), ("uygulama/CEVIRI.md", "Çeviri planı", "proje"),
              ("ceviri/README.md", "Çeviri ölçümü", "proje"), ("ceviri/KOPYA.md", "Çevirisiz örtüşme", "proje"),
              ("ceviri/TERIM.md", "Terim listesi ölçümü", "proje"),

@@ -6,7 +6,8 @@ kokler:
 - kok: yap
   koken: türkçe
   ana_turkce: '*yap-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; northeuralex; tdk-portal; nisanyan; gronbech-kuman; yeni-tarama-sozlugu; clauson;
+    dankoff-kelly; elegant-lexicon; wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/yap.yaml).
   tarihi:
     qwm: yap

@@ -13,6 +13,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [dün](../temel/dun.md) | En çok topluluğun kullandığı | tünegün | tünegün |
+| [dün](../temel/dun.md) | Ana Türkçe tahmini | tünekün | tünekün |
 | [dün](../temel/dun.md) | En çok kişinin anladığı | tünegün | tünegün |
 
 ## Kapsam

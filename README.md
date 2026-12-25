@@ -44,7 +44,7 @@ AGIRLIKLAR.md       üç hedefin ağırlık tabloları (üretilir)
 KARSILASTIRMA.md    her kavram için üç hedefin seçimi (üretilir)
 SES.md              üç dilin kendi ses kuralları (üretilir)
 ORGU.md             örgünün veriden denetimi (araclar/orgu.py --yaz ile üretilir)
-GOZDEN-GECIRME.md   büyük gözden geçirme raporu (yöntem sürüm 1)
+GOZDEN-GECIRME.md   son büyük gözden geçirme raporu (yöntem sürüm 2); birincisi GOZDEN-GECIRME-1.md
 kaynaklar/          kaynak sözlüğü: ~170 kaynak, ihtiyaca ve dile göre (KAYNAKLAR.md)
 sozluk/SIRA.md      kelimelerin çalışma sırası (sıklığa göre)
 sozluk/temel/       temel söz varlığı: her kavram için bir dosya (seçim)
@@ -61,6 +61,8 @@ araclar/capraz_dogrula.py  tanıkları Apertium, Tatoeba, UD ve ASJP ile çapraz
 araclar/kaynak_indir.py  araştırma kaynaklarını indirir (_kaynak/, git'e girmez)
 araclar/kelime_ara.py    bir kavramı ya da biçimi bütün kaynaklarda arar
 araclar/kelime_ekle.py   araştırma paketini ve kaynak iddialarını sınar, sözlüğe yazar
+araclar/kelime_onar.py   sözlükteki kavramları düzeltir; aynı sınamadan geçer
+araclar/gozden.py   gözden geçirmede bakılacak yerler: seçimi değiştiren belirsiz kökler ve tek kaynaklı tanıklar
 araclar/surum_kaydet.py  kaynak dosyalarının tarih ve parmak izi kaydı (kaynaklar/surumler.yaml)
 araclar/orgu.py     örgüyü veriden ölçer, ag.yaml'daki boşlukları doldurur (gözden geçirmelerde)
 araclar/yayinla.py  bütün okunur çıktılar: kavram ve kök sayfaları, dizinler, cikti/site.json, cikti/sozluk.json

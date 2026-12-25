@@ -12,17 +12,17 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kömäk** | kömek | [kömek](../kok/kömek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kömek** | kömek | [kömek](../kok/kömek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **boluş** | boluş | [boluş](../kok/boluş.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kömek** | kömek | [kömek](../kok/kömek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [boluş](../kok/boluş.md) (seviye 0), [kömek](../kok/kömek.md) (seviye 0), [basut](../kok/basut.md) (seviye 0), [yardım](../kok/yardım.md) (seviye 0), [duza](../kok/duza.md) (seviye 0), [medet](../kok/medet.md) (seviye 0), [bañna](../kok/bañna.md) (seviye 0), [momoçı](../kok/momoçı.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [boluş](../kok/boluş.md) | türkçe | -0.01 (*boluş*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~104 milyon (%53, *boluş*) |  |
+| [boluş](../kok/boluş.md) | türkçe | -0.01 (*boluş*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~104 milyon (%53, *boluş*) |  |
 | [kömek](../kok/kömek.md) | türkçe | 0.11 (*kömäk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~130 milyon (%67, *kömek*) | *kömek |
 | [basut](../kok/basut.md) | türkçe | seçilemez | | | |  |
 | [yardım](../kok/yardım.md) | belirsiz | seçilemez | | | |  |
@@ -31,7 +31,6 @@
 | [bañna](../kok/bañna.md) | belirsiz | seçilemez | | | |  |
 | [momoçı](../kok/momoçı.md) | belirsiz | seçilemez | | | |  |
 
-- ⚠ Çuvaşça'daki *boluş* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ Halaçça'daki *kömek* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ **Canlandırma:** *kömek* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -43,11 +42,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kömäk | kömek | kömek |  |
-| &nbsp;&nbsp;**Oğur kolu** | *pulăş* (boluş) | kömek ↑ | *pulăş* (boluş) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pulăş | *pulăş* (boluş) | pulăş | pulăş |
+| **Türk dilleri** | kömäk | boluş | kömek |  |
+| &nbsp;&nbsp;**Oğur kolu** | *pulăş* (boluş) | pulăş | *pulăş* (boluş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pulăş | pulăş | pulăş | pulăş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pulăş | pulăş | pulăş | pulăş |
-| &nbsp;&nbsp;**Ortak Türkçe** | kömäk | kömek | kömek |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kömäk | *kömek* (kömek) | kömek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kömäk | kömek ↑ | kömäk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kömäk | kömäk | kömäk | kömäk |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | kömek | kömek | kömäk |  |

@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [yuka](../kok/yuka.md) | türkçe | 0.79 (*yuka*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~131 milyon (%68, *yuka*) | *yuka |
-| [ince](../kok/ince.md) | türkçe | -0.08 (*inçe*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~147 milyon (%76, *ince*) | *inčge |
+| [ince](../kok/ince.md) | türkçe | -0.06 (*şinşe*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~147 milyon (%76, *ince*) | *inčge |
 | [sinnyiges](../kok/sinnyiges.md) | türkçe | -0.39 (*sinnyiges*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *sinnyiges*) |  |
 
 **Büyük topluluklarda *yuka* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Sahaca %0, Çuvaşça %81, Tuvaca %81, Kırım Tatarcası %90, Özbekçe %90, Uygurca %90, Başkurtça %94, Karaçay-Malkarca %94, Kazakça %94, Karakalpakça %94, Kırgızca %94, Türkmence %100, Tatarca %100.
@@ -79,15 +79,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | cuka ↑ | iñiçke ↑ | cuka ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | cuka | *cuka* (yuka) | cuka | cuka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | cuka | cuka | cuka | cuka |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | juka | juka | juka |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | juka | juka | juka | juka |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | juka | *jeñeşke* (ince) | juka |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | juka | *juka* (yuka) | juka | juka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | juka | juka | juka | juka |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | juka | juka | juka | juka |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | juka | *juka* (yuka) | juka | juka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | juka | juka | juka | juka |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | yuka | yuka | yuka | yuka |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | yuka | *yuka* (yuka) | yuka | yuka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yuka | yuka | yuka | yuka |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | juka ↑ | juka ↑ | juka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | juka ↑ | juka ↑ | juka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | juka ↑ | jeñeşke ↑ | juka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | juka ↑ | jeñeşke ↑ | juka ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | juka | juka | juka |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | juka | juka | juka | juka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | juka | juka | juka | juka |
@@ -107,14 +107,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | hinnyiges | hinnyiges | hinnyiges | hinnyiges |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | yuka | çuğa | çuğa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | yuka | yuka | yuka | yuka |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | çuğa | çuğa | çuğa |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | çuğa | *çiñge* (ince) | çuğa |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | çuğa | *çiñge* (ince) | çuğa |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | çuğa | çiñge | çuğa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | çuğa | *çuğa* (yuka) | çuğa | çuğa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çuğa | çuğa | çuğa | çuğa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | çuğa | çuğa | çuğa |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | çuğa | çuğa | çuğa | çuğa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | çuğa ↑ | çuğa ↑ | çuğa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | çuğa ↑ | çuğa ↑ | çuğa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | çuğa | niñge | çuğa |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | çuğa | *çuğa* (yuka) | çuğa | çuğa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | çuğa ↑ | niñge ↑ | çuğa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | çuğa ↑ | niñge ↑ | çuğa ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | çuğa | çuğa | çuğa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | çuğa | çuğa | çuğa | çuğa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çuğa | çuğa | çuğa | çuğa |
@@ -141,7 +141,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kırım Tatarcası |  | yufka | ince (tercih 0.5) |  |
 | Kıpçak kolu | Karayca |  |  | inçke |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | cuka | iñiçke (tercih 0.5) |  |
-| Kıpçak kolu | Kazakça |  | juka |  |  |
+| Kıpçak kolu | Kazakça |  | juka | jeñeşke (tercih 0.5) |  |
 | Kıpçak kolu | Karakalpakça |  | juka | jiñişke (tercih 0.5) |  |
 | Kıpçak kolu | Nogayca |  | yuka | yiñişke (tercih 0.5) |  |
 | Kıpçak kolu | Kırgızca |  | juka | içke (tercih 0.5) |  |
@@ -152,7 +152,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Dolganca |  |  |  | hinnyiges |
 | Sibirya kolu | Sarı Uygurca |  | yuka |  |  |
 | Sibirya kolu | Tuvaca |  | çuğa | çiñge (tercih 0.5) |  |
-| Sibirya kolu | Tofaca |  | çuğa |  |  |
+| Sibirya kolu | Tofaca |  | çuğa | niñge (tercih 0.5) |  |
 | Sibirya kolu | Hakasça |  | çuğa | neske (tercih 0.5) |  |
 | Sibirya kolu | Şorca |  | çuğa |  |  |
 | Sibirya kolu | Çulımca |  | çuğacaak |  |  |

@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [kalın](../kok/kalın.md) | türkçe | 0.97 (*kalın*) | Sibirya Tatarcası %0 | Ana Türkçe (2 hat) | ~187 milyon (%97, *kalın*) | *kalïŋ |
-| [yoğun](../kok/yoğun.md) | türkçe | -0.19 (*yoğon*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~87 milyon (%45, *yoğun*) |  |
+| [yoğun](../kok/yoğun.md) | türkçe | -0.17 (*yoğon*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~87 milyon (%45, *yoğun*) |  |
 | [dombay](../kok/dombay.md) | türkçe | -0.49 (*dombay*) | Çuvaşça %0 | Nogayca (1 hat) | ~94 milyon (%48, *dombay*) |  |
 
 **Büyük topluluklarda *kalın* biçiminin anlaşılırlığı:** Sibirya Tatarcası %0, Çuvaşça %80, Türkmence %90, Uygurca %90, Sahaca %90, Tuvaca %93, Kazakça %95, Özbekçe %95, Azerbaycan Türkçesi %95, Türkiye Türkçesi %100, Gagavuzca %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Karakalpakça %100, Kırgızca %100.
@@ -154,7 +154,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Karluk kolu | Uygurca |  | kelin |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | xalıñ |  |  |
 | Sibirya kolu | Sarı Uygurca |  | kalın |  |  |
-| Sibirya kolu | Tuvaca |  | kılın |  |  |
+| Sibirya kolu | Tuvaca |  | kılın | çoon (tercih 0.5) |  |
 | Sibirya kolu | Tofaca |  | hılın |  |  |
 | Sibirya kolu | Hakasça |  | xalın |  |  |
 | Sibirya kolu | Şorca |  | kalın |  |  |

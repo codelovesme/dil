@@ -6,18 +6,23 @@ kokler:
 - kok: tişi
   koken: türkçe
   ana_turkce: '*tiĺi'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; wiktionary-sozluk; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/tişi.yaml).
   tarihi:
     otk: tişi
+    xqa: tişi
+    qwm: tişi
   bicimler:
     krc: tişiriw
     cjs: tiji kiji
+    atv:
+      bicim: tiji kiji
+      tercih: 0.5
 - kok: katun
   koken: alıntı:sogd
   kaynak: savelyev-turkic
-  not: Soğdca xwatēn 'hükümdar eşi, hanım'dan (Clauson). Eski Türkçede 'kraliçe, hanım'; bugün
-    birçok dilde 'kadın, eş'. Alıntı olduğu için seçilmez.
+  not: Soğdca xwatēn 'hükümdar eşi, hanım'dan (Clauson). Eski Türkçede 'kraliçe, hanım'; bugün birçok
+    dilde 'kadın, eş'. Alıntı olduğu için seçilmez.
   tarihi:
     qwm: katun
   bicimler:
@@ -38,16 +43,25 @@ kokler:
 - kok: karı
   koken: türkçe
   ana_turkce: '*karï'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; dankoff-kelly; elegant-lexicon; northeuralex; tdk-portal; nisanyan
   not: Tanıklar sözlük maddesinde (sozluk/kok/karı.yaml).
   bicimler:
     gag: karı
+  kayma: asıl anlamı 'yaşlı'; 'kadın, karı' anlamı Oğuzcada gelişmiştir (Clauson s. 644; Nişanyan).
 - kok: ipçi
   koken: türkçe
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; elegant-lexicon; gronbech-kuman; wilkens-eski-uygurca; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/ipçi.yaml).
   bicimler:
     kjh: ipçi kizi
+    atv:
+      bicim: epçi
+      tercih: 0.5
+    cjs:
+      bicim: epçi kiji
+      tercih: 0.5
+  tarihi:
+    otk: evçi
 - kok: üy
   koken: türkçe
   kaynak: savelyev-turkic
@@ -78,5 +92,14 @@ kokler:
   not: Tanıklar sözlük maddesinde (sozluk/kok/säjdığ.yaml).
   bicimler:
     ybe: säjdığ
+- kok: urağut
+  koken: türkçe
+  kaynak: clauson
+  not: Tanıklar sözlük maddesinde (sozluk/kok/urağut.yaml).
+  bicimler: {}
+  tarihi:
+    xqa: urağut
+    chg: urağut
+    qwm: urağut
 yok: []
 tarihi_yok: []

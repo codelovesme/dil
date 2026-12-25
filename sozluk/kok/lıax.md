@@ -5,7 +5,7 @@
 - **Anlam:** kelebek
 - **Köken:** belirsiz
 - **Kavramlar:** [kelebek](../temel/kelebek.yaml)
-- **Etimoloji:** Sahaca lıax, Dolganca lax 'kelebek'. Kökeni baktığımız kaynaklarda bulunamadı.
+- **Etimoloji:** Sahaca lıax, Dolganca lax 'kelebek'. Wiktionary (лыах maddesi) Mansice loarx ile ilgili olabileceğini söyler; doğrulayan ikinci kaynak bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

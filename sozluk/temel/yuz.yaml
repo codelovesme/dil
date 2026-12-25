@@ -186,14 +186,6 @@ kokler:
     tur:
       bicim: çehre
       tercih: 0.25
-- kok: tös-yüz
-  koken: belirsiz
-  kaynak: elegant-lexicon
-  not: Tanıklar sözlük maddesinde (sozluk/kok/tös-yüz.yaml).
-  bicimler:
-    bak:
-      bicim: tös
-      tercih: 0.5
 - kok: türsün
   koken: belirsiz
   kaynak: elegant-lexicon
@@ -211,5 +203,15 @@ kokler:
     clw:
       bicim: meegis
       tercih: 0.5
+- kok: tüs
+  koken: türkçe
+  ana_turkce: '*tǖs'
+  kaynak: elegant-lexicon; rasanen; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/tüs.yaml).
+  bicimler:
+    bak:
+      bicim: tös
+      tercih: 0.5
+  kayma: asıl anlamı 'renk' (Räsänen s. 507; Wiktionary, төҫ maddesi).
 yok: []
 tarihi_yok: []

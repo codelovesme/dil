@@ -193,6 +193,12 @@ en fazla 2–3 nokta.
 
 ---
 
+# Var olan kavramı düzeltmek
+
+Sözlükteki bir kavramı elle düzenleme. Düzeltmeyi `onarim/<ad>.yaml` olarak yaz (biçimi
+`araclar/kelime_onar.py` başlığında), `--dene` ile sına, birleştiren `--yaz` ile yazar. Büyük gözden
+geçirmede bakılacak yerleri `araclar/gozden.py --belirsiz` ve `--duyarli` verir.
+
 # Bilinen tuzaklar
 
 - **StarLing** bazen 502/504 verir; `kelime_ara.py` yeniden dener. Altayca (Altay dil ailesi)

@@ -5,7 +5,7 @@
 - **Anlam:** kaburga; yan
 - **Köken:** belirsiz
 - **Kavramlar:** [kaburga](../temel/kaburga.yaml)
-- **Etimoloji:** Nişanyan Moğolca kabirga 'yan, kaburga' sözünden alıntı sayar; Wiktionary (кабырга, қабырға, kaburga maddeleri) Ana Türkçe *kapur- 'kaburga' kurar. Räsänen (s. 216) yalnız Türk biçimlerini sıralar. Eski Türkçede görülmez, Kumancada vardır. Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
+- **Etimoloji:** Kökeni tartışmalı; ESTJa (V 275-276) ortak bir görüş olmadığını yazar. Moğolcadan sayanlar: Clauson (s. 272), Doerfer (TMEN I, no. 267), Poppe, Şçerbak, Nişanyan; Räsänen (s. 216) soru işaretiyle. Dayanakları Moğolca kabisun 'kaburga' ve sözün Moğol çağından önceki Türkçe metinlerde bulunmaması. Türkçe sayanlar: Brockelmann, StarLing (*KApur-) ve Wiktionary. Uzlaşma olmadığı için belirsiz yazıldı.
 - **En eski tanık:** 14. yy
 
 ## Kapsam

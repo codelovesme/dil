@@ -5,8 +5,10 @@ koken: belirsiz
 ana_turkce: '*čAm'
 kavramlar:
 - ofkelen
-etimoloji: StarLing'e göre biçimlerin en azından bir kısmı Çinceden gelebilir.
-kaynak: starling
+etimoloji: Eski Uygurca çam 'dava, itiraz' (Clauson s. 421; Wilkens 2021, 'çekişme, itiraz') ve türevi
+  çamla- ile ilgili görünür. StarLing biçimlerin en azından bir kısmının Çinceden gelebileceğini yazar;
+  kesinleşmiş değildir.
+kaynak: starling; clauson; wilkens-eski-uygurca
 
 taniklar:
   - {dil: nog, bicim: şamlan, kaynak: starling, atif: 'StarLing turcet, *čAm', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}

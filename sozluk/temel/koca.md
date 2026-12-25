@@ -25,7 +25,7 @@
 | [er](../kok/er.md) | türkçe | 0.73 (*er*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *er*) | *ẹr |
 | [koca](../kok/koca.md) | alıntı:fa | seçilemez | | | |  |
 | [abuçka](../kok/abuçka.md) | türkçe | -0.32 (*upăşka*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~35 milyon (%18, *aşnak*) | *abučka |
-| [öbögön](../kok/öbögön.md) | belirsiz | seçilemez | | | |  |
+| [öbögön](../kok/öbögön.md) | alıntı:mn | seçilemez | | | |  |
 | [kişi](../kok/kişi.md) | türkçe | -0.39 (*kişi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~63 milyon (%32, *kişi*) | *kiĺi |
 | [küdegü](../kok/küdegü.md) | türkçe | -0.39 (*küyeö*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~92 milyon (%47, *küyöö*) | *küdegü |
 | [kergen](../kok/kergen.md) | alıntı:mn | seçilemez | | | |  |
@@ -38,6 +38,7 @@
 | [kuziğı](../kok/kuziğı.md) | belirsiz | seçilemez | | | |  |
 | [xarsı](../kok/xarsı.md) | belirsiz | seçilemez | | | |  |
 
+- ⚠ *abuçka* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'yaşlı adam'; 'koca' anlamı sonradan gelişmiştir (Clauson, madde avıçğa; ESTJa I 60). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 - ⚠ *küdegü* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'güveyi' (Clauson s. 703; Wiktionary *küdägü). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
 **Büyük topluluklarda *er* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Tuvaca %0, Tatarca %81, Başkurtça %81, Sibirya Tatarcası %83, Azerbaycan Türkçesi %88, Kaşkayca %88, Türkmence %88, Irak Türkmencesi %100, Horasan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Sahaca %100.
@@ -122,14 +123,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | är | är | är | är |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *aşak* (abuçka) | er | er |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | aşak ↑ | er ↑ | er ↑ | kuziğı |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | aşak | *aşşak* (abuçka) | *aşak* (abuçka) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | aşak | aşak | aşak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | aşak | er | *aşak* (abuçka) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | aşak | *aşak* (abuçka) | aşak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | aşak | aşak | aşak | aşak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | aşak | aşak | aşak | aşak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | aşşak | aşşak | *er* (er) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | *er* (er) | *er* (er) | er | er |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | aşşak | aşşak | *aşşak* (abuçka) | aşşak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | *er* (er) | *er* (er) | er | er |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | aşşak | er | *er* (er) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | *er* (er) | er | er | er |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | aşşak | *aşşak* (abuçka) | *aşşak* (abuçka) | aşşak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | *er* (er) | er | er | er |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *er* (er) | er | iri |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | iri | iri | iri | iri |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | iri | iri | iri | iri |
@@ -143,7 +144,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | er | koca (alıntı:fa) | abuçka | öbögön (belirsiz) | kişi | küdegü | kergen (alıntı:mn) | akay (belirsiz) | bay | ādam-koca (alıntı:ar) | yoldaş | refik (alıntı:ar) | mard (alıntı:fa) | kuziğı (belirsiz) | xarsı (belirsiz) |
+| Kol | Dil | Ağız | er | koca (alıntı:fa) | abuçka | öbögön (alıntı:mn) | kişi | küdegü | kergen (alıntı:mn) | akay (belirsiz) | bay | ādam-koca (alıntı:ar) | yoldaş | refik (alıntı:ar) | mard (alıntı:fa) | kuziğı (belirsiz) | xarsı (belirsiz) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  | upăşka |  |  |  |  |  |  |  |  |  |  |  |  |
 | Halaç kolu | Halaçça |  | här |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

@@ -13,7 +13,6 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [ekşi](../temel/eksi.md) | Ana Türkçe tahmini | ekşig | ekşig |
 | [ekşi](../temel/eksi.md) | En çok kişinin anladığı | ekşi | ekşi |
 
 ## Kapsam

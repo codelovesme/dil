@@ -5,8 +5,10 @@ koken: türkçe
 ana_turkce: '*üküš'
 kavramlar:
 - cok
-etimoloji: Eski Türkçe üküş 'çok'; Dolganca ügüs.
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+etimoloji: 'Ana Türkçe *ȫküĺ (StarLing; Wiktionary, үгүс maddesi): ük- ''yığmak'' fiilinden (Clauson).
+  Eski Türkçenin asıl ''çok'' sözü, 16. yüzyıla kadar yaygın; bugün Sahaca ve Dolganca ügüs ile Anadolu
+  ağızlarında öğüş kalmıştır.'
+kaynak: savelyev-turkic; wilkens-eski-uygurca; clauson; starling; wiktionary-madde
 
 taniklar:
   - dil: otk
@@ -17,7 +19,13 @@ taniklar:
     atif: 'clauson1972; Wilkens 2021, madde üküš'
     denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'aksenova1992, stachowski1993', bicim: ügüs, dil: dlg, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
-  - {dil: sah, bicim: elbex, kaynak: apertium; tatoeba; universal-dependencies, atif: 'apertium-sah.sah.lexc; Tatoeba metinlerinde 9 kez; UD_Yakut-YKTDT: baş biçim', not: Sahacada ügüs ve elbex. Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi., denetim: {durum: kismen, bicim: [apertium, tatoeba, universal-dependencies]}}
+  - {dil: sah, bicim: ügüs, yazi: үгүс, kaynak: starling; wiktionary-sozluk, atif: 'StarLing turcet, *ȫk-; Wiktionary, ''many'' maddesinin çeviri tablosu', anlam: çok, denetim: {durum: dogrulandi, bicim: [starling, wiktionary-sozluk], anlam: [starling, wiktionary-sozluk]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: üküş, atif: 'Clauson 1972, madde üküş; Kül Tigin Güney 6, Ongin 7', anlam: çok, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: üküş, atif: 'Clauson 1972, madde üküş (Kaş. I 62)', anlam: çok, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: üküş, atif: 'Clauson 1972, madde üküş; KB 160, 1034', anlam: çok, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, metin: Harezm Türkçesi metinleri (Clauson'a göre), kaynak: clauson, bicim: üküş, atif: 'Clauson 1972, madde üküş; Qutb 122', anlam: çok, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: üküş, atif: 'Clauson 1972, madde üküş; İd. 18', anlam: çok, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: eski-anadolu, yuzyil: 14-15, metin: Eski Anadolu Türkçesi metinleri, kaynak: clauson, bicim: üküş, atif: 'Clauson 1972, madde üküş; TTS I 561', anlam: çok, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   sty-baraba: yerine köp (köp)

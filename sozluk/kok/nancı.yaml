@@ -1,11 +1,12 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: nancı
 anlam: arkadaş
-koken: belirsiz
+koken: alıntı:mn
 kavramlar:
 - arkadas
-etimoloji: Güney Sibirya sözü. Wiktionary Moğolca nayija ile karşılaştırır ama köken vermez.
-kaynak: apertium; wiktionary-sozluk
+etimoloji: 'Moğolca naji ''dost'' ailesinden (Räsänen s. 349: Moğolca najiçi ''dost, arkadaş''; Wiktionary,
+  найыджы maddesi, Baskakov''a dayanarak). Alıntı olduğu için seçilmez.'
+kaynak: apertium; wiktionary-sozluk; rasanen; wiktionary-madde
 
 taniklar:
   - {dil: kjh, bicim: nancı, yazi: нанҷы, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}

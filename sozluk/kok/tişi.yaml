@@ -7,7 +7,7 @@ kavramlar:
 - kadin
 etimoloji: Ana Türkçe *tiĺi 'dişi'. Eski Türkçede 'kadın'; bugün Karaçay-Malkarca tişiriw
   ve Şorca tiji kiji 'kadın', Türkiye Türkçesinde dişi.
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wilkens-eski-uygurca; wiktionary-sozluk; clauson
 
 taniklar:
   - dil: otk
@@ -19,12 +19,15 @@ taniklar:
     denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: 'tenisev1989, sujuncev1965', bicim: tişiriw, dil: krc, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: kurpesko-tannagaseva1993, bicim: tiji kiji, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: tişi, atif: 'Clauson 1972, madde tişi:; TT VII 29, 18-19 (er tişi ''erkek ve kadın''); H I 37', anlam: kadın; dişi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, metin: Atebetü'l-Hakayık; Orta Asya Kur'an Tefsiri, yuzyil: 12-13, bicim: tişi, kaynak: clauson, atif: 'Clauson 1972, madde tişi:; At. 88 (biliglig tişi ''bilgili kadın''); Tef. 303', anlam: kadın; dişi, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman; savelyev-turkic, bicim: tişi, atif: 'Grønbech, Kuman sözlüğü, madde tişi; noauthor1880', anlam: kadın; dişi, denetim: {durum: dogrulandi, bicim: [gronbech-kuman, savelyev-turkic], anlam: [gronbech-kuman, savelyev-turkic]}}
+  - {dil: atv, bicim: tiji kiji, kaynak: savelyev-turkic, atif: baskakov1985, anlam: kadın, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   nog: yerine xatınkız (katun, alıntı:sogd)
   tat: yerine xatınkız (katun, alıntı:sogd)
   sty-baraba: yerine katın (katun, alıntı:sogd)
-  atv: yerine kat (katun, alıntı:sogd)
   aze: yerine kadın (katun, alıntı:sogd)
   bak: yerine katın (katun, alıntı:sogd)
   crh: yerine kadın (katun, alıntı:sogd)

@@ -31,7 +31,7 @@ kokler:
 - kok: boğaz
   koken: türkçe
   ana_turkce: '*bogaŕ'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; dankoff-kelly; dts; starling; cuvasca-etimoloji; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/boğaz.yaml).
   bicimler:
     aze: boğaz
@@ -46,14 +46,17 @@ kokler:
     tur: boğaz
     tuk: boğaz
     tyv: boostaa
+    chv:
+      bicim: pır
+      miras: true
+    uzb:
+      bicim: boğız
+      tercih: 0.5
+    uig:
+      bicim: boğuz
+      tercih: 0.5
   tarihi:
     otk: boğuz
     xqa: boğuz
-- kok: pır
-  koken: türkçe
-  kaynak: savelyev-turkic
-  not: Tanıklar sözlük maddesinde (sozluk/kok/pır.yaml).
-  bicimler:
-    chv: pır
 yok: []
 tarihi_yok: []

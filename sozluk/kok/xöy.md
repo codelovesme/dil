@@ -4,7 +4,6 @@
 
 - **Anlam:** Tuvacada "çok"
 - **Köken:** türkçe
-- **Kavramlar:** [cok](../temel/cok.yaml)
 - **Etimoloji:** Tuvaca xöy; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

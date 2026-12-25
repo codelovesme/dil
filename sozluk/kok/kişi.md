@@ -5,7 +5,7 @@
 - **Anlam:** "kişi, insan"; koca
 - **Ana Türkçe:** *kiĺi
 - **Köken:** türkçe
-- **Kavramlar:** [kisi](../temel/kisi.yaml), [er](../temel/er.yaml), [koca](../temel/koca.yaml), [kari](../temel/kari.yaml)
+- **Kavramlar:** [kisi](../temel/kisi.yaml), [er](../temel/er.yaml), [koca](../temel/koca.yaml)
 - **Etimoloji:** Ana Türkçe *kiĺi (Wiktionary). Ortak Türkçe kişi; Kıpçak-Bulgar'da keşe, Sahacada kihi, Güney Sibirya'da kiji, kizi. Kerkük ağzında ve İran'daki Oğuz ağızlarında 'koca'; Eski Uygurcada ve Kaşgarlı'nın Yağma tanıklığında 'karı' anlamı da vardır (Wilkens; Dankoff ve Kelly, madde 544).
 - **En eski tanık:** 8. yy
 

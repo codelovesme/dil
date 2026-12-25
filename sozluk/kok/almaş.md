@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`almaş.yaml`](almaş.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yer değiştirmek, değişmek
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [degis](../temel/degis.yaml)
-- **Etimoloji:** al- 'almak' ile ilgili görünür, ama okunan kaynaklar türetmeyi açıkça vermiyor.
+- **Etimoloji:** ESTJa (I 137): al- 'almak' + sıklık eki -ma- + işteşlik eki -ş-. Bang almaşı alma 'değişme' adından türetir; iki görüşte de Türkçedir. Yalnız Kıpçak ve Karluk dillerinde vardır.
 - **En eski tanık:** günümüz
 
 ## Kapsam

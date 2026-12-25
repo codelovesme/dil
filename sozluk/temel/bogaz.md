@@ -14,7 +14,7 @@
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tamak** | tamak | [tamak](../kok/tamak.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **boğuz** | boğuz | [boğaz](../kok/boğaz.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **boğaz** | boğaz | [boğaz](../kok/boğaz.md) |
-| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tamak](../kok/tamak.md) (seviye 0), [boğaz](../kok/boğaz.md) (seviye 0), [pır](../kok/pır.md) (seviye 0) |
+| 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tamak](../kok/tamak.md) (seviye 0), [boğaz](../kok/boğaz.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
 
@@ -23,8 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [tamak](../kok/tamak.md) | türkçe | 0.43 (*tamak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~128 milyon (%66, *tamak*) | *tamgak |
-| [boğaz](../kok/boğaz.md) | türkçe | 0.17 (*boğaz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~157 milyon (%81, *boğaz*) | *bogaŕ |
-| [pır](../kok/pır.md) | türkçe | -0.37 (*pır*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pır*) |  |
+| [boğaz](../kok/boğaz.md) | türkçe | 0.35 (*boğuz*) | Tatarca %0 | Ana Türkçe (2 hat) | ~158 milyon (%81, *boğaz*) | *bogaŕ |
 
 **Büyük topluluklarda *tamak* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Tuvaca %0, Özbekçe %85, Sahaca %95, Tatarca %100, Başkurtça %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100.
 
@@ -35,7 +34,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
 | **Türk dilleri** | tamak | boğuz | boğaz |  |
-| &nbsp;&nbsp;**Oğur kolu** | *pır* (pır) | *pır* (pır) | *pır* (pır) |  |
+| &nbsp;&nbsp;**Oğur kolu** | *pır* (boğaz) | pır | pır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pır | pır | pır | pır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pır | pır | pır | pır |
 | &nbsp;&nbsp;**Ortak Türkçe** | tamak | boğuz | boğaz |  |
@@ -93,13 +92,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tamak | tamak | tamak | tamak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | tamak | tamak | tamak | tamak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tamak | tamak | tamak | tamak |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | tamak | *tamak* (tamak) | *tomok* (tamak) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | tomok | tomok | tomok | tomok |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | tamak | boğuz | *tomok* (tamak) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | tomok | *tomok* (tamak) | tomok | tomok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tomok | tomok | tomok | tomok |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | tamak | tamak | tamak |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tamak | tamak | tamak | tamak |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | tamak | boğuz | tamak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tamak | *tamak* (tamak) | tamak | tamak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tamak | tamak | tamak | tamak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tamak ↑ | tamak ↑ | tamak ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tamak ↑ | boğuz ↑ | tamak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tamak | *tamax* (tamak) | *tamax* (tamak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | tamax | tamax | tamax |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tamax | tamax | tamax | tamax |
@@ -128,35 +127,35 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | tamak | boğaz | pır |
-|---|---|---|---|---|---|
-| Oğur kolu | Çuvaşça |  |  |  | pır |
-| Halaç kolu | Halaçça |  |  | boğız |  |
-| Oğuz kolu | Türkiye Türkçesi |  |  | boğaz |  |
-| Oğuz kolu | Gagavuzca |  |  | buaz |  |
-| Oğuz kolu | Azerbaycan Türkçesi |  |  | boğaz |  |
-| Oğuz kolu | Türkmence |  |  | boğaz |  |
-| Oğuz kolu | Salarca |  |  | poğtax |  |
-| Kıpçak kolu | Tatarca |  | tamak |  |  |
-| Kıpçak kolu | Başkurtça |  | tamak |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  |  | boğaz |  |
-| Kıpçak kolu | Karayca |  | tamak |  |  |
-| Kıpçak kolu | Kumukça |  | tamak |  |  |
-| Kıpçak kolu | Karaçay-Malkarca |  | tamak |  |  |
-| Kıpçak kolu | Kazakça |  | tamak |  |  |
-| Kıpçak kolu | Karakalpakça |  | tamak |  |  |
-| Kıpçak kolu | Nogayca |  | tamak |  |  |
-| Kıpçak kolu | Kırgızca |  | tamak |  |  |
-| Kıpçak kolu | Güney Altayca |  | tamak |  |  |
-| Karluk kolu | Özbekçe |  | tomok |  |  |
-| Karluk kolu | Uygurca |  | tamak |  |  |
-| Sibirya kolu | Sahaca (Yakutça) |  | tamax |  |  |
-| Sibirya kolu | Sarı Uygurca |  |  | poğıs |  |
-| Sibirya kolu | Tuvaca |  |  | boostaa |  |
-| Sibirya kolu | Tofaca |  |  | boos |  |
-| Sibirya kolu | Hakasça |  | tamax |  |  |
-| Sibirya kolu | Şorca |  | tabak |  |  |
-| Sibirya kolu | Çulımca |  | tamak |  |  |
+| Kol | Dil | Ağız | tamak | boğaz |
+|---|---|---|---|---|
+| Oğur kolu | Çuvaşça |  |  | pır |
+| Halaç kolu | Halaçça |  |  | boğız |
+| Oğuz kolu | Türkiye Türkçesi |  |  | boğaz |
+| Oğuz kolu | Gagavuzca |  |  | buaz |
+| Oğuz kolu | Azerbaycan Türkçesi |  |  | boğaz |
+| Oğuz kolu | Türkmence |  |  | boğaz |
+| Oğuz kolu | Salarca |  |  | poğtax |
+| Kıpçak kolu | Tatarca |  | tamak |  |
+| Kıpçak kolu | Başkurtça |  | tamak |  |
+| Kıpçak kolu | Kırım Tatarcası |  |  | boğaz |
+| Kıpçak kolu | Karayca |  | tamak |  |
+| Kıpçak kolu | Kumukça |  | tamak |  |
+| Kıpçak kolu | Karaçay-Malkarca |  | tamak |  |
+| Kıpçak kolu | Kazakça |  | tamak |  |
+| Kıpçak kolu | Karakalpakça |  | tamak |  |
+| Kıpçak kolu | Nogayca |  | tamak |  |
+| Kıpçak kolu | Kırgızca |  | tamak |  |
+| Kıpçak kolu | Güney Altayca |  | tamak |  |
+| Karluk kolu | Özbekçe |  | tomok | boğız (tercih 0.5) |
+| Karluk kolu | Uygurca |  | tamak | boğuz (tercih 0.5) |
+| Sibirya kolu | Sahaca (Yakutça) |  | tamax |  |
+| Sibirya kolu | Sarı Uygurca |  |  | poğıs |
+| Sibirya kolu | Tuvaca |  |  | boostaa |
+| Sibirya kolu | Tofaca |  |  | boos |
+| Sibirya kolu | Hakasça |  | tamax |  |
+| Sibirya kolu | Şorca |  | tabak |  |
+| Sibirya kolu | Çulımca |  | tamak |  |
 
 **Tarihî tanıklar:** Eski Türkçe *tamğak*; Eski Türkçe *boğuz*; Karahanlıca *boğuz*; Kuman-Kıpçakça *tamak*.
 

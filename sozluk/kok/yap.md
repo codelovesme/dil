@@ -23,13 +23,13 @@
 
 ## Kapsam
 
-**seviye 0 · diller 32/40 · ağızlar 1/89 · duraklar 4/7 · tanık 53 (kaynaklı %100) · kaynak 14 · yabancı kayıt 1 · denetim ✓25 ◑1 ◐27**
+**seviye 0 · diller 32/40 · ağızlar 1/89 · duraklar 5/7 · tanık 57 (kaynaklı %100) · kaynak 14 · yabancı kayıt 2 · denetim ✓25 ◑1 ◐31**
 
-- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
-- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
 - · Volga Bulgarcası, 10-14. yy
-- ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
-- ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (1 tanık)
+- ✓ Harezm ve Altın Orda Türkçesi, 13-14. yy (1 tanık)
+- ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (2 tanık)
 - ✓ Eski Anadolu Türkçesi, 13-15. yy (1 tanık)
 - ✗ Çağatayca, 15-19. yy
 - ✗ Osmanlıca, 16-19. yy
@@ -44,9 +44,13 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **yap** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — clauson1972; Wilkens 2021, madde yap- | ✓ doğrulandı |
+| 8.–14. yy | Eski Türkçe |  | **yap** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yap-; M I 14, 8 (yapdılar yaratdılar) | ◐ tek kaynak |
 | 11. yy | Karahanlıca |  | **yap** |  | Dîvânu Lugâti't-Türk |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly), [elegant-lexicon](../../kaynaklar/KAYNAKLAR.md#elegant-lexicon) — Clauson s. 871; Dankoff & Kelly 1985, dizin, madde yap- 469; Elegant Lexicon, "close": yap | ✓ doğrulandı |
+| 11. yy | Karahanlıca |  | **yap** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yap- (Kaş. III 57: er tam yaptı 'adam duvar yaptı') | ◐ tek kaynak |
 | 13.–15. yy | Eski Anadolu Türkçesi |  | **yapın** | ياپنماق | Eski Anadolu Türkçesi metinleri |  | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Wiktionary Reconstruction:Proto-Turkic/yap-; sayfanın kaynakları: yok; Yeni Tarama Sözlüğü (1983), madde yapınmak | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **yap** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde yap- | ✓ doğrulandı |
+| 14. yy | Kuman-Kıpçakça | Memlük Mısırı | **yap** |  | Kitâbu'l-İdrâk | Ebû Hayyân 🌍 | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yap-; İd. 90 | ◐ tek kaynak |
+| 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **yap** |  | Harezm Türkçesi metinleri (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde yap-; Qutb 68 | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -120,9 +124,9 @@ Notlar:
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 18 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 9 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 6 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 5 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 5 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 5 tanık
-- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 1 tanık
 - [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık

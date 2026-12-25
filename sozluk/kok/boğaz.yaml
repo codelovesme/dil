@@ -5,9 +5,9 @@ koken: türkçe
 ana_turkce: '*bogaŕ'
 kavramlar:
 - bogaz
-etimoloji: Ana Türkçe *bogaz 'boğaz'. Oğuz dillerinde ve Halaççada; Sarı Uygur poğıs, Tuva
-  boostaa, Tofa boos.
-kaynak: savelyev-turkic; dankoff-kelly; dts
+etimoloji: Ana Türkçe *boguŕ 'boğaz' (StarLing; Wiktionary). Göktürkçe ve Eski Uygurca boğuz. Oğuz dillerinde
+  ve Halaççada; Sarı Uygurca poğıs, Tuvaca boostaa, Tofaca boos; Çuvaşça pır (Fedotov I 465).
+kaynak: savelyev-turkic; dankoff-kelly; dts; starling; cuvasca-etimoloji; wiktionary-madde
 
 taniklar:
   - {atif: 'gusejnov1941, sirliyev1951, tagiyev2006; apertium-aze.aze.lexc: sözlükte var', bicim: boğaz, dil: aze, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
@@ -24,6 +24,9 @@ taniklar:
   - {dil: otk, yuzyil: 8-14, bicim: boğuz, metin: Eski Uygurca metinler, kaynak: clauson; wilkens-eski-uygurca, atif: 'TT V 26; H I 187 (Clauson, boğuz); Wilkens 2021, madde boguz', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: xqa, yer: Kâşgar, yuzyil: 11, bicim: boğuz, metin: Dîvânu Lugâti't-Türk, kaynak: dlt; clauson; dankoff-kelly, atif: 'DLT I 364 (Clauson, boğuz); Dankoff & Kelly 1985, dizin, madde boγuz 183', kaydeden: Kâşgarlı Mahmud (Arapça açıklamalı), denetim: {durum: dogrulandi, bicim: [dlt, clauson, dankoff-kelly], anlam: [dlt, clauson, dankoff-kelly]}}
   - {dil: xqa, yer: Balasagun / Kâşgar, yuzyil: 11, bicim: boğuz, metin: Kutadgu Bilig, kaynak: clauson; dts, atif: 'KB 991, 1312, 2096 (Clauson, boğuz); DTS 1969, madde BOΓUZ (QB)', denetim: {durum: dogrulandi, bicim: [clauson, dts], anlam: [clauson, dts]}}
+  - {dil: chv, bicim: pır, yazi: пыр, kaynak: savelyev-turkic; apertium; starling; cuvasca-etimoloji, atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; StarLing turcet, *boguŕ; Fedotov I 465, Yegorov 173', anlam: boğaz, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, starling, cuvasca-etimoloji], anlam: [savelyev-turkic, starling, cuvasca-etimoloji]}}
+  - {dil: uzb, bicim: boğız, yazi: bo'g'iz, kaynak: starling, atif: 'StarLing turcet, *boguŕ', anlam: boğaz, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: uig, bicim: boğuz, yazi: بوغۇز, kaynak: starling; apertium, atif: 'StarLing turcet, *boguŕ; apertium-uig.uig.lexc: sözlükte var', anlam: boğaz, denetim: {durum: dogrulandi, bicim: [starling, apertium], anlam: [starling]}}
 
 yok:
   alt: yerine tamak (tamak)
@@ -39,8 +42,5 @@ yok:
   nog: yerine tamak (tamak)
   cjs: yerine tabak (tamak)
   tat: yerine tamak (tamak)
-  uig: yerine tamak (tamak)
-  uzb: yerine tomok (tamak)
   sah: yerine tamax (tamak)
-  chv: yerine pır (pır)
 tarihi_yok: {}

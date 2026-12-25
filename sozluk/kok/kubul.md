@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`kubul.yaml`](kubul.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** değişmek, renkten renge girmek
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [degis](../temel/degis.yaml)
-- **Etimoloji:** Kazakça құбыл-; Moğolca ile ilişkisi olabilir, okunan kaynaklar vermiyor.
+- **Etimoloji:** Moğolca hubil- 'değişmek, başka kılığa girmek' fiilinden (Räsänen s. 295; ESTJa VI, kubul- maddesi). Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -5,7 +5,7 @@
 - **Anlam:** sarımsak
 - **Köken:** belirsiz
 - **Kavramlar:** [sarimsak](../temel/sarimsak.yaml)
-- **Etimoloji:** Altayca uskum, Kuzey Altayca uksım, Şorca çer oksumu 'sarımsak'. Eski Uygurca osgun 'soğan, sarımsak' (Wilkens) ile ilgisi araştırılmaya değer; bağ kuran bir kaynağa ulaşılamadı.
+- **Etimoloji:** Altayca uksım ~ uskum, Şorca oksum, Hakasça uxsum 'soğan', Çuvaşça uksăm 'yabani soğan' ile birdir (Räsänen s. 512). Kaynaklar daha eski bir kök ya da veren dil göstermez; Eski Uygurca osgun 'soğan, sarımsak' (Wilkens) ile benzerliği dikkat çeker ama bağ kuran kaynak yoktur.
 - **En eski tanık:** günümüz
 
 ## Kapsam

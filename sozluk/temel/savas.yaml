@@ -172,8 +172,8 @@ kokler:
   bicimler:
     kum: dav
 - kok: kavga
-  koken: belirsiz
-  kaynak: apertium
+  koken: alıntı:fa
+  kaynak: apertium; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/kavga.yaml).
   bicimler:
     nog:

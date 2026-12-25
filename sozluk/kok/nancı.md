@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`nancı.yaml`](nancı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arkadaş
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [arkadas](../temel/arkadas.yaml)
-- **Etimoloji:** Güney Sibirya sözü. Wiktionary Moğolca nayija ile karşılaştırır ama köken vermez.
+- **Etimoloji:** Moğolca naji 'dost' ailesinden (Räsänen s. 349: Moğolca najiçi 'dost, arkadaş'; Wiktionary, найыджы maddesi, Baskakov'a dayanarak). Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -34,7 +34,7 @@
 | [cenk](../kok/cenk.md) | alıntı:fa | seçilemez | | | |  |
 | [dayın](../kok/dayın.md) | alıntı:mn | seçilemez | | | |  |
 | [dav-savaş](../kok/dav-savaş.md) | belirsiz | seçilemez | | | |  |
-| [kavga](../kok/kavga.md) | belirsiz | seçilemez | | | |  |
+| [kavga](../kok/kavga.md) | alıntı:fa | seçilemez | | | |  |
 
 - ⚠ *çerig* kökünün anlamı bu kavrama sonradan kaymış: 'savaş safı, ordu' (Clauson, çeriğ; Wiktionary *čerig). 'Savaş' anlamı yalnız Sahaca ve Dolgancadadır. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 - ⚠ **Canlandırma:** *uruş* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
@@ -141,7 +141,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | savaş | uruş | sokuş | süñüş | tokış | yağı | çerig | döyüş | harb (alıntı:ar) | cenk (alıntı:fa) | dayın (alıntı:mn) | dav-savaş (belirsiz) | kavga (belirsiz) |
+| Kol | Dil | Ağız | savaş | uruş | sokuş | süñüş | tokış | yağı | çerig | döyüş | harb (alıntı:ar) | cenk (alıntı:fa) | dayın (alıntı:mn) | dav-savaş (belirsiz) | kavga (alıntı:fa) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | vărşă |  |  |  |  |  |  |  |  |  |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | savaş |  |  |  |  |  |  |  | harp (tercih 0.25) | cenk (tercih 0.25) |  |  |  |

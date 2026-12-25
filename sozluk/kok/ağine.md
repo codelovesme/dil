@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`ağine.yaml`](ağine.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** arkadaş
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [arkadas](../temel/arkadas.yaml)
-- **Etimoloji:** Baktığımız kaynaklarda kökeni bulunamadı.
+- **Etimoloji:** Uygurca ağa 'ağabey' + ini 'küçük kardeş' (Wiktionary, ئاغىنە maddesi).
 - **En eski tanık:** günümüz
 
 ## Kapsam

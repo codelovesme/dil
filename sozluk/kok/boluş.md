@@ -8,9 +8,15 @@
 - **Etimoloji:** bol- 'olmak' + işteş -ş-: 'birlikte olmak', oradan 'yanında olmak, yardım etmek' (Clauson; Memlük kaynağı İd. 35 de böyle açıklar). Ad ve fiil aynı biçimdedir.
 - **En eski tanık:** 11. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yardım (et-)](../temel/yardim.md) | Ana Türkçe tahmini | boluş | boluş |
+
 ## Kapsam
 
-**seviye 0 · diller 24/40 · ağızlar 0/89 · duraklar 2/7 · tanık 13 (kaynaklı %100) · kaynak 5 · yabancı kayıt 2 · denetim ✓3 ◑3 ◐7**
+**seviye 0 · diller 24/40 · ağızlar 0/89 · duraklar 2/7 · tanık 14 (kaynaklı %100) · kaynak 6 · yabancı kayıt 2 · denetim ✓3 ◑3 ◐8**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -45,6 +51,7 @@ Notlar:
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | **pulăş** | пулӑш |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [northeuralex](../../kaynaklar/KAYNAKLAR.md#northeuralex) | ✓ doğrulandı | Tatarca bulış- ile aynı kuruluş; miras mı ödünç mü olduğu kaynakta bulunamadı. |
+| Oğur kolu | Çuvaşça |  | **pulăş** | пулӑш | yardım etmek | [cuvasca-etimoloji](../../kaynaklar/KAYNAKLAR.md#cuvasca-etimoloji) | ◐ tek kaynak | Fedotov ve Yegorov: Çuvaşça pul- 'olmak' + -ăş-; bol- + -uş- ile aynı yapı. |
 | Kıpçak kolu | Tatarca |  | **bulış** | булыш |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◐ tek kaynak | Fiil; adı булышлык (NorthEuraLex 250_help). |
 | Kıpçak kolu | Başkurtça |  | **bulış** | булыш |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ◑ kısmen (biçim) |  |
 | Kıpçak kolu | Kumukça |  | **boluş** | болуш/болушлукъ |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ✓ doğrulandı | Fiil болуш-, ad болушлукъ. |
@@ -76,3 +83,4 @@ Notlar:
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 1 tanık
+- [Çuvaşça etimoloji sözlükleri (Yegorov 1964, Fedotov 1996, Zolotnitski 1875, Paasonen)](../../kaynaklar/KAYNAKLAR.md#cuvasca-etimoloji) — 1 tanık

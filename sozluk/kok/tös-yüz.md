@@ -4,7 +4,6 @@
 
 - **Anlam:** yüz (surat)
 - **Köken:** belirsiz
-- **Kavramlar:** [yuz](../temel/yuz.yaml)
 - **Etimoloji:** Başkurtça tös 'yüz, görünüş'. Kökeni baktığımız kaynaklarda bulunamadı.
 - **En eski tanık:** günümüz
 

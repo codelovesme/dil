@@ -3,17 +3,10 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`yasa.yaml`](yasa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yapmak, düzenlemek
-- **Ana Türkçe:** *yasa-
-- **Köken:** türkçe
+- **Köken:** belirsiz
 - **Kavramlar:** [et](../temel/et.yaml), [yap](../temel/yap.yaml)
-- **Etimoloji:** yasa- 'düzenlemek, yapmak'; Kıpçak, Kırgız ve Sayan dillerinde ve Türkmencede asıl 'yapmak' fiili (jasa-, çaasa-).
+- **Etimoloji:** Kaynaklar kök dilinde ayrılıyor. Moğolca jasa- 'düzenlemek' fiilinden sayanlar: Clauson (s. 974), Menges, Doerfer (TMEN IV, no. 1794). ESTJa (IV 150-151) da bunu destekler: söz 13. yüzyıldan önce görülmez, Çuvaşça ve Sahacada yerlisi yoktur. Räsänen (s. 191) ise Moğolca sözü Türkçeden getirir; Wiktionary (яһау maddesi) StarLing yazarlarına dayanarak Ana Türkçe *yasa- kurar. Uzlaşma olmadığı için belirsiz yazıldı.
 - **En eski tanık:** günümüz
-
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [yap-](../temel/yap.md) | En çok topluluğun kullandığı | yasa | yasa |
 
 ## Kapsam
 

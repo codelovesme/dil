@@ -10,7 +10,8 @@ kavramlar:
 etimoloji: Ana Türkçe *ačïg 'acı' (*ač- 'acımak' fiilinden). Bütün kollarda; Kıpçak aşşı,
   Karluk aççik, Saha ahıı. Mecazî 'acı, keder' anlamı Eski Uygurcadan beri var.
 kaynak: savelyev-turkic; gronbech-kuman; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann;
-  toparli-kipcak; starling; apertium; northeuralex; wiktionary-sozluk
+  toparli-kipcak; starling; apertium; northeuralex; wiktionary-sozluk; cuvasca-etimoloji; clauson; wilkens-eski-uygurca;
+  wiktionary-madde
 
 taniklar:
   - {atif: 'noauthor1880; Grønbech, Kuman sözlüğü, madde açı', bicim: açı, dil: qwm, not: Latin harfli yazım açi., kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: savelyev-turkic; gronbech-kuman, metin: Codex Cumanicus, yabanci: true, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}}
@@ -81,7 +82,9 @@ taniklar:
   - {dil: aze, bicim: acıklan, yazi: acıqlan, kaynak: northeuralex, atif: NorthEuraLex 795_beannoyed, anlam: öfkelenmek, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}
   - {dil: nog, bicim: aşuv, yazi: ашув, kaynak: apertium, atif: 'apertium-nog.nog.lexc: anlamı "зло"', anlam: öfke, not: Yalnız isim bulundu., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: alt, bicim: açu, yazi: ачу, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''anger'' maddesinin çeviri tablosu', anlam: öfke, not: Yalnız isim bulundu., denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: chv, bicim: yüşĕ, yazi: йӳҫӗ, kaynak: savelyev-turkic; wiktionary-madde; cuvasca-etimoloji, atif: 'savelyev2011; Wiktionary, йӳҫӗ maddesi (*āčïg; Yegorov 82); Fedotov I 205-206', anlam: 'ekşi, acı', denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wiktionary-madde, cuvasca-etimoloji], anlam: [savelyev-turkic, wiktionary-madde, cuvasca-etimoloji]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: açığ, atif: 'Wilkens 2021, madde ačıg ''bitter, sauer'' (acı, ekşi, buruk)', anlam: 'acı, ekşi', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: açığ, atif: 'Clauson 1972, madde 1 açığ (Kaş. II 311, III 272: ḥāmiḍ ''ekşi''); Dankoff & Kelly 1985, dizin, madde āčïγ ''sour''', anlam: 'acı, ekşi', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
 
-yok:
-  chv: yerine yüşĕ (yüşĕ)
+yok: {}
 tarihi_yok: {}

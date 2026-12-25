@@ -72,6 +72,9 @@ kokler:
     uzb:
       bicim: yoğon
       tercih: 0.5
+    tyv:
+      bicim: çoon
+      tercih: 0.5
 - kok: dombay
   koken: türkçe
   kaynak: savelyev-turkic

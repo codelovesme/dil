@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`kurhayak.yaml`](kurhayak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** karı
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [kari](../temel/kari.yaml)
-- **Etimoloji:** Soyotça kurhayak, Tofaca korhınak, Fuyu Kırgızcası gurtuyax 'karı'. Eski Türkçe kurtga 'yaşlı kadın' (Clauson s. 649) ile ilgili görünür; bunu söyleyen bir kaynağa ulaşılamadı.
+- **Etimoloji:** Eski Türkçe kurtga 'yaşlı kadın' (Clauson s. 649) ve küçültme eki -(y)ak: Teleütçe kurtujak, Soyotça kuryajak, Hakasça xurajax 'yaşlı kadın' (Räsänen s. 304). 'Karı' anlamı Sayan dillerinde sonradan gelişmiştir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

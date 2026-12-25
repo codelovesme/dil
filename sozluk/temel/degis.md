@@ -26,12 +26,13 @@
 | [özger](../kok/özger.md) | türkçe | 0.28 (*özger*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~119 milyon (%61, *özgär*) |  |
 | [adna](../kok/adna.md) | türkçe | seçilemez | | | |  |
 | [alış](../kok/alış.md) | türkçe | -0.19 (*alışın*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~102 milyon (%52, *alışın*) |  |
-| [almaş](../kok/almaş.md) | belirsiz | seçilemez | | | |  |
+| [almaş](../kok/almaş.md) | türkçe | -0.27 (*almaş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *almaş*) |  |
 | [üytge](../kok/üytge.md) | belirsiz | seçilemez | | | |  |
-| [kubul](../kok/kubul.md) | belirsiz | seçilemez | | | |  |
-| [ularıy](../kok/ularıy.md) | belirsiz | seçilemez | | | |  |
+| [kubul](../kok/kubul.md) | alıntı:mn | seçilemez | | | |  |
+| [ularıy](../kok/ularıy.md) | alıntı:mn | seçilemez | | | |  |
 
 - ⚠ *alış* kökünün anlamı bu kavrama sonradan kaymış: asıl anlam 'karşılıklı almak, takas etmek' (Clauson s. 152-153; Grønbech 'tauschen'); 'başka hâle gelmek' Eski Türkçede yok. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
+- ⚠ *almaş* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'karşılıklı değiştirmek, takas etmek' (ESTJa I 137; Wiktionary, алмашыу maddesi). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
 **Büyük topluluklarda *özger* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Sahaca %0, Türkmence %50, Tatarca %90, Başkurtça %90, Tuvaca %90, Kırgızca %92, Özbekçe %95, Uygurca %95, Kazakça %100, Karakalpakça %100.
 
@@ -73,19 +74,19 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üzgär | üzgär | üzgär | üzgär |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | üzgär | üzgär | üzgär | üzgär |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üzgär | üzgär | üzgär | üzgär |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *degiş* (tegiş) | *degiş* (tegiş) | *degiş* (tegiş) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | deñiş | degiş | deñiş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *almaşın* (almaş) | *degiş* (tegiş) | *degiş* (tegiş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *deñiş* (tegiş) | degiş | deñiş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | deñiş | deñiş | deñiş | deñiş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | deñiş | deñiş | deñiş | deñiş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | degiş | degiş | degiş | degiş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | degiş | degiş | degiş | degiş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | deñiş ↑ | degiş ↑ | deñiş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | deñiş ↑ | degiş ↑ | deñiş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *alışın* (alış) | *alışın* (alış) | *alışın* (alış) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | alışın | alışın | alışın | alışın |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | almaşın | *almaşın* (almaş) | *alışın* (alış) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *alışın* (alış) | *alışın* (alış) | alışın | alışın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | alışın | alışın | alışın | alışın |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | alışın ↑ | alışın ↑ | alışın ↑ | almaş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | alışın ↑ | alışın ↑ | alışın ↑ | almaş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | almaş | almaş | *almaş* (almaş) | almaş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | almaş | almaş | almaş | almaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | özger | özger | özger |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | özger | özger | özger | özger |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | özger | özger | özger | özger |
@@ -135,7 +136,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | tegiş | özger | adna | alış | almaş (belirsiz) | üytge (belirsiz) | kubul (belirsiz) | ularıy (belirsiz) |
+| Kol | Dil | Ağız | tegiş | özger | adna | alış | almaş | üytge (belirsiz) | kubul (alıntı:mn) | ularıy (alıntı:mn) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  |  | ulşăn |  |  |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | değiş |  |  |  |  |  |  |  |

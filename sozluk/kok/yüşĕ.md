@@ -4,7 +4,7 @@
 
 - **Anlam:** Çuvaşçada "acı, ekşi"
 - **Köken:** türkçe
-- **Kavramlar:** [aci](../temel/aci.yaml), [eksi](../temel/eksi.yaml)
+- **Kavramlar:** [aci](../temel/aci.yaml)
 - **Etimoloji:** Çuvaşça yüşĕ; kökeni bu çalışmada araştırılmadı.
 - **En eski tanık:** günümüz
 

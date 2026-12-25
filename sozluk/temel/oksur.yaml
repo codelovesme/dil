@@ -6,7 +6,7 @@ kokler:
 - kok: yötel
   koken: türkçe
   ana_turkce: '*yötel'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/yötel.yaml).
   bicimler:
     bak: yütäl
@@ -28,9 +28,12 @@ kokler:
     uig: yötäl
     uzb: yötal
     sah: sötölün
+  tarihi:
+    otk: yötül
 - kok: öksür
   koken: türkçe
-  kaynak: savelyev-turkic
+  ana_turkce: '*üskür-'
+  kaynak: savelyev-turkic; gronbech-kuman; starling; wiktionary-madde; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/öksür.yaml).
   tarihi:
     qwm: öskür

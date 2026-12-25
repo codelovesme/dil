@@ -3,16 +3,16 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`öksür.yaml`](öksür.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "öksürmek"
+- **Ana Türkçe:** *üskür-
 - **Köken:** türkçe
 - **Kavramlar:** [oksur](../temel/oksur.yaml)
-- **Etimoloji:** öksür-/öskür- 'öksürmek'; Oğuz dillerinde, Kuman ve Halaççada; Çuvaşça üzĕr-.
+- **Etimoloji:** Ana Türkçe *üskür- (StarLing; Wiktionary, öksürmek maddesi). öksür- ~ öskür- 'öksürmek': Oğuz dillerinde, Kumancada ve Halaççada; Çuvaşça üzĕr-. Clauson'a göre Orta Çağ'da yaygındır; daha eski tanığı bulunamadı.
 - **En eski tanık:** 14. yy
 
 ## Üç dilde
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [öksür-](../temel/oksur.md) | Ana Türkçe tahmini | öskür | öskür |
 | [öksür-](../temel/oksur.md) | En çok kişinin anladığı | öksür | öksür |
 
 ## Kapsam

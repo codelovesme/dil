@@ -1,11 +1,11 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: ağine
 anlam: arkadaş
-koken: belirsiz
+koken: türkçe
 kavramlar:
 - arkadas
-etimoloji: Baktığımız kaynaklarda kökeni bulunamadı.
-kaynak: wiktionary-sozluk; apertium
+etimoloji: Uygurca ağa 'ağabey' + ini 'küçük kardeş' (Wiktionary, ئاغىنە maddesi).
+kaynak: wiktionary-sozluk; apertium; wiktionary-madde
 
 taniklar:
   - {dil: uig, bicim: ağinä, yazi: ئاغىنە, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-uig.uig.lexc: anlamı "friend, buddy, mate, companion"; apertium-uig-tur: arkadaş; Wiktionary, ''friend'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [apertium, wiktionary-sozluk]}}

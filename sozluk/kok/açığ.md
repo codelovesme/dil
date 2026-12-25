@@ -17,14 +17,15 @@
 | [ekşi](../temel/eksi.md) | En çok topluluğun kullandığı | açığ | açığ |
 | [öfkelen-, kız-](../temel/ofkelen.md) | En çok topluluğun kullandığı | aççiklan | **aççıklan** |
 | [acı](../temel/aci.md) | Ana Türkçe tahmini | açığ | açığ |
+| [ekşi](../temel/eksi.md) | Ana Türkçe tahmini | açığ | açığ |
 | [acı](../temel/aci.md) | En çok kişinin anladığı | acı | acı |
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 0/89 · duraklar 5/7 · tanık 68 (kaynaklı %100) · kaynak 19 · yabancı kayıt 4 · denetim ✓32 ◑6 ◐30**
+**seviye 0 · diller 29/40 · ağızlar 0/89 · duraklar 5/7 · tanık 71 (kaynaklı %100) · kaynak 21 · yabancı kayıt 4 · denetim ✓33 ◑6 ◐32**
 
-- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
-- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (4 tanık)
+- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (3 tanık)
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (5 tanık)
 - · Volga Bulgarcası, 10-14. yy
 - ✓ Harezm ve Altın Orda Türkçesi, 13-14. yy (1 tanık)
 - ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (4 tanık)
@@ -43,8 +44,10 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **açığ** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — clauson1972; Wilkens 2021, madde ačıg | ✓ doğrulandı |
 | 8.–14. yy | Eski Türkçe |  | **açığ** |  | Eski Uygurca metinler |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — U III 37; H II 16 (Clauson, 1 açığ); Wilkens 2021, madde ačıg | ✓ doğrulandı |
+| 9.–14. yy | Eski Türkçe |  | **açığ** |  | Eski Uygurca metinler |  | [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — Wilkens 2021, madde ačıg 'bitter, sauer' (acı, ekşi, buruk) | ◐ tek kaynak |
 | 11. yy | Karahanlıca | Kâşgar | **açığ** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud (Arapça açıklamalı) | [dlt](../../kaynaklar/KAYNAKLAR.md#dlt), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — DLT I 63 (Clauson, 1 açığ); Dankoff & Kelly 1985, dizin, madde āčïγ 43 | ✓ doğrulandı |
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **açığ** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 1087, 1170, 3913 (Clauson, 1 açığ); DTS 1969, madde AČÏΓ (QB) | ✓ doğrulandı |
+| 11. yy | Karahanlıca |  | **açığ** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [dankoff-kelly](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — Clauson 1972, madde 1 açığ (Kaş. II 311, III 272: ḥāmiḍ 'ekşi'); Dankoff & Kelly 1985, dizin, madde āčïγ 'sour' | ◐ tek kaynak |
 | 13. yy | Karahanlıca |  | **açığ** |  | Kur'an tefsiri (Rylands) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Tef. 64 (Clauson, 1 açığ) | ◐ tek kaynak |
 | 13. yy | Karahanlıca |  | **açığ** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — At. 209, 436 (Clauson, 1 açığ); DTS 1969, madde AČÏΓ (Юг) | ✓ doğrulandı |
 | 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **açı** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [toparli-kipcak](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — Houtsma 27, 10 (Clauson, 1 açığ); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde açı (TA) | ✓ doğrulandı |
@@ -69,6 +72,7 @@ Notlar:
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Oğur kolu | Çuvaşça |  | **yüşĕ** | йӳҫӗ | ekşi, acı | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [wiktionary-madde](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde), [cuvasca-etimoloji](../../kaynaklar/KAYNAKLAR.md#cuvasca-etimoloji) | ✓ doğrulandı |  |
 | Halaç kolu | Halaçça |  | **haaçuğ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Oğuz kolu | Türkiye Türkçesi |  | **acı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **acı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
@@ -124,22 +128,21 @@ Notlar:
 | Sibirya kolu | Çulımca |  | **açığ** |  | ekşi | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **acığ** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **acığ** |  | ekşi | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | açkım da. |
-| | Çuvaşça | | — | | | | | kök yok: yerine yüşĕ (yüşĕ) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 45 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 46 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 29 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 12 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 11 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 6 tanık
 - [NorthEuraLex](../../kaynaklar/KAYNAKLAR.md#northeuralex) — 4 tanık
-- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 2 tanık
+- [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 3 tanık
+- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 2 tanık
 - [Древнетюркский словарь (1969)](../../kaynaklar/KAYNAKLAR.md#dts) — 2 tanık
 - [Toparlı, Vural, Karaatlı — Kıpçak Türkçesi Sözlüğü (TDK 2007)](../../kaynaklar/KAYNAKLAR.md#toparli-kipcak) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık
-- [Dankoff & Kelly — Compendium of the Turkic Dialects (Dîvânu Lugâti't-Türk, 1982-85)](../../kaynaklar/KAYNAKLAR.md#dankoff-kelly) — 1 tanık
 - [İbn Mühennâ Lügati (13.-14. yy; Battal 1934, TDK)](../../kaynaklar/KAYNAKLAR.md#ibn-muhenna) — 1 tanık
 - [Mahmûd bin Ali — Nehcü'l-Ferâdîs (Eckmann çeviriyazısı, yay. Tezcan & Zülfikar, TDK)](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — 1 tanık
 - [Houtsma 1894 — Ein türkisch-arabisches Glossar (Leiden yazması, 1245)](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden) — 1 tanık
@@ -147,3 +150,5 @@ Notlar:
 - [Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — 1 tanık
 - [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık
 - [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 1 tanık
+- [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) — 1 tanık
+- [Çuvaşça etimoloji sözlükleri (Yegorov 1964, Fedotov 1996, Zolotnitski 1875, Paasonen)](../../kaynaklar/KAYNAKLAR.md#cuvasca-etimoloji) — 1 tanık

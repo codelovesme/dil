@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`kavga.yaml`](kavga.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** savaş, kavga
-- **Köken:** belirsiz
+- **Köken:** alıntı:fa
 - **Kavramlar:** [savas](../temel/savas.yaml)
-- **Etimoloji:** Nogayca biçim için köken veren kaynak görülmedi.
+- **Etimoloji:** Farsça ğavğā 'gürültü, kavga' sözünden (Wiktionary, qovğa maddesi). Alıntı olduğu için seçilmez.
 - **En eski tanık:** günümüz
 
 ## Kapsam

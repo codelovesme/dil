@@ -8,7 +8,7 @@ kavramlar:
 etimoloji: Ana Türkçe *ātag 'ada' (Wiktionary, Türkmence ada, Kazakça атау ve Azerbaycanca ada maddeleri).
   Räsänen (s. 31) Kumanca atov ile Oğuzca ada'yı birleştirir. Nişanyan ise bunu Eski Türkçe otrug
   sözünün gelişmesi sayar; ses değişimi gösterilemediği için iki kök ayrı tutuldu.
-kaynak: rasanen; northeuralex; elegant-lexicon; tdk-portal; nisanyan; wiktionary-madde
+kaynak: rasanen; northeuralex; elegant-lexicon; tdk-portal; nisanyan; wiktionary-madde; starling; cuvasca-etimoloji
 
 taniklar:
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: atov, kaynak: rasanen, atif: 'Räsänen 1969, s. 31: kom. atov', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [rasanen], anlam: [rasanen]}}
@@ -22,6 +22,7 @@ taniklar:
   - {dil: tur, bicim: ada, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'NorthEuraLex ''island'': ada; Elegant Lexicon, "island": ada; TDK Güncel Türkçe Sözlük, madde ada; Nişanyan Sözlük, madde ada; apertium-tur.tur.lexc: anlamı "island"; UD_Turkish-BOUN/IMST: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium]}}
   - {dil: uum, bicim: ada, yazi: ада, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "island": ада', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: kaz, bicim: atau, yazi: атау, kaynak: wiktionary-madde; universal-dependencies, atif: 'Wiktionary, атау: Ana Türkçe *ātag ''ada''; UD_Kazakh-KTB: baş biçim', denetim: {durum: dogrulandi, bicim: [wiktionary-madde, universal-dependencies], anlam: [wiktionary-madde]}}
+  - {dil: chv, bicim: ută, yazi: утӑ, kaynak: starling; cuvasca-etimoloji, atif: 'StarLing turcet, *ātag; Fedotov II 296, madde УТӐ II', anlam: ada; tarla ortasındaki koru, denetim: {durum: dogrulandi, bicim: [starling, cuvasca-etimoloji], anlam: [starling, cuvasca-etimoloji]}}
 
 yok: {}
 tarihi_yok: {}

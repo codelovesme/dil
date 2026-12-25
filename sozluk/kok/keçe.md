@@ -15,7 +15,6 @@
 |---|---|---|---|
 | [akşam](../temel/aksam.md) | En çok topluluğun kullandığı | keç | keç |
 | [akşam](../temel/aksam.md) | Ana Türkçe tahmini | keçe | keçe |
-| [dün](../temel/dun.md) | Ana Türkçe tahmini | keşe | keşe |
 | [akşam](../temel/aksam.md) | En çok kişinin anladığı | keç | keç |
 | [gece](../temel/gece.md) | En çok kişinin anladığı | geçe | geçe |
 

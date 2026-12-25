@@ -6,7 +6,7 @@ kavramlar:
 - yardim
 etimoloji: 'bol- ''olmak'' + işteş -ş-: ''birlikte olmak'', oradan ''yanında olmak, yardım etmek'' (Clauson;
   Memlük kaynağı İd. 35 de böyle açıklar). Ad ve fiil aynı biçimdedir.'
-kaynak: clauson; gronbech-kuman; apertium; wiktionary-sozluk
+kaynak: clauson; gronbech-kuman; apertium; wiktionary-sozluk; cuvasca-etimoloji
 
 taniklar:
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: boluş, atif: 'Clauson 1972, madde boluş-, boluş; Kaş. II 108, I 367', not: 'Fiil: yanında yer almak, desteklemek; ad: sözle yardım.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
@@ -22,6 +22,7 @@ taniklar:
   - {dil: kjh, bicim: polıs, yazi: полыс, kaynak: apertium, atif: 'apertium-kjh.kjh.lexc: sözlükte var', not: 'Ad olarak kayıtlı, Apertium anlamı yazmıyor.', denetim: {durum: kismen, bicim: [apertium]}}
   - {dil: tyv, bicim: boluş, yazi: болуш, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "заступаться"', anlam: arka çıkmak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
   - {dil: chv, bicim: pulăş, yazi: пулӑш, kaynak: apertium; northeuralex, atif: 'apertium-chv-tur: yardım et; NorthEuraLex 250_help', not: Tatarca bulış- ile aynı kuruluş; miras mı ödünç mü olduğu kaynakta bulunamadı., denetim: {durum: dogrulandi, bicim: [apertium, northeuralex], anlam: [northeuralex]}}
+  - {dil: chv, bicim: pulăş, yazi: пулӑш, kaynak: cuvasca-etimoloji, atif: 'Fedotov I 443; Yegorov 164, madde пулӑш-', anlam: yardım etmek, not: 'Fedotov ve Yegorov: Çuvaşça pul- ''olmak'' + -ăş-; bol- + -uş- ile aynı yapı.', denetim: {durum: tek-kaynak, bicim: [cuvasca-etimoloji], anlam: [cuvasca-etimoloji]}}
 
 yok:
   aze: yerine kömäk (kömek)

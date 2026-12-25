@@ -27,16 +27,16 @@ taniklar:
   - {dil: tyv, bicim: çiñge, kaynak: savelyev-turkic, atif: harrison2002;mongus1988;tenisev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: uig, bicim: inçike, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {dil: uzb, bicim: iñiçka, kaynak: savelyev-turkic, atif: awde2002;kary-nijazov1941;koscanov1983, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: jeñeşke, kaynak: savelyev-turkic, atif: bektaev1995;bekturov2001;sauranbaev1954, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kim, bicim: niñge, kaynak: savelyev-turkic, atif: rassadin1971;rassadin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   alt: yerine duka (yuka)
   bak: yerine yoka (yuka)
-  kaz: yerine juka (yuka)
   clw: yerine çuğacaak (yuka)
   slr: yerine yoxpa (yuka)
   ybe: yerine yuka (yuka)
   cjs: yerine çuğa (yuka)
-  kim: yerine çuğa (yuka)
   dlg: yerine hinnyiges (sinnyiges)
   sah: yerine sinnyiges (sinnyiges)
 tarihi_yok: {}
