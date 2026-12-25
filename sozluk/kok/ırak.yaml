@@ -7,7 +7,8 @@ kavramlar:
 - uzak
 etimoloji: Ana Türkçe *ïrak 'uzak'. Göktürkçeden beri; Kıpçak-Bulgar, Kırgız, Sibirya dillerinde
   ve Sahada (ırak, ıraak, ıraax); Türkiye Türkçesinde eskicil ırak.
-kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak; nehcul-feradis-eckmann
+kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir; bulut-idrak;
+  nehcul-feradis-eckmann
 
 taniklar:
   - dil: qwm
@@ -55,20 +56,20 @@ taniklar:
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: yırak, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 8a 6 (Clauson, ırak)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 16-18, bicim: yırak, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Senglâh 349 (Clauson, ırak); Abuşka (Güzeldir 2002), madde Yırak', denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
   - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ırak, atif: 'Yeni Tarama Sözlüğü (1983), madde ırak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
+  - {dil: atv, bicim: rak, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: ıraak, kaynak: savelyev-turkic, atif: baskakov1947, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: gag, bicim: yırak, kaynak: savelyev-turkic, atif: baskakov1973;radova-karanastas2016, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: yirak, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  atv: yerine uzak (uzak)
-  alt: yerine uzak (uzak)
   aze: yerine uzağ (uzak)
   crh: yerine uzak (uzak)
-  gag: yerine uzak (uzak)
   kaa: yerine uzak (uzak)
   krc: yerine uzak (uzak)
   nog: yerine uzak (uzak)
   ybe: yerine uzak (uzak)
   tur: yerine uzak (uzak)
   tuk: yerine uzak (uzak)
-  uig: yerine uzak (uzak)
   uzb: yerine uzok (uzak)
   kaz: yerine kaşık (kaşık-uzak)
   chv: yerine inşe (inşe)

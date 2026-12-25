@@ -18,6 +18,7 @@ taniklar:
     denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
   - {atif: doerfer1980, bicim: hürün, dil: klj, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 1 kez; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA_2: iriñ', bicim: ürüñ, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, yazi: үрүҥ, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: ürüñ, atif: 'Clauson 1972, madde ürüŋ; Kaş. I 134', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   sty-baraba: yerine ak (ak)

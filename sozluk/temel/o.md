@@ -5,7 +5,7 @@
 - **Anlam:** Üçüncü tekil şahıs zamiri (kişi zamiri). Türk dillerinin çoğunda aynı kelime "o (şu, uzaktaki)" işaret zamiri olarak da kullanılır; bu kayıt kişi zamiri içindir.
 - **İngilizce:** he / she / it
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
+- **Veri kapsaması:** %90 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ol](../kok/ol.md) | türkçe | 0.97 (*ol*) | Sahaca %25 | Ana Türkçe (2 hat) | ~172 milyon (%89, *o*) | *ol (eğik gövde *an-) |
+| [ol](../kok/ol.md) | türkçe | 0.98 (*ol*) | Sahaca %25 | Ana Türkçe (2 hat) | ~172 milyon (%89, *o*) | *ol |
 | [kini](../kok/kini.md) | türkçe | -0.41 (*kini*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *kini*) |  |
 
-**Büyük topluluklarda *ol* biçiminin anlaşılırlığı:** Sahaca %25, Özbekçe %62, Uygurca %62, Çuvaşça %71, Gagavuzca %75, Azerbaycan Türkçesi %75, Irak Türkmencesi %75, Türkiye Türkçesi %75, Kırgızca %81, Tatarca %88, Başkurtça %88, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Tuvaca %100.
+**Büyük topluluklarda *ol* biçiminin anlaşılırlığı:** Sahaca %25, Özbekçe %62, Uygurca %62, Çuvaşça %71, Gagavuzca %75, Azerbaycan Türkçesi %75, Irak Türkmencesi %75, Türkiye Türkçesi %75, Kırgızca %81, Tatarca %88, Başkurtça %88, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Tuvaca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -69,8 +69,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | ol | ol | ol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | ol ↑ | ol ↑ | ol ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol ↑ | ol ↑ | ol ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | ol | ol | ol | ol |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | ol ↑ | ol ↑ | ol ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | ol ↑ | ol ↑ | ol ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | ol | ol | ol |  |
@@ -85,8 +85,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ol ↑ | ol ↑ | ol ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ol | ol | ol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol ↑ | ol ↑ | ol ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | ol | ol | al |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | al | al | al | al |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | al | al | al | al |
@@ -105,7 +106,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kini | kini | *kini* (kini) | kini |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | *ol* (ol) | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | ol | ol | ol |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | ol ↑ | ol ↑ | ol ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | kol | kol | kol | kol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | ol | ol | ol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | ol | ol | ol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | ol | ol | ol | ol |
@@ -119,8 +120,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | ol ↑ | ol ↑ | ol ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol ↑ | ol ↑ | ol ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | ol | ol | ol | ol |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | ol ↑ | ol ↑ | ol ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
@@ -141,21 +142,25 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Tatarca |  | ul |  |
 | Kıpçak kolu | Başkurtça |  | ul |  |
 | Kıpçak kolu | Kırım Tatarcası |  | ol |  |
+| Kıpçak kolu | Karayca |  | ol |  |
 | Kıpçak kolu | Kumukça |  | ol |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | ol |  |
 | Kıpçak kolu | Kazakça |  | ol |  |
 | Kıpçak kolu | Karakalpakça |  | ol |  |
 | Kıpçak kolu | Nogayca |  | ol |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | ol |  |
 | Kıpçak kolu | Kırgızca |  | al |  |
 | Kıpçak kolu | Güney Altayca |  | ol |  |
 | Karluk kolu | Özbekçe |  | u |  |
 | Karluk kolu | Uygurca |  | u |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | ol (tercih 0.25) | kini |
 | Sibirya kolu | Dolganca |  | ol |  |
+| Sibirya kolu | Sarı Uygurca |  | kol |  |
 | Sibirya kolu | Tuvaca |  | ol |  |
 | Sibirya kolu | Tofaca |  | ol |  |
 | Sibirya kolu | Hakasça |  | ol |  |
 | Sibirya kolu | Şorca |  | ol |  |
+| Sibirya kolu | Çulımca |  | ol |  |
 | Sibirya kolu | Kuzey Altayca |  | ol |  |
 
 **Tarihî tanıklar:** Eski Türkçe *ol*; Volga Bulgarcası *wal*; Karahanlıca *ol*; Kuman-Kıpçakça *ol*; Eski Anadolu Türkçesi *ol*; Harezm Türkçesi ve Çağatayca *u*.

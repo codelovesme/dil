@@ -5,8 +5,9 @@ koken: türkçe
 ana_turkce: '*kämiš-'
 kavramlar:
 - at
-etimoloji: Eski Türkçe kemiş- 'atmak'.
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+etimoloji: Eski Türkçe kemiş- 'atmak, bırakmak' (Clauson, kemiş- 'to throw away, abandon'; Wilkens, kämiš-).
+  Savelyev ve Robbeets Sahaca kebis-, Dolganca kes- biçimlerini bu köke bağlar.
+kaynak: savelyev-turkic; wilkens-eski-uygurca; clauson
 
 taniklar:
   - dil: otk
@@ -16,6 +17,8 @@ taniklar:
     kaynak: savelyev-turkic; wilkens-eski-uygurca
     atif: 'clauson1972; Wilkens 2021, madde kämiš-'
     denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
+  - {dil: sah, bicim: kebis, kaynak: savelyev-turkic, atif: 'afanasjev1968, pekarskij1907, sleptsov1972', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: dlg, bicim: kees, kaynak: savelyev-turkic, atif: 'aksenova1992, stachowski1993', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   aze: yerine at (at-fiil)
@@ -42,8 +45,6 @@ yok:
   kaz: yerine laktır (laktır)
   nog: yerine bılaktır (laktır)
   chv: yerine părax (bırak)
-  dlg: yerine bırak (bırak)
-  sah: yerine bırax (bırak)
   atv: yerine çel (çel)
   ybe: yerine tarda (tarda)
   kim: yerine kağ (kağ)

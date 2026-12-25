@@ -5,7 +5,7 @@
 - **Anlam:** Örtmek, kapamak.
 - **İngilizce:** cover
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yap](../kok/yap.md) | türkçe | 0.68 (*yap*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~127 milyon (%65, *yap*) | *yap- |
-| [ört](../kok/ört.md) | türkçe | -0.33 (*ört*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~145 milyon (%75, *ört*) | *ört- |
-| [kap](../kok/kap.md) | türkçe | -0.30 (*kapla*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~160 milyon (%83, *kapla*) |  |
-| [vit](../kok/vit.md) | türkçe | -0.36 (*vit*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *vit*) |  |
+| [yap](../kok/yap.md) | türkçe | 0.63 (*yap*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~127 milyon (%65, *yap*) | *yap- |
+| [ört](../kok/ört.md) | türkçe | -0.19 (*ört*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~145 milyon (%75, *ört*) | *ört- |
+| [kap](../kok/kap.md) | türkçe | -0.31 (*kapla*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~160 milyon (%83, *kapla*) |  |
+| [vit](../kok/vit.md) | türkçe | -0.37 (*vit*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *vit*) |  |
 
 **Büyük topluluklarda *yap* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Uygurca %0, Tuvaca %71, Sahaca %83, Özbekçe %88, Kazakça %92, Karaçay-Malkarca %92, Karakalpakça %92, Kırgızca %92, Türkmence %100, Tatarca %100, Başkurtça %100, Kumukça %100, Sibirya Tatarcası %100.
 
@@ -42,8 +42,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Ortak Türkçe** | yap | yap | yap |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yap ↑ | yap ↑ | yap ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yap ↑ | yap ↑ | yap ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *ört* (ört) | yapın | *ört* (ört) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | ört | *ört* (ört) | ört |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *ört* (ört) | *ört* (ört) | *ört* (ört) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | ört | ört | ört |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | ört | ört | ört |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | ört | ört | ört | ört |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ört | ört | ört | ört |
@@ -54,13 +54,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | ört | ört | ört | ört |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ört | ört | ört | ört |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | ört ↑ | ört ↑ | ört ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | ört ↑ | yapın ↑ | ört ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | ört ↑ | yapın ↑ | ört ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *yap* (yap) | yap | *yap* (yap) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | ört ↑ | ört ↑ | ört ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | ört ↑ | ört ↑ | ört ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *yap* (yap) | *yap* (yap) | *yap* (yap) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | yap | yap | yap | yap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yap | yap | yap | yap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yap ↑ | yap ↑ | yap ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | ört ↑ | yapın ↑ | ört ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | öt | öt | öt | öt |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yap | yap | jap |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yap | yap | yap |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yap | yap | yap | yap |
@@ -136,10 +136,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Türkiye Türkçesi |  |  | ört | kapla |  |
 | Oğuz kolu | Gagavuzca |  |  | ört |  |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  |  | ört |  |  |
-| Oğuz kolu | Türkmence |  | yap |  |  |  |
+| Oğuz kolu | Türkmence |  | yap | ört (tercih 0.5) |  |  |
+| Oğuz kolu | Salarca |  |  | öt |  |  |
 | Kıpçak kolu | Tatarca |  | yap |  |  |  |
 | Kıpçak kolu | Başkurtça |  | yap |  |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  |  |  | kapat |  |
+| Kıpçak kolu | Kırım Tatarcası |  |  | ört (tercih 0.5) | kapat |  |
 | Kıpçak kolu | Karayca |  | yap |  |  |  |
 | Kıpçak kolu | Kumukça |  | yap |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | cap |  |  |  |

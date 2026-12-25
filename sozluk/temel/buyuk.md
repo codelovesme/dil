@@ -5,14 +5,14 @@
 - **Anlam:** Büyük.
 - **İngilizce:** big
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **uluğ** | uluğ | [uluğ](../kok/uluğ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **uluğ** | uluğ | [uluğ](../kok/uluğ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **bedük** | bedük | [bedük](../kok/bedük.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **büyük** | büyük | [bedük](../kok/bedük.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [uluğ](../kok/uluğ.md) (seviye 0), [bedük](../kok/bedük.md) (seviye 0) |
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [uluğ](../kok/uluğ.md) | türkçe | 0.41 (*uluğ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~87 milyon (%45, *uluğ*) | *uluɣ |
-| [bedük](../kok/bedük.md) | türkçe | -0.12 (*büyük*) | Türkmence %0 | Ana Türkçe (2 hat) | ~153 milyon (%79, *büyük*) | *bedük |
+| [uluğ](../kok/uluğ.md) | türkçe | 0.34 (*uluğ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~87 milyon (%45, *uluğ*) | *uluɣ |
+| [bedük](../kok/bedük.md) | türkçe | 0.04 (*büdük*) | Türkmence %0 | Ana Türkçe (2 hat) | ~153 milyon (%79, *büyük*) | *bedük |
 | ülken | türkçe | -0.40 (*ülken*) | Çuvaşça %0 | Kıpçak-Nogay (Aral-Hazar) (3 hat) | ~94 milyon (%49, *üyken*) |  |
 | çoñ | alıntı:zh | seçilemez | | | |  |
 | zur | alıntı:fa | seçilemez | | | |  |
@@ -37,15 +37,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | uluğ | uluğ | büyük |  |
-| &nbsp;&nbsp;**Oğur kolu** | *pısăk* (bedük) | *pısăk* (bedük) | pısăk |  |
+| **Türk dilleri** | uluğ | bedük | büyük |  |
+| &nbsp;&nbsp;**Oğur kolu** | *pısăk* (bedük) | pısăk | pısăk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pısăk | pısăk | pısăk | pısăk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pısăk | pısăk | pısăk | pısăk |
-| &nbsp;&nbsp;**Ortak Türkçe** | uluğ | uluğ | büyük |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *büdük* (bedük) | *büdük* (bedük) | büdük |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | uluğ | bedük | büyük |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *büdük* (bedük) | büdük | büdük |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | büdük | büdük | büdük | büdük |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | ulı | ulı | büyük |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *büyük* (bedük) | *büyük* (bedük) | büyük |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *büyük* (bedük) | *ulı* (uluğ) | büyük |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | büyük | *büyük* (bedük) | büyük |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | büyük | büyük | büyük |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | büyük | büyük | büyük | büyük |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | büyük | büyük | büyük | büyük |
@@ -56,14 +56,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | böyük | böyük | böyük | böyük |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | böyük | böyük | böyük | böyük |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | böyük ↑ | böyük ↑ | böyük ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | ulı ↑ | ulı ↑ | büyük ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | ulı ↑ | ulı ↑ | büyük ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | ulı | ulı | *ulı* (uluğ) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | büyük ↑ | ulı ↑ | büyük ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | büyük ↑ | ulı ↑ | büyük ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *ulı* (uluğ) | ulı | *ulı* (uluğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | ulı | ulı | ulı | ulı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulı | ulı | ulı | ulı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | ulı ↑ | ulı ↑ | ulı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | ullı | ullı | *ullı* (uluğ) | ullı |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | uluu | ulu | *ülken* (ülken) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *ullı* (uluğ) | ullı | *ullı* (uluğ) | ullı |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | uluu | *ulu* (uluğ) | *ülken* (ülken) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | olo | olo | *olı* (uluğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | olı | olı | olı | zur |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | olı | olı | olı | zur |
@@ -97,14 +97,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uluu | uluu | uluu | çoñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ulu | ulu | ulu | ulu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulu | ulu | ulu | ulu |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | uluğ | uluğ | *uluğ* (uluğ) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | uluğ | *uluğ* (uluğ) | *uluğ* (uluğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | uluğ | uluğ | uluğ | katta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uluğ | uluğ | uluğ | katta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | uluğ | uluğ | uluğ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | uluğ | uluğ | uluğ | çoñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uluğ | uluğ | uluğ | çoñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | uluğ ↑ | uluğ ↑ | uluğ ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | uluğ | uluğ | *uluğ* (uluğ) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | uluğ | *uluğ* (uluğ) | *uluğ* (uluğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ulaxan | ulaxan | ulaxan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ulaxan | ulaxan | ulaxan | ulaxan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulaxan | ulaxan | ulaxan | ulaxan |
@@ -164,5 +164,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Şorca |  | uluğ |  |  |  |  |  |
 | Sibirya kolu | Çulımca |  | uluğ |  |  |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *uluğ*; Kuman-Kıpçakça *ulu*.
+**Tarihî tanıklar:** Eski Türkçe *uluğ*; Eski Türkçe *bedük*; Karahanlıca *bedük*; Kuman-Kıpçakça *ulu*.
 

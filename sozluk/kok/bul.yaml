@@ -26,8 +26,9 @@ taniklar:
   - {dil: xqa, yuzyil: 13, bicim: bul, metin: Kur'an tefsiri (Rylands), kaynak: clauson, atif: 'Tef. 110 (Clauson, bul-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: aze, yer: Azerbaycan (İlhanlı dönemi), yuzyil: 14, bicim: bul, metin: İbn Mühennâ Lügati, kaynak: ibn-muhenna; clauson, atif: 'Melioranskiy 32, 1 (Clauson, bul-)', kaydeden: İbn Mühennâ (Arapça sözlük), yabanci: true, denetim: {durum: tek-kaynak, bicim: [ibn-muhenna, clauson], anlam: [ibn-muhenna, clauson]}}
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: bul, metin: 'Kutb, Hüsrev ü Şirin; Nehcü''l-Feradis', kaynak: clauson; nehcul-feradis-eckmann, atif: 'Kutb 37; Nehcü''l-Feradis 20 (Clauson, bul-); Nehcü''l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 20', denetim: {durum: dogrulandi, bicim: [clauson, nehcul-feradis-eckmann], anlam: [clauson, nehcul-feradis-eckmann]}}
-  - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: bul, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson, atif: 'İdrâk 36 (Clauson, bul-)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: Türkmence diye; Kıpçakçası tap-., denetim: {durum: tek-kaynak, bicim: [kitab-idrak, clauson], anlam: [kitab-idrak, clauson]}}
   - {dil: chg, yuzyil: 16-18, bicim: bul, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson, atif: 'Senglâh 138 (Clauson, bul-)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: oguz, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: bul, boy: Türkmen, atif: 'Clauson 1972, madde bul-; İd. 36', kavram_disi: true, not: 'Ebû Hayyân Türkmenlere bağlar, Kıpçakçası için tap- der.', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: crh, bicim: bul, kaynak: savelyev-turkic, atif: useinov2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine tap (tap)
@@ -36,7 +37,6 @@ yok:
   aze: yerine tap (tap)
   bak: yerine tap (tap)
   chv: yerine tup (tap)
-  crh: yerine tap (tap)
   kaa: yerine tap (tap)
   krc: yerine tap (tap)
   kdr: yerine tap (tap)

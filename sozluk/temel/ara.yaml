@@ -20,7 +20,7 @@ kokler:
     uum: ara
 - kok: izle
   koken: türkçe
-  kaynak: elegant-lexicon; northeuralex
+  kaynak: elegant-lexicon; northeuralex; savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/izle.yaml).
   bicimler:
     ili: izzä
@@ -36,6 +36,11 @@ kokler:
     uum: izde
     uzb: izla
     bak: ezlä
+    sty-baraba: istä
+    atv:
+      bicim: iste
+      tercih: 0.5
+    slr: iştä
 - kok: iste
   koken: türkçe
   kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly;

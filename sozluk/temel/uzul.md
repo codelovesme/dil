@@ -30,7 +30,7 @@
 | [sana](../kok/sana.md) | türkçe | -0.38 (*sanaarğaa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *sanaarğaa*) | *sana- |
 | [xomoy](../kok/xomoy.md) | belirsiz | seçilemez | | | |  |
 | [kulyan](../kok/kulyan.md) | belirsiz | seçilemez | | | |  |
-| [xafa](../kok/xafa.md) | belirsiz | seçilemez | | | |  |
+| [xafa](../kok/xafa.md) | alıntı:fa | seçilemez | | | |  |
 | [gam](../kok/gam.md) | alıntı:ar | seçilemez | | | |  |
 | [keder](../kok/keder.md) | alıntı:ar | seçilemez | | | |  |
 
@@ -141,7 +141,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | üz | kadğu | busan | muñay | bud | sana | xomoy (belirsiz) | kulyan (belirsiz) | xafa (belirsiz) | gam (alıntı:ar) | keder (alıntı:ar) |
+| Kol | Dil | Ağız | üz | kadğu | busan | muñay | bud | sana | xomoy (belirsiz) | kulyan (belirsiz) | xafa (alıntı:fa) | gam (alıntı:ar) | keder (alıntı:ar) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | xuyxăr (tercih 0.5, ödünç: tat) |  |  |  |  |  | kulyan |  |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  | üzül |  |  |  |  |  |  |  |  |  | kederli (tercih 0.5) |

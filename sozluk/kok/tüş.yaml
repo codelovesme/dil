@@ -68,10 +68,11 @@ taniklar:
   - {dil: dlg, bicim: tüs, yazi: түс, kaynak: wiktionary-ana-turkce; starling, atif: 'Reconstruction:Proto-Turkic/tüĺ-; StarLing turcet, *düĺ-', anlam: inmek, denetim: {durum: dogrulandi, bicim: [wiktionary-ana-turkce, starling], anlam: [wiktionary-ana-turkce, starling]}}
   - {dil: ybe, bicim: tüs, kaynak: starling, atif: 'StarLing turcet, *düĺ-', anlam: 'inmek, düşmek', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
   - {dil: cjs, bicim: tüş, kaynak: starling, atif: 'StarLing turcet, *düĺ-', anlam: 'inmek, düşmek', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sty-baraba, bicim: tüş, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: krc, bicim: tüş, kaynak: savelyev-turkic, atif: tenisev1989;sujuncev1965, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: çüş, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  sty-baraba: yerine yığıl (yıkıl)
-  kdr: yerine yığıl (yıkıl)
   slr: yerine yıxıl (yıkıl)
   chv: yerine ük (ük)
   clw: yerine añnal (añnal)

@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [yañak](../kok/yañak.md) | türkçe | 0.47 (*yanak*) | Kazakça %0 | Ana Türkçe (bilimsel kuruluş) | ~160 milyon (%82, *yanak*) | *yaŋak |
-| [bet](../kok/bet.md) | türkçe | -0.37 (*bet*) | Türkiye Türkçesi %0 | Kıpçak kolu (2 hat) | ~98 milyon (%50, *bet*) |  |
+| [bet](../kok/bet.md) | türkçe | -0.34 (*bit*) | Türkiye Türkçesi %0 | Kıpçak kolu (2 hat) | ~98 milyon (%50, *bet*) |  |
 | [yüz-ad](../kok/yüz-ad.md) | türkçe | -0.38 (*yuz*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~100 milyon (%52, *yuz*) | *yüŕ |
 | [mäñiz](../kok/mäñiz.md) | türkçe | -0.39 (*mäñiz*) | Türkiye Türkçesi %0 | Uygurca (1 hat) | ~98 milyon (%51, *mäñiz*) |  |
 | [iedes](../kok/iedes.md) | türkçe | -0.39 (*iedes*) | Türkiye Türkçesi %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *iedes*) |  |
@@ -81,11 +81,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yayak | yayak | yayak | yayak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | cayak | cayak | cayak | cayak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | cayak | cayak | cayak | cayak |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *bet* (bet) | *bet* (bet) | bet |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *bit* (bet) | *bet* (bet) | bet |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | bet | bet | bet | bet |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bet | bet | bet | bet |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | bet ↑ | bet ↑ | bet ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bet ↑ | bet ↑ | bet ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | bit ↑ | bet ↑ | bet ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bit ↑ | bet ↑ | bet ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | bet | bet | bet | bet |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bet | bet | bet | bet |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | *yañak* (yañak) | *yañak* (yañak) | *yañak* (yañak) |  |
@@ -146,7 +146,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Karaçay-Malkarca |  | cayak |  |  |  |  |
 | Kıpçak kolu | Kazakça |  |  | bet |  |  |  |
 | Kıpçak kolu | Nogayca |  |  | bet |  |  |  |
-| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | yañak |  |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | yañak | bit (tercih 0.5) |  |  |  |
 | Kıpçak kolu | Kırgızca |  |  | bet |  |  |  |
 | Kıpçak kolu | Güney Altayca |  | daak |  |  |  |  |
 | Karluk kolu | Özbekçe |  |  |  | yuz |  |  |

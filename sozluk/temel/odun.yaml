@@ -5,50 +5,58 @@ dogrulandi: false
 kokler:
 - kok: odun
   koken: türkçe
-  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly
+  ana_turkce: '*ōtïn'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/odun.yaml).
   tarihi:
     otk: otuñ
     xqa: otuñ
   bicimler:
     tur: odun
+    sty-baraba: otın
+    alt: odın
+    aze: odun
+    bak: utın
+    crh: odun
+    gag: odun
+    kaa: otın
+    krc: otun
+    kdr: otun
+    kaz: otın
+    kjh: odıñ
+    klj:
+      bicim: huotun
+      miras: true
+    kir: otun
+    clw: oduñ
+    nog: otın
+    slr: otın
+    ybe: otun
+    cjs: oduñ
+    tat: utın
+    tuk: odun
+    uig: otun
+    uzb: otin
+    chv:
+      bicim: vută
+      miras: true
 - kok: ığaç
   koken: türkçe
-  kayma: "asıl anlamı 'ağaç', oradan genel olarak 'tahta'; yakacak odun için ayrı söz otuñ'dur (Clauson s. 60 ve 79; Wilkens; Wiktionary *ïgač)."
-  kaynak: savelyev-turkic
+  ana_turkce: '*ïgač'
+  kayma: asıl anlamı 'ağaç', oradan genel olarak 'tahta'; yakacak odun için ayrı söz otuñ'dur (Clauson
+    s. 60 ve 79; Wilkens; Wiktionary *ïgač).
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
   not: Tanıklar sözlük maddesinde (sozluk/kok/ığaç.yaml).
   tarihi:
     qwm: ağaç
     otk: ığaç
   bicimler:
-    aze: ağac
-    bak: ağas
-    chv: yıvăş
-    crh: ağaç
-    gag: aaç
-    krc: ağaç
-    kdr: ağaç
-    kaa: ağaş
-    kaz: ağaş
-    kjh: ağas
-    klj:
-      bicim: hağaç
-      miras: true
-    kir: jığaç
     kum: ağaç
-    clw: aaç
-    nog: ağaş
+    nog:
+      bicim: ağaş
+      tercih: 0.5
     atv: ağaş
-    slr: ağaç
-    ybe: yığaş
-    cjs: ağaş
-    alt: ağaş
-    tat: ağaç
-    tuk: ağaç
     tyv: ıyaş
-    uig: yağaç
-    uzb: yoğoç
-    sty-baraba: ağaç
 - kok: mas
   koken: türkçe
   kaynak: savelyev-turkic

@@ -11,15 +11,18 @@ taniklar:
   - {atif: doerfer1980, bicim: yoğun, dil: klj, kaynak: savelyev-turkic, not: Savelyev soru işaretiyle., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: tenisev1976, bicim: yoğan, dil: slr, kaynak: savelyev-turkic, not: Savelyev soru işaretiyle., denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: yuwan, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: aze, bicim: yoğun, kaynak: savelyev-turkic, atif: gusejnov1941;sirliyev1951;tagiyev2006, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: yıvan, kaynak: savelyev-turkic, atif: uraksin1996;uraksin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaa, bicim: juvan, kaynak: savelyev-turkic, atif: baskakov1958;baskakov1967, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tat, bicim: yuvan, kaynak: savelyev-turkic, atif: dmitrijev1955;osmanov1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: yoğın, kaynak: savelyev-turkic, atif: baskakov1968;khamzajev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uzb, bicim: yoğon, kaynak: savelyev-turkic, atif: awde2002;kary-nijazov1941;koscanov1983, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   alt: yerine kalın (kalın)
-  aze: yerine galın (kalın)
-  bak: yerine kalın (kalın)
   chv: yerine xulăn (kalın)
   crh: yerine kalın (kalın)
   gag: yerine kalın (kalın)
-  kaa: yerine kalın (kalın)
   krc: yerine kalın (kalın)
   kdr: yerine kalın (kalın)
   kaz: yerine kalıñ (kalın)
@@ -29,13 +32,10 @@ yok:
   clw: yerine kaalıñ (kalın)
   ybe: yerine kalın (kalın)
   cjs: yerine kalın (kalın)
-  tat: yerine kalın (kalın)
   kim: yerine hılın (kalın)
   tur: yerine kalın (kalın)
-  tuk: yerine galıñ (kalın)
   tyv: yerine kılın (kalın)
   uig: yerine kelin (kalın)
-  uzb: yerine kalin (kalın)
   sah: yerine xalıñ (kalın)
   nog: yerine dombay (dombay)
 tarihi_yok: {}

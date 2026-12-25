@@ -11,6 +11,7 @@ taniklar:
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var', bicim: keskin, dil: crh, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: keskin, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 165 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: keskin, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: klj, bicim: käsgili, kaynak: savelyev-turkic, atif: doerfer1980, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   aze: yerine iti (yitig)
@@ -19,7 +20,6 @@ yok:
   krc: yerine citi (yitig)
   kdr: yerine iti (yitig)
   kjh: yerine çitig (yitig)
-  klj: yerine yitdi (yitig)
   kum: yerine itti (yitig)
   clw: yerine çidiğ (yitig)
   ybe: yerine ıştığ (yitig)

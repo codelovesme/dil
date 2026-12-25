@@ -9,7 +9,8 @@ kavramlar:
 etimoloji: tañ 'tan, şafak' adının bulunma durumu (tañda 'tan vakti'); Kuman, Karay, Kafkas Kıpçak
   ve Güney Sibirya dillerinde 'yarın'. Asıl anlamı 'tan, şafak'tır; Kazakçada 'sabah' (tañ, tañerteñ)
   olarak da kullanılır.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; gronbech-kuman; dankoff-kelly
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; gronbech-kuman;
+  dankoff-kelly
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: tañ, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 510; Wilkens 2021, madde taŋ', anlam: 'tan, şafak', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -38,6 +39,7 @@ taniklar:
   - {dil: kaa, bicim: tañ, yazi: tań, kaynak: wiktionary-ana-turkce, atif: 'Wiktionary Reconstruction:Proto-Turkic/taŋ; sayfanın kaynakları: clauson, estja', anlam: sabah; tan, denetim: {durum: tek-kaynak, bicim: [wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
   - {dil: nog, bicim: tañ, yazi: танъ, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-nog.nog.lexc: anlamı "раннее утро (заря)"; Wiktionary Reconstruction:Proto-Turkic/taŋ; sayfanın kaynakları: clauson, estja', anlam: sabah; tan, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
   - {dil: kir, bicim: tañ, yazi: таң, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-kir.kir.lexc: anlamı "dawn"; Wiktionary Reconstruction:Proto-Turkic/taŋ; sayfanın kaynakları: clauson, estja', anlam: sabah; tan, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [apertium, wiktionary-ana-turkce]}}
+  - {dil: uig, bicim: tañla, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   chv: yerine ıran (yarın)
@@ -50,7 +52,6 @@ yok:
   slr: yerine eetä (erte)
   tat: yerine irtägä (erte)
   tuk: yerine ertir (erte)
-  uig: yerine ätä (erte)
   uzb: yerine erta (erte)
   dlg: yerine harsın (sarsın)
   sah: yerine sarsın (sarsın)

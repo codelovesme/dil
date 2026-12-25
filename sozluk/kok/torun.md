@@ -5,7 +5,7 @@
 - **Anlam:** torun
 - **Köken:** belirsiz
 - **Kavramlar:** [torun](../temel/torun.yaml)
-- **Etimoloji:** Kaynaklar ayrılıyor: Wiktionary *tōr- 'hayvan yavrusu' (torum 'deve yavrusu') sayar; Pedersen Ermenice tʿoṙn'dan getirir; StarLing (*tōr-um) İran dillerinden olabileceğini, Ermenice olmadığını söyler. Clauson torum maddesinde yalnız deve yavrusu anlamını verir.
+- **Etimoloji:** Kaynaklar ayrılıyor: Wiktionary *tōr- 'hayvan yavrusu' (torum 'deve yavrusu') sayar; Pedersen Ermenice tʿoṙn'dan getirir; StarLing (*tōr-um) İran dillerinden olabileceğini, Ermenice olmadığını söyler. Räsänen Osmanlı, Kırım ve Çağatay biçimlerini verir, köken göstermez. Clauson torum maddesinde yalnız deve yavrusu anlamını verir.
 - **En eski tanık:** 13. yy
 
 ## Kapsam

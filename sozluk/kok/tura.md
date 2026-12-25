@@ -13,12 +13,11 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [şehir, kent](../temel/sehir.md) | En çok topluluğun kullandığı | tura | tura |
-| [şehir, kent](../temel/sehir.md) | Ana Türkçe tahmini | tura | tura |
 | [şehir, kent](../temel/sehir.md) | En çok kişinin anladığı | tura | tura |
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 1/89 · duraklar 0/7 · tanık 7 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓3 ◐4**
+**seviye 0 · diller 27/40 · ağızlar 1/89 · duraklar 0/7 · tanık 8 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓3 ◐5**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -45,6 +44,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Sibirya kolu | Hakasça |  | **tura** | тура | şehir (eski); ev | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak |  |
 | Sibirya kolu | Şorca |  | **tura** | тура | şehir | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **tura** | тура | şehir; ev | [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **tura** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine ü (eb) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine ev (eb) |
 | | Başkurtça | | — | | | | | kök yok: yerine öy (eb) |
@@ -72,6 +72,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 ## Kaynakça
 
 - [Wiktionary — dil maddeleri ve ek sayfaları (Swadesh listeleri)](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk) — 5 tanık
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 2 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık

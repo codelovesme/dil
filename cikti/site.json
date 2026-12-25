@@ -3,8 +3,8 @@
  "aciklama": "Ortak Türk dili: öz Türkçe kökler, tanıklı sözlük ve kaynaklar",
  "sayilar": {
   "kavram": 477,
-  "kok": 1860,
-  "tanik": 17256,
+  "kok": 1861,
+  "tanik": 17570,
   "kaynak": 207,
   "dil": 40
  },
@@ -1742,6 +1742,11 @@
   {
    "yol": "sozluk/kok/devlet.md",
    "baslik": "devlet",
+   "tur": "kok"
+  },
+  {
+   "yol": "sozluk/kok/değnek.md",
+   "baslik": "değnek",
    "tur": "kok"
   },
   {
@@ -12299,7 +12304,7 @@
    "ad": "abla",
    "alt": "elder sister (older sister)",
    "yol": "sozluk/temel/abla.md",
-   "ozet": "En çok topluluğun kullandığı: apa · Ana Türkçe tahmini: eçe · En çok kişinin anladığı: apa",
+   "ozet": "En çok topluluğun kullandığı: apa · Ana Türkçe tahmini: eke · En çok kişinin anladığı: apa",
    "anahtar": [
     "abla",
     "akka",
@@ -12473,6 +12478,7 @@
     "töräk",
     "yağaç",
     "yıvăş",
+    "yığaş",
     "ıyaş",
     "ığaç"
    ]
@@ -12830,11 +12836,13 @@
     "ezlä",
     "gözle",
     "iste",
+    "istä",
     "izde",
     "izdi",
     "izla",
     "izle",
     "izzä",
+    "iştä",
     "kidir",
     "kördöö",
     "kıdır",
@@ -12987,7 +12995,7 @@
    "ad": "at-",
    "alt": "throw",
    "yol": "sozluk/temel/at.md",
-   "ozet": "En çok topluluğun kullandığı: taşla · Ana Türkçe tahmini: at · En çok kişinin anladığı: at",
+   "ozet": "En çok topluluğun kullandığı: at · Ana Türkçe tahmini: at · En çok kişinin anladığı: at",
    "anahtar": [
     "at",
     "bılaktır",
@@ -12996,15 +13004,20 @@
     "daja",
     "hat",
     "kağ",
+    "kebis",
+    "kees",
     "kemiş",
     "laktır",
+    "ot",
     "părax",
     "tarda",
+    "tasla",
     "tasta",
     "taşla",
     "taşta",
     "çel",
-    "ılaktır"
+    "ılaktır",
+    "ıvăt"
    ]
   },
   {
@@ -13182,7 +13195,7 @@
    "ad": "bak-",
    "alt": "look",
    "yol": "sozluk/temel/bak.md",
-   "ozet": "En çok topluluğun kullandığı: kara · Ana Türkçe tahmini: bak · En çok kişinin anladığı: bak",
+   "ozet": "En çok topluluğun kullandığı: bak · Ana Türkçe tahmini: bak · En çok kişinin anladığı: bak",
    "anahtar": [
     "bak",
     "bax",
@@ -13672,6 +13685,7 @@
     "bis",
     "biz",
     "epir",
+    "pes",
     "pis",
     "piser",
     "pız"
@@ -13972,7 +13986,7 @@
    "ad": "bul-",
    "alt": "find",
    "yol": "sozluk/temel/bul.md",
-   "ozet": "En çok topluluğun kullandığı: tap · Ana Türkçe tahmini: tap · En çok kişinin anladığı: bul",
+   "ozet": "En çok topluluğun kullandığı: tap · Ana Türkçe tahmini: tap · En çok kişinin anladığı: tap",
    "anahtar": [
     "bul",
     "tap",
@@ -14107,8 +14121,9 @@
    "ad": "büyük",
    "alt": "big",
    "yol": "sozluk/temel/buyuk.md",
-   "ozet": "En çok topluluğun kullandığı: uluğ · Ana Türkçe tahmini: uluğ · En çok kişinin anladığı: büyük",
+   "ozet": "En çok topluluğun kullandığı: uluğ · Ana Türkçe tahmini: bedük · En çok kişinin anladığı: büyük",
    "anahtar": [
+    "bedük",
     "böyük",
     "büdük",
     "büyük",
@@ -14737,14 +14752,19 @@
    "ad": "de-/ayt-",
    "alt": "say",
    "yol": "sozluk/temel/de.md",
-   "ozet": "En çok topluluğun kullandığı: ayt · Ana Türkçe tahmini: te · En çok kişinin anladığı: de",
+   "ozet": "En çok topluluğun kullandığı: de · Ana Türkçe tahmini: te · En çok kişinin anladığı: de",
    "anahtar": [
     "ayt",
     "de",
+    "di",
     "die",
+    "diy",
+    "dä",
     "eyt",
     "haay",
     "te",
+    "ti",
+    "tä",
     "äyt",
     "çooxta",
     "çugaala"
@@ -14823,9 +14843,11 @@
    "ad": "değnek",
    "alt": "stick",
    "yol": "sozluk/temel/degnek.md",
-   "ozet": "En çok topluluğun kullandığı: tayak · Ana Türkçe tahmini: tayak · En çok kişinin anladığı: sopa",
+   "ozet": "En çok topluluğun kullandığı: tayak · Ana Türkçe tahmini: tayak · En çok kişinin anladığı: tayak",
    "anahtar": [
     "dayañgıış",
+    "değnek",
+    "däyänäk",
     "mas",
     "patak",
     "sopa",
@@ -15190,7 +15212,7 @@
    "ad": "doku-",
    "alt": "weave",
    "yol": "sozluk/temel/doku.md",
-   "ozet": "En çok topluluğun kullandığı: tokı · Ana Türkçe tahmini: tokı · En çok kişinin anladığı: toku",
+   "ozet": "En çok topluluğun kullandığı: toku · Ana Türkçe tahmini: tokı · En çok kişinin anladığı: toku",
    "anahtar": [
     "arğı",
     "doka",
@@ -15204,6 +15226,8 @@
     "toku",
     "tokı",
     "toxu",
+    "tuku",
+    "tuxu",
     "tĕrt",
     "ör"
    ]
@@ -15464,7 +15488,7 @@
    "ad": "dün",
    "alt": "yesterday",
    "yol": "sozluk/temel/dun.md",
-   "ozet": "En çok topluluğun kullandığı: tünegün · Ana Türkçe tahmini: tünekün · En çok kişinin anladığı: tünegün",
+   "ozet": "En çok topluluğun kullandığı: tünegün · Ana Türkçe tahmini: keşe · En çok kişinin anladığı: tünegün",
    "anahtar": [
     "begehee",
     "dün",
@@ -15526,7 +15550,7 @@
    "ad": "düş-",
    "alt": "fall",
    "yol": "sozluk/temel/dus.md",
-   "ozet": "En çok topluluğun kullandığı: yığıl · Ana Türkçe tahmini: tüş · En çok kişinin anladığı: düş",
+   "ozet": "En çok topluluğun kullandığı: tüş · Ana Türkçe tahmini: tüş · En çok kişinin anladığı: düş",
    "anahtar": [
     "añnal",
     "cığıl",
@@ -15541,6 +15565,7 @@
     "yıkıl",
     "yıxıl",
     "yığıl",
+    "çüş",
     "çığıl",
     "ük"
    ]
@@ -15598,7 +15623,10 @@
     "sakın",
     "san",
     "sana",
+    "sanan",
+    "sağen",
     "sağın",
+    "tüsün",
     "uyla",
     "öyla",
     "şuxăşla"
@@ -15619,7 +15647,9 @@
     "sez",
     "sis",
     "siz",
+    "sizen",
     "säz",
+    "sız",
     "toy",
     "tuy"
    ]
@@ -15692,10 +15722,12 @@
    "ad": "el",
    "alt": "hand, arm",
    "yol": "sozluk/temel/el.md",
-   "ozet": "En çok topluluğun kullandığı: kol · Ana Türkçe tahmini: kol · En çok kişinin anladığı: kol",
+   "ozet": "En çok topluluğun kullandığı: kol · Ana Türkçe tahmini: elig · En çok kişinin anladığı: el",
    "anahtar": [
     "ală",
     "el",
+    "elig",
+    "elığ",
     "gol",
     "ilii",
     "kol",
@@ -15755,7 +15787,7 @@
    "ad": "em-",
    "alt": "suck",
    "yol": "sozluk/temel/em.md",
-   "ozet": "En çok topluluğun kullandığı: sor · Ana Türkçe tahmini: sor · En çok kişinin anladığı: em",
+   "ozet": "En çok topluluğun kullandığı: em · Ana Türkçe tahmini: em · En çok kişinin anladığı: em",
    "anahtar": [
     "em",
     "hur",
@@ -15765,6 +15797,7 @@
     "suor",
     "suır",
     "sör",
+    "äm",
     "ĕm",
     "şora"
    ]
@@ -16132,7 +16165,7 @@
    "ad": "gece",
    "alt": "night",
    "yol": "sozluk/temel/gece.md",
-   "ozet": "En çok topluluğun kullandığı: tün · Ana Türkçe tahmini: tün · En çok kişinin anladığı: gece",
+   "ozet": "En çok topluluğun kullandığı: tün · Ana Türkçe tahmini: tün · En çok kişinin anladığı: geçe",
    "anahtar": [
     "dün",
     "dünne",
@@ -16240,6 +16273,8 @@
     "kiñ",
     "käñ",
     "sarlaga",
+    "yalbax",
+    "yalbırsak",
     "çalbak",
     "çalbax"
    ]
@@ -16306,6 +16341,8 @@
     "bor",
     "get",
     "git",
+    "ket",
+    "kit",
     "par",
     "par- ~ bar",
     "pır",
@@ -16367,6 +16404,7 @@
    "yol": "sozluk/temel/gogus.md",
    "ozet": "En çok topluluğun kullandığı: kökräk · Ana Türkçe tahmini: kögüz · En çok kişinin anladığı: kögüs",
    "anahtar": [
+    "döş",
     "gös",
     "göğüs",
     "güüs",
@@ -16386,9 +16424,11 @@
     "kükräk",
     "küpräx",
     "kăkăr",
+    "tos",
     "tös",
     "töş",
-    "tüös"
+    "tüös",
+    "tüş"
    ]
   },
   {
@@ -16739,7 +16779,7 @@
    "ad": "güneş",
    "alt": "sun",
    "yol": "sozluk/temel/gunes.md",
-   "ozet": "En çok topluluğun kullandığı: kün · Ana Türkçe tahmini: koyaş · En çok kişinin anladığı: kün",
+   "ozet": "En çok topluluğun kullandığı: kün · Ana Türkçe tahmini: kün · En çok kişinin anladığı: kün",
    "anahtar": [
     "gün",
     "güneş",
@@ -16856,7 +16896,7 @@
    "ad": "hangi",
    "alt": "which",
    "yol": "sozluk/temel/hangi.md",
-   "ozet": "En çok topluluğun kullandığı: kaysı · Ana Türkçe tahmini: kañı · En çok kişinin anladığı: hangi",
+   "ozet": "En çok topluluğun kullandığı: kaysı · Ana Türkçe tahmini: kayu · En çok kişinin anladığı: kaysı",
    "anahtar": [
     "angısı",
     "hangi",
@@ -16864,15 +16904,16 @@
     "haysı",
     "kahıs",
     "kajı",
+    "kanğı",
     "kayazı",
     "kayhı",
     "kaysi",
     "kaysı",
     "kaysısı",
+    "kayu",
     "kayzı",
     "kayı",
     "kayım",
-    "kañı",
     "xaya",
     "xayzı",
     "xăşĕ"
@@ -16883,7 +16924,7 @@
    "ad": "hasta",
    "alt": "sick, ill",
    "yol": "sozluk/temel/hasta.md",
-   "ozet": "En çok topluluğun kullandığı: ağrik · Ana Türkçe tahmini: ağrığ · En çok kişinin anladığı: awrıw",
+   "ozet": "En çok topluluğun kullandığı: ağrik · Ana Türkçe tahmini: iglig · En çok kişinin anladığı: awrıw",
    "anahtar": [
     "aarıg",
     "auru",
@@ -16893,7 +16934,6 @@
     "awrıw",
     "ağrik",
     "ağrık",
-    "ağrığ",
     "bemor",
     "hassa",
     "hasta",
@@ -17120,7 +17160,9 @@
     "menen",
     "menän",
     "nan",
+    "nen",
     "pilen",
+    "pilin",
     "pıla"
    ]
   },
@@ -17297,17 +17339,28 @@
     "hinnyiges",
     "ince",
     "incä",
+    "inçe",
+    "inçike",
     "inçke",
+    "içke",
+    "iñiçka",
+    "iñiçke",
+    "jiñişke",
     "juka",
+    "neske",
+    "neçkä",
     "sinnyiges",
+    "yiñişke",
     "yoka",
     "yoxpa",
     "yufka",
     "yuka",
     "yupka",
     "çiçke",
+    "çiñge",
     "çuğa",
     "çuğacaak",
+    "şinşe",
     "şuğa"
    ]
   },
@@ -17347,7 +17400,7 @@
    "ad": "ip",
    "alt": "rope",
    "yol": "sozluk/temel/ip.md",
-   "ozet": "En çok topluluğun kullandığı: bağ · Ana Türkçe tahmini: pağ · En çok kişinin anladığı: ip",
+   "ozet": "En çok topluluğun kullandığı: bağ · Ana Türkçe tahmini: uruk · En çok kişinin anladığı: yip",
    "anahtar": [
     "arkan",
     "arkon",
@@ -17360,6 +17413,7 @@
     "jip",
     "pağ",
     "păyav",
+    "urgan",
     "uruk",
     "uruxan",
     "xendir",
@@ -17373,7 +17427,7 @@
    "ad": "ırmak",
    "alt": "river",
    "yol": "sozluk/temel/irmak.md",
-   "ozet": "En çok topluluğun kullandığı: suw · Ana Türkçe tahmini: su · En çok kişinin anladığı: ırmak",
+   "ozet": "En çok topluluğun kullandığı: suw · Ana Türkçe tahmini: ögüz · En çok kişinin anladığı: ırmak",
    "anahtar": [
     "ebe",
     "hem",
@@ -17391,6 +17445,9 @@
     "özek",
     "özen",
     "özän",
+    "öös",
+    "ügüz",
+    "üüs",
     "ırmak",
     "şıv"
    ]
@@ -17789,6 +17846,7 @@
     "galın",
     "galıñ",
     "hılın",
+    "juvan",
     "kaalıñ",
     "kalin",
     "kalın",
@@ -17799,8 +17857,12 @@
     "xalıñ",
     "xulăn",
     "yoğan",
+    "yoğon",
     "yoğun",
-    "yuwan"
+    "yoğın",
+    "yuvan",
+    "yuwan",
+    "yıvan"
    ]
   },
   {
@@ -18050,7 +18112,7 @@
    "ad": "karın",
    "alt": "belly",
    "yol": "sozluk/temel/karin.md",
-   "ozet": "En çok topluluğun kullandığı: iç · Ana Türkçe tahmini: karın · En çok kişinin anladığı: karın",
+   "ozet": "En çok topluluğun kullandığı: karın · Ana Türkçe tahmini: karın · En çok kişinin anladığı: karın",
    "anahtar": [
     "es",
     "eç",
@@ -18064,12 +18126,17 @@
     "kaarın",
     "karnı",
     "karın",
+    "kerin",
+    "korhak",
     "korin",
     "korsak",
+    "kosak",
     "kursak",
     "kursax",
+    "xarın",
     "xusax",
     "xırăm",
+    "xırın",
     "ıştı"
    ]
   },
@@ -18181,6 +18248,7 @@
     "kaşu",
     "kaşı",
     "tarbaa",
+    "tirmakla",
     "tırba",
     "tırbakta",
     "tırma",
@@ -18443,6 +18511,7 @@
    "ozet": "En çok topluluğun kullandığı: kıdığ · Ana Türkçe tahmini: kıdığ · En çok kişinin anladığı: çet",
    "anahtar": [
     "kenar",
+    "kirğok",
     "kıdığ",
     "kır",
     "kırağ",
@@ -18513,6 +18582,7 @@
     "iti",
     "itti",
     "keskin",
+    "käsgili",
     "sıtıı",
     "yitdi",
     "yiti",
@@ -18552,6 +18622,7 @@
    "ozet": "En çok topluluğun kullandığı: sındır · Ana Türkçe tahmini: sı · En çok kişinin anladığı: sındır",
    "anahtar": [
     "döw",
+    "gır",
     "hındır",
     "kır",
     "sii",
@@ -18790,6 +18861,7 @@
     "tazıl",
     "tomur",
     "tımar",
+    "yiltiz",
     "yıltıs",
     "yıltız",
     "çıltıs"
@@ -18871,7 +18943,7 @@
    "ad": "konuş-",
    "alt": "talk, speak",
    "yol": "sozluk/temel/konus.md",
-   "ozet": "En çok topluluğun kullandığı: sözlaş · Ana Türkçe tahmini: söyle · En çok kişinin anladığı: söyleş",
+   "ozet": "En çok topluluğun kullandığı: sözlaş · Ana Türkçe tahmini: sözle · En çok kişinin anladığı: söyleş",
    "anahtar": [
     "danış",
     "gaplaş",
@@ -19064,9 +19136,12 @@
     "süür",
     "tügür",
     "yiiir",
+    "yuvur",
+    "yuvır",
     "yöger",
     "yögir",
     "yüger",
+    "yügrä",
     "yügür",
     "yükür",
     "yüğür",
@@ -19106,7 +19181,7 @@
    "ad": "köy",
    "alt": "village",
    "yol": "sozluk/temel/koy-yerlesim.md",
-   "ozet": "En çok topluluğun kullandığı: aal · Ana Türkçe tahmini: el · En çok kişinin anladığı: avıl",
+   "ozet": "En çok topluluğun kullandığı: ovul · Ana Türkçe tahmini: el · En çok kişinin anladığı: avıl",
    "anahtar": [
     "aal",
     "auıl",
@@ -19114,6 +19189,7 @@
     "avıl",
     "awıl",
     "ayıl",
+    "baluk",
     "deremne",
     "deriebine",
     "el",
@@ -19669,6 +19745,7 @@
    "anahtar": [
     "al",
     "kini",
+    "kol",
     "o",
     "ol",
     "u",
@@ -19707,23 +19784,23 @@
    "ad": "odun",
    "alt": "wood (firewood)",
    "yol": "sozluk/temel/odun.md",
-   "ozet": "En çok topluluğun kullandığı: ağaç · Ana Türkçe tahmini: otuñ · En çok kişinin anladığı: ağaç",
+   "ozet": "En çok topluluğun kullandığı: otun · Ana Türkçe tahmini: otuñ · En çok kişinin anladığı: otun",
    "anahtar": [
-    "aaç",
-    "ağac",
-    "ağas",
     "ağaç",
     "ağaş",
-    "hağaç",
-    "jığaç",
+    "huotun",
     "mas",
     "neş",
     "odun",
+    "oduñ",
+    "odın",
+    "odıñ",
+    "otin",
+    "otun",
     "otuñ",
-    "yağaç",
-    "yoğoç",
-    "yıvăş",
-    "yığaş",
+    "otın",
+    "utın",
+    "vută",
     "ıyaş",
     "ığaç"
    ]
@@ -20244,6 +20321,7 @@
     "çap",
     "çıp",
     "ört",
+    "öt",
     "şıp"
    ]
   },
@@ -20784,7 +20862,7 @@
    "ad": "şehir, kent",
    "alt": "city, town",
    "yol": "sozluk/temel/sehir.md",
-   "ozet": "En çok topluluğun kullandığı: tura · Ana Türkçe tahmini: tura · En çok kişinin anladığı: tura",
+   "ozet": "En çok topluluğun kullandığı: tura · Ana Türkçe tahmini: balık · En çok kişinin anladığı: tura",
    "anahtar": [
     "balık",
     "guorat",
@@ -20878,7 +20956,7 @@
    "ad": "serçe",
    "alt": "sparrow",
    "yol": "sozluk/temel/serce.md",
-   "ozet": "En çok topluluğun kullandığı: çıpçık · Ana Türkçe tahmini: torğay · En çok kişinin anladığı: jımçık",
+   "ozet": "En çok topluluğun kullandığı: çıpçık · Ana Türkçe tahmini: çıpçırga · En çok kişinin anladığı: jımçık",
    "anahtar": [
     "barabıay",
     "bora xökpeş",
@@ -21173,11 +21251,14 @@
     "ehigi",
     "esir",
     "hez",
+    "seler",
     "sez",
     "siler",
+    "silär",
     "sirer",
     "siz",
     "sler",
+    "slär",
     "sner"
    ]
   },
@@ -21277,10 +21358,10 @@
    "ad": "sor-",
    "alt": "ask",
    "yol": "sozluk/temel/sor.md",
-   "ozet": "En çok topluluğun kullandığı: sora · Ana Türkçe tahmini: tile · En çok kişinin anladığı: sor",
+   "ozet": "En çok topluluğun kullandığı: sor · Ana Türkçe tahmini: sor · En çok kişinin anladığı: sor",
    "anahtar": [
-    "dile",
-    "dilä",
+    "aytır",
+    "ayıt",
     "hora",
     "iste",
     "kol",
@@ -21292,7 +21373,8 @@
     "sura",
     "tele",
     "tile",
-    "ıyt"
+    "ıyt",
+    "ıyıt"
    ]
   },
   {
@@ -21855,6 +21937,7 @@
     "tos",
     "toz",
     "tozan",
+    "tozañ",
     "tozun",
     "tozın",
     "turpaak",
@@ -22031,6 +22114,7 @@
     "sok",
     "vĕr",
     "äs",
+    "ör",
     "ös",
     "übür",
     "ür",
@@ -22219,9 +22303,11 @@
     "hıraak",
     "inşe",
     "kaşık",
+    "rak",
     "uzak",
     "uzağ",
     "uzok",
+    "yirak",
     "yırak",
     "ıraak",
     "ıraax",
@@ -22482,6 +22568,7 @@
     "jan",
     "koy",
     "köy",
+    "küv",
     "küy",
     "kıp",
     "umay",
@@ -22498,6 +22585,7 @@
    "ozet": "En çok topluluğun kullandığı: yanak · Ana Türkçe tahmini: yanak · En çok kişinin anladığı: yanak",
    "anahtar": [
     "bet",
+    "bit",
     "cayak",
     "daak",
     "hıñaak",
@@ -22670,6 +22758,7 @@
     "tambla",
     "tañala",
     "tañda",
+    "tañla",
     "tañna",
     "tağın",
     "turay",
@@ -22892,7 +22981,7 @@
    "ad": "ye-",
    "alt": "eat",
    "yol": "sozluk/temel/ye.md",
-   "ozet": "En çok topluluğun kullandığı: ye · Ana Türkçe tahmini: aşa · En çok kişinin anladığı: ye",
+   "ozet": "En çok topluluğun kullandığı: ye · Ana Türkçe tahmini: ye · En çok kişinin anladığı: ye",
    "anahtar": [
     "ahaa",
     "ajan",
@@ -24102,7 +24191,7 @@
    "ad": "ak",
    "alt": "\"ak, beyaz\"",
    "yol": "sozluk/kok/ak.md",
-   "ozet": "28 tanık, en eski 14. yy",
+   "ozet": "30 tanık, en eski 8. yy",
    "anahtar": [
     "ak",
     "akvus",
@@ -24770,11 +24859,10 @@
    "ad": "arkan",
    "alt": "\"urgan, kalın ip\"",
    "yol": "sozluk/kok/arkan.md",
-   "ozet": "4 tanık, en eski günümüz",
+   "ozet": "7 tanık, en eski günümüz",
    "anahtar": [
     "arkan",
-    "arkon",
-    "uruxan"
+    "arkon"
    ]
   },
   {
@@ -25013,10 +25101,12 @@
    "ad": "at-fiil",
    "alt": "\"atmak\"",
    "yol": "sozluk/kok/at-fiil.md",
-   "ozet": "7 tanık, en eski günümüz",
+   "ozet": "18 tanık, en eski 8. yy",
    "anahtar": [
     "at",
-    "hat"
+    "hat",
+    "ot",
+    "ıvăt"
    ]
   },
   {
@@ -25207,11 +25297,18 @@
    "ad": "ayt",
    "alt": "\"söylemek\"",
    "yol": "sozluk/kok/ayt.md",
-   "ozet": "18 tanık, en eski 14. yy",
+   "ozet": "26 tanık, en eski 8. yy",
    "anahtar": [
     "ayt",
+    "aytır",
+    "ayıt",
     "eyt",
     "äyt",
+    "ıyt",
+    "ıyıt",
+    "айтыр",
+    "ыйт",
+    "ыйыт",
     "әйт-"
    ]
   },
@@ -25732,7 +25829,7 @@
    "ad": "aşa",
    "alt": "\"yemek (yemek yemek)\"",
    "yol": "sozluk/kok/aşa.md",
-   "ozet": "13 tanık, en eski 8. yy",
+   "ozet": "14 tanık, en eski 8. yy",
    "anahtar": [
     "ahaa",
     "ajan",
@@ -25828,7 +25925,7 @@
    "ad": "bak",
    "alt": "\"bakmak\"",
    "yol": "sozluk/kok/bak.md",
-   "ozet": "11 tanık, en eski 14. yy",
+   "ozet": "16 tanık, en eski 9. yy",
    "anahtar": [
     "bak",
     "bax",
@@ -26062,8 +26159,9 @@
    "ad": "balık-şehir",
    "alt": "şehir",
    "yol": "sozluk/kok/balık-şehir.md",
-   "ozet": "4 tanık, en eski 8. yy",
+   "ozet": "6 tanık, en eski 8. yy",
    "anahtar": [
+    "baluk",
     "balık"
    ]
   },
@@ -26658,8 +26756,9 @@
    "ad": "bedük",
    "alt": "\"büyük\"",
    "yol": "sozluk/kok/bedük.md",
-   "ozet": "7 tanık, en eski günümüz",
+   "ozet": "10 tanık, en eski 8. yy",
    "anahtar": [
+    "bedük",
     "böyük",
     "büdük",
     "büyük",
@@ -26760,7 +26859,7 @@
    "ad": "ben",
    "alt": "birinci tekil şahıs zamiri (\"ben\")",
    "yol": "sozluk/kok/ben.md",
-   "ozet": "66 tanık, en eski 8. yy",
+   "ozet": "68 tanık, en eski 8. yy",
    "anahtar": [
     "ben",
     "bän",
@@ -26822,7 +26921,7 @@
    "ad": "bet",
    "alt": "yüz; yanak",
    "yol": "sozluk/kok/bet.md",
-   "ozet": "21 tanık, en eski 8. yy",
+   "ozet": "22 tanık, en eski 8. yy",
    "anahtar": [
     "bet",
     "bit",
@@ -27095,7 +27194,7 @@
    "ad": "birle",
    "alt": "\"ile, birlikte\"",
    "yol": "sozluk/kok/birle.md",
-   "ozet": "26 tanık, en eski 8. yy",
+   "ozet": "27 tanık, en eski 8. yy",
    "anahtar": [
     "-la",
     "-pala",
@@ -27116,6 +27215,7 @@
     "menen",
     "menän",
     "pilen",
+    "pilin",
     "pıla",
     "белән",
     "биле",
@@ -27180,7 +27280,7 @@
    "ad": "biz",
    "alt": "birinci çoğul şahıs zamiri (\"biz\")",
    "yol": "sozluk/kok/biz.md",
-   "ozet": "57 tanık, en eski 8. yy",
+   "ozet": "59 tanık, en eski 8. yy",
    "anahtar": [
     "bez",
     "bihigi",
@@ -27188,6 +27288,7 @@
     "biz",
     "bīz",
     "epir",
+    "pes",
     "pis",
     "piser",
     "pız",
@@ -27677,7 +27778,7 @@
    "ad": "bul",
    "alt": "\"bulmak\"",
    "yol": "sozluk/kok/bul.md",
-   "ozet": "16 tanık, en eski 8. yy",
+   "ozet": "17 tanık, en eski 8. yy",
    "anahtar": [
     "bul",
     "бул-"
@@ -28865,6 +28966,18 @@
   },
   {
    "t": "kok",
+   "ad": "değnek",
+   "alt": "değnek, sopa",
+   "yol": "sozluk/kok/değnek.md",
+   "ozet": "2 tanık, en eski günümüz",
+   "anahtar": [
+    "değnek",
+    "däyänäk",
+    "dəyənək"
+   ]
+  },
+  {
+   "t": "kok",
    "ad": "dimdik",
    "alt": "gaga",
    "yol": "sozluk/kok/dimdik.md",
@@ -29160,7 +29273,7 @@
    "ad": "düşün",
    "alt": "\"düşünmek\"",
    "yol": "sozluk/kok/düşün.md",
-   "ozet": "11 tanık, en eski günümüz",
+   "ozet": "12 tanık, en eski günümüz",
    "anahtar": [
     "düşün",
     "tushun",
@@ -29169,6 +29282,7 @@
     "töşön",
     "túsin",
     "tüsin",
+    "tüsün",
     "tüşün",
     "çüşän",
     "түсін",
@@ -30263,10 +30377,12 @@
    "ad": "elig",
    "alt": "\"el\"",
    "yol": "sozluk/kok/elig.md",
-   "ozet": "8 tanık, en eski 14. yy",
+   "ozet": "16 tanık, en eski 8. yy",
    "anahtar": [
     "ală",
     "el",
+    "elig",
+    "elığ",
     "ilii",
     "äl",
     "əl",
@@ -30333,10 +30449,11 @@
    "ad": "em",
    "alt": "\"emmek (meme)\"",
    "yol": "sozluk/kok/em.md",
-   "ozet": "16 tanık, en eski 11. yy",
+   "ozet": "35 tanık, en eski 9. yy",
    "anahtar": [
     "em",
     "im",
+    "äm",
     "ĕm",
     "эм-",
     "ӗм-"
@@ -32070,12 +32187,23 @@
    "ad": "ince",
    "alt": "\"ince (uzun şey)\"",
    "yol": "sozluk/kok/ince.md",
-   "ozet": "5 tanık, en eski günümüz",
+   "ozet": "17 tanık, en eski günümüz",
    "anahtar": [
     "ince",
     "incä",
+    "inçe",
+    "inçike",
     "inçke",
-    "çiçke"
+    "içke",
+    "iñiçka",
+    "iñiçke",
+    "jiñişke",
+    "neske",
+    "neçkä",
+    "yiñişke",
+    "çiçke",
+    "çiñge",
+    "şinşe"
    ]
   },
   {
@@ -32328,15 +32456,18 @@
    "ad": "izle",
    "alt": "izlemek, aramak; istemek",
    "yol": "sozluk/kok/izle.md",
-   "ozet": "14 tanık, en eski günümüz",
+   "ozet": "17 tanık, en eski günümüz",
    "anahtar": [
     "ezlä",
     "isle",
+    "iste",
+    "istä",
     "izde",
     "izdi",
     "izla",
     "izle",
     "izzä",
+    "iştä",
     "изде",
     "издэ",
     "излe",
@@ -32398,14 +32529,13 @@
    "ad": "içe",
    "alt": "\"anne; abla\"",
    "yol": "sozluk/kok/içe.md",
-   "ozet": "15 tanık, en eski 9. yy",
+   "ozet": "14 tanık, en eski 9. yy",
    "anahtar": [
     "aça",
     "açı",
     "ačɨ",
     "ece",
     "eje",
-    "eye",
     "eçe",
     "ice",
     "icä",
@@ -32416,7 +32546,6 @@
     "ие",
     "ийэ",
     "эже",
-    "эје",
     "ئاچا"
    ]
   },
@@ -33031,7 +33160,7 @@
    "ad": "kalın",
    "alt": "\"kalın\"",
    "yol": "sozluk/kok/kalın.md",
-   "ozet": "33 tanık, en eski 8. yy",
+   "ozet": "34 tanık, en eski 8. yy",
    "anahtar": [
     "galın",
     "galıñ",
@@ -33466,15 +33595,18 @@
    "ad": "karın",
    "alt": "\"karın\"",
    "yol": "sozluk/kok/karın.md",
-   "ozet": "11 tanık, en eski 8. yy",
+   "ozet": "22 tanık, en eski 8. yy",
    "anahtar": [
     "garın",
     "kaarın",
     "karn, karın",
     "karnı",
     "karın",
+    "kerin",
     "korin",
+    "xarın",
     "xırăm",
+    "xırın",
     "хырӑм",
     "قارن"
    ]
@@ -33484,7 +33616,7 @@
    "ad": "karınca",
    "alt": "\"karınca\"",
    "yol": "sozluk/kok/karınca.md",
-   "ozet": "4 tanık, en eski günümüz",
+   "ozet": "5 tanık, en eski günümüz",
    "anahtar": [
     "garınca",
     "karımca",
@@ -33788,7 +33920,7 @@
    "ad": "kayu",
    "alt": "\"hangi\"",
    "yol": "sozluk/kok/kayu.md",
-   "ozet": "27 tanık, en eski 14. yy",
+   "ozet": "31 tanık, en eski 8. yy",
    "anahtar": [
     "hansı",
     "haysı",
@@ -33799,6 +33931,7 @@
     "kaysi",
     "kaysı",
     "kaysısı",
+    "kayu",
     "kayzı",
     "kayı",
     "kayım",
@@ -34038,11 +34171,11 @@
    "ad": "kañı",
    "alt": "\"hangi\"",
    "yol": "sozluk/kok/kañı.md",
-   "ozet": "3 tanık, en eski 8. yy",
+   "ozet": "3 tanık, en eski 13. yy",
    "anahtar": [
     "angısı",
     "hangi",
-    "kañı"
+    "kanğı"
    ]
   },
   {
@@ -34380,8 +34513,10 @@
    "ad": "kemiş",
    "alt": "\"atmak\" (Eski Türkçe)",
    "yol": "sozluk/kok/kemiş.md",
-   "ozet": "1 tanık, en eski 8. yy",
+   "ozet": "3 tanık, en eski 8. yy",
    "anahtar": [
+    "kebis",
+    "kees",
     "kemiş"
    ]
   },
@@ -34548,9 +34683,10 @@
    "ad": "keskin",
    "alt": "\"keskin\"",
    "yol": "sozluk/kok/keskin.md",
-   "ozet": "3 tanık, en eski günümüz",
+   "ozet": "4 tanık, en eski günümüz",
    "anahtar": [
-    "keskin"
+    "keskin",
+    "käsgili"
    ]
   },
   {
@@ -34558,10 +34694,12 @@
    "ad": "ket",
    "alt": "\"gitmek, ayrılmak\"",
    "yol": "sozluk/kok/ket.md",
-   "ozet": "3 tanık, en eski günümüz",
+   "ozet": "6 tanık, en eski günümüz",
    "anahtar": [
     "get",
-    "git"
+    "git",
+    "ket",
+    "kit"
    ]
   },
   {
@@ -35945,9 +36083,11 @@
    "ad": "kursak",
    "alt": "\"mide, karın\"",
    "yol": "sozluk/kok/kursak.md",
-   "ozet": "6 tanık, en eski günümüz",
+   "ozet": "10 tanık, en eski günümüz",
    "anahtar": [
+    "korhak",
     "korsak",
+    "kosak",
     "kursak",
     "kursax",
     "xusax",
@@ -36686,7 +36826,7 @@
    "ad": "köp-fiil",
    "alt": "\"kabarmak, şişmek\"",
    "yol": "sozluk/kok/köp-fiil.md",
-   "ozet": "3 tanık, en eski 14. yy",
+   "ozet": "4 tanık, en eski 14. yy",
    "anahtar": [
     "kop",
     "köp"
@@ -37369,10 +37509,11 @@
    "ad": "küy",
    "alt": "\"yanmak, kavrulmak\"",
    "yol": "sozluk/kok/küy.md",
-   "ozet": "18 tanık, en eski 8. yy",
+   "ozet": "21 tanık, en eski 8. yy",
    "anahtar": [
     "koy",
     "köy",
+    "küv",
     "küy",
     "küyün"
    ]
@@ -37541,8 +37682,9 @@
    "ad": "kıdığ",
    "alt": "\"kenar, kıyı\"",
    "yol": "sozluk/kok/kıdığ.md",
-   "ozet": "17 tanık, en eski 8. yy",
+   "ozet": "20 tanık, en eski 8. yy",
    "anahtar": [
+    "kirğok",
     "kıdığ",
     "kır",
     "kırğı",
@@ -37635,8 +37777,9 @@
    "ad": "kır-fiil",
    "alt": "\"kırmak\"",
    "yol": "sozluk/kok/kır-fiil.md",
-   "ozet": "2 tanık, en eski günümüz",
+   "ozet": "3 tanık, en eski günümüz",
    "anahtar": [
+    "gır",
     "kır"
    ]
   },
@@ -38194,8 +38337,9 @@
    "ad": "maska",
    "alt": "büyük çekiç",
    "yol": "sozluk/kok/maska.md",
-   "ozet": "4 tanık, en eski günümüz",
+   "ozet": "5 tanık, en eski 11. yy",
    "anahtar": [
+    "basu",
     "maska",
     "pasxa",
     "маска",
@@ -38827,11 +38971,12 @@
    "ad": "nan",
    "alt": "\"ile\" (ek)",
    "yol": "sozluk/kok/nan.md",
-   "ozet": "5 tanık, en eski günümüz",
+   "ozet": "6 tanık, en eski günümüz",
    "anahtar": [
     "-nan",
     "-nañ",
     "nan",
+    "nen",
     "нан"
    ]
   },
@@ -39202,10 +39347,19 @@
    "ad": "odun",
    "alt": "\"odun\"",
    "yol": "sozluk/kok/odun.md",
-   "ozet": "3 tanık, en eski 9. yy",
+   "ozet": "26 tanık, en eski 9. yy",
    "anahtar": [
+    "huotun",
     "odun",
-    "otuñ"
+    "oduñ",
+    "odın",
+    "odıñ",
+    "otin",
+    "otun",
+    "otuñ",
+    "otın",
+    "utın",
+    "vută"
    ]
   },
   {
@@ -39360,9 +39514,10 @@
    "ad": "ol",
    "alt": "o; şu (uzaktaki)",
    "yol": "sozluk/kok/ol.md",
-   "ozet": "34 tanık, en eski 8. yy",
+   "ozet": "40 tanık, en eski 8. yy",
    "anahtar": [
     "al",
+    "kol",
     "o",
     "ol",
     "u",
@@ -39666,7 +39821,7 @@
    "ad": "ot-bitki",
    "alt": "\"ot, çimen\"",
    "yol": "sozluk/kok/ot-bitki.md",
-   "ozet": "16 tanık, en eski 16. yy",
+   "ozet": "17 tanık, en eski 16. yy",
    "anahtar": [
     "od",
     "oht",
@@ -40610,7 +40765,7 @@
    "ad": "sakın",
    "alt": "\"düşünmek; sakınmak\"",
    "yol": "sozluk/kok/sakın.md",
-   "ozet": "25 tanık, en eski 8. yy",
+   "ozet": "27 tanık, en eski 8. yy",
    "anahtar": [
     "agın",
     "ağın",
@@ -40618,6 +40773,7 @@
     "sagın",
     "sakın",
     "san",
+    "sağen",
     "sağın",
     "saǵın",
     "seğin",
@@ -40704,12 +40860,13 @@
    "ad": "sana",
    "alt": "\"saymak\"",
    "yol": "sozluk/kok/sana.md",
-   "ozet": "33 tanık, en eski 8. yy",
+   "ozet": "34 tanık, en eski 8. yy",
    "anahtar": [
     "hana",
     "saana",
     "sana",
     "sanaarğaa",
+    "sanan",
     "сана",
     "санаа-",
     "санаарҕаа",
@@ -41366,14 +41523,16 @@
    "ad": "sez",
    "alt": "sezmek, hissetmek",
    "yol": "sozluk/kok/sez.md",
-   "ozet": "16 tanık, en eski 14. yy",
+   "ozet": "21 tanık, en eski 14. yy",
    "anahtar": [
     "hiz",
     "ses",
     "sez",
     "sis",
     "siz",
+    "sizen",
     "säz",
+    "sız",
     "сез",
     "сес",
     "сиз",
@@ -41486,16 +41645,19 @@
    "ad": "siz",
    "alt": "ikinci çoğul şahıs zamiri (\"siz\"); birçok dilde saygı için tekil de",
    "yol": "sozluk/kok/siz.md",
-   "ozet": "56 tanık, en eski 8. yy",
+   "ozet": "60 tanık, en eski 8. yy",
    "anahtar": [
     "ehigi",
     "esir",
     "hez",
+    "seler",
     "sez",
     "siler",
+    "silär",
     "sirer",
     "siz",
     "sler",
+    "slär",
     "sner",
     "sīz",
     "сез",
@@ -41752,7 +41914,7 @@
    "ad": "sora",
    "alt": "\"sormak\"",
    "yol": "sozluk/kok/sora.md",
-   "ozet": "18 tanık, en eski günümüz",
+   "ozet": "29 tanık, en eski 9. yy",
    "anahtar": [
     "hora",
     "sor",
@@ -41760,6 +41922,7 @@
     "soruş",
     "sur",
     "sura",
+    "сор",
     "сура-",
     "сұра-",
     "һора-"
@@ -42469,7 +42632,7 @@
    "ad": "sıkta",
    "alt": "\"hıçkırarak ağlamak\"",
    "yol": "sozluk/kok/sıkta.md",
-   "ozet": "2 tanık, en eski günümüz",
+   "ozet": "3 tanık, en eski günümüz",
    "anahtar": [
     "sıkta"
    ]
@@ -42789,7 +42952,7 @@
    "ad": "takı",
    "alt": "da, dahi, ve",
    "yol": "sozluk/kok/takı.md",
-   "ozet": "42 tanık, en eski 8. yy",
+   "ozet": "44 tanık, en eski 8. yy",
    "anahtar": [
     "da",
     "daa",
@@ -43334,7 +43497,7 @@
    "ad": "tayak",
    "alt": "\"değnek, asa\"",
    "yol": "sozluk/kok/tayak.md",
-   "ozet": "20 tanık, en eski günümüz",
+   "ozet": "25 tanık, en eski 9. yy",
    "anahtar": [
     "dayañgıış",
     "tayak",
@@ -43383,12 +43546,13 @@
    "ad": "tañ",
    "alt": "tan, şafak; sabah; yarın",
    "yol": "sozluk/kok/tañ.md",
-   "ozet": "16 tanık, en eski 8. yy",
+   "ozet": "17 tanık, en eski 8. yy",
    "anahtar": [
     "tambla",
     "tañ",
     "tañala",
     "tañda",
+    "tañla",
     "tañna",
     "tağın",
     "tań",
@@ -43461,9 +43625,10 @@
    "ad": "taşla",
    "alt": "\"atmak, bırakmak\"",
    "yol": "sozluk/kok/taşla.md",
-   "ozet": "13 tanık, en eski günümüz",
+   "ozet": "16 tanık, en eski günümüz",
    "anahtar": [
     "daja",
+    "tasla",
     "tasta",
     "taşla",
     "taşta",
@@ -43518,11 +43683,16 @@
    "ad": "te",
    "alt": "\"demek\"",
    "yol": "sozluk/kok/te.md",
-   "ozet": "9 tanık, en eski 8. yy",
+   "ozet": "23 tanık, en eski 8. yy",
    "anahtar": [
     "de",
+    "di",
     "die",
+    "diy",
+    "dä",
     "te",
+    "ti",
+    "tä",
     "диэ-",
     "те-"
    ]
@@ -43979,7 +44149,7 @@
    "ad": "teñri",
    "alt": "\"gök; Tanrı\"",
    "yol": "sozluk/kok/teñri.md",
-   "ozet": "31 tanık, en eski 8. yy",
+   "ozet": "32 tanık, en eski 8. yy",
    "anahtar": [
     "deer",
     "deere",
@@ -44419,7 +44589,7 @@
    "ad": "toku",
    "alt": "\"dokumak\"",
    "yol": "sozluk/kok/toku.md",
-   "ozet": "21 tanık, en eski 8. yy",
+   "ozet": "25 tanık, en eski 8. yy",
    "anahtar": [
     "doka",
     "doku",
@@ -44427,7 +44597,9 @@
     "toki",
     "toku",
     "tokı",
-    "toxu"
+    "toxu",
+    "tuku",
+    "tuxu"
    ]
   },
   {
@@ -44681,13 +44853,14 @@
    "ad": "toz",
    "alt": "\"toz\"",
    "yol": "sozluk/kok/toz.md",
-   "ozet": "17 tanık, en eski 8. yy",
+   "ozet": "18 tanık, en eski 8. yy",
    "anahtar": [
     "doozun",
     "tooz",
     "tos",
     "toz",
     "tozan",
+    "tozañ",
     "tozun",
     "tozın",
     "tuzan",
@@ -44930,7 +45103,7 @@
    "ad": "tura",
    "alt": "\"ev; kale\"",
    "yol": "sozluk/kok/tura.md",
-   "ozet": "7 tanık, en eski günümüz",
+   "ozet": "8 tanık, en eski günümüz",
    "anahtar": [
     "tora",
     "tura",
@@ -45083,7 +45256,7 @@
    "ad": "tuy",
    "alt": "duymak, hissetmek, fark etmek",
    "yol": "sozluk/kok/tuy.md",
-   "ozet": "15 tanık, en eski 8. yy",
+   "ozet": "16 tanık, en eski 8. yy",
    "anahtar": [
     "duy",
     "duý",
@@ -45364,11 +45537,14 @@
    "ad": "töş",
    "alt": "\"göğüs, döş\"",
    "yol": "sozluk/kok/töş.md",
-   "ozet": "5 tanık, en eski günümüz",
+   "ozet": "17 tanık, en eski günümüz",
    "anahtar": [
+    "döş",
+    "tos",
     "tös",
     "töş",
     "tüös",
+    "tüş",
     "түөс"
    ]
   },
@@ -45524,7 +45700,7 @@
    "ad": "tün",
    "alt": "\"gece\"",
    "yol": "sozluk/kok/tün.md",
-   "ozet": "20 tanık, en eski 8. yy",
+   "ozet": "23 tanık, en eski 8. yy",
    "anahtar": [
     "dün",
     "dünne",
@@ -45686,7 +45862,7 @@
    "ad": "tüş",
    "alt": "\"düşmek, inmek\"",
    "yol": "sozluk/kok/tüş.md",
-   "ozet": "40 tanık, en eski 8. yy",
+   "ozet": "43 tanık, en eski 8. yy",
    "anahtar": [
     "düş",
     "tiş",
@@ -45826,9 +46002,10 @@
    "ad": "tırma",
    "alt": "\"tırmalamak\"",
    "yol": "sozluk/kok/tırma.md",
-   "ozet": "8 tanık, en eski günümüz",
+   "ozet": "9 tanık, en eski günümüz",
    "anahtar": [
     "tarbaa",
+    "tirmakla",
     "tırba",
     "tırbakta",
     "tırma",
@@ -45998,7 +46175,7 @@
    "ad": "uk",
    "alt": "\"işitmek, anlamak\"",
    "yol": "sozluk/kok/uk.md",
-   "ozet": "15 tanık, en eski 9. yy",
+   "ozet": "16 tanık, en eski 9. yy",
    "anahtar": [
     "uk",
     "uq",
@@ -46202,7 +46379,7 @@
    "ad": "ur",
    "alt": "\"vurmak\"",
    "yol": "sozluk/kok/ur.md",
-   "ozet": "11 tanık, en eski 14. yy",
+   "ozet": "18 tanık, en eski 8. yy",
    "anahtar": [
     "ur",
     "vur"
@@ -46224,9 +46401,11 @@
    "ad": "uruk",
    "alt": "\"ip\" (Eski Türkçe)",
    "yol": "sozluk/kok/uruk.md",
-   "ozet": "1 tanık, en eski 8. yy",
+   "ozet": "6 tanık, en eski 8. yy",
    "anahtar": [
-    "uruk"
+    "urgan",
+    "uruk",
+    "uruxan"
    ]
   },
   {
@@ -47533,7 +47712,7 @@
    "ad": "yan",
    "alt": "\"yanmak\"",
    "yol": "sozluk/kok/yan.md",
-   "ozet": "17 tanık, en eski günümüz",
+   "ozet": "21 tanık, en eski 11. yy",
    "anahtar": [
     "can",
     "jan",
@@ -47754,7 +47933,7 @@
    "ad": "yarın",
    "alt": "\"yarın; sabah\"",
    "yol": "sozluk/kok/yarın.md",
-   "ozet": "6 tanık, en eski 8. yy",
+   "ozet": "8 tanık, en eski 8. yy",
    "anahtar": [
     "yarın",
     "ıran",
@@ -48143,7 +48322,7 @@
    "ad": "yağ",
    "alt": "\"yağ\"",
    "yol": "sozluk/kok/yağ.md",
-   "ozet": "22 tanık, en eski 8. yy",
+   "ozet": "23 tanık, en eski 8. yy",
    "anahtar": [
     "hıa",
     "jaw",
@@ -48423,7 +48602,7 @@
    "ad": "ye",
    "alt": "\"yemek\"",
    "yol": "sozluk/kok/ye.md",
-   "ozet": "20 tanık, en eski 16. yy",
+   "ozet": "30 tanık, en eski 8. yy",
    "anahtar": [
     "i",
     "iy",
@@ -48923,7 +49102,7 @@
    "ad": "yip",
    "alt": "\"ip\"",
    "yol": "sozluk/kok/yip.md",
-   "ozet": "6 tanık, en eski günümüz",
+   "ozet": "13 tanık, en eski 11. yy",
    "anahtar": [
     "ip",
     "jip",
@@ -49241,11 +49420,16 @@
    "ad": "yoğun",
    "alt": "\"kalın, iri\"",
    "yol": "sozluk/kok/yoğun.md",
-   "ozet": "3 tanık, en eski günümüz",
+   "ozet": "9 tanık, en eski günümüz",
    "anahtar": [
+    "juvan",
     "yoğan",
+    "yoğon",
     "yoğun",
-    "yuwan"
+    "yoğın",
+    "yuvan",
+    "yuwan",
+    "yıvan"
    ]
   },
   {
@@ -49640,7 +49824,7 @@
    "ad": "yügür",
    "alt": "\"koşmak\"",
    "yol": "sozluk/kok/yügür.md",
-   "ozet": "20 tanık, en eski 8. yy",
+   "ozet": "23 tanık, en eski 8. yy",
    "anahtar": [
     "dügür",
     "hüür",
@@ -49650,9 +49834,12 @@
     "süür",
     "tügür",
     "yiiir",
+    "yuvur",
+    "yuvır",
     "yöger",
     "yögir",
     "yüger",
+    "yügrä",
     "yügür",
     "yükür",
     "yüğür",
@@ -49784,7 +49971,7 @@
    "ad": "yüz",
    "alt": "\"yüzmek\"",
    "yol": "sozluk/kok/yüz.md",
-   "ozet": "28 tanık, en eski 8. yy",
+   "ozet": "29 tanık, en eski 8. yy",
    "anahtar": [
     "cüz",
     "düs",
@@ -50000,12 +50187,13 @@
    "ad": "yıltız",
    "alt": "\"kök\"",
    "yol": "sozluk/kok/yıltız.md",
-   "ozet": "8 tanık, en eski 8. yy",
+   "ozet": "9 tanık, en eski 8. yy",
    "anahtar": [
     "hilis",
     "ildiz",
     "silis",
     "sıldıs",
+    "yiltiz",
     "yıltıs",
     "yıltız",
     "çıltıs",
@@ -50017,7 +50205,7 @@
    "ad": "yılğa",
    "alt": "\"ırmak\"",
    "yol": "sozluk/kok/yılğa.md",
-   "ozet": "2 tanık, en eski günümüz",
+   "ozet": "3 tanık, en eski günümüz",
    "anahtar": [
     "yılğa",
     "елга",
@@ -50492,8 +50680,10 @@
    "ad": "çalbak",
    "alt": "\"geniş, yassı\"",
    "yol": "sozluk/kok/çalbak.md",
-   "ozet": "3 tanık, en eski günümüz",
+   "ozet": "5 tanık, en eski günümüz",
    "anahtar": [
+    "yalbax",
+    "yalbırsak",
     "çalbak",
     "çalbax"
    ]
@@ -50576,7 +50766,7 @@
    "ad": "çap",
    "alt": "\"koşmak, dörtnala gitmek\"",
    "yol": "sozluk/kok/çap.md",
-   "ozet": "12 tanık, en eski günümüz",
+   "ozet": "13 tanık, en eski günümüz",
    "anahtar": [
     "sap",
     "çap",
@@ -50739,7 +50929,7 @@
    "ad": "çek",
    "alt": "\"çekmek\"",
    "yol": "sozluk/kok/çek.md",
-   "ozet": "10 tanık, en eski 11. yy",
+   "ozet": "12 tanık, en eski 11. yy",
    "anahtar": [
     "çek",
     "çäk"
@@ -51578,8 +51768,9 @@
    "ad": "çıkanak",
    "alt": "dirsek",
    "yol": "sozluk/kok/çıkanak.md",
-   "ozet": "13 tanık, en eski günümüz",
+   "ozet": "14 tanık, en eski günümüz",
    "anahtar": [
+    "cäynäk",
     "sığanax",
     "çakanak",
     "çehenek",
@@ -51601,7 +51792,8 @@
     "шенәк",
     "шыганак",
     "шынтақ",
-    "шығанақ"
+    "шығанақ",
+    "جەينەك"
    ]
   },
   {
@@ -51840,9 +52032,14 @@
    "ad": "ögüz",
    "alt": "\"ırmak\" (Eski Türkçe)",
    "yol": "sozluk/kok/ögüz.md",
-   "ozet": "2 tanık, en eski 8. yy",
+   "ozet": "8 tanık, en eski 8. yy",
    "anahtar": [
-    "ögüz"
+    "ögüz",
+    "öös",
+    "ügüz",
+    "üüs",
+    "өөс",
+    "ӱӱс"
    ]
   },
   {
@@ -52147,9 +52344,10 @@
    "ad": "ört",
    "alt": "\"örtmek\"",
    "yol": "sozluk/kok/ört.md",
-   "ozet": "4 tanık, en eski günümüz",
+   "ozet": "7 tanık, en eski günümüz",
    "anahtar": [
     "ört",
+    "öt",
     "ӧрт"
    ]
   },
@@ -52338,7 +52536,7 @@
    "ad": "özge",
    "alt": "\"başka\"",
    "yol": "sozluk/kok/özge.md",
-   "ozet": "3 tanık, en eski 14. yy",
+   "ozet": "6 tanık, en eski 14. yy",
    "anahtar": [
     "öske",
     "öskö",
@@ -52616,7 +52814,7 @@
    "ad": "ün-fiil",
    "alt": "çıkmak, yetişmek",
    "yol": "sozluk/kok/ün-fiil.md",
-   "ozet": "4 tanık, en eski günümüz",
+   "ozet": "5 tanık, en eski günümüz",
    "anahtar": [
     "ün",
     "üün",
@@ -52644,9 +52842,10 @@
    "ad": "ür",
    "alt": "\"üflemek\"",
    "yol": "sozluk/kok/ür.md",
-   "ozet": "18 tanık, en eski 8. yy",
+   "ozet": "22 tanık, en eski 8. yy",
    "anahtar": [
     "vĕr",
+    "ör",
     "ür",
     "ürle",
     "ürü",
@@ -52671,7 +52870,7 @@
    "ad": "ürüñ",
    "alt": "\"beyaz\"",
    "yol": "sozluk/kok/ürüñ.md",
-   "ozet": "3 tanık, en eski 8. yy",
+   "ozet": "4 tanık, en eski 8. yy",
    "anahtar": [
     "hürün",
     "ürüñ",
@@ -52694,7 +52893,7 @@
    "ad": "üt",
    "alt": "\"delik\"",
    "yol": "sozluk/kok/üt.md",
-   "ozet": "4 tanık, en eski 8. yy",
+   "ozet": "7 tanık, en eski 8. yy",
    "anahtar": [
     "üdük",
     "üt",
@@ -53082,9 +53281,11 @@
    "ad": "ırak",
    "alt": "\"uzak\"",
    "yol": "sozluk/kok/ırak.md",
-   "ozet": "29 tanık, en eski 8. yy",
+   "ozet": "33 tanık, en eski 8. yy",
    "anahtar": [
     "hıraak",
+    "rak",
+    "yirak",
     "yırak",
     "ıraak",
     "ıraax",
@@ -53296,7 +53497,7 @@
    "ad": "ığaç",
    "alt": "\"ağaç\"",
    "yol": "sozluk/kok/ığaç.md",
-   "ozet": "57 tanık, en eski 8. yy",
+   "ozet": "62 tanık, en eski 8. yy",
    "anahtar": [
     "aaç",
     "ağac",

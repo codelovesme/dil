@@ -25,7 +25,7 @@ kokler:
     kdr: seç
 - kok: sayla
   koken: belirsiz
-  kaynak: apertium; northeuralex; wiktionary-sozluk; seyh-suleyman-durgut
+  kaynak: apertium; northeuralex; wiktionary-sozluk; seyh-suleyman-durgut; rasanen; estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/sayla.yaml).
   tarihi:
     chg: sayla
@@ -104,7 +104,7 @@ kokler:
     kjh: üzür
 - kok: şili
   koken: belirsiz
-  kaynak: apertium
+  kaynak: apertium; estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/şili.yaml).
   bicimler:
     tyv: şili

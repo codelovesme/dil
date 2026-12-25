@@ -1,11 +1,12 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: çon
 anlam: halk, insanlar
-koken: belirsiz
+koken: alıntı:mn
 kavramlar:
 - halk
-etimoloji: Sayan, Yenisey ve Kuzey Sibirya'da (çon, con). Kökeni bu çalışmada araştırılmadı.
-kaynak: northeuralex; wiktionary-sozluk
+etimoloji: 'Moğolcadan: Wiktionary Sahaca дьон maddesinde Orta Moğolca ǰon''dan alıntı der; Hakasça ve
+  Tuvaca чон maddeleri de Moğol dillerine götürür (Moğolca, Buryatça зон). Başka kaynakta görülmedi.'
+kaynak: northeuralex; wiktionary-sozluk; wiktionary-madde
 
 taniklar:
   - {dil: sah, bicim: con, kaynak: northeuralex; wiktionary-sozluk; apertium, atif: 'NorthEuraLex 243_people; Wiktionary, ''people'' maddesinin çeviri tablosu; apertium-sah.sah.lexc: "people"', yazi: дьон, denetim: {durum: dogrulandi, bicim: [northeuralex, wiktionary-sozluk, apertium], anlam: [northeuralex, wiktionary-sozluk]}}

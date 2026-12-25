@@ -5,7 +5,7 @@
 - **Anlam:** düğüm
 - **Köken:** belirsiz
 - **Kavramlar:** [dugum](../temel/dugum.yaml)
-- **Etimoloji:** Tuvaca, Tofaca ve Soyotça düüşkün 'düğüm'. tüg- 'düğümlemek' fiiliyle ilgili görünür; bunu söyleyen bir kaynağa ulaşılamadı.
+- **Etimoloji:** Tuvaca, Tofaca ve Soyotça düüşkün 'düğüm'. Räsänen (s. 503) ve StarLing (*düg-) Tuvaca düy- 'düğümlemek' fiilini *tüg- kökünden sayar; düüşkün'ün bu fiilden türediğini açıkça söyleyen kaynak görülmedi.
 - **En eski tanık:** günümüz
 
 ## Kapsam

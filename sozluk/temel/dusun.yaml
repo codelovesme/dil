@@ -23,7 +23,7 @@ kokler:
 - kok: sakın
   koken: türkçe
   ana_turkce: '*sakïn-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; starling; clauson; apertium; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/sakın.yaml).
   tarihi:
     qwm: sağın
@@ -36,23 +36,36 @@ kokler:
       miras: true
     ybe: sakın
     kim: sağın
+    atv:
+      bicim: sağın
+      tercih: 0.5
+    clw:
+      bicim: sağen
+      tercih: 0.5
 - kok: düşün
   koken: türkçe
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; apertium; northeuralex; wiktionary-sozluk; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/düşün.yaml).
   bicimler:
     aze: düşün
     gag: düşün
     tur: düşün
+    crh:
+      bicim: tüsün
+      tercih: 0.5
 - kok: sana
   koken: türkçe
   ana_turkce: '*sana-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; dankoff-kelly; dts; toparli-kipcak; elegant-lexicon; wiktionary-madde; northeuralex;
+    apertium
   not: Tanıklar sözlük maddesinde (sozluk/kok/sana.yaml).
   bicimler:
     atv: sana
     alt: sana
     sah: sana
+    cjs:
+      bicim: sanan
+      tercih: 0.5
 - kok: pögün
   koken: türkçe
   kaynak: savelyev-turkic

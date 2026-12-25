@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 12 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓6 ◐6**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 13 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓6 ◐7**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -43,6 +43,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Karluk kolu | Uygurca |  | **çap** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Sibirya kolu | Hakasça |  | **sap** |  | vurmak, kesmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Şorca |  | **şap** |  | vurmak, kesmek | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Çulımca |  | **sap** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine yögir (yügür) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine tügür (yügür) |
 | | Güney Altayca | | — | | | | | kök yok: yerine dügür (yügür) |
@@ -53,7 +54,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | | Hakasça | | — | | | | | kök yok: yerine çügür (yügür) |
 | | Halaçça | | — | | | | | kök yok: yerine yiiir (yügür) |
 | | Kırgızca | | — | | | | | kök yok: yerine jügür (yügür) |
-| | Çulımca | | — | | | | | kök yok: yerine çügür (yügür) |
 | | Salarca | | — | | | | | kök yok: yerine yükür (yügür) |
 | | Şorca | | — | | | | | kök yok: yerine çügür (yügür) |
 | | Tatarca | | — | | | | | kök yok: yerine yöger (yügür) |
@@ -67,7 +67,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 12 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 13 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 6 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 2 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

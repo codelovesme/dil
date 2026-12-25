@@ -47,6 +47,7 @@ taniklar:
   - {dil: clw, bicim: sana, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": sana', anlam: okumak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: kim, bicim: sana, yazi: сана, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "read": сана', anlam: okumak, denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: sah, bicim: sanaarğaa, yazi: санаарҕаа, kaynak: wiktionary-madde; apertium, atif: 'Wiktionary, санаарҕаа maddesi; apertium-sah.sah.lexc: sözlükte var', anlam: kederlenmek, denetim: {durum: dogrulandi, bicim: [wiktionary-madde, apertium], anlam: [wiktionary-madde]}}
+  - {dil: cjs, bicim: sanan, kaynak: savelyev-turkic, atif: kurpesko-tannagaseva1993, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   aze: yerine say (say)

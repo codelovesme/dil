@@ -5,7 +5,7 @@
 - **Anlam:** ördek
 - **Köken:** belirsiz
 - **Kavramlar:** [ordek](../temel/ordek.yaml)
-- **Etimoloji:** Kırım Tatarcası papiy, Nogayca bapiy, Karaçay-Balkarca babuş 'ördek'. Ses taklidi ya da çocuk dili sözü gibi görünür; bunu söyleyen bir kaynağa ulaşılamadı.
+- **Etimoloji:** Kaynaklar ayrılıyor: Wiktionary Kırım Tatarcası papiy'i olasılıkla Yunanca πάπια 'ördek' sözünden, Karaçay-Balkarca babuş'u ise belki ses taklidi sayar (Kumukça babiş ve Nogayca bapiy ile). Bu yüzden belirsiz.
 - **En eski tanık:** günümüz
 
 ## Kapsam

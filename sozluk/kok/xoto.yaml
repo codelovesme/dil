@@ -4,8 +4,10 @@ anlam: şehir
 koken: belirsiz
 kavramlar:
 - sehir
-etimoloji: Buryatça xoto, Moğolca xot ile aynı görünür; Sahacaya geçişini anlatan kaynak görülmedi.
-kaynak: wiktionary-sozluk
+etimoloji: Buryatça xoto, Moğolca xot 'şehir' ile aynı görünür (Wiktionary). Räsänen Moğolca kota, kotan
+  'çit; şehir' sözünü verir ve Sahaca xoton 'ahır'ı ondan alıntı sayar; xoto 'şehir' için açık bir kaynak
+  bulunamadı.
+kaynak: wiktionary-sozluk; rasanen
 
 taniklar:
   - {dil: sah, bicim: xoto, yazi: хото, kaynak: apertium; wiktionary-sozluk, atif: 'apertium-sah.sah.lexc: sözlükte var; Wiktionary, ''city'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-sozluk], anlam: [wiktionary-sozluk]}}

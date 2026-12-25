@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [kadın](../temel/kadin.md) | En çok topluluğun kullandığı | tişiriw | tişiriw |
+| [kadın](../temel/kadin.md) | En çok topluluğun kullandığı | tişiriw | **tişiriv** |
 | [kadın](../temel/kadin.md) | Ana Türkçe tahmini | tişi | tişi |
 | [kadın](../temel/kadin.md) | En çok kişinin anladığı | tişiriw | **tişiriv** |
 

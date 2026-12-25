@@ -52,14 +52,14 @@ taniklar:
   - {dil: sah, bicim: ağın, yazi: аҕын, kaynak: wiktionary-madde; starling; apertium, atif: 'Wiktionary, аҕын maddesi; StarLing turcet, *siāk-; apertium-sah.sah.lexc: sözlükte var', anlam: özlemek, denetim: {durum: dogrulandi, bicim: [wiktionary-madde, starling, apertium], anlam: [wiktionary-madde, starling]}}
   - {dil: dlg, bicim: agın, kaynak: starling, atif: 'StarLing turcet, *siāk-', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
   - {dil: tur, bicim: sağın, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''miss'' maddesinin çeviri tablosu', anlam: özlemek, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: atv, bicim: sağın, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: clw, bicim: sağen, kaynak: savelyev-turkic, atif: savelyev2015, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine oyla (oyla)
   crh: yerine oyla (oyla)
   aze: yerine düşün (düşün)
   gag: yerine düşün (düşün)
-  atv: yerine sana (sana)
-  clw: yerine pöögün (pögün)
   cjs: yerine pögün (pögün)
   chv: yerine şuxăşla (şuxăşla)
 tarihi_yok: {}

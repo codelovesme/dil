@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [bar](../kok/bar.md) | türkçe | 1.00 (*bar*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~140 milyon (%72, *bar*) | *bar- |
-| [ket](../kok/ket.md) | türkçe | -0.35 (*git*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~140 milyon (%72, *git*) | *ket- |
+| [ket](../kok/ket.md) | türkçe | -0.29 (*kit*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~141 milyon (%73, *git*) | *ket- |
 
 **Büyük topluluklarda *bar* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Çuvaşça %79, Özbekçe %88, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Uygurca %100, Sahaca %100, Tuvaca %100.
 
@@ -138,12 +138,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Türkmence |  | bar |  |
 | Oğuz kolu | Salarca |  | bar |  |
 | Kıpçak kolu | Tatarca |  | bar |  |
-| Kıpçak kolu | Başkurtça |  | bar |  |
+| Kıpçak kolu | Başkurtça |  | bar | kit (tercih 0.5) |
 | Kıpçak kolu | Kırım Tatarcası |  | bar |  |
-| Kıpçak kolu | Karayca |  | bar |  |
+| Kıpçak kolu | Karayca |  | bar | ket (tercih 0.5) |
 | Kıpçak kolu | Kumukça |  | bar |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | bar |  |
-| Kıpçak kolu | Kazakça |  | bar |  |
+| Kıpçak kolu | Kazakça |  | bar | ket (tercih 0.5) |
 | Kıpçak kolu | Karakalpakça |  | bar |  |
 | Kıpçak kolu | Nogayca |  | bar |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | bar |  |

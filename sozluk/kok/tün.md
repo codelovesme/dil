@@ -18,15 +18,15 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 2/7 · tanık 20 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓18 ◐2**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 4/7 · tanık 23 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓18 ◐5**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
 - · Volga Bulgarcası, 10-14. yy
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
 - ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (1 tanık)
 - ✗ Eski Anadolu Türkçesi, 13-15. yy
-- ✗ Çağatayca, 15-19. yy
+- ✓ Çağatayca, 15-19. yy (1 tanık)
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
 
@@ -39,7 +39,10 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
 | 8.–14. yy | Eski Türkçe |  | **tün** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [wilkens-eski-uygurca](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — clauson1972; Wilkens 2021, madde tün | ✓ doğrulandı |
+| 11. yy | Karahanlıca |  | **tün** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 1 tün; Kaş. I 339 | ◐ tek kaynak |
+| 11. yy | Karahanlıca |  | **tün** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 1 tün; KB 39, 2314 | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **tün** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde tün | ✓ doğrulandı |
+| 15.–19. yy | Harezm Türkçesi ve Çağatayca |  | **tün** |  | Çağatayca metinler (Clauson'a göre) |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Clauson 1972, madde 1 tün; Vel. 224, San. 186v | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -85,5 +88,6 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 10 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 6 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 4 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 3 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık

@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [tük](../kok/tük.md) | türkçe | 0.48 (*tük*) | Türkmence %0 | Ana Türkçe (2 hat) | ~146 milyon (%75, *tüy*) | *tüŕ |
 | [yüñ](../kok/yüñ.md) | türkçe | -0.20 (*çüg*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *çüg*) | *yüŋ |
-| [kanat](../kok/kanat.md) | türkçe | -0.39 (*kanat*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~106 milyon (%55, *kanat*) |  |
+| [kanat](../kok/kanat.md) | türkçe | -0.39 (*kanat*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~106 milyon (%55, *kanat*) | *kanat |
 | [yelek](../kok/yelek.md) | türkçe | -0.36 (*yelek*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *yelek*) |  |
 | [mimilux](../kok/mimilux.md) | türkçe | -0.40 (*mimilux*) | Çuvaşça %0 | Salarca (1 hat) | ~77 milyon (%39, *mimilux*) |  |
 

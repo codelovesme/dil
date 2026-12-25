@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yağ](../kok/yağ.md) | türkçe | 0.52 (*yağ*) | Tatarca %0 | Ana Türkçe (2 hat) | ~173 milyon (%89, *yağ*) | *yāg |
+| [yağ](../kok/yağ.md) | türkçe | 0.59 (*yağ*) | Tatarca %0 | Ana Türkçe (2 hat) | ~173 milyon (%89, *yağ*) | *yāg |
 | [may](../kok/may.md) | türkçe | -0.03 (*may*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~123 milyon (%63, *may*) | *may |
 | [üs](../kok/üs.md) | türkçe | -0.42 (*üs*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *üs*) |  |
 
-**Büyük topluluklarda *yağ* biçiminin anlaşılırlığı:** Tatarca %0, Başkurtça %0, Kumukça %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Uygurca %0, Tuvaca %0, Çuvaşça %54, Sahaca %54, Gagavuzca %83, Karaçay-Malkarca %83, Özbekçe %88, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100.
+**Büyük topluluklarda *yağ* biçiminin anlaşılırlığı:** Tatarca %0, Başkurtça %0, Kumukça %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Tuvaca %0, Uygurca %50, Çuvaşça %54, Sahaca %54, Gagavuzca %83, Karaçay-Malkarca %83, Özbekçe %88, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -94,7 +94,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | may | may | may | may |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *juu* (yağ) | *juu* (yağ) | *juu* (yağ) | juu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | juu | juu | juu | juu |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yoğ | yoğ | yoğ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yağ | yağ | yoğ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | yoğ | yoğ | yoğ | yoğ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yoğ | yoğ | yoğ | yoğ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *may* (may) | *may* (may) | *may* (may) |  |
@@ -151,7 +151,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kırgızca |  |  | may |  |
 | Kıpçak kolu | Güney Altayca |  | juu |  |  |
 | Karluk kolu | Özbekçe |  | yoğ |  |  |
-| Karluk kolu | Uygurca |  |  | may |  |
+| Karluk kolu | Uygurca |  | yağ (tercih 0.5) | may |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | sıa |  |  |
 | Sibirya kolu | Dolganca |  | hıa |  |  |
 | Sibirya kolu | Tuvaca |  |  |  | üs |

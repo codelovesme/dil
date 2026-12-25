@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yüz](../kok/yüz.md) | türkçe | 0.80 (*yüz*) | Kırım Tatarcası %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *yüz*) | *yüŕ- |
+| [yüz](../kok/yüz.md) | türkçe | 0.81 (*yüz*) | Kırım Tatarcası %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *yüz*) | *yüŕ- |
 | [yalda](../kok/yalda.md) | türkçe | -0.45 (*yalda*) | Türkiye Türkçesi %0 | Kıpçak kolu (2 hat) | ~110 milyon (%57, *yalda*) |  |
 | [çom](../kok/çom.md) | türkçe | -0.43 (*çum*) | Türkiye Türkçesi %0 | Salarca (1 hat) | ~77 milyon (%40, *çum*) |  |
 | [eşt](../kok/eşt.md) | türkçe | -0.40 (*eşt*) | Türkiye Türkçesi %0 | Sayan (2 hat) | ~34 milyon (%18, *eşt*) |  |
@@ -81,7 +81,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yüz | yüz | yüz | yüz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | cüz | cüz | cüz | cüz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | cüz | cüz | cüz | cüz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | jüz | jüz | jüz |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | yüz | jüz | jüz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | jüz | jüz | jüz | jüz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jüz | jüz | jüz | jüz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | jüz | jüz | jüz | jüz |
@@ -147,7 +147,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Karaçay-Malkarca |  | cüz |  |  |  |  |
 | Kıpçak kolu | Kazakça |  | jüz |  |  |  |  |
 | Kıpçak kolu | Karakalpakça |  | jüz |  |  |  |  |
-| Kıpçak kolu | Nogayca |  |  | yalda |  |  |  |
+| Kıpçak kolu | Nogayca |  | yüz (tercih 0.5) | yalda |  |  |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | yüs |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  | süz |  |  |  |  |
 | Kıpçak kolu | Güney Altayca |  | düs |  |  |  |  |

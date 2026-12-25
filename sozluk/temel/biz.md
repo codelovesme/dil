@@ -5,7 +5,7 @@
 - **Anlam:** Birinci çoğul şahıs zamiri; konuşan ve onunla birlikte olanlar.
 - **İngilizce:** we
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %93 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %97 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [biz](../kok/biz.md) | türkçe | 1.10 (*biz*) | Sahaca %67 | Ana Türkçe (2 hat) | ~193 milyon (%99, *biz*) | *biŕ |
+| [biz](../kok/biz.md) | türkçe | 1.11 (*biz*) | Sahaca %67 | Ana Türkçe (2 hat) | ~193 milyon (%99, *biz*) | *biŕ |
 
-**Büyük topluluklarda *biz* biçiminin anlaşılırlığı:** Sahaca %67, Çuvaşça %69, Tatarca %88, Başkurtça %88, Tuvaca %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Irak Türkmencesi %100, Kaşkayca %100, Türkmence %100, Horasan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100.
+**Büyük topluluklarda *biz* biçiminin anlaşılırlığı:** Sahaca %67, Çuvaşça %69, Tatarca %88, Başkurtça %88, Tuvaca %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Irak Türkmencesi %100, Kaşkayca %100, Türkmence %100, Horasan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Özbekçe %100, Uygurca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -99,8 +99,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | biz | biz | biz | biz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | biz | biz | biz | biz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | biz | biz | biz | biz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | biz ↑ | biz ↑ | biz ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | biz | biz | biz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | biz ↑ | biz ↑ | biz ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | biz | biz | biz | biz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | biz | biz | biz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | biz | biz | biz | biz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | biz | biz | biz | biz |
@@ -133,8 +134,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pis | pis | pis | pis |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | pis | pis | pis | pis |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pis | pis | pis | pis |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | pis ↑ | pis ↑ | pis ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pis ↑ | pis ↑ | pis ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | pes | pes | pes | pes |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pes | pes | pes | pes |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | pis ↑ | pis ↑ | pis ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | pis | pis | pis | pis |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pis | pis | pis | pis |
@@ -175,6 +176,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kazakça |  | biz |
 | Kıpçak kolu | Karakalpakça |  | biz |
 | Kıpçak kolu | Nogayca |  | biz |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | biz |
 | Kıpçak kolu | Kırgızca |  | biz |
 | Kıpçak kolu | Güney Altayca |  | bis |
 | Karluk kolu | Özbekçe |  | biz |
@@ -186,6 +188,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Tofaca |  | bis |
 | Sibirya kolu | Hakasça |  | pis |
 | Sibirya kolu | Şorca |  | pis |
+| Sibirya kolu | Çulımca |  | pes |
 | Sibirya kolu | Kuzey Altayca |  | pis |
 
 **Tarihî tanıklar:** Eski Türkçe *biz*; Karahanlıca *biz*; Kuman-Kıpçakça *biz*; Eski Anadolu Türkçesi *biz*; Harezm Türkçesi ve Çağatayca *biz*.

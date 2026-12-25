@@ -12,18 +12,18 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tünegün** | tünegün | [tünegün](../kok/tünegün.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tünekün** | tünekün | [tünegün](../kok/tünegün.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **keşe** | keşe | [keçe](../kok/keçe.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tünegün** | tünegün | [tünegün](../kok/tünegün.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tünegün](../kok/tünegün.md) (seviye 0), [keçe](../kok/keçe.md) (seviye 0), [begehee](../kok/begehee.md) (seviye 0), [äñgür](../kok/äñgür.md) (seviye 0), [ĕner](../kok/ĕner.md) (seviye 0), [tuğın](../kok/tuğın.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [tünegün](../kok/tünegün.md) | türkçe | 0.20 (*tünegün*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~138 milyon (%71, *tünegün*) |  |
-| [keçe](../kok/keçe.md) | türkçe | 0.04 (*keçe*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~110 milyon (%57, *keça*) |  |
+| [keçe](../kok/keçe.md) | türkçe | 0.04 (*keçe*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~110 milyon (%57, *keça*) | *kēčä |
 | [begehee](../kok/begehee.md) | türkçe | -0.39 (*begehee*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *begehee*) |  |
 | [äñgür](../kok/äñgür.md) | türkçe | -0.44 (*äñgür*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *äñgür*) |  |
 | [ĕner](../kok/ĕner.md) | türkçe | -0.37 (*ĕner*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ĕner*) |  |
@@ -39,11 +39,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tünegün | tünekün | tünegün |  |
+| **Türk dilleri** | tünegün | keşe | tünegün |  |
 | &nbsp;&nbsp;**Oğur kolu** | *ĕner* (ĕner) | *ĕner* (ĕner) | *ĕner* (ĕner) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ĕner | ĕner | ĕner | ĕner |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ĕner | ĕner | ĕner | ĕner |
-| &nbsp;&nbsp;**Ortak Türkçe** | tünegün | tünekün | tünegün |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tünegün | *tünekün* (tünegün) | tünegün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *äñgür* (äñgür) | *äñgür* (äñgür) | *äñgür* (äñgür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | äñgür | äñgür | äñgür | äñgür |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | dün | dün | dün |  |

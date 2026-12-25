@@ -4,8 +4,10 @@ anlam: torun
 koken: belirsiz
 kavramlar:
 - torun
-etimoloji: Okunan kaynaklar kökenini vermiyor.
-kaynak: wiktionary-sozluk
+etimoloji: Sevortyan (I, ağtık maddesi) Türkmence agtık, Kazakça aktık, Çağatayca axtık, Karakalpakça
+  aklık biçimlerini Eski Türkçe atı 'torun' ile aynı maddede verir, ama türeyişini açıklamaz. Kırgız,
+  Kazak ve Tatar biçimleri 'son' demektir. Köken bu yüzden açık bırakıldı.
+kaynak: wiktionary-sozluk; estja
 
 taniklar:
   - {dil: tuk, bicim: agtık, yazi: agtyk, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''grandchild'' maddesinin çeviri tablosu', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}

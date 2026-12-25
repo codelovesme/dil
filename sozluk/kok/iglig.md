@@ -9,6 +9,12 @@
 - **Etimoloji:** ig 'hastalık' (Ana Türkçe *īg) + -lig. 14. yüzyıla kadar bütün tarihî dillerde olağan 'hasta' sözü; bugün yalnız Anadolu ağızlarında (Clauson).
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [hasta](../temel/hasta.md) | Ana Türkçe tahmini | iglig | iglig |
+
 ## Kapsam
 
 **seviye 0 · diller 17/40 · ağızlar 0/89 · duraklar 5/7 · tanık 9 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ◐9**

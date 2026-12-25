@@ -28,7 +28,7 @@
 | [köndger](../kok/köndger.md) | türkçe | -0.27 (*gönder*) | Çuvaşça %0 | Oğuz kolu (3 hat) | ~143 milyon (%74, *gönder*) |  |
 | [viribi](../kok/viribi.md) | türkçe | seçilemez | | | |  |
 | [ävät](../kok/ävät.md) | belirsiz | seçilemez | | | |  |
-| [jönät](../kok/jönät.md) | belirsiz | seçilemez | | | |  |
+| [jönät](../kok/jönät.md) | türkçe | -0.37 (*jönat*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~54 milyon (%28, *jönat*) |  |
 
 - ⚠ *köndger* kökünün anlamı bu kavrama sonradan kaymış: 'doğrultmak, doğru yola iletmek' (Clauson; DLT). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 - ⚠ **Canlandırma:** *yiber* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
@@ -135,7 +135,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | ıd | yiber | yolla | köndger | viribi | ävät (belirsiz) | jönät (belirsiz) |
+| Kol | Dil | Ağız | ıd | yiber | yolla | köndger | viribi | ävät (belirsiz) | jönät |
 |---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | yar |  |  |  |  |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  |  |  | yolla (tercih 0.5) | gönder |  |  |  |

@@ -13,12 +13,13 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
+| [karın](../temel/karin.md) | En çok topluluğun kullandığı | karın | karın |
 | [karın](../temel/karin.md) | Ana Türkçe tahmini | karın | karın |
 | [karın](../temel/karin.md) | En çok kişinin anladığı | karın | karın |
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 11 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓6 ◑1 ◐4**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 3/7 · tanık 22 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓6 ◑1 ◐15**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -58,35 +59,35 @@ Notlar:
 | Oğuz kolu | Türkiye Türkçesi |  | **karın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **karnı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **garın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [asjp](../../kaynaklar/KAYNAKLAR.md#asjp) | ✓ doğrulandı | Yazım düzeltildi (ġarın → garın). |
+| Oğuz kolu | Türkmence |  | **garın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Tatarca |  | **karın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kırım Tatarcası |  | **karın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Karayca |  | **karın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | **karın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kazakça |  | **karın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Karluk kolu | Özbekçe |  | **korin** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Karluk kolu | Uygurca |  | **kerin** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Sarı Uygurca |  | **karın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **xırın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Hakasça |  | **xarın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Şorca |  | **karnı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Çulımca |  | **kaarın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **karın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine eç (iç-ad) |
-| | Kuzey Altayca | | — | | | | | kök yok: yerine iç (iç-ad) |
 | | Güney Altayca | | — | | | | | kök yok: yerine iç (iç-ad) |
 | | Başkurtça | | — | | | | | kök yok: yerine es (iç-ad) |
 | | Dolganca | | — | | | | | kök yok: yerine is (iç-ad) |
 | | Karakalpakça | | — | | | | | kök yok: yerine iş (iç-ad) |
-| | Kazakça | | — | | | | | kök yok: yerine is (iç-ad) |
-| | Hakasça | | — | | | | | kök yok: yerine iste (iç-ad) |
 | | Kırgızca | | — | | | | | kök yok: yerine iç (iç-ad) |
 | | Nogayca | | — | | | | | kök yok: yerine iş (iç-ad) |
-| | Sarı Uygurca | | — | | | | | kök yok: yerine içige (iç-ad) |
 | | Tofaca | | — | | | | | kök yok: yerine ıştı (iç-ad) |
-| | Türkmence | | — | | | | | kök yok: yerine iç (iç-ad) |
-| | Tuvaca | | — | | | | | kök yok: yerine ijin (iç-ad) |
-| | Uygurca | | — | | | | | kök yok: yerine iç (iç-ad) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine is (iç-ad) |
-| | Kırım Tatarcası | | — | | | | | kök yok: yerine kursak (kursak) |
-| | Karayca | | — | | | | | kök yok: yerine kursax (kursak) |
 | | Kumukça | | — | | | | | kök yok: yerine kursak (kursak) |
 | | Salarca | | — | | | | | kök yok: yerine xusax (kursak) |
-| | Şorca | | — | | | | | kök yok: yerine kursak (kursak) |
-| | Tatarca | | — | | | | | kök yok: yerine korsak (kursak) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 10 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 21 tanık
 - [ASJP Database (Automated Similarity Judgment Program)](../../kaynaklar/KAYNAKLAR.md#asjp) — 2 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık

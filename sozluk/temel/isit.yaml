@@ -42,13 +42,16 @@ kokler:
 - kok: uk
   koken: türkçe
   ana_turkce: '*uk-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly; starling; apertium
   not: Tanıklar sözlük maddesinde (sozluk/kok/uk.yaml).
   bicimler:
     kir: uk
     atv: uk
     cjs: uk
     alt: uk
+    sty-baraba:
+      bicim: uk
+      tercih: 0.5
 - kok: tıñla
   koken: türkçe
   ana_turkce: '*tıñla-'

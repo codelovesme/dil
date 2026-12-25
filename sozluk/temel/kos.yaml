@@ -6,7 +6,7 @@ kokler:
 - kok: yügür
   koken: türkçe
   ana_turkce: '*yügür-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; yeni-tarama-sozlugu
   not: Tanıklar sözlük maddesinde (sozluk/kok/yügür.yaml).
   tarihi:
     qwm: yügür
@@ -33,10 +33,19 @@ kokler:
       tercih: 0.25
     sah: süür
     sty-baraba: yögir
+    kdr:
+      bicim: yuvur
+      tercih: 0.5
+    nog:
+      bicim: yuvır
+      tercih: 0.5
+    uig:
+      bicim: yügrä
+      tercih: 0.5
 - kok: çap
   koken: türkçe
   ana_turkce: '*čap-'
-  kayma: "en eski anlamı 'vurmak'; 'dörtnala koşmak' ilk kez 15. yüzyılda görülür (Clauson s. 394; Wilkens)."
+  kayma: en eski anlamı 'vurmak'; 'dörtnala koşmak' ilk kez 15. yüzyılda görülür (Clauson s. 394; Wilkens).
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/çap.yaml).
   bicimler:

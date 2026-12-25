@@ -5,7 +5,7 @@
 - **Anlam:** yastık, minder
 - **Köken:** belirsiz
 - **Kavramlar:** [yastik](../temel/yastik.yaml)
-- **Etimoloji:** Tatarca, Başkurtça mendär, Çuvaşça minter; Türkçe minder ile aynı söz (Wiktionary, Başkurtça мендәр maddesi). Son kökeni baktığımız kaynaklarda verilmez.
+- **Etimoloji:** Türkçe minder ile aynı söz. Kaynaklar birleşmiyor (Sevortyan, 7. cilt, minder maddesi): Räsänen soru işaretiyle min-/bin- 'binmek' fiiline bağlar, Ramstedt Moğolca minda-sun 'vatka' ile yan yana koyar, Zajączkowski Kâşgarlı'daki 'ipek perde' sözünü karşılaştırır. Köken açık bırakıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

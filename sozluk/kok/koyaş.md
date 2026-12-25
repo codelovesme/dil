@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *kujaĺ 'güneş'. Kıpçak-Bulgar (koyaş), Karay, Özbekçe ve Çuvaşçada (xĕvel) 'güneş'; Eski Türkçe kuyaş 'güneş ışığı, sıcaklık'.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [güneş](../temel/gunes.md) | Ana Türkçe tahmini | koyaş | koyaş |
-
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 6 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓4 ◐2**

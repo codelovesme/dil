@@ -22,6 +22,7 @@ taniklar:
     denetim: {durum: kismen, bicim: [savelyev-turkic, gronbech-kuman], anlam: [savelyev-turkic, gronbech-kuman]}
   - {atif: 'tenisev1989, sujuncev1965', bicim: köp, dil: krc, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: savelyev2015, bicim: kop, dil: clw, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: köp, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   aze: yerine şiş (şiş)
@@ -47,6 +48,5 @@ yok:
   tyv: yerine ış (iş-şiş)
   uig: yerine işşä (iş-şiş)
   sah: yerine is (iş-şiş)
-  atv: yerine tiji (tiji)
   alt: yerine tiji (tiji)
 tarihi_yok: {}

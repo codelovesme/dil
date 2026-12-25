@@ -7,7 +7,8 @@ kavramlar:
 - kalin
 etimoloji: Ana Türkçe *kalïŋ. Göktürkçeden beri; bütün kollarda (kalıñ, xalın, kılın); Çuvaşça
   xulăn.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts; seyh-suleyman-durgut; toparli-kipcak
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts; seyh-suleyman-durgut;
+  toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -57,10 +58,10 @@ taniklar:
   - {dil: chg, yer: Harezm ve Altın Orda, yuzyil: 14, bicim: kalıñ, anlam: yoğun, metin: 'Kutb, Hüsrev ü Şirin', kaynak: clauson, atif: 'Kutb 129 (Clauson, kalın)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 13, bicim: kalın, metin: Leiden yazması Arapça-Türkçe sözlük (1245), kaynak: houtsma-leiden; clauson; toparli-kipcak, atif: 'Houtsma 27, 9 (Clauson, kalın); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde kalın (TA)', kaydeden: Memlük sarayında Arapça yazan bir sözlükçü, yabanci: true, not: Karşıtı yupka 'ince'., denetim: {durum: dogrulandi, bicim: [houtsma-leiden, clauson, toparli-kipcak], anlam: [houtsma-leiden, clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: kalın, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; seyh-suleyman-durgut, atif: 'Senglâh 276r (Clauson, kalın); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde kalın', not: 'Şeyh Süleyman''ın sözlüğü (1882) Senglâh''tan ayrı bir eserdir ve daha geçtir; kelimeyi Çağataycada doğrular, Senglâh''taki yeri değil.', denetim: {durum: dogrulandi, bicim: [clauson, seyh-suleyman-durgut], anlam: [clauson, seyh-suleyman-durgut]}}
+  - {dil: nog, bicim: kalın, kaynak: savelyev-turkic, atif: baskakov1963;baskakov1956;kapajev2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine yuwan (yoğun)
   klj: yerine yoğun (yoğun)
   slr: yerine yoğan (yoğun)
-  nog: yerine dombay (dombay)
 tarihi_yok: {}

@@ -100,7 +100,7 @@ kokler:
       tercih: 0.5
 - kok: een
   koken: belirsiz
-  kaynak: elegant-lexicon
+  kaynak: elegant-lexicon; clauson; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/een.yaml).
   bicimler:
     cjs: een

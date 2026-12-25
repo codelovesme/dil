@@ -35,7 +35,7 @@ kokler:
 - kok: em
   koken: türkçe
   ana_turkce: '*em-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; dankoff-kelly; hacieminoglu-harezm; senglah-heyet; toparli-kipcak; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/em.yaml).
   bicimler:
     chv:
@@ -49,9 +49,30 @@ kokler:
     ybe: em
     tur: em
     sah: em
+    alt: em
+    aze: äm
+    bak: im
+    kaa: em
+    kaz: em
+    kjh: em
+    klj:
+      bicim: äm
+      miras: true
+    kir: em
+    kum: em
+    clw: äm
+    nog: em
+    cjs: em
+    tat: im
+    kim: em
+    tuk: em
+    tyv: em
+    uig: äm
+    uzb: em
   tarihi:
     xqa: em
     chg: im
     qwm: em
+    otk: em
 yok: []
 tarihi_yok: []

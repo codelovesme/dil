@@ -5,7 +5,7 @@
 - **Anlam:** çekiç
 - **Köken:** belirsiz
 - **Kavramlar:** [cekic](../temel/cekic.yaml)
-- **Etimoloji:** Karahanlıca çekük 'çekiç' (Clauson s. 415). Clauson Türkçe sayar ve Farsçaya geçip geri alındığını söyler; Wiktionary Ana Türkçe *čeküč kurar ama Farsça ile ilişkisini karışık bulur (Başkurtça сүкеш maddesi). Nişanyan ise Farsça çakuş sözünden alıntı sayar, Avestaca çakuş biçimini gösterir. Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
+- **Etimoloji:** Karahanlıca çekük 'çekiç' (Clauson s. 415). Türkçe sayanlar: Clauson (çek- fiilinden olabilir; Farsçaya geçip geri alınmıştır), Räsänen (s. 103: Tatarca çükä-, Başkurtça süke- 'çekiçle vurmak' fiilinden) ve StarLing (*čEküč; çek- fiilinden saymaz). İran kökenli sayanlar: Nişanyan (Farsça çakuş, Avestaca çakuş) ve StarLing'in aktardığına göre Doerfer (TMEN III 85-87). Wiktionary Farsça çakuş'u Orta Farsça ve Avestacadan getirir, iki yönlü etki görür. Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
 - **En eski tanık:** 11. yy
 
 ## Kapsam

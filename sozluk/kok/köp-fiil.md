@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 2 · yabancı kayıt 1 · denetim ◑1 ◐2**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 1/7 · tanık 4 (kaynaklı %100) · kaynak 2 · yabancı kayıt 1 · denetim ◑1 ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -44,6 +44,7 @@ Notlar:
 |---|---|---|---|---|---|---|---|---|
 | Kıpçak kolu | Karaçay-Malkarca |  | **köp** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Çulımca |  | **kop** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **köp** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine şiş (şiş) |
 | | Başkurtça | | — | | | | | kök yok: yerine şeş (şiş) |
 | | Çuvaşça | | — | | | | | kök yok: yerine şış (şiş) |
@@ -67,10 +68,9 @@ Notlar:
 | | Tuvaca | | — | | | | | kök yok: yerine ış (iş-şiş) |
 | | Uygurca | | — | | | | | kök yok: yerine işşä (iş-şiş) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine is (iş-şiş) |
-| | Kuzey Altayca | | — | | | | | kök yok: yerine tiji (tiji) |
 | | Güney Altayca | | — | | | | | kök yok: yerine tiji (tiji) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 4 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık

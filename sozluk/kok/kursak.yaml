@@ -15,6 +15,10 @@ taniklar:
   - {atif: tenisev1976, bicim: xusax, dil: slr, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: kurpesko-tannagaseva1993, bicim: kursak, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'dmitrijev1955, osmanov1966; apertium-tat.tat.lexc: sözlükte var; tatoeba tat_sentences: 8 kez; ASJP TATAR_2: korsak', bicim: korsak, dil: tat, kaynak: savelyev-turkic; apertium; tatoeba; asjp, yazi: корсак, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, asjp], anlam: [savelyev-turkic, asjp]}}
+  - {dil: bak, bicim: korhak, kaynak: savelyev-turkic, atif: uraksin1996;uraksin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kir, bicim: kursak, kaynak: savelyev-turkic, atif: judakhin1985;judakhin1957, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: kursak, kaynak: savelyev-turkic, atif: baskakov1963;baskakov1956;kapajev2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: kosak, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   aze: yerine ġarın (karın)
@@ -28,17 +32,13 @@ yok:
   sty-baraba: yerine eç (iç-ad)
   atv: yerine iç (iç-ad)
   alt: yerine iç (iç-ad)
-  bak: yerine es (iç-ad)
   dlg: yerine is (iç-ad)
   kaa: yerine iş (iç-ad)
   kaz: yerine is (iç-ad)
   kjh: yerine iste (iç-ad)
-  kir: yerine iç (iç-ad)
-  nog: yerine iş (iç-ad)
   ybe: yerine içige (iç-ad)
   kim: yerine ıştı (iç-ad)
   tuk: yerine iç (iç-ad)
   tyv: yerine ijin (iç-ad)
-  uig: yerine iç (iç-ad)
   sah: yerine is (iç-ad)
 tarihi_yok: {}

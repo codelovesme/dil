@@ -45,9 +45,9 @@ taniklar:
   - {dil: tur, bicim: tanrı, kaynak: northeuralex; elegant-lexicon; tdk-portal; nisanyan; apertium; universal-dependencies, atif: 'NorthEuraLex ''god'': tanrı; Elegant Lexicon, "god": tanrı; TDK Güncel Türkçe Sözlük, madde tanrı; Nişanyan Sözlük, madde tanrı; apertium-tur.tur.lexc: sözlükte var; UD_Turkish-BOUN/IMST: baş biçim', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, tdk-portal, nisanyan, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon, tdk-portal, nisanyan]}}
   - {dil: uig, bicim: täñri, yazi: تەڭرى, kaynak: elegant-lexicon; apertium; tatoeba; wiktionary-ana-turkce, atif: 'Elegant Lexicon, "god": تەڭرى; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 2 kez; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba, wiktionary-ana-turkce], anlam: [elegant-lexicon, wiktionary-ana-turkce]}}
   - {dil: uzb, bicim: tañri, yazi: tangri, kaynak: apertium; wiktionary-ana-turkce, atif: 'apertium-uzb.uzb.lexc: sözlükte var; Wiktionary Reconstruction:Proto-Turkic/täŋri; sayfanın kaynakları: clauson, rasanen', anlam: Tanrı, denetim: {durum: dogrulandi, bicim: [apertium, wiktionary-ana-turkce], anlam: [wiktionary-ana-turkce]}}
+  - {dil: atv, bicim: tegri, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine kök (kök)
-  atv: yerine kök (kök)
   gag: yerine gök (kök)
 tarihi_yok: {}

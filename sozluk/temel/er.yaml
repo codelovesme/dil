@@ -45,6 +45,7 @@ kokler:
     sty-baraba: er
 - kok: kişi
   koken: türkçe
+  ana_turkce: '*kiĺi'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/kişi.yaml).
   bicimler:

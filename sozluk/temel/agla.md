@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [ığla](../kok/ığla.md) | türkçe | 0.78 (*ığla*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~178 milyon (%92, *ağla*) | *ïgla- |
-| [sıkta](../kok/sıkta.md) | türkçe | -0.43 (*sıkta*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~69 milyon (%36, *sıkta*) |  |
+| [sıkta](../kok/sıkta.md) | türkçe | -0.42 (*sıkta*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~69 milyon (%36, *sıkta*) |  |
 | [ıtaa](../kok/ıtaa.md) | türkçe | -0.40 (*ıtaa*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *ıtaa*) |  |
 | [măkăr](../kok/măkăr.md) | türkçe | -0.37 (*măkăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *măkăr*) |  |
 
@@ -161,7 +161,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Hakasça |  | ılğa |  |  |  |
 | Sibirya kolu | Şorca |  | ılğa |  |  |  |
 | Sibirya kolu | Çulımca |  |  | sıkta |  |  |
-| Sibirya kolu | Kuzey Altayca |  | ıla |  |  |  |
+| Sibirya kolu | Kuzey Altayca |  | ıla | sıkta (tercih 0.5) |  |  |
 
 **Tarihî tanıklar:** Eski Türkçe *ığla*.
 

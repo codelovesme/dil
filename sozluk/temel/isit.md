@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [eşit](../kok/eşit.md) | türkçe | 0.81 (*eşit*) | Kırgızca %0 | Ana Türkçe (2 hat) | ~181 milyon (%93, *eşit*) | *ešit- |
-| [uk](../kok/uk.md) | türkçe | -0.37 (*uk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *uk*) | *uk- |
+| [uk](../kok/uk.md) | türkçe | -0.33 (*uk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *uk*) | *uk- |
 | [tıñla](../kok/tıñla.md) | türkçe | -0.37 (*tıñna*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~64 milyon (%33, *tıñna*) | *tıñla- |
 
 **Büyük topluluklarda *eşit* biçiminin anlaşılırlığı:** Kırgızca %0, Tuvaca %0, Çuvaşça %66, Sahaca %78, Tatarca %81, Başkurtça %81, Gagavuzca %91, Sibirya Tatarcası %91, Uygurca %91, Türkiye Türkçesi %91, Kazakça %94, Karakalpakça %94, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Özbekçe %100.
@@ -147,7 +147,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kazakça |  | esit |  |  |
 | Kıpçak kolu | Karakalpakça |  | esit |  |  |
 | Kıpçak kolu | Nogayca |  | esit |  |  |
-| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | işit |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | işit | uk (tercih 0.5) |  |
 | Kıpçak kolu | Kırgızca |  |  | uk |  |
 | Kıpçak kolu | Güney Altayca |  |  | uk |  |
 | Karluk kolu | Özbekçe |  | eşit |  |  |

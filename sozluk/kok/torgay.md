@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *torgay 'küçük kuş, tarla kuşu' (Clauson s. 550; Räsänen s. 490; Wiktionary, торғай maddesi). Kazakça, Başkurtça, Nogayca ve Kırım Tatarcasında 'serçe', başka dillerde 'tarla kuşu'.
 - **En eski tanık:** 15. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [serçe](../temel/serce.md) | Ana Türkçe tahmini | torğay | torğay |
-
 ## Kapsam
 
 **seviye 0 · diller 8/40 · ağızlar 0/89 · duraklar 1/7 · tanık 9 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓3 ◐6**

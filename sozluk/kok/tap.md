@@ -15,6 +15,7 @@
 |---|---|---|---|
 | [bul-](../temel/bul.md) | En çok topluluğun kullandığı | tap | tap |
 | [bul-](../temel/bul.md) | Ana Türkçe tahmini | tap | tap |
+| [bul-](../temel/bul.md) | En çok kişinin anladığı | tap | tap |
 
 ## Kapsam
 

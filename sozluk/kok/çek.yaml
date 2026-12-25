@@ -19,6 +19,8 @@ taniklar:
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: çek, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 44 (Clauson, çek-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde çek- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: çek, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 12a 4 (Clauson, çek-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde çek- (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: çek, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; senglah-heyet, atif: 'Abuşka 241, Senglâh 219v (Clauson, çek-); Senglâh (Heyet 2021), madde çiker (gramer bölümü)', not: 'Kısmen doğrulandı: kelime ve anlam Heyet''in Senglâh okumasında de var, ama okunuş çik-''tir; Arap harfli yazı e/i ayırmaz.', denetim: {durum: kismen, bicim: [clauson, senglah-heyet], anlam: [clauson, senglah-heyet]}}
+  - {dil: crh, bicim: çek, kaynak: savelyev-turkic, atif: useinov2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: çek, kaynak: savelyev-turkic, atif: baskakov1968;khamzajev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine tart (tart)
@@ -26,7 +28,6 @@ yok:
   alt: yerine tart (tart)
   bak: yerine tart (tart)
   chv: yerine turt (tart)
-  crh: yerine tart (tart)
   dlg: yerine tart (tart)
   kaa: yerine tart (tart)
   krc: yerine tart (tart)
@@ -42,7 +43,6 @@ yok:
   cjs: yerine tart (tart)
   tat: yerine tart (tart)
   kim: yerine tırt (tart)
-  tuk: yerine dart (tart)
   tyv: yerine tırt (tart)
   uig: yerine tart (tart)
   uzb: yerine tort (tart)

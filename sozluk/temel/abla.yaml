@@ -17,7 +17,7 @@ kokler:
       miras: true
     alt:
       bicim: eye
-      tercih: 0.5
+      tercih: 1
     cjs: eye
     tuk:
       bicim: eke
@@ -36,7 +36,6 @@ kokler:
     tuk:
       bicim: eje
       tercih: 0.5
-    alt: eye
     ybe:
       bicim: açı
       tercih: 0.5

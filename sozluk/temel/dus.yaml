@@ -6,7 +6,8 @@ kokler:
 - kok: tüş
   koken: türkçe
   ana_turkce: '*tüš-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; starling; clauson;
+    dankoff-kelly; seyh-suleyman-durgut; yeni-tarama-sozlugu; apertium; wiktionary-sozluk
   not: Tanıklar sözlük maddesinde (sozluk/kok/tüş.yaml).
   tarihi:
     qwm: tüş
@@ -34,6 +35,15 @@ kokler:
     tur: düş
     tyv: düş
     sah: tüs
+    sty-baraba:
+      bicim: tüş
+      tercih: 0.5
+    krc:
+      bicim: tüş
+      tercih: 0.5
+    kdr:
+      bicim: çüş
+      tercih: 0.5
 - kok: yıkıl
   koken: türkçe
   ana_turkce: '*yïkïl-'

@@ -13,13 +13,13 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [doku-](../temel/doku.md) | En çok topluluğun kullandığı | tokı | **toku** |
+| [doku-](../temel/doku.md) | En çok topluluğun kullandığı | toku | toku |
 | [doku-](../temel/doku.md) | Ana Türkçe tahmini | tokı | tokı |
 | [doku-](../temel/doku.md) | En çok kişinin anladığı | toku | toku |
 
 ## Kapsam
 
-**seviye 0 · diller 24/40 · ağızlar 1/89 · duraklar 5/7 · tanık 21 (kaynaklı %100) · kaynak 14 · yabancı kayıt 3 · denetim ✓13 ◑1 ◐7**
+**seviye 0 · diller 24/40 · ağızlar 1/89 · duraklar 5/7 · tanık 25 (kaynaklı %100) · kaynak 14 · yabancı kayıt 3 · denetim ✓13 ◑1 ◐11**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (3 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (2 tanık)
@@ -68,29 +68,29 @@ Notlar:
 | Oğuz kolu | Gagavuzca |  | **doku** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **toxu** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Oğuz kolu | Türkmence |  | **doka** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Tatarca |  | **tuku** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **toku** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Karayca |  | **tuxu** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kazakça |  | **toku** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Karakalpakça |  | **tokı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Kıpçak kolu | Nogayca |  | **tokı** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kırgızca |  | **toku** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Karluk kolu | Özbekçe |  | **toki** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Karluk kolu | Uygurca |  | **toku** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine sok (sok) |
 | | Güney Altayca | | — | | | | | kök yok: yerine sok (sok) |
 | | Başkurtça | | — | | | | | kök yok: yerine huk (sok) |
 | | Karaçay-Malkarca | | — | | | | | kök yok: yerine sok (sok) |
-| | Karayca | | — | | | | | kök yok: yerine sox (sok) |
 | | Hakasça | | — | | | | | kök yok: yerine sok (sok) |
-| | Kırgızca | | — | | | | | kök yok: yerine sok (sok) |
 | | Kumukça | | — | | | | | kök yok: yerine sok (sok) |
-| | Nogayca | | — | | | | | kök yok: yerine sok (sok) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine sok (sok) |
-| | Tatarca | | — | | | | | kök yok: yerine suk (sok) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine ör (ör) |
 | | Tuvaca | | — | | | | | kök yok: yerine arğı (arğı) |
 | | Çuvaşça | | — | | | | | kök yok: yerine tĕrt (tĕrt) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 11 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 15 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 10 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 3 tanık

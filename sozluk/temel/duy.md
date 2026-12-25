@@ -5,7 +5,7 @@
 - **Anlam:** Bir duyguyu ya da etkiyi hissetmek (kulakla işitmek için isit kavramına bakın).
 - **İngilizce:** feel, sense
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tuy](../kok/tuy.md) | türkçe | 0.62 (*tuy*) | Kumukça %0 | Ana Türkçe (bilimsel kuruluş) | ~169 milyon (%87, *tuy*) | *tuy- |
-| [sez](../kok/sez.md) | türkçe | 0.26 (*sez*) | Gagavuzca %0 | Ana Türkçe (bilimsel kuruluş) | ~130 milyon (%67, *sez*) | *sez- |
-| [bil](../kok/bil.md) | türkçe | -0.29 (*bil*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~9 milyon (%5, *bilin*) | *bil- |
+| [tuy](../kok/tuy.md) | türkçe | 0.58 (*tuy*) | Kumukça %0 | Ana Türkçe (bilimsel kuruluş) | ~169 milyon (%87, *tuy*) | *tuy- |
+| [sez](../kok/sez.md) | türkçe | 0.29 (*sez*) | Gagavuzca %0 | Ana Türkçe (bilimsel kuruluş) | ~130 milyon (%67, *sez*) | *sez- |
+| [bil](../kok/bil.md) | türkçe | -0.32 (*bil*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~9 milyon (%5, *bilin*) | *bil- |
 
 - ⚠ Çuvaşça'daki *tuy* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ Çuvaşça'daki *sez* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
@@ -58,10 +58,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | duy ↑ | sez ↑ | duy ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | duy ↑ | duy ↑ | duy ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | duy ↑ | duy ↑ | duy ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | duy | duy | duy |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | duy | duy | duy | duy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | duy | *sız* (sez) | duy |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | duy | *duy* (tuy) | duy | duy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | duy | duy | duy | duy |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | duy ↑ | duy ↑ | duy ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | duy ↑ | sız ↑ | duy ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | duy ↑ | duy ↑ | duy ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *sez* (sez) | *sez* (sez) | tuy |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *toy* (tuy) | siz | toy |  |
@@ -70,13 +70,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | toy | *toy* (tuy) | toy | toy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | toy | toy | toy | toy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | sez | sez | duy |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *duy* (tuy) | *duy* (tuy) | duy |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | duy | duy | duy | duy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *duy* (tuy) | ses | duy |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | duy | *duy* (tuy) | duy | duy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | duy | duy | duy | duy |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | duy ↑ | duy ↑ | duy ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | duy ↑ | duy ↑ | duy ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | duy ↑ | duy ↑ | duy ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | duy ↑ | duy ↑ | duy ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *ses* (sez) | ses | *ses* (sez) | ses |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ses | ses | ses | ses |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | duy ↑ | ses ↑ | duy ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | duy ↑ | ses ↑ | duy ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | sez | sez | *sez* (sez) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | sez | sez | sez | sez |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sez | sez | sez | sez |
@@ -108,9 +108,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | bil | bil | bil | bil |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bil | bil | bil | bil |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | bil ↑ | bil ↑ | bil ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | bilin | bilin | bilin |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | bilin | bilin | bilin |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | bilin | *ses* (sez) | bilin |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | *tuy* (tuy) | *tuy* (tuy) | *tuy* (tuy) | tuy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | bilin | *bilin* (bil) | bilin |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | bilin | bilin | bilin |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | bilin | bilin | bilin | bilin |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bilin | bilin | bilin | bilin |
@@ -118,16 +118,16 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | bilin ↑ | bilin ↑ | bilin ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | bilin ↑ | bilin ↑ | bilin ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | bilin ↑ | bilin ↑ | bilin ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bilin ↑ | bilin ↑ | bilin ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *ses* (sez) | ses | *sizen* (sez) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | sizen | sizen | sizen | sizen |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sizen | sizen | sizen | sizen |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | ses | ses | ses | ses |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ses | ses | ses | ses |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | ses ↑ | ses ↑ | sizen ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ses ↑ | ses ↑ | sizen ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | ses ↑ | ses ↑ | sizen ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | ses | ses | ses | ses |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ses | ses | ses | ses |
 
 ## Dillerdeki biçimler
 
@@ -137,10 +137,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Türkiye Türkçesi |  | duy | sez (tercih 0.25) |  |
 | Oğuz kolu | Gagavuzca |  | duy |  |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | duy | sez (tercih 0.25) |  |
-| Oğuz kolu | Türkmence |  | duy |  |  |
+| Oğuz kolu | Türkmence |  | duy | sız (tercih 0.5) |  |
 | Kıpçak kolu | Tatarca |  | toy | siz (tercih 0.5) |  |
 | Kıpçak kolu | Başkurtça |  | toy | hiz (tercih 0.5) |  |
 | Kıpçak kolu | Kırım Tatarcası |  | duy |  |  |
+| Kıpçak kolu | Karayca |  |  | ses |  |
 | Kıpçak kolu | Kumukça |  |  | sez |  |
 | Kıpçak kolu | Karaçay-Malkarca |  |  | sez |  |
 | Kıpçak kolu | Kazakça |  |  | sez |  |
@@ -151,7 +152,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Karluk kolu | Özbekçe |  | tuy (tercih 0.5) | sez |  |
 | Karluk kolu | Uygurca |  | tuy | säz |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  | bil |
+| Sibirya kolu | Sarı Uygurca |  | tuy |  |  |
 | Sibirya kolu | Tuvaca |  |  |  | bilin |
+| Sibirya kolu | Hakasça |  |  | sizen |  |
+| Sibirya kolu | Şorca |  |  | ses |  |
+| Sibirya kolu | Kuzey Altayca |  |  | ses |  |
 
 **Tarihî tanıklar:** Eski Türkçe *tuy*; Karahanlıca *tuy*; Kuman-Kıpçakça *tuy*; Kuman-Kıpçakça *sez*; Harezm Türkçesi ve Çağatayca *tuy*; Harezm Türkçesi ve Çağatayca *sez*.
 

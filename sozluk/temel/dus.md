@@ -11,23 +11,25 @@
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yığıl** | yığıl | [yıkıl](../kok/yıkıl.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tüş** | tüş | [tüş](../kok/tüş.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tüş** | tüş | [tüş](../kok/tüş.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **düş** | düş | [tüş](../kok/tüş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tüş](../kok/tüş.md) (seviye 0), [yıkıl](../kok/yıkıl.md) (seviye 0), [ük](../kok/ük.md) (seviye 0), [añnal](../kok/añnal.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tüş](../kok/tüş.md) | türkçe | 0.26 (*tüş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~148 milyon (%76, *düş*) | *tüš- |
+| [tüş](../kok/tüş.md) | türkçe | 0.33 (*tüş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~148 milyon (%76, *düş*) | *tüš- |
 | [yıkıl](../kok/yıkıl.md) | türkçe | 0.30 (*yığıl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~136 milyon (%70, *yıkıl*) | *yïkïl- |
 | [ük](../kok/ük.md) | türkçe | -0.37 (*ük*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ük*) |  |
 | [añnal](../kok/añnal.md) | türkçe | -0.49 (*añnal*) | Çuvaşça %0 | Çulımca (1 hat) | ~55 milyon (%28, *añnal*) |  |
 
-**Büyük topluluklarda *yığıl* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Sahaca %0, Tuvaca %0, Uygurca %80, Özbekçe %85, Kırım Tatarcası %95, Kazakça %95, Türkmence %95, Karaçay-Malkarca %95, Karakalpakça %95, Kırgızca %95, Tatarca %100, Başkurtça %100, Kumukça %100, Sibirya Tatarcası %100.
+- ⚠ **Canlandırma:** *tüş* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
+
+**Büyük topluluklarda *tüş* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkmence %0, Başkurtça %0, Kırım Tatarcası %0, Kumukça %0, Karakalpakça %0, Özbekçe %0, Uygurca %0, Kazakça %46, Tatarca %46, Karaçay-Malkarca %50, Sibirya Tatarcası %50, Kırgızca %50, Sahaca %92, Tuvaca %92, Türkiye Türkçesi %92, Gagavuzca %92, Azerbaycan Türkçesi %92.
 
 ## Ağaç üzerinde seçimler
 
@@ -35,14 +37,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | yığıl | tüş | düş |  |
+| **Türk dilleri** | tüş | tüş | düş |  |
 | &nbsp;&nbsp;**Oğur kolu** | *ük* (ük) | *ük* (ük) | *ük* (ük) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ük | ük | ük | ük |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ük | ük | ük | ük |
-| &nbsp;&nbsp;**Ortak Türkçe** | yığıl | tüş | düş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *tiş* (tüş) | tiş | tiş |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tüş | tüş | düş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tiş | tiş | tiş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tiş | tiş | tiş | tiş |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *düş* (tüş) | *yıkıl* (yıkıl) | düş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | düş | *yıkıl* (yıkıl) | düş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | düş | *düş* (tüş) | düş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | düş | düş | düş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | düş | düş | düş | düş |
@@ -61,7 +63,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yıkıl | yıkıl | yıkıl | yıkıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yıkıl ↑ | yıkıl ↑ | yıkıl ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *yıxıl* (yıkıl) | yıxıl | *yıxıl* (yıkıl) | yıxıl |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yığıl | tüş | *jığıl* (yıkıl) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *yığıl* (yıkıl) | tüş | *jığıl* (yıkıl) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yığıl | *yığıl* (yıkıl) | yığıl |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yığıl | yığıl | yığıl | yığıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yığıl | yığıl | yığıl | yığıl |
@@ -95,14 +97,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jığıl | jığıl | jığıl | jığıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | tüş | tüş | *tüş* (tüş) | tüş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tüş | tüş | tüş | tüş |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yikil | *yikil* (yıkıl) | *yikil* (yıkıl) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *yikil* (yıkıl) | *yikil* (yıkıl) | *yikil* (yıkıl) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | yikil | yikil | yikil | yikil |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yikil | yikil | yikil | yikil |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | jikil | jikil | jikil |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | jikil | jikil | jikil | jikil |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jikil | jikil | jikil | jikil |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | jikil ↑ | jikil ↑ | jikil ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *tüş* (tüş) | tüs | tüş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tüş | tüs | tüş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | tüs | tüs | tüs |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tüs | tüs | tüs | tüs |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tüs | tüs | tüs | tüs |
@@ -142,13 +144,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Tatarca |  | töş (tercih 0.5) | yığıl |  |  |
 | Kıpçak kolu | Başkurtça |  |  | yığıl |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  |  | yıkıl |  |  |
-| Kıpçak kolu | Karayca |  |  | yığıl |  |  |
+| Kıpçak kolu | Karayca |  | çüş (tercih 0.5) | yığıl |  |  |
 | Kıpçak kolu | Kumukça |  |  | yığıl |  |  |
-| Kıpçak kolu | Karaçay-Malkarca |  |  | cığıl |  |  |
+| Kıpçak kolu | Karaçay-Malkarca |  | tüş (tercih 0.5) | cığıl |  |  |
 | Kıpçak kolu | Kazakça |  | tüs (tercih 0.5) | jığıl |  |  |
 | Kıpçak kolu | Karakalpakça |  |  | jığıl |  |  |
 | Kıpçak kolu | Nogayca |  |  | yığıl |  |  |
-| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | yığıl |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | tüş (tercih 0.5) | yığıl |  |  |
 | Kıpçak kolu | Kırgızca |  | tüş (tercih 0.5) | jığıl |  |  |
 | Kıpçak kolu | Güney Altayca |  | tüş |  |  |  |
 | Karluk kolu | Özbekçe |  |  | yikil |  |  |

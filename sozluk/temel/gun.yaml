@@ -6,7 +6,7 @@ kokler:
 - kok: kün
   koken: türkçe
   ana_turkce: '*kün'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; yeni-tarama-sozlugu; clauson; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/kün.yaml).
   tarihi:
     qwm: kün

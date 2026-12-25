@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ığaç](../kok/ığaç.md) | türkçe | 0.76 (*ağaç*) | Kırım Tatarcası %0 | Ana Türkçe (2 hat) | ~174 milyon (%90, *ağaç*) | *ïgač |
+| [ığaç](../kok/ığaç.md) | türkçe | 0.88 (*ağaç*) | Sahaca %0 | Ana Türkçe (2 hat) | ~174 milyon (%90, *ağaç*) | *ïgač |
 | [terek](../kok/terek.md) | türkçe | -0.26 (*terek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~112 milyon (%58, *terek*) | *terek |
 | [mas](../kok/mas.md) | türkçe | -0.39 (*mas*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *mas*) |  |
 | [neş](../kok/neş.md) | türkçe | -0.49 (*neş*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *neş*) |  |
 
-**Büyük topluluklarda *ağaç* biçiminin anlaşılırlığı:** Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Sahaca %0, Çuvaşça %68, Tuvaca %72, Kırgızca %82, Gagavuzca %88, Uygurca %90, Azerbaycan Türkçesi %94, Başkurtça %94, Kazakça %94, Karakalpakça %94, Sibirya Tatarcası %94, Türkiye Türkçesi %100, Türkmence %100, Tatarca %100.
+**Büyük topluluklarda *ağaç* biçiminin anlaşılırlığı:** Sahaca %0, Kırım Tatarcası %50, Kumukça %50, Karaçay-Malkarca %50, Çuvaşça %68, Tuvaca %72, Kırgızca %82, Gagavuzca %88, Uygurca %90, Azerbaycan Türkçesi %94, Başkurtça %94, Kazakça %94, Karakalpakça %94, Sibirya Tatarcası %94, Türkiye Türkçesi %100, Türkmence %100, Tatarca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -61,13 +61,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağaç | ağaç | ağaç | ağaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | ağaç ↑ | ağaç ↑ | ağaç ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | ağaç | ağaç | ağaç | ağaç |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | ağaç | *terek* (terek) | ağaç |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | ağaç | *ağaç* (ığaç) | ağaç |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | ağaç | ağaç | ağaç |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | ağaç | ağaç | ağaç |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | ağaç | ağaç | ağaç | ağaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağaç | ağaç | ağaç | ağaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | ağas | ağas | ağas | ağas |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağas | ağas | ağas | ağas |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *terek* (terek) | terek | *terek* (terek) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *terek* (terek) | *terek* (terek) | *terek* (terek) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | terek | terek | terek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | terek | terek | terek | terek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | terek | terek | terek | terek |
@@ -80,7 +80,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | terek | terek | terek | terek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | terek | terek | terek | terek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | terek | terek | terek | terek |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | ağaş | *ağaş* (ığaç) | ağaş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | ağaş | ağaş | ağaş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | ağaş | ağaş | ağaş | ağaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağaş | ağaş | ağaş | ağaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | ağaş | ağaş | ağaş | ağaş |
@@ -90,7 +90,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ağac | ağac | ağac |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağac ↑ | ağac ↑ | ağac ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | ağac | ağac | ağac | ağac |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | ağaş | *jığaç* (ığaç) | jığaç |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | ağaş | jığaç | jığaç |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | jığaç | jığaç | jığaç | jığaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jığaç | jığaç | jığaç | jığaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ağaş | ağaş | ağaş | ağaş |
@@ -141,20 +141,20 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Salarca |  | ağaç |  |  |  |
 | Kıpçak kolu | Tatarca |  | ağaç |  |  |  |
 | Kıpçak kolu | Başkurtça |  | ağas |  |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  |  | terek |  |  |
+| Kıpçak kolu | Kırım Tatarcası |  | ağaç (tercih 0.5) | terek |  |  |
 | Kıpçak kolu | Karayca |  |  | töräk |  |  |
-| Kıpçak kolu | Kumukça |  |  | terek |  |  |
-| Kıpçak kolu | Karaçay-Malkarca |  |  | terek |  |  |
+| Kıpçak kolu | Kumukça |  | ağaç (tercih 0.5) | terek |  |  |
+| Kıpçak kolu | Karaçay-Malkarca |  | ağaç (tercih 0.5) | terek |  |  |
 | Kıpçak kolu | Kazakça |  | ağaş |  |  |  |
 | Kıpçak kolu | Karakalpakça |  | ağaş |  |  |  |
-| Kıpçak kolu | Nogayca |  |  | terek |  |  |
+| Kıpçak kolu | Nogayca |  | ağaş (tercih 0.5) | terek |  |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | ağac |  |  |  |
 | Kıpçak kolu | Kırgızca |  | jığaç |  |  |  |
 | Kıpçak kolu | Güney Altayca |  | ağaş |  |  |  |
 | Karluk kolu | Uygurca |  | yağaç |  |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  | mas |  |
 | Sibirya kolu | Dolganca |  |  |  | mas |  |
-| Sibirya kolu | Sarı Uygurca |  |  | terek |  |  |
+| Sibirya kolu | Sarı Uygurca |  | yığaş (tercih 0.5) | terek |  |  |
 | Sibirya kolu | Tuvaca |  | ıyaş |  |  |  |
 | Sibirya kolu | Tofaca |  |  |  |  | neş |
 | Sibirya kolu | Hakasça |  | ağas |  |  |  |

@@ -90,8 +90,8 @@ kokler:
       bicim: ulus
       tercih: 0.25
 - kok: çon
-  koken: belirsiz
-  kaynak: northeuralex; wiktionary-sozluk
+  koken: alıntı:mn
+  kaynak: northeuralex; wiktionary-sozluk; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/çon.yaml).
   bicimler:
     sah: con

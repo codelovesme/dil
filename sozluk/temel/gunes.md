@@ -12,11 +12,11 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kün** | kün | [kün](../kok/kün.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **koyaş** | koyaş | [koyaş](../kok/koyaş.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kün** | kün | [kün](../kok/kün.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kün** | kün | [kün](../kok/kün.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [koyaş](../kok/koyaş.md) (seviye 0), [küneş](../kok/küneş.md) (seviye 0), [kün](../kok/kün.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [koyaş](../kok/koyaş.md) | türkçe | -0.11 (*koyaş*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~117 milyon (%60, *kuyaş*) | *kujaĺ |
 | [küneş](../kok/küneş.md) | türkçe | -0.31 (*güneş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~155 milyon (%80, *güneş*) |  |
-| [kün](../kok/kün.md) | türkçe | 0.57 (*kün*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~140 milyon (%72, *kün*) |  |
+| [kün](../kok/kün.md) | türkçe | 0.57 (*kün*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~140 milyon (%72, *kün*) | *kün |
 
 **Büyük topluluklarda *kün* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Azerbaycan Türkçesi %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kumukça %0, Sibirya Tatarcası %0, Özbekçe %0, Tuvaca %92, Gagavuzca %92, Türkmence %92, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100, Sahaca %100.
 
@@ -34,11 +34,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kün | koyaş | kün |  |
-| &nbsp;&nbsp;**Oğur kolu** | *xĕvel* (koyaş) | xĕvel | *xĕvel* (koyaş) |  |
+| **Türk dilleri** | kün | kün | kün |  |
+| &nbsp;&nbsp;**Oğur kolu** | *xĕvel* (koyaş) | *xĕvel* (koyaş) | *xĕvel* (koyaş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | xĕvel | xĕvel | xĕvel | xĕvel |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xĕvel | xĕvel | xĕvel | xĕvel |
-| &nbsp;&nbsp;**Ortak Türkçe** | kün | *kün* (kün) | kün |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kün | kün | kün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kün | kün | kün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kün | kün | kün | kün |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | gün | gün | *güneş* (küneş) |  |

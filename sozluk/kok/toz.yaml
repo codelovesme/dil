@@ -42,6 +42,7 @@ taniklar:
   - {atif: 'baskakov1968, khamzajev1968', bicim: tozan, dil: tuk, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'harrison2002, mongus1988, tenisev1968', bicim: doozun, dil: tyv, kaynak: savelyev-turkic, yazi: доозун, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: tos, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: tozañ, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   kaa: yerine şañ (çañ)
@@ -50,7 +51,6 @@ yok:
   kum: yerine çañ (çañ)
   nog: yerine şañ (çañ)
   ybe: yerine çam (çañ)
-  uig: yerine çañ (çañ)
   uzb: yerine çañ (çañ)
   alt: yerine tobrax (toprak)
   klj: yerine turpaak (toprak)

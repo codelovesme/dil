@@ -2,11 +2,12 @@
 kok: çıpçık
 anlam: serçe
 koken: türkçe
+ana_turkce: '*čɨpčɨk'
 kavramlar:
 - serce
 etimoloji: Ortak Türkçe çıpçık ~ çumçuk ~ çımçık 'serçe' (Räsänen s. 109); kuşun sesinden türemiş
   görünür. Karahanlıca çıpçırga (Dankoff ve Kelly, madde 552) aynı ses kökündendir; eşleme bizimdir.
-kaynak: dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon
+kaynak: dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; starling
 
 taniklar:
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: çıpçırga, kaynak: dankoff-kelly, atif: 'Dankoff & Kelly 1985, dizin, madde čipčirγa 552', denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}

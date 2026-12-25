@@ -19,7 +19,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 2/7 · tanık 25 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓12 ◐13**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 2/7 · tanık 27 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓12 ◐15**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -75,12 +75,12 @@ Notlar:
 | Sibirya kolu | Tofaca |  | **sağın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **sağın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Sibirya kolu | Hakasça |  | **sağın** |  | özlemek | [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ◐ tek kaynak |  |
+| Sibirya kolu | Çulımca |  | **sağen** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **sağın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine oyla (oyla) |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine oyla (oyla) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine düşün (düşün) |
 | | Gagavuzca | | — | | | | | kök yok: yerine düşün (düşün) |
-| | Kuzey Altayca | | — | | | | | kök yok: yerine sana (sana) |
-| | Çulımca | | — | | | | | kök yok: yerine pöögün (pögün) |
 | | Şorca | | — | | | | | kök yok: yerine pögün (pögün) |
 | | Çuvaşça | | — | | | | | kök yok: yerine şuxăşla (şuxăşla) |
 
@@ -88,7 +88,7 @@ Notlar:
 
 - [StarLing — Türk etimoloji veritabanı (Starostin, Dybo, Mudrak)](../../kaynaklar/KAYNAKLAR.md#starling) — 15 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 11 tanık
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 7 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 9 tanık
 - [Wiktionary — Türk dillerindeki ek ve sözcük maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-madde) — 3 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 1 tanık

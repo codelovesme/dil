@@ -119,8 +119,8 @@ kokler:
   bicimler:
     uig: ävät
 - kok: jönät
-  koken: belirsiz
-  kaynak: apertium; wiktionary-sozluk
+  koken: türkçe
+  kaynak: apertium; wiktionary-sozluk; estja; starling; wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/jönät.yaml).
   bicimler:
     kir:

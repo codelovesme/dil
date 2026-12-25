@@ -155,7 +155,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Dolganca |  |  |  | üün |
 | Sibirya kolu | Sarı Uygurca |  |  |  | ün |
 | Sibirya kolu | Tuvaca |  | ös |  |  |
-| Sibirya kolu | Tofaca |  | ös |  |  |
+| Sibirya kolu | Tofaca |  | ös |  | ün (tercih 0.5) |
 | Sibirya kolu | Hakasça |  | ös |  |  |
 | Sibirya kolu | Şorca |  | ös |  |  |
 | Sibirya kolu | Çulımca |  | ös |  |  |

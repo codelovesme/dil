@@ -16,6 +16,7 @@
 | [gün](../temel/gun.md) | En çok topluluğun kullandığı | kün | kün |
 | [güneş](../temel/gunes.md) | En çok topluluğun kullandığı | kün | kün |
 | [gün](../temel/gun.md) | Ana Türkçe tahmini | kün | kün |
+| [güneş](../temel/gunes.md) | Ana Türkçe tahmini | kün | kün |
 | [gün](../temel/gun.md) | En çok kişinin anladığı | kün | kün |
 | [güneş](../temel/gunes.md) | En çok kişinin anladığı | kün | kün |
 

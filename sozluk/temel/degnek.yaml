@@ -6,7 +6,7 @@ kokler:
 - kok: tayak
   koken: türkçe
   ana_turkce: '*tayak'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; gronbech-kuman
   not: Tanıklar sözlük maddesinde (sozluk/kok/tayak.yaml).
   bicimler:
     bak: tayak
@@ -29,9 +29,14 @@ kokler:
     uig: tayak
     uzb: toyok
     sty-baraba: tayak
+  tarihi:
+    otk: tayak
+    xqa: tayak
+    qwm: tayak
+    chg: tayak
 - kok: sopa
-  koken: türkçe
-  kaynak: savelyev-turkic
+  koken: belirsiz
+  kaynak: savelyev-turkic; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/sopa.yaml).
   bicimler:
     gag: sopa
@@ -61,5 +66,12 @@ kokler:
   not: Tanıklar sözlük maddesinde (sozluk/kok/patak.yaml).
   bicimler:
     chv: patak
+- kok: değnek
+  koken: türkçe
+  kaynak: rasanen; wiktionary-madde
+  not: Tanıklar sözlük maddesinde (sozluk/kok/değnek.yaml).
+  bicimler:
+    tur: değnek
+    aze: däyänäk
 yok: []
 tarihi_yok: []

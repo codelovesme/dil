@@ -56,7 +56,7 @@ kokler:
       tercih: 0.25
 - kok: torun
   koken: belirsiz
-  kaynak: wiktionary-madde; starling; clauson; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium
+  kaynak: wiktionary-madde; starling; clauson; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/torun.yaml).
   tarihi:
     eski-anadolu: torun
@@ -98,13 +98,13 @@ kokler:
     chv: mănuk
 - kok: agtık
   koken: belirsiz
-  kaynak: wiktionary-sozluk
+  kaynak: wiktionary-sozluk; estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/agtık.yaml).
   bicimler:
     tuk: agtık
 - kok: aklık-torun
   koken: belirsiz
-  kaynak: apertium
+  kaynak: apertium; estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/aklık-torun.yaml).
   bicimler:
     kaa: aklık

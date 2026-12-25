@@ -9,12 +9,6 @@
 - **Etimoloji:** kara- 'bakmak'; Kıpçak, Kırgız ve Karluk dillerinde asıl 'bakmak' fiili.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [bak-](../temel/bak.md) | En çok topluluğun kullandığı | kara | kara |
-
 ## Kapsam
 
 **seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 0/7 · tanık 12 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓10 ◐2**

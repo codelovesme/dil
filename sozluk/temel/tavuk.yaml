@@ -88,7 +88,8 @@ kokler:
 - kok: kuş
   koken: türkçe
   ana_turkce: '*kuĺ'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; elegant-lexicon;
+    northeuralex
   not: Tanıklar sözlük maddesinde (sozluk/kok/kuş.yaml).
   bicimler:
     alt:

@@ -157,5 +157,15 @@ kokler:
   not: Tanıklar sözlük maddesinde (sozluk/kok/suur.yaml).
   bicimler:
     tyv: suur
+- kok: balık-şehir
+  koken: türkçe
+  ana_turkce: '*bialɨk'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-sozluk; starling
+  not: Tanıklar sözlük maddesinde (sozluk/kok/balık-şehir.yaml).
+  bicimler:
+    klj:
+      bicim: baluk
+      miras: true
+  kayma: asıl anlam 'şehir' (Clauson, 2 balık; StarLing *bialɨk; Wilkens, balık).
 yok: []
 tarihi_yok: []

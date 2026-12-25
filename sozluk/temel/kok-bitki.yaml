@@ -35,7 +35,7 @@ kokler:
 - kok: yıltız
   koken: türkçe
   ana_turkce: '*yïltïz'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/yıltız.yaml).
   tarihi:
     otk: yıltız
@@ -47,6 +47,9 @@ kokler:
     kim: sıldıs
     uzb: ildiz
     sah: silis
+    uig:
+      bicim: yiltiz
+      tercih: 0.5
 - kok: tazıl
   koken: türkçe
   kaynak: savelyev-turkic

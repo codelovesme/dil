@@ -4,8 +4,10 @@ anlam: evet
 koken: belirsiz
 kavramlar:
 - evet
-etimoloji: 'Türkmence hawa ve Karakalpakça awa ''evet''. Wiktionary awa''yı Kırgızca ooba ile aynı kökte toplar (*ebe ''iyi'', EDAL''a dayanarak). Türkmence hawa''yı bağlayan ve ikinci bir kaynak bulunamadı.'
-kaynak: wiktionary-madde
+etimoloji: Türkmence hawa ve Karakalpakça awa 'evet'. Clauson (s. 935) Türkmence biçimi soru kaydıyla
+  ('belki') yemet ~ evet sözüne bağlar. Wiktionary awa'yı Kırgızca ooba ile aynı kökte toplar (*ebe 'iyi',
+  EDAL'a dayanarak). İki açıklama ayrı ve kesin olmadığı için belirsiz yazıldı.
+kaynak: wiktionary-madde; clauson
 
 taniklar:
   - {dil: tuk, bicim: hawa, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: sözlükte var; tatoeba tuk_sentences: 8 kez', denetim: {durum: kismen, bicim: [apertium, tatoeba]}}

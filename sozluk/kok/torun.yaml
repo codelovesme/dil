@@ -6,8 +6,9 @@ kavramlar:
 - torun
 etimoloji: 'Kaynaklar ayrılıyor: Wiktionary *tōr- ''hayvan yavrusu'' (torum ''deve yavrusu'') sayar; Pedersen
   Ermenice tʿoṙn''dan getirir; StarLing (*tōr-um) İran dillerinden olabileceğini, Ermenice olmadığını
-  söyler. Clauson torum maddesinde yalnız deve yavrusu anlamını verir.'
-kaynak: wiktionary-madde; starling; clauson; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium
+  söyler. Räsänen Osmanlı, Kırım ve Çağatay biçimlerini verir, köken göstermez. Clauson torum maddesinde
+  yalnız deve yavrusu anlamını verir.'
+kaynak: wiktionary-madde; starling; clauson; yeni-tarama-sozlugu; seyh-suleyman-durgut; apertium; rasanen
 
 taniklar:
   - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: torun, atif: 'Yeni Tarama Sözlüğü (1983), madde torunısı: Torunu', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}

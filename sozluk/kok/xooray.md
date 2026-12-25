@@ -5,7 +5,7 @@
 - **Anlam:** şehir
 - **Köken:** belirsiz
 - **Kavramlar:** [sehir](../temel/sehir.yaml)
-- **Etimoloji:** Baktığımız kaynaklarda kökeni bulunamadı.
+- **Etimoloji:** Kökeni bulunamadı (Wiktionary, StarLing, Räsänen'in etimoloji sözlüğünde ko- maddeleri, Clauson tarandı).
 - **En eski tanık:** günümüz
 
 ## Kapsam

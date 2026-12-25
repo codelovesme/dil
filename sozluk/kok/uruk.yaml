@@ -2,10 +2,13 @@
 kok: uruk
 anlam: '"ip" (Eski Türkçe)'
 koken: türkçe
+ana_turkce: '*uruk'
 kavramlar:
 - ip
-etimoloji: Eski Türkçe uruk 'ip, kement'.
-kaynak: savelyev-turkic; wilkens-eski-uygurca
+etimoloji: 'Eski Türkçe uruk ''ip'' (Clauson, 1 uruk: Suv. 7, 19; Kaş. I 66). StarLing *uruk ''ip; kement''
+  kurar; Türkçe urgan ve Salarca urxan biçimlerini ikincil *urkan türevi sayar. Clauson Sibirya dillerindeki
+  uruk ''kement'' sözünü ukruk''tan bozulmuş görür.'
+kaynak: savelyev-turkic; wilkens-eski-uygurca; clauson; starling
 
 taniklar:
   - dil: otk
@@ -15,14 +18,17 @@ taniklar:
     kaynak: savelyev-turkic; wilkens-eski-uygurca
     atif: 'clauson1972; Wilkens 2021, madde uruk'
     denetim: {durum: dogrulandi, bicim: [savelyev-turkic, wilkens-eski-uygurca], anlam: [savelyev-turkic, wilkens-eski-uygurca]}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: uruk, atif: 'Clauson 1972, madde 1 uruk; Kaş. I 66', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: ybe, bicim: uruk, kaynak: savelyev-turkic, atif: 'malov1957, tenisev1966', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: slr, bicim: uruxan, kaynak: savelyev-turkic, atif: tenisev1976, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tur, bicim: urgan, kaynak: savelyev-turkic, atif: 'baskakov1977, iz1992', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: urgan, kaynak: starling, atif: 'StarLing turcet, *uruk', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
 
 yok:
   sty-baraba: yerine yip (yip)
   aze: yerine ip (yip)
   kdr: yerine yip (yip)
   kir: yerine jip (yip)
-  tur: yerine ip (yip)
-  tuk: yerine yüp (yip)
   atv: yerine pağ (bağ)
   alt: yerine buu (bağ)
   bak: yerine bav (bağ)
@@ -33,7 +39,6 @@ yok:
   kjh: yerine pağ (bağ)
   clw: yerine pağ (bağ)
   nog: yerine baw (bağ)
-  ybe: yerine pağ (bağ)
   cjs: yerine pağ (bağ)
   tat: yerine bav (bağ)
   kim: yerine bağ (bağ)
@@ -41,6 +46,5 @@ yok:
   crh: yerine arkan (arkan)
   kum: yerine arkan (arkan)
   uzb: yerine arkon (arkan)
-  slr: yerine uruxan (arkan)
   tyv: yerine xendir (xendir)
 tarihi_yok: {}

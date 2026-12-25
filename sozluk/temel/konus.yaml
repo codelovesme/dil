@@ -57,6 +57,11 @@ kokler:
       bicim: söyle
       tercih: 0.5
     nog: söyle
+  tarihi:
+    otk: sözle
+    xqa: sözle
+    qwm: sözle
+    chg: sözle
 - kok: konuş
   koken: türkçe
   kaynak: northeuralex; apertium; wiktionary-madde; clauson

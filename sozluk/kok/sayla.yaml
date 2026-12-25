@@ -4,10 +4,12 @@ anlam: seçmek
 koken: belirsiz
 kavramlar:
 - sec
-etimoloji: Bütün Kıpçak dillerinde, Türkmence, Altayca ve Çağataycada; okunan kaynaklar kökenini vermiyor.
-  say- 'saymak' ile bağı (Şeyh Süleyman'da 'hesap tutmak' anlamı da var) gösterilmiş değil; Clauson'da
-  madde yok.
-kaynak: apertium; northeuralex; wiktionary-sozluk; seyh-suleyman-durgut
+etimoloji: 'Kökeni tartışmalı. say- ''saymak'' ailesinden sayanlar: Räsänen (s. 390: sayla- ''seçmek'',
+  sā-/say- altında), Çuvaşça suyla- için Yegorov (s. 192-193) ve Fedotov (II, s. 54). ESTJa (VII 164-165)
+  bu bağı anlam ve yapı bakımından inandırıcı bulmaz; eski metinlerde geçmediği için sonradan türemiş
+  sayar, dayandığı say ''seçkin'' sözünü Orta Moğolca sayi ''iyi'' ile karşılaştırır. Kaynaklar kök dilinde
+  ayrıldığı için belirsiz yazıldı. Clauson''da madde yok.'
+kaynak: apertium; northeuralex; wiktionary-sozluk; seyh-suleyman-durgut; rasanen; estja
 
 taniklar:
   - {dil: tat, bicim: sayla, yazi: сайла, kaynak: apertium; northeuralex; wiktionary-sozluk, atif: 'apertium-tat.tat.lexc: sözlükte var; apertium-tat-eng: choose; apertium-tat-rus: выбирать; apertium-kaz-tat: таңда; NorthEuraLex 888_choose, 889_select; Wiktionary, ''choose'' maddesinin çeviri tablosu', denetim: {durum: dogrulandi, bicim: [apertium, northeuralex, wiktionary-sozluk], anlam: [northeuralex, wiktionary-sozluk]}}

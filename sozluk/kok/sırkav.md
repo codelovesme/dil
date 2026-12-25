@@ -5,7 +5,7 @@
 - **Anlam:** hasta, hastalıklı
 - **Köken:** belirsiz
 - **Kavramlar:** [hasta](../temel/hasta.yaml)
-- **Etimoloji:** Türkmence syrkaw, Tatarca sırxau, Kırgızca sırkoo, Kazakça sırkat. Wiktionary Kazakça сырқат'ı Arapça saraka sözüne bağlar; öteki biçimleri açıklamaz. Ortak köken gösteren bir kaynak bulunamadı; biçimleri bir araya getirmek bizim eşlememizdir.
+- **Etimoloji:** Türkmence sırkaw, Tatarca sırxau, Kırgızca sırkoo, Kazakça sırkat. ESTJa (VII 446-448) sırka- 'hastalanmak' fiilinden sayar ve kökü olasılıkla Türkçe görür; Räsänen (s. 419) Moğolca šarqa 'yara' sözünden, Wiktionary Kazakça сырқат'ı Arapça saraka sözünden getirir. Kaynaklar ayrıldığı için belirsiz.
 - **En eski tanık:** günümüz
 
 ## Kapsam

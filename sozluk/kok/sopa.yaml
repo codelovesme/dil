@@ -1,11 +1,12 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: sopa
 anlam: '"sopa"'
-koken: türkçe
+koken: belirsiz
 kavramlar:
 - degnek
-etimoloji: sopa; Türkiye Türkçesi ve Gagavuzcada. Kökeni bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic
+etimoloji: Türkiye Türkçesi, Kırım Tatarcası ve Gagavuzca. Räsänen yalnız anlamını verir, köken göstermez;
+  Sevortyan'ın sözlüğü (7. cilt) Azerbaycan ağızlarındaki zopa ile eşler; Clauson ve Wilkens'te yok.
+kaynak: savelyev-turkic; rasanen
 
 taniklar:
   - {atif: 'baskakov1973, radova-karanastas2016; apertium-gag.gag.lexc: sözlükte var', bicim: sopa, dil: gag, kaynak: savelyev-turkic; apertium, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}

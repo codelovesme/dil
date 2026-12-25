@@ -10,7 +10,7 @@ etimoloji: 'Clauson: biçimce tak- ''takmak'' fiilinin zarf-fiili görünür, am
   (s. 466); kısalmış biçimi ta/te/da/de eki gibi kullanılır. Nişanyan da da''yı dahi''nin kısalması
   sayar (17. yüzyıl).'
 kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; nisanyan; northeuralex; apertium;
-  dankoff-kelly; abuska-guzeldir; starling; wiktionary-sozluk
+  dankoff-kelly; abuska-guzeldir; starling; wiktionary-sozluk; savelyev-turkic
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler, bicim: takı, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 466 (M I 7, 1; TT III 92); Wilkens 2021, madde takı', denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
@@ -55,6 +55,8 @@ taniklar:
   - {dil: ybe, bicim: dağı, kaynak: starling, atif: 'StarLing turcet, *d(i)akɨ', anlam: yine, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
   - {dil: slr, bicim: taxi, kaynak: starling, atif: 'StarLing turcet, *d(i)akɨ', anlam: yine, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
   - {dil: klj, bicim: takı, kaynak: starling, atif: 'StarLing turcet, *d(i)akɨ', anlam: yine, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: sty-baraba, bicim: ta, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: ta, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok: {}
 tarihi_yok: {}

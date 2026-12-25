@@ -6,11 +6,12 @@ kokler:
 - kok: yarın
   koken: türkçe
   ana_turkce: '*yārïn'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/yarın.yaml).
   tarihi:
     otk: yarın
     eski-anadolu: yarın
+    xqa: yarın
   bicimler:
     chv: ıran
     crh: yarın
@@ -37,7 +38,8 @@ kokler:
 - kok: tañ
   koken: türkçe
   ana_turkce: '*tāŋ'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; gronbech-kuman;
+    dankoff-kelly
   not: Tanıklar sözlük maddesinde (sozluk/kok/tañ.yaml).
   tarihi:
     qwm: tañda
@@ -50,6 +52,9 @@ kokler:
     atv: tañda
     ybe: tağın
     cjs: tañda
+    uig:
+      bicim: tañla
+      tercih: 0.5
 - kok: sarsın
   koken: türkçe
   kaynak: savelyev-turkic

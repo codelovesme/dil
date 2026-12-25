@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`xafa.yaml`](xafa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** üzgün
-- **Köken:** belirsiz
+- **Köken:** alıntı:fa
 - **Kavramlar:** [uzul](../temel/uzul.yaml)
-- **Etimoloji:** Kökeni gösteren kaynak okunmadı; Özbekçe xafa ile Kazakça kapa aynı söz sayıldı.
+- **Etimoloji:** Farsça xafa 'boğulmuş, sıkılmış' (Wiktionary, Kazakça қапа ve Farsça خفه maddeleri). Özbekçe xafa 'üzgün'; Kazakça ve Kırım Tatarcası kapalan- 'üzülmek' aynı sözden sayıldı, bu son eşleme bizimdir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

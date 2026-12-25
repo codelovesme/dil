@@ -12,17 +12,17 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ağrik** | ağrık | [ağrığ](../kok/ağrığ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ağrığ** | ağrığ | [ağrığ](../kok/ağrığ.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **iglig** | iglig | [iglig](../kok/iglig.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **awrıw** | avrıv | [ağrığ](../kok/ağrığ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ağrığ](../kok/ağrığ.md) (seviye 0), [hasta](../kok/hasta.md) (seviye 0), [kesel](../kok/kesel.md) (seviye 0), [sırkav](../kok/sırkav.md) (seviye 0), [naxoş](../kok/naxoş.md) (seviye 0), [bemor](../kok/bemor.md) (seviye 0), [çer-hastalık](../kok/çer-hastalık.md) (seviye 0), [iglig](../kok/iglig.md) (seviye 0), [sökel](../kok/sökel.md) (seviye 0), [sayrı](../kok/sayrı.md) (seviye 0), [sıvmar](../kok/sıvmar.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ağrığ](../kok/ağrığ.md) | türkçe | 0.27 (*ağrik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *awrıw*) | *agrïg |
+| [ağrığ](../kok/ağrığ.md) | türkçe | 0.17 (*ağrik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *awrıw*) | *agrïg |
 | [hasta](../kok/hasta.md) | alıntı:fa | seçilemez | | | |  |
 | [kesel](../kok/kesel.md) | alıntı:ar | seçilemez | | | |  |
 | [sırkav](../kok/sırkav.md) | belirsiz | seçilemez | | | |  |
@@ -44,14 +44,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | ağrik | ağrığ | awrıw |  |
+| **Türk dilleri** | ağrik | iglig | awrıw |  |
 | &nbsp;&nbsp;**Oğur kolu** | *çirlĕ* (çer-hastalık) | *sıvmar* (sıvmar) | *çirlĕ* (çer-hastalık) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çirlĕ | *çirlĕ* (çer-hastalık) | çirlĕ | çirlĕ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çirlĕ | çirlĕ | çirlĕ | çirlĕ |
-| &nbsp;&nbsp;**Ortak Türkçe** | ağrik | ağrığ | awrıw |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | ağrik ↑ | ağrığ ↑ | awrıw ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ağrik ↑ | ağrığ ↑ | awrıw ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *igli* (iglig) | *iglü* (iglig) | *igli* (iglig) |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | ağrik | iglig | awrıw |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | ağrik ↑ | iglig ↑ | awrıw ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ağrik ↑ | iglig ↑ | awrıw ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *igli* (iglig) | iglü | *igli* (iglig) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | igli | igli | igli |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | igli | igli | igli |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | igli | *sökel* (sökel) | igli | hasta |
@@ -70,7 +70,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | igli ↑ | iglü ↑ | igli ↑ | sırkaw |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | igli ↑ | iglü ↑ | igli ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | igli ↑ | iglü ↑ | igli ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | awrıw | ağrık | auru |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | auru | *ağrık* (ağrığ) | auru |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | auırıu | auırıu | avıru |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | avıru | avıru | avıru | avıru |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | avıru | avıru | avıru | avıru |
@@ -103,14 +103,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ooruluu | ooruluu | ooruluu | ooruluu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ooru | ooru | ooru | ooru |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ooru | ooru | ooru | ooru |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | ağrik | ağrığ | ağrik |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | ağrik ↑ | ağrığ ↑ | ağrik ↑ | kasal |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağrik ↑ | ağrığ ↑ | ağrik ↑ | kasal |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | ağrik | *ağrik* (ağrığ) | ağrik |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | ağrik ↑ | ağrik ↑ | ağrik ↑ | kasal |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağrik ↑ | ağrik ↑ | ağrik ↑ | kasal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | ağrik | ağrik | ağrik |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | ağrik | ağrik | ağrik | kesäl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağrik | ağrik | ağrik | kesäl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | ağrik ↑ | ağrik ↑ | ağrik ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | aarıg | aarıg | aarıg |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ıalcar | *ıalcar* (ağrığ) | ıalcar |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ıalcar | ıalcar | ıalcar |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ıalcar | ıalcar | ıalcar | ıalcar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ıalcar | ıalcar | ıalcar | ıalcar |
@@ -158,5 +158,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Sahaca (Yakutça) |  | ıalcar |  |  |  |  |  |  |  |  |  |  |
 | Sibirya kolu | Tuvaca |  | aarıg |  |  |  |  |  |  |  |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *ağrığ*; Eski Türkçe *iglig*; Karahanlıca *iglig*; Karahanlıca *sökel*; Kuman-Kıpçakça *ağrık*; Kuman-Kıpçakça *sökel*; Eski Anadolu Türkçesi *iglü*; Eski Anadolu Türkçesi *sökel*; Eski Anadolu Türkçesi *sayru*; Harezm Türkçesi ve Çağatayca *ağrığ*; Harezm Türkçesi ve Çağatayca *iglig*; Harezm Türkçesi ve Çağatayca *sökel*.
+**Tarihî tanıklar:** Eski Türkçe *iglig*; Karahanlıca *iglig*; Karahanlıca *sökel*; Kuman-Kıpçakça *ağrık*; Kuman-Kıpçakça *sökel*; Eski Anadolu Türkçesi *iglü*; Eski Anadolu Türkçesi *sökel*; Eski Anadolu Türkçesi *sayru*; Harezm Türkçesi ve Çağatayca *iglig*; Harezm Türkçesi ve Çağatayca *sökel*.
 

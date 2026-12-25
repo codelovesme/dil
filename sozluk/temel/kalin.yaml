@@ -6,7 +6,8 @@ kokler:
 - kok: kalın
   koken: türkçe
   ana_turkce: '*kalïŋ'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; dankoff-kelly; dts; seyh-suleyman-durgut;
+    toparli-kipcak
   not: Tanıklar sözlük maddesinde (sozluk/kok/kalın.yaml).
   tarihi:
     otk: kalın
@@ -40,6 +41,9 @@ kokler:
     uig: kelin
     uzb: kalin
     sah: xalıñ
+    nog:
+      bicim: kalın
+      tercih: 0.5
 - kok: yoğun
   koken: türkçe
   kaynak: savelyev-turkic
@@ -50,6 +54,24 @@ kokler:
       miras: true
     slr: yoğan
     sty-baraba: yuwan
+    aze:
+      bicim: yoğun
+      tercih: 0.5
+    bak:
+      bicim: yıvan
+      tercih: 0.5
+    kaa:
+      bicim: juvan
+      tercih: 0.5
+    tat:
+      bicim: yuvan
+      tercih: 0.5
+    tuk:
+      bicim: yoğın
+      tercih: 0.5
+    uzb:
+      bicim: yoğon
+      tercih: 0.5
 - kok: dombay
   koken: türkçe
   kaynak: savelyev-turkic

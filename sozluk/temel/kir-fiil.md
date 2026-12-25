@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [sındır](../kok/sındır.md) | türkçe | 0.44 (*sındır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~153 milyon (%79, *sındır*) | *sïndur- |
 | [sı](../kok/sı.md) | türkçe | -0.18 (*sı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~65 milyon (%34, *sı*) | *sï- |
-| [kır-fiil](../kok/kır-fiil.md) | türkçe | -0.40 (*kır*) | Çuvaşça %0 | Türkiye-Balkan grubu (2 hat) | ~139 milyon (%72, *kır*) |  |
+| [kır-fiil](../kok/kır-fiil.md) | türkçe | -0.36 (*gır*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~139 milyon (%72, *kır*) |  |
 | [döv](../kok/döv.md) | türkçe | -0.42 (*döw*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *döw*) |  |
 | [tohut](../kok/tohut.md) | türkçe | -0.41 (*tohut*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *tohut*) |  |
 | [şĕmĕr](../kok/şĕmĕr.md) | türkçe | -0.37 (*şĕmĕr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şĕmĕr*) |  |
@@ -44,25 +44,25 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Ortak Türkçe** | sındır | *sındur* (sındır) | sındır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *sii* (sı) | *sii* (sı) | *sii* (sı) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | sii | sii | sii | sii |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | sundur | sındır | *kır* (kır-fiil) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *kır* (kır-fiil) | *kır* (kır-fiil) | kır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *gır* (kır-fiil) | sındır | *kır* (kır-fiil) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | gır | *kır* (kır-fiil) | kır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | kır | kır | kır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | kır | kır | kır | kır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kır | kır | kır | kır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | kır | kır | kır | kır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kır | kır | kır | kır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | kır ↑ | kır ↑ | kır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | *sındır* (sındır) | *sındır* (sındır) | *sındır* (sındır) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | sındır | sındır | sındır | sındır |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | *sındır* (sındır) | gır | *sındır* (sındır) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | sındır | *sındır* (sındır) | sındır | sındır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sındır | sındır | sındır | sındır |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | sındır ↑ | sındır ↑ | sındır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | sundur ↑ | sındır ↑ | kır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | sundur ↑ | sındır ↑ | kır ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | sındır ↑ | gır ↑ | sındır ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | gır ↑ | sındır ↑ | kır ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | gır ↑ | sındır ↑ | kır ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *döw* (döv) | *döw* (döv) | *döw* (döv) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | döw | döw | döw | döw |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | döw | döw | döw | döw |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | döw ↑ | döw ↑ | döw ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | sundur | sundur | *sundur* (sındır) | sundur |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *sundur* (sındır) | sundur | *sundur* (sındır) | sundur |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | sındır | sındur | sındır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | sındır | sındır | sındır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | sındır | sındır | sındır | sındır |
@@ -138,7 +138,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Halaç kolu | Halaçça |  |  | sii |  |  |  |  |
 | Oğuz kolu | Türkiye Türkçesi |  |  |  | kır |  |  |  |
 | Oğuz kolu | Gagavuzca |  |  |  | kır |  |  |  |
-| Oğuz kolu | Azerbaycan Türkçesi |  | sındır |  |  |  |  |  |
+| Oğuz kolu | Azerbaycan Türkçesi |  | sındır |  | gır (tercih 0.5) |  |  |  |
 | Oğuz kolu | Türkmence |  |  |  |  | döw |  |  |
 | Oğuz kolu | Salarca |  | sundur |  |  |  |  |  |
 | Kıpçak kolu | Tatarca |  | sındır |  |  |  |  |  |

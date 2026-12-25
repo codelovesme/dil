@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [es](../kok/es.md) | türkçe | 0.35 (*es*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~181 milyon (%93, *es*) | *ēs- |
-| [ür](../kok/ür.md) | türkçe | 0.15 (*ür*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~101 milyon (%52, *ür*) | *ür- |
+| [ür](../kok/ür.md) | türkçe | 0.20 (*ür*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~101 milyon (%52, *ür*) | *ür- |
 | [sok](../kok/sok.md) | türkçe | -0.43 (*sok*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *sok*) | *sok- |
 | [für](../kok/für.md) | türkçe | -0.44 (*für*) | Çuvaşça %0 | Salarca (1 hat) | ~77 milyon (%39, *für*) |  |
 | [übür](../kok/übür.md) | türkçe | -0.47 (*übür*) | Çuvaşça %0 | Şorca (1 hat) | ~60 milyon (%31, *übür*) |  |
@@ -143,15 +143,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Azerbaycan Türkçesi |  | äs |  |  |  |  |  |
 | Oğuz kolu | Türkmence |  | ös |  |  |  |  |  |
 | Oğuz kolu | Salarca |  |  |  |  | für |  |  |
-| Kıpçak kolu | Tatarca |  | is |  |  |  |  |  |
-| Kıpçak kolu | Başkurtça |  | iz |  |  |  |  |  |
+| Kıpçak kolu | Tatarca |  | is | ör (tercih 0.5) |  |  |  |  |
+| Kıpçak kolu | Başkurtça |  | iz | ör (tercih 0.5) |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  | es |  |  |  |  |  |
 | Kıpçak kolu | Karayca |  |  | ür |  |  |  |  |
 | Kıpçak kolu | Kumukça |  | eş |  |  |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  |  | ür |  |  |  |  |
 | Kıpçak kolu | Kazakça |  |  | ürle |  |  |  |  |
-| Kıpçak kolu | Karakalpakça |  | es |  |  |  |  |  |
-| Kıpçak kolu | Nogayca |  | es |  |  |  |  |  |
+| Kıpçak kolu | Karakalpakça |  | es | ürle (tercih 0.5) |  |  |  |  |
+| Kıpçak kolu | Nogayca |  | es | ür (tercih 0.5) |  |  |  |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | ĕs |  |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  |  |  | sok |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  | ür |  |  |  |  |

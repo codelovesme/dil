@@ -6,7 +6,7 @@ kokler:
 - kok: yan
   koken: türkçe
   ana_turkce: '*yan-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/yan.yaml).
   bicimler:
     aze: yan
@@ -28,10 +28,14 @@ kokler:
     uig: yan
     uzb: yon
     sty-baraba: yan
+  tarihi:
+    xqa: yan
+    qwm: yan
+    chg: yan
 - kok: küy
   koken: türkçe
   ana_turkce: '*küy-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; dts; abuska-guzeldir; nehcul-feradis-eckmann; toparli-kipcak
   not: Tanıklar sözlük maddesinde (sozluk/kok/küy.yaml).
   tarihi:
     qwm: küy
@@ -47,6 +51,15 @@ kokler:
     ybe: küy
     cjs: köy
     alt: küy
+    kir:
+      bicim: küy
+      tercih: 0.5
+    kdr:
+      bicim: küv
+      tercih: 0.5
+    uig:
+      bicim: köy
+      tercih: 0.5
 - kok: kıp
   koken: türkçe
   kaynak: savelyev-turkic

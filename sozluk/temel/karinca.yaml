@@ -40,6 +40,9 @@ kokler:
     gag: karımca
     tur: karınca
     tuk: garınca
+    crh:
+      bicim: karınca
+      tercih: 0.5
 - kok: çumalı
   koken: türkçe
   kaynak: savelyev-turkic

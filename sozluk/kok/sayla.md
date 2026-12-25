@@ -5,7 +5,7 @@
 - **Anlam:** seçmek
 - **Köken:** belirsiz
 - **Kavramlar:** [sec](../temel/sec.yaml)
-- **Etimoloji:** Bütün Kıpçak dillerinde, Türkmence, Altayca ve Çağataycada; okunan kaynaklar kökenini vermiyor. say- 'saymak' ile bağı (Şeyh Süleyman'da 'hesap tutmak' anlamı da var) gösterilmiş değil; Clauson'da madde yok.
+- **Etimoloji:** Kökeni tartışmalı. say- 'saymak' ailesinden sayanlar: Räsänen (s. 390: sayla- 'seçmek', sā-/say- altında), Çuvaşça suyla- için Yegorov (s. 192-193) ve Fedotov (II, s. 54). ESTJa (VII 164-165) bu bağı anlam ve yapı bakımından inandırıcı bulmaz; eski metinlerde geçmediği için sonradan türemiş sayar, dayandığı say 'seçkin' sözünü Orta Moğolca sayi 'iyi' ile karşılaştırır. Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı. Clauson'da madde yok.
 - **En eski tanık:** 19. yy
 
 ## Kapsam

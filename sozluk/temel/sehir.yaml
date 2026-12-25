@@ -5,13 +5,17 @@ dogrulandi: false
 kokler:
 - kok: balık-şehir
   koken: türkçe
-  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-sozluk
+  ana_turkce: '*bialɨk'
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-sozluk; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/balık-şehir.yaml).
   tarihi:
     otk: balık
     xqa: balık
     chg: balık
-  bicimler: {}
+  bicimler:
+    ybe:
+      bicim: balık
+      tercih: 0.25
 - kok: tura
   koken: türkçe
   kayma: asıl anlam 'siper, sığınılacak yer; kale' (Clauson, 2 tura:; Kâşgarlı). 'Şehir' ve 'ev' anlamı
@@ -116,7 +120,7 @@ kokler:
     dlg: guorat
 - kok: xoto
   koken: belirsiz
-  kaynak: wiktionary-sozluk
+  kaynak: wiktionary-sozluk; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/xoto.yaml).
   bicimler:
     sah:

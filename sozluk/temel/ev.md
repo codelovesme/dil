@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [eb](../kok/eb.md) | türkçe | 0.68 (*ev*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~158 milyon (%82, *ev*) | *eb |
-| [tura](../kok/tura.md) | türkçe | -0.41 (*tura*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~68 milyon (%35, *tura*) |  |
+| [tura](../kok/tura.md) | türkçe | -0.40 (*tura*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~68 milyon (%35, *tura*) |  |
 | [yurt](../kok/yurt.md) | türkçe | -0.36 (*şurt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şurt*) |  |
 
 - ⚠ *tura* kökünün anlamı bu kavrama sonradan kaymış: asıl anlam 'siper, kale' (Clauson, 2 tura:); 'ev' anlamı Sibirya'da sonradan. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
@@ -159,7 +159,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Hakasça |  |  | tura |  |
 | Sibirya kolu | Şorca |  | em |  |  |
 | Sibirya kolu | Çulımca |  | äp |  |  |
-| Sibirya kolu | Kuzey Altayca |  | üy |  |  |
+| Sibirya kolu | Kuzey Altayca |  | üy | tura (tercih 0.5) |  |
 
 **Tarihî tanıklar:** Eski Türkçe *ev*; Kuman-Kıpçakça *öw*.
 

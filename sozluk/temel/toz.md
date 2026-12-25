@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [toz](../kok/toz.md) | türkçe | 0.44 (*toz*) | Kumukça %0 | Ana Türkçe (bilimsel kuruluş) | ~158 milyon (%82, *toz*) | *tōŕ |
+| [toz](../kok/toz.md) | türkçe | 0.46 (*toz*) | Kumukça %0 | Ana Türkçe (bilimsel kuruluş) | ~158 milyon (%82, *toz*) | *tōŕ |
 | [çañ](../kok/çañ.md) | türkçe | -0.06 (*çañ*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~129 milyon (%67, *çañ*) |  |
 | [toprak](../kok/toprak.md) | türkçe | -0.41 (*turpaak*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~71 milyon (%37, *turpaak*) |  |
 | [buku](../kok/buku.md) | türkçe | -0.45 (*buku*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~88 milyon (%45, *buku*) |  |
@@ -30,7 +30,7 @@
 
 - ⚠ Çuvaşça'daki *toz* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 
-**Büyük topluluklarda *toz* biçiminin anlaşılırlığı:** Kumukça %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Kırgızca %0, Özbekçe %0, Uygurca %0, Tuvaca %71, Çuvaşça %75, Tatarca %75, Başkurtça %75, Türkmence %80, Gagavuzca %88, Sibirya Tatarcası %92, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Kırım Tatarcası %100.
+**Büyük topluluklarda *toz* biçiminin anlaşılırlığı:** Kumukça %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Kırgızca %0, Özbekçe %0, Uygurca %40, Tuvaca %71, Çuvaşça %75, Tatarca %75, Başkurtça %75, Türkmence %80, Gagavuzca %88, Sibirya Tatarcası %92, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Kırım Tatarcası %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -101,10 +101,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *çañ* (çañ) | *çañ* (çañ) | *çañ* (çañ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | çañ | çañ | çañ | çañ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çañ | çañ | çañ | çañ |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | çañ | çañ | çañ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | çañ | çañ | çañ | çañ |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | çañ | *tozañ* (toz) | çañ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | çañ | *çañ* (çañ) | çañ | çañ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çañ | çañ | çañ | çañ |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | çañ ↑ | çañ ↑ | çañ ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | çañ ↑ | tozañ ↑ | çañ ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tozun | tozun | doozun |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | tozun ↑ | tozun ↑ | doozun ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tozun ↑ | tozun ↑ | doozun ↑ |  |
@@ -155,7 +155,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kırgızca |  |  | çañ |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  |  | tobrax |  |  |
 | Karluk kolu | Özbekçe |  |  | çañ |  |  |  |
-| Karluk kolu | Uygurca |  |  | çañ |  |  |  |
+| Karluk kolu | Uygurca |  | tozañ (tercih 0.5) | çañ |  |  |  |
 | Sibirya kolu | Sarı Uygurca |  |  | çam |  |  |  |
 | Sibirya kolu | Tuvaca |  | doozun |  |  |  |  |
 | Sibirya kolu | Tofaca |  |  |  | toprak |  |  |

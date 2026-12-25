@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 26/40 · ağızlar 1/89 · duraklar 0/7 · tanık 2 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓2**
+**seviye 0 · diller 26/40 · ağızlar 1/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓2 ◐1**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -33,13 +33,13 @@ Tanığı olmayan diller: Gagavuzca, Balkan Gagavuz Türkçesi, Irak Türkmences
 |---|---|---|---|---|---|---|---|---|
 | Kıpçak kolu | Tatarca |  | **yılğa** | елга |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Kıpçak kolu | Başkurtça |  | **yılğa** | йылға |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | **yılğa** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine özen (özen) |
 | | Karakalpakça | | — | | | | | kök yok: yerine özek (özen) |
 | | Karayca | | — | | | | | kök yok: yerine özän (özen) |
 | | Kazakça | | — | | | | | kök yok: yerine özen (özen) |
 | | Kumukça | | — | | | | | kök yok: yerine özen (özen) |
 | | Salarca | | — | | | | | kök yok: yerine uzen (özen) |
-| | Baraba ağzı | | — | | | | | kök yok: yerine su (sub) |
 | | Kuzey Altayca | | — | | | | | kök yok: yerine suğ (sub) |
 | | Güney Altayca | | — | | | | | kök yok: yerine suu (sub) |
 | | Çuvaşça | | — | | | | | kök yok: yerine şıv (sub) |
@@ -60,6 +60,6 @@ Tanığı olmayan diller: Gagavuzca, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 2 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

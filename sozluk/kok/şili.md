@@ -5,7 +5,7 @@
 - **Anlam:** seçmek (Tuvaca)
 - **Köken:** belirsiz
 - **Kavramlar:** [sec](../temel/sec.yaml)
-- **Etimoloji:** Tuvaca шили-; Moğolca alıntı olabilir, ama okunan kaynaklar kökenini vermiyor.
+- **Etimoloji:** Tuvaca шили-. ESTJa (VII 165) Moğolca sili- (Halha шилэх) 'ayıklamak, en iyisini seçmek' fiilini verir, ama Tuvaca biçimi anmaz. Moğolcadan alıntı olabilir; bunu açıkça söyleyen bir kaynak bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

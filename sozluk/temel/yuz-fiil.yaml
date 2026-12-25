@@ -6,7 +6,7 @@ kokler:
 - kok: yüz
   koken: türkçe
   ana_turkce: '*yüŕ-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; toparli-kipcak
   not: Tanıklar sözlük maddesinde (sozluk/kok/yüz.yaml).
   tarihi:
     qwm: yüz
@@ -34,6 +34,9 @@ kokler:
     uig: üz
     uzb: suz
     sty-baraba: yüs
+    nog:
+      bicim: yüz
+      tercih: 0.5
 - kok: yalda
   koken: türkçe
   kaynak: savelyev-turkic

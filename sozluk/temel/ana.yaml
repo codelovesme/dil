@@ -38,7 +38,7 @@ kokler:
 - kok: içe
   koken: türkçe
   ana_turkce: '*ẹčä'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; dankoff-kelly; wilkens-eski-uygurca; apertium; wiktionary-madde; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/içe.yaml).
   bicimler:
     dlg: inye

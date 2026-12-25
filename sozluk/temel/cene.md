@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [eñek](../kok/eñek.md) | türkçe | 0.74 (*eñek*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~118 milyon (%61, *eñek*) | *eŋek |
 | [çene](../kok/çene.md) | türkçe | -0.30 (*çenä*) | Türkmence %0 | Batı Oğuz (2 hat) | ~140 milyon (%72, *çene*) |  |
-| [erin](../kok/erin.md) | türkçe | -0.49 (*erin*) | Türkiye Türkçesi %0 | Tofaca (1 hat) | ~34 milyon (%18, *erin*) |  |
+| [erin](../kok/erin.md) | türkçe | -0.49 (*erin*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~34 milyon (%18, *erin*) | *erin |
 | [segel](../kok/segel.md) | türkçe | -0.40 (*segel*) | Türkiye Türkçesi %0 | Tuvaca (1 hat) | ~9 milyon (%4, *segel*) |  |
 
 **Büyük topluluklarda *eñek* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Tuvaca %0, Sahaca %69, Tatarca %72, Özbekçe %72, Kazakça %78, Karakalpakça %78, Sibirya Tatarcası %78, Başkurtça %81, Kırgızca %88, Uygurca %94, Türkmence %100.

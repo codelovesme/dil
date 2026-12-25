@@ -5,7 +5,7 @@
 - **Anlam:** torun
 - **Köken:** belirsiz
 - **Kavramlar:** [torun](../temel/torun.yaml)
-- **Etimoloji:** Okunan kaynaklar kökenini vermiyor; Türkmence agtyk ile ilişkisi araştırılmadı.
+- **Etimoloji:** Sevortyan (I, ağtık maddesi) Türkmence agtık ile aynı maddede verir, ama türeyişini açıklamaz.
 - **En eski tanık:** günümüz
 
 ## Kapsam

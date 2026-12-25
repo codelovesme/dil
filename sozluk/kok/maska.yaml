@@ -5,16 +5,19 @@ koken: türkçe
 ana_turkce: '*baska'
 kavramlar:
 - cekic
-etimoloji: bas- 'basmak' fiilinden (Tatarintsev, маска maddesi, Radloff'a dayanarak); aynı madde
-  Ana Türkçe *basqa kurulduğunu bildirir. Eski Türkçe bazgan 'demirci çekici' (Clauson s. 390; Dankoff
-  ve Kelly, madde 220) ile de karşılaştırılır.
-kaynak: elegant-lexicon; tatarintsev-tuvaca
+etimoloji: bas- 'basmak' fiilinden (Tatarintsev, маска maddesi, Radloff'a dayanarak); aynı madde Ana Türkçe
+  *basqa kurulduğunu bildirir. Räsänen (s. 64) da bas- fiilini soru işaretiyle önerir. StarLing Kâşgarlı'nın
+  basu 'balyoz' sözünü Özbekçe baska, Hakasça pasxa ve Altayca maska ile tek kökte toplar (*basu-); Clauson
+  (s. 372) basu'yu da bas- fiilinden getirir, ama eki ayrıdır. Eski Türkçe bazgan 'demirci çekici' (Clauson
+  s. 390; Dankoff ve Kelly, madde 220) aynı fiilden başka bir türevdir.
+kaynak: elegant-lexicon; tatarintsev-tuvaca; rasanen; starling; clauson
 
 taniklar:
   - {dil: alt, bicim: maska, yazi: маска, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "hammer": маска; tatoeba alt_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}
   - {dil: cjs, bicim: maska, yazi: масқа, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": масқа', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: kjh, bicim: pasxa, yazi: пасха, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "hammer": пасха', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: tyv, bicim: maska, yazi: маска, kaynak: elegant-lexicon; tatarintsev-tuvaca; apertium, atif: 'Elegant Lexicon, "hammer": маска; Tatarintsev, madde маска; apertium-tyv.tyv.lexc: anlamı "молот"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatarintsev-tuvaca, apertium], anlam: [elegant-lexicon, tatarintsev-tuvaca, apertium]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson; starling, bicim: basu, atif: 'Clauson s. 372, madde basu: (Kaş. III 224); StarLing turcet, *basu-', anlam: balyoz, not: 'Bir ağızda, tek yerde geçer; eki maska''nınkinden ayrıdır.', denetim: {durum: dogrulandi, bicim: [clauson, starling], anlam: [clauson, starling]}}
 
 yok: {}
 tarihi_yok: {}

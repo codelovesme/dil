@@ -4,9 +4,10 @@ anlam: ördek
 koken: belirsiz
 kavramlar:
 - ordek
-etimoloji: Kırım Tatarcası papiy, Nogayca bapiy, Karaçay-Balkarca babuş 'ördek'. Ses taklidi ya da
-  çocuk dili sözü gibi görünür; bunu söyleyen bir kaynağa ulaşılamadı.
-kaynak: elegant-lexicon
+etimoloji: 'Kaynaklar ayrılıyor: Wiktionary Kırım Tatarcası papiy''i olasılıkla Yunanca πάπια ''ördek''
+  sözünden, Karaçay-Balkarca babuş''u ise belki ses taklidi sayar (Kumukça babiş ve Nogayca bapiy ile).
+  Bu yüzden belirsiz.'
+kaynak: elegant-lexicon; wiktionary-madde
 
 taniklar:
   - {dil: crh, bicim: papiy, kaynak: elegant-lexicon; tatoeba, atif: 'Elegant Lexicon, "duck": papiy; tatoeba crh_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, tatoeba], anlam: [elegant-lexicon]}}

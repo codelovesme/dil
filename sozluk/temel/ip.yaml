@@ -6,7 +6,7 @@ kokler:
 - kok: yip
   koken: türkçe
   ana_turkce: '*yip'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/yip.yaml).
   bicimler:
     aze: ip
@@ -15,6 +15,16 @@ kokler:
     tur: ip
     tuk: yüp
     sty-baraba: yip
+    crh: yip
+    ybe:
+      bicim: yip
+      tercih: 0.5
+    kaa: jip
+    kaz: jip
+  tarihi:
+    xqa: yip
+    qwm: yip
+    chg: yip
 - kok: bağ
   koken: türkçe
   ana_turkce: '*bāg'
@@ -43,15 +53,32 @@ kokler:
   bicimler:
     crh: arkan
     kum: arkan
-    slr: uruxan
     uzb: arkon
+    bak:
+      bicim: arkan
+      tercih: 0.5
+    kaa:
+      bicim: arkan
+      tercih: 0.5
+    kaz: arkan
+    nog: arkan
 - kok: uruk
   koken: türkçe
-  kaynak: savelyev-turkic
+  ana_turkce: '*uruk'
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; clauson; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/uruk.yaml).
   tarihi:
     otk: uruk
-  bicimler: {}
+    xqa: uruk
+  bicimler:
+    ybe: uruk
+    slr: uruxan
+    tur:
+      bicim: urgan
+      tercih: 0.5
+    tuk:
+      bicim: urgan
+      tercih: 0.5
 - kok: örken
   koken: türkçe
   kaynak: savelyev-turkic

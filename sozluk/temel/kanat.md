@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kanat](../kok/kanat.md) | türkçe | 1.09 (*kanat*) | Tuvaca %0 | Ana Türkçe (2 hat) | ~189 milyon (%97, *kanat*) |  |
+| [kanat](../kok/kanat.md) | türkçe | 1.09 (*kanat*) | Tuvaca %0 | Ana Türkçe (2 hat) | ~189 milyon (%97, *kanat*) | *kanat |
 | [çalgın](../kok/çalgın.md) | türkçe | -0.42 (*çalgın*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *çalgın*) |  |
 
 **Büyük topluluklarda *kanat* biçiminin anlaşılırlığı:** Tuvaca %0, Çuvaşça %82, Özbekçe %93, Sahaca %93, Azerbaycan Türkçesi %95, Türkmence %95, Türkiye Türkçesi %100, Gagavuzca %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Uygurca %100.

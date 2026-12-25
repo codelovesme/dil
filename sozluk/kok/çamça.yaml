@@ -1,12 +1,12 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: çamça
 anlam: gömlek
-koken: belirsiz
+koken: alıntı:mn
 kavramlar:
 - gomlek
-etimoloji: Altay ve Sayan dillerinde, Sarı Uygurcada çamça 'gömlek'. Moğolca цамц ile aynı söz görünür;
-  yönünü ve kökenini söyleyen bir kaynağa ulaşılamadı.
-kaynak: elegant-lexicon
+etimoloji: 'Moğolca čamča ''gömlek'' sözünden (Räsänen s. 98: Altayca, Teleütçe, Sarı Uygurca biçimlerle).
+  Bugünkü Moğolca цамц ''gömlek'' (Wiktionary).'
+kaynak: elegant-lexicon; rasanen; wiktionary-madde
 
 taniklar:
   - {dil: alt, bicim: çamça, yazi: чамча, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "shirt": чамча', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

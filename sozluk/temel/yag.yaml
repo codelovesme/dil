@@ -6,7 +6,7 @@ kokler:
 - kok: yağ
   koken: türkçe
   ana_turkce: '*yāg'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/yağ.yaml).
   tarihi:
     qwm: yav
@@ -35,6 +35,9 @@ kokler:
     tuk: yağ
     uzb: yoğ
     sah: sıa
+    uig:
+      bicim: yağ
+      tercih: 0.5
 - kok: may
   koken: türkçe
   ana_turkce: '*may'

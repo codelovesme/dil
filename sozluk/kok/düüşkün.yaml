@@ -4,9 +4,9 @@ anlam: düğüm
 koken: belirsiz
 kavramlar:
 - dugum
-etimoloji: Tuvaca, Tofaca ve Soyotça düüşkün 'düğüm'. tüg- 'düğümlemek' fiiliyle ilgili görünür;
-  bunu söyleyen bir kaynağa ulaşılamadı.
-kaynak: elegant-lexicon
+etimoloji: Tuvaca, Tofaca ve Soyotça düüşkün 'düğüm'. Räsänen (s. 503) ve StarLing (*düg-) Tuvaca düy-
+  'düğümlemek' fiilini *tüg- kökünden sayar; düüşkün'ün bu fiilden türediğini açıkça söyleyen kaynak görülmedi.
+kaynak: elegant-lexicon; rasanen; starling
 
 taniklar:
   - {dil: kim, bicim: düüşkün, yazi: дүүшкүн, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "knot": дүүшкүн', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

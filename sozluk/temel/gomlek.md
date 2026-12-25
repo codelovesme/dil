@@ -25,7 +25,7 @@
 | [köñlek](../kok/köñlek.md) | türkçe | 0.79 (*köylek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *gömlek*) | *köŋläk |
 | [kĕpe](../kok/kĕpe.md) | türkçe | -0.39 (*kĕpe*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~1 milyon (%1, *kĕpe*) | *küpe |
 | [ırbaaxı](../kok/ırbaaxı.md) | alıntı:ru | seçilemez | | | |  |
-| [çamça](../kok/çamça.md) | belirsiz | seçilemez | | | |  |
+| [çamça](../kok/çamça.md) | alıntı:mn | seçilemez | | | |  |
 | [pirän](../kok/pirän.md) | alıntı:fa | seçilemez | | | |  |
 | [jeyde](../kok/jeyde.md) | alıntı:mn | seçilemez | | | |  |
 
@@ -131,7 +131,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | köñlek | kĕpe | ırbaaxı (alıntı:ru) | çamça (belirsiz) | pirän (alıntı:fa) | jeyde (alıntı:mn) |
+| Kol | Dil | Ağız | köñlek | kĕpe | ırbaaxı (alıntı:ru) | çamça (alıntı:mn) | pirän (alıntı:fa) | jeyde (alıntı:mn) |
 |---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  | kĕpe |  |  |  |  |
 | Halaç kolu | Halaçça |  |  |  |  |  | pirän |  |

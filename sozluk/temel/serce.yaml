@@ -6,7 +6,7 @@ kokler:
 - kok: torgay
   koken: türkçe
   ana_turkce: '*torgay'
-  kaynak: seyh-suleyman-durgut; elegant-lexicon
+  kaynak: seyh-suleyman-durgut; elegant-lexicon; clauson; dankoff-kelly; starling; wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/torgay.yaml).
   bicimler:
     bak: turğay
@@ -19,9 +19,12 @@ kokler:
     nog: torgay
     sty: turğay
     uum: torğay
+  kayma: tarla kuşu, küçük kuş (Clauson s. 550 'sky-lark'; Dankoff ve Kelly, torığa; StarLing *torgaj;
+    Wiktionary *torgay); 'serçe' yalnız Kıpçak dillerinde.
 - kok: serçe
   koken: belirsiz
-  kaynak: clauson; dankoff-kelly; elegant-lexicon; seyh-suleyman-durgut; tdk-portal; nisanyan; cuvasca-etimoloji
+  kaynak: clauson; dankoff-kelly; elegant-lexicon; seyh-suleyman-durgut; tdk-portal; nisanyan; cuvasca-etimoloji;
+    estja; starling; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/serçe.yaml).
   tarihi:
     xqa: seçe
@@ -35,7 +38,8 @@ kokler:
     chv: şerşi
 - kok: çıpçık
   koken: türkçe
-  kaynak: dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon
+  ana_turkce: '*čɨpčɨk'
+  kaynak: dankoff-kelly; gronbech-kuman; seyh-suleyman-durgut; elegant-lexicon; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/çıpçık.yaml).
   tarihi:
     xqa: çıpçırga
@@ -78,6 +82,7 @@ kokler:
     kmz:
       bicim: ğuş
       tercih: 0.5
+  kayma: kuş (genel ad; Wiktionary *kuĺ; Clauson; Wilkens); 'serçe' yalnız Halaçça ve komşu ağızda.
 - kok: barabıay
   koken: alıntı:ru
   kaynak: elegant-lexicon

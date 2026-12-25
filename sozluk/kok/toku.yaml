@@ -7,7 +7,8 @@ kavramlar:
 - doku
 etimoloji: tok- 'vurmak' + -ı-; 'dokumak' (tezgâhta atkıyı vurarak). Eski Uygurca tokı-; Oğuz,
   Karluk ve Kazak-Karakalpak dillerinde (toku-, toxu-, doku-).
-kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly; nehcul-feradis-seker; seyh-suleyman-durgut; toparli-kipcak
+kaynak: savelyev-turkic; wilkens-eski-uygurca; dankoff-kelly; nehcul-feradis-seker; seyh-suleyman-durgut;
+  toparli-kipcak
 
 taniklar:
   - dil: otk
@@ -37,19 +38,19 @@ taniklar:
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: tokı, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; toparli-kipcak, atif: 'İdrâk 65 (Clauson, tokı:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde tokı- (Kİ)', kaydeden: Ebû Hayyân (Arapça), yabanci: true, not: 'Kısmen doğrulandı: Toparlı da bu eserde aynı biçim ve anlamı verir, ama Clauson gibi Caferoğlu''nun 1931 yayınını kullanır; ikisi ayrı okuma sayılmaz.', denetim: {durum: kismen, bicim: [kitab-idrak, clauson, toparli-kipcak], anlam: [kitab-idrak, clauson, toparli-kipcak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: toku, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson; toparli-kipcak, atif: 'Tuhfe 36b 13 (Clauson, tokı:-); Toparlı vd., Kıpçak Türkçesi Sözlüğü, madde toku- (TZ)', denetim: {durum: dogrulandi, bicim: [clauson, toparli-kipcak], anlam: [clauson, toparli-kipcak]}}
   - {dil: chg, yuzyil: 16-18, bicim: toku, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; seyh-suleyman-durgut, atif: 'Senglâh 180r (Clauson, tokı:-); Şeyh Süleyman, Lügat-ı Çağatay (Durgut 1995), madde tokumak', not: 'Şeyh Süleyman''ın sözlüğü (1882) Senglâh''tan ayrı bir eserdir ve daha geçtir; kelimeyi Çağataycada doğrular, Senglâh''taki yeri değil.', denetim: {durum: dogrulandi, bicim: [clauson, seyh-suleyman-durgut], anlam: [clauson, seyh-suleyman-durgut]}}
+  - {dil: kdr, bicim: tuxu, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kir, bicim: toku, kaynak: savelyev-turkic, atif: judakhin1985;judakhin1957, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: tokı, kaynak: savelyev-turkic, atif: baskakov1963;baskakov1956;kapajev2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tat, bicim: tuku, kaynak: savelyev-turkic, atif: dmitrijev1955;osmanov1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine sok (sok)
   alt: yerine sok (sok)
   bak: yerine huk (sok)
   krc: yerine sok (sok)
-  kdr: yerine sox (sok)
   kjh: yerine sok (sok)
-  kir: yerine sok (sok)
   kum: yerine sok (sok)
-  nog: yerine sok (sok)
   ybe: yerine sok (sok)
-  tat: yerine suk (sok)
   sah: yerine ör (ör)
   tyv: yerine arğı (arğı)
   chv: yerine tĕrt (tĕrt)

@@ -5,7 +5,7 @@
 - **Anlam:** Bugünden sonraki gün.
 - **İngilizce:** tomorrow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yarın](../kok/yarın.md) | türkçe | -0.08 (*yarın*) | Türkmence %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *yarın*) | *yārïn |
+| [yarın](../kok/yarın.md) | türkçe | -0.07 (*yarın*) | Türkmence %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *yarın*) | *yārïn |
 | [erte](../kok/erte.md) | türkçe | 0.17 (*erten*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~118 milyon (%61, *ertir*) | *ẹrte |
-| [tañ](../kok/tañ.md) | türkçe | -0.22 (*tañda*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~97 milyon (%50, *tañda*) | *tāŋ |
+| [tañ](../kok/tañ.md) | türkçe | -0.21 (*tañda*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~97 milyon (%50, *tañda*) | *tāŋ |
 | [sarsın](../kok/sarsın.md) | türkçe | -0.39 (*sarsın*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *sarsın*) |  |
 | [turay](../kok/turay.md) | türkçe | -0.49 (*turay*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *turay*) |  |
 | [daarta](../kok/daarta.md) | türkçe | -0.41 (*daarta*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *daarta*) |  |
@@ -71,15 +71,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | irtägä | irtägä | irtägä | irtägä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | irtägä | irtägä | irtägä | irtägä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | irtägä | irtägä | irtägä | irtägä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *tañala* (tañ) | *tañda* (tañ) | *tañda* (tañ) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *yarın* (yarın) | tañda | *yarın* (yarın) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *tañala* (tañ) | *tañda* (tañ) | *yarın* (yarın) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *yarın* (yarın) | tañda | yarın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | yarın | *yarın* (yarın) | yarın | yarın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yarın | yarın | yarın | yarın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *tañda* (tañ) | tañda | *tañda* (tañ) | tañda |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tañda | tañda | tañda | tañda |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | yarın ↑ | tañda ↑ | yarın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | yarın ↑ | tañda ↑ | yarın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | tambla | tañala | tañala |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | tambla | tañala | *tañala* (tañ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | tañala | tañala | tañala | tañala |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tañala | tañala | tañala | tañala |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | tambla | tambla | tambla | tambla |
@@ -154,7 +154,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kırgızca |  |  | erteñ |  |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  | erten |  |  |  |  |
 | Karluk kolu | Özbekçe |  |  | erta |  |  |  |  |
-| Karluk kolu | Uygurca |  |  | ätä |  |  |  |  |
+| Karluk kolu | Uygurca |  |  | ätä | tañla (tercih 0.5) |  |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  |  | sarsın |  |  |
 | Sibirya kolu | Dolganca |  |  |  |  | harsın |  |  |
 | Sibirya kolu | Sarı Uygurca |  |  |  | tağın |  |  |  |
@@ -165,5 +165,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Çulımca |  |  |  | tañna |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  |  |  | tañda |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *yarın*; Kuman-Kıpçakça *tañda*; Eski Anadolu Türkçesi *yarın*.
+**Tarihî tanıklar:** Eski Türkçe *yarın*; Karahanlıca *yarın*; Kuman-Kıpçakça *tañda*; Eski Anadolu Türkçesi *yarın*.
 

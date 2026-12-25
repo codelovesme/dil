@@ -64,6 +64,7 @@ kokler:
     sah: oñor
 - kok: yap
   koken: türkçe
+  ana_turkce: '*yap-'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/yap.yaml).
   bicimler:

@@ -6,7 +6,7 @@ kokler:
 - kok: ye
   koken: türkçe
   ana_turkce: '*yē-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/ye.yaml).
   bicimler:
     aze: ye
@@ -30,14 +30,29 @@ kokler:
     tyv: çi
     uig: yi
     uzb: ye
+    sty-baraba:
+      bicim: ye
+      tercih: 0.5
+    alt:
+      bicim: yi
+      tercih: 0.5
+    nog:
+      bicim: ye
+      tercih: 0.5
+  tarihi:
+    otk: ye
+    xqa: ye
+    qwm: ye
+    chg: ye
 - kok: aşa
   koken: türkçe
   ana_turkce: '*aša-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/aşa.yaml).
   tarihi:
     qwm: aşa
     otk: aşa
+    xqa: aşa
   bicimler:
     bak: aşa
     crh: aşa

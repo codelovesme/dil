@@ -37,12 +37,19 @@ kokler:
 - kok: ört
   koken: türkçe
   ana_turkce: '*ört-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/ört.yaml).
   bicimler:
     aze: ört
     gag: ört
     tur: ört
+    crh:
+      bicim: ört
+      tercih: 0.5
+    slr: öt
+    tuk:
+      bicim: ört
+      tercih: 0.5
 - kok: kap
   koken: türkçe
   kaynak: savelyev-turkic

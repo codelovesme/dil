@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [ip](../temel/ip.md) | En çok topluluğun kullandığı | bağ | bağ |
-| [ip](../temel/ip.md) | Ana Türkçe tahmini | pağ | **bağ** |
 
 ## Kapsam
 

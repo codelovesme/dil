@@ -40,7 +40,7 @@ kokler:
     tyv: ödürek
 - kok: papi
   koken: belirsiz
-  kaynak: elegant-lexicon
+  kaynak: elegant-lexicon; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/papi.yaml).
   bicimler:
     crh: papiy

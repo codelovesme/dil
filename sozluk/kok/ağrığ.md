@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [hasta](../temel/hasta.md) | En çok topluluğun kullandığı | ağrik | **ağrık** |
-| [hasta](../temel/hasta.md) | Ana Türkçe tahmini | ağrığ | ağrığ |
 | [hasta](../temel/hasta.md) | En çok kişinin anladığı | awrıw | **avrıv** |
 
 ## Kapsam

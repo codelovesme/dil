@@ -2,17 +2,22 @@
 kok: balık-şehir
 anlam: şehir
 koken: türkçe
+ana_turkce: '*bialɨk'
 kavramlar:
 - sehir
-etimoloji: Clauson'a göre erken dönemde 'şehir' için ölçünlü Türkçe söz. Balık 'su hayvanı' ile sesteş.
-  Moğolca balagasun ile ilgilidir. Yaşayan dilde karşılığı bulunamadı.
-kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-sozluk
+- koy-yerlesim
+etimoloji: 'Clauson''a göre erken dönemde ''şehir'' için ölçünlü Türkçe söz (2 balık). StarLing *bialɨk
+  ''şehir, kale'' kurar: Sarı Uygurca balık, Halaçça baluk ''köy'', Çuvaşça püler (Bulgar şehri Biler''in
+  adı). Balık ''su hayvanı'' ile sesteştir; Moğolca balagasun ile ilgilidir.'
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-sozluk; starling
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: balık, atif: 'Clauson 1972, madde 2 balık; Orhun yazıtları', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: balık, atif: 'Wilkens 2021, madde balık', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: balık, atif: DLT 190, anlam: kale; şehir (Uygurca ve İslam öncesi), denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
   - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: balık, atif: 'Clauson 1972, madde 2 balık; Senglah 127r', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: ybe, bicim: balık, kaynak: starling, atif: 'StarLing turcet, *bialɨk', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: klj, bicim: baluk, kaynak: starling, atif: 'StarLing turcet, *bialɨk', anlam: köy, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
 
 yok:
   alt: yerine tura (tura)

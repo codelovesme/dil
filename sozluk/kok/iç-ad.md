@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *ič 'iç'; Kıpçak, Kırgız, Altay, Karluk dillerinde, Türkmencede ve Sibirya'da 'karın' (iç, iş, is, ijin). Kök kimliği iç- fiilinden ayrılsın diye iç-ad.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [karın](../temel/karin.md) | En çok topluluğun kullandığı | iç | iç |
-
 ## Kapsam
 
 **seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 0/7 · tanık 16 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓8 ◐8**

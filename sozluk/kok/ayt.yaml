@@ -5,9 +5,13 @@ koken: türkçe
 ana_turkce: '*ayt-'
 kavramlar:
 - de
-etimoloji: Ana Türkçe *ay- 'söylemek' ve ettirgeni *ayt-; Kıpçak, Karluk ve Altay dillerinde
-  asıl 'söylemek' fiili.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
+- sor
+etimoloji: 'Ana Türkçe *ay- ''söylemek'' ve ettirgeni *ayt- (*ayıt-). Ettirgenin asıl anlamı ''söyletmek'',
+  yani ''sormak''tır: Eski Uygurca ve Karahanlıca ayıt- ''sormak'' (Clauson s. 268-269; Wilkens). ''Söylemek''
+  anlamı 11. yüzyıldan sonra gelişmiştir (StarLing). Çuvaşça ıyt-, Sahaca ıyıt- ve Tuvaca aytır- bugün
+  de ''sormak'' demektir; Kıpçak, Karluk ve Altay dillerinde ''söylemek''.'
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson; wilkens-eski-uygurca; dankoff-kelly;
+  starling
 
 taniklar:
   - dil: qwm
@@ -37,17 +41,21 @@ taniklar:
   - {atif: 'nadzip1968; tatoeba uig_sentences: 5 kez', bicim: eyt, dil: uig, kaynak: savelyev-turkic; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: ayt, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: äyt, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ayıt, atif: 'Wilkens 2021, madde ayıt- (''fragen'')', anlam: sormak, denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ayıt, atif: 'Clauson s. 268-269, madde ayıt-', anlam: sormak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: dankoff-kelly, bicim: ayıt, atif: 'Dankoff & Kelly 1985, dizin, 115 (''ask'')', anlam: sormak, denetim: {durum: tek-kaynak, bicim: [dankoff-kelly], anlam: [dankoff-kelly]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: ayıt, atif: 'Clauson s. 268-269 (KB 507, 623)', anlam: sormak, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chv, bicim: ıyt, yazi: ыйт, kaynak: savelyev-turkic; apertium; northeuralex, atif: 'asmarin1928, savelyev2011; apertium-chv.chv.lexc: sözlükte var; NorthEuraLex ''ask'': ыйт', anlam: sormak, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, northeuralex], anlam: [savelyev-turkic, northeuralex]}}
+  - {dil: sah, bicim: ıyıt, yazi: ыйыт, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''ask'': ыйыт; apertium-sah.sah.lexc: anlamı "ask"', anlam: sormak, denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex, apertium]}}
+  - {dil: dlg, bicim: ıyıt, kaynak: starling, atif: 'StarLing turcet, *ạj-, *ạjɨt-: Dolgan ɨjɨt- ''ask''', anlam: sormak, denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: tyv, bicim: aytır, yazi: айтыр, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "спрашивать"', anlam: sormak, denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
 
 yok:
   aze: yerine de (te)
-  chv: yerine te (te)
-  dlg: yerine die (te)
   gag: yerine de (te)
   kum: yerine de (te)
   kim: yerine de (te)
   tur: yerine de (te)
-  sah: yerine die (te)
   kjh: yerine çooxta (çooxta)
-  tyv: yerine çugaala (çugaala)
   klj: yerine haay (haay)
 tarihi_yok: {}

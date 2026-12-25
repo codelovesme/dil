@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 3/7 · tanık 16 (kaynaklı %100) · kaynak 9 · yabancı kayıt 2 · denetim ✓9 ◐7**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 3/7 · tanık 17 (kaynaklı %100) · kaynak 9 · yabancı kayıt 2 · denetim ✓9 ◐8**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -53,6 +53,7 @@ Notlar:
 | Kıpçak kolu | Karakalpakça |  | **tañ** | tań | sabah; tan | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ◐ tek kaynak |  |
 | Kıpçak kolu | Nogayca |  | **tañ** | танъ | sabah; tan | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırgızca |  | **tañ** | таң | sabah; tan | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Karluk kolu | Uygurca |  | **tañla** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Sarı Uygurca |  | **tağın** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **tañda** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Sibirya kolu | Şorca |  | **tañda** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -68,7 +69,6 @@ Notlar:
 | | Salarca | | — | | | | | kök yok: yerine eetä (erte) |
 | | Tatarca | | — | | | | | kök yok: yerine irtägä (erte) |
 | | Türkmence | | — | | | | | kök yok: yerine ertir (erte) |
-| | Uygurca | | — | | | | | kök yok: yerine ätä (erte) |
 | | Özbekçe | | — | | | | | kök yok: yerine erta (erte) |
 | | Dolganca | | — | | | | | kök yok: yerine harsın (sarsın) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine sarsın (sarsın) |
@@ -77,7 +77,7 @@ Notlar:
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 9 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 10 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 4 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 4 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 3 tanık

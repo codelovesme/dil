@@ -80,7 +80,7 @@ kokler:
       miras: true
 - kok: ülke
   koken: belirsiz
-  kaynak: wiktionary-sozluk; seyh-suleyman-durgut; northeuralex; apertium
+  kaynak: wiktionary-sozluk; seyh-suleyman-durgut; northeuralex; apertium; rasanen; doerfer-tmen; estja
   not: Tanıklar sözlük maddesinde (sozluk/kok/ülke.yaml).
   tarihi:
     chg: ülke

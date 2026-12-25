@@ -43,15 +43,25 @@ kokler:
     sah: atın
 - kok: özge
   koken: türkçe
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman
   not: Tanıklar sözlük maddesinde (sozluk/kok/özge.yaml).
   tarihi:
     qwm: özge
   bicimler:
     alt: öskö
     tyv: öske
+    atv:
+      bicim: öskö
+      tercih: 0.5
+    kum:
+      bicim: özge
+      tercih: 0.5
+    kim:
+      bicim: öske
+      tercih: 0.5
 - kok: art
   koken: türkçe
+  ana_turkce: '*art-'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/art.yaml).
   bicimler:

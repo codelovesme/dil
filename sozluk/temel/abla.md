@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **apa** | apa | [apa-abla](../kok/apa-abla.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eçe** | eçe | [içe](../kok/içe.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **eke** | eke | [eke](../kok/eke.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **apa** | apa | [apa-abla](../kok/apa-abla.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [eke](../kok/eke.md) (seviye 0), [içe](../kok/içe.md) (seviye 0), [apa-abla](../kok/apa-abla.md) (seviye 0), [bacı](../kok/bacı.md) (seviye 0), [egeçi](../kok/egeçi.md) (seviye 0), [ugba](../kok/ugba.md) (seviye 0), [hädä](../kok/hädä.md) (seviye 0) |
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eke](../kok/eke.md) | türkçe | -0.14 (*eke*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~50 milyon (%26, *eke*) | *eke |
-| [içe](../kok/içe.md) | türkçe | -0.05 (*eje*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~94 milyon (%49, *eje*) | *ẹčä |
+| [eke](../kok/eke.md) | türkçe | -0.12 (*eke*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~57 milyon (%30, *eke*) | *eke |
+| [içe](../kok/içe.md) | türkçe | -0.09 (*eje*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~94 milyon (%49, *eje*) | *ẹčä |
 | [apa-abla](../kok/apa-abla.md) | türkçe | 0.12 (*apa*) | Azerbaycan Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~151 milyon (%78, *apa*) | *apa |
 | [bacı](../kok/bacı.md) | türkçe | -0.26 (*bacı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~114 milyon (%59, *böyük bacı*) | *bāča |
 | [egeçi](../kok/egeçi.md) | alıntı:mn | seçilemez | | | |  |
@@ -41,11 +41,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | apa | eçe | apa |  |
-| &nbsp;&nbsp;**Oğur kolu** | *akka* (eke) | *akka* (eke) | *akka* (eke) |  |
+| **Türk dilleri** | apa | eke | apa |  |
+| &nbsp;&nbsp;**Oğur kolu** | *akka* (eke) | akka | *akka* (eke) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | akka | akka | akka | appa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | akka | akka | akka | appa |
-| &nbsp;&nbsp;**Ortak Türkçe** | apa | eçe | apa |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | apa | *eçe* (içe) | apa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | apa ↑ | eçe ↑ | apa ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | apa ↑ | eçe ↑ | apa ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *bacı* (bacı) | *böyük bacı* (bacı) | abla |  |
@@ -95,10 +95,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | äpke ↑ | äpke ↑ | äpke ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | äpke ↑ | äpke ↑ | äpke ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | äpke ↑ | äpke ↑ | äpke ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *eje* (içe) | *eje* (içe) | eje |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | eje | eje | eje | eje |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *eje* (içe) | *eye* (eke) | eje |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | eje | *eje* (içe) | eje | eje |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eje | eje | eje | eje |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | eye | eye | eye | eye |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *eye* (eke) | eye | *eye* (eke) | eye |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eye | eye | eye | eye |
 | &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *aça* (içe) | *apa* (apa-abla) | opa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | *opa* (apa-abla) | opa | opa | opa |
@@ -148,7 +148,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kazakça |  |  |  | äpke |  |  |  |  |
 | Kıpçak kolu | Karakalpakça |  |  |  | apa |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  |  | eje |  |  |  |  |  |
-| Kıpçak kolu | Güney Altayca |  | eye (tercih 0.5) | eye |  |  |  |  |  |
+| Kıpçak kolu | Güney Altayca |  | eye |  |  |  |  |  |  |
 | Karluk kolu | Özbekçe |  |  |  | opa |  |  |  |  |
 | Karluk kolu | Uygurca |  |  | aça |  |  |  |  | hädä (tercih 0.5) |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  |  |  | ağas |  |  |

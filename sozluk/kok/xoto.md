@@ -5,7 +5,7 @@
 - **Anlam:** şehir
 - **Köken:** belirsiz
 - **Kavramlar:** [sehir](../temel/sehir.yaml)
-- **Etimoloji:** Buryatça xoto, Moğolca xot ile aynı görünür; Sahacaya geçişini anlatan kaynak görülmedi.
+- **Etimoloji:** Buryatça xoto, Moğolca xot 'şehir' ile aynı görünür (Wiktionary). Räsänen Moğolca kota, kotan 'çit; şehir' sözünü verir ve Sahaca xoton 'ahır'ı ondan alıntı sayar; xoto 'şehir' için açık bir kaynak bulunamadı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

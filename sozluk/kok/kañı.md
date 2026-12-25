@@ -3,29 +3,21 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`kañı.yaml`](kañı.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "hangi"
-- **Ana Türkçe:** *kaŋu
 - **Köken:** türkçe
 - **Kavramlar:** [hangi](../temel/hangi.yaml)
-- **Etimoloji:** kañı/kañu 'hangi'; Eski Türkçe kañ, Türkiye Türkçesi hangi (< kangı), Gagavuzca angısı.
-- **En eski tanık:** 8. yy
-
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [hangi](../temel/hangi.md) | Ana Türkçe tahmini | kañı | kañı |
-| [hangi](../temel/hangi.md) | En çok kişinin anladığı | hangi | hangi |
+- **Etimoloji:** Türkiye Türkçesi hangi < Eski Anadolu Türkçesi kanğı ~ kankı 'hangi'; Gagavuzca angısı. *ka- / *kań- soru gövdesindendir (Wiktionary), ama Eski Türkçe ka:ñu: ile tam ilişkisi Clauson'a göre çok karanlıktır (s. 632).
+- **En eski tanık:** 13. yy
 
 ## Kapsam
 
-**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓1 ◐2**
+**seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓1 ◐2**
 
-- ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (1 tanık)
+- ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
 - · Volga Bulgarcası, 10-14. yy
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
 - ✗ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy
-- ✗ Eski Anadolu Türkçesi, 13-15. yy
+- ✓ Eski Anadolu Türkçesi, 13-15. yy (1 tanık)
 - ✗ Çağatayca, 15-19. yy
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
@@ -38,7 +30,7 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 | Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
 |---|---|---|---|---|---|---|---|---|
-| 8.–14. yy | Eski Türkçe |  | **kañı** |  | Göktürk ve Eski Uygurca metinler (Clauson'a göre) |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — clauson1972 | ◐ tek kaynak |
+| 13.–19. yy | Eski Anadolu Türkçesi |  | **kanğı** |  | Tanıklarıyla Tarama Sözlüğü metinleri |  | [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Yeni Tarama Sözlüğü, madde kanğı [kankı] | ◐ tek kaynak |
 
 🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
 
@@ -77,7 +69,8 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 2 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık
+- [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık

@@ -9,12 +9,6 @@
 - **Etimoloji:** yık- 'yıkmak' fiilinin edilgeni; Kıpçak ve Karluk dillerinde ve Türkmencede asıl 'düşmek' fiili (yığıl-, jığıl-, cığıl-, çığıl-).
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [düş-](../temel/dus.md) | En çok topluluğun kullandığı | yığıl | yığıl |
-
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 16 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓5 ◐11**

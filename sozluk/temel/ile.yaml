@@ -6,7 +6,7 @@ kokler:
 - kok: birle
   koken: türkçe
   ana_turkce: '*birle'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/birle.yaml).
   tarihi:
     qwm: birlä
@@ -38,6 +38,7 @@ kokler:
     uig: bilän
     uzb: bilan
     sty-baraba: pilen
+    ybe: pilin
 - kok: nan
   koken: türkçe
   kaynak: savelyev-turkic
@@ -48,5 +49,8 @@ kokler:
     kjh: -nañ
     clw: -nañ
     sah: nan
+    crh:
+      bicim: nen
+      tercih: 0.5
 yok: []
 tarihi_yok: []

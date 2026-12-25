@@ -275,6 +275,10 @@ def denetle(maddeler: list[Madde], b: Baglam) -> int:
                 print(f"{m.kok}: '{ad}' kavramında bu kök yok")
                 sorun += 1
                 continue
+            for alan, x in (("koken", k.koken), ("ana_turkce", k.ana_turkce)):   # ikisi de seçimi etkiler
+                if str(m.v.get(alan) or "") != x:
+                    print(f"{m.kok} ← {ad}: {alan} farklı: kavram {x or '(boş)'}, kök dosyası {m.v.get(alan) or '(boş)'}")
+                    sorun += 1
             gunumuz: dict[str, set[str]] = {}
             tarihi: dict[str, set[str]] = {}
             for t in m.taniklar:

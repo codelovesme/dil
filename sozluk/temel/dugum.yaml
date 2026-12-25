@@ -37,15 +37,15 @@ kokler:
       bicim: tĕvĕ
       miras: true
 - kok: tümük
-  koken: belirsiz
-  kaynak: elegant-lexicon; northeuralex
+  koken: türkçe
+  kaynak: elegant-lexicon; northeuralex; rasanen; starling; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/tümük.yaml).
   bicimler:
     dlg: tümük
     sah: tümük
 - kok: düüşkün
   koken: belirsiz
-  kaynak: elegant-lexicon
+  kaynak: elegant-lexicon; rasanen; starling
   not: Tanıklar sözlük maddesinde (sozluk/kok/düüşkün.yaml).
   bicimler:
     kim: düüşkün

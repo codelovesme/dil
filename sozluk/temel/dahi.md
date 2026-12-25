@@ -5,7 +5,7 @@
 - **Anlam:** Söz edilene ekleme bildirir.
 - **İngilizce:** also, too
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -24,11 +24,11 @@
 |---|---|---|---|---|---|---|
 | [takı](../kok/takı.md) | türkçe | 1.02 (*da*) | Uygurca %0 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *da*) | *takï |
 | [hem](../kok/hem.md) | alıntı:fa | seçilemez | | | |  |
-| [mu-da](../kok/mu-da.md) | türkçe | -0.39 (*mu*) | Çuvaşça %0 | Uygurca (1 hat) | ~98 milyon (%51, *mu*) |  |
+| [mu-da](../kok/mu-da.md) | türkçe | -0.40 (*mu*) | Çuvaşça %0 | Uygurca (1 hat) | ~98 milyon (%51, *mu*) |  |
 
 - ⚠ Çuvaşça'daki *takı* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 
-**Büyük topluluklarda *da* biçiminin anlaşılırlığı:** Uygurca %0, Özbekçe %50, Tuvaca %83, Çuvaşça %88, Azerbaycan Türkçesi %88, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Sahaca %100.
+**Büyük topluluklarda *da* biçiminin anlaşılırlığı:** Uygurca %0, Özbekçe %50, Tuvaca %83, Çuvaşça %88, Azerbaycan Türkçesi %88, Sibirya Tatarcası %88, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Sahaca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -88,8 +88,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | da | da | da | da |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | da | da | da | da |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | da | da | da | da |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | da ↑ | da ↑ | da ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | da ↑ | da ↑ | da ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ta | ta | ta |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ta ↑ | ta ↑ | ta ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | ta | ta | ta | ta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | da | da | da |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | da | da | da | da |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | da | da | da | da |
@@ -102,13 +103,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | mu | mu | mu | mu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | mu | mu | mu | mu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | mu ↑ | mu ↑ | mu ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | daa | daa | da |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | daa | ta | da |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | da | da | da |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | da | da | da | da |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | da | da | da | da |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | da ↑ | da ↑ | da ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | daa | daa | daa |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | daa ↑ | daa ↑ | daa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | daa | ta | daa |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | daa ↑ | ta ↑ | daa ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | daa | ta | daa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | daa | daa | daa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | daa | daa | daa | daa |
@@ -117,16 +118,16 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | ta | ta | ta | ta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | ta ↑ | ta ↑ | ta ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | ta ↑ | ta ↑ | ta ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | daa | daa | daa |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | daa | ta | daa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | daa | daa | daa | daa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | daa | daa | daa | daa |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | daa ↑ | daa ↑ | daa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | daa ↑ | daa ↑ | daa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | daa ↑ | daa ↑ | daa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | daa ↑ | daa ↑ | daa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | daa ↑ | daa ↑ | daa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | daa ↑ | daa ↑ | daa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | daa ↑ | daa ↑ | daa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | daa ↑ | ta ↑ | daa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | daa ↑ | ta ↑ | daa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | daa ↑ | ta ↑ | daa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | daa ↑ | ta ↑ | daa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | daa ↑ | ta ↑ | daa ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | ta | ta | ta | ta |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ta | ta | ta | ta |
 
 ## Dillerdeki biçimler
 
@@ -146,6 +147,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kazakça |  | da |  |  |
 | Kıpçak kolu | Karakalpakça |  | da |  |  |
 | Kıpçak kolu | Nogayca |  | da |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | ta |  |  |
 | Kıpçak kolu | Kırgızca |  | da |  |  |
 | Kıpçak kolu | Güney Altayca |  | da |  |  |
 | Karluk kolu | Özbekçe |  | da (tercih 0.5) | ham |  |
@@ -154,6 +156,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Tuvaca |  | daa |  |  |
 | Sibirya kolu | Tofaca |  | ta |  |  |
 | Sibirya kolu | Hakasça |  | daa |  |  |
+| Sibirya kolu | Kuzey Altayca |  | ta |  |  |
 
 **Tarihî tanıklar:** Eski Türkçe *takı*; Karahanlıca *takı*; Kuman-Kıpçakça *dağı*; Eski Anadolu Türkçesi *dağı*; Harezm Türkçesi ve Çağatayca *dağı*.
 

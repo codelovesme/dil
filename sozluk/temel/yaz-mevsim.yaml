@@ -6,8 +6,7 @@ kokler:
 - kok: yay
   koken: türkçe
   ana_turkce: '*yāy'
-  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce;
-    northeuralex
+  kaynak: clauson; wilkens-eski-uygurca; elegant-lexicon; gronbech-kuman; wiktionary-ana-turkce; northeuralex
   not: Tanıklar sözlük maddesinde (sozluk/kok/yay.yaml).
   tarihi:
     otk: yay
@@ -64,6 +63,9 @@ kokler:
     uum: yaz
     uzb: yoz
     kaa: jaz
+  tarihi:
+    otk: yaz
+    xqa: yaz
 - kok: tomus
   koken: belirsiz
   kaynak: elegant-lexicon

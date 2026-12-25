@@ -9,13 +9,6 @@
 - **Etimoloji:** Ana Türkçe *sor- 'emmek (dudakla çekmek)'. Kıpçak, Karluk, Kırgız, Sibirya dillerinde ve Eski Uygurcada (sor-, hur-, şora-).
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [em-](../temel/em.md) | En çok topluluğun kullandığı | sor | sor |
-| [em-](../temel/em.md) | Ana Türkçe tahmini | sor | sor |
-
 ## Kapsam
 
 **seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 1/7 · tanık 20 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓9 ◐11**

@@ -4,8 +4,9 @@ anlam: seçmek (Tuvaca)
 koken: belirsiz
 kavramlar:
 - sec
-etimoloji: Tuvaca шили-; Moğolca alıntı olabilir, ama okunan kaynaklar kökenini vermiyor.
-kaynak: apertium
+etimoloji: Tuvaca шили-. ESTJa (VII 165) Moğolca sili- (Halha шилэх) 'ayıklamak, en iyisini seçmek' fiilini
+  verir, ama Tuvaca biçimi anmaz. Moğolcadan alıntı olabilir; bunu açıkça söyleyen bir kaynak bulunamadı.
+kaynak: apertium; estja
 
 taniklar:
   - {dil: tyv, bicim: şili, yazi: шили, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "выбирать"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}

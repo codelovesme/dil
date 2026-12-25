@@ -19,7 +19,7 @@ kokler:
 - kok: çak
   koken: belirsiz
   ana_turkce: '*čāk'
-  kaynak: wiktionary-ana-turkce; starling; clauson; wilkens-eski-uygurca
+  kaynak: wiktionary-ana-turkce; starling; clauson; wilkens-eski-uygurca; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/çak.yaml).
   tarihi:
     otk: çağ

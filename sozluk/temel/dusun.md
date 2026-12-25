@@ -23,9 +23,9 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [oyla](../kok/oyla.md) | türkçe | 0.20 (*oyla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~137 milyon (%71, *oyla*) |  |
-| [sakın](../kok/sakın.md) | türkçe | -0.14 (*sakın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~97 milyon (%50, *sağın*) | *sakïn- |
-| [düşün](../kok/düşün.md) | türkçe | -0.33 (*düşün*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~145 milyon (%75, *düşün*) |  |
-| [sana](../kok/sana.md) | türkçe | -0.33 (*sana*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~71 milyon (%36, *sana*) | *sana- |
+| [sakın](../kok/sakın.md) | türkçe | -0.12 (*sakın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~97 milyon (%50, *sağın*) | *sakïn- |
+| [düşün](../kok/düşün.md) | türkçe | -0.31 (*tüsün*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~145 milyon (%75, *düşün*) |  |
+| [sana](../kok/sana.md) | türkçe | -0.32 (*sana*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~71 milyon (%36, *sana*) | *sana- |
 | [pögün](../kok/pögün.md) | türkçe | -0.46 (*pögün*) | Çuvaşça %0 | Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) (2 hat) | ~60 milyon (%31, *pögün*) |  |
 | [boda](../kok/boda.md) | türkçe | -0.41 (*boda*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *boda*) |  |
 | [şuxăşla](../kok/şuxăşla.md) | türkçe | -0.36 (*şuxăşla*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şuxăşla*) |  |
@@ -73,13 +73,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | uyla | uyla | uyla | uyla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uyla | uyla | uyla | uyla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | oyla | oyla | oyla |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | oyla | oyla | oyla |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | oyla | oyla | oyla | oyla |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | oyla | *tüsün* (düşün) | oyla |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | oyla | *oyla* (oyla) | oyla | oyla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | oyla | oyla | oyla | oyla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *sağın* (sakın) | *sağın* (sakın) | *sağın* (sakın) | sağın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sağın | sağın | sağın | sağın |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | oyla ↑ | oyla ↑ | oyla ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | oyla ↑ | oyla ↑ | oyla ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | oyla ↑ | tüsün ↑ | oyla ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | oyla ↑ | tüsün ↑ | oyla ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | oyla | oylaş | oylaş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | oylaş | oylaş | oylaş | oylaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | oylaş | oylaş | oylaş | oylaş |
@@ -112,9 +112,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | sana | sana | sana | sana |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sana | sana | sana | sana |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | sana ↑ | sana ↑ | sana ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *boda* (boda) | *sağın* (sakın) | *sağın* (sakın) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | *sakın* (sakın) | sakın | sakın | sakın |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | boda | *boda* (boda) | *boda* (boda) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | sakın | *sağın* (sakın) | *sağın* (sakın) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | sakın | sakın | sakın | sakın |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | *boda* (boda) | *boda* (boda) | *boda* (boda) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | boda | boda | boda |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | boda | boda | boda | boda |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | boda | boda | boda | boda |
@@ -122,14 +122,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | sağın | sağın | sağın | sağın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | sağın ↑ | sağın ↑ | sağın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | sağın ↑ | sağın ↑ | sağın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | *sağın* (sakın) | *pögün* (pögün) | sağın |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | sağın | *sağın* (sakın) | sağın | sağın |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | sağın | sağın | sağın |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | sağın | sağın | sağın | sağın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sağın | sağın | sağın | sağın |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | *pögün* (pögün) | pögün | *pögün* (pögün) | pögün |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | *pögün* (pögün) | *pögün* (pögün) | *pögün* (pögün) | pögün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pögün | pögün | pögün | pögün |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | *pöögün* (pögün) | pöögün | *pöögün* (pögün) | pöögün |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | *pöögün* (pögün) | *pöögün* (pögün) | *pöögün* (pögün) | pöögün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pöögün | pöögün | pöögün | pöögün |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | sağın ↑ | pögün ↑ | sağın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | sağın ↑ | sağın ↑ | sağın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | *sana* (sana) | *sana* (sana) | *sana* (sana) | sana |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sana | sana | sana | sana |
 
@@ -144,7 +144,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Azerbaycan Türkçesi |  |  |  | düşün |  |  |  |  |
 | Kıpçak kolu | Tatarca |  | uyla |  |  |  |  |  |  |
 | Kıpçak kolu | Başkurtça |  | uyla |  |  |  |  |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  | oyla |  |  |  |  |  |  |
+| Kıpçak kolu | Kırım Tatarcası |  | oyla |  | tüsün (tercih 0.5) |  |  |  |  |
 | Kıpçak kolu | Karayca |  |  | sağın |  |  |  |  |  |
 | Kıpçak kolu | Kumukça |  | oylaş |  |  |  |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | oyla |  |  |  |  |  |  |
@@ -161,9 +161,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Tuvaca |  |  |  |  |  |  | boda |  |
 | Sibirya kolu | Tofaca |  |  | sağın |  |  |  |  |  |
 | Sibirya kolu | Hakasça |  |  | sağın |  |  |  |  |  |
-| Sibirya kolu | Şorca |  |  |  |  |  | pögün |  |  |
-| Sibirya kolu | Çulımca |  |  |  |  |  | pöögün |  |  |
-| Sibirya kolu | Kuzey Altayca |  |  |  |  | sana |  |  |  |
+| Sibirya kolu | Şorca |  |  |  |  | sanan (tercih 0.5) | pögün |  |  |
+| Sibirya kolu | Çulımca |  |  | sağen (tercih 0.5) |  |  | pöögün |  |  |
+| Sibirya kolu | Kuzey Altayca |  |  | sağın (tercih 0.5) |  | sana |  |  |  |
 
 **Tarihî tanıklar:** Eski Türkçe *sakın*; Kuman-Kıpçakça *sağın*.
 

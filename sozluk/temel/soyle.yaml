@@ -6,7 +6,8 @@ kokler:
 - kok: sözle
   koken: türkçe
   ana_turkce: '*sörᶻlä-'
-  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan
+  kaynak: clauson; wilkens-eski-uygurca; northeuralex; tdk-portal; nisanyan; dankoff-kelly; seyh-suleyman-durgut;
+    apertium; wiktionary-sozluk
   not: Tanıklar sözlük maddesinde (sozluk/kok/sözle.yaml).
   tarihi:
     otk: sözle

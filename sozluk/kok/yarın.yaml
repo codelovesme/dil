@@ -7,7 +7,7 @@ kavramlar:
 - yarin
 etimoloji: Ana Türkçe *yārïn 'sabah, yarın'. Oğuz dillerinde ve Kırım Tatarcasında 'yarın';
   Çuvaşça ıran.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; wilkens-eski-uygurca; clauson
 
 taniklar:
   - dil: otk
@@ -30,6 +30,8 @@ taniklar:
   - {atif: 'useinov2007; apertium-crh.crh.lexc: sözlükte var; tatoeba crh_sentences: 2 kez', bicim: yarın, dil: crh, kaynak: savelyev-turkic; apertium; tatoeba, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1973, radova-karanastas2016', bicim: yarın, dil: gag, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 3557 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: yarın, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: yarın, atif: 'Clauson, madde 2 yarın (Kaş. II 250)', anlam: yarın, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: yarın, atif: 'Clauson, madde 2 yarın (KB 913)', anlam: yarın, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   sty-baraba: yerine ärtän (erte)

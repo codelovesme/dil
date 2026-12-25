@@ -5,10 +5,10 @@ koken: türkçe
 ana_turkce: '*čïkanak'
 kavramlar:
 - dirsek
-etimoloji: Ana Türkçe *čïkanak 'dirsek, ön kol' (Wiktionary, Kırgızca чыканак maddesi; Räsänen s.
-  96, 107 Kırgızca, Kuzey Altayca ve Hakasça biçimleri verir). Kazakça şıntak için Wiktionary aynı
-  kökü yalnız olası sayar.
-kaynak: elegant-lexicon; northeuralex
+etimoloji: Ana Türkçe *čïkanak 'dirsek, ön kol' (Wiktionary, Kırgızca чыканак maddesi; Räsänen s. 96,
+  107; StarLing *čɨkan(ak), Uygurca cäynäk ile). Kazakça şıntak için Wiktionary aynı kökü yalnız olası
+  sayar.
+kaynak: elegant-lexicon; northeuralex; starling; rasanen; wiktionary-madde
 
 taniklar:
   - {dil: alt, bicim: çakanak, yazi: чаканак, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": чаканак', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
@@ -24,6 +24,7 @@ taniklar:
   - {dil: soyot, bicim: şenäk, yazi: шенәк, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": шенәк', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: tyv, bicim: şenek, yazi: шенек, kaynak: elegant-lexicon; apertium, atif: 'Elegant Lexicon, "elbow": шенек; apertium-tyv.tyv.lexc: anlamı "локоть"', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium], anlam: [elegant-lexicon, apertium]}}
   - {dil: ybe, bicim: çikinik, yazi: ɕʰikinik, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "elbow": ɕʰikinik', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
+  - {dil: uig, bicim: cäynäk, yazi: جەينەك, kaynak: elegant-lexicon; starling, atif: 'Elegant Lexicon, "elbow": جەينەك; StarLing turcet, *čɨkan(ak) , Uighur ǯäjnäk', anlam: dirsek, denetim: {durum: dogrulandi, bicim: [elegant-lexicon, starling], anlam: [elegant-lexicon, starling]}}
 
 yok: {}
 tarihi_yok: {}

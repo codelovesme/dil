@@ -45,7 +45,7 @@ kokler:
 - kok: çek
   koken: türkçe
   ana_turkce: '*ček-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; dankoff-kelly; senglah-heyet; toparli-kipcak
   not: Tanıklar sözlük maddesinde (sozluk/kok/çek.yaml).
   bicimler:
     aze: çäk
@@ -54,6 +54,12 @@ kokler:
       bicim: çäk
       miras: true
     tur: çek
+    crh:
+      bicim: çek
+      tercih: 0.5
+    tuk:
+      bicim: çek
+      tercih: 0.5
   tarihi:
     xqa: çek
     qwm: çek

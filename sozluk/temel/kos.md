@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yügür](../kok/yügür.md) | türkçe | 0.34 (*jügür*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~95 milyon (%49, *jügür*) | *yügür- |
+| [yügür](../kok/yügür.md) | türkçe | 0.37 (*jügür*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~95 milyon (%49, *jügür*) | *yügür- |
 | [çap](../kok/çap.md) | türkçe | -0.05 (*çap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~129 milyon (%66, *çap*) | *čap- |
 | [kaç](../kok/kaç.md) | türkçe | -0.40 (*kaç*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~124 milyon (%64, *kaç*) | *kač- |
 | [koş](../kok/koş.md) | türkçe | -0.39 (*koş*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~139 milyon (%72, *koş*) |  |
@@ -32,7 +32,7 @@
 
 - ⚠ *çap* kökünün anlamı bu kavrama sonradan kaymış: en eski anlamı 'vurmak'; 'dörtnala koşmak' ilk kez 15. yüzyılda görülür (Clauson s. 394; Wilkens). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
-**Büyük topluluklarda *jügür* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Özbekçe %0, Uygurca %0, Tuvaca %0, Türkiye Türkçesi %22, Karakalpakça %78, Sahaca %80, Tatarca %82, Sibirya Tatarcası %82, Başkurtça %88, Kazakça %93, Kırgızca %100.
+**Büyük topluluklarda *jügür* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Özbekçe %0, Tuvaca %0, Türkiye Türkçesi %22, Uygurca %38, Karakalpakça %78, Sahaca %80, Tatarca %82, Sibirya Tatarcası %82, Başkurtça %88, Kazakça %93, Kırgızca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -72,15 +72,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yöger | yöger | yöger | yöger |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | yüger | yüger | yüger | yüger |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yüger | yüger | yüger | yüger |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *çap* (çap) | *çap* (çap) | *çap* (çap) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | çap | çap | çap |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | çap | çap | çap | çap |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *çap* (çap) | yuvur | *çap* (çap) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | çap | yuvur | çap |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | çap | *çap* (çap) | çap | çap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çap | çap | çap | çap |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | çap | çap | çap | çap |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | çap | *çap* (çap) | çap | çap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çap | çap | çap | çap |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | çap ↑ | çap ↑ | çap ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | çap ↑ | çap ↑ | çap ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | çap | çap | çap |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | çap ↑ | yuvur ↑ | çap ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | çap ↑ | yuvur ↑ | çap ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | çap | *çap* (çap) | çap |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | çap | çap | çap | çap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çap | çap | çap | çap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | çap | çap | çap | çap |
@@ -100,13 +100,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jügür | jügür | jügür | jügür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | dügür | dügür | dügür | dügür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dügür | dügür | dügür | dügür |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *çop* (çap) | *çop* (çap) | *çop* (çap) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | çop | çop | çop | çop |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *çop* (çap) | yügrä | *çop* (çap) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | çop | *çop* (çap) | çop | çop |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çop | çop | çop | çop |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | çap | çap | çap |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | çap | çap | çap | çap |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | çap | yügrä | çap |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | çap | *çap* (çap) | çap | çap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çap | çap | çap | çap |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | çap ↑ | çap ↑ | çap ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | çap ↑ | yügrä ↑ | çap ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | çügür | çügür | *süür* (yügür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | süür | süür | süür |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | süür | süür | süür | süür |
@@ -147,17 +147,17 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Tatarca |  | yöger |  |  |  |  |  |  |
 | Kıpçak kolu | Başkurtça |  | yüger |  |  |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  |  | çap |  |  |  |  |  |
-| Kıpçak kolu | Karayca |  |  | çap |  |  |  |  |  |
+| Kıpçak kolu | Karayca |  | yuvur (tercih 0.5) | çap |  |  |  |  |  |
 | Kıpçak kolu | Kumukça |  |  | çap |  |  |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  |  | çap |  |  |  |  |  |
 | Kıpçak kolu | Kazakça |  | jügir |  |  |  |  |  |  |
 | Kıpçak kolu | Karakalpakça |  | juwır |  |  |  |  |  |  |
-| Kıpçak kolu | Nogayca |  |  | şap |  |  |  |  |  |
+| Kıpçak kolu | Nogayca |  | yuvır (tercih 0.5) | şap |  |  |  |  |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | yögir |  |  |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  | jügür |  |  |  |  |  |  |
 | Kıpçak kolu | Güney Altayca |  | dügür |  |  |  |  |  |  |
 | Karluk kolu | Özbekçe |  |  | çop |  |  |  |  |  |
-| Karluk kolu | Uygurca |  |  | çap |  |  |  |  |  |
+| Karluk kolu | Uygurca |  | yügrä (tercih 0.5) | çap |  |  |  |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | süür |  |  |  |  |  |  |
 | Sibirya kolu | Dolganca |  | hüür |  |  |  |  |  |  |
 | Sibirya kolu | Tuvaca |  |  |  |  |  |  |  | mañna |

@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [kumursga](../kok/kumursga.md) | türkçe | 0.52 (*kumurska*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~113 milyon (%58, *kumırska*) | *kumursga |
-| [karınca](../kok/karınca.md) | türkçe | -0.23 (*karınca*) | Tatarca %0 | Oğuz kolu (2 hat) | ~146 milyon (%75, *karınca*) |  |
+| [karınca](../kok/karınca.md) | türkçe | -0.20 (*karınca*) | Tatarca %0 | Ortak Türkçe (2 hat) | ~146 milyon (%75, *karınca*) |  |
 | [çumalı](../kok/çumalı.md) | türkçe | -0.22 (*çumoli*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~106 milyon (%55, *çömüli*) |  |
 
 **Büyük topluluklarda *kumurska* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Özbekçe %0, Uygurca %0, Tuvaca %72, Sahaca %75, Tatarca %78, Başkurtça %78, Kırım Tatarcası %91, Kumukça %91, Kazakça %95, Karakalpakça %95, Karaçay-Malkarca %97, Kırgızca %100.
@@ -138,7 +138,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Salarca |  | kumuska |  |  |
 | Kıpçak kolu | Tatarca |  | kırmıska |  |  |
 | Kıpçak kolu | Başkurtça |  | kırmıska |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  | kımırska |  |  |
+| Kıpçak kolu | Kırım Tatarcası |  | kımırska | karınca (tercih 0.5) |  |
 | Kıpçak kolu | Karayca |  | kumurska |  |  |
 | Kıpçak kolu | Kumukça |  | xomursğa |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | kumursxa |  |  |

@@ -5,7 +5,7 @@
 - **Anlam:** serçe
 - **Köken:** belirsiz
 - **Kavramlar:** [serce](../temel/serce.yaml)
-- **Etimoloji:** Kaşgarlı'nın Oğuzca saydığı seçe 'serçe'. Clauson (s. 795) seç- fiilinden türemiş olabileceğini söyler; Wiktionary Soğdcadan alıntı sayar, Nişanyan İranî bir dilden alıntıyı güçlü olasılık görür. Kaynaklar kök dilinde ayrıldığı için belirsiz yazıldı.
+- **Etimoloji:** Kökeni tartışmalı. Türkçe sayanlar: ESTJa (VII 267-268: *särčä, Oğuz ve Çuvaş dillerine özgü; İran dillerine Türkçeden geçmiştir), StarLing (*serče), Clauson (s. 795: seç- fiilinden olabilir). Soğdca ya da başka bir İran dilinden alıntı sayanlar: Wiktionary (Soğdca sycy 'serçe') ve Nişanyan. Räsänen (s. 412) kaynak dili söylemez. Kaynaklar ayrıldığı için belirsiz yazıldı. Kaşgarlı Oğuzca seçe biçimini verir.
 - **En eski tanık:** 11. yy
 
 ## Kapsam

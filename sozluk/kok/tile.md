@@ -15,7 +15,6 @@
 |---|---|---|---|
 | [ara-](../temel/ara.md) | Ana Türkçe tahmini | tile | tile |
 | [iste-](../temel/iste.md) | Ana Türkçe tahmini | tile | tile |
-| [sor-](../temel/sor.md) | Ana Türkçe tahmini | tile | tile |
 
 ## Kapsam
 

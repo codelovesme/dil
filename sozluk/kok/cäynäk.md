@@ -4,7 +4,6 @@
 
 - **Anlam:** dirsek
 - **Köken:** belirsiz
-- **Kavramlar:** [dirsek](../temel/dirsek.yaml)
 - **Etimoloji:** Uygurca cäynäk 'dirsek'. Kökeni baktığımız kaynaklarda bulunamadı.
 - **En eski tanık:** günümüz
 

@@ -2,44 +2,46 @@
 kok: odun
 anlam: '"odun"'
 koken: türkçe
+ana_turkce: '*ōtïn'
 kavramlar:
 - odun
-etimoloji: Eski Türkçe otuñ 'yakacak odun' (Clauson s. 60; Wilkens; Dankoff ve Kelly, madde 79). Yapısı
-  bu çalışmada araştırılmadı.
-kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly
+etimoloji: Eski Türkçe otuñ 'yakacak odun' (Clauson s. 60; Wilkens; Dankoff ve Kelly, madde 79). Wiktionary
+  Ana Türkçe *ōtïn kurar ve *ōt 'ateş' ile birleştirir. Bugün hemen bütün kollarda 'yakacak odun' (Savelyev
+  ve Robbeets).
+kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; dankoff-kelly; wiktionary-ana-turkce
 
 taniklar:
   - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, bicim: otuñ, kaynak: clauson; wilkens-eski-uygurca, atif: 'Clauson s. 60; Wilkens 2021, madde otuŋ', anlam: yakacak odun, denetim: {durum: dogrulandi, bicim: [clauson, wilkens-eski-uygurca], anlam: [clauson, wilkens-eski-uygurca]}}
   - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, bicim: otuñ, kaynak: clauson; dankoff-kelly, atif: 'Clauson s. 60; Dankoff & Kelly 1985, dizin, madde otuŋ 79', anlam: yakacak odun, denetim: {durum: dogrulandi, bicim: [clauson, dankoff-kelly], anlam: [clauson, dankoff-kelly]}}
   - {atif: 'baskakov1977, iz1992; apertium-tur.tur.lexc: sözlükte var; tatoeba tur_sentences: 83 kez; UD_Turkish-BOUN/IMST: baş biçim', bicim: odun, dil: tur, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: sty-baraba, bicim: otın, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: odın, kaynak: savelyev-turkic, atif: baskakov1947, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: aze, bicim: odun, kaynak: savelyev-turkic, atif: 'gusejnov1941, sirliyev1951, tagiyev2006', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: utın, kaynak: savelyev-turkic, atif: 'uraksin1996, uraksin2005', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: crh, bicim: odun, kaynak: savelyev-turkic, atif: useinov2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: gag, bicim: odun, kaynak: savelyev-turkic, atif: 'baskakov1973, radova-karanastas2016', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaa, bicim: otın, kaynak: savelyev-turkic, atif: 'baskakov1958, baskakov1967', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: krc, bicim: otun, kaynak: savelyev-turkic, atif: 'tenisev1989, sujuncev1965', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: otun, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: otın, kaynak: savelyev-turkic, atif: 'bektaev1995, bekturov2001, sauranbaev1954', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kjh, bicim: odıñ, kaynak: savelyev-turkic, atif: 'baskakov1953, cankov1961, subrakova2006', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: klj, bicim: huotun, kaynak: savelyev-turkic, atif: doerfer1980, not: 'Savelyev hu:otun yazar.', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kir, bicim: otun, kaynak: savelyev-turkic, atif: 'judakhin1985, judakhin1957', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: clw, bicim: oduñ, kaynak: savelyev-turkic, atif: savelyev2015, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: otın, kaynak: savelyev-turkic, atif: 'baskakov1963, baskakov1956, kapajev2007', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: slr, bicim: otın, kaynak: savelyev-turkic, atif: tenisev1976, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: ybe, bicim: otun, kaynak: savelyev-turkic, atif: 'malov1957, tenisev1966', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: cjs, bicim: oduñ, kaynak: savelyev-turkic, atif: kurpesko-tannagaseva1993, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tat, bicim: utın, kaynak: savelyev-turkic, atif: 'dmitrijev1955, osmanov1966', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: odun, kaynak: savelyev-turkic, atif: 'baskakov1968, khamzajev1968', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uig, bicim: otun, kaynak: savelyev-turkic, atif: nadzip1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: uzb, bicim: otin, kaynak: savelyev-turkic, atif: 'awde2002, kary-nijazov1941, koscanov1983', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: chv, bicim: vută, kaynak: savelyev-turkic, atif: 'asmarin1928, savelyev2011', denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  sty-baraba: yerine ağaç (ığaç)
   atv: yerine ağaş (ığaç)
-  alt: yerine ağaş (ığaç)
-  aze: yerine ağac (ığaç)
-  bak: yerine ağas (ığaç)
-  chv: yerine yıvăş (ığaç)
-  crh: yerine ağaç (ığaç)
-  gag: yerine aaç (ığaç)
-  kaa: yerine ağaş (ığaç)
-  krc: yerine ağaç (ığaç)
-  kdr: yerine ağaç (ığaç)
-  kaz: yerine ağaş (ığaç)
-  kjh: yerine ağas (ığaç)
-  klj: yerine hağaç (ığaç)
-  kir: yerine jığaç (ığaç)
   kum: yerine ağaç (ığaç)
-  clw: yerine aaç (ığaç)
-  nog: yerine ağaş (ığaç)
-  slr: yerine ağaç (ığaç)
-  ybe: yerine yığaş (ığaç)
-  cjs: yerine ağaş (ığaç)
-  tat: yerine ağaç (ığaç)
-  tuk: yerine ağaç (ığaç)
   tyv: yerine ıyaş (ığaç)
-  uig: yerine yağaç (ığaç)
-  uzb: yerine yoğoç (ığaç)
   dlg: yerine mas (mas)
   sah: yerine mas (mas)
   kim: yerine neş (neş)

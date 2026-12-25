@@ -5,7 +5,7 @@
 - **Anlam:** Ak, beyaz.
 - **İngilizce:** white
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ak](../kok/ak.md) | türkçe | 0.73 (*ak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~161 milyon (%83, *ak*) | *āk |
-| [ürüñ](../kok/ürüñ.md) | türkçe | -0.21 (*ürüñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~58 milyon (%30, *ürüñ*) | *ürüŋ |
+| [ak](../kok/ak.md) | türkçe | 0.78 (*ak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~161 milyon (%83, *ak*) | *āk |
+| [ürüñ](../kok/ürüñ.md) | türkçe | -0.20 (*ürüñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~58 milyon (%30, *ürüñ*) | *ürüŋ |
 | [şură](../kok/şură.md) | türkçe | -0.37 (*şură*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şură*) |  |
 | beyaz | alıntı:ar | seçilemez | | | |  |
 
@@ -95,7 +95,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ak | ak | ak | ak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ak | ak | ak | ak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ak | ak | ak | ak |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | ok | ok | ok |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | ak | ak | ok |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | ok | ok | ok | ok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ok | ok | ok | ok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | ak | ak | ak |  |
@@ -162,5 +162,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Çulımca |  | akvus |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  | ak |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *ürüñ*; Kuman-Kıpçakça *ak*.
+**Tarihî tanıklar:** Eski Türkçe *ürüñ*; Karahanlıca *ak*; Karahanlıca *ürüñ*; Kuman-Kıpçakça *ak*.
 

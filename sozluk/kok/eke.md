@@ -9,6 +9,12 @@
 - **Etimoloji:** Eski Türkçe eke 'abla; babanın küçük kız kardeşi'. Orta çağda yerini Moğolca egeçi aldı (Clauson, eke:). Aile seslenme sözü.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [abla](../temel/abla.md) | Ana Türkçe tahmini | eke | eke |
+
 ## Kapsam
 
 **seviye 0 · diller 19/40 · ağızlar 0/89 · duraklar 3/7 · tanık 8 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓1 ◐7**

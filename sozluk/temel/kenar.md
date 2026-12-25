@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kıdığ](../kok/kıdığ.md) | türkçe | 0.25 (*kıdığ*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~102 milyon (%53, *kırıy*) | *kïdïg |
+| [kıdığ](../kok/kıdığ.md) | türkçe | 0.30 (*kıdığ*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~102 milyon (%53, *kırıy*) | *kïdïg |
 | [çet](../kok/çet.md) | türkçe | 0.20 (*çet*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~140 milyon (%72, *çet*) |  |
 | [kırağ](../kok/kırağ.md) | türkçe | -0.44 (*kırağ*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *kırağ*) |  |
 | kenar | alıntı:fa | seçilemez | | | |  |
 
-**Büyük topluluklarda *kıdığ* biçiminin anlaşılırlığı:** Azerbaycan Türkçesi %0, Türkmence %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Özbekçe %0, Uygurca %0, Türkiye Türkçesi %40, Çuvaşça %60, Karaçay-Malkarca %80, Kumukça %80, Sahaca %85, Tuvaca %100.
+**Büyük topluluklarda *kıdığ* biçiminin anlaşılırlığı:** Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Uygurca %0, Özbekçe %34, Başkurtça %35, Türkiye Türkçesi %40, Tatarca %40, Çuvaşça %60, Karaçay-Malkarca %80, Kumukça %80, Sahaca %85, Tuvaca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -39,10 +39,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | xĕrĕ | xĕrĕ | *xĕrĕ* (kıdığ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | xĕrĕ | xĕrĕ | xĕrĕ | xĕrĕ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xĕrĕ | xĕrĕ | xĕrĕ | xĕrĕ |
-| &nbsp;&nbsp;**Ortak Türkçe** | *çet* (çet) | kıdığ | çet |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | çet ↑ | kıdığ ↑ | çet ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | çet ↑ | kıdığ ↑ | çet ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *kıyı* (kıdığ) | kıyı | *kırağ* (kırağ) |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kıdığ | kıdığ | çet |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kıdığ ↑ | kıdığ ↑ | çet ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kıdığ ↑ | kıdığ ↑ | çet ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | kıyı | kıyı | *kırağ* (kırağ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *kırağ* (kırağ) | kıyı | kırağ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | *kıyı* (kıdığ) | kıyı | *kıyı* (kıdığ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | kıyı | kıyı | kıyı | kenar |
@@ -61,11 +61,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çet | çet | çet | çet |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | çet ↑ | çet ↑ | çet ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | kırğı | kırğı | *kırğı* (kıdığ) | kırğı |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | çet | *çete* (çet) | çet |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | çit | çit | çit |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | çit | çit | çit | çit |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *çet* (çet) | *çete* (çet) | çet |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | çit | *kırıy* (kıdığ) | çit |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | çit | *çit* (çet) | çit | çit |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çit | çit | çit | çit |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | sit | sit | sit | sit |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | sit | *sit* (çet) | sit | sit |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sit | sit | sit | sit |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *kıyır* (kıdığ) | *kırıy* (kıdığ) | *kırıy* (kıdığ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *çet* (çet) | kırıy | *çet* (çet) |  |
@@ -95,14 +95,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çet | çet | çet | çet |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *kırı* (kıdığ) | kırı | *kırı* (kıdığ) | kırı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kırı | kırı | kırı | kırı |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | çet | *çet* (çet) | çet |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *çet* (çet) | *çet* (çet) | çet |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | çet | çet | çet | çet |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çet | çet | çet | çet |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | çät | çät | çät |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | çät | çät | çät | çät |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çät | çät | çät | çät |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | çät ↑ | çät ↑ | çät ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *kıdığ* (kıdığ) | kıdığ | *kıdığ* (kıdığ) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | kıdığ | kıdığ | *kıdığ* (kıdığ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | kıtıı | kıtıı | kıtıı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | kıtıı | kıtıı | kıtıı | kıtıı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kıtıı | kıtıı | kıtıı | kıtıı |
@@ -137,8 +137,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Azerbaycan Türkçesi |  |  |  | kırağ |  |
 | Oğuz kolu | Türkmence |  |  | çet |  |  |
 | Oğuz kolu | Salarca |  | kırğı |  |  |  |
-| Kıpçak kolu | Tatarca |  |  | çit |  |  |
-| Kıpçak kolu | Başkurtça |  |  | sit |  |  |
+| Kıpçak kolu | Tatarca |  | kırıy (tercih 0.5) | çit |  |  |
+| Kıpçak kolu | Başkurtça |  | kır (tercih 0.5) | sit |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  |  | çet |  |  |
 | Kıpçak kolu | Karayca |  | kırıy |  |  |  |
 | Kıpçak kolu | Kumukça |  | kırıy |  |  |  |
@@ -149,7 +149,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | çit |  |  |
 | Kıpçak kolu | Kırgızca |  |  | çet |  |  |
 | Kıpçak kolu | Güney Altayca |  | kırı |  |  |  |
-| Karluk kolu | Özbekçe |  |  | çet |  |  |
+| Karluk kolu | Özbekçe |  | kirğok (tercih 0.5) | çet |  |  |
 | Karluk kolu | Uygurca |  |  | çät |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | kıtıı |  |  |  |
 | Sibirya kolu | Dolganca |  | kırıı |  |  |  |

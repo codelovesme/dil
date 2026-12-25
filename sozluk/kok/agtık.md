@@ -5,7 +5,7 @@
 - **Anlam:** torun
 - **Köken:** belirsiz
 - **Kavramlar:** [torun](../temel/torun.yaml)
-- **Etimoloji:** Okunan kaynaklar kökenini vermiyor.
+- **Etimoloji:** Sevortyan (I, ağtık maddesi) Türkmence agtık, Kazakça aktık, Çağatayca axtık, Karakalpakça aklık biçimlerini Eski Türkçe atı 'torun' ile aynı maddede verir, ama türeyişini açıklamaz. Kırgız, Kazak ve Tatar biçimleri 'son' demektir. Köken bu yüzden açık bırakıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

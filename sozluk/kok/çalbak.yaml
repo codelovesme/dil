@@ -11,11 +11,11 @@ taniklar:
   - {atif: 'baskakov1953, cankov1961, subrakova2006', bicim: çalbax, dil: kjh, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: savelyev2015, bicim: çalbak, dil: clw, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: kurpesko-tannagaseva1993, bicim: çalbak, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: sty-baraba, bicim: yalbırsak, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: yalbax, kaynak: savelyev-turkic, atif: baskakov1947, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  sty-baraba: yerine käñ (keñ)
   atv: yerine keñ (keñ)
-  alt: yerine keñ (keñ)
   aze: yerine geniş (keñ)
   bak: yerine kiñ (keñ)
   crh: yerine keñ (keñ)

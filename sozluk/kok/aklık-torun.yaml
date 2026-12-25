@@ -4,8 +4,8 @@ anlam: torun
 koken: belirsiz
 kavramlar:
 - torun
-etimoloji: Okunan kaynaklar kökenini vermiyor; Türkmence agtyk ile ilişkisi araştırılmadı.
-kaynak: apertium
+etimoloji: Sevortyan (I, ağtık maddesi) Türkmence agtık ile aynı maddede verir, ama türeyişini açıklamaz.
+kaynak: apertium; estja
 
 taniklar:
   - {dil: kaa, bicim: aklık, yazi: aqlıq, kaynak: apertium, atif: 'apertium-kaa.kaa.lexc: sözlükte var; apertium-uzb-kaa: nevara → aqlıq', denetim: {durum: kismen, bicim: [apertium]}}

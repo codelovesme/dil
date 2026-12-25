@@ -5,7 +5,7 @@
 - **Anlam:** Delik.
 - **İngilizce:** hole
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [teşik](../kok/teşik.md) | türkçe | 0.45 (*teşik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~153 milyon (%79, *deşik*) | *teĺik |
 | [delik](../kok/delik.md) | türkçe | -0.35 (*delik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *delik*) | *tel-ik |
-| [üt](../kok/üt.md) | türkçe | -0.24 (*üyt*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *üyt*) | *üt |
+| [üt](../kok/üt.md) | türkçe | -0.21 (*üt*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~57 milyon (%30, *üt*) | *üt |
 | [teplük](../kok/teplük.md) | türkçe | -0.44 (*teplük*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *teplük*) |  |
 | [xayağas](../kok/xayağas.md) | türkçe | -0.41 (*xayağas*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *xayağas*) |  |
 | [şătăk](../kok/şătăk.md) | türkçe | -0.37 (*şătăk*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şătăk*) |  |
@@ -104,7 +104,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | töşük | töşük | töşük | töşük |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | töşük | töşük | töşük | töşük |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | töşük ↑ | töşük ↑ | töşük ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tejik | *üüt* (üt) | *üüt* (üt) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tejik | *üt* (üt) | *üt* (üt) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *xayağas* (xayağas) | *xayağas* (xayağas) | üüt |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | xayağas | xayağas | *xayağas* (xayağas) | xayağas |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xayağas | xayağas | xayağas | xayağas |
@@ -115,10 +115,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | dejik | dejik | dejik |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | dejik | dejik | dejik | dejik |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dejik | dejik | dejik | dejik |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | dejik ↑ | dejik ↑ | dejik ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | dejik ↑ | dejik ↑ | dejik ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | dejik ↑ | dejik ↑ | dejik ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | dejik ↑ | dejik ↑ | dejik ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | *üt* (üt) | *üt* (üt) | *üt* (üt) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | üt | üt | üt | üt |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | üt ↑ | üt ↑ | üt ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | üt ↑ | üt ↑ | üt ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | tejik | tejik | tizek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | tizek | tizek | tizek | tizek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tizek | tizek | tizek | tizek |
@@ -158,8 +158,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Dolganca |  |  |  | üüt |  |  |  |
 | Sibirya kolu | Sarı Uygurca |  |  | telık |  |  |  |  |
 | Sibirya kolu | Tuvaca |  | dejik |  |  |  |  |  |
-| Sibirya kolu | Hakasça |  | tizek |  |  |  |  |  |
-| Sibirya kolu | Şorca |  | tejik |  |  |  |  |  |
+| Sibirya kolu | Tofaca |  |  |  | üt |  |  |  |
+| Sibirya kolu | Hakasça |  | tizek |  | üt (tercih 0.5) |  |  |  |
+| Sibirya kolu | Şorca |  | tejik |  | üt (tercih 0.5) |  |  |  |
 | Sibirya kolu | Çulımca |  |  |  | üdük |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  | tejik |  |  |  |  |  |
 

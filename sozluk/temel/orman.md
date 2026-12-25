@@ -23,9 +23,9 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [orman](../kok/orman.md) | türkçe | 0.42 (*orman*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~179 milyon (%92, *orman*) |  |
-| [ığaç](../kok/ığaç.md) | türkçe | -0.18 (*ağaş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *ağaç*) |  |
+| [ığaç](../kok/ığaç.md) | türkçe | -0.18 (*ağaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%45, *ağaç*) | *ïgač |
 | [arığ](../kok/arığ.md) | türkçe | -0.27 (*arığ*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~77 milyon (%39, *arığ*) |  |
-| [tağ](../kok/tağ.md) | türkçe | -0.46 (*daa*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~110 milyon (%57, *daa*) |  |
+| [tağ](../kok/tağ.md) | türkçe | -0.46 (*daa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~110 milyon (%57, *daa*) | *tāg |
 | [mas](../kok/mas.md) | türkçe | -0.48 (*mas*) | Çuvaşça %0 | Dolganca (1 hat) | ~0 milyon (%0, *mas*) |  |
 | [neş](../kok/neş.md) | türkçe | -0.49 (*neş*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *neş*) |  |
 | [tıa](../kok/tıa.md) | türkçe | -0.39 (*tıa*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *tıa*) |  |

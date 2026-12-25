@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *čāk
 - **Köken:** belirsiz
 - **Kavramlar:** [zaman](../temel/zaman.yaml)
-- **Etimoloji:** Kaynaklar kök dilinde ayrılıyor. Clauson (s. 404) 'zaman' anlamındaki çağ'ı Moğolcadan alıntı sayar (Moğol çağından önce Türkçede yok, ö:d'ün yerini almış); çak 'tam, tıpkı' ise öz Türkçedir. StarLing yalnız -ğ'li Çağatayca, Uygurca ve Tofaca biçimleri Moğolcadan sayar, ötekilerin çoğunu Ana Türkçe *čiāk'e bağlar. Wiktionary Ana Türkçe *čāk kurar.
+- **Etimoloji:** Kaynaklar kök dilinde ayrılıyor. Moğolca sayan: Clauson (s. 403-404: 'zaman' anlamındaki çağ Moğol çağından önce Türkçede yok, ö:d'ün yerini almış; çak 'tam' ise öz Türkçe). Türkçe sayanlar: Räsänen (s. 95: *čāk 'zaman, ölçü', Çuvaşça biçimle; Moğolca čag ile karşılaştırır), StarLing (*čiāk) ve Wiktionary (*čāk); StarLing yalnız -ğ'li Çağatayca, Uygurca ve Tofaca biçimleri Moğolcadan sayar.
 - **En eski tanık:** 9. yy
 
 ## Kapsam

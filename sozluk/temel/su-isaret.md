@@ -5,7 +5,7 @@
 - **Anlam:** Uzaktaki ya da az önce sözü edilen şeyi gösterir.
 - **İngilizce:** that (demonstrative)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
+- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
 
 ## Dört hedef
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ol](../kok/ol.md) | türkçe | 0.94 (*ol*) | Çuvaşça %35 | Ana Türkçe (2 hat) | ~172 milyon (%89, *o*) | *ol |
-| [şol](../kok/şol.md) | türkçe | 0.13 (*şol*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~175 milyon (%90, *şu*) | *oš ol |
-| [tigi](../kok/tigi.md) | türkçe | -0.34 (*tege*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~47 milyon (%24, *tigi*) | *te |
+| [ol](../kok/ol.md) | türkçe | 0.95 (*ol*) | Çuvaşça %35 | Ana Türkçe (2 hat) | ~172 milyon (%89, *o*) | *ol |
+| [şol](../kok/şol.md) | türkçe | 0.09 (*şol*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~175 milyon (%90, *şu*) | *oš ol |
+| [tigi](../kok/tigi.md) | türkçe | -0.35 (*tege*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~47 milyon (%24, *tigi*) | *te |
 | [şav](../kok/şav.md) | belirsiz | seçilemez | | | |  |
 | [bili](../kok/bili.md) | belirsiz | seçilemez | | | |  |
 
-**Büyük topluluklarda *ol* biçiminin anlaşılırlığı:** Çuvaşça %35, Sahaca %50, Özbekçe %62, Uygurca %62, Gagavuzca %75, Azerbaycan Türkçesi %75, Irak Türkmencesi %75, Türkiye Türkçesi %75, Kırgızca %81, Tatarca %88, Başkurtça %88, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Tuvaca %100.
+**Büyük topluluklarda *ol* biçiminin anlaşılırlığı:** Çuvaşça %35, Sahaca %50, Özbekçe %62, Uygurca %62, Gagavuzca %75, Azerbaycan Türkçesi %75, Irak Türkmencesi %75, Türkiye Türkçesi %75, Kırgızca %81, Tatarca %88, Başkurtça %88, Sibirya Tatarcası %88, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Tuvaca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -72,8 +72,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | ol | ol | ol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | ol | *şu* (şol) | ol | şu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | şu | ol | şu |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | ol ↑ | ol ↑ | ol ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol ↑ | ol ↑ | ol ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | ol | ol | ol | ol |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | ol ↑ | ol ↑ | ol ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | ol ↑ | ol ↑ | ol ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | ol | ol | ol |  |
@@ -88,8 +88,9 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | sol | ol | sol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | ol | *sol* (şol) | ol | sol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | sol | ol | sol |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ol ↑ | ol ↑ | ol ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol ↑ | ol ↑ | ol ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ul | ul | ul |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ul ↑ | ul ↑ | ul ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | ul | ul | ul | ul |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | ol | ol | al |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | al | *oşol* (şol) | al | oşol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | al | oşol | al | oşol |
@@ -108,7 +109,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ol | iti | ol | bili |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | ol | ol | ol |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | ol ↑ | ol ↑ | ol ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | ol | ol | ol | ol |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | ol | ol | ol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | ol | ol | ol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | ol | ol | ol | ol |
@@ -144,17 +145,20 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Tatarca |  | ul | şul | tege (tercih 0.5) |  |  |
 | Kıpçak kolu | Başkurtça |  | ul | şul | tege (tercih 0.5) |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  | ol | şu |  |  |  |
+| Kıpçak kolu | Karayca |  | ol |  |  |  |  |
 | Kıpçak kolu | Kumukça |  | ol | şu (tercih 0.5) |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | ol |  |  |  |  |
 | Kıpçak kolu | Kazakça |  | ol | sol |  |  |  |
 | Kıpçak kolu | Karakalpakça |  | ol | sol |  |  |  |
 | Kıpçak kolu | Nogayca |  | ol | sol |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | ul |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  | al | oşol | tigi (tercih 0.5) |  |  |
 | Kıpçak kolu | Güney Altayca |  | ol |  | tigi (tercih 0.5) |  |  |
 | Karluk kolu | Özbekçe |  | u | şu |  |  |  |
 | Karluk kolu | Uygurca |  | u | şu (tercih 0.5) |  |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  | ol (tercih 0.5) |  | iti (tercih 0.5) |  | bili |
 | Sibirya kolu | Dolganca |  | ol |  | iti (tercih 0.5) |  |  |
+| Sibirya kolu | Sarı Uygurca |  | ol |  |  |  |  |
 | Sibirya kolu | Tuvaca |  | ol |  | döö (tercih 0.5) |  |  |
 | Sibirya kolu | Tofaca |  | ol |  | tee (tercih 0.5) |  |  |
 | Sibirya kolu | Hakasça |  | ol |  |  |  |  |

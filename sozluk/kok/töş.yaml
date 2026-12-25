@@ -15,30 +15,30 @@ taniklar:
   - {atif: kurpesko-tannagaseva1993, bicim: töş, dil: cjs, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'rassadin1971, rassadin2005', bicim: töş, dil: kim, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var', bicim: tüös, dil: sah, kaynak: savelyev-turkic; apertium, yazi: түөс, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
+  - {dil: sty-baraba, bicim: tüş, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: töş, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: töş, kaynak: savelyev-turkic, atif: baskakov1947, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: aze, bicim: döş, kaynak: savelyev-turkic, atif: gusejnov1941;sirliyev1951;tagiyev2006, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: bak, bicim: tüş, kaynak: savelyev-turkic, atif: uraksin1996;uraksin2005, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: krc, bicim: töş, kaynak: savelyev-turkic, atif: tenisev1989;sujuncev1965, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: töş, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kaz, bicim: tös, kaynak: savelyev-turkic, atif: bektaev1995;bekturov2001;sauranbaev1954, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kum, bicim: töş, kaynak: savelyev-turkic, atif: adzijev1992;bammatov1960;bammatov1969, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: ybe, bicim: tos, kaynak: savelyev-turkic, atif: malov1957;tenisev1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tat, bicim: tüş, kaynak: savelyev-turkic, atif: dmitrijev1955;osmanov1966, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: döş, kaynak: savelyev-turkic, atif: baskakov1968;khamzajev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  atv: yerine kögüs (kögüz)
-  alt: yerine kögüs (kögüz)
-  aze: yerine köks (kögüz)
   crh: yerine köküs (kögüz)
   gag: yerine güüs (kögüz)
   kjh: yerine kögĕs (kögüz)
   klj: yerine kies (kögüz)
-  ybe: yerine gös (kögüz)
   tur: yerine göğüs (kögüz)
-  sty-baraba: yerine kökräk (kökrek)
-  bak: yerine kükräk (kökrek)
   chv: yerine kăkăr (kökrek)
   kaa: yerine kökürek (kökrek)
-  krc: yerine kökürek (kökrek)
-  kdr: yerine kökräk (kökrek)
-  kaz: yerine kökirek (kökrek)
   kir: yerine kökürök (kökrek)
-  kum: yerine kökürek (kökrek)
   nog: yerine kökirek (kökrek)
   slr: yerine küpräx (kökrek)
-  tat: yerine kükräk (kökrek)
-  tuk: yerine kükrek (kökrek)
   uig: yerine kökräk (kökrek)
   uzb: yerine kökrak (kökrek)
 tarihi_yok: {}

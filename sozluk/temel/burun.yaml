@@ -48,6 +48,7 @@ kokler:
     ybe: kañrık
 - kok: tumşuk
   koken: türkçe
+  ana_turkce: '*tumšuk'
   kaynak: savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/tumşuk.yaml).
   bicimler:

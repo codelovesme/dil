@@ -27,7 +27,7 @@
 | [yasa](../kok/yasa.md) | türkçe | -0.13 (*yasa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~111 milyon (%57, *yasa*) | *yasa- |
 | [işle](../kok/işle.md) | türkçe | -0.43 (*eşlä*) | Çuvaşça %0 | Başkurtça (1 hat) | ~67 milyon (%34, *eşlä*) |  |
 | [oñor](../kok/oñor.md) | türkçe | -0.40 (*oñor*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *oñor*) |  |
-| [yap](../kok/yap.md) | türkçe | -0.47 (*yap*) | Çuvaşça %0 | Kırım Tatarcası (1 hat) | ~105 milyon (%54, *yap*) |  |
+| [yap](../kok/yap.md) | türkçe | -0.47 (*yap*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~105 milyon (%54, *yap*) | *yap- |
 | [tu](../kok/tu.md) | türkçe | -0.37 (*tu*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tu*) |  |
 | [şa](../kok/şa.md) | türkçe | -0.45 (*şa*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *şa*) |  |
 

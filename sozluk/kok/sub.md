@@ -13,9 +13,8 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [ırmak](../temel/irmak.md) | En çok topluluğun kullandığı | suw | suw |
-| [su](../temel/su.md) | En çok topluluğun kullandığı | suw | suw |
-| [ırmak](../temel/irmak.md) | Ana Türkçe tahmini | su | su |
+| [ırmak](../temel/irmak.md) | En çok topluluğun kullandığı | suw | **suv** |
+| [su](../temel/su.md) | En çok topluluğun kullandığı | suw | **suv** |
 | [su](../temel/su.md) | Ana Türkçe tahmini | sub | sub |
 | [su](../temel/su.md) | En çok kişinin anladığı | su | su |
 

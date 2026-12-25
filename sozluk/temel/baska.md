@@ -24,8 +24,8 @@
 |---|---|---|---|---|---|---|
 | [başka](../kok/başka.md) | türkçe | 0.47 (*başka*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~187 milyon (%96, *başka*) | *baĺka |
 | [adın](../kok/adın.md) | türkçe | -0.23 (*atın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *atın*) | *adïn |
-| [özge](../kok/özge.md) | türkçe | -0.35 (*öske*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~62 milyon (%32, *öske*) |  |
-| [art](../kok/art.md) | türkçe | -0.41 (*artı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~77 milyon (%40, *artı*) |  |
+| [özge](../kok/özge.md) | türkçe | -0.33 (*özge*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~55 milyon (%28, *özge*) |  |
+| [art](../kok/art.md) | türkçe | -0.41 (*artı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~77 milyon (%40, *artı*) | *art- |
 | [urăx](../kok/urăx.md) | türkçe | -0.37 (*urăx*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *urăx*) |  |
 | [iieza](../kok/iieza.md) | türkçe | -0.44 (*iieza*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *iieza*) |  |
 
@@ -111,11 +111,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | atın | atın | atın | atın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Sibirya | *öske* (özge) | pasxa | *öske* (özge) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sarı Uygurca | öske ↑ | pasxa ↑ | öske ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | öske | başka | öske |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | öske | *öske* (özge) | öske |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sayan | öske | *öske* (özge) | öske |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bozkır Sayan | öske | öske | öske |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvaca | öske | öske | öske | öske |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öske | öske | öske | öske |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | *başka* (başka) | başka | *başka* (başka) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tayga Sayan | *başka* (başka) | *başka* (başka) | *başka* (başka) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | başka | başka | başka | başka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | başka ↑ | başka ↑ | başka ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | başka ↑ | başka ↑ | başka ↑ |  |
@@ -145,7 +145,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Başkurtça |  | başka |  |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  | başka |  |  |  |  |  |
 | Kıpçak kolu | Karayca |  | baska |  |  |  |  |  |
-| Kıpçak kolu | Kumukça |  | başğa |  |  |  |  |  |
+| Kıpçak kolu | Kumukça |  | başğa |  | özge (tercih 0.5) |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | başxa |  |  |  |  |  |
 | Kıpçak kolu | Kazakça |  | baska |  |  |  |  |  |
 | Kıpçak kolu | Karakalpakça |  | baska |  |  |  |  |  |
@@ -158,11 +158,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Sahaca (Yakutça) |  |  | atın |  |  |  |  |
 | Sibirya kolu | Dolganca |  |  | atın |  |  |  |  |
 | Sibirya kolu | Tuvaca |  |  |  | öske |  |  |  |
-| Sibirya kolu | Tofaca |  | başka |  |  |  |  |  |
+| Sibirya kolu | Tofaca |  | başka |  | öske (tercih 0.5) |  |  |  |
 | Sibirya kolu | Hakasça |  | pasxa |  |  |  |  |  |
 | Sibirya kolu | Şorca |  | paşka |  |  |  |  |  |
 | Sibirya kolu | Çulımca |  | paska |  |  |  |  |  |
-| Sibirya kolu | Kuzey Altayca |  |  |  |  | artan |  |  |
+| Sibirya kolu | Kuzey Altayca |  |  |  | öskö (tercih 0.5) | artan |  |  |
 
 **Tarihî tanıklar:** Eski Türkçe *adın*; Karahanlıca *adın*; Kuman-Kıpçakça *özge*.
 

@@ -40,7 +40,7 @@ kokler:
 - kok: çıkanak
   koken: türkçe
   ana_turkce: '*čïkanak'
-  kaynak: elegant-lexicon; northeuralex
+  kaynak: elegant-lexicon; northeuralex; starling; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/çıkanak.yaml).
   bicimler:
     alt: çakanak
@@ -56,6 +56,7 @@ kokler:
     soyot: şenäk
     tyv: şenek
     ybe: çikinik
+    uig: cäynäk
 - kok: çavsa
   koken: belirsiz
   kaynak: northeuralex; elegant-lexicon
@@ -81,12 +82,6 @@ kokler:
   not: Tanıklar sözlük maddesinde (sozluk/kok/zäñgiçä.yaml).
   bicimler:
     kmz: zäñgiçä
-- kok: cäynäk
-  koken: belirsiz
-  kaynak: elegant-lexicon
-  not: Tanıklar sözlük maddesinde (sozluk/kok/cäynäk.yaml).
-  bicimler:
-    uig: cäynäk
 - kok: bilek
   koken: türkçe
   kaynak: clauson; dankoff-kelly; elegant-lexicon

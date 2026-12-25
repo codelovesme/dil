@@ -7,7 +7,7 @@ kavramlar:
 - gece
 etimoloji: Ana Türkçe *tün 'gece'. Kıpçak ve Sibirya dillerinin asıl 'gece' kelimesi; Oğuz'da
   'dün' kelimesine (tün + kün) kaynaklık etmiş.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; wilkens-eski-uygurca; clauson
 
 taniklar:
   - dil: qwm
@@ -45,6 +45,9 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim; ASJP UYGHUR: tin', bicim: tün, dil: uig, kaynak: savelyev-turkic; apertium; universal-dependencies; asjp, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: 'afanasjev1968, pekarskij1907, sleptsov1972; apertium-sah.sah.lexc: sözlükte var; tatoeba sah_sentences: 2 kez; UD_Yakut-YKTDT: baş biçim; ASJP SAKHA_2: tin', bicim: tüün, dil: sah, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies; asjp, yazi: түүн, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies, asjp], anlam: [savelyev-turkic, asjp]}}
   - {atif: dmitrijeva1981, bicim: tön, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: tün, atif: 'Clauson 1972, madde 1 tün; Kaş. I 339', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: tün, atif: 'Clauson 1972, madde 1 tün; KB 39, 2314', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: tün, atif: 'Clauson 1972, madde 1 tün; Vel. 224, San. 186v', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   aze: yerine gecä (keçe)

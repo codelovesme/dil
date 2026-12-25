@@ -6,7 +6,8 @@ kokler:
 - kok: ol
   koken: türkçe
   ana_turkce: '*ol'
-  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal
+  kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; northeuralex; tdk-portal; elegant-lexicon;
+    yeni-tarama-sozlugu; dankoff-kelly; savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/ol.yaml).
   tarihi:
     otk: ol
@@ -51,6 +52,9 @@ kokler:
     kjh: ol
     cjs: ol
     atv: ol
+    sty-baraba: ul
+    kdr: ol
+    ybe: ol
 - kok: şol
   koken: türkçe
   ana_turkce: '*oš ol'
@@ -80,7 +84,7 @@ kokler:
 - kok: tigi
   koken: türkçe
   ana_turkce: '*te'
-  kaynak: wiktionary-ana-turkce
+  kaynak: wiktionary-ana-turkce; savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/tigi.yaml).
   bicimler:
     bak:

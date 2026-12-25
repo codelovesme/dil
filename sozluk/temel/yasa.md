@@ -27,8 +27,8 @@
 | [tiril](../kok/tiril.md) | türkçe | -0.45 (*tiril*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~97 milyon (%50, *tiril*) |  |
 | [yerle](../kok/yerle.md) | türkçe | -0.49 (*çerlä*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *çerlä*) |  |
 | [purăn](../kok/purăn.md) | türkçe | -0.36 (*purăn*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *purăn*) |  |
-| [olur](../kok/olur.md) | türkçe | -0.39 (*olor*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *olor*) |  |
-| [yat](../kok/yat.md) | türkçe | -0.41 (*dat*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~69 milyon (%36, *tat*) |  |
+| [olur](../kok/olur.md) | türkçe | -0.39 (*olor*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *olor*) | *olur- |
+| [yat](../kok/yat.md) | türkçe | -0.41 (*dat*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~69 milyon (%36, *tat*) | *yat- |
 
 **Büyük topluluklarda *yaşa* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %0, Tatarca %88, Başkurtça %88, Karakalpakça %88, Sibirya Tatarcası %88, Karaçay-Malkarca %94, Kırgızca %94, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Özbekçe %100, Uygurca %100.
 

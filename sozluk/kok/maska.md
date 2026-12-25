@@ -6,15 +6,15 @@
 - **Ana Türkçe:** *baska
 - **Köken:** türkçe
 - **Kavramlar:** [cekic](../temel/cekic.yaml)
-- **Etimoloji:** bas- 'basmak' fiilinden (Tatarintsev, маска maddesi, Radloff'a dayanarak); aynı madde Ana Türkçe *basqa kurulduğunu bildirir. Eski Türkçe bazgan 'demirci çekici' (Clauson s. 390; Dankoff ve Kelly, madde 220) ile de karşılaştırılır.
-- **En eski tanık:** günümüz
+- **Etimoloji:** bas- 'basmak' fiilinden (Tatarintsev, маска maddesi, Radloff'a dayanarak); aynı madde Ana Türkçe *basqa kurulduğunu bildirir. Räsänen (s. 64) da bas- fiilini soru işaretiyle önerir. StarLing Kâşgarlı'nın basu 'balyoz' sözünü Özbekçe baska, Hakasça pasxa ve Altayca maska ile tek kökte toplar (*basu-); Clauson (s. 372) basu'yu da bas- fiilinden getirir, ama eki ayrıdır. Eski Türkçe bazgan 'demirci çekici' (Clauson s. 390; Dankoff ve Kelly, madde 220) aynı fiilden başka bir türevdir.
+- **En eski tanık:** 11. yy
 
 ## Kapsam
 
-**seviye 0 · diller 4/40 · ağızlar 0/89 · duraklar 0/7 · tanık 4 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓2 ◐2**
+**seviye 0 · diller 4/40 · ağızlar 0/89 · duraklar 1/7 · tanık 5 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓3 ◐2**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
-- ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
+- ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
 - · Volga Bulgarcası, 10-14. yy
 - ✗ Harezm ve Altın Orda Türkçesi, 13-14. yy
 - ✗ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy
@@ -26,6 +26,18 @@
 Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca, Balkan Gagavuz Türkçesi, Azerbaycan Türkçesi, Irak Türkmencesi (Kerkük), Kaşkayca, Türkmence, Horasan Türkçesi, Salarca, Tatarca, Başkurtça, Kırım Tatarcası, Karayca, Kırımçakça, Urumca, Kumukça, Karaçay-Malkarca, Kazakça, Karakalpakça, Nogayca, Sibirya Tatarcası, Kırgızca, Özbekçe, Uygurca, İli Türkçesi, Sahaca (Yakutça), Dolganca, Sarı Uygurca, Tofaca, Duhaca (Tsaatan), Soyotça, Çulımca, Fuyu Kırgızcası, Kuzey Altayca.
 
 **Denetim** (ILKELER §12): ✓ doğrulandı (biçim en az iki bağımsız kaynakta, anlam en az birinde) · ◑ kısmen (yalnız biçim ya da dolaylı kanıt) · ◐ tek kaynak · ✗ çelişki (kaynaklar çelişiyor, çözülmedi) · ⚠ doğrulanmadı (yapay zekânın kendi bilgisinden yazıldı, `kaynak: bilgi`; kanıt sayılmaz).
+
+## Zaman çizelgesi
+
+| Yüzyıl | Dil / boy | Yer | Biçim | Yazı | Metin | Kaydeden | Kaynak | Denetim |
+|---|---|---|---|---|---|---|---|---|
+| 11. yy | Karahanlıca |  | **basu** |  | Dîvânu Lugâti't-Türk | Kâşgarlı Mahmud | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [starling](../../kaynaklar/KAYNAKLAR.md#starling) — Clauson s. 372, madde basu: (Kaş. III 224); StarLing turcet, *basu- | ✓ doğrulandı |
+
+🌍 yabancı gözlemcinin ya da Türkçe olmayan bir dilde yazılmış sözlüğün kaydı.
+
+Notlar:
+
+- 11. yy, Karahanlıca: Bir ağızda, tek yerde geçer; eki maska'nınkinden ayrıdır.
 
 ## Yaşayan diller ve ağızlar
 
@@ -42,3 +54,5 @@ Tanığı olmayan diller: Çuvaşça, Halaçça, Türkiye Türkçesi, Gagavuzca,
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık
 - [Tatarintsev — Tuvacanın etimolojik sözlüğü (2000-)](../../kaynaklar/KAYNAKLAR.md#tatarintsev-tuvaca) — 1 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 1 tanık
+- [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 1 tanık
+- [StarLing — Türk etimoloji veritabanı (Starostin, Dybo, Mudrak)](../../kaynaklar/KAYNAKLAR.md#starling) — 1 tanık

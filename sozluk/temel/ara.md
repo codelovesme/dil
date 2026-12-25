@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeyi bulmaya çalışmak.
 - **İngilizce:** seek, look for
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,20 +22,20 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ara](../kok/ara.md) | türkçe | -0.18 (*ara*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%80, *ara*) | *ārka- |
-| [izle](../kok/izle.md) | türkçe | 0.05 (*izle*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~131 milyon (%68, *izde*) |  |
-| [iste](../kok/iste.md) | türkçe | -0.23 (*iste*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~58 milyon (%30, *iste*) |  |
+| [ara](../kok/ara.md) | türkçe | -0.19 (*ara*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%80, *ara*) | *ārka- |
+| [izle](../kok/izle.md) | türkçe | 0.09 (*izle*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~131 milyon (%68, *izde*) |  |
+| [iste](../kok/iste.md) | türkçe | -0.24 (*iste*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~46 milyon (%23, *iste*) |  |
 | [aktar](../kok/aktar.md) | türkçe | -0.41 (*axtar*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~122 milyon (%63, *axtar*) | *agtar- |
-| [kıdır](../kok/kıdır.md) | türkçe | -0.26 (*kıdır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~109 milyon (%56, *kidir*) | *kıdır- |
-| [tile](../kok/tile.md) | türkçe | -0.15 (*tile*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *tile*) | *tile- |
-| [kördöö](../kok/kördöö.md) | türkçe | -0.39 (*kördöö*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kördöö*) |  |
+| [kıdır](../kok/kıdır.md) | türkçe | -0.27 (*kıdır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~109 milyon (%56, *kidir*) | *kıdır- |
+| [tile](../kok/tile.md) | türkçe | -0.17 (*tile*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *tile*) | *tile- |
+| [kördöö](../kok/kördöö.md) | türkçe | -0.40 (*kördöö*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kördöö*) |  |
 | [gözle](../kok/gözle.md) | türkçe | -0.42 (*gözle*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *gözle*) |  |
 | [bedre](../kok/bedre.md) | belirsiz | seçilemez | | | |  |
 | [şıra](../kok/şıra.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ **Canlandırma:** *izle* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
-**Büyük topluluklarda *izle* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Irak Türkmencesi %0, Türkmence %0, Kırım Tatarcası %0, Sibirya Tatarcası %0, Sahaca %0, Tuvaca %0, Uygurca %78, Tatarca %84, Başkurtça %84, Kazakça %88, Kırgızca %88, Özbekçe %94, Kumukça %100, Karaçay-Malkarca %100, Karakalpakça %100.
+**Büyük topluluklarda *izle* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Irak Türkmencesi %0, Türkmence %0, Kırım Tatarcası %0, Sahaca %0, Tuvaca %0, Sibirya Tatarcası %19, Uygurca %78, Tatarca %84, Başkurtça %84, Kazakça %88, Kırgızca %88, Özbekçe %94, Kumukça %100, Karaçay-Malkarca %100, Karakalpakça %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -68,7 +68,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | gözle | gözle | gözle | gözle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | gözle | gözle | gözle | gözle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | gözle ↑ | gözle ↑ | gözle ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | ara ↑ | ara ↑ | ara ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *iştä* (izle) | *iştä* (izle) | *iştä* (izle) | iştä |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | izle | *izle* (izle) | *izde* (izle) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | ezlä | ezlä | ezlä |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | ezlä | ezlä | ezlä | ezlä |
@@ -88,15 +88,16 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izle | izle | izle | izle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | izle | izle | izle | izle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izle | izle | izle | izle |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | izle | izle | izde |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | izde | izle | izde |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | izde | izde | izde | izde |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izde | izde | izde | izde |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | izle | izle | izle | izle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izle | izle | izle | izle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | izle | izle | izle | izle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izle | izle | izle | izle |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | *estä* (iste) | *estä* (iste) | *estä* (iste) | estä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | estä | estä | estä | estä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | *estä* (iste) | istä | *estä* (iste) | estä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | estä | *estä* (iste) | estä | estä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | *istä* (izle) | istä | *istä* (izle) | istä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | izde | izde | izde |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | izde | izde | izde | izde |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izde | izde | izde | izde |
@@ -132,8 +133,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | tilӓ | tilӓ | tilӓ | tilӓ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tilӓ | tilӓ | tilӓ | tilӓ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | tile ↑ | tile ↑ | tile ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | tile ↑ | tile ↑ | tile ↑ | pedre |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tile ↑ | tile ↑ | tile ↑ | pedre |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | *iste* (izle) | *iste* (izle) | *iste* (izle) | pedre |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | iste | iste | iste | pedre |
 
 ## Dillerdeki biçimler
 
@@ -145,6 +146,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Azerbaycan Türkçesi |  | ara |  |  | axtar |  |  |  |  |  |  |
 | Oğuz kolu | Irak Türkmencesi (Kerkük) |  | ara |  |  |  |  |  |  |  |  |  |
 | Oğuz kolu | Türkmence |  |  |  |  |  |  |  |  | gözle |  |  |
+| Oğuz kolu | Salarca |  |  | iştä |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Tatarca |  |  | ezlä |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Başkurtça |  |  | ezlä |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  | ara |  |  |  | kıdır (tercih 0.5) |  |  |  |  |  |
@@ -156,6 +158,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Karakalpakça |  |  | izle |  |  | kıdır (tercih 0.5) |  |  |  |  |  |
 | Kıpçak kolu | Nogayca |  |  | izle |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Sibirya Tatarcası |  |  |  | estä |  |  |  |  |  |  |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı |  | istä |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Kırgızca |  |  | izde |  |  |  |  |  |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  |  |  |  |  |  |  |  | bedre |  |
 | Karluk kolu | Özbekçe |  |  | izla |  |  | kidir |  |  |  |  |  |
@@ -170,7 +173,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Hakasça |  |  |  | iste |  |  | tile |  |  |  |  |
 | Sibirya kolu | Şorca |  |  |  |  |  |  | tile |  |  |  |  |
 | Sibirya kolu | Çulımca |  |  |  |  |  |  | tilӓ |  |  |  |  |
-| Sibirya kolu | Kuzey Altayca |  |  |  |  |  |  |  |  |  | pedre |  |
+| Sibirya kolu | Kuzey Altayca |  |  | iste (tercih 0.5) |  |  |  |  |  |  | pedre |  |
 
 **Tarihî tanıklar:** Eski Türkçe *iste*; Eski Türkçe *tile*; Karahanlıca *arka*; Karahanlıca *iste*; Karahanlıca *tile*; Kuman-Kıpçakça *izde*; Eski Anadolu Türkçesi *iste*; Harezm Türkçesi ve Çağatayca *ara*.
 

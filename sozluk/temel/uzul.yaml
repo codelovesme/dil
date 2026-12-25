@@ -108,8 +108,8 @@ kokler:
   bicimler:
     chv: kulyan
 - kok: xafa
-  koken: belirsiz
-  kaynak: northeuralex; apertium
+  koken: alıntı:fa
+  kaynak: northeuralex; apertium; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/xafa.yaml).
   bicimler:
     uzb: xafa

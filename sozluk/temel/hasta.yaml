@@ -10,8 +10,6 @@ kokler:
     northeuralex
   not: Tanıklar sözlük maddesinde (sozluk/kok/ağrığ.yaml).
   tarihi:
-    otk: ağrığ
-    chg: ağrığ
     qwm: ağrık
   bicimler:
     tat: avıru
@@ -68,7 +66,7 @@ kokler:
       tercih: 0.25
 - kok: sırkav
   koken: belirsiz
-  kaynak: wiktionary-sozluk; apertium; northeuralex
+  kaynak: wiktionary-sozluk; apertium; northeuralex; estja; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/sırkav.yaml).
   bicimler:
     tuk: sırkaw

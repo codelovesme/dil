@@ -24,7 +24,8 @@ kokler:
     uig: tünügün
 - kok: keçe
   koken: türkçe
-  kaynak: savelyev-turkic
+  ana_turkce: '*kēčä'
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; northeuralex; wiktionary-ana-turkce; dankoff-kelly
   not: Tanıklar sözlük maddesinde (sozluk/kok/keçe.yaml).
   bicimler:
     bak: kisä

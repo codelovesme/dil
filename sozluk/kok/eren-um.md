@@ -5,7 +5,7 @@
 - **Anlam:** umut bağlamak
 - **Köken:** belirsiz
 - **Kavramlar:** [um](../temel/um.yaml)
-- **Etimoloji:** Wiktionary Sahaca eren-'i erey sözüne bağlar; onun kökeni gösterilmemiş.
+- **Etimoloji:** Wiktionary Sahaca eren- 'umut bağlamak' fiilini erey 'sıkıntı, eziyet' sözüne, onu da Moğolca *eregü sözüne bağlar. Fiil ile ad arasındaki anlam bağı açıklanmaz ve ikinci bir kaynak bulunamadı; bu yüzden belirsiz yazıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam

@@ -1,11 +1,12 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: xafa
 anlam: üzgün
-koken: belirsiz
+koken: alıntı:fa
 kavramlar:
 - uzul
-etimoloji: Kökeni gösteren kaynak okunmadı; Özbekçe xafa ile Kazakça kapa aynı söz sayıldı.
-kaynak: northeuralex; apertium
+etimoloji: Farsça xafa 'boğulmuş, sıkılmış' (Wiktionary, Kazakça қапа ve Farsça خفه maddeleri). Özbekçe
+  xafa 'üzgün'; Kazakça ve Kırım Tatarcası kapalan- 'üzülmek' aynı sözden sayıldı, bu son eşleme bizimdir.
+kaynak: northeuralex; apertium; wiktionary-madde
 
 taniklar:
   - {dil: uzb, bicim: xafa, kaynak: northeuralex, atif: NorthEuraLex 556_sad, anlam: üzgün, denetim: {durum: tek-kaynak, bicim: [northeuralex], anlam: [northeuralex]}}

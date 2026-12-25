@@ -39,7 +39,7 @@ kokler:
   koken: türkçe
   ana_turkce: '*takï'
   kaynak: clauson; wilkens-eski-uygurca; wiktionary-ana-turkce; tdk-portal; nisanyan; northeuralex; apertium;
-    dankoff-kelly; abuska-guzeldir; starling; wiktionary-sozluk
+    dankoff-kelly; abuska-guzeldir; starling; wiktionary-sozluk; savelyev-turkic
   not: Tanıklar sözlük maddesinde (sozluk/kok/takı.yaml).
   bicimler:
     tur:

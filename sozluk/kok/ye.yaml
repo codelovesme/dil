@@ -7,7 +7,7 @@ kavramlar:
 - ye
 etimoloji: 'Ana Türkçe *yē- (uzun ē: Halaççada iz). Baştaki y- dillere göre j-, c-, ç-, t-
   ve Çuvaşçada ş- olur (je-, çi-, ti-, şi-).'
-kaynak: savelyev-turkic; wiktionary-ana-turkce
+kaynak: savelyev-turkic; wiktionary-ana-turkce; clauson; wilkens-eski-uygurca
 
 taniklar:
   - dil: tur
@@ -38,17 +38,24 @@ taniklar:
   - {atif: 'harrison2002, mongus1988, tenisev1968; apertium-tyv.tyv.lexc: sözlükte var', bicim: çi, dil: tyv, kaynak: savelyev-turkic; apertium, not: Ayrıca çemne- 'yemek yemek'., yazi: чи-, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium], anlam: [savelyev-turkic]}}
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', bicim: yi, dil: uig, kaynak: savelyev-turkic; apertium; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; UD_Uzbek-UzUDT/UT: baş biçim', bicim: ye, dil: uzb, kaynak: savelyev-turkic; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, universal-dependencies], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ye, atif: 'Clauson s. 869-870, madde yé- (Tonyukuk 8; Irk Bitig 17)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ye, atif: 'Wilkens 2021, madde ye- (''essen, verzehren'')', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: ye, atif: 'Clauson s. 870, madde yé- (Kaş. III 67)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Kutadgu Bilig, kaynak: clauson, bicim: ye, atif: 'Clauson s. 870, madde yé- (KB 164, 279, 913)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: clauson, bicim: ye, atif: 'Clauson s. 870, madde yé- (Kom. CCG)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: qwm, yer: Memlük Mısırı, yuzyil: 14, metin: Kitâbu'l-İdrâk, kaydeden: Ebû Hayyân, yabanci: true, kaynak: clauson, bicim: ye, atif: 'Clauson s. 870, madde yé- (İd. 90)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: chg, yuzyil: 15-19, metin: Çağatayca metinler (Clauson'a göre), kaynak: clauson, bicim: ye, atif: 'Clauson s. 870, madde yé- (Vel. 413; San. 352v)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: sty-baraba, bicim: ye, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: alt, bicim: yi, kaynak: savelyev-turkic, atif: baskakov1947, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: nog, bicim: ye, kaynak: savelyev-turkic, atif: baskakov1963;baskakov1956;kapajev2007, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
-  sty-baraba: yerine aşa (aşa)
-  alt: yerine ajan (aşa)
   bak: yerine aşa (aşa)
   crh: yerine aşa (aşa)
   dlg: yerine ahaa (aşa)
   krc: yerine aşa (aşa)
   kdr: yerine asa (aşa)
   kum: yerine aşa (aşa)
-  nog: yerine aşa (aşa)
   tat: yerine aşa (aşa)
   sah: yerine ahaa (aşa)
 tarihi_yok: {}

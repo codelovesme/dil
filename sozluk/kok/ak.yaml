@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*āk'
 kavramlar:
 - ak
-etimoloji: Ana Türkçe *āk. Neredeyse bütün dillerde; Azerbaycan ağ, Özbek ok, Hakas ax. Türkiye
-  Türkçesinde Arapça beyaz yaygınlaşmış.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman
+etimoloji: 'Ana Türkçe *āk (Wiktionary: ''ak, beyaz''). Clauson''a göre asıl anlamı hayvan donunun rengidir,
+  genel ''beyaz'' için ürüñ kullanılırdı (1 a:k; Orhun yazıtlarında ak at, ak adgır). DLT I 81: Oğuzlar
+  her beyaz şeye ak der, öbür Türkler yalnız ata. Bugün neredeyse bütün dillerde ''beyaz''.'
+kaynak: savelyev-turkic; wiktionary-ana-turkce; gronbech-kuman; clauson
 
 taniklar:
   - dil: qwm
@@ -55,6 +56,8 @@ taniklar:
   - {atif: 'nadzip1968; apertium-uig.uig.lexc: sözlükte var; tatoeba uig_sentences: 20 kez; UD_Uyghur-UDT: baş biçim', bicim: ak, dil: uig, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: 'awde2002, kary-nijazov1941, koscanov1983; apertium-uzb.uzb.lexc: sözlükte var; tatoeba uzb_sentences: 2 kez; UD_Uzbek-UzUDT/UT: baş biçim', bicim: ok, dil: uzb, kaynak: savelyev-turkic; apertium; tatoeba; universal-dependencies, denetim: {durum: dogrulandi, bicim: [savelyev-turkic, apertium, tatoeba, universal-dependencies], anlam: [savelyev-turkic]}}
   - {atif: dmitrijeva1981, bicim: ak, dil: sty-baraba, kaynak: savelyev-turkic, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: ak, atif: 'Clauson 1972, madde 1 a:k; Kül Tigin D 35-36', anlam: 'at donu: ak, kır', kavram_disi: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
+  - {dil: xqa, yuzyil: 11, metin: Dîvânu Lugâti't-Türk, kaydeden: Kâşgarlı Mahmud, kaynak: clauson, bicim: ak, atif: 'Clauson 1972, madde 1 a:k; Kaş. I 81', anlam: beyaz (Oğuzca); at donu (öbür Türkler), denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
 
 yok:
   klj: yerine hürün (ürüñ)

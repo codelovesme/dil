@@ -18,6 +18,7 @@ taniklar:
   - {dil: cjs, bicim: tura, yazi: тура, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''city'' maddesinin çeviri tablosu; Wiktionary, ''town'' maddesinin çeviri tablosu', anlam: şehir, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
   - {dil: atv, bicim: tura, yazi: тура, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''тура'' maddesi', anlam: şehir; ev, denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
   - {dil: sty, bicim: tora, yazi: тора, kaynak: wiktionary-sozluk, atif: 'Wiktionary, ''city'' maddesinin çeviri tablosu', anlam: şehir, not: 'Wiktionary (тура) bu sözleri Rusça tura ''kule''den alıntı sayar; Clauson 2 tura ''siper, sığınak'' sözünün devamı sayar. Çelişki kökün bütün ''şehir'' tanıklarını ilgilendirir.', denetim: {durum: tek-kaynak, bicim: [wiktionary-sozluk], anlam: [wiktionary-sozluk]}}
+  - {dil: atv, bicim: tura, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok:
   sty-baraba: yerine ü (eb)

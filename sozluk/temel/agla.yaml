@@ -45,6 +45,9 @@ kokler:
   bicimler:
     clw: sıkta
     sty-baraba: sıkta
+    atv:
+      bicim: sıkta
+      tercih: 0.5
 - kok: ıtaa
   koken: türkçe
   kaynak: savelyev-turkic

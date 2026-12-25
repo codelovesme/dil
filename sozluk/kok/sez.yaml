@@ -7,7 +7,7 @@ kavramlar:
 - duy
 etimoloji: 'Clauson: asıl anlamı ''düşünmek'' ya da ''kuşkulanmak'' görünür, bugün ''hissetmek, anlamak''
   (s. 861). 13. yüzyıldan önce yalın fiil tanığı vermez.'
-kaynak: clauson; northeuralex
+kaynak: clauson; northeuralex; savelyev-turkic
 
 taniklar:
   - {dil: qwm, yuzyil: 14, metin: Codex Cumanicus, bicim: sez, kaynak: clauson, atif: 'Clauson s. 861 (CCI, CCG)', yer: Kırım ve Deşt-i Kıpçak, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), yabanci: true, denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
@@ -26,6 +26,11 @@ taniklar:
   - {dil: uig, bicim: säz, yazi: سەز, kaynak: apertium; universal-dependencies, atif: 'apertium-uig.uig.lexc: sözlükte var; UD_Uyghur-UDT: baş biçim', denetim: {durum: kismen, bicim: [apertium, universal-dependencies]}}
   - {dil: alt, bicim: ses, yazi: сес, kaynak: bilgi, not: 'Doğrulanmadı: biçim bizim bilgimizden.', denetim: {durum: dogrulanmadi}}
   - {dil: chv, bicim: sis, yazi: сис, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''feel'': туй/сис; apertium-chv.chv.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
+  - {dil: atv, bicim: ses, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kdr, bicim: ses, kaynak: savelyev-turkic, atif: baskakov1974, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: kjh, bicim: sizen, kaynak: savelyev-turkic, atif: baskakov1953;cankov1961;subrakova2006, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: cjs, bicim: ses, kaynak: savelyev-turkic, atif: kurpesko-tannagaseva1993, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: tuk, bicim: sız, kaynak: savelyev-turkic, atif: baskakov1968;khamzajev1968, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok: {}
 tarihi_yok: {}

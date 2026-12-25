@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [kök-bitki](../kok/kök-bitki.md) | türkçe | -0.24 (*kök*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~152 milyon (%78, *kök*) | *kȫk |
 | [tamır](../kok/tamır.md) | türkçe | 0.22 (*tamır*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~125 milyon (%64, *tamır*) | *tamïr |
-| [yıltız](../kok/yıltız.md) | türkçe | -0.00 (*yıltıs*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~101 milyon (%52, *ildiz*) | *yïltïz |
+| [yıltız](../kok/yıltız.md) | türkçe | 0.06 (*yiltiz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~101 milyon (%52, *ildiz*) | *yïltïz |
 | [tazıl](../kok/tazıl.md) | türkçe | -0.34 (*tazıl*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~70 milyon (%36, *tazıl*) |  |
 
 - ⚠ **Canlandırma:** *tamır* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
@@ -97,7 +97,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tamır | tamır | tamır | tamır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *tazıl* (tazıl) | *tazıl* (tazıl) | *tazıl* (tazıl) | tazıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tazıl | tazıl | tazıl | tazıl |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *ildiz* (yıltız) | ildiz | *ildiz* (yıltız) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *yiltiz* (yıltız) | yiltiz | *ildiz* (yıltız) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | ildiz | ildiz | ildiz | ildiz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ildiz | ildiz | ildiz | ildiz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *tomur* (tamır) | *tomur* (tamır) | *tomur* (tamır) |  |
@@ -152,7 +152,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Kırgızca |  |  | tamır |  |  |
 | Kıpçak kolu | Güney Altayca |  |  |  |  | tazıl |
 | Karluk kolu | Özbekçe |  |  |  | ildiz |  |
-| Karluk kolu | Uygurca |  |  | tomur |  |  |
+| Karluk kolu | Uygurca |  |  | tomur | yiltiz (tercih 0.5) |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  | silis |  |
 | Sibirya kolu | Dolganca |  |  |  | hilis |  |
 | Sibirya kolu | Sarı Uygurca |  |  |  | yıltıs |  |

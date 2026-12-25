@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`jönät.yaml`](jönät.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** yola çıkarmak, göndermek
-- **Köken:** belirsiz
+- **Köken:** türkçe
 - **Kavramlar:** [gonder](../temel/gonder.yaml)
-- **Etimoloji:** jön 'yön, doğru' sözünden türeme (Apertium Kırgızca жөнөт- biçimini жөнө- 'yola çıkmak' ettirgeni sayar). jön sözünün kökeni denetlenmedi.
+- **Etimoloji:** jön 'yön, doğru' sözünden türeme (Apertium Kırgızca жөнөт- biçimini жөнө- 'yola çıkmak' ettirgeni sayar; ESTJa IV 232-234 yönel- 'yönelmek, yola çıkmak' fiilini verir). jön için Ana Türkçe *jȫn (StarLing) ya da *yȫn (Wiktionary) kurulur; Eski Uygurcada da vardır. StarLing yalnız Özbekçe biçim için Kıpçakçadan ya da Moğolcadan geçmiş olabilir der.
 - **En eski tanık:** günümüz
 
 ## Kapsam

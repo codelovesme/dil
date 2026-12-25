@@ -51,6 +51,18 @@ kokler:
     tyv: ırak
     sah: ıraax
     sty-baraba: ırak
+    atv:
+      bicim: rak
+      tercih: 0.5
+    alt:
+      bicim: ıraak
+      tercih: 0.5
+    gag:
+      bicim: yırak
+      tercih: 0.5
+    uig:
+      bicim: yirak
+      tercih: 0.5
 - kok: kaşık-uzak
   koken: türkçe
   kaynak: savelyev-turkic

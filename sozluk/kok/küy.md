@@ -17,7 +17,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 18 (kaynaklı %100) · kaynak 10 · yabancı kayıt 3 · denetim ✓2 ◑4 ◐12**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 21 (kaynaklı %100) · kaynak 10 · yabancı kayıt 3 · denetim ✓2 ◑4 ◐15**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (3 tanık)
@@ -64,8 +64,11 @@ Notlar:
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
 | Oğuz kolu | Salarca |  | **köy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Karayca |  | **küv** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Karaçay-Malkarca |  | **küy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kırgızca |  | **küy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Güney Altayca |  | **küy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Karluk kolu | Uygurca |  | **köy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | Savelyev soru işaretiyle verir. |
 | Sibirya kolu | Sarı Uygurca |  | **küy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Hakasça |  | **köy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Şorca |  | **köy** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
@@ -78,15 +81,12 @@ Notlar:
 | | Kırım Tatarcası | | — | | | | | kök yok: yerine yan (yan) |
 | | Gagavuzca | | — | | | | | kök yok: yerine yan (yan) |
 | | Karakalpakça | | — | | | | | kök yok: yerine jan (yan) |
-| | Karayca | | — | | | | | kök yok: yerine yan (yan) |
 | | Kazakça | | — | | | | | kök yok: yerine jan (yan) |
-| | Kırgızca | | — | | | | | kök yok: yerine can (yan) |
 | | Kumukça | | — | | | | | kök yok: yerine yan (yan) |
 | | Nogayca | | — | | | | | kök yok: yerine yan (yan) |
 | | Tatarca | | — | | | | | kök yok: yerine yan (yan) |
 | | Türkiye Türkçesi | | — | | | | | kök yok: yerine yan (yan) |
 | | Türkmence | | — | | | | | kök yok: yerine yan (yan) |
-| | Uygurca | | — | | | | | kök yok: yerine yan (yan) |
 | | Özbekçe | | — | | | | | kök yok: yerine yon (yan) |
 | | Tofaca | | — | | | | | kök yok: yerine kıp (kıp) |
 | | Tuvaca | | — | | | | | kök yok: yerine kıp (kıp) |
@@ -95,7 +95,7 @@ Notlar:
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 10 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 13 tanık
 - [Clauson — An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972)](../../kaynaklar/KAYNAKLAR.md#clauson) — 8 tanık
 - [Wilkens — Handwörterbuch des Altuigurischen (2021)](../../kaynaklar/KAYNAKLAR.md#wilkens-eski-uygurca) — 2 tanık
 - [Kâşgarlı Mahmud — Dîvânu Lugâti't-Türk (Ercilasun & Akkoyunlu 2014, TDK)](../../kaynaklar/KAYNAKLAR.md#dlt) — 1 tanık

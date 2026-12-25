@@ -32,7 +32,7 @@ kokler:
 - kok: ür
   koken: türkçe
   ana_turkce: '*ür-'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca; yeni-tarama-sozlugu; dankoff-kelly
   not: Tanıklar sözlük maddesinde (sozluk/kok/ür.yaml).
   tarihi:
     otk: ür
@@ -52,6 +52,18 @@ kokler:
     kim: ür
     tyv: ür
     sah: ür
+    bak:
+      bicim: ör
+      tercih: 0.5
+    kaa:
+      bicim: ürle
+      tercih: 0.5
+    nog:
+      bicim: ür
+      tercih: 0.5
+    tat:
+      bicim: ör
+      tercih: 0.5
 - kok: sok
   koken: türkçe
   ana_turkce: '*sok-'

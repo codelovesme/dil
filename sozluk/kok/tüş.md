@@ -13,6 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
+| [düş-](../temel/dus.md) | En çok topluluğun kullandığı | tüş | tüş |
 | [in-](../temel/in-fiil.md) | En çok topluluğun kullandığı | tüş | tüş |
 | [düş-](../temel/dus.md) | Ana Türkçe tahmini | tüş | tüş |
 | [in-](../temel/in-fiil.md) | Ana Türkçe tahmini | tüş | tüş |
@@ -20,7 +21,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 5/7 · tanık 40 (kaynaklı %100) · kaynak 12 · yabancı kayıt 2 · denetim ✓24 ◑3 ◐13**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 5/7 · tanık 43 (kaynaklı %100) · kaynak 12 · yabancı kayıt 2 · denetim ✓24 ◑3 ◐16**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (2 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (1 tanık)
@@ -68,12 +69,15 @@ Notlar:
 | Kıpçak kolu | Tatarca |  | **töş** | төш | inmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Kıpçak kolu | Başkurtça |  | **töş** | төш | inmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-sozluk](../../kaynaklar/KAYNAKLAR.md#wiktionary-sozluk), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Kıpçak kolu | Kırım Tatarcası |  | **tüş** |  | inmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) | ✓ doğrulandı |  |
+| Kıpçak kolu | Karayca |  | **çüş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kumukça |  | **tüş** | тюш | inmek | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı | StarLing tuş- yazar. |
 | Kıpçak kolu | Karaçay-Malkarca |  | **tüş** | тюш | inmek | [wiktionary-ana-turkce](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
+| Kıpçak kolu | Karaçay-Malkarca |  | **tüş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kazakça |  | **tüs** | түс- |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) | Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi. |
 | Kıpçak kolu | Kazakça |  | **tüs** | түс | inmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Kıpçak kolu | Karakalpakça |  | **tüs** | tús | inmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Kıpçak kolu | Nogayca |  | **tüs** | туьс | inmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
+| Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | **tüş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Kırgızca |  | **tüş** | түш- |  | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ◑ kısmen (biçim) | Biçimin bu dilde kullanıldığı kaynakla doğrulandı; bu kavram anlamında kullanıldığı ayrıca denetlenmedi. |
 | Kıpçak kolu | Kırgızca |  | **tüş** | түш | inmek | [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ✓ doğrulandı |  |
 | Kıpçak kolu | Güney Altayca |  | **tüş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
@@ -91,8 +95,6 @@ Notlar:
 | Sibirya kolu | Hakasça |  | **tüs** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Şorca |  | **tüş** |  | inmek, düşmek | [starling](../../kaynaklar/KAYNAKLAR.md#starling) | ◐ tek kaynak | Tek kaynak. |
 | Sibirya kolu | Kuzey Altayca |  | **tüş** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
-| | Baraba ağzı | | — | | | | | kök yok: yerine yığıl (yıkıl) |
-| | Karayca | | — | | | | | kök yok: yerine yığıl (yıkıl) |
 | | Salarca | | — | | | | | kök yok: yerine yıxıl (yıkıl) |
 | | Çuvaşça | | — | | | | | kök yok: yerine ük (ük) |
 | | Çulımca | | — | | | | | kök yok: yerine añnal (añnal) |
@@ -100,8 +102,8 @@ Notlar:
 ## Kaynakça
 
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 20 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 16 tanık
 - [StarLing — Türk etimoloji veritabanı (Starostin, Dybo, Mudrak)](../../kaynaklar/KAYNAKLAR.md#starling) — 15 tanık
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 13 tanık
 - [Wiktionary — Ana Türkçe (Proto-Turkic) maddeleri](../../kaynaklar/KAYNAKLAR.md#wiktionary-ana-turkce) — 6 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 5 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 5 tanık

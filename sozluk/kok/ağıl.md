@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [köy](../temel/koy-yerlesim.md) | En çok topluluğun kullandığı | aal | **al** |
+| [köy](../temel/koy-yerlesim.md) | En çok topluluğun kullandığı | ovul | ovul |
 | [köy](../temel/koy-yerlesim.md) | En çok kişinin anladığı | avıl | avıl |
 
 ## Kapsam

@@ -11,7 +11,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 0/7 · tanık 5 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓3 ◐2**
+**seviye 0 · diller 27/40 · ağızlar 0/89 · duraklar 0/7 · tanık 17 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓3 ◐14**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -31,37 +31,37 @@ Tanığı olmayan diller: Halaçça, Balkan Gagavuz Türkçesi, Irak Türkmences
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Oğur kolu | Çuvaşça |  | **şinşe** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak | Miras mı ödünç mü olduğu ayrıca incelenmedi. |
 | Oğuz kolu | Türkiye Türkçesi |  | **ince** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba), [universal-dependencies](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) | ✓ doğrulandı |  |
 | Oğuz kolu | Gagavuzca |  | **incä** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
 | Oğuz kolu | Azerbaycan Türkçesi |  | **incä** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
+| Oğuz kolu | Türkmence |  | **inçe** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Tatarca |  | **neçkä** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kırım Tatarcası |  | **ince** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Karayca |  | **inçke** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Karaçay-Malkarca |  | **iñiçke** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Karakalpakça |  | **jiñişke** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Nogayca |  | **yiñişke** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Kıpçak kolu | Kırgızca |  | **içke** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Karluk kolu | Özbekçe |  | **iñiçka** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Karluk kolu | Uygurca |  | **inçike** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Tuvaca |  | **çiñge** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Hakasça |  | **neske** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Sibirya kolu | Kuzey Altayca |  | **çiçke** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Güney Altayca | | — | | | | | kök yok: yerine duka (yuka) |
 | | Başkurtça | | — | | | | | kök yok: yerine yoka (yuka) |
-| | Çuvaşça | | — | | | | | kök yok: yerine şuğa (yuka) |
-| | Kırım Tatarcası | | — | | | | | kök yok: yerine yufka (yuka) |
-| | Karakalpakça | | — | | | | | kök yok: yerine juka (yuka) |
-| | Karaçay-Malkarca | | — | | | | | kök yok: yerine cuka (yuka) |
 | | Kazakça | | — | | | | | kök yok: yerine juka (yuka) |
-| | Hakasça | | — | | | | | kök yok: yerine çuğa (yuka) |
-| | Kırgızca | | — | | | | | kök yok: yerine juka (yuka) |
 | | Çulımca | | — | | | | | kök yok: yerine çuğacaak (yuka) |
-| | Nogayca | | — | | | | | kök yok: yerine yuka (yuka) |
 | | Salarca | | — | | | | | kök yok: yerine yoxpa (yuka) |
 | | Sarı Uygurca | | — | | | | | kök yok: yerine yuka (yuka) |
 | | Şorca | | — | | | | | kök yok: yerine çuğa (yuka) |
-| | Tatarca | | — | | | | | kök yok: yerine yuka (yuka) |
 | | Tofaca | | — | | | | | kök yok: yerine çuğa (yuka) |
-| | Türkmence | | — | | | | | kök yok: yerine yuka (yuka) |
-| | Tuvaca | | — | | | | | kök yok: yerine çuğa (yuka) |
-| | Uygurca | | — | | | | | kök yok: yerine yupka (yuka) |
-| | Özbekçe | | — | | | | | kök yok: yerine yupka (yuka) |
 | | Dolganca | | — | | | | | kök yok: yerine hinnyiges (sinnyiges) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine sinnyiges (sinnyiges) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 5 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 17 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 3 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 2 tanık
 - [Universal Dependencies — işaretlenmiş derlemler (treebank)](../../kaynaklar/KAYNAKLAR.md#universal-dependencies) — 1 tanık

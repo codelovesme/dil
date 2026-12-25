@@ -50,5 +50,14 @@ kokler:
     aze: get
     gag: git
     tur: git
+    bak:
+      bicim: kit
+      tercih: 0.5
+    kdr:
+      bicim: ket
+      tercih: 0.5
+    kaz:
+      bicim: ket
+      tercih: 0.5
 yok: []
 tarihi_yok: []

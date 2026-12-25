@@ -22,11 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yan](../kok/yan.md) | türkçe | 0.45 (*yan*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~186 milyon (%96, *yan*) | *yan- |
-| [küy](../kok/küy.md) | türkçe | 0.00 (*küy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%46, *küy*) | *küy- |
+| [yan](../kok/yan.md) | türkçe | 0.57 (*yan*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~186 milyon (%96, *yan*) | *yan- |
+| [küy](../kok/küy.md) | türkçe | 0.06 (*küy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%46, *küy*) | *küy- |
 | [kıp](../kok/kıp.md) | türkçe | -0.41 (*kıp*) | Çuvaşça %0 | Sayan (2 hat) | ~34 milyon (%18, *kıp*) |  |
 | [umay](../kok/umay.md) | türkçe | -0.41 (*umay*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *umay*) |  |
 | [güdeeriy](../kok/güdeeriy.md) | türkçe | -0.49 (*güdeeriy*) | Çuvaşça %0 | Dolganca (1 hat) | ~0 milyon (%0, *güdeeriy*) |  |
+
+- ⚠ Salarca'daki *küy* biçimi Uygurca'dan ödünç olabilir; kök yaşında sayılmadı.
 
 **Büyük topluluklarda *yan* biçiminin anlaşılırlığı:** Karaçay-Malkarca %0, Sahaca %0, Tuvaca %0, Çuvaşça %71, Özbekçe %88, Kazakça %92, Karakalpakça %92, Kırgızca %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Sibirya Tatarcası %100, Uygurca %100.
 
@@ -62,7 +64,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yan | yan | yan | yan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yan ↑ | yan ↑ | yan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *köy* (küy) | *köy* (küy) | *köy* (küy) | köy |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yan | *yan* (yan) | jan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | yan | *yan* (yan) | yan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yan | yan | yan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yan | yan | yan | yan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yan | yan | yan | yan |
@@ -81,7 +83,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yan | yan | yan | yan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | küy | küy | küy | küy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | küy | küy | küy | küy |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | jan | jan | jan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | yan | yan | jan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | jan | jan | jan | jan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jan | jan | jan | jan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | jan | jan | jan | jan |
@@ -91,18 +93,18 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | yan | yan | yan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yan ↑ | yan ↑ | yan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | yan | yan | yan | yan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | can | *küy* (küy) | can |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | can | *can* (yan) | can | can |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *küy* (küy) | *küy* (küy) | can |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | *can* (yan) | *can* (yan) | can | can |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | can | can | can | can |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *küy* (küy) | küy | *küy* (küy) | küy |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | küy | küy | *küy* (küy) | küy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | küy | küy | küy | küy |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yon | *yon* (yan) | yon |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yan | *yan* (yan) | yon |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | yon | yon | yon | yon |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yon | yon | yon | yon |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | yan | yan | yan |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yan | yan | yan | yan |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | yan | *köy* (küy) | yan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yan | *yan* (yan) | yan | yan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yan | yan | yan | yan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yan ↑ | yan ↑ | yan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yan ↑ | köy ↑ | yan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *küy* (küy) | küy | *umay* (umay) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *umay* (umay) | *güdeeriy* (güdeeriy) | umay |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | umay | *umay* (umay) | umay | umay |
@@ -142,17 +144,17 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Kıpçak kolu | Tatarca |  | yan |  |  |  |  |
 | Kıpçak kolu | Başkurtça |  | yan |  |  |  |  |
 | Kıpçak kolu | Kırım Tatarcası |  | yan |  |  |  |  |
-| Kıpçak kolu | Karayca |  | yan |  |  |  |  |
+| Kıpçak kolu | Karayca |  | yan | küv (tercih 0.5) |  |  |  |
 | Kıpçak kolu | Kumukça |  | yan |  |  |  |  |
 | Kıpçak kolu | Karaçay-Malkarca |  |  | küy |  |  |  |
 | Kıpçak kolu | Kazakça |  | jan |  |  |  |  |
 | Kıpçak kolu | Karakalpakça |  | jan |  |  |  |  |
 | Kıpçak kolu | Nogayca |  | yan |  |  |  |  |
 | Kıpçak kolu | Sibirya Tatarcası | Baraba ağzı | yan |  |  |  |  |
-| Kıpçak kolu | Kırgızca |  | can |  |  |  |  |
+| Kıpçak kolu | Kırgızca |  | can | küy (tercih 0.5) |  |  |  |
 | Kıpçak kolu | Güney Altayca |  |  | küy |  |  |  |
 | Karluk kolu | Özbekçe |  | yon |  |  |  |  |
-| Karluk kolu | Uygurca |  | yan |  |  |  |  |
+| Karluk kolu | Uygurca |  | yan | köy (tercih 0.5) |  |  |  |
 | Sibirya kolu | Sahaca (Yakutça) |  |  |  |  | umay |  |
 | Sibirya kolu | Dolganca |  |  |  |  |  | güdeeriy |
 | Sibirya kolu | Sarı Uygurca |  |  | küy |  |  |  |
@@ -163,5 +165,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Çulımca |  |  | koy |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  |  | küy |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *küy*; Karahanlıca *küy*; Kuman-Kıpçakça *küy*; Harezm Türkçesi ve Çağatayca *küy*.
+**Tarihî tanıklar:** Eski Türkçe *küy*; Karahanlıca *yan*; Karahanlıca *küy*; Kuman-Kıpçakça *yan*; Kuman-Kıpçakça *küy*; Harezm Türkçesi ve Çağatayca *yan*; Harezm Türkçesi ve Çağatayca *küy*.
 

@@ -7,7 +7,7 @@ kavramlar:
 - ara
 etimoloji: iz 'iz' adından izle- (izde-) 'izini sürmek, aramak' (Wiktionary, Türkçe izlemek maddesi).
   Kıpçak ve Karluk dillerinde 'aramak' için günlük kelimedir. Türkmencede isle- 'istemek' olmuştur.
-kaynak: elegant-lexicon; northeuralex
+kaynak: elegant-lexicon; northeuralex; savelyev-turkic
 
 taniklar:
   - {dil: tuk, bicim: isle, kaynak: apertium; tatoeba, atif: 'apertium-tuk.tuk.lexc: anlamı "want"; tatoeba tuk_sentences: 1 kez', denetim: {durum: dogrulandi, bicim: [apertium, tatoeba], anlam: [apertium]}}
@@ -24,6 +24,9 @@ taniklar:
   - {dil: uum, bicim: izde, yazi: издэ, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "seek": издэ', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}
   - {dil: uzb, bicim: izla, kaynak: northeuralex; elegant-lexicon; apertium; universal-dependencies, atif: 'NorthEuraLex ''look for'': izlamoq; Elegant Lexicon, "seek": izla; apertium-uzb.uzb.lexc: sözlükte var; UD_Uzbek-UzUDT/UT: baş biçim', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium, universal-dependencies], anlam: [northeuralex, elegant-lexicon]}}
   - {dil: bak, bicim: ezlä, yazi: эҙлә, kaynak: northeuralex; elegant-lexicon; apertium, atif: 'NorthEuraLex ''look for'': эҙләү; Elegant Lexicon, "seek": эҙлә; apertium-bak.bak.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, elegant-lexicon, apertium], anlam: [northeuralex, elegant-lexicon]}}
+  - {dil: sty-baraba, bicim: istä, kaynak: savelyev-turkic, atif: dmitrijeva1981, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: atv, bicim: iste, kaynak: savelyev-turkic, atif: baskakov1985, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
+  - {dil: slr, bicim: iştä, kaynak: savelyev-turkic, atif: tenisev1976, denetim: {durum: tek-kaynak, bicim: [savelyev-turkic], anlam: [savelyev-turkic]}}
 
 yok: {}
 tarihi_yok: {}

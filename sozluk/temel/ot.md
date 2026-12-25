@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ot-bitki](../kok/ot-bitki.md) | türkçe | 0.31 (*ot*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~178 milyon (%92, *ot*) | *ōt |
+| [ot-bitki](../kok/ot-bitki.md) | türkçe | 0.34 (*ot*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~178 milyon (%92, *ot*) | *ōt |
 | [ölen](../kok/ölen.md) | türkçe | -0.19 (*üläñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~112 milyon (%58, *ölen*) | *ölä-ŋ |
 | [çöp](../kok/çöp.md) | türkçe | -0.31 (*çöp*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~93 milyon (%48, *çöp*) |  |
 | [kurăk](../kok/kurăk.md) | türkçe | -0.37 (*kurăk*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kurăk*) |  |
 
-**Büyük topluluklarda *ot* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Özbekçe %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Kumukça %100, Uygurca %100, Sahaca %100, Tuvaca %100.
+**Büyük topluluklarda *ot* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %0, Başkurtça %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Kırım Tatarcası %50, Özbekçe %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Kumukça %100, Uygurca %100, Sahaca %100, Tuvaca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -141,7 +141,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Oğuz kolu | Salarca |  |  |  | çöp |  |
 | Kıpçak kolu | Tatarca |  |  | ülän |  |  |
 | Kıpçak kolu | Başkurtça |  |  | ülän |  |  |
-| Kıpçak kolu | Kırım Tatarcası |  |  | ölen |  |  |
+| Kıpçak kolu | Kırım Tatarcası |  | ot (tercih 0.5) | ölen |  |  |
 | Kıpçak kolu | Karayca |  | ot |  |  |  |
 | Kıpçak kolu | Kumukça |  | ot |  |  |  |
 | Kıpçak kolu | Kazakça |  |  |  | şöp |  |

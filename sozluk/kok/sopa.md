@@ -3,16 +3,10 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`sopa.yaml`](sopa.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** "sopa"
-- **Köken:** türkçe
+- **Köken:** belirsiz
 - **Kavramlar:** [degnek](../temel/degnek.yaml)
-- **Etimoloji:** sopa; Türkiye Türkçesi ve Gagavuzcada. Kökeni bu çalışmada araştırılmadı.
+- **Etimoloji:** Türkiye Türkçesi, Kırım Tatarcası ve Gagavuzca. Räsänen yalnız anlamını verir, köken göstermez; Sevortyan'ın sözlüğü (7. cilt) Azerbaycan ağızlarındaki zopa ile eşler; Clauson ve Wilkens'te yok.
 - **En eski tanık:** günümüz
-
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [değnek](../temel/degnek.md) | En çok kişinin anladığı | sopa | sopa |
 
 ## Kapsam
 

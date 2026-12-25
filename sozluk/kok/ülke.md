@@ -5,7 +5,7 @@
 - **Anlam:** ülke, bölge
 - **Köken:** belirsiz
 - **Kavramlar:** [ulke](../temel/ulke.yaml)
-- **Etimoloji:** Wiktionary (ülke, өлкө, oʻlka) Ana Türkçe *ül-/*üle- 'bölmek' fiiline bağlar; ama söz Clauson, DLT ve Wilkens'te yok, bizde ilk Çağatay alanında görülüyor ve sesleri diller arasında düzensiz (ü/ö). Bu yüzden köken açık bırakıldı.
+- **Etimoloji:** Kaynaklar ayrılıyor. Räsänen Moğolca ölke 'güney yamaç' sözünden sayar; Doerfer (I, madde 28) Moğolca ölkä 'dağ eteği'nden olabileceğini soru işaretiyle yazar; Sevortyan (I, 629-630) 'belki Moğolca' der. Wiktionary ise Ana Türkçe *üle- 'bölmek' fiiline bağlar. Clauson, DLT ve Wilkens'te yok; Türkçede Moğol çağından sonra görülür.
 - **En eski tanık:** 19. yy
 
 ## Kapsam

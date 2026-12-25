@@ -44,7 +44,7 @@ kokler:
 - kok: bedük
   koken: türkçe
   ana_turkce: '*bedük'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; rasanen; starling; wiktionary-ana-turkce
   not: Tanıklar sözlük maddesinde (sozluk/kok/bedük.yaml).
   bicimler:
     aze: böyük
@@ -56,10 +56,14 @@ kokler:
       miras: true
     ybe: pezik
     tur: büyük
+  tarihi:
+    otk: bedük
+    xqa: bedük
 - kok: ülken
   koken: türkçe
   kaynak: savelyev-turkic; estja; rasanen
-  not: 'Kazakça, Karakalpakça ve Nogayca ülken; uluğ ile ilişkisi tartışmalı. Kökün Türkçe olduğunda kaynaklar birleşir, yapısı tartışmalıdır: ESTJa I (s. 629) *ülük + -e- + -n, Räsänen (s. 520) ülä + -ken.'
+  not: 'Kazakça, Karakalpakça ve Nogayca ülken; uluğ ile ilişkisi tartışmalı. Kökün Türkçe olduğunda kaynaklar
+    birleşir, yapısı tartışmalıdır: ESTJa I (s. 629) *ülük + -e- + -n, Räsänen (s. 520) ülä + -ken.'
   bicimler:
     kaa: ülken
     kaz: ülken
@@ -67,21 +71,24 @@ kokler:
 - kok: çoñ
   koken: alıntı:zh
   kaynak: savelyev-turkic; rasanen; wiktionary-madde
-  not: 'Kırgızca ve Uygurca çoñ. Çince çoŋ (重) sözünden (Räsänen s. 116; Wiktionary). Alıntı olduğu için seçilmez.'
+  not: Kırgızca ve Uygurca çoñ. Çince çoŋ (重) sözünden (Räsänen s. 116; Wiktionary). Alıntı olduğu için
+    seçilmez.
   bicimler:
     kir: çoñ
     uig: çoñ
 - kok: zur
   koken: alıntı:fa
   kaynak: savelyev-turkic; rasanen; wiktionary-madde
-  not: 'Tatarca ve Başkurtça zur. Farsça zūr ''güç'' sözünden (Räsänen s. 532; Wiktionary). Alıntı olduğu için seçilmez.'
+  not: Tatarca ve Başkurtça zur. Farsça zūr 'güç' sözünden (Räsänen s. 532; Wiktionary). Alıntı olduğu
+    için seçilmez.
   bicimler:
     bak: zur
     tat: zur
 - kok: katta
   koken: belirsiz
   kaynak: savelyev-turkic; wiktionary-madde
-  not: 'Özbekçe katta. Wiktionary Çağatayca kättä''yi verir ve İranca olabileceğini yazar; ikinci bir kaynak bulunamadı.'
+  not: Özbekçe katta. Wiktionary Çağatayca kättä'yi verir ve İranca olabileceğini yazar; ikinci bir kaynak
+    bulunamadı.
   bicimler:
     uzb: katta
 yok: []

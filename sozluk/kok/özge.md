@@ -10,7 +10,7 @@
 
 ## Kapsam
 
-**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 4 · yabancı kayıt 1 · denetim ✓3**
+**seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 6 (kaynaklı %100) · kaynak 4 · yabancı kayıt 1 · denetim ✓3 ◐3**
 
 - ✗ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy
 - ✗ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy
@@ -42,8 +42,11 @@ Notlar:
 
 | Kol | Dil | Ağız | Biçim | Yazı | Anlam | Kaynak | Denetim | Not |
 |---|---|---|---|---|---|---|---|---|
+| Kıpçak kolu | Kumukça |  | **özge** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | Kıpçak kolu | Güney Altayca |  | **öskö** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium), [tatoeba](../../kaynaklar/KAYNAKLAR.md#tatoeba) | ✓ doğrulandı |  |
 | Sibirya kolu | Tuvaca |  | **öske** | өске |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [apertium](../../kaynaklar/KAYNAKLAR.md#apertium) | ✓ doğrulandı |  |
+| Sibirya kolu | Tofaca |  | **öske** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
+| Sibirya kolu | Kuzey Altayca |  | **öskö** |  |  | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) | ◐ tek kaynak |  |
 | | Baraba ağzı | | — | | | | | kök yok: yerine paşka (başka) |
 | | Azerbaycan Türkçesi | | — | | | | | kök yok: yerine başga (başka) |
 | | Başkurtça | | — | | | | | kök yok: yerine başka (başka) |
@@ -55,26 +58,23 @@ Notlar:
 | | Kazakça | | — | | | | | kök yok: yerine baska (başka) |
 | | Hakasça | | — | | | | | kök yok: yerine pasxa (başka) |
 | | Kırgızca | | — | | | | | kök yok: yerine başka (başka) |
-| | Kumukça | | — | | | | | kök yok: yerine başğa (başka) |
 | | Çulımca | | — | | | | | kök yok: yerine paska (başka) |
 | | Nogayca | | — | | | | | kök yok: yerine baska (başka) |
 | | Şorca | | — | | | | | kök yok: yerine paşka (başka) |
 | | Tatarca | | — | | | | | kök yok: yerine başka (başka) |
-| | Tofaca | | — | | | | | kök yok: yerine baˁşka (başka) |
 | | Türkiye Türkçesi | | — | | | | | kök yok: yerine başka (başka) |
 | | Türkmence | | — | | | | | kök yok: yerine başga (başka) |
 | | Uygurca | | — | | | | | kök yok: yerine başka (başka) |
 | | Özbekçe | | — | | | | | kök yok: yerine boşka (başka) |
 | | Dolganca | | — | | | | | kök yok: yerine atın (adın) |
 | | Sahaca (Yakutça) | | — | | | | | kök yok: yerine atın (adın) |
-| | Kuzey Altayca | | — | | | | | kök yok: yerine artan (art) |
 | | Salarca | | — | | | | | kök yok: yerine artı (art) |
 | | Çuvaşça | | — | | | | | kök yok: yerine urăx (urăx) |
 | | Halaçça | | — | | | | | kök yok: yerine iieza (iieza) |
 
 ## Kaynakça
 
-- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 3 tanık
+- [Savelyev & Robbeets — Turkic Basic Vocabularies (lexibank/savelyevturkic)](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic) — 6 tanık
 - [Apertium — Türk dillerinin biçimbilim çözümleyicileri (apertium-<dil>)](../../kaynaklar/KAYNAKLAR.md#apertium) — 2 tanık
 - [Grønbech — Kuman Lehçesi Sözlüğü (Codex Cumanicus sözlüğü, Türkçe çeviri)](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — 1 tanık
 - [Tatoeba — çok dilli cümle derlemi](../../kaynaklar/KAYNAKLAR.md#tatoeba) — 1 tanık

@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [büyük](../temel/buyuk.md) | En çok topluluğun kullandığı | uluğ | uluğ |
-| [büyük](../temel/buyuk.md) | Ana Türkçe tahmini | uluğ | uluğ |
 
 ## Kapsam
 

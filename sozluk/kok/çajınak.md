@@ -5,7 +5,7 @@
 - **Anlam:** şimşek
 - **Köken:** belirsiz
 - **Kavramlar:** [simsek](../temel/simsek.yaml)
-- **Etimoloji:** Şorca ve Tuvaca çajınak 'şimşek'. Kökeni baktığımız kaynaklarda bulunamadı.
+- **Etimoloji:** Şorca çajınak, Tuvaca çañnık 'şimşek'. StarLing Şorca çajın 'şimşek' biçimini yaşın köküne (*jạĺ(č)-) koyar; -ak'lı biçimi ve Tuvaca sözü anmaz. Tuvaca sözün aynı kökten olup olmadığı gösterilemedi; bu yüzden belirsiz yazıldı.
 - **En eski tanık:** günümüz
 
 ## Kapsam
