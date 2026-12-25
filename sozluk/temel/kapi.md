@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [kapığ](../kok/kapığ.md) | türkçe | 0.01 (*kapı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~157 milyon (%81, *kapı*) | *kapïg |
-| [eşik](../kok/eşik.md) | türkçe | 0.70 (*eşik*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~135 milyon (%70, *eşik*) | *ēĺik |
+| [eşik](../kok/eşik.md) | türkçe | 0.63 (*eşik*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~135 milyon (%70, *eşik*) | *ēĺik |
 | [aan](../kok/aan.md) | alıntı:tunguz | seçilemez | | | |  |
 | [kaalga](../kok/kaalga.md) | alıntı:mn | seçilemez | | | |  |
 | [där](../kok/där.md) | alıntı:fa | seçilemez | | | |  |
@@ -173,5 +173,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Fuyu Kırgızcası |  |  | icık |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  |  | ejik |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *kapıg*; Eski Türkçe *eşik*; Karahanlıca *kapuğ*; Karahanlıca *eşik*; Kuman-Kıpçakça *eşik*.
+**Tarihî tanıklar:** Eski Türkçe *kapıg*; Eski Türkçe *eşik*; Karahanlıca *kapuğ*; Kuman-Kıpçakça *eşik*.
 

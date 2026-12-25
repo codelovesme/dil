@@ -18,14 +18,14 @@
 
 ## Kapsam
 
-**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 5/7 · tanık 28 (kaynaklı %100) · kaynak 16 · yabancı kayıt 4 · denetim ✓12 ◐16**
+**seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 6/7 · tanık 29 (kaynaklı %100) · kaynak 17 · yabancı kayıt 4 · denetim ✓12 ◐17**
 
 - ✓ Eski Türkçe (Göktürk, Yenisey, Uygur), 7-14. yy (3 tanık)
 - ✓ Karahanlıca (DLT, Kutadgu Bilig), 11-13. yy (3 tanık)
 - · Volga Bulgarcası, 10-14. yy
 - ✓ Harezm ve Altın Orda Türkçesi, 13-14. yy (1 tanık)
 - ✓ Memlük Kıpçakçası ve Codex Cumanicus, 13-15. yy (4 tanık)
-- ✗ Eski Anadolu Türkçesi, 13-15. yy
+- ✓ Eski Anadolu Türkçesi, 13-15. yy (1 tanık)
 - ✓ Çağatayca, 15-19. yy (1 tanık)
 - ✗ Osmanlıca, 16-19. yy
 - · 18.-19. yüzyıl derlemeleri (Pallas, Radloff, Budagov…), 18-19. yy
@@ -45,6 +45,7 @@ Tanığı olmayan diller: Balkan Gagavuz Türkçesi, Irak Türkmencesi (Kerkük)
 | 11. yy | Karahanlıca | Balasagun / Kâşgar | **yırak** |  | Kutadgu Bilig |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [dts](../../kaynaklar/KAYNAKLAR.md#dts) — KB 11, 527, 781 (Clauson, ırak); DTS 1969, madde JÏRAQ (QB) | ✓ doğrulandı |
 | 13. yy | Karahanlıca |  | **yırak** |  | Atebetü'l-Hakayık |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — At. 153 (Clauson, ırak) | ◐ tek kaynak |
 | 13. yy | Kuman-Kıpçakça | Memlük Mısır'ı | **yırak** |  | Leiden yazması Arapça-Türkçe sözlük (1245) | Memlük sarayında Arapça yazan bir sözlükçü 🌍 | [houtsma-leiden](../../kaynaklar/KAYNAKLAR.md#houtsma-leiden), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson) — Houtsma 25, 12 (Clauson, ırak) | ◐ tek kaynak |
+| 13.–19. yy | Eski Anadolu Türkçesi |  | **ırak** |  | Tanıklarıyla Tarama Sözlüğü metinleri |  | [yeni-tarama-sozlugu](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — Yeni Tarama Sözlüğü (1983), madde ırak | ◐ tek kaynak |
 | 14. yy | Kuman-Kıpçakça | Kırım ve Deşt-i Kıpçak | **ırak** |  | Codex Cumanicus | İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli) 🌍 | [savelyev-turkic](../../kaynaklar/KAYNAKLAR.md#savelyev-turkic), [gronbech-kuman](../../kaynaklar/KAYNAKLAR.md#gronbech-kuman) — noauthor1880; Grønbech, Kuman sözlüğü, madde ırak | ✓ doğrulandı |
 | 14. yy | Kuman-Kıpçakça | Kahire | **yırak** |  | Kitâbü'l-İdrâk | Ebû Hayyân (Arapça) 🌍 | [kitab-idrak](../../kaynaklar/KAYNAKLAR.md#kitab-idrak), [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [bulut-idrak](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — İdrâk 93 (Clauson, ırak); Bulut 2019, İdrâk yazmaları, madde yırak, V 30a/17 | ✓ doğrulandı |
 | 14. yy | Harezm Türkçesi ve Çağatayca | Harezm ve Altın Orda | **yırak** |  | Kutb, Hüsrev ü Şirin; Nehcü'l-Feradis |  | [clauson](../../kaynaklar/KAYNAKLAR.md#clauson), [nehcul-feradis-eckmann](../../kaynaklar/KAYNAKLAR.md#nehcul-feradis-eckmann) — Kutb 91, 206; Nehcü'l-Feradis 100, 115 (Clauson, ırak); Nehcü'l-Ferâdîs (Eckmann çeviriyazısı), yazma s. 100 | ✓ doğrulandı |
@@ -112,3 +113,4 @@ Notlar:
 - [Ebû Hayyân — Kitâbü'l-İdrâk li-Lisâni'l-Etrâk (1312-13)](../../kaynaklar/KAYNAKLAR.md#kitab-idrak) — 1 tanık
 - [Bulut 2019 — Kitâbü'l-İdrâk'te İsimler (yüksek lisans tezi)](../../kaynaklar/KAYNAKLAR.md#bulut-idrak) — 1 tanık
 - [Güzeldir 2002 — Abuşka Lügati (giriş, metin, dizin; doktora tezi)](../../kaynaklar/KAYNAKLAR.md#abuska-guzeldir) — 1 tanık
+- [Yeni Tarama Sözlüğü (haz. Cem Dilçin, TDK 1983)](../../kaynaklar/KAYNAKLAR.md#yeni-tarama-sozlugu) — 1 tanık

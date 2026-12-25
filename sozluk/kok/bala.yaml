@@ -5,9 +5,10 @@ koken: türkçe
 ana_turkce: '*bāla'
 kavramlar:
 - cocuk
-etimoloji: Ana Türkçe *bāla. Kıpçak, Karluk, Altay ve Halaç dillerinde 'çocuk'; Güney Sibirya'da
-  pala.
-kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu
+etimoloji: Ana Türkçe *bāla. Clauson (s. 332) ilk anlamını 'kuş yavrusu' sayar, Dîvânu Lugâti't-Türk'te
+  de böyledir; Wiktionary 'çocuk' verir. Wilkens Eski Uygurcada 'kuş yavrusu, küçük çocuk' yazar. Bugün
+  Kıpçak, Karluk, Altay ve Halaç dillerinde 'çocuk'; Güney Sibirya'da pala.
+kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu; clauson; wilkens-eski-uygurca
 
 taniklar:
   - dil: tur

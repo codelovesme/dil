@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *aka
 - **Köken:** belirsiz
 - **Kavramlar:** [ata](../temel/ata.yaml), [agabey](../temel/agabey.yaml), [amca](../temel/amca.yaml)
-- **Etimoloji:** aga 'ağabey, amca'; Sahaca ve Dolgancada 'baba'. Clauson ve Wilkens Moğolca aka/ağa sözünden alıntı sayar (eski Türkçe eçi'nin yerini almıştır); StarLing ve Wiktionary Ana Türkçe *āka kurar. Kaynaklar kök dilinde ayrıldığı için belirsiz bırakıldı (ILKELER §14).
+- **Etimoloji:** aga 'ağabey, amca'; Sahaca ve Dolgancada 'baba'. Kaynaklar kök dilinde ayrılıyor. Clauson, Wilkens ve Doerfer (TMEN I, no. 22) Moğolca aka/ağa sözünden alıntı sayar; Doerfer sözün Türkçede ancak Moğol çağından sonra geçtiğini, eski eçi'nin yerini aldığını yazar. StarLing ve Räsänen (VEWT s. 13) *āka kurar; ESTJa (I, s. 70, 121) Moğolcadan alıntı sayılmasını kanıtsız bulur. Bu yüzden belirsiz (ILKELER §14).
 - **En eski tanık:** 9. yy
 
 ## Kapsam

@@ -109,6 +109,19 @@ def alan(s: str, ad: str, deger) -> str:
     return bas + "\ntaniklar:" + son
 
 
+def tanik_cikar(s: str, dil: str, bicim: str) -> str:
+    """Tanığı kök dosyasından çıkarır; tek satırlık ve çok satırlı yazımın ikisini de tanır."""
+    n = len(P.yaml_oku(s)["taniklar"])
+    bas, son = s.split("\ntaniklar:\n", 1)
+    parca = re.split(r"(?m)^(?=[ ]*- )|^(?=\S)|^(?=\s*$)", son)
+    kalan = [x for x in parca if not (
+        x.lstrip().startswith("- ") and isinstance(y := yaml.safe_load(x)[0], dict) and y.get("dil") == dil and str(y.get("bicim")) == bicim)]
+    s = bas + "\ntaniklar:\n" + "".join(kalan)
+    if len(P.yaml_oku(s)["taniklar"]) >= n:
+        sys.exit(f"HATA: tanık silinemedi: {dil} {bicim}")
+    return s
+
+
 def uygula(o: dict, b: S.Baglam, kok: Path) -> None:
     kd, dosya = kok / "sozluk/kok", kok / "sozluk/temel" / f"{o['kavram']}.yaml"
     v = P.yaml_oku(dosya.read_text(encoding="utf-8"))
@@ -126,8 +139,7 @@ def uygula(o: dict, b: S.Baglam, kok: Path) -> None:
             print(f"  {o['kavram']} · {k['kok']}: " + E.kok_yaz({**k, "koken": k.get("koken")}, p, b, kd))
         s = madde.read_text(encoding="utf-8")
         for t in k.get("tanik_sil") or []:
-            s = "".join(x for x in s.splitlines(True) if not (
-                x.startswith("  - {") and (y := yaml.safe_load(x)[0])["dil"] == t["dil"] and str(y["bicim"]) == str(t["bicim"])))
+            s = tanik_cikar(s, t["dil"], str(t["bicim"]))
         for a in ("koken", "ana_turkce", "etimoloji"):
             if a in k:
                 s = alan(s, a, " ".join(str(k[a]).split()) if k[a] is not None else None)

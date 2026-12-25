@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [kaşuk](../kok/kaşuk.md) | türkçe | 0.73 (*kaşuk*) | Türkmence %0 | Ana Türkçe (bilimsel kuruluş) | ~183 milyon (%94, *kaşık*) | *kaĺuk |
 | [kalak](../kok/kalak.md) | türkçe | -0.42 (*kalak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~67 milyon (%34, *kalak*) | *kalgak |
-| [kalbak](../kok/kalbak.md) | belirsiz | seçilemez | | | |  |
+| [kalbak](../kok/kalbak.md) | alıntı:mn | seçilemez | | | |  |
 | [omaaş](../kok/omaaş.md) | türkçe | -0.41 (*omaaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~9 milyon (%4, *omaaş*) | *omač |
 | [luoska](../kok/luoska.md) | alıntı:ru | seçilemez | | | |  |
 | [çömüç](../kok/çömüç.md) | belirsiz | seçilemez | | | |  |
@@ -138,7 +138,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | kaşuk | kalak | kalbak (belirsiz) | omaaş | luoska (alıntı:ru) | çömüç (belirsiz) | çemçe (alıntı:fa) | şabala (belirsiz) | şoplak (belirsiz) |
+| Kol | Dil | Ağız | kaşuk | kalak | kalbak (alıntı:mn) | omaaş | luoska (alıntı:ru) | çömüç (belirsiz) | çemçe (alıntı:fa) | şabala (belirsiz) | şoplak (belirsiz) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  | kaşăk |  |  |  |  |  |  |  |  |
 | Halaç kolu | Halaçça |  | kaşuk |  |  |  |  |  |  |  |  |

@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *ēĺik
 - **Köken:** türkçe
 - **Kavramlar:** [kapi](../temel/kapi.yaml)
-- **Etimoloji:** Ana Türkçe *ēĺik (Wiktionary *ēĺü-k) 'eşik, kapı' (Clauson s. 260). Kıpçak, Karluk ve Sibirya dillerinde 'kapı' olmuştur; Türkçede yalnız 'eşik' demektir. Çuvaşça alăk düzenli l taşır (Wiktionary, алӑк maddesi).
+- **Etimoloji:** Ana Türkçe *ēĺik (Wiktionary *ēĺü-k). Asıl anlamı üzerinde kaynaklar ayrılıyor. Clauson (s. 260) 'eşik', Wiktionary 'kapı' der; ESTJa (I, s. 396-398) ilk anlam olarak 'kapı'yı yazar. Eski Uygurcada 'kapı, eşik' (Wilkens), Dîvânu Lugâti't-Türk ve Kutadgu Bilig'de yalnız 'eşik'tir. Kıpçak, Karluk ve Sibirya dillerinde 'kapı' olmuştur; Türkçede yalnız 'eşik' demektir. Çuvaşça alăk düzenli l taşır (Wiktionary, алӑк maddesi).
 - **En eski tanık:** 8. yy
 
 ## Üç dilde

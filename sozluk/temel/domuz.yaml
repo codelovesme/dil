@@ -81,7 +81,7 @@ kokler:
       miras: true
 - kok: haban
   koken: belirsiz
-  kaynak: elegant-lexicon
+  kaynak: elegant-lexicon; rasanen; starling; wiktionary-madde; tatarintsev-tuvaca
   not: Tanıklar sözlük maddesinde (sozluk/kok/haban.yaml).
   bicimler:
     duha: haban

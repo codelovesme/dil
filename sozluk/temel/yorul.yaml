@@ -117,7 +117,7 @@ kokler:
       tercih: 0.25
 - kok: yada
   koken: belirsiz
-  kaynak: wiktionary-sozluk; gronbech-kuman; apertium
+  kaynak: wiktionary-sozluk; gronbech-kuman; apertium; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/yada.yaml).
   tarihi:
     qwm: yada
@@ -145,7 +145,7 @@ kokler:
     sah: sılay
 - kok: moga
   koken: belirsiz
-  kaynak: apertium
+  kaynak: apertium; rasanen; tatarintsev-tuvaca
   not: Tanıklar sözlük maddesinde (sozluk/kok/moga.yaml).
   bicimler:
     tyv: moga

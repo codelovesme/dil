@@ -5,7 +5,7 @@
 - **Anlam:** açık gri, soluk
 - **Köken:** belirsiz
 - **Kavramlar:** [boz](../temel/boz.yaml)
-- **Etimoloji:** Tuvaca kuu 'açık gri; soluk'. Kaynaklar ayrılıyor: ESTJa Moğolcadan alınmış sayar, Tatarintsev Türkçe *kug 'kuru, solgun' köküne bağlar ve Moğolca biçimleri Türkçeden alınma görür.
+- **Etimoloji:** Tuvaca kuu 'açık gri; soluk'. Kaynaklar ayrılıyor. ESTJa Moğolcadan alınmış sayar. StarLing Türkçe *Kuba 'soluk sarı, soluk gri' köküne bağlar (Eski Türkçe kuba, Clauson s. 581); Tatarintsev Türkçe *kug 'kuru, solgun' kökünden getirir. İkisi de Moğolca biçimleri Türkçeden alınma görür.
 - **En eski tanık:** günümüz
 
 ## Kapsam

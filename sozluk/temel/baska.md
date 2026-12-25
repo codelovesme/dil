@@ -5,7 +5,7 @@
 - **Anlam:** Başka, diğer.
 - **İngilizce:** other
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -23,8 +23,8 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [başka](../kok/başka.md) | türkçe | 0.47 (*başka*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~187 milyon (%96, *başka*) | *baĺka |
-| [adın](../kok/adın.md) | türkçe | -0.24 (*atın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *atın*) | *adïn |
-| [özge](../kok/özge.md) | türkçe | -0.34 (*öske*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~62 milyon (%32, *öske*) |  |
+| [adın](../kok/adın.md) | türkçe | -0.23 (*atın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *atın*) | *adïn |
+| [özge](../kok/özge.md) | türkçe | -0.35 (*öske*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~62 milyon (%32, *öske*) |  |
 | [art](../kok/art.md) | türkçe | -0.41 (*artı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~77 milyon (%40, *artı*) |  |
 | [urăx](../kok/urăx.md) | türkçe | -0.37 (*urăx*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *urăx*) |  |
 | [iieza](../kok/iieza.md) | türkçe | -0.44 (*iieza*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *iieza*) |  |
@@ -164,5 +164,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Çulımca |  | paska |  |  |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  |  |  |  | artan |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *adın*; Kuman-Kıpçakça *özge*.
+**Tarihî tanıklar:** Eski Türkçe *adın*; Karahanlıca *adın*; Kuman-Kıpçakça *özge*.
 

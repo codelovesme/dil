@@ -4,10 +4,10 @@ anlam: çabuk, hızlı
 koken: belirsiz
 kavramlar:
 - cabuk
-etimoloji: Kaynaklar kök dilinde ayrılıyor. Grønbech Farsça (tīz/tēz) sayar; Wiktionary (Azerbaycanca,
-  Kazakça, Başkurtça maddeler) Farsçadan alındığını, Farsçanın da *teŕ- 'kaçmak' kökünden aldığını yazar;
-  StarLing sözü doğrudan *tēŕ- köküne bağlar ve Farsçanın Türkçeden aldığını savunur.
-kaynak: starling; gronbech-kuman; apertium; wiktionary-sozluk
+etimoloji: Kaynakların çoğu Farsça (tīz, eski söylenişi tēz) der; Grønbech, Räsänen (VEWT s. 477, 'kaçmak'
+  anlamındaki täz- fiilinden ayrı madde) ve Wiktionary böyle yazar. StarLing sözü Türkçe *tēŕ- 'kaçmak'
+  köküne bağlar ve Farsçanın Türkçeden aldığını savunur. Kaynaklar kök dilinde ayrıldığı için belirsiz.
+kaynak: starling; gronbech-kuman; apertium; wiktionary-sozluk; rasanen
 
 taniklar:
   - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: tez, atif: 'Grønbech, Kuman sözlüğü, madde tez; 77, 14 ve 98, 8', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}

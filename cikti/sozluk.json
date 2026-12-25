@@ -59486,7 +59486,7 @@
     {
      "kok": "kartal",
      "koken": "türkçe",
-     "ana_turkce": "*kartal",
+     "ana_turkce": "*Kạ̄rt-",
      "bicimler": {
       "aze": [
        {
@@ -59640,7 +59640,8 @@
     },
     {
      "kok": "kıran",
-     "koken": "belirsiz",
+     "koken": "türkçe",
+     "ana_turkce": "*Kır(g)an",
      "bicimler": {
       "kaz": [
        {
@@ -60459,7 +60460,7 @@
     },
     {
      "kok": "kalbak",
-     "koken": "belirsiz",
+     "koken": "alıntı:mn",
      "bicimler": {
       "alt": [
        {
@@ -88186,8 +88187,21 @@
     },
     {
      "kok": "üör",
-     "koken": "belirsiz",
+     "koken": "türkçe",
+     "ana_turkce": "*ög-",
      "bicimler": {
+      "dlg": [
+       {
+        "bicim": "üör",
+        "durum": "tek-kaynak"
+       }
+      ],
+      "kim": [
+       {
+        "bicim": "öör",
+        "durum": "tek-kaynak"
+       }
+      ],
       "sah": [
        {
         "bicim": "üör",

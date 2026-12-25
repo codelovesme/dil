@@ -3,9 +3,9 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`kalbak.yaml`](kalbak.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kaşık
-- **Köken:** belirsiz
+- **Köken:** alıntı:mn
 - **Kavramlar:** [kasik](../temel/kasik.yaml)
-- **Etimoloji:** Altayca kalbak 'kaşık'. Wiktionary'nin iki maddesi ayrılıyor: Kuzey Altayca калбак Moğolca *kalbuga'dan alıntı sayılır, Tatarca калак maddesinde ise aynı söz Türkçe *kalgak altında anılır.
+- **Etimoloji:** Altayca kalbak 'kaşık'. Moğolca galbaga 'kaşık' sözünden alıntı (Räsänen, VEWT s. 225; Wiktionary, калбак maddesi). Wiktionary'nin Tatarca калак maddesi aynı sözü Türkçe *kalgak altında da anar.
 - **En eski tanık:** günümüz
 
 ## Kapsam

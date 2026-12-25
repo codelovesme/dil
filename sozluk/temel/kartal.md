@@ -23,12 +23,15 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [karakuş](../kok/karakuş.md) | türkçe | 0.12 (*karakuş*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~106 milyon (%55, *karakuş*) |  |
-| [kartal](../kok/kartal.md) | türkçe | -0.28 (*kartal*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%79, *kartal*) | *kartal |
+| [kartal](../kok/kartal.md) | türkçe | -0.26 (*kartal*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%79, *kartal*) | *Kạ̄rt- |
 | [bürküt](../kok/bürküt.md) | türkçe | 0.33 (*bürküt*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~125 milyon (%64, *bürküt*) | *bürküt |
 | [ezir](../kok/ezir.md) | belirsiz | seçilemez | | | |  |
-| [kıran](../kok/kıran.md) | belirsiz | seçilemez | | | |  |
+| [kıran](../kok/kıran.md) | türkçe | -0.46 (*kıran*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~45 milyon (%23, *kıran*) | *Kır(g)an |
 | [xotoy](../kok/xotoy.md) | belirsiz | seçilemez | | | |  |
 | [ămărt](../kok/ămărt.md) | belirsiz | seçilemez | | | |  |
+
+- ⚠ *kartal* kökünün anlamı bu kavrama sonradan kaymış: alaca, benekli; doğan (Clauson s. 648, kartal; StarLing *Kạ̄rt- 'doğan, atmaca'). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
+- ⚠ *kıran* kökünün anlamı bu kavrama sonradan kaymış: avcı kuş; doğan, atmaca (Dybo 2013, s. 150; StarLing *Kɨŕ-, *Kɨragan). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
 **Büyük topluluklarda *bürküt* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Kumukça %0, Sibirya Tatarcası %0, Sahaca %0, Özbekçe %88, Tatarca %90, Başkurtça %92, Kazakça %94, Karakalpakça %94, Türkmence %96, Tuvaca %96, Kırgızca %100, Uygurca %100.
 
@@ -46,14 +49,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | bürküt ↑ | karakuş ↑ | kartal ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | bürküt ↑ | karakuş ↑ | kartal ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *kartal* (kartal) | *bürgüt* (bürküt) | kartal |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | kartal | *kartal* (kartal) | kartal |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | kartal | kartal | kartal |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | kartal | kartal | kartal | kartal |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | kartal | *karakuş* (karakuş) | kartal |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | kartal | karakuş | kartal |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | kartal | *kartal* (kartal) | kartal | kartal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kartal | kartal | kartal | kartal |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | kartal | kartal | kartal | kartal |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | kartal | *kartal* (kartal) | kartal | kartal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kartal | kartal | kartal | kartal |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | kartal ↑ | kartal ↑ | kartal ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | kartal | *karakuş* (karakuş) | kartal |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | kartal ↑ | karakuş ↑ | kartal ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | kartal | karakuş | kartal |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | kartal | *kartal* (kartal) | kartal | kartal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kartal | kartal | kartal | kartal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | kartal ↑ | karakuş ↑ | kartal ↑ |  |
@@ -71,13 +74,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | karağoş | *karağoş* (karakuş) | karağoş | karağoş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | karağoş | karağoş | karağoş | karağoş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | karakuş | karakuş | karakuş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *kartal* (kartal) | *kartal* (kartal) | *kartal* (kartal) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | kartal | kartal | kartal | kartal |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *kartal* (kartal) | karakuş | *kartal* (kartal) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | kartal | *kartal* (kartal) | kartal | kartal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kartal | kartal | kartal | kartal |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *karakuş* (karakuş) | *karakuş* (karakuş) | *karakuş* (karakuş) | karakuş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *karakuş* (karakuş) | karakuş | *karakuş* (karakuş) | karakuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | karakuş | karakuş | karakuş | karakuş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | kartal ↑ | kartal ↑ | kartal ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | xartalxuş | xartalxuş | xartalxuş | xartalxuş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | kartal ↑ | karakuş ↑ | kartal ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | xartalxuş | *xartalxuş* (kartal) | xartalxuş | xartalxuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | karakuş | karakuş | karakuş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | karakuş | karakuş | karakuş | karakuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | karakuş | karakuş | karakuş | karakuş |
@@ -133,7 +136,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 ## Dillerdeki biçimler
 
-| Kol | Dil | Ağız | karakuş | kartal | bürküt | ezir (belirsiz) | kıran (belirsiz) | xotoy (belirsiz) | ămărt (belirsiz) |
+| Kol | Dil | Ağız | karakuş | kartal | bürküt | ezir (belirsiz) | kıran | xotoy (belirsiz) | ămărt (belirsiz) |
 |---|---|---|---|---|---|---|---|---|---|
 | Oğur kolu | Çuvaşça |  |  |  |  |  |  |  | ămărt kayăk |
 | Oğuz kolu | Türkiye Türkçesi |  | karakuş (tercih 0.25) | kartal |  |  |  |  |  |
@@ -163,5 +166,5 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | Sibirya kolu | Şorca |  | kara kuş |  |  |  |  |  |  |
 | Sibirya kolu | Kuzey Altayca |  |  |  | bürgüt |  |  |  |  |
 
-**Tarihî tanıklar:** Eski Türkçe *karakuş*; Karahanlıca *karakuş*; Kuman-Kıpçakça *karakuş*; Harezm Türkçesi ve Çağatayca *karakuş*; Harezm Türkçesi ve Çağatayca *bürküt*.
+**Tarihî tanıklar:** Eski Türkçe *karakuş*; Karahanlıca *karakuş*; Kuman-Kıpçakça *karakuş*; Kuman-Kıpçakça *kartal*; Harezm Türkçesi ve Çağatayca *karakuş*; Harezm Türkçesi ve Çağatayca *bürküt*.
 

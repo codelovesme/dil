@@ -70,7 +70,7 @@ kokler:
       tercih: 0.25
 - kok: terk
   koken: belirsiz
-  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium
+  kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/terk.yaml).
   tarihi:
     otk: terk
@@ -82,7 +82,7 @@ kokler:
     krc: terk
 - kok: tez-çabuk
   koken: belirsiz
-  kaynak: starling; gronbech-kuman; apertium; wiktionary-sozluk
+  kaynak: starling; gronbech-kuman; apertium; wiktionary-sozluk; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/tez-çabuk.yaml).
   tarihi:
     qwm: tez

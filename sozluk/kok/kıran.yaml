@@ -1,11 +1,13 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: kıran
 anlam: kartal
-koken: belirsiz
+koken: türkçe
+ana_turkce: '*Kır(g)an'
 kavramlar:
 - kartal
-etimoloji: Kazakça kıran 'kartal; avcı kuş'. Kökeni baktığımız kaynaklarda bulunamadı.
-kaynak: elegant-lexicon
+etimoloji: Dybo (2013, s. 150) Ana Türkçe *kır(g)an 'avcı kuş' kurar; Räsänen ve ESTJa (VI) da Türkçe
+  sözler arasında verir.
+kaynak: elegant-lexicon; dybo-2013; starling; rasanen; estja
 
 taniklar:
   - {dil: kaz, bicim: kıran, yazi: қыран, kaynak: elegant-lexicon; apertium; tatoeba, atif: 'Elegant Lexicon, "eagle": қыран; apertium-kaz.kaz.lexc: sözlükte var; tatoeba kaz_sentences: 3 kez', denetim: {durum: dogrulandi, bicim: [elegant-lexicon, apertium, tatoeba], anlam: [elegant-lexicon]}}

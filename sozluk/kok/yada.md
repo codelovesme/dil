@@ -5,7 +5,7 @@
 - **Anlam:** yorulmak
 - **Köken:** belirsiz
 - **Kavramlar:** [yorul](../temel/yorul.yaml)
-- **Etimoloji:** Türkmence yada-, Kumanca yada- 'yorulmak'. Kökeni baktığımız kaynaklarda bulunamadı.
+- **Etimoloji:** Türkmence yada-, Kumanca yada- 'yorulmak'. Räsänen (VEWT s. 177) Çağatayca, Karayca ve Altayca yada- 'güçsüz düşmek' ile birleştirir, Moğolca yada- 'gücü yetmemek' ile karşılaştırır. Sözün hangi dilden olduğunu açıkça söyleyen ikinci kaynak bulunamadı.
 - **En eski tanık:** 14. yy
 
 ## Kapsam

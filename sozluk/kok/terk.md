@@ -5,7 +5,7 @@
 - **Anlam:** çabuk, hemen
 - **Köken:** belirsiz
 - **Kavramlar:** [cabuk](../temel/cabuk.yaml)
-- **Etimoloji:** Clauson Türkçe sözler arasında verir ve alıntı demez; Wilkens Partça tirγ sözünden alıntı sayar. Kaynaklar kök dilinde ayrıldığı için belirsiz. Arapçadan gelen terk 'bırakma' ayrı sözdür.
+- **Etimoloji:** Kaynaklar kök dilinde ayrılıyor. Clauson (madde terk) ve Räsänen (VEWT s. 475) Türkçe sözler arasında verir, alıntı demez; Wiktionary *teŕ- 'kaçmak' köküne bağlar. Wilkens ise Partça tirγ sözünden alıntı sayar. Bu yüzden belirsiz. Arapçadan gelen terk 'bırakma' ayrı sözdür.
 - **En eski tanık:** 8. yy
 
 ## Kapsam

@@ -4,8 +4,10 @@ anlam: yorulmak
 koken: belirsiz
 kavramlar:
 - yorul
-etimoloji: Türkmence yada-, Kumanca yada- 'yorulmak'. Kökeni baktığımız kaynaklarda bulunamadı.
-kaynak: wiktionary-sozluk; gronbech-kuman; apertium
+etimoloji: Türkmence yada-, Kumanca yada- 'yorulmak'. Räsänen (VEWT s. 177) Çağatayca, Karayca ve Altayca
+  yada- 'güçsüz düşmek' ile birleştirir, Moğolca yada- 'gücü yetmemek' ile karşılaştırır. Sözün hangi
+  dilden olduğunu açıkça söyleyen ikinci kaynak bulunamadı.
+kaynak: wiktionary-sozluk; gronbech-kuman; apertium; rasanen
 
 taniklar:
   - {dil: qwm, yer: Kırım ve Deşt-i Kıpçak, yuzyil: 14, metin: Codex Cumanicus, yabanci: true, kaydeden: İtalyan tüccarlar ve Alman Fransisken misyonerler (Latin harfli), kaynak: gronbech-kuman, bicim: yada, atif: 'Grønbech, Kuman sözlüğü, madde jada-; 160, 17r', denetim: {durum: tek-kaynak, bicim: [gronbech-kuman], anlam: [gronbech-kuman]}}

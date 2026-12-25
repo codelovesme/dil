@@ -4,7 +4,7 @@
  "sayilar": {
   "kavram": 477,
   "kok": 1860,
-  "tanik": 17249,
+  "tanik": 17256,
   "kaynak": 207,
   "dil": 40
  },
@@ -20956,6 +20956,8 @@
     "süyin",
     "süyün",
     "süün",
+    "ögir",
+    "öör",
     "öörü",
     "üör"
    ]
@@ -23968,7 +23970,7 @@
    "ad": "adın",
    "alt": "\"başka\"",
    "yol": "sozluk/kok/adın.md",
-   "ozet": "3 tanık, en eski 8. yy",
+   "ozet": "5 tanık, en eski 8. yy",
    "anahtar": [
     "adın",
     "atın",
@@ -33423,7 +33425,7 @@
    "ad": "kartal",
    "alt": "kartal",
    "yol": "sozluk/kok/kartal.md",
-   "ozet": "5 tanık, en eski günümüz",
+   "ozet": "6 tanık, en eski 14. yy",
    "anahtar": [
     "kartal",
     "qartal",
@@ -46466,15 +46468,13 @@
    "ad": "uzak",
    "alt": "\"uzak\"",
    "yol": "sozluk/kok/uzak.md",
-   "ozet": "15 tanık, en eski 13. yy",
+   "ozet": "14 tanık, en eski günümüz",
    "anahtar": [
     "uzak",
     "uzağ",
     "uzok",
     "vărax",
-    "ırak",
-    "вӑрах",
-    "ایراق"
+    "вӑрах"
    ]
   },
   {
@@ -52902,8 +52902,10 @@
    "ad": "üör",
    "alt": "sevinmek",
    "yol": "sozluk/kok/üör.md",
-   "ozet": "2 tanık, en eski günümüz",
+   "ozet": "5 tanık, en eski 9. yy",
    "anahtar": [
+    "ögir",
+    "öör",
     "öörü",
     "üör",
     "үөрүү",
@@ -53080,7 +53082,7 @@
    "ad": "ırak",
    "alt": "\"uzak\"",
    "yol": "sozluk/kok/ırak.md",
-   "ozet": "28 tanık, en eski 8. yy",
+   "ozet": "29 tanık, en eski 8. yy",
    "anahtar": [
     "hıraak",
     "yırak",
@@ -53166,7 +53168,7 @@
    "ad": "ısır",
    "alt": "\"ısırmak\"",
    "yol": "sozluk/kok/ısır.md",
-   "ozet": "12 tanık, en eski 11. yy",
+   "ozet": "13 tanık, en eski 9. yy",
    "anahtar": [
     "ısur",
     "ısır",

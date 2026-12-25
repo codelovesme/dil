@@ -4,9 +4,10 @@ anlam: çabuk, hemen
 koken: belirsiz
 kavramlar:
 - cabuk
-etimoloji: Clauson Türkçe sözler arasında verir ve alıntı demez; Wilkens Partça tirγ sözünden alıntı sayar.
-  Kaynaklar kök dilinde ayrıldığı için belirsiz. Arapçadan gelen terk 'bırakma' ayrı sözdür.
-kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium
+etimoloji: Kaynaklar kök dilinde ayrılıyor. Clauson (madde terk) ve Räsänen (VEWT s. 475) Türkçe sözler
+  arasında verir, alıntı demez; Wiktionary *teŕ- 'kaçmak' köküne bağlar. Wilkens ise Partça tirγ sözünden
+  alıntı sayar. Bu yüzden belirsiz. Arapçadan gelen terk 'bırakma' ayrı sözdür.
+kaynak: clauson; wilkens-eski-uygurca; dankoff-kelly; gronbech-kuman; apertium; rasanen
 
 taniklar:
   - {dil: otk, yuzyil: 8-14, metin: Göktürk ve Eski Uygurca metinler (Clauson'a göre), kaynak: clauson, bicim: terk, atif: 'Clauson 1972, madde terk; Suv. 448, 1', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}

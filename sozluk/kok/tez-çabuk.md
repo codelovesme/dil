@@ -5,7 +5,7 @@
 - **Anlam:** çabuk, hızlı
 - **Köken:** belirsiz
 - **Kavramlar:** [cabuk](../temel/cabuk.yaml)
-- **Etimoloji:** Kaynaklar kök dilinde ayrılıyor. Grønbech Farsça (tīz/tēz) sayar; Wiktionary (Azerbaycanca, Kazakça, Başkurtça maddeler) Farsçadan alındığını, Farsçanın da *teŕ- 'kaçmak' kökünden aldığını yazar; StarLing sözü doğrudan *tēŕ- köküne bağlar ve Farsçanın Türkçeden aldığını savunur.
+- **Etimoloji:** Kaynakların çoğu Farsça (tīz, eski söylenişi tēz) der; Grønbech, Räsänen (VEWT s. 477, 'kaçmak' anlamındaki täz- fiilinden ayrı madde) ve Wiktionary böyle yazar. StarLing sözü Türkçe *tēŕ- 'kaçmak' köküne bağlar ve Farsçanın Türkçeden aldığını savunur. Kaynaklar kök dilinde ayrıldığı için belirsiz.
 - **En eski tanık:** 14. yy
 
 ## Kapsam

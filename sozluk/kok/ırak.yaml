@@ -54,6 +54,7 @@ taniklar:
   - {dil: qwm, yer: Kahire, yuzyil: 14, bicim: yırak, metin: Kitâbü'l-İdrâk, kaynak: kitab-idrak; clauson; bulut-idrak, atif: 'İdrâk 93 (Clauson, ırak); Bulut 2019, İdrâk yazmaları, madde yırak, V 30a/17', kaydeden: Ebû Hayyân (Arapça), yabanci: true, denetim: {durum: dogrulandi, bicim: [kitab-idrak, clauson, bulut-idrak], anlam: [kitab-idrak, clauson, bulut-idrak]}}
   - {dil: qwm, yer: Memlük Mısır'ı, yuzyil: 15, bicim: yırak, metin: et-Tuhfetü'z-Zekiyye, kaynak: clauson, atif: 'Tuhfe 8a 6 (Clauson, ırak)', denetim: {durum: tek-kaynak, bicim: [clauson], anlam: [clauson]}}
   - {dil: chg, yuzyil: 16-18, bicim: yırak, metin: 'Çağatayca sözlükler (Abuşka, Senglâh)', kaynak: clauson; abuska-guzeldir, atif: 'Senglâh 349 (Clauson, ırak); Abuşka (Güzeldir 2002), madde Yırak', denetim: {durum: dogrulandi, bicim: [clauson, abuska-guzeldir], anlam: [clauson, abuska-guzeldir]}}
+  - {dil: eski-anadolu, yuzyil: 13-19, metin: Tanıklarıyla Tarama Sözlüğü metinleri, kaynak: yeni-tarama-sozlugu, bicim: ırak, atif: 'Yeni Tarama Sözlüğü (1983), madde ırak', denetim: {durum: tek-kaynak, bicim: [yeni-tarama-sozlugu], anlam: [yeni-tarama-sozlugu]}}
 
 yok:
   atv: yerine uzak (uzak)

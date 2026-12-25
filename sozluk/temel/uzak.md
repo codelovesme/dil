@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [uzak](../kok/uzak.md) | türkçe | 0.18 (*uzak*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~181 milyon (%93, *uzak*) |  |
-| [ırak](../kok/ırak.md) | türkçe | 0.30 (*ırak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~107 milyon (%55, *ırak*) | *ïrak |
+| [uzak](../kok/uzak.md) | türkçe | 0.16 (*uzak*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~181 milyon (%93, *uzak*) |  |
+| [ırak](../kok/ırak.md) | türkçe | 0.32 (*ırak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~107 milyon (%55, *ırak*) | *ïrak |
 | [kaşık-uzak](../kok/kaşık-uzak.md) | türkçe | -0.45 (*kaşık*) | Çuvaşça %0 | Kazakça (1 hat) | ~90 milyon (%47, *kaşık*) |  |
 | [inşe](../kok/inşe.md) | türkçe | -0.37 (*inşe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *inşe*) |  |
 
@@ -44,8 +44,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Ortak Türkçe** | ırak | ırak | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | hıraak | hıraak | *hıraak* (ırak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | hıraak | hıraak | hıraak | hıraak |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *uzak* (uzak) | *ırak* (uzak) | uzak |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | uzak | uzak | uzak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *uzak* (uzak) | ırak | uzak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | uzak | *uzak* (uzak) | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | uzak | uzak | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uzak | uzak | uzak | uzak |
@@ -58,11 +58,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | uzağ ↑ | uzağ ↑ | uzağ ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | uzak ↑ | ırak ↑ | uzak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | uzak ↑ | ırak ↑ | uzak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | uzak | uzak | uzak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | uzak | *uzak* (uzak) | uzak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | uzak | uzak | uzak | uzak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | uzak ↑ | uzak ↑ | uzak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *ıraxar* (ırak) | *ıraxar* (ırak) | *ıraxar* (ırak) | ıraxar |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *ıraxar* (ırak) | ıraxar | *ıraxar* (ırak) | ıraxar |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | ırak | ırak | *ırak* (ırak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | ırak | ırak | ırak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | ırak | ırak | ırak | ırak |

@@ -49,8 +49,8 @@ kokler:
       bicim: kalak
       tercih: 0.25
 - kok: kalbak
-  koken: belirsiz
-  kaynak: elegant-lexicon
+  koken: alıntı:mn
+  kaynak: elegant-lexicon; rasanen; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/kalbak.yaml).
   bicimler:
     alt: kalbak
@@ -86,7 +86,7 @@ kokler:
     tuk: çemçe
 - kok: şabala
   koken: belirsiz
-  kaynak: elegant-lexicon
+  kaynak: elegant-lexicon; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/şabala.yaml).
   bicimler:
     cjs: şabla

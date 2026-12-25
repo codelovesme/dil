@@ -6,8 +6,7 @@ kokler:
 - kok: sevin
   koken: türkçe
   ana_turkce: '*säbin-'
-  kaynak: clauson; wilkens-eski-uygurca; tdk-portal; nisanyan; wiktionary-ana-turkce; northeuralex;
-    cuvasca-etimoloji
+  kaynak: clauson; wilkens-eski-uygurca; tdk-portal; nisanyan; wiktionary-ana-turkce; northeuralex; cuvasca-etimoloji
   not: Tanıklar sözlük maddesinde (sozluk/kok/sevin.yaml).
   tarihi:
     otk: sävin
@@ -51,11 +50,16 @@ kokler:
       tercih: 0.5
     crh: kuvan
 - kok: üör
-  koken: belirsiz
-  kaynak: northeuralex
+  koken: türkçe
+  ana_turkce: '*ög-'
+  kaynak: northeuralex; starling; clauson; wilkens-eski-uygurca; wiktionary-madde
   not: Tanıklar sözlük maddesinde (sozluk/kok/üör.yaml).
   bicimler:
     sah: üör
     tyv: öörü
+    dlg: üör
+    kim: öör
+  tarihi:
+    otk: ögir
 yok: []
 tarihi_yok: []

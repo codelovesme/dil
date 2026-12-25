@@ -5,7 +5,7 @@
 - **Anlam:** yorulmak
 - **Köken:** belirsiz
 - **Kavramlar:** [yorul](../temel/yorul.yaml)
-- **Etimoloji:** Tuvaca moga- 'yorulmak'. Kökeni baktığımız kaynaklarda bulunamadı.
+- **Etimoloji:** Tuvaca moga- 'yorulmak'. Kaynaklar kök dilinde ayrılıyor. Räsänen (VEWT s. 340) ve Rassadin Moğolcadan alıntı sayar (ESTJa VI, s. 44-46 da bu görüşü aktarır); Tatarintsev Türkçeyi birincil görür. Bu yüzden belirsiz.
 - **En eski tanık:** günümüz
 
 ## Kapsam

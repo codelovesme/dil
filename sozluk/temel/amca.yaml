@@ -38,7 +38,7 @@ kokler:
   koken: belirsiz
   ana_turkce: '*aka'
   kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk; wiktionary-ana-turkce;
-    gronbech-kuman; abuska-atalay; yeni-tarama-sozlugu; apertium; northeuralex
+    gronbech-kuman; abuska-atalay; yeni-tarama-sozlugu; apertium; northeuralex; doerfer-tmen; estja; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/aga.yaml).
   bicimler:
     tuk: aga

@@ -3,9 +3,10 @@
 > Bu sayfa `python3 araclar/yayinla.py` ile [`kıran.yaml`](kıran.yaml) dosyasından üretilir; elle düzenlemeyin.
 
 - **Anlam:** kartal
-- **Köken:** belirsiz
+- **Ana Türkçe:** *Kır(g)an
+- **Köken:** türkçe
 - **Kavramlar:** [kartal](../temel/kartal.yaml)
-- **Etimoloji:** Kazakça kıran 'kartal; avcı kuş'. Kökeni baktığımız kaynaklarda bulunamadı.
+- **Etimoloji:** Dybo (2013, s. 150) Ana Türkçe *kır(g)an 'avcı kuş' kurar; Räsänen ve ESTJa (VI) da Türkçe sözler arasında verir.
 - **En eski tanık:** günümüz
 
 ## Kapsam

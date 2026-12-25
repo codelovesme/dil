@@ -72,8 +72,7 @@ kokler:
 - kok: kök
   koken: türkçe
   ana_turkce: '*kȫk'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; yeni-tarama-sozlugu;
-    elegant-lexicon
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; northeuralex; gronbech-kuman; yeni-tarama-sozlugu; elegant-lexicon
   not: Tanıklar sözlük maddesinde (sozluk/kok/kök.yaml).
   bicimler:
     krc:
@@ -99,7 +98,7 @@ kokler:
     tyv: bora
 - kok: kuu
   koken: belirsiz
-  kaynak: elegant-lexicon; tatarintsev-tuvaca
+  kaynak: elegant-lexicon; tatarintsev-tuvaca; starling; clauson
   not: Tanıklar sözlük maddesinde (sozluk/kok/kuu.yaml).
   bicimler:
     soyot: kuu

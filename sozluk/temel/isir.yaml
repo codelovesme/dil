@@ -6,7 +6,7 @@ kokler:
 - kok: ısır
   koken: türkçe
   ana_turkce: '*ïsïr-'
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; dankoff-kelly; senglah-heyet; toparli-kipcak
   not: Tanıklar sözlük maddesinde (sozluk/kok/ısır.yaml).
   bicimler:
     dlg: ıtır
@@ -20,6 +20,7 @@ kokler:
     xqa: ısır
     qwm: ısır
     chg: ısur
+    otk: ısır
 - kok: tişle
   koken: türkçe
   kaynak: savelyev-turkic

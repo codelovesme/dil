@@ -6,7 +6,7 @@
 - **Ana Türkçe:** *bāla
 - **Köken:** türkçe
 - **Kavramlar:** [cocuk](../temel/cocuk.yaml)
-- **Etimoloji:** Ana Türkçe *bāla. Kıpçak, Karluk, Altay ve Halaç dillerinde 'çocuk'; Güney Sibirya'da pala.
+- **Etimoloji:** Ana Türkçe *bāla. Clauson (s. 332) ilk anlamını 'kuş yavrusu' sayar, Dîvânu Lugâti't-Türk'te de böyledir; Wiktionary 'çocuk' verir. Wilkens Eski Uygurcada 'kuş yavrusu, küçük çocuk' yazar. Bugün Kıpçak, Karluk, Altay ve Halaç dillerinde 'çocuk'; Güney Sibirya'da pala.
 - **En eski tanık:** 16. yy
 
 ## Üç dilde

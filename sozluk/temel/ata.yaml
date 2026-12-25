@@ -39,7 +39,8 @@ kokler:
 - kok: baba
   koken: türkçe
   kaynak: savelyev-turkic; estja; nisanyan
-  not: 'Farsçada da bābā vardır. Ortak Türkçe *bāba ''baba, dede''; bütün dillerde benzeri olan bir çocuk dili sözü (ESTJa II s. 10; Nişanyan).'
+  not: Farsçada da bābā vardır. Ortak Türkçe *bāba 'baba, dede'; bütün dillerde benzeri olan bir çocuk
+    dili sözü (ESTJa II s. 10; Nişanyan).
   bicimler:
     crh: baba
     gag: boba
@@ -49,7 +50,8 @@ kokler:
 - kok: aga
   koken: belirsiz
   ana_turkce: '*aka'
-  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk
+  kaynak: savelyev-turkic; clauson; wilkens-eski-uygurca; starling; wiktionary-sozluk; wiktionary-ana-turkce;
+    gronbech-kuman; abuska-atalay; yeni-tarama-sozlugu; apertium; northeuralex; doerfer-tmen; estja; rasanen
   not: Tanıklar sözlük maddesinde (sozluk/kok/aga.yaml).
   bicimler:
     dlg: aga

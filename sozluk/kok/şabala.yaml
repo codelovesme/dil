@@ -4,8 +4,10 @@ anlam: kaşık, kepçe
 koken: belirsiz
 kavramlar:
 - kasik
-etimoloji: Sibirya Tatarcası şabala, Şorca şabla. Kökeni baktığımız kaynaklarda bulunamadı.
-kaynak: elegant-lexicon
+etimoloji: Sibirya Tatarcası şabala, Şorca şabla. Räsänen (VEWT s. 94) Altay ve Tatar ağızları ile Çuvaşça
+  biçimlerini bir arada verir, alıntı demez; Rusça şabala Türkçeden alınmıştır. Kökenini açıkça veren
+  ikinci kaynak bulunamadı.
+kaynak: elegant-lexicon; rasanen
 
 taniklar:
   - {dil: cjs, bicim: şabla, yazi: шабла, kaynak: elegant-lexicon, atif: 'Elegant Lexicon, "spoon": шабла', denetim: {durum: tek-kaynak, bicim: [elegant-lexicon], anlam: [elegant-lexicon]}}

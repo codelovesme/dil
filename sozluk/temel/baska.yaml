@@ -33,10 +33,11 @@ kokler:
 - kok: adın
   koken: türkçe
   ana_turkce: '*adïn'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; wilkens-eski-uygurca
   not: Tanıklar sözlük maddesinde (sozluk/kok/adın.yaml).
   tarihi:
     otk: adın
+    xqa: adın
   bicimler:
     dlg: atın
     sah: atın

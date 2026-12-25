@@ -1,15 +1,20 @@
 # Sözlük maddesi (Hedef 4) — bkz. ILKELER.md §14
 kok: üör
 anlam: sevinmek
-koken: belirsiz
+koken: türkçe
+ana_turkce: '*ög-'
 kavramlar:
 - sevin
-etimoloji: Sahaca üör- ve Tuvaca öörü- 'sevinmek'. İki biçimin bağı ve kökeni denetlenmedi.
-kaynak: northeuralex
+etimoloji: Eski Türkçe ögir- 'sevinmek' (Clauson s. 113; Wilkens). StarLing Sahaca üör-, Dolganca üör-,
+  Tuvaca öörü- ve Tofaca öör- biçimlerini *ög- köküne bağlar; Wiktionary de Sahaca sözü aynı kökten getirir.
+kaynak: northeuralex; starling; clauson; wilkens-eski-uygurca; wiktionary-madde
 
 taniklar:
   - {dil: sah, bicim: üör, yazi: үөрүү, kaynak: northeuralex; apertium, atif: 'NorthEuraLex ''joy'': үөрүү; apertium-sah.sah.lexc: sözlükte var', denetim: {durum: dogrulandi, bicim: [northeuralex, apertium], anlam: [northeuralex]}}
   - {dil: tyv, bicim: öörü, yazi: өөрү, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "радоваться"', denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
+  - {dil: otk, yuzyil: 9-14, metin: Eski Uygurca metinler, kaynak: wilkens-eski-uygurca, bicim: ögir, atif: 'Wilkens 2021, madde ögir-', denetim: {durum: tek-kaynak, bicim: [wilkens-eski-uygurca], anlam: [wilkens-eski-uygurca]}}
+  - {dil: dlg, bicim: üör, kaynak: starling, atif: 'StarLing turcet, *ög-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
+  - {dil: kim, bicim: öör, kaynak: starling, atif: 'StarLing turcet, *ög-', denetim: {durum: tek-kaynak, bicim: [starling], anlam: [starling]}}
 
 yok: {}
 tarihi_yok: {}

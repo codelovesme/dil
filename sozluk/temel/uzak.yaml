@@ -5,10 +5,8 @@ dogrulandi: false
 kokler:
 - kok: uzak
   koken: türkçe
-  kaynak: savelyev-turkic; wiktionary-ana-turkce
+  kaynak: savelyev-turkic; wiktionary-ana-turkce; yeni-tarama-sozlugu; starling; apertium
   not: Tanıklar sözlük maddesinde (sozluk/kok/uzak.yaml).
-  tarihi:
-    eski-anadolu: ırak
   bicimler:
     aze: uzağ
     crh: uzak
@@ -26,13 +24,15 @@ kokler:
 - kok: ırak
   koken: türkçe
   ana_turkce: '*ïrak'
-  kaynak: savelyev-turkic
+  kaynak: savelyev-turkic; gronbech-kuman; wilkens-eski-uygurca; dankoff-kelly; dts; abuska-guzeldir;
+    bulut-idrak; nehcul-feradis-eckmann
   not: Tanıklar sözlük maddesinde (sozluk/kok/ırak.yaml).
   tarihi:
     qwm: ırak
     otk: ırak
     xqa: yırak
     chg: yırak
+    eski-anadolu: ırak
   bicimler:
     bak: ırak
     dlg: ıraak

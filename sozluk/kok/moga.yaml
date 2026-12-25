@@ -4,8 +4,10 @@ anlam: yorulmak
 koken: belirsiz
 kavramlar:
 - yorul
-etimoloji: Tuvaca moga- 'yorulmak'. Kökeni baktığımız kaynaklarda bulunamadı.
-kaynak: apertium
+etimoloji: Tuvaca moga- 'yorulmak'. Kaynaklar kök dilinde ayrılıyor. Räsänen (VEWT s. 340) ve Rassadin
+  Moğolcadan alıntı sayar (ESTJa VI, s. 44-46 da bu görüşü aktarır); Tatarintsev Türkçeyi birincil görür.
+  Bu yüzden belirsiz.
+kaynak: apertium; rasanen; tatarintsev-tuvaca
 
 taniklar:
   - {dil: tyv, bicim: moga, yazi: мога, kaynak: apertium, atif: 'apertium-tyv.tyv.lexc: anlamı "уставать"', not: Tek kaynak., denetim: {durum: tek-kaynak, bicim: [apertium], anlam: [apertium]}}
