@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [vur-](../temel/vur.md) | En çok topluluğun kullandığı | ur | ur |
+| [vur-](../temel/vur.md) | Ana Türkçe tahmini | ur | ur |
 | [vur-](../temel/vur.md) | En çok kişinin anladığı | ur | ur |
 
 ## Kapsam

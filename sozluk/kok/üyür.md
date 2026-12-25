@@ -9,12 +9,6 @@
 - **Etimoloji:** Eski Türkçe ügür ~ üyür 'darı' (Clauson s. 276). Çuvaşça vir bu kökün devamıdır (Wiktionary, вир maddesi).
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [darı](../temel/dari.md) | Ana Türkçe tahmini | üyür | üyür |
-
 ## Kapsam
 
 **seviye 0 · diller 1/40 · ağızlar 0/89 · duraklar 2/7 · tanık 3 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓3**

@@ -5,27 +5,27 @@
 - **Anlam:** Sütü ve eti için beslenen, boynuzlu hayvan.
 - **İngilizce:** goat
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %95 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %94 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **äçki** | eçki | [eçki](../kok/eçki.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **käçi** | käçi | [keçi](../kok/keçi.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **eçki** | eçki | [eçki](../kok/eçki.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **äçkü** | äçkü | [eçki](../kok/eçki.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **äçki** | eçki | [eçki](../kok/eçki.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [eçki](../kok/eçki.md) (seviye 0), [keçi](../kok/keçi.md) (seviye 0), [teke](../kok/teke.md) (seviye 0), [erkeç](../kok/erkeç.md) (seviye 0), [koza-keçi](../kok/koza-keçi.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eçki](../kok/eçki.md) | türkçe | 0.33 (*äçki*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~131 milyon (%67, *eçki*) | *äčkü |
-| [keçi](../kok/keçi.md) | türkçe | 0.23 (*keçi*) | Kırım Tatarcası %0 | Ana Türkçe (2 hat) | ~153 milyon (%79, *keçi*) | *käči |
-| [teke](../kok/teke.md) | türkçe | -0.48 (*teke*) | Çuvaşça %0 | Kumukça (1 hat) | ~49 milyon (%25, *teke*) | *teke |
-| [erkeç](../kok/erkeç.md) | türkçe | -0.48 (*erkeç*) | Çuvaşça %0 | Kumukça (1 hat) | ~49 milyon (%25, *erkeç*) |  |
+| [eçki](../kok/eçki.md) | türkçe | 0.35 (*äçki*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~140 milyon (%72, *äçki*) | *äčkü |
+| [keçi](../kok/keçi.md) | türkçe | 0.20 (*keçi*) | Kırım Tatarcası %0 | Ana Türkçe (2 hat) | ~152 milyon (%79, *keçi*) | *käči |
+| [teke](../kok/teke.md) | türkçe | -0.48 (*teke*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~50 milyon (%26, *teke*) | *teke |
+| [erkeç](../kok/erkeç.md) | türkçe | -0.48 (*erkeç*) | Çuvaşça %0 | Kumukça (1 hat) | ~50 milyon (%26, *erkeç*) |  |
 | [koza-keçi](../kok/koza-keçi.md) | alıntı:ru | seçilemez | | | |  |
 
 **Büyük topluluklarda *äçki* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Irak Türkmencesi %0, Kaşkayca %0, Türkmence %0, Horasan Türkçesi %0, Tatarca %0, Başkurtça %0, Sibirya Tatarcası %0, Sahaca %0, Kumukça %34, Tuvaca %75, Uygurca %81, Kazakça %88, Karakalpakça %88, Kırım Tatarcası %94, Karaçay-Malkarca %94, Kırgızca %94, Özbekçe %94.
@@ -36,11 +36,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | äçki | käçi | eçki |  |
-| &nbsp;&nbsp;**Oğur kolu** | *kaçaka* (keçi) | kaçaka | *kaçaka* (keçi) |  |
+| **Türk dilleri** | äçki | äçkü | äçki |  |
+| &nbsp;&nbsp;**Oğur kolu** | *kaçaka* (keçi) | *kaçaka* (keçi) | *kaçaka* (keçi) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kaçaka | kaçaka | kaçaka | kaçaka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaçaka | kaçaka | kaçaka | kaçaka |
-| &nbsp;&nbsp;**Ortak Türkçe** | äçki | *äçkü* (eçki) | eçki |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | äçki | äçkü | äçki |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | äçgü | äçgü | äçgü |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | äçgü | *gäçü* (keçi) | äçgü | äçgü |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *keçi* (keçi) | *keçi* (keçi) | *keçi* (keçi) |  |
@@ -62,7 +62,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | geçi | geçi | geçi | geçi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | geçi | geçi | geçi | geçi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *eşgu* (eçki) | *eşgu* (eçki) | *eşgu* (eçki) | eşgu |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | eçki | eçki | eçki |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | eçki | eçki | eşki |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *käzä* (keçi) | *käcä* (keçi) | *käcä* (keçi) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | käcä | käcä | käcä | käcä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | käcä | käcä | käcä | käcä |

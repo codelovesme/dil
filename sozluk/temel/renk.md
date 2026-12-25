@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeyin gözle görülen al, sarı, gök gibi niteliği.
 - **İngilizce:** colour
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tüs](../kok/tüs.md) | türkçe | 0.03 (*tüs*) | Türkiye Türkçesi %0 | Kıpçak kolu (4 hat) | ~115 milyon (%59, *tüs*) | *tǖs |
-| [öñ-renk](../kok/öñ-renk.md) | türkçe | 0.05 (*öñ*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~89 milyon (%46, *öñ*) | *öŋ |
+| [tüs](../kok/tüs.md) | türkçe | 0.00 (*tüs*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~121 milyon (%62, *tüs*) | *tǖs |
+| [öñ-renk](../kok/öñ-renk.md) | türkçe | 0.07 (*öñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *öñ*) | *öŋ |
 | [renk](../kok/renk.md) | alıntı:fa | seçilemez | | | |  |
-| [boya](../kok/boya.md) | türkçe | -0.40 (*boya*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~90 milyon (%46, *boyau*) | *bodog |
+| [boya](../kok/boya.md) | türkçe | -0.39 (*boya*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~89 milyon (%46, *boyau*) | *bodog |
 | [çüsün](../kok/çüsün.md) | alıntı:mn | seçilemez | | | |  |
 
 - ⚠ Çuvaşça'daki *tüs* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.

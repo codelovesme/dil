@@ -5,7 +5,7 @@
 - **Anlam:** Odun, yakacak ağaç.
 - **İngilizce:** wood (firewood)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [odun](../kok/odun.md) | türkçe | -0.27 (*odun*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~139 milyon (%71, *odun*) |  |
-| [ığaç](../kok/ığaç.md) | türkçe | 0.87 (*ağaç*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~151 milyon (%78, *ağaç*) |  |
+| [odun](../kok/odun.md) | türkçe | -0.27 (*odun*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~139 milyon (%72, *odun*) |  |
+| [ığaç](../kok/ığaç.md) | türkçe | 0.86 (*ağaç*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~151 milyon (%78, *ağaç*) |  |
 | [mas](../kok/mas.md) | türkçe | -0.40 (*mas*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *mas*) |  |
-| [neş](../kok/neş.md) | türkçe | -0.49 (*neş*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *neş*) |  |
+| [neş](../kok/neş.md) | türkçe | -0.49 (*neş*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *neş*) |  |
 
 - ⚠ *ığaç* kökünün anlamı bu kavrama sonradan kaymış: asıl anlamı 'ağaç', oradan genel olarak 'tahta'; yakacak odun için ayrı söz otuñ'dur (Clauson s. 60 ve 79; Wilkens; Wiktionary *ïgač). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 

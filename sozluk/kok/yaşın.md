@@ -15,6 +15,7 @@
 |---|---|---|---|
 | [şimşek](../temel/simsek.md) | En çok topluluğun kullandığı | yaşın | yaşın |
 | [şimşek](../temel/simsek.md) | Ana Türkçe tahmini | yaşın | yaşın |
+| [şimşek](../temel/simsek.md) | En çok kişinin anladığı | yaşın | yaşın |
 
 ## Kapsam
 

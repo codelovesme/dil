@@ -5,7 +5,7 @@
 - **Anlam:** Şu anda.
 - **İngilizce:** now
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [amtı](../kok/amtı.md) | türkçe | 0.60 (*endi*) | Çuvaşça %20 | Ana Türkçe (2 hat) | ~154 milyon (%79, *şimdi*) | *ämti |
+| [amtı](../kok/amtı.md) | türkçe | 0.58 (*endi*) | Çuvaşça %20 | Ana Türkçe (2 hat) | ~154 milyon (%79, *şimdi*) | *ämti |
 | [hazır](../kok/hazır.md) | alıntı:ar | seçilemez | | | |  |
 | [hali](../kok/hali.md) | alıntı:ar | seçilemez | | | |  |
 | [biligin](../kok/biligin.md) | belirsiz | seçilemez | | | |  |

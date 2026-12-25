@@ -9,12 +9,6 @@
 - **Etimoloji:** bırak- 'bırakmak'; Sahaca, Dolganca ve Çuvaşçada (părax-) 'atmak'.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [at-](../temel/at.md) | Ana Türkçe tahmini | părax | **barak** |
-
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓2 ◐1**

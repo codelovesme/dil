@@ -13,7 +13,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [iste-](../temel/iste.md) | En çok topluluğun kullandığı | istä | **iste** |
-| [ara-](../temel/ara.md) | Ana Türkçe tahmini | iste | iste |
 | [iste-](../temel/iste.md) | En çok kişinin anladığı | iste | iste |
 
 ## Kapsam

@@ -9,6 +9,12 @@
 - **Etimoloji:** Ana Türkçe *adïn 'başka'; Eski Türkçe adın, Sahaca ve Dolganca atın.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [başka](../temel/baska.md) | Ana Türkçe tahmini | adın | adın |
+
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓2 ◐1**

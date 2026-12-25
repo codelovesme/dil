@@ -9,6 +9,12 @@
 - **Etimoloji:** Ana Türkçe *edgü; Eski Türkçe edgü. Türkiye Türkçesi ve Gagavuzca iyi, Sayan eki/ekki bu kökten.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [iyi](../temel/iyi.md) | Ana Türkçe tahmini | edgü | edgü |
+
 ## Kapsam
 
 **seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 6 (kaynaklı %100) · kaynak 7 · yabancı kayıt 0 · denetim ✓4 ◐2**

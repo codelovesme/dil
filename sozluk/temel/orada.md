@@ -5,7 +5,7 @@
 - **Anlam:** O yerde.
 - **İngilizce:** there
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [anda](../kok/anda.md) | türkçe | 0.65 (*anta*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~115 milyon (%59, *anda*) | *anda |
-| [orada](../kok/orada.md) | türkçe | -0.30 (*orada*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~144 milyon (%74, *orada*) |  |
-| [o yerde](../kok/o yerde.md) | türkçe | -0.26 (*u yerda*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~112 milyon (%58, *ol yerde*) |  |
+| [anda](../kok/anda.md) | türkçe | 0.64 (*anta*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~117 milyon (%60, *anda*) | *anda |
+| [orada](../kok/orada.md) | türkçe | -0.31 (*orada*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~145 milyon (%75, *orada*) |  |
+| [o yerde](../kok/o yerde.md) | türkçe | -0.24 (*u yerda*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~114 milyon (%59, *ol yerde*) |  |
 
 **Büyük topluluklarda *anta* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Özbekçe %0, Uygurca %0, Sahaca %69, Başkurtça %84, Kumukça %84, Kazakça %84, Tuvaca %84, Çuvaşça %91, Tatarca %94, Kırım Tatarcası %94, Karaçay-Malkarca %94, Karakalpakça %94, Sibirya Tatarcası %94, Kırgızca %94.
 

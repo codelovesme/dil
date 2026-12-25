@@ -5,7 +5,7 @@
 - **Anlam:** Aynı ana babadan doğan kişi.
 - **İngilizce:** sibling, brother
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [karındaş](../kok/karındaş.md) | türkçe | 0.38 (*garındaş*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~161 milyon (%83, *kardaş*) | *karïndaš |
-| [tuğan](../kok/tuğan.md) | türkçe | -0.06 (*tugan*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~99 milyon (%51, *dogan*) |  |
-| [ini](../kok/ini.md) | türkçe | 0.12 (*ini*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~76 milyon (%39, *ini*) | *ini |
-| [bağır](../kok/bağır.md) | türkçe | -0.44 (*bawır*) | Çuvaşça %0 | Kazakça (1 hat) | ~84 milyon (%44, *bawır*) | *bagïr |
+| [karındaş](../kok/karındaş.md) | türkçe | 0.37 (*garındaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~162 milyon (%84, *kardaş*) | *karïndaš |
+| [tuğan](../kok/tuğan.md) | türkçe | -0.08 (*tugan*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~100 milyon (%52, *dogan*) |  |
+| [ini](../kok/ini.md) | türkçe | 0.13 (*ini*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~80 milyon (%41, *ini*) | *ini |
+| [bağır](../kok/bağır.md) | türkçe | -0.44 (*bawır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~90 milyon (%47, *bawır*) | *bagïr |
 | [uka](../kok/uka.md) | belirsiz | seçilemez | | | |  |
-| [tuñma](../kok/tuñma.md) | türkçe | -0.41 (*duñma*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *duñma*) |  |
+| [tuñma](../kok/tuñma.md) | türkçe | -0.41 (*duñma*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *duñma*) |  |
 | [ubay](../kok/ubay.md) | türkçe | -0.40 (*ubay*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *ubay*) |  |
 
 - ⚠ Çuvaşça'daki *tuğan* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.

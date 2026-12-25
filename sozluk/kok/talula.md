@@ -8,12 +8,6 @@
 - **Etimoloji:** talu 'seçkin' + -la- (Clauson). Uygurca talla-, Sahaca tal- bunun devamı olabilir (Wiktionary, таңдау ve тал).
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [seç-](../temel/sec.md) | Ana Türkçe tahmini | talula | talula |
-
 ## Kapsam
 
 **seviye 0 · diller 21/40 · ağızlar 0/89 · duraklar 2/7 · tanık 7 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓2 ◑2 ◐3**

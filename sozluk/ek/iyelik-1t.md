@@ -5,7 +5,7 @@
 - **Anlam:** Birinci tekil kişi iyelik eki (benim …).
 - **İngilizce:** 1sg possessive
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 

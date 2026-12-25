@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [sor-](../temel/sor.md) | En çok topluluğun kullandığı | sora | sora |
-| [sor-](../temel/sor.md) | Ana Türkçe tahmini | sora | sora |
 | [sor-](../temel/sor.md) | En çok kişinin anladığı | sor | sor |
 
 ## Kapsam

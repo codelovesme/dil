@@ -5,7 +5,7 @@
 - **Anlam:** Ağlamak.
 - **İngilizce:** cry, weep
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ığla](../kok/ığla.md) | türkçe | 0.77 (*ığla*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~178 milyon (%92, *ağla*) | *ïgla- |
-| [sıkta](../kok/sıkta.md) | türkçe | -0.42 (*sıkta*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~60 milyon (%31, *sıkta*) |  |
+| [ığla](../kok/ığla.md) | türkçe | 0.78 (*ığla*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~178 milyon (%92, *ağla*) | *ïgla- |
+| [sıkta](../kok/sıkta.md) | türkçe | -0.43 (*sıkta*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~69 milyon (%36, *sıkta*) |  |
 | [ıtaa](../kok/ıtaa.md) | türkçe | -0.40 (*ıtaa*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *ıtaa*) |  |
-| [măkăr](../kok/măkăr.md) | türkçe | -0.38 (*măkăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *măkăr*) |  |
+| [măkăr](../kok/măkăr.md) | türkçe | -0.37 (*măkăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *măkăr*) |  |
 
 **Büyük topluluklarda *ığla* biçiminin anlaşılırlığı:** Çuvaşça %0, Sibirya Tatarcası %0, Sahaca %0, Tatarca %75, Kumukça %75, Karaçay-Malkarca %75, Kazakça %75, Karakalpakça %75, Gagavuzca %78, Uygurca %80, Başkurtça %81, Özbekçe %85, Kırgızca %88, Azerbaycan Türkçesi %91, Türkmence %91, Kırım Tatarcası %91, Türkiye Türkçesi %91, Tuvaca %100.
 

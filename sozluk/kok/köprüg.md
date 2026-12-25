@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [köprü](../temel/kopru.md) | En çok topluluğun kullandığı | köpür | köpür |
+| [köprü](../temel/kopru.md) | En çok topluluğun kullandığı | köprü | **köprüg** |
 | [köprü](../temel/kopru.md) | Ana Türkçe tahmini | köprüg | köprüg |
 | [köprü](../temel/kopru.md) | En çok kişinin anladığı | köprü | köprü |
 

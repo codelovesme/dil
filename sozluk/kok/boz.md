@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [boz](../temel/boz.md) | En çok topluluğun kullandığı | boz | boz |
+| [boz](../temel/boz.md) | Ana Türkçe tahmini | boz | boz |
 | [boz](../temel/boz.md) | En çok kişinin anladığı | boz | boz |
 
 ## Kapsam

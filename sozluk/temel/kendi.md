@@ -5,7 +5,7 @@
 - **Anlam:** Dönüşlülük zamiri.
 - **İngilizce:** self
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %64 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %66 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [öz](../kok/öz.md) | türkçe | 0.75 (*öz*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~159 milyon (%82, *öz*) | *ȫŕ |
-| [kentü](../kok/kentü.md) | türkçe | -0.19 (*kendi*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~139 milyon (%72, *kendi*) | *kentü |
-| [bod-boy](../kok/bod-boy.md) | türkçe | -0.33 (*bot*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%35, *boy*) |  |
+| [öz](../kok/öz.md) | türkçe | 0.75 (*öz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~159 milyon (%82, *öz*) | *ȫŕ |
+| [kentü](../kok/kentü.md) | türkçe | -0.21 (*kendi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *kendi*) | *kentü |
+| [bod-boy](../kok/bod-boy.md) | türkçe | -0.32 (*bot*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~68 milyon (%35, *boy*) |  |
 | [xăy](../kok/xăy.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *öz* biçiminin anlaşılırlığı:** Çuvaşça %0, Tuvaca %0, Türkiye Türkçesi %25, Gagavuzca %50, Tatarca %88, Başkurtça %88, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100.

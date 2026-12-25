@@ -9,12 +9,6 @@
 - **Etimoloji:** Eski Türkçe täz- 'kaçmak' (Clauson s. 572; Wilkens täz-). Fedotov Çuvaşça tar-'ı Şorca, Sagayca tes- ve Eski Türkçe tez- ile bir sayar; r ~ z denkliği düzenlidir.
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [kaç-](../temel/kac-fiil.md) | Ana Türkçe tahmini | täz | täz |
-
 ## Kapsam
 
 **seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓3**

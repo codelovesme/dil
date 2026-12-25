@@ -5,7 +5,7 @@
 - **Anlam:** Altı kere on; 60 sayısı.
 - **İngilizce:** sixty
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [altmış](../kok/altmış.md) | türkçe | 0.83 (*altmış*) | Sahaca %0 | Ana Türkçe (2 hat) | ~184 milyon (%95, *altmış*) | *altmïĺ |
-| [altı on](../kok/altı on.md) | türkçe | -0.20 (*altan*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%35, *altan*) | *altï ōn |
+| [altmış](../kok/altmış.md) | türkçe | 0.81 (*altmış*) | Sahaca %0 | Ana Türkçe (2 hat) | ~184 milyon (%95, *altmış*) | *altmïĺ |
+| [altı on](../kok/altı on.md) | türkçe | -0.20 (*altan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *altan*) | *altï ōn |
 
 - ⚠ Halaçça'daki *altmış* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 

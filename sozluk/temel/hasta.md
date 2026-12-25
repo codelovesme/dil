@@ -5,7 +5,7 @@
 - **Anlam:** Sağlığı bozuk olan.
 - **İngilizce:** sick, ill
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %54 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %56 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ağrığ](../kok/ağrığ.md) | türkçe | 0.26 (*ağrik*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~91 milyon (%47, *awrıw*) | *agrïg |
+| [ağrığ](../kok/ağrığ.md) | türkçe | 0.27 (*ağrik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *awrıw*) | *agrïg |
 | [hasta](../kok/hasta.md) | alıntı:fa | seçilemez | | | |  |
 | [kesel](../kok/kesel.md) | alıntı:ar | seçilemez | | | |  |
 | [sırkav](../kok/sırkav.md) | belirsiz | seçilemez | | | |  |
 | [naxoş](../kok/naxoş.md) | alıntı:fa | seçilemez | | | |  |
 | [bemor](../kok/bemor.md) | alıntı:fa | seçilemez | | | |  |
-| [çer-hastalık](../kok/çer-hastalık.md) | türkçe | -0.24 (*sirle*) | Türkiye Türkçesi %0 | Kıpçak-Bulgar (Ural) (2 hat) | ~37 milyon (%19, *çirle*) | *čẹr |
-| [iglig](../kok/iglig.md) | türkçe | -0.31 (*igli*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~35 milyon (%18, *igli*) | *īg |
+| [çer-hastalık](../kok/çer-hastalık.md) | türkçe | -0.25 (*çirle*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~39 milyon (%20, *çirle*) | *čẹr |
+| [iglig](../kok/iglig.md) | türkçe | -0.31 (*igli*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~35 milyon (%18, *igli*) | *īg |
 | [sökel](../kok/sökel.md) | türkçe | -0.36 (*sökel*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~35 milyon (%18, *sökel*) |  |
 | [sayrı](../kok/sayrı.md) | belirsiz | seçilemez | | | |  |
 | [sıvmar](../kok/sıvmar.md) | türkçe | -0.39 (*sıvmar*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *sıvmar*) |  |

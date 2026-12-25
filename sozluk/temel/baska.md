@@ -5,29 +5,29 @@
 - **Anlam:** Başka, diğer.
 - **İngilizce:** other
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **başka** | başka | [başka](../kok/başka.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **başka** | başka | [başka](../kok/başka.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **adın** | adın | [adın](../kok/adın.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **başka** | başka | [başka](../kok/başka.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [başka](../kok/başka.md) (seviye 0), [adın](../kok/adın.md) (seviye 0), [özge](../kok/özge.md) (seviye 0), [art](../kok/art.md) (seviye 0), [urăx](../kok/urăx.md) (seviye 0), [iieza](../kok/iieza.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [başka](../kok/başka.md) | türkçe | 0.49 (*başka*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~187 milyon (%96, *başka*) | *baĺka |
-| [adın](../kok/adın.md) | türkçe | -0.25 (*atın*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~0 milyon (%0, *atın*) | *adïn |
-| [özge](../kok/özge.md) | türkçe | -0.34 (*öske*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~61 milyon (%31, *öske*) |  |
-| [art](../kok/art.md) | türkçe | -0.42 (*artı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~71 milyon (%37, *artan*) |  |
-| [urăx](../kok/urăx.md) | türkçe | -0.38 (*urăx*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *urăx*) |  |
-| [iieza](../kok/iieza.md) | türkçe | -0.44 (*iieza*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *iieza*) |  |
+| [başka](../kok/başka.md) | türkçe | 0.47 (*başka*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~187 milyon (%96, *başka*) | *baĺka |
+| [adın](../kok/adın.md) | türkçe | -0.24 (*atın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *atın*) | *adïn |
+| [özge](../kok/özge.md) | türkçe | -0.34 (*öske*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~62 milyon (%32, *öske*) |  |
+| [art](../kok/art.md) | türkçe | -0.41 (*artı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~77 milyon (%40, *artı*) |  |
+| [urăx](../kok/urăx.md) | türkçe | -0.37 (*urăx*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *urăx*) |  |
+| [iieza](../kok/iieza.md) | türkçe | -0.44 (*iieza*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *iieza*) |  |
 
 **Büyük topluluklarda *başka* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %0, Özbekçe %93, Kumukça %95, Kazakça %95, Azerbaycan Türkçesi %95, Türkmence %95, Karaçay-Malkarca %95, Karakalpakça %95, Sibirya Tatarcası %95, Türkiye Türkçesi %100, Gagavuzca %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kırgızca %100, Uygurca %100.
 
@@ -37,11 +37,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | başka | başka | başka |  |
+| **Türk dilleri** | başka | adın | başka |  |
 | &nbsp;&nbsp;**Oğur kolu** | *urăx* (urăx) | *urăx* (urăx) | *urăx* (urăx) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | urăx | urăx | urăx | urăx |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | urăx | urăx | urăx | urăx |
-| &nbsp;&nbsp;**Ortak Türkçe** | başka | başka | başka |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | başka | *başka* (başka) | başka |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *iieza* (iieza) | *iieza* (iieza) | *iieza* (iieza) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | iieza | iieza | iieza | iieza |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | başga | başka | başka |  |

@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [arı](../kok/arı.md) | türkçe | 0.64 (*arı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~182 milyon (%94, *arı*) | *ārï |
-| [bal-kurt](../kok/bal-kurt.md) | türkçe | -0.29 (*bal korto*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~104 milyon (%53, *balkurt*) |  |
-| [pıl-xurt](../kok/pıl-xurt.md) | türkçe | -0.38 (*pıl xurçĕ*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pıl xurçĕ*) |  |
-| [bal-çıbın](../kok/bal-çıbın.md) | türkçe | -0.34 (*bal çibin*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~102 milyon (%52, *bal çibin*) |  |
+| [arı](../kok/arı.md) | türkçe | 0.65 (*arı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~182 milyon (%94, *arı*) | *ārï |
+| [bal-kurt](../kok/bal-kurt.md) | türkçe | -0.32 (*bal korto*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~118 milyon (%61, *balkurt*) |  |
+| [pıl-xurt](../kok/pıl-xurt.md) | türkçe | -0.37 (*pıl xurçĕ*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pıl xurçĕ*) |  |
+| [bal-çıbın](../kok/bal-çıbın.md) | türkçe | -0.34 (*palᴅjiin*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~109 milyon (%56, *balçibin*) |  |
 
 **Büyük topluluklarda *arı* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %0, Başkurtça %0, Kumukça %0, Karaçay-Malkarca %0, Sahaca %58, Karakalpakça %62, Uygurca %72, Kazakça %88, Kırgızca %88, Özbekçe %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100, Sibirya Tatarcası %100, Tuvaca %100.
 
@@ -67,7 +67,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bal kortı | bal kortı | bal kortı | bal kortı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | bal korto | bal korto | bal korto | bal korto |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bal korto | bal korto | bal korto | bal korto |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *balçibin* (bal-çıbın) | *bal çibin* (bal-çıbın) | *balçibin* (bal-çıbın) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *bal çibin* (bal-çıbın) | *bal çibin* (bal-çıbın) | *balçibin* (bal-çıbın) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *balkurt* (bal-kurt) | *balkurt* (bal-kurt) | *arı* (arı) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | *arı* (arı) | balkurt | arı | balkurt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | arı | balkurt | arı | balkurt |

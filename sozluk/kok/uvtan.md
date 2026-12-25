@@ -12,7 +12,6 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [utan-](../temel/utan.md) | Ana Türkçe tahmini | uvtan | uvtan |
 | [utan-](../temel/utan.md) | En çok kişinin anladığı | utan | utan |
 
 ## Kapsam

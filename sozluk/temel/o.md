@@ -5,7 +5,7 @@
 - **Anlam:** Üçüncü tekil şahıs zamiri (kişi zamiri). Türk dillerinin çoğunda aynı kelime "o (şu, uzaktaki)" işaret zamiri olarak da kullanılır; bu kayıt kişi zamiri içindir.
 - **İngilizce:** he / she / it
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
 
 ## Dört hedef
 

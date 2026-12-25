@@ -5,7 +5,7 @@
 - **Anlam:** Bir sözün ya da durumun anlamını kavramak.
 - **İngilizce:** understand
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [añla](../kok/añla.md) | türkçe | 0.52 (*añla*) | Kazakça %0 | Ana Türkçe (2 hat) | ~157 milyon (%81, *añla*) | *āŋla- |
-| [uk](../kok/uk.md) | türkçe | 0.04 (*uk*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~64 milyon (%33, *uk*) | *uk- |
-| [düşün](../kok/düşün.md) | türkçe | -0.01 (*töşön*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~118 milyon (%61, *düşün*) |  |
-| [bil](../kok/bil.md) | türkçe | -0.37 (*pĕl*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~29 milyon (%15, *bil*) | *bil- |
+| [añla](../kok/añla.md) | türkçe | 0.48 (*añla*) | Kazakça %0 | Ana Türkçe (2 hat) | ~157 milyon (%81, *añla*) | *āŋla- |
+| [uk](../kok/uk.md) | türkçe | 0.06 (*uk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~64 milyon (%33, *uk*) | *uk- |
+| [düşün](../kok/düşün.md) | türkçe | -0.00 (*töşön*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~120 milyon (%62, *düşün*) |  |
+| [bil](../kok/bil.md) | türkçe | -0.36 (*pĕl*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~26 milyon (%13, *bil*) | *bil- |
 | [öydöö](../kok/öydöö.md) | belirsiz | seçilemez | | | |  |
 | [tuolkulaa](../kok/tuolkulaa.md) | alıntı:ru | seçilemez | | | |  |
 

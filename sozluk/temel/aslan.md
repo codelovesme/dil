@@ -5,7 +5,7 @@
 - **Anlam:** Erkeği yeleli, iri yırtıcı hayvan.
 - **İngilizce:** lion
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [arslan](../kok/arslan.md) | türkçe | 0.82 (*arslan*) | Kaşkayca %0 | Ortak Türkçe (6 hat) | ~167 milyon (%86, *arslan*) | *arsïlan |
+| [arslan](../kok/arslan.md) | türkçe | 0.81 (*arslan*) | Kaşkayca %0 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *arslan*) | *arsïlan |
 | [şīr](../kok/şīr.md) | alıntı:fa | seçilemez | | | |  |
 | [xaxay](../kok/xaxay.md) | alıntı:mn | seçilemez | | | |  |
 

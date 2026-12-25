@@ -5,7 +5,7 @@
 - **Anlam:** Fiil olumsuzluk eki.
 - **İngilizce:** negative suffix
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %64 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %65 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 

@@ -15,6 +15,7 @@
 |---|---|---|---|
 | [torun](../temel/torun.md) | En çok topluluğun kullandığı | jeen | **yen** |
 | [torun](../temel/torun.md) | Ana Türkçe tahmini | yegen | yegen |
+| [torun](../temel/torun.md) | En çok kişinin anladığı | yeyän | **yeyen** |
 
 ## Kapsam
 

@@ -5,7 +5,7 @@
 - **Anlam:** Ad, isim.
 - **İngilizce:** name
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 

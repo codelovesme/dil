@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeyin olmasını ya da bir şeyi elde etmeyi arzulamak.
 - **İngilizce:** want
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %48 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %49 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [iste](../kok/iste.md) | türkçe | 0.22 (*istä*) | Türkmence %0 | Ortak Türkçe (5 hat) | ~169 milyon (%87, *iste*) |  |
-| [tile](../kok/tile.md) | türkçe | 0.07 (*tile*) | Gagavuzca %0 | Ortak Türkçe (5 hat) | ~69 milyon (%36, *tile*) | *tile- |
-| [izle](../kok/izle.md) | türkçe | -0.33 (*izle*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *isle*) |  |
+| [iste](../kok/iste.md) | türkçe | 0.22 (*istä*) | Türkmence %0 | Ortak Türkçe (5 hat) | ~170 milyon (%87, *iste*) |  |
+| [tile](../kok/tile.md) | türkçe | 0.06 (*tile*) | Gagavuzca %0 | Ana Türkçe (bilimsel kuruluş) | ~72 milyon (%37, *tile*) | *tile- |
+| [izle](../kok/izle.md) | türkçe | -0.33 (*izle*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~93 milyon (%48, *isle*) |  |
 | [kala-iste](../kok/kala-iste.md) | belirsiz | seçilemez | | | |  |
-| [küse](../kok/küse.md) | türkçe | -0.26 (*küze*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~58 milyon (%30, *küze*) | *küse- |
+| [küse](../kok/küse.md) | türkçe | -0.26 (*küze*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~57 milyon (%29, *küze*) | *küse- |
 | [bağar](../kok/bağar.md) | alıntı:mn | seçilemez | | | |  |
 | [xohla](../kok/xohla.md) | alıntı:fa | seçilemez | | | |  |
 

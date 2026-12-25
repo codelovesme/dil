@@ -5,7 +5,7 @@
 - **Anlam:** Sona ermek, tamamlanmak.
 - **İngilizce:** end, finish (intransitive)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [büt](../kok/büt.md) | türkçe | 0.85 (*büt*) | Türkmence %44 | Ana Türkçe (2 hat) | ~185 milyon (%95, *bit*) | *büt- |
-| [tüke](../kok/tüke.md) | türkçe | 0.26 (*tüken*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~102 milyon (%53, *tüke*) | *tüke- |
+| [büt](../kok/büt.md) | türkçe | 0.84 (*büt*) | Türkmence %44 | Ana Türkçe (2 hat) | ~185 milyon (%96, *bit*) | *büt- |
+| [tüke](../kok/tüke.md) | türkçe | 0.26 (*tüken*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~102 milyon (%53, *tüke*) | *tüke- |
 | [alkın](../kok/alkın.md) | türkçe | seçilemez | | | | *alk- |
 | [kurtğar](../kok/kurtğar.md) | türkçe | -0.36 (*kurtar*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~93 milyon (%48, *gutar*) |  |
-| [ayakta](../kok/ayakta.md) | türkçe | -0.44 (*ayaktal*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~45 milyon (%23, *ayakta*) |  |
-| [vĕşlen](../kok/vĕşlen.md) | türkçe | -0.41 (*vĕşlen*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *vĕşlen*) |  |
+| [ayakta](../kok/ayakta.md) | türkçe | -0.44 (*ayaktal*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~46 milyon (%24, *ayakta*) |  |
+| [vĕşlen](../kok/vĕşlen.md) | türkçe | -0.40 (*vĕşlen*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *vĕşlen*) |  |
 | [tausıl](../kok/tausıl.md) | belirsiz | seçilemez | | | |  |
 | [tamamlan](../kok/tamamlan.md) | alıntı:ar | seçilemez | | | |  |
 | [tön-bit](../kok/tön-bit.md) | belirsiz | seçilemez | | | |  |
@@ -104,7 +104,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | büt | büt | büt | büt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | büt | büt | büt | büt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | büt | büt | büt | büt |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *tuga* (tüke) | büt | *tuga* (tüke) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *tügi* (tüke) | büt | *tuga* (tüke) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | tuga | *tuga* (tüke) | tuga | tuga |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tuga | tuga | tuga | tuga |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | tügi | püt | tügi |  |

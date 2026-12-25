@@ -5,7 +5,7 @@
 - **Anlam:** Alın.
 - **İngilizce:** forehead
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %52 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %53 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [alın](../kok/alın.md) | türkçe | 0.27 (*alın*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~152 milyon (%78, *alın*) | *alïn |
-| [kabak](../kok/kabak.md) | türkçe | -0.21 (*xavak*) | Çuvaşça %0 | Güney Sibirya (2 hat) | ~71 milyon (%37, *kabak*) |  |
+| [alın](../kok/alın.md) | türkçe | 0.25 (*alın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~152 milyon (%78, *alın*) | *alïn |
+| [kabak](../kok/kabak.md) | türkçe | -0.21 (*xavak*) | Çuvaşça %0 | Güney Sibirya (2 hat) | ~69 milyon (%36, *kabak*) |  |
 | [süüs](../kok/süüs.md) | türkçe | -0.32 (*süüs*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *süüs*) |  |
-| [çeke](../kok/çeke.md) | türkçe | -0.42 (*çeke*) | Çuvaşça %0 | Kırgızca (1 hat) | ~88 milyon (%45, *çeke*) |  |
-| [şamka](../kok/şamka.md) | türkçe | -0.28 (*şamka*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şamka*) |  |
-| [dostak](../kok/dostak.md) | türkçe | -0.49 (*dostak*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *dostak*) |  |
-| [menzi](../kok/menzi.md) | türkçe | -0.41 (*menzi*) | Çuvaşça %0 | Salarca (1 hat) | ~69 milyon (%36, *menzi*) |  |
+| [çeke](../kok/çeke.md) | türkçe | -0.42 (*çeke*) | Çuvaşça %0 | Kırgızca (1 hat) | ~91 milyon (%47, *çeke*) |  |
+| [şamka](../kok/şamka.md) | türkçe | -0.27 (*şamka*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şamka*) |  |
+| [dostak](../kok/dostak.md) | türkçe | -0.49 (*dostak*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *dostak*) |  |
+| [menzi](../kok/menzi.md) | türkçe | -0.40 (*menzi*) | Çuvaşça %0 | Salarca (1 hat) | ~77 milyon (%39, *menzi*) |  |
 
 - ⚠ **Canlandırma:** *alın* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

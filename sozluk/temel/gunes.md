@@ -5,7 +5,7 @@
 - **Anlam:** Güneş.
 - **İngilizce:** sun
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [koyaş](../kok/koyaş.md) | türkçe | -0.10 (*koyaş*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~117 milyon (%60, *kuyaş*) | *kujaĺ |
-| [küneş](../kok/küneş.md) | türkçe | -0.30 (*güneş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~155 milyon (%80, *güneş*) |  |
-| [kün](../kok/kün.md) | türkçe | 0.55 (*kün*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~138 milyon (%71, *kün*) |  |
+| [koyaş](../kok/koyaş.md) | türkçe | -0.11 (*koyaş*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~117 milyon (%60, *kuyaş*) | *kujaĺ |
+| [küneş](../kok/küneş.md) | türkçe | -0.31 (*güneş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~155 milyon (%80, *güneş*) |  |
+| [kün](../kok/kün.md) | türkçe | 0.57 (*kün*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~140 milyon (%72, *kün*) |  |
 
 **Büyük topluluklarda *kün* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Azerbaycan Türkçesi %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kumukça %0, Sibirya Tatarcası %0, Özbekçe %0, Tuvaca %92, Gagavuzca %92, Türkmence %92, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100, Sahaca %100.
 
@@ -66,15 +66,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koyaş | koyaş | koyaş | koyaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | koyaş | koyaş | koyaş | koyaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koyaş | koyaş | koyaş | koyaş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *küneş* (küneş) | *güneş* (küneş) | kün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | küneş | *kuyaş* (koyaş) | *küneş* (küneş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | kün | *güneş* (küneş) | kün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *küneş* (küneş) | *kuyaş* (koyaş) | *küneş* (küneş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | küneş | *küneş* (küneş) | küneş | küneş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | küneş | küneş | küneş | küneş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | *kuyaş* (koyaş) | kuyaş | *kuyaş* (koyaş) | kuyaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuyaş | kuyaş | kuyaş | kuyaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | küneş ↑ | kuyaş ↑ | küneş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | küneş ↑ | kuyaş ↑ | küneş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *kün* (kün) | *kün* (kün) | kün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | kün | *kün* (kün) | kün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *güneş* (küneş) | *güneş* (küneş) | *güneş* (küneş) | güneş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | güneş | güneş | güneş | güneş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kün | kün | kün | kün |

@@ -5,30 +5,30 @@
 - **Anlam:** Sözle anlatmak, konuşmak (söz aktaran de- için de kavramına bakın).
 - **İngilizce:** speak, tell
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %64 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sözle** | sözle | [sözle](../kok/sözle.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kele** | kele | [kele](../kok/kele.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sözle** | sözle | [sözle](../kok/sözle.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **söyle** | söyle | [sözle](../kok/sözle.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sözle](../kok/sözle.md) (seviye 0), [kele](../kok/kele.md) (seviye 0), [çugaala](../kok/çugaala.md) (seviye 0), [çooxta](../kok/çooxta.md) (seviye 0), [sañar](../kok/sañar.md) (seviye 0), [geple](../kok/geple.md) (seviye 0), [konuş](../kok/konuş.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sözle](../kok/sözle.md) | türkçe | 0.67 (*sözle*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~182 milyon (%94, *söyle*) | *sörᶻlä- |
-| [kele](../kok/kele.md) | türkçe | -0.27 (*kala*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~70 milyon (%36, *kele*) | *kälä- |
+| [sözle](../kok/sözle.md) | türkçe | 0.66 (*sözle*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~182 milyon (%94, *söyle*) | *sörᶻlä- |
+| [kele](../kok/kele.md) | türkçe | -0.26 (*kala*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~77 milyon (%40, *kele*) | *kälä- |
 | [çugaala](../kok/çugaala.md) | alıntı:mn | seçilemez | | | |  |
-| [çooxta](../kok/çooxta.md) | türkçe | -0.44 (*çooxta*) | Çuvaşça %0 | Hakasça (1 hat) | ~15 milyon (%8, *çooxta*) |  |
+| [çooxta](../kok/çooxta.md) | türkçe | -0.44 (*çooxta*) | Çuvaşça %0 | Hakasça (1 hat) | ~14 milyon (%7, *çooxta*) |  |
 | [sañar](../kok/sañar.md) | belirsiz | seçilemez | | | |  |
 | [geple](../kok/geple.md) | alıntı:fa | seçilemez | | | |  |
-| [konuş](../kok/konuş.md) | türkçe | -0.45 (*konuş*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~69 milyon (%36, *konuş*) |  |
+| [konuş](../kok/konuş.md) | türkçe | -0.45 (*konuş*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~70 milyon (%36, *konuş*) |  |
 
 **Büyük topluluklarda *sözle* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %45, Kırgızca %78, Karaçay-Malkarca %80, Başkurtça %80, Azerbaycan Türkçesi %85, Tatarca %85, Türkiye Türkçesi %90, Gagavuzca %90, Kırım Tatarcası %90, Kumukça %90, Kazakça %90, Karakalpakça %90, Özbekçe %95, Uygurca %95, Türkmence %100.
 
@@ -38,11 +38,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | sözle | kele | söyle |  |
-| &nbsp;&nbsp;**Oğur kolu** | *kala* (kele) | kala | *kala* (kele) |  |
+| **Türk dilleri** | sözle | sözle | söyle |  |
+| &nbsp;&nbsp;**Oğur kolu** | *kala* (kele) | *kala* (kele) | *kala* (kele) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kala | kala | kala | kala |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kala | kala | kala | kala |
-| &nbsp;&nbsp;**Ortak Türkçe** | sözle | *sözle* (sözle) | söyle |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | sözle | sözle | söyle |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | sözle ↑ | sözle ↑ | söyle ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | sözle ↑ | sözle ↑ | söyle ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | sözle | sözle | söyle |  |

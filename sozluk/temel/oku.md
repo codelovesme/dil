@@ -5,7 +5,7 @@
 - **Anlam:** Yazılı sözü gözle izleyip anlamak ya da seslendirmek.
 - **İngilizce:** read
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %93 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %92 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [okı](../kok/okı.md) | türkçe | 0.70 (*okı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~182 milyon (%94, *oku*) | *okï- |
-| [kıçkır](../kok/kıçkır.md) | türkçe | -0.39 (*kıçır*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *kıcır*) | *kïčkïr- |
-| [say](../kok/say.md) | türkçe | -0.41 (*aax*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *aax*) | *sā- |
-| [sana](../kok/sana.md) | türkçe | -0.48 (*sana*) | Çuvaşça %0 | Güney Sibirya (2 hat) | ~55 milyon (%28, *sana*) | *sana- |
+| [okı](../kok/okı.md) | türkçe | 0.68 (*okı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~182 milyon (%94, *oku*) | *okï- |
+| [kıçkır](../kok/kıçkır.md) | türkçe | -0.39 (*kıçır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~70 milyon (%36, *kıcır*) | *kïčkïr- |
+| [say](../kok/say.md) | türkçe | -0.41 (*aax*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *aax*) | *sā- |
+| [sana](../kok/sana.md) | türkçe | -0.48 (*sana*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~55 milyon (%28, *sana*) | *sana- |
 | [vula](../kok/vula.md) | belirsiz | seçilemez | | | |  |
 | [nomçu](../kok/nomçu.md) | alıntı:mn | seçilemez | | | |  |
 
@@ -58,7 +58,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | oxu | oxu | oxu | oxu |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | oxu | oxu | oxu |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | oxu | oxu | oxu | oxu |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | oka | oxı | oka |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | oxı | oxı | oka |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | oka | oka | oka | oka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | oka | oka | oka | oka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | oxı | oxı | oxı | oxı |

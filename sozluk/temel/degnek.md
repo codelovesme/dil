@@ -5,7 +5,7 @@
 - **Anlam:** Değnek, sopa.
 - **İngilizce:** stick
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tayak](../kok/tayak.md) | türkçe | 0.62 (*tayak*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~135 milyon (%70, *tayak*) | *tayak |
-| [sopa](../kok/sopa.md) | türkçe | -0.37 (*sopa*) | Çuvaşça %0 | Türkiye-Balkan grubu (2 hat) | ~139 milyon (%71, *sopa*) |  |
+| [tayak](../kok/tayak.md) | türkçe | 0.62 (*tayak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~138 milyon (%71, *tayak*) | *tayak |
+| [sopa](../kok/sopa.md) | türkçe | -0.38 (*sopa*) | Çuvaşça %0 | Türkiye-Balkan grubu (2 hat) | ~139 milyon (%72, *sopa*) |  |
 | [çıbık](../kok/çıbık.md) | türkçe | seçilemez | | | |  |
-| [çomak](../kok/çomak.md) | türkçe | -0.44 (*çomak*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%36, *çomak*) |  |
+| [çomak](../kok/çomak.md) | türkçe | -0.44 (*çomak*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *çomak*) |  |
 | [mas](../kok/mas.md) | türkçe | -0.48 (*mas*) | Çuvaşça %0 | Dolganca (1 hat) | ~0 milyon (%0, *mas*) |  |
 | [patak](../kok/patak.md) | türkçe | -0.35 (*patak*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *patak*) |  |
 

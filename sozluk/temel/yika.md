@@ -5,7 +5,7 @@
 - **Anlam:** Yıkamak.
 - **İngilizce:** wash
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -23,8 +23,8 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [yu](../kok/yu.md) | türkçe | 0.89 (*yu*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~147 milyon (%76, *yu*) | *yū- |
-| [yıka](../kok/yıka.md) | türkçe | -0.39 (*yıka*) | Çuvaşça %0 | Türkiye-Balkan grubu (2 hat) | ~139 milyon (%71, *yıka*) |  |
-| [yayka](../kok/yayka.md) | türkçe | -0.47 (*yayka*) | Çuvaşça %0 | Kuzey Altayca (1 hat) | ~71 milyon (%37, *yayka*) |  |
+| [yıka](../kok/yıka.md) | türkçe | -0.40 (*yıka*) | Çuvaşça %0 | Türkiye-Balkan grubu (2 hat) | ~139 milyon (%72, *yıka*) |  |
+| [yayka](../kok/yayka.md) | türkçe | -0.47 (*yayka*) | Çuvaşça %0 | Kuzey Altayca (1 hat) | ~69 milyon (%36, *yayka*) |  |
 
 **Büyük topluluklarda *yu* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Sahaca %62, Tuvaca %67, Çuvaşça %75, Başkurtça %75, Kumukça %75, Karaçay-Malkarca %75, Karakalpakça %75, Kırgızca %75, Uygurca %75, Türkmence %83, Tatarca %83, Kırım Tatarcası %83, Özbekçe %83, Kazakça %88, Azerbaycan Türkçesi %100, Sibirya Tatarcası %100.
 

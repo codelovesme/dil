@@ -5,7 +5,7 @@
 - **Anlam:** Yiyeceği ateşte ya da ısıyla yenir hâle getirmek.
 - **İngilizce:** cook
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %52 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %53 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [bışur](../kok/bışur.md) | türkçe | 1.01 (*bişir*) | Tuvaca %40 | Ana Türkçe (2 hat) | ~188 milyon (%97, *pişir*) | *bïĺčür- |
-| [as](../kok/as.md) | türkçe | -0.45 (*as*) | Çuvaşça %0 | Kazakça (1 hat) | ~42 milyon (%22, *as*) | *as- |
+| [as](../kok/as.md) | türkçe | -0.45 (*as*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~45 milyon (%23, *as*) | *as- |
 | [dül](../kok/dül.md) | belirsiz | seçilemez | | | |  |
 | [hazırla](../kok/hazırla.md) | alıntı:ar | seçilemez | | | |  |
 | [tayyarla](../kok/tayyarla.md) | alıntı:ar | seçilemez | | | |  |

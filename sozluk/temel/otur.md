@@ -5,7 +5,7 @@
 - **Anlam:** Oturmak, oturur duruma geçmek.
 - **İngilizce:** sit
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -36,7 +36,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | lar | lar | lar |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | lar | lar | lar | lar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | lar | lar | lar | lar |
-| &nbsp;&nbsp;**Ortak Türkçe** | otur | olur | otur |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | olur | olur | otur |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yuor | yuor | yuor |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yuor | yuor | yuor | yuor |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | otur | otur | otur |  |

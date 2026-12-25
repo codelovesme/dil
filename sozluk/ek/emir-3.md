@@ -5,7 +5,7 @@
 - **Anlam:** Üçüncü kişi emir eki (alsın).
 - **İngilizce:** 3rd person imperative
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %53 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-sın](../kok/ek-sın.md) | türkçe | 0.78 (*sın*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~187 milyon (%96, *sın*) | *-zUn |
-| [ek-tăr](../kok/ek-tăr.md) | türkçe | -0.33 (*tăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tăr*) |  |
+| [ek-sın](../kok/ek-sın.md) | türkçe | 0.77 (*sın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~187 milyon (%96, *sın*) | *-zUn |
+| [ek-tăr](../kok/ek-tăr.md) | türkçe | -0.32 (*tăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tăr*) |  |
 
 **Büyük topluluklarda *sın* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %83, Uygurca %88, Başkurtça %92, Özbekçe %92, Tuvaca %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kazakça %100.
 

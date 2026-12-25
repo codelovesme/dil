@@ -5,7 +5,7 @@
 - **Anlam:** Kurt (yırtıcı hayvan).
 - **İngilizce:** wolf
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [börü](../kok/börü.md) | türkçe | 0.78 (*böri*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~123 milyon (%63, *böri*) | *bȫrü |
-| [karışkır](../kok/karışkır.md) | türkçe | -0.11 (*kaşkir*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~111 milyon (%57, *kaşkır*) | *karïškïr |
-| [kurt](../kok/kurt.md) | türkçe | -0.28 (*kurt*) | Çuvaşça %0 | Oğuz kolu (2 hat) | ~147 milyon (%76, *kurt*) | *kurt |
+| [börü](../kok/börü.md) | türkçe | 0.79 (*böri*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~133 milyon (%68, *böri*) | *bȫrü |
+| [karışkır](../kok/karışkır.md) | türkçe | -0.11 (*kaşkir*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~113 milyon (%58, *kaşkır*) | *karïškïr |
+| [kurt](../kok/kurt.md) | türkçe | -0.28 (*kurt*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~147 milyon (%76, *kurt*) | *kurt |
 
 - ⚠ Çuvaşça'daki *karışkır* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 

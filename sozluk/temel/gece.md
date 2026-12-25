@@ -5,14 +5,14 @@
 - **Anlam:** Gece, karanlık vakit.
 - **İngilizce:** night
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tün** | tün | [tün](../kok/tün.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **gece** | kece | [keçe](../kok/keçe.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tün** | tün | [tün](../kok/tün.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **gece** | gece | [keçe](../kok/keçe.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tün](../kok/tün.md) (seviye 0), [keçe](../kok/keçe.md) (seviye 0), [şĕr](../kok/şĕr.md) (seviye 0) |
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tün](../kok/tün.md) | türkçe | 0.47 (*tün*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~112 milyon (%58, *tün*) | *tün |
-| [keçe](../kok/keçe.md) | türkçe | 0.04 (*geçe*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~166 milyon (%86, *gece*) | *kēčä |
-| [şĕr](../kok/şĕr.md) | türkçe | -0.38 (*şĕr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şĕr*) |  |
+| [tün](../kok/tün.md) | türkçe | 0.48 (*tün*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~114 milyon (%59, *tün*) | *tün |
+| [keçe](../kok/keçe.md) | türkçe | 0.03 (*geçe*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *gece*) | *kēčä |
+| [şĕr](../kok/şĕr.md) | türkçe | -0.37 (*şĕr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şĕr*) |  |
 
 **Büyük topluluklarda *tün* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Özbekçe %0, Sahaca %88, Başkurtça %92, Tuvaca %92, Tatarca %92, Sibirya Tatarcası %92, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100.
 
@@ -34,14 +34,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tün | gece | gece |  |
+| **Türk dilleri** | tün | tün | gece |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şĕr* (şĕr) | *şĕr* (şĕr) | *şĕr* (şĕr) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şĕr | şĕr | şĕr | şĕr |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şĕr | şĕr | şĕr | şĕr |
-| &nbsp;&nbsp;**Ortak Türkçe** | tün | gece | gece |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *kieçä* (keçe) | kieçä | kieçä |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tün | tün | gece |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *kieçä* (keçe) | *kieçä* (keçe) | kieçä |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kieçä | kieçä | kieçä | kieçä |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *gece* (keçe) | gece | gece |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *gece* (keçe) | *gece* (keçe) | gece |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | gecä | gecä | gece |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | gece | gece | gece |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | gece | gece | gece | gece |
@@ -60,7 +60,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | giçe | giçe | giçe | giçe |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | giçe ↑ | giçe ↑ | giçe ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | gece | gece | gece | gece |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | tün | *tün* (tün) | *tün* (tün) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | tün | tün | *tün* (tün) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | tön | tön | tön |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | tön | tön | tön | tön |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tön | tön | tön | tön |
@@ -94,14 +94,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tün | tün | tün | tün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | tün | tün | tün | tün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tün | tün | tün | tün |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | tün | keça | *tün* (tün) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | tün | *keça* (keçe) | *tün* (tün) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | *keça* (keçe) | keça | *keça* (keçe) | keça |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keça | keça | keça | keça |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | tün | *tün* (tün) | tün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tün | tün | tün | tün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tün | tün | tün | tün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tün ↑ | tün ↑ | tün ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tün | *tün* (tün) | *tün* (tün) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tün | tün | *tün* (tün) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | tüün | tüün | tüün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tüün | tüün | tüün | tüün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tüün | tüün | tüün | tüün |

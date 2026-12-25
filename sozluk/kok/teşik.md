@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [delik](../temel/delik.md) | En çok topluluğun kullandığı | teşik | teşik |
-| [delik](../temel/delik.md) | Ana Türkçe tahmini | teşik | teşik |
 | [delik](../temel/delik.md) | En çok kişinin anladığı | deşik | deşik |
 
 ## Kapsam

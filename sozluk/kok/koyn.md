@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [koyun](../temel/koyun.md) | En çok topluluğun kullandığı | koy | koy |
+| [koyun](../temel/koyun.md) | Ana Türkçe tahmini | koñ | koñ |
 | [koyun](../temel/koyun.md) | En çok kişinin anladığı | koyun | koyun |
 
 ## Kapsam

@@ -13,6 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
+| [değiş-](../temel/degis.md) | Ana Türkçe tahmini | tegşil | tegşil |
 | [değiş-](../temel/degis.md) | En çok kişinin anladığı | degiş | degiş |
 
 ## Kapsam

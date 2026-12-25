@@ -5,7 +5,7 @@
 - **Anlam:** Birinci tekil kişi eki (yüklemde: öğretmenim, gelirim).
 - **İngilizce:** 1sg personal ending
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %50 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-mın](../kok/ek-mın.md) | türkçe | 0.82 (*mın*) | Çuvaşça %54 | Ana Türkçe (2 hat) | ~162 milyon (%83, *yım*) | *-bIn |
+| [ek-mın](../kok/ek-mın.md) | türkçe | 0.82 (*mın*) | Çuvaşça %54 | Ana Türkçe (2 hat) | ~162 milyon (%84, *yım*) | *-bIn |
 
 **Büyük topluluklarda *mın* biçiminin anlaşılırlığı:** Çuvaşça %54, Azerbaycan Türkçesi %62, Karaçay-Malkarca %71, Gagavuzca %75, Kırım Tatarcası %75, Türkiye Türkçesi %75, Sahaca %83, Kumukça %88, Karakalpakça %88, Özbekçe %88, Uygurca %88, Tatarca %100, Başkurtça %100, Kazakça %100, Kırgızca %100.
 
@@ -77,15 +77,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | man | man | man | man |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | ma | ma | ma | ma |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ma | ma | ma | ma |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | mın | man | mın |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | man | man | mın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | mın | mın | mın | mın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | mın | mın | mın | mın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | man | man | man | man |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | man | man | man | man |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | man | man | man | man |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | man | man | man | man |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | mın ↑ | man ↑ | mın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | mın ↑ | man ↑ | mın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | man ↑ | man ↑ | mın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | man ↑ | man ↑ | mın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | mın | mın | mın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | mın | mın | mın | mın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | mın | mın | mın | mın |

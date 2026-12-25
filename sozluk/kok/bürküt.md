@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [kartal](../temel/kartal.md) | En çok topluluğun kullandığı | bürküt | bürküt |
+| [kartal](../temel/kartal.md) | Ana Türkçe tahmini | bürküt | bürküt |
 
 ## Kapsam
 

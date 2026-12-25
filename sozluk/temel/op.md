@@ -5,7 +5,7 @@
 - **Anlam:** Sevgiyle dudaklarını değdirmek.
 - **İngilizce:** kiss
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [öp](../kok/öp.md) | türkçe | 0.72 (*öp*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~191 milyon (%98, *öp*) | *öp- |
-| [okşa](../kok/okşa.md) | türkçe | -0.32 (*okşa*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *okço*) | *ogša- |
-| [sev](../kok/sev.md) | türkçe | -0.34 (*söy*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~106 milyon (%55, *söy*) | *säb- |
+| [öp](../kok/öp.md) | türkçe | 0.70 (*öp*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~191 milyon (%98, *öp*) | *öp- |
+| [okşa](../kok/okşa.md) | türkçe | -0.31 (*okşa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~70 milyon (%36, *okço*) | *ogša- |
+| [sev](../kok/sev.md) | türkçe | -0.31 (*söy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~105 milyon (%54, *söy*) | *säb- |
 | [uuraa](../kok/uuraa.md) | belirsiz | seçilemez | | | |  |
 | [çuptu](../kok/çuptu.md) | belirsiz | seçilemez | | | |  |
 

@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yel](../kok/yel.md) | türkçe | 0.87 (*yel*) | Sahaca %0 | Ana Türkçe (2 hat) | ~136 milyon (%70, *yel*) | *yẹl |
-| [tıal](../kok/tıal.md) | türkçe | -0.37 (*tıal*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *tıal*) |  |
-| [kat](../kok/kat.md) | türkçe | -0.40 (*xat*) | Çuvaşça %0 | Sayan (2 hat) | ~43 milyon (%22, *xat*) |  |
+| [yel](../kok/yel.md) | türkçe | 0.85 (*yel*) | Sahaca %0 | Ana Türkçe (2 hat) | ~135 milyon (%70, *yel*) | *yẹl |
+| [tıal](../kok/tıal.md) | türkçe | -0.36 (*tıal*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *tıal*) |  |
+| [kat](../kok/kat.md) | türkçe | -0.39 (*xat*) | Çuvaşça %0 | Sayan (2 hat) | ~34 milyon (%18, *kat*) |  |
 
 **Büyük topluluklarda *yel* biçiminin anlaşılırlığı:** Sahaca %0, Tuvaca %0, Türkiye Türkçesi %50, Çuvaşça %71, Tatarca %79, Kazakça %92, Karaçay-Malkarca %92, Karakalpakça %92, Azerbaycan Türkçesi %100, Türkmence %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Sibirya Tatarcası %100.
 

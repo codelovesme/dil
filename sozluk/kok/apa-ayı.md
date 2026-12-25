@@ -9,12 +9,6 @@
 - **Etimoloji:** Çuvaşça upa, Hakasça aba ve Karahanlıca apa 'ayı' aynı sözdür (Wiktionary, упа maddesi; Fedotov, УПА maddesi; Räsänen s. 1). Asıl anlamı 'ata, baba' olan sözün örtmece kullanımı sayılır.
 - **En eski tanık:** 11. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [ayı](../temel/ayi.md) | Ana Türkçe tahmini | apa | apa |
-
 ## Kapsam
 
 **seviye 0 · diller 2/40 · ağızlar 0/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓1 ◐2**

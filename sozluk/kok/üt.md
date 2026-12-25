@@ -9,6 +9,12 @@
 - **Etimoloji:** Ana Türkçe *üt 'delik'; Eski Türkçe üt. Dolganca üüt, Güney Altayca üyt, Çulımca üdük.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [delik](../temel/delik.md) | Ana Türkçe tahmini | üt | üt |
+
 ## Kapsam
 
 **seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 4 (kaynaklı %100) · kaynak 2 · yabancı kayıt 0 · denetim ✓1 ◐3**

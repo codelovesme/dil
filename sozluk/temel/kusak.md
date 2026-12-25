@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kur** | kur | [kur](../kok/kur.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kur** | kur | [kur](../kok/kur.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kuşak** | kuşak | [kuşak](../kok/kuşak.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **belbav** | belbev | [bel-bağ](../kok/bel-bağ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kur](../kok/kur.md) (seviye 0), [kuşak](../kok/kuşak.md) (seviye 0), [bel-bağ](../kok/bel-bağ.md) (seviye 0), [kayış](../kok/kayış.md) (seviye 0), [kemer](../kok/kemer.md) (seviye 0), [bel](../kok/bel.md) (seviye 0), [pişixxi](../kok/pişixxi.md) (seviye 0), [tasma](../kok/tasma.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kur](../kok/kur.md) | türkçe | 0.04 (*kur*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~73 milyon (%37, *kur*) | *kur |
-| [kuşak](../kok/kuşak.md) | türkçe | -0.21 (*kuşak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~127 milyon (%65, *kuşak*) | *kuršak |
-| [bel-bağ](../kok/bel-bağ.md) | türkçe | 0.01 (*bilbau*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~118 milyon (%61, *belbav*) |  |
-| [kayış](../kok/kayış.md) | türkçe | -0.41 (*kayış*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~55 milyon (%28, *kayış*) | *kadïš |
+| [kur](../kok/kur.md) | türkçe | 0.06 (*kur*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~71 milyon (%37, *kur*) | *kur |
+| [kuşak](../kok/kuşak.md) | türkçe | -0.25 (*kuşak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~127 milyon (%66, *kuşak*) | *kuršak |
+| [bel-bağ](../kok/bel-bağ.md) | türkçe | 0.00 (*bilbau*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~128 milyon (%66, *belbav*) |  |
+| [kayış](../kok/kayış.md) | türkçe | -0.42 (*kayış*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~56 milyon (%29, *kayış*) | *kadïš |
 | [kemer](../kok/kemer.md) | alıntı:fa | seçilemez | | | |  |
-| [bel](../kok/bel.md) | türkçe | -0.50 (*bel*) | Çuvaşça %0 | Kırım grubu (2 hat) | ~25 milyon (%13, *bel*) |  |
+| [bel](../kok/bel.md) | türkçe | -0.50 (*bel*) | Çuvaşça %0 | Kırım grubu (2 hat) | ~27 milyon (%14, *bel*) |  |
 | [pişixxi](../kok/pişixxi.md) | belirsiz | seçilemez | | | |  |
 | [tasma](../kok/tasma.md) | belirsiz | seçilemez | | | |  |
 
@@ -41,14 +41,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kur | kur | kuşak |  |
-| &nbsp;&nbsp;**Oğur kolu** | kur ↑ | kur ↑ | kuşak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kur ↑ | kur ↑ | kuşak ↑ | pişixxi |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kur ↑ | kur ↑ | kuşak ↑ | pişixxi |
-| &nbsp;&nbsp;**Ortak Türkçe** | kur | kur | kuşak |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kur ↑ | kur ↑ | kuşak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kur ↑ | kur ↑ | kuşak ↑ | kämärbänd |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *kuşak* (kuşak) | *kuşak* (kuşak) | kurşağ |  |
+| **Türk dilleri** | kur | kur | belbav |  |
+| &nbsp;&nbsp;**Oğur kolu** | kur ↑ | kur ↑ | belbav ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kur ↑ | kur ↑ | belbav ↑ | pişixxi |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kur ↑ | kur ↑ | belbav ↑ | pişixxi |
+| &nbsp;&nbsp;**Ortak Türkçe** | kur | kur | belbav |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kur ↑ | kur ↑ | belbav ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kur ↑ | kur ↑ | belbav ↑ | kämärbänd |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *kuşak* (kuşak) | *kuşak* (kuşak) | *kurşağ* (kuşak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | kuşak | kuşak | kurşağ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | kuşak | kuşak | kuşak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | kuşak | kuşak | kuşak | kemer |
@@ -67,13 +67,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | guşak | guşak | guşak | guşak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | guşak ↑ | guşak ↑ | guşak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | kuşak ↑ | kuşak ↑ | kurşağ ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *bilbau* (bel-bağ) | *belbav* (bel-bağ) | *belbeu* (bel-bağ) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *bilbau* (bel-bağ) | *belbav* (bel-bağ) | belbeu |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | bilbau | bilbau | bilbau |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | bilbau | bilbau | bilbau | bilbau |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bilbau | bilbau | bilbau | bilbau |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | bilbau | bilbau | bilbau | bilbau |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bilbau | bilbau | bilbau | bilbau |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | belbav | belbav | belbav |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | belibau | belbav | belbav |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *kuşak* (kuşak) | *bel* (bel) | *kuşak* (kuşak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | kuşak | *kuşak* (kuşak) | kuşak | kuşak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuşak | kuşak | kuşak | kuşak |
@@ -100,7 +100,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bel boo | bel boo | bel boo | bel boo |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *kur* (kur) | kur | *kur* (kur) | kur |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kur | kur | kur | kur |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *bälbağ* (bel-bağ) | *bälbağ* (bel-bağ) | *belwaw* (bel-bağ) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *bälbağ* (bel-bağ) | *bälbağ* (bel-bağ) | belwaw |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | bälbağ ↑ | bälbağ ↑ | belwaw ↑ | kamar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bälbağ ↑ | bälbağ ↑ | belwaw ↑ | kamar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | bälbağ | bälbağ | bälbağ |  |

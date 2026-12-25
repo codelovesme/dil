@@ -5,7 +5,7 @@
 - **Anlam:** Bedende kesik, açılma.
 - **İngilizce:** wound
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yara](../kok/yara.md) | türkçe | 0.59 (*yara*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~191 milyon (%98, *yara*) | *yara |
-| [baş-yara](../kok/baş-yara.md) | türkçe | -0.17 (*baş*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~37 milyon (%19, *baş*) | *bāĺ |
-| [balığ](../kok/balığ.md) | türkçe | -0.37 (*balıg*) | Çuvaşça %0 | Güney Sibirya (2 hat) | ~44 milyon (%23, *balıg*) | *bālïg |
+| [yara](../kok/yara.md) | türkçe | 0.57 (*yara*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~191 milyon (%98, *yara*) | *yara |
+| [baş-yara](../kok/baş-yara.md) | türkçe | -0.16 (*baş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~37 milyon (%19, *baş*) | *bāĺ |
+| [balığ](../kok/balığ.md) | türkçe | -0.36 (*balıg*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~14 milyon (%7, *palığ*) | *bālïg |
 | [cerahat](../kok/cerahat.md) | alıntı:ar | seçilemez | | | |  |
 | [zaxm](../kok/zaxm.md) | alıntı:fa | seçilemez | | | |  |
 | [hasaret](../kok/hasaret.md) | alıntı:ar | seçilemez | | | |  |

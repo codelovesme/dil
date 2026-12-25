@@ -5,7 +5,7 @@
 - **Anlam:** Görmesini sağlamak.
 - **İngilizce:** show
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %65 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [körset](../kok/körset.md) | türkçe | 0.29 (*köster*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~162 milyon (%84, *köster*) |  |
-| [körgüz](../kok/körgüz.md) | türkçe | -0.01 (*körgüz*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~102 milyon (%52, *körgüz*) |  |
-| [kördür](../kok/kördür.md) | türkçe | -0.24 (*kördür*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~30 milyon (%16, *kördür*) |  |
+| [körset](../kok/körset.md) | türkçe | 0.28 (*köster*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~162 milyon (%84, *köster*) |  |
+| [körgüz](../kok/körgüz.md) | türkçe | -0.00 (*körgüz*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~100 milyon (%52, *körgüz*) |  |
+| [kördür](../kok/kördür.md) | türkçe | -0.23 (*kördür*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~30 milyon (%15, *kördür*) |  |
 | [körgit](../kok/körgit.md) | türkçe | seçilemez | | | |  |
 | [körtgür](../kok/körtgür.md) | türkçe | seçilemez | | | |  |
 | [kătart](../kok/kătart.md) | belirsiz | seçilemez | | | |  |

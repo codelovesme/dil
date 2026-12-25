@@ -5,7 +5,7 @@
 - **Anlam:** Eve ya da odaya girilip çıkılan yer.
 - **İngilizce:** door
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %94 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %93 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kapığ](../kok/kapığ.md) | türkçe | 0.05 (*kapı*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~157 milyon (%81, *kapı*) | *kapïg |
-| [eşik](../kok/eşik.md) | türkçe | 0.66 (*eşik*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~134 milyon (%69, *eşik*) | *ēĺik |
+| [kapığ](../kok/kapığ.md) | türkçe | 0.01 (*kapı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~157 milyon (%81, *kapı*) | *kapïg |
+| [eşik](../kok/eşik.md) | türkçe | 0.70 (*eşik*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~135 milyon (%70, *eşik*) | *ēĺik |
 | [aan](../kok/aan.md) | alıntı:tunguz | seçilemez | | | |  |
 | [kaalga](../kok/kaalga.md) | alıntı:mn | seçilemez | | | |  |
 | [där](../kok/där.md) | alıntı:fa | seçilemez | | | |  |

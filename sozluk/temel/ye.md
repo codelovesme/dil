@@ -5,25 +5,25 @@
 - **Anlam:** Yiyecek yemek.
 - **İngilizce:** eat
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ye** | ye | [ye](../kok/ye.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ye** | ye | [ye](../kok/ye.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **aşa** | aşa | [aşa](../kok/aşa.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ye** | ye | [ye](../kok/ye.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ye](../kok/ye.md) (seviye 0), [aşa](../kok/aşa.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ye](../kok/ye.md) | türkçe | 0.35 (*ye*) | Tatarca %0 | Ana Türkçe (2 hat) | ~181 milyon (%93, *ye*) | *yē- |
-| [aşa](../kok/aşa.md) | türkçe | 0.17 (*aşa*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~112 milyon (%58, *aşa*) | *aša- |
+| [ye](../kok/ye.md) | türkçe | 0.38 (*ye*) | Tatarca %0 | Ana Türkçe (2 hat) | ~181 milyon (%93, *ye*) | *yē- |
+| [aşa](../kok/aşa.md) | türkçe | 0.13 (*aşa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~115 milyon (%59, *aşa*) | *aša- |
 
 **Büyük topluluklarda *ye* biçiminin anlaşılırlığı:** Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Sibirya Tatarcası %0, Sahaca %0, Türkmence %50, Çuvaşça %56, Gagavuzca %56, Tuvaca %56, Uygurca %81, Kazakça %88, Karakalpakça %88, Kırgızca %88, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Özbekçe %100.
 
@@ -33,11 +33,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | ye | ye | ye |  |
-| &nbsp;&nbsp;**Oğur kolu** | şi | şi | şi |  |
+| **Türk dilleri** | ye | aşa | ye |  |
+| &nbsp;&nbsp;**Oğur kolu** | şi | *şi* (ye) | şi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şi | şi | şi | şi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şi | şi | şi | şi |
-| &nbsp;&nbsp;**Ortak Türkçe** | ye | ye | ye |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | ye | *ye* (ye) | ye |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yee | yee | yee |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yee | yee | yee | yee |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | ye | ye | ye |  |

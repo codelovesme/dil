@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [boş](../kok/boş.md) | türkçe | 1.01 (*boş*) | Sahaca %0 | Ortak Türkçe (6 hat) | ~188 milyon (%97, *boş*) | *boĺ |
-| [kuruğ](../kok/kuruğ.md) | türkçe | -0.25 (*kuru*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~71 milyon (%37, *kurığ*) | *kurïg |
-| [koğuş](../kok/koğuş.md) | türkçe | -0.47 (*kuvuş*) | Çuvaşça %0 | Kıpçak-Oğuz (Karadeniz-Kafkas) (2 hat) | ~49 milyon (%25, *kuvuş*) | *koguĺ |
+| [boş](../kok/boş.md) | türkçe | 1.00 (*boş*) | Sahaca %0 | Ana Türkçe (bilimsel kuruluş) | ~188 milyon (%97, *boş*) | *boĺ |
+| [kuruğ](../kok/kuruğ.md) | türkçe | -0.23 (*kuru*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~65 milyon (%33, *kurığ*) | *kurïg |
+| [koğuş](../kok/koğuş.md) | türkçe | -0.47 (*kuvuş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~53 milyon (%27, *xuvuş*) | *koguĺ |
 | [een](../kok/een.md) | belirsiz | seçilemez | | | |  |
-| [içtex](../kok/içtex.md) | türkçe | -0.41 (*iççitex*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *iççitex*) |  |
+| [içtex](../kok/içtex.md) | türkçe | -0.40 (*iççitex*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *iççitex*) |  |
 | [puç](../kok/puç.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ Çuvaşça'daki *boş* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.

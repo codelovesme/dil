@@ -5,7 +5,7 @@
 - **Anlam:** Söz edilene ekleme bildirir.
 - **İngilizce:** also, too
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %66 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [takı](../kok/takı.md) | türkçe | 1.04 (*da*) | Uygurca %0 | Ortak Türkçe (6 hat) | ~168 milyon (%87, *da*) | *takï |
+| [takı](../kok/takı.md) | türkçe | 1.02 (*da*) | Uygurca %0 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *da*) | *takï |
 | [hem](../kok/hem.md) | alıntı:fa | seçilemez | | | |  |
-| [mu-da](../kok/mu-da.md) | türkçe | -0.41 (*mu*) | Çuvaşça %0 | Uygurca (1 hat) | ~99 milyon (%51, *mu*) |  |
+| [mu-da](../kok/mu-da.md) | türkçe | -0.39 (*mu*) | Çuvaşça %0 | Uygurca (1 hat) | ~98 milyon (%51, *mu*) |  |
 
 - ⚠ Çuvaşça'daki *takı* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 

@@ -5,7 +5,7 @@
 - **Anlam:** Bugünden önceki gün.
 - **İngilizce:** yesterday
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -23,11 +23,11 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [tünegün](../kok/tünegün.md) | türkçe | 0.20 (*tünegün*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~138 milyon (%71, *tünegün*) |  |
-| [keçe](../kok/keçe.md) | türkçe | 0.05 (*keçe*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~108 milyon (%56, *keça*) |  |
-| [begehee](../kok/begehee.md) | türkçe | -0.40 (*begehee*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *begehee*) |  |
-| [äñgür](../kok/äñgür.md) | türkçe | -0.44 (*äñgür*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *äñgür*) |  |
+| [keçe](../kok/keçe.md) | türkçe | 0.04 (*keçe*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~110 milyon (%57, *keça*) |  |
+| [begehee](../kok/begehee.md) | türkçe | -0.39 (*begehee*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *begehee*) |  |
+| [äñgür](../kok/äñgür.md) | türkçe | -0.44 (*äñgür*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *äñgür*) |  |
 | [ĕner](../kok/ĕner.md) | türkçe | -0.37 (*ĕner*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ĕner*) |  |
-| [tuğın](../kok/tuğın.md) | türkçe | -0.45 (*tuğın*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%36, *tuğın*) |  |
+| [tuğın](../kok/tuğın.md) | türkçe | -0.45 (*tuğın*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *tuğın*) |  |
 
 - ⚠ **Canlandırma:** *tünegün* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [böl-](../temel/bol-fiil.md) | En çok topluluğun kullandığı | böl | böl |
+| [böl-](../temel/bol-fiil.md) | Ana Türkçe tahmini | böl | böl |
 | [böl-](../temel/bol-fiil.md) | En çok kişinin anladığı | böl | böl |
 
 ## Kapsam

@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *sūr 'gri, boz' (Wiktionary: Kazakça сұр, Tatarca соры). Fedotov Çuvaşça sără'yı Radloff'taki sur, Tatarca sorı ve Başkurtça horo ile bir sayar. Çuvaşça sur- 'tükürmek' başka köktür.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [boz](../temel/boz.md) | Ana Türkçe tahmini | sur | sur |
-
 ## Kapsam
 
 **seviye 0 · diller 7/40 · ağızlar 0/89 · duraklar 0/7 · tanık 7 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓5 ◐2**

@@ -5,7 +5,7 @@
 - **Anlam:** Irmak, akarsu.
 - **İngilizce:** river
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,16 +22,16 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [özen](../kok/özen.md) | türkçe | -0.25 (*özen*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~111 milyon (%57, *özen*) |  |
-| [sub](../kok/sub.md) | türkçe | 0.07 (*suw*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~105 milyon (%54, *su*) |  |
-| [yılğa](../kok/yılğa.md) | türkçe | -0.32 (*yılğa*) | Çuvaşça %0 | Kıpçak-Bulgar (Ural) (2 hat) | ~73 milyon (%38, *yılğa*) | *yïlga |
+| [özen](../kok/özen.md) | türkçe | -0.25 (*özen*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~114 milyon (%59, *özen*) |  |
+| [sub](../kok/sub.md) | türkçe | 0.09 (*suw*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~105 milyon (%54, *su*) |  |
+| [yılğa](../kok/yılğa.md) | türkçe | -0.34 (*yılğa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~77 milyon (%40, *yılğa*) | *yïlga |
 | [ögüz](../kok/ögüz.md) | türkçe | seçilemez | | | | *ögüŕ |
-| [kem](../kok/kem.md) | türkçe | -0.41 (*xem*) | Çuvaşça %0 | Sayan (2 hat) | ~43 milyon (%22, *xem*) |  |
-| [çay](../kok/çay.md) | türkçe | -0.43 (*çay*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *çay*) |  |
-| [ırmak](../kok/ırmak.md) | türkçe | -0.42 (*ırmak*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%71, *ırmak*) |  |
-| [örüs](../kok/örüs.md) | türkçe | -0.40 (*örüs*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *örüs*) |  |
+| [kem](../kok/kem.md) | türkçe | -0.40 (*xem*) | Çuvaşça %0 | Sayan (2 hat) | ~34 milyon (%18, *hem*) |  |
+| [çay](../kok/çay.md) | türkçe | -0.43 (*çay*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *çay*) |  |
+| [ırmak](../kok/ırmak.md) | türkçe | -0.43 (*ırmak*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%72, *ırmak*) |  |
+| [örüs](../kok/örüs.md) | türkçe | -0.39 (*örüs*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *örüs*) |  |
 | [ebe](../kok/ebe.md) | türkçe | -0.48 (*ebe*) | Çuvaşça %0 | Dolganca (1 hat) | ~0 milyon (%0, *ebe*) |  |
-| [çaaban](../kok/çaaban.md) | türkçe | -0.43 (*çaaban*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *çaaban*) |  |
+| [çaaban](../kok/çaaban.md) | türkçe | -0.44 (*çaaban*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *çaaban*) |  |
 
 - ⚠ **Canlandırma:** *sub* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

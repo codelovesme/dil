@@ -5,7 +5,7 @@
 - **Anlam:** Şart eki (-sA).
 - **İngilizce:** conditional suffix
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %64 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %65 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-sa](../kok/ek-sa.md) | türkçe | 0.84 (*sa*) | Sahaca %0 | Ana Türkçe (2 hat) | ~193 milyon (%99, *sa*) | *-sA |
-| [ek-tar](../kok/ek-tar.md) | türkçe | -0.38 (*tar*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *tar*) |  |
+| [ek-sa](../kok/ek-sa.md) | türkçe | 0.83 (*sa*) | Sahaca %0 | Ana Türkçe (2 hat) | ~193 milyon (%99, *sa*) | *-sA |
+| [ek-tar](../kok/ek-tar.md) | türkçe | -0.37 (*tar*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *tar*) |  |
 
 **Büyük topluluklarda *sa* biçiminin anlaşılırlığı:** Sahaca %0, Çuvaşça %83, Başkurtça %88, Tuvaca %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Özbekçe %100, Uygurca %100.
 

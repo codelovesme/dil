@@ -5,7 +5,7 @@
 - **Anlam:** Gözünü bir yere çevirmek, bakmak.
 - **İngilizce:** look
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bak](../kok/bak.md) | türkçe | 0.04 (*bak*) | Tatarca %0 | Ana Türkçe (2 hat) | ~158 milyon (%81, *bak*) | *bak- |
-| [kara](../kok/kara.md) | türkçe | 0.15 (*kara*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~130 milyon (%67, *kara*) | *kara- |
-| [kör](../kok/kör.md) | türkçe | -0.03 (*kör*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~73 milyon (%37, *kör*) |  |
+| [bak](../kok/bak.md) | türkçe | 0.03 (*bak*) | Tatarca %0 | Ana Türkçe (2 hat) | ~156 milyon (%80, *bak*) | *bak- |
+| [kara](../kok/kara.md) | türkçe | 0.16 (*kara*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~133 milyon (%69, *kara*) | *kara- |
+| [kör](../kok/kör.md) | türkçe | -0.02 (*kör*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~71 milyon (%36, *kör*) |  |
 
 - ⚠ **Canlandırma:** *kara* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -40,10 +40,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | *păx* (bak) | păx | păx |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | păx | păx | păx | păx |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | păx | păx | păx | păx |
-| &nbsp;&nbsp;**Ortak Türkçe** | kara | bak | bak |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *vak* (bak) | vak | vak |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kara | *kör* (kör) | bak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *vak* (bak) | *vak* (bak) | vak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | vak | vak | vak | vak |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *bak* (bak) | bak | bak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *bak* (bak) | *bak* (bak) | bak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | bak | bak | bak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | bak | bak | bak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | bak | bak | bak | bak |
@@ -68,15 +68,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kara | kara | kara | kara |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | kara | kara | kara | kara |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kara | kara | kara | kara |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | kara | *bak* (bak) | *bak* (bak) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *bak* (bak) | bak | bak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | kara | *bak* (bak) | kara |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *bak* (bak) | bak | *bak* (bak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | bak | bak | bak | bak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bak | bak | bak | bak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | bak | bak | bak | bak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bak | bak | bak | bak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | bak ↑ | bak ↑ | bak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | bak ↑ | bak ↑ | bak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | kara | *kara* (kara) | *kara* (kara) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | kara | *kara* (kara) | kara |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | kara | kara | kara | kara |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kara | kara | kara | kara |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kara | kara | kara | kara |
@@ -103,7 +103,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | kara | kara | kara | kara |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kara | kara | kara | kara |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | kara ↑ | kara ↑ | kara ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *kör* (kör) | *kör* (kör) | *kör* (kör) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *kör* (kör) | kör | *kör* (kör) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | kör | kör | kör |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | kör | kör | kör | kör |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kör | kör | kör | kör |

@@ -5,7 +5,7 @@
 - **Anlam:** Yirmi (sayı).
 - **İngilizce:** twenty
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yegirmi](../kok/yegirmi.md) | türkçe | 1.03 (*yigirmi*) | Sahaca %62 | Ana Türkçe (2 hat) | ~169 milyon (%87, *yigirmi*) | *yegirmi |
+| [yegirmi](../kok/yegirmi.md) | türkçe | 1.02 (*yigirmi*) | Sahaca %62 | Ana Türkçe (2 hat) | ~169 milyon (%87, *yigirmi*) | *yegirmi |
 
 **Büyük topluluklarda *yigirmi* biçiminin anlaşılırlığı:** Sahaca %62, Çuvaşça %66, Tuvaca %68, Karaçay-Malkarca %77, Kırgızca %77, Kazakça %80, Tatarca %84, Başkurtça %84, Türkmence %86, Türkiye Türkçesi %86, Gagavuzca %86, Azerbaycan Türkçesi %86, Karakalpakça %91, Kumukça %95, Özbekçe %95, Uygurca %95, Kırım Tatarcası %100.
 

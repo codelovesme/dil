@@ -5,7 +5,7 @@
 - **Anlam:** Eksiksiz, hepsi.
 - **İngilizce:** all, whole
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %59 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %60 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bütün](../kok/bütün.md) | türkçe | 0.51 (*bütün*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~165 milyon (%85, *bütün*) | *bütün |
-| [barça](../kok/barça.md) | türkçe | 0.06 (*barça*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~85 milyon (%44, *barça*) |  |
+| [bütün](../kok/bütün.md) | türkçe | 0.50 (*bütün*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~164 milyon (%85, *bütün*) | *bütün |
+| [barça](../kok/barça.md) | türkçe | 0.07 (*barça*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~85 milyon (%44, *barça*) |  |
 | [kamug](../kok/kamug.md) | alıntı:fa | seçilemez | | | | *kamug |
 | [hep](../kok/hep.md) | alıntı:fa | seçilemez | | | |  |
 | [hemme](../kok/hemme.md) | alıntı:fa | seçilemez | | | |  |
-| [bötä](../kok/bötä.md) | türkçe | -0.39 (*bötä*) | Çuvaşça %0 | Başkurtça (1 hat) | ~55 milyon (%28, *bötä*) |  |
+| [bötä](../kok/bötä.md) | türkçe | -0.41 (*bötä*) | Çuvaşça %0 | Başkurtça (1 hat) | ~67 milyon (%34, *bötä*) |  |
 
 **Büyük topluluklarda *bütün* biçiminin anlaşılırlığı:** Gagavuzca %0, Karakalpakça %0, Tuvaca %0, Sahaca %43, Tatarca %44, Başkurtça %45, Özbekçe %45, Kazakça %46, Uygurca %47, Kırım Tatarcası %50, Çuvaşça %75, Karaçay-Malkarca %82, Türkmence %92, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Kumukça %100, Kırgızca %100.
 

@@ -5,28 +5,28 @@
 - **Anlam:** Birkaç şeyden birini ayırıp almak.
 - **İngilizce:** choose
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **seç** | seç | [seç](../kok/seç.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **talula** | talula | [talula](../kok/talula.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **seç** | seç | [seç](../kok/seç.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **seç** | seç | [seç](../kok/seç.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [seç](../kok/seç.md) (seviye 0), [sayla](../kok/sayla.md) (seviye 0), [tañla](../kok/tañla.md) (seviye 0), [talula](../kok/talula.md) (seviye 0), [üdür](../kok/üdür.md) (seviye 0), [şili](../kok/şili.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [seç](../kok/seç.md) | türkçe | -0.04 (*seç*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~156 milyon (%81, *seç*) | *seč- |
+| [seç](../kok/seç.md) | türkçe | -0.06 (*seç*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%80, *seç*) | *seč- |
 | [sayla](../kok/sayla.md) | belirsiz | seçilemez | | | |  |
-| [tañla](../kok/tañla.md) | türkçe | -0.15 (*tañla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~107 milyon (%55, *tañla*) |  |
-| [talula](../kok/talula.md) | türkçe | -0.18 (*talla*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~99 milyon (%51, *talla*) |  |
-| [üdür](../kok/üdür.md) | türkçe | -0.27 (*üzür*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~15 milyon (%8, *üzür*) | *üdür- |
+| [tañla](../kok/tañla.md) | türkçe | -0.14 (*tañla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~107 milyon (%55, *tañla*) |  |
+| [talula](../kok/talula.md) | türkçe | -0.16 (*talla*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~99 milyon (%51, *talla*) |  |
+| [üdür](../kok/üdür.md) | türkçe | -0.26 (*üzür*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~14 milyon (%7, *üzür*) | *üdür- |
 | [şili](../kok/şili.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ *tañla* kökünün anlamı bu kavrama sonradan kaymış: asıl anlam 'şaşmak, hayran kalmak' (Clauson, madde 2 taŋla:-: taŋ + -la-; Kaş. III 403 yalnız 'şaşmak'; Wilkens). 'Seçmek' anlamı Kuman ve Çağatay çağından beri var. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
@@ -40,11 +40,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | seç | talula | seç |  |
-| &nbsp;&nbsp;**Oğur kolu** | seç ↑ | talula ↑ | seç ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | seç ↑ | talula ↑ | seç ↑ | suyla |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | seç ↑ | talula ↑ | seç ↑ | suyla |
-| &nbsp;&nbsp;**Ortak Türkçe** | seç | talula | seç |  |
+| **Türk dilleri** | seç | seç | seç |  |
+| &nbsp;&nbsp;**Oğur kolu** | seç ↑ | seç ↑ | seç ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | seç ↑ | seç ↑ | seç ↑ | suyla |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | seç ↑ | seç ↑ | seç ↑ | suyla |
+| &nbsp;&nbsp;**Ortak Türkçe** | seç | *talula* (talula) | seç |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | seç ↑ | talula ↑ | seç ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | seç ↑ | talula ↑ | seç ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | seç | *seç* (seç) | seç |  |
@@ -99,10 +99,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tanda | tanda | tanda | tanda |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | tanda ↑ | tanda ↑ | tanda ↑ | sayla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tanda ↑ | tanda ↑ | tanda ↑ | sayla |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *tanla* (tañla) | talla | *tanla* (tañla) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | tanla | *tanla* (tañla) | tanla | tanla |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *talla* (talula) | talla | *tanla* (tañla) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | *tanla* (tañla) | *tanla* (tañla) | tanla | tanla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tanla | tanla | tanla | tanla |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *talla* (talula) | talla | *talla* (talula) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | talla | talla | *talla* (talula) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | talla | talla | talla | talla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | talla | talla | talla | talla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | talla ↑ | talla ↑ | talla ↑ |  |

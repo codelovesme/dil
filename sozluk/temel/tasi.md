@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeyi bir yerden başka yere götürmek.
 - **İngilizce:** carry
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [taşu](../kok/taşu.md) | türkçe | 0.53 (*taşı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~182 milyon (%94, *taşı*) |  |
-| [elt](../kok/elt.md) | türkçe | 0.02 (*elt*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~100 milyon (%52, *elt*) | *ẹl-t- |
-| [kötür](../kok/kötür.md) | türkçe | -0.15 (*kötar*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~75 milyon (%38, *kötür*) | *köt(ü)r- |
-| [alıp bar](../kok/alıp bar.md) | türkçe | -0.04 (*apar*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~106 milyon (%55, *alıp bar*) |  |
-| [alıp yür](../kok/alıp yür.md) | türkçe | -0.37 (*ap çoru*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~85 milyon (%44, *alıp jür*) |  |
-| [yüd](../kok/yüd.md) | türkçe | -0.36 (*yüy*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~17 milyon (%9, *yüy*) | *yü- |
-| [yükle](../kok/yükle.md) | türkçe | -0.37 (*şĕkle*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şĕkle*) | *yǖkle- |
+| [taşu](../kok/taşu.md) | türkçe | 0.54 (*taşı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~182 milyon (%94, *taşı*) |  |
+| [elt](../kok/elt.md) | türkçe | 0.02 (*elt*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~98 milyon (%51, *elt*) | *ẹl-t- |
+| [kötür](../kok/kötür.md) | türkçe | -0.15 (*kötar*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~70 milyon (%36, *kötür*) | *köt(ü)r- |
+| [alıp bar](../kok/alıp bar.md) | türkçe | -0.05 (*apar*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~107 milyon (%55, *alıp bar*) |  |
+| [alıp yür](../kok/alıp yür.md) | türkçe | -0.36 (*ap çoru*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~90 milyon (%47, *alıp jür*) |  |
+| [yüd](../kok/yüd.md) | türkçe | -0.36 (*yüy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~17 milyon (%9, *yüy*) | *yü- |
+| [yükle](../kok/yükle.md) | türkçe | -0.36 (*şĕkle*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~1 milyon (%1, *şĕkle*) | *yǖkle- |
 | [yăt](../kok/yăt.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *taşı* biçiminin anlaşılırlığı:** Çuvaşça %0, Kumukça %0, Karaçay-Malkarca %0, Sibirya Tatarcası %0, Tuvaca %41, Kazakça %47, Karakalpakça %47, Başkurtça %50, Uygurca %81, Sahaca %81, Türkmence %84, Azerbaycan Türkçesi %94, Özbekçe %94, Türkiye Türkçesi %100, Gagavuzca %100, Tatarca %100, Kırgızca %100.
@@ -65,8 +65,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | daşa | daşa | daşa | daşa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | daşa ↑ | elt ↑ | daşa ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | taşı | *taşı* (taşu) | taşı | taşı |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *alıp bar* (alıp bar) | *elt* (elt) | taşı |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *taşı* (taşu) | ilt | taşı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | taşı | *elt* (elt) | taşı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | taşı | ilt | taşı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | taşı | *taşı* (taşu) | taşı | taşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | taşı | taşı | taşı | taşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | *alıp bar* (alıp bar) | *alıp bar* (alıp bar) | taşı | alıp bar |
@@ -84,7 +84,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | alıp bar | alıp bar | alıp bar | alıp bar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | elt | elt | elt | elt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | elt | elt | elt | elt |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | apar | *alıp bar* (alıp bar) | *alıp jür* (alıp yür) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *apar* (alıp bar) | *alıp bar* (alıp bar) | *alıp jür* (alıp yür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | *alıp jür* (alıp yür) | *alıp jür* (alıp yür) | alıp jür | alıp jür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | alıp jür | alıp jür | alıp jür | alıp jür |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | alıp bar | alıp bar | *alıp bar* (alıp bar) | alıp bar |
@@ -94,7 +94,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | alıp bar | alıp bar | *alıp bar* (alıp bar) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | alıp bar ↑ | alıp bar ↑ | alıp bar ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | alıp bar | alıp bar | alıp bar | alıp bar |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *taşı* (taşu) | *alıp bar* (alıp bar) | taşı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | taşı | *alıp bar* (alıp bar) | taşı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | taşı | *taşı* (taşu) | taşı | taşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | taşı | taşı | taşı | taşı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | tajı | *tajı* (taşu) | tajı | tajı |

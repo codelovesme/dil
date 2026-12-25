@@ -5,7 +5,7 @@
 - **Anlam:** Bebeğin sallanarak uyutulduğu yatak.
 - **İngilizce:** cradle
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %87 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [beşik](../kok/beşik.md) | türkçe | 0.54 (*beşik*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~187 milyon (%96, *beşik*) | *bēĺčik |
+| [beşik](../kok/beşik.md) | türkçe | 0.55 (*beşik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~187 milyon (%96, *beşik*) | *bēĺčik |
 | [kabay](../kok/kabay.md) | belirsiz | seçilemez | | | |  |
 | [nänni](../kok/nänni.md) | belirsiz | seçilemez | | | |  |
 | [zıbka](../kok/zıbka.md) | alıntı:ru | seçilemez | | | |  |
@@ -35,7 +35,7 @@
 | [abıtxıs](../kok/abıtxıs.md) | belirsiz | seçilemez | | | |  |
 | [oray](../kok/oray.md) | belirsiz | seçilemez | | | |  |
 | [pelek](../kok/pelek.md) | belirsiz | seçilemez | | | |  |
-| [sallançak](../kok/sallançak.md) | türkçe | -0.39 (*sallançak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *sallançak*) |  |
+| [sallançak](../kok/sallançak.md) | türkçe | -0.39 (*sallançak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~93 milyon (%48, *sallançak*) |  |
 
 **Büyük topluluklarda *beşik* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Kaşkayca %0, Türkmence %0, Sibirya Tatarcası %0, Tuvaca %0, Sahaca %82, Tatarca %85, Başkurtça %85, Uygurca %85, Kazakça %95, Irak Türkmencesi %95, Karakalpakça %95, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kırgızca %100, Özbekçe %100.
 

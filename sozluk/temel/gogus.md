@@ -5,14 +5,14 @@
 - **Anlam:** Göğüs.
 - **İngilizce:** breast, chest
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kökräk** | kökrek | [kökrek](../kok/kökrek.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kökräk** | kökräk | [kökrek](../kok/kökrek.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kögüz** | kögüz | [kögüz](../kok/kögüz.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kögüs** | kögüs | [kögüz](../kok/kögüz.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kögüz](../kok/kögüz.md) (seviye 0), [kökrek](../kok/kökrek.md) (seviye 0), [töş](../kok/töş.md) (seviye 0) |
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kögüz](../kok/kögüz.md) | türkçe | 0.08 (*kögüs*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~140 milyon (%72, *kögüs*) | *kȫküŕ |
+| [kögüz](../kok/kögüz.md) | türkçe | 0.07 (*kögüs*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~140 milyon (%72, *kögüs*) | *kȫküŕ |
 | [kökrek](../kok/kökrek.md) | türkçe | 0.37 (*kökräk*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~131 milyon (%67, *kökräk*) |  |
-| [töş](../kok/töş.md) | türkçe | -0.36 (*tüös*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~61 milyon (%31, *töş*) | *töš |
+| [töş](../kok/töş.md) | türkçe | -0.35 (*tüös*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *töş*) | *töš |
 
 **Büyük topluluklarda *kökräk* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Sahaca %0, Çuvaşça %73, Kırgızca %88, Kumukça %89, Karaçay-Malkarca %89, Kazakça %89, Karakalpakça %89, Türkmence %92, Tatarca %96, Başkurtça %96, Özbekçe %96, Sibirya Tatarcası %100, Uygurca %100.
 
@@ -34,11 +34,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kökräk | kökräk | kögüs |  |
-| &nbsp;&nbsp;**Oğur kolu** | kăkăr | kăkăr | *kăkăr* (kökrek) |  |
+| **Türk dilleri** | kökräk | kögüz | kögüs |  |
+| &nbsp;&nbsp;**Oğur kolu** | kăkăr | *kăkăr* (kökrek) | *kăkăr* (kökrek) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kăkăr | kăkăr | kăkăr | kăkăr |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kăkăr | kăkăr | kăkăr | kăkăr |
-| &nbsp;&nbsp;**Ortak Türkçe** | kökräk | *kögüz* (kögüz) | kögüs |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kökräk | kögüz | kögüs |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *kies* (kögüz) | kies | kies |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kies | kies | kies | kies |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *göğüs* (kögüz) | *kükrek* (kökrek) | göğüs |  |

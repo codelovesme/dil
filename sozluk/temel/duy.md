@@ -5,7 +5,7 @@
 - **Anlam:** Bir duyguyu ya da etkiyi hissetmek (kulakla işitmek için isit kavramına bakın).
 - **İngilizce:** feel, sense
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tuy](../kok/tuy.md) | türkçe | 0.63 (*tuy*) | Kumukça %0 | Ortak Türkçe (5 hat) | ~169 milyon (%87, *tuy*) | *tuy- |
-| [sez](../kok/sez.md) | türkçe | 0.23 (*sez*) | Gagavuzca %0 | Ortak Türkçe (3 hat) | ~127 milyon (%66, *sez*) | *sez- |
-| [bil](../kok/bil.md) | türkçe | -0.30 (*bil*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~43 milyon (%22, *bilin*) | *bil- |
+| [tuy](../kok/tuy.md) | türkçe | 0.62 (*tuy*) | Kumukça %0 | Ana Türkçe (bilimsel kuruluş) | ~169 milyon (%87, *tuy*) | *tuy- |
+| [sez](../kok/sez.md) | türkçe | 0.26 (*sez*) | Gagavuzca %0 | Ana Türkçe (bilimsel kuruluş) | ~130 milyon (%67, *sez*) | *sez- |
+| [bil](../kok/bil.md) | türkçe | -0.29 (*bil*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~9 milyon (%5, *bilin*) | *bil- |
 
 - ⚠ Çuvaşça'daki *tuy* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ Çuvaşça'daki *sez* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.

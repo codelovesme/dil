@@ -5,7 +5,7 @@
 - **Anlam:** Büyümek.
 - **İngilizce:** grow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ös](../kok/ös.md) | türkçe | 0.79 (*ös*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~140 milyon (%72, *ös*) | *ös- |
-| [büyü](../kok/büyü.md) | türkçe | -0.29 (*büyü*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~142 milyon (%73, *büyü*) |  |
-| [ün-fiil](../kok/ün-fiil.md) | türkçe | -0.36 (*üün*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~71 milyon (%37, *ün*) | *ün- |
+| [ös](../kok/ös.md) | türkçe | 0.80 (*ös*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~143 milyon (%74, *ös*) | *ös- |
+| [büyü](../kok/büyü.md) | türkçe | -0.30 (*büyü*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~142 milyon (%73, *büyü*) |  |
+| [ün-fiil](../kok/ün-fiil.md) | türkçe | -0.35 (*üün*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~64 milyon (%33, *ün*) | *ün- |
 
 **Büyük topluluklarda *ös* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Sahaca %0, Başkurtça %75, Çuvaşça %88, Tatarca %88, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Tuvaca %100.
 

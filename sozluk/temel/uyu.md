@@ -5,7 +5,7 @@
 - **Anlam:** Uyumak.
 - **İngilizce:** sleep
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [udı](../kok/udı.md) | türkçe | 0.80 (*udu*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~160 milyon (%83, *uyu*) | *udï- |
-| [şıvăr](../kok/şıvăr.md) | türkçe | -0.38 (*şıvăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şıvăr*) |  |
+| [udı](../kok/udı.md) | türkçe | 0.80 (*udu*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~160 milyon (%83, *uyu*) | *udï- |
+| [şıvăr](../kok/şıvăr.md) | türkçe | -0.37 (*şıvăr*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şıvăr*) |  |
 
 **Büyük topluluklarda *udu* biçiminin anlaşılırlığı:** Çuvaşça %0, Azerbaycan Türkçesi %50, Tatarca %57, Başkurtça %57, Sibirya Tatarcası %57, Karakalpakça %60, Kırım Tatarcası %62, Kumukça %62, Karaçay-Malkarca %62, Kazakça %65, Türkmence %66, Özbekçe %66, Uygurca %66, Kırgızca %72, Sahaca %81, Türkiye Türkçesi %83, Gagavuzca %83, Tuvaca %100.
 
@@ -88,7 +88,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | yokla | yokla | yokla |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yokla ↑ | yokla ↑ | yokla ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | yokla | yokla | yokla | yokla |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | uyuxta | ukta | ukta |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | ukta | ukta | ukta |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | ukta | ukta | ukta | ukta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ukta | ukta | ukta | ukta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | uyuxta | uyuxta | uyuxta | uyuxta |

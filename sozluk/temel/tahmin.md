@@ -5,7 +5,7 @@
 - **Anlam:** Kesin bilmeden bir sonuca varmak; sanmak, tahmin etmek.
 - **İngilizce:** suppose, guess
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %32 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %33 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 

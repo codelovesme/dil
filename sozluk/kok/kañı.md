@@ -13,6 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
+| [hangi](../temel/hangi.md) | Ana Türkçe tahmini | kañı | kañı |
 | [hangi](../temel/hangi.md) | En çok kişinin anladığı | hangi | hangi |
 
 ## Kapsam

@@ -5,7 +5,7 @@
 - **Anlam:** Kemiğin içindeki yumuşak doku.
 - **İngilizce:** marrow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yilik](../kok/yilik.md) | türkçe | 0.61 (*yilik*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~181 milyon (%93, *ilik*) | *yilik |
-| [süyek-mayı](../kok/süyek-mayı.md) | türkçe | -0.35 (*süyek miyi*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~90 milyon (%46, *süyek miyi*) |  |
+| [yilik](../kok/yilik.md) | türkçe | 0.63 (*yilik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~181 milyon (%93, *ilik*) | *yilik |
+| [süyek-mayı](../kok/süyek-mayı.md) | türkçe | -0.35 (*süyek miyi*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~90 milyon (%47, *süyek mayı*) |  |
 | [kemik-miyi](../kok/kemik-miyi.md) | belirsiz | seçilemez | | | |  |
-| [kemik](../kok/kemik.md) | türkçe | -0.49 (*kemik*) | Çuvaşça %0 | Nogayca (1 hat) | ~45 milyon (%23, *kemik*) |  |
-| [öz](../kok/öz.md) | türkçe | -0.45 (*öz*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~105 milyon (%54, *öz*) | *ȫŕ |
-| [şămă-mimi](../kok/şămă-mimi.md) | türkçe | -0.36 (*şămă mimi*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şămă mimi*) |  |
+| [kemik](../kok/kemik.md) | türkçe | -0.49 (*kemik*) | Çuvaşça %0 | Nogayca (1 hat) | ~47 milyon (%24, *kemik*) |  |
+| [öz](../kok/öz.md) | türkçe | -0.46 (*öz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~110 milyon (%57, *öz*) | *ȫŕ |
+| [şămă-mimi](../kok/şămă-mimi.md) | türkçe | -0.35 (*şămă mimi*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şămă mimi*) |  |
 | [çoñku](../kok/çoñku.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *yilik* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Kırgızca %32, Kumukça %39, Tatarca %80, Sahaca %80, Başkurtça %85, Tuvaca %85, Türkiye Türkçesi %90, Azerbaycan Türkçesi %90, Özbekçe %90, Türkmence %100, Uygurca %100.

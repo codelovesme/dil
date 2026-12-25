@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [kök](../temel/kok-bitki.md) | En çok topluluğun kullandığı | tamır | tamır |
-| [kök](../temel/kok-bitki.md) | Ana Türkçe tahmini | tamır | tamır |
 
 ## Kapsam
 

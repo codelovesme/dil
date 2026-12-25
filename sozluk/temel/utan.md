@@ -5,14 +5,14 @@
 - **Anlam:** Ayıp sayılan bir şeyden sıkılmak.
 - **İngilizce:** be ashamed
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **uyal** | uyal | [uya-utan](../kok/uya-utan.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **uvtan** | uvtan | [uvtan](../kok/uvtan.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **uyad** | uyad | [uya-utan](../kok/uya-utan.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **utan** | utan | [uvtan](../kok/uvtan.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [uvtan](../kok/uvtan.md) (seviye 0), [uya-utan](../kok/uya-utan.md) (seviye 0), [yaçan](../kok/yaçan.md) (seviye 0), [eymen](../kok/eymen.md) (seviye 0), [yas](../kok/yas.md) (seviye 0), [namus](../kok/namus.md) (seviye 0), [ar](../kok/ar.md) (seviye 0) |
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [uvtan](../kok/uvtan.md) | türkçe | 0.14 (*utan*) | Tatarca %0 | Ana Türkçe (2 hat) | ~157 milyon (%81, *utan*) |  |
-| [uya-utan](../kok/uya-utan.md) | türkçe | 0.64 (*uyal*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~135 milyon (%70, *uyal*) | *uja- |
+| [uvtan](../kok/uvtan.md) | türkçe | 0.12 (*utan*) | Tatarca %0 | Ana Türkçe (2 hat) | ~158 milyon (%81, *utan*) |  |
+| [uya-utan](../kok/uya-utan.md) | türkçe | 0.65 (*uyal*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~135 milyon (%70, *uyal*) | *uja- |
 | [yaçan](../kok/yaçan.md) | türkçe | seçilemez | | | | *jačan- |
 | [eymen](../kok/eymen.md) | türkçe | seçilemez | | | |  |
-| [yas](../kok/yas.md) | türkçe | -0.39 (*saat*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *saat*) | *jās |
+| [yas](../kok/yas.md) | türkçe | -0.39 (*saat*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *saat*) | *jās |
 | [namus](../kok/namus.md) | alıntı:ar | seçilemez | | | |  |
 | [ar](../kok/ar.md) | alıntı:ar | seçilemez | | | |  |
 
@@ -40,11 +40,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | uyal | uvtan | utan |  |
-| &nbsp;&nbsp;**Oğur kolu** | *vătan* (uvtan) | vătan | vătan |  |
+| **Türk dilleri** | uyal | uyad | utan |  |
+| &nbsp;&nbsp;**Oğur kolu** | *vătan* (uvtan) | *vătan* (uvtan) | vătan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | vătan | vătan | vătan | vătan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | vătan | vătan | vătan | vătan |
-| &nbsp;&nbsp;**Ortak Türkçe** | uyal | *uyad* (uya-utan) | utan |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | uyal | uyad | utan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | uyal ↑ | uyad ↑ | utan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | uyal ↑ | uyad ↑ | utan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *utan* (uvtan) | uyal | utan |  |

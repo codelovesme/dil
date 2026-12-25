@@ -8,6 +8,12 @@
 - **Etimoloji:** bel ile bağ sözlerinden bileşik: 'bel bağı'. Kırgızca bel boo ayrı yazılır. Eşleme bizimdir.
 - **En eski tanık:** günümüz
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kuşak](../temel/kusak.md) | En çok kişinin anladığı | belbav | **belbev** |
+
 ## Kapsam
 
 **seviye 0 · diller 13/40 · ağızlar 0/89 · duraklar 0/7 · tanık 13 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓5 ◐8**

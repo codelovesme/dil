@@ -5,27 +5,27 @@
 - **Anlam:** Elin uç bölümlerinden her biri.
 - **İngilizce:** finger
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %94 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %93 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **barmak** | barmak | [barmak](../kok/barmak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **barmak** | barmak | [barmak](../kok/barmak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **erñek** | erñek | [ernek](../kok/ernek.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **barmak** | barmak | [barmak](../kok/barmak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [barmak](../kok/barmak.md) (seviye 0), [ernek](../kok/ernek.md) (seviye 0), [salaa](../kok/salaa.md) (seviye 0), [tarmak](../kok/tarmak.md) (seviye 0), [sabar](../kok/sabar.md) (seviye 0), [sausak](../kok/sausak.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [barmak](../kok/barmak.md) | türkçe | 0.80 (*barmak*) | Sahaca %0 | Ana Türkçe (2 hat) | ~187 milyon (%97, *barmak*) | *barmak |
-| [ernek](../kok/ernek.md) | türkçe | -0.34 (*ergek*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~43 milyon (%22, *ergek*) | *erŋek |
+| [barmak](../kok/barmak.md) | türkçe | 0.78 (*barmak*) | Sahaca %0 | Ana Türkçe (2 hat) | ~187 milyon (%97, *barmak*) | *barmak |
+| [ernek](../kok/ernek.md) | türkçe | -0.34 (*ergek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~34 milyon (%18, *ergek*) | *erŋek |
 | [salaa](../kok/salaa.md) | alıntı:mn | seçilemez | | | |  |
-| [tarmak](../kok/tarmak.md) | türkçe | -0.39 (*tarbax*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~71 milyon (%37, *tarmak*) | *tarmak |
+| [tarmak](../kok/tarmak.md) | türkçe | -0.38 (*tarbax*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~64 milyon (%33, *tarmak*) | *tarmak |
 | [sabar](../kok/sabar.md) | alıntı:mn | seçilemez | | | |  |
 | [sausak](../kok/sausak.md) | alıntı:mn | seçilemez | | | |  |
 
@@ -39,11 +39,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | barmak | barmak | barmak |  |
-| &nbsp;&nbsp;**Oğur kolu** | pürne | pürne | pürne |  |
+| **Türk dilleri** | barmak | erñek | barmak |  |
+| &nbsp;&nbsp;**Oğur kolu** | pürne | *pürne* (barmak) | pürne |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pürne | pürne | pürne | pürne |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pürne | pürne | pürne | pürne |
-| &nbsp;&nbsp;**Ortak Türkçe** | barmak | barmak | barmak |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | barmak | *barmak* (barmak) | barmak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | barmak | barmak ↑ | barmak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | barmak | barmak | barmak | barmak |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | barmak | barmak | barmak |  |

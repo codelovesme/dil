@@ -5,14 +5,14 @@
 - **Anlam:** İnsanlara yakın yaşayan küçük kuş.
 - **İngilizce:** sparrow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %87 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **çıpçık** | çıpçık | [çıpçık](../kok/çıpçık.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kuşgaç** | kuşğaç | [kuşgaç](../kok/kuşgaç.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **torğay** | torğay | [torgay](../kok/torgay.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **jımçık** | çımçık | [çıpçık](../kok/çıpçık.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [torgay](../kok/torgay.md) (seviye 0), [serçe](../kok/serçe.md) (seviye 0), [çıpçık](../kok/çıpçık.md) (seviye 0), [kuşgaç](../kok/kuşgaç.md) (seviye 0), [kuş](../kok/kuş.md) (seviye 0), [barabıay](../kok/barabıay.md) (seviye 0), [bora-xökpeş](../kok/bora-xökpeş.md) (seviye 0), [cur](../kok/cur.md) (seviye 0), [tarançı](../kok/tarançı.md) (seviye 0) |
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [torgay](../kok/torgay.md) | türkçe | -0.25 (*torğay*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~107 milyon (%55, *torğay*) | *torgay |
+| [torgay](../kok/torgay.md) | türkçe | -0.29 (*torğay*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~115 milyon (%59, *torğay*) | *torgay |
 | [serçe](../kok/serçe.md) | belirsiz | seçilemez | | | |  |
-| [çıpçık](../kok/çıpçık.md) | türkçe | -0.13 (*çıpçık*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~114 milyon (%59, *jımçık*) |  |
-| [kuşgaç](../kok/kuşgaç.md) | türkçe | -0.16 (*koşkaç*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~99 milyon (%51, *koşkaç*) |  |
-| [kuş](../kok/kuş.md) | türkçe | -0.42 (*ğuş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~41 milyon (%21, *ğuş*) | *kuĺ |
+| [çıpçık](../kok/çıpçık.md) | türkçe | -0.12 (*çıpçık*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~117 milyon (%60, *jımçık*) |  |
+| [kuşgaç](../kok/kuşgaç.md) | türkçe | -0.15 (*koşkaç*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~98 milyon (%51, *koşkaç*) |  |
+| [kuş](../kok/kuş.md) | türkçe | -0.42 (*ğuş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~42 milyon (%22, *ğuş*) | *kuĺ |
 | [barabıay](../kok/barabıay.md) | alıntı:ru | seçilemez | | | |  |
 | [bora-xökpeş](../kok/bora-xökpeş.md) | belirsiz | seçilemez | | | |  |
 | [cur](../kok/cur.md) | belirsiz | seçilemez | | | |  |
@@ -42,11 +42,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | çıpçık | kuşgaç | jımçık |  |
-| &nbsp;&nbsp;**Oğur kolu** | çıpçık ↑ | kuşgaç ↑ | jımçık ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çıpçık ↑ | kuşgaç ↑ | jımçık ↑ | şerşi |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çıpçık ↑ | kuşgaç ↑ | jımçık ↑ | şerşi |
-| &nbsp;&nbsp;**Ortak Türkçe** | çıpçık | kuşgaç | jımçık |  |
+| **Türk dilleri** | çıpçık | torğay | jımçık |  |
+| &nbsp;&nbsp;**Oğur kolu** | çıpçık ↑ | torğay ↑ | jımçık ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çıpçık ↑ | torğay ↑ | jımçık ↑ | şerşi |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çıpçık ↑ | torğay ↑ | jımçık ↑ | şerşi |
+| &nbsp;&nbsp;**Ortak Türkçe** | çıpçık | *kuşgaç* (kuşgaç) | jımçık |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *ğuş* (kuş) | *ğuş* (kuş) | *ğuş* (kuş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ğuş | ğuş | ğuş | ğuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | çumçux | *ğuş* (kuş) | çumçux |  |
@@ -69,10 +69,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | çumçux | *çumçux* (çıpçık) | çumçux | ğuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | çumçux ↑ | ğuş ↑ | çumçux ↑ | seci |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *torğay* (torgay) | *çıpçık* (çıpçık) | şımşık |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | turğay | *turğay* (torgay) | çıpçık |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | *çıpçık* (çıpçık) | *çıpçık* (çıpçık) | çıpçık | çıpçık |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *çıpçık* (çıpçık) | *turğay* (torgay) | çıpçık |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | çıpçık | *çıpçık* (çıpçık) | çıpçık | çıpçık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çıpçık | çıpçık | çıpçık | çıpçık |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | turğay | turğay | *turğay* (torgay) | turğay |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | *turğay* (torgay) | turğay | *turğay* (torgay) | turğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | turğay | turğay | turğay | turğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | *jımçık* (çıpçık) | *torğay* (torgay) | jımçık |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *torğay* (torgay) | torğay | *torğay* (torgay) |  |
@@ -82,7 +82,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | torğay | torğay | torğay | torğay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | torğay ↑ | torğay ↑ | torğay ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | torğay | torğay | torğay | torğay |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | jımçık | *jımçık* (çıpçık) | jımçık |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | şorbat çıpçık | *jımçık* (çıpçık) | jımçık |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | jımçık | jımçık | jımçık | jımçık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jımçık | jımçık | jımçık | jımçık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | şorbat çıpçık | şorbat çıpçık | şorbat çıpçık | şorbat çıpçık |

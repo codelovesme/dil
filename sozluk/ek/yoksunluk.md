@@ -5,7 +5,7 @@
 - **Anlam:** Yoksunluk bildiren sıfat yapım eki (tuzsuz, atsız).
 - **İngilizce:** -sIz (without) suffix
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %45 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %46 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 

@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eyegü](../kok/eyegü.md) | türkçe | -0.14 (*eegi*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~107 milyon (%55, *iyä*) | *eyegü |
+| [eyegü](../kok/eyegü.md) | türkçe | -0.14 (*eegi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~111 milyon (%57, *iyä*) | *eyegü |
 | [kabırga](../kok/kabırga.md) | belirsiz | seçilemez | | | |  |
 | [oyoğos](../kok/oyoğos.md) | türkçe | -0.40 (*oyoğos*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *oyoğos*) |  |
 | [ayak-pĕrçi](../kok/ayak-pĕrçi.md) | belirsiz | seçilemez | | | |  |

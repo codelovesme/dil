@@ -5,7 +5,7 @@
 - **Anlam:** Ata ya da araca çıkmak, üstüne oturup gitmek.
 - **İngilizce:** ride
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bin](../kok/bin.md) | türkçe | 0.96 (*min*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~173 milyon (%89, *bin*) | *bīn- |
-| [atlan](../kok/atlan.md) | türkçe | -0.00 (*atlan*) | Gagavuzca %0 | Ortak Türkçe (5 hat) | ~74 milyon (%38, *atlan*) |  |
+| [bin](../kok/bin.md) | türkçe | 0.96 (*min*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~173 milyon (%89, *bin*) | *bīn- |
+| [atlan](../kok/atlan.md) | türkçe | -0.01 (*atlan*) | Gagavuzca %0 | Ortak Türkçe (5 hat) | ~77 milyon (%40, *atlan*) |  |
 
 - ⚠ Çuvaşça'daki *atlan* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 

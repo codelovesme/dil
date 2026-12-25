@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kaşuk](../kok/kaşuk.md) | türkçe | 0.73 (*kaşuk*) | Türkmence %0 | Ortak Türkçe (6 hat) | ~183 milyon (%94, *kaşık*) | *kaĺuk |
-| [kalak](../kok/kalak.md) | türkçe | -0.40 (*kalak*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~57 milyon (%30, *kalak*) | *kalgak |
+| [kaşuk](../kok/kaşuk.md) | türkçe | 0.73 (*kaşuk*) | Türkmence %0 | Ana Türkçe (bilimsel kuruluş) | ~183 milyon (%94, *kaşık*) | *kaĺuk |
+| [kalak](../kok/kalak.md) | türkçe | -0.42 (*kalak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~67 milyon (%34, *kalak*) | *kalgak |
 | [kalbak](../kok/kalbak.md) | belirsiz | seçilemez | | | |  |
-| [omaaş](../kok/omaaş.md) | türkçe | -0.42 (*omaaş*) | Çuvaşça %0 | Sayan (2 hat) | ~42 milyon (%22, *omaaş*) | *omač |
+| [omaaş](../kok/omaaş.md) | türkçe | -0.41 (*omaaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~9 milyon (%4, *omaaş*) | *omač |
 | [luoska](../kok/luoska.md) | alıntı:ru | seçilemez | | | |  |
 | [çömüç](../kok/çömüç.md) | belirsiz | seçilemez | | | |  |
 | [çemçe](../kok/çemçe.md) | alıntı:fa | seçilemez | | | |  |

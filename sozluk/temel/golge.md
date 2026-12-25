@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kölige](../kok/kölige.md) | türkçe | 0.86 (*kölege*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~167 milyon (%86, *kölgä*) | *köli-ge |
+| [kölige](../kok/kölige.md) | türkçe | 0.84 (*kölege*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *kölgä*) | *köli-ge |
 | [saya](../kok/saya.md) | alıntı:fa | seçilemez | | | |  |
 | [sulxăn](../kok/sulxăn.md) | belirsiz | seçilemez | | | |  |
 | [talda](../kok/talda.md) | belirsiz | seçilemez | | | |  |
-| [xaraltı](../kok/xaraltı.md) | türkçe | -0.49 (*xaraltı*) | Çuvaşça %0 | Urumca (1 hat) | ~0 milyon (%0, *xaraltı*) |  |
+| [xaraltı](../kok/xaraltı.md) | türkçe | -0.50 (*xaraltı*) | Çuvaşça %0 | Urumca (1 hat) | ~50 milyon (%26, *xaraltı*) |  |
 
 **Büyük topluluklarda *kölege* biçiminin anlaşılırlığı:** Çuvaşça %0, Uygurca %0, Sahaca %77, Kumukça %80, Kaşkayca %81, Özbekçe %82, Gagavuzca %83, Kırgızca %83, Türkiye Türkçesi %88, Azerbaycan Türkçesi %88, Horasan Türkçesi %88, Tatarca %88, Başkurtça %88, Sibirya Tatarcası %88, Karaçay-Malkarca %89, Kazakça %89, Karakalpakça %89, Kırım Tatarcası %92, Irak Türkmencesi %92, Tuvaca %96, Türkmence %100.
 
@@ -57,7 +57,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | kölge | kölge | kölge | kölge |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | kelgä | kelgä | kelgä |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | kelgä | kelgä | kelgä | kelgä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | kölege | kölgä | kölege |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | kölgä | kölgä | kölege |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | kölege | kölege | kölege | kölege |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kölege | kölege | kölege | kölege |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | kölgä | kölgä | kölgä | saya |
@@ -68,7 +68,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | külägä | külägä | külägä | külägä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | külägä | külägä | külägä | külägä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | külägä | külägä | külägä | külägä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | kölge | kölge | kölge |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | kölekke | kölge | kölge |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | kölge | kölge | kölge |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | kölge | kölge | kölge | kölge |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kölge | kölge | kölge | kölge |
@@ -81,7 +81,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | gölentgi | gölentgi | gölentgi | gölentgi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kölekke | kölekke | kölekke | kölekke |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kölekke | kölekke | kölekke | kölekke |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | külägä | köleñke | köleñke |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | köleñke | köleñke | köleñke |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | köleñke | köleñke | köleñke | köleñke |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | köleñke | köleñke | köleñke | köleñke |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | köleñke | köleñke | köleñke | köleñke |

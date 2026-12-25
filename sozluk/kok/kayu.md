@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [hangi](../temel/hangi.md) | En çok topluluğun kullandığı | kaysı | kaysı |
-| [hangi](../temel/hangi.md) | Ana Türkçe tahmini | kayım | kayım |
 
 ## Kapsam
 

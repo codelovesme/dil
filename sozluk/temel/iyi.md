@@ -5,26 +5,26 @@
 - **Anlam:** İyi.
 - **İngilizce:** good
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yakşı** | yakşı | [yakşı](../kok/yakşı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yakşı** | yakşı | [yakşı](../kok/yakşı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **edgü** | edgü | [edgü](../kok/edgü.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yaxşı** | yakşı | [yakşı](../kok/yakşı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yakşı](../kok/yakşı.md) (seviye 0), [edgü](../kok/edgü.md) (seviye 0), [üçügey](../kok/üçügey.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yakşı](../kok/yakşı.md) | türkçe | 0.70 (*yakşı*) | Gagavuzca %0 | Ortak Türkçe (4 hat) | ~155 milyon (%80, *yaxşı*) | *yakšï |
-| [edgü](../kok/edgü.md) | türkçe | -0.14 (*eyi*) | Türkmence %0 | Ortak Türkçe (3 hat) | ~139 milyon (%72, *iyi*) | *edgü |
-| [üçügey](../kok/üçügey.md) | türkçe | -0.39 (*üçügey*) | Türkiye Türkçesi %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *üçügey*) |  |
+| [yakşı](../kok/yakşı.md) | türkçe | 0.70 (*yakşı*) | Gagavuzca %0 | Ana Türkçe (bilimsel kuruluş) | ~155 milyon (%80, *yaxşı*) | *yakšï |
+| [edgü](../kok/edgü.md) | türkçe | -0.14 (*eyi*) | Türkmence %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *iyi*) | *edgü |
+| [üçügey](../kok/üçügey.md) | türkçe | -0.38 (*üçügey*) | Türkiye Türkçesi %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *üçügey*) |  |
 
 **Büyük topluluklarda *yakşı* biçiminin anlaşılırlığı:** Gagavuzca %0, Sahaca %0, Tuvaca %0, Türkiye Türkçesi %22, Karaçay-Malkarca %70, Özbekçe %90, Uygurca %90, Kırım Tatarcası %95, Kumukça %95, Kazakça %95, Azerbaycan Türkçesi %95, Türkmence %95, Tatarca %95, Karakalpakça %95, Kırgızca %95, Başkurtça %100, Sibirya Tatarcası %100.
 
@@ -34,11 +34,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | yakşı | yakşı | yaxşı |  |
-| &nbsp;&nbsp;**Oğur kolu** | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
-| &nbsp;&nbsp;**Ortak Türkçe** | yakşı | yakşı | yaxşı |  |
+| **Türk dilleri** | yakşı | edgü | yaxşı |  |
+| &nbsp;&nbsp;**Oğur kolu** | yakşı ↑ | edgü ↑ | yaxşı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | yakşı ↑ | edgü ↑ | yaxşı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yakşı ↑ | edgü ↑ | yaxşı ↑ |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | yakşı | *yakşı* (yakşı) | yaxşı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yakşı ↑ | yakşı ↑ | yaxşı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yaxşı | yaxşı | *iyi* (edgü) |  |

@@ -5,14 +5,14 @@
 - **Anlam:** Karşılıklı söz söylemek.
 - **İngilizce:** talk, speak
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %65 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sözlaş** | sözleş | [sözleş](../kok/sözleş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kalaş** | kalaş | [kele](../kok/kele.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **söyle** | söyle | [sözle](../kok/sözle.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **söyleş** | söyleş | [sözleş](../kok/sözleş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sözleş](../kok/sözleş.md) (seviye 0), [sözle](../kok/sözle.md) (seviye 0), [konuş](../kok/konuş.md) (seviye 0), [tanuş](../kok/tanuş.md) (seviye 0), [kele](../kok/kele.md) (seviye 0), [çugaala](../kok/çugaala.md) (seviye 0), [çooxta](../kok/çooxta.md) (seviye 0), [kepset](../kok/kepset.md) (seviye 0), [sañar](../kok/sañar.md) (seviye 0), [geple](../kok/geple.md) (seviye 0), [gürle](../kok/gürle.md) (seviye 0), [parañlaş](../kok/parañlaş.md) (seviye 0), [laf](../kok/laf.md) (seviye 0), [lakır](../kok/lakır.md) (seviye 0) |
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sözleş](../kok/sözleş.md) | türkçe | 0.22 (*sözlaş*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~114 milyon (%59, *söyleş*) |  |
-| [sözle](../kok/sözle.md) | türkçe | -0.12 (*söyle*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~109 milyon (%56, *söyle*) | *sörᶻlä- |
-| [konuş](../kok/konuş.md) | türkçe | -0.35 (*konuş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~139 milyon (%71, *konuş*) |  |
-| [tanuş](../kok/tanuş.md) | türkçe | -0.43 (*danış*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *danış*) |  |
-| [kele](../kok/kele.md) | türkçe | -0.30 (*kalaş*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~70 milyon (%36, *kele*) | *kälä- |
+| [sözleş](../kok/sözleş.md) | türkçe | 0.21 (*sözlaş*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~115 milyon (%59, *söyleş*) |  |
+| [sözle](../kok/sözle.md) | türkçe | -0.11 (*söyle*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~112 milyon (%58, *söyle*) | *sörᶻlä- |
+| [konuş](../kok/konuş.md) | türkçe | -0.36 (*konuş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~139 milyon (%72, *konuş*) |  |
+| [tanuş](../kok/tanuş.md) | türkçe | -0.43 (*danış*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *danış*) |  |
+| [kele](../kok/kele.md) | türkçe | -0.29 (*kalaş*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~77 milyon (%40, *kele*) | *kälä- |
 | [çugaala](../kok/çugaala.md) | alıntı:mn | seçilemez | | | |  |
-| [çooxta](../kok/çooxta.md) | türkçe | -0.45 (*çooxta*) | Çuvaşça %0 | Hakasça (1 hat) | ~15 milyon (%8, *çooxta*) |  |
+| [çooxta](../kok/çooxta.md) | türkçe | -0.44 (*çooxta*) | Çuvaşça %0 | Hakasça (1 hat) | ~14 milyon (%7, *çooxta*) |  |
 | [kepset](../kok/kepset.md) | belirsiz | seçilemez | | | |  |
 | [sañar](../kok/sañar.md) | belirsiz | seçilemez | | | |  |
 | [geple](../kok/geple.md) | alıntı:fa | seçilemez | | | |  |
@@ -48,8 +48,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | sözlaş | kalaş | söyleş |  |
-| &nbsp;&nbsp;**Oğur kolu** | *kalaş* (kele) | kalaş | *kalaş* (kele) |  |
+| **Türk dilleri** | sözlaş | söyle | söyleş |  |
+| &nbsp;&nbsp;**Oğur kolu** | *kalaş* (kele) | *kalaş* (kele) | *kalaş* (kele) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kalaş | kalaş | kalaş | kalaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kalaş | kalaş | kalaş | kalaş |
 | &nbsp;&nbsp;**Ortak Türkçe** | sözlaş | *sözleş* (sözleş) | söyleş |  |

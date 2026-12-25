@@ -5,7 +5,7 @@
 - **Anlam:** Benzetme edatı.
 - **İngilizce:** like, as
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %59 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %60 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kibi](../kok/kibi.md) | türkçe | 0.30 (*kibi*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~164 milyon (%85, *kibi*) | *kǟpi |
-| [teg](../kok/teg.md) | türkçe | -0.20 (*deg*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~55 milyon (%28, *deg*) | *teg |
-| [okşaş](../kok/okşaş.md) | türkçe | -0.32 (*osxas*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~99 milyon (%51, *oxşaş*) |  |
+| [kibi](../kok/kibi.md) | türkçe | 0.28 (*kibi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~164 milyon (%85, *kibi*) | *kǟpi |
+| [teg](../kok/teg.md) | türkçe | -0.19 (*deg*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~44 milyon (%23, *deg*) | *teg |
+| [okşaş](../kok/okşaş.md) | türkçe | -0.30 (*oxşaş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~98 milyon (%51, *oxşaş*) |  |
 | [sıyaktı](../kok/sıyaktı.md) | alıntı:ar | seçilemez | | | |  |
 | [tärizdi](../kok/tärizdi.md) | alıntı:ar | seçilemez | | | |  |
 | [yalı](../kok/yalı.md) | alıntı:zh | seçilemez | | | |  |
@@ -71,7 +71,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kebek | kebek | kebek | kebek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | keüek | keüek | keüek | keüek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | keüek | keüek | keüek | keüek |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | kibi | kibi | kibi |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | kibik | kibi | kibi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | kibi | kibi | kibi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | kibi | kibi | kibi | kibi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kibi | kibi | kibi | kibi |

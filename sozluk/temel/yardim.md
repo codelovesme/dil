@@ -5,13 +5,13 @@
 - **Anlam:** Birinin işini kolaylaştırmak; ona destek olmak.
 - **İngilizce:** help
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kömak** | kömek | [kömek](../kok/kömek.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kömäk** | kömek | [kömek](../kok/kömek.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kömek** | kömek | [kömek](../kok/kömek.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kömek** | kömek | [kömek](../kok/kömek.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [boluş](../kok/boluş.md) (seviye 0), [kömek](../kok/kömek.md) (seviye 0), [basut](../kok/basut.md) (seviye 0), [yardım](../kok/yardım.md) (seviye 0), [duza](../kok/duza.md) (seviye 0), [medet](../kok/medet.md) (seviye 0), [bañna](../kok/bañna.md) (seviye 0), [momoçı](../kok/momoçı.md) (seviye 0) |
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [boluş](../kok/boluş.md) | türkçe | -0.01 (*boluş*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~101 milyon (%52, *boluş*) |  |
-| [kömek](../kok/kömek.md) | türkçe | 0.11 (*kömak*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~131 milyon (%68, *kömek*) | *kömek |
+| [boluş](../kok/boluş.md) | türkçe | -0.01 (*boluş*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~104 milyon (%53, *boluş*) |  |
+| [kömek](../kok/kömek.md) | türkçe | 0.11 (*kömäk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~130 milyon (%67, *kömek*) | *kömek |
 | [basut](../kok/basut.md) | türkçe | seçilemez | | | |  |
 | [yardım](../kok/yardım.md) | belirsiz | seçilemez | | | |  |
 | [duza](../kok/duza.md) | alıntı:mn | seçilemez | | | |  |
@@ -35,7 +35,7 @@
 - ⚠ Halaçça'daki *kömek* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ **Canlandırma:** *kömek* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
-**Büyük topluluklarda *kömak* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Tuvaca %0, Türkiye Türkçesi %24, Kırgızca %46, Uygurca %47, Özbekçe %50, Sahaca %82, Kumukça %95, Kazakça %95, Azerbaycan Türkçesi %95, Türkmence %95, Karakalpakça %95.
+**Büyük topluluklarda *kömäk* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Tuvaca %0, Türkiye Türkçesi %24, Kırgızca %46, Özbekçe %47, Uygurca %50, Sahaca %82, Kumukça %95, Kazakça %95, Türkmence %95, Karakalpakça %95, Azerbaycan Türkçesi %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -43,11 +43,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kömak | kömek | kömek |  |
+| **Türk dilleri** | kömäk | kömek | kömek |  |
 | &nbsp;&nbsp;**Oğur kolu** | *pulăş* (boluş) | kömek ↑ | *pulăş* (boluş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pulăş | *pulăş* (boluş) | pulăş | pulăş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pulăş | pulăş | pulăş | pulăş |
-| &nbsp;&nbsp;**Ortak Türkçe** | kömak | kömek | kömek |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kömäk | kömek | kömek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kömäk | kömek ↑ | kömäk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kömäk | kömäk | kömäk | kömäk |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | kömek | kömek | kömäk |  |
@@ -69,7 +69,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kömek | kömek | kömek | kömek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | kömek ↑ | kömek ↑ | kömek ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | kömek ↑ | kömek ↑ | kömäk ↑ | bañna |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *bulış* (boluş) | *boluş* (boluş) | kömek |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *bolıs* (boluş) | *boluş* (boluş) | kömek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | bulış | bulış | *bulış* (boluş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | bulış | bulış | bulış | yärdäm |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bulış | bulış | bulış | yärdäm |

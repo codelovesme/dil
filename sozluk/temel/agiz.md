@@ -5,7 +5,7 @@
 - **Anlam:** Ağız.
 - **İngilizce:** mouth
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ağız](../kok/ağız.md) | türkçe | 1.05 (*ağız*) | Çuvaşça %62 | Ana Türkçe (2 hat) | ~183 milyon (%95, *ağız*) | *āgïŕ |
+| [ağız](../kok/ağız.md) | türkçe | 1.04 (*ağız*) | Çuvaşça %62 | Ana Türkçe (2 hat) | ~183 milyon (%95, *ağız*) | *āgïŕ |
 
 **Büyük topluluklarda *ağız* biçiminin anlaşılırlığı:** Çuvaşça %62, Sahaca %66, Kırgızca %69, Tuvaca %72, Gagavuzca %78, Kumukça %84, Karaçay-Malkarca %84, Özbekçe %84, Sibirya Tatarcası %88, Uygurca %88, Tatarca %94, Başkurtça %94, Kazakça %94, Karakalpakça %94, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100.
 
@@ -64,7 +64,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | awız | awız | awız | awız |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | awız | awız | awız | awız |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | awız | awız | awız | awız |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | ağız | awuz | ağız |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | awuz | awuz | ağız |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | ağız | ağız | ağız |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | ağız | ağız | ağız | ağız |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ağız | ağız | ağız | ağız |

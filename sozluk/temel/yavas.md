@@ -5,7 +5,7 @@
 - **Anlam:** Hızı az olan; hızlı olmayan.
 - **İngilizce:** slow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %63 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [akru](../kok/akru.md) | türkçe | 0.25 (*akırın*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~98 milyon (%51, *akırın*) | *(i)akuru- |
-| [yavaş](../kok/yavaş.md) | türkçe | -0.18 (*yuvaş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~154 milyon (%79, *yavaş*) | *jabaĺ |
-| [ağır](../kok/ağır.md) | türkçe | -0.45 (*ağır*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~69 milyon (%36, *ağır*) | *agïr |
-| [uzak](../kok/uzak.md) | türkçe | -0.40 (*vărax*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *vărax*) |  |
+| [akru](../kok/akru.md) | türkçe | 0.24 (*akırın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~99 milyon (%51, *akırın*) | *(i)akuru- |
+| [yavaş](../kok/yavaş.md) | türkçe | -0.20 (*yuvaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%79, *yavaş*) | *jabaĺ |
+| [ağır](../kok/ağır.md) | türkçe | -0.45 (*ağır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~70 milyon (%36, *ağır*) | *agïr |
+| [uzak](../kok/uzak.md) | türkçe | -0.39 (*vărax*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *vărax*) |  |
 | [asta](../kok/asta.md) | alıntı:fa | seçilemez | | | |  |
 | [sekin](../kok/sekin.md) | belirsiz | seçilemez | | | |  |
 | [jay-yavaş](../kok/jay-yavaş.md) | belirsiz | seçilemez | | | |  |

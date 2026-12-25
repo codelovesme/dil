@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [örümçek](../kok/örümçek.md) | türkçe | 0.58 (*örümçek*) | Türkmence %0 | Ana Türkçe (2 hat) | ~166 milyon (%86, *örümçek*) | *ȫrmekči |
-| [bög](../kok/bög.md) | türkçe | -0.36 (*biy*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *möy*) | *bȫg |
-| [yörgemiş](../kok/yörgemiş.md) | türkçe | -0.37 (*yörgömöş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *jörgömüş*) |  |
+| [örümçek](../kok/örümçek.md) | türkçe | 0.56 (*örümçek*) | Türkmence %0 | Ana Türkçe (2 hat) | ~166 milyon (%86, *örümçek*) | *ȫrmekči |
+| [bög](../kok/bög.md) | türkçe | -0.38 (*biy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~93 milyon (%48, *möy*) | *bȫg |
+| [yörgemiş](../kok/yörgemiş.md) | türkçe | -0.36 (*yörgömöş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *jörgömüş*) |  |
 | [ömüçük](../kok/ömüçük.md) | belirsiz | seçilemez | | | |  |
 | [ankabut](../kok/ankabut.md) | alıntı:ar | seçilemez | | | |  |
 | [kılavula](../kok/kılavula.md) | belirsiz | seçilemez | | | |  |

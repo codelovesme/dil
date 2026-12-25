@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *ïŋïr 'eyer, yük eyeri' (Wiktionary; Räsänen s. 166 bunu eyer sözünden ayırır). Sahaca ıñıır ile Çuvaşça yĕner'de asıl 'eyer' sözüdür; başka dillerde yalnız türevi ıñırçak 'yük eyeri' kalmıştır. Fedotov Çuvaşça biçimi eyer sözüyle birlikte de anar.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [eyer](../temel/eyer.md) | Ana Türkçe tahmini | yĕner | **yener** |
-
 ## Kapsam
 
 **seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓2 ◐1**

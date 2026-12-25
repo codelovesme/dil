@@ -15,6 +15,7 @@
 |---|---|---|---|
 | [in-](../temel/in-fiil.md) | En çok topluluğun kullandığı | tüş | tüş |
 | [düş-](../temel/dus.md) | Ana Türkçe tahmini | tüş | tüş |
+| [in-](../temel/in-fiil.md) | Ana Türkçe tahmini | tüş | tüş |
 | [düş-](../temel/dus.md) | En çok kişinin anladığı | düş | düş |
 
 ## Kapsam

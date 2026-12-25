@@ -15,7 +15,7 @@
 |---|---|---|---|
 | [Tanrı](../temel/tanri.md) | En çok topluluğun kullandığı | täñri | **teñri** |
 | [Tanrı](../temel/tanri.md) | Ana Türkçe tahmini | teñri | teñri |
-| [Tanrı](../temel/tanri.md) | En çok kişinin anladığı | tenri | tenri |
+| [Tanrı](../temel/tanri.md) | En çok kişinin anladığı | tañrı | tañrı |
 
 ## Kapsam
 

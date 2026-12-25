@@ -5,32 +5,32 @@
 - **Anlam:** Vurmak, dövmek.
 - **İngilizce:** hit, beat
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ur** | ur | [ur](../kok/ur.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **şap** | şap | [çap](../kok/çap.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ur** | ur | [ur](../kok/ur.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ur** | ur | [ur](../kok/ur.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ur](../kok/ur.md) (seviye 0), [sok](../kok/sok.md) (seviye 0), [çap](../kok/çap.md) (seviye 0), [tokı](../kok/tokı.md) (seviye 0), [oğus](../kok/oğus.md) (seviye 0), [yanç](../kok/yanç.md) (seviye 0), [döv](../kok/döv.md) (seviye 0), [per](../kok/per.md) (seviye 0), [kak](../kok/kak.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ur](../kok/ur.md) | türkçe | 0.11 (*ur*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~168 milyon (%86, *ur*) | *ur- |
-| [sok](../kok/sok.md) | türkçe | -0.04 (*sok*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~96 milyon (%50, *sok*) | *sok- |
-| [çap](../kok/çap.md) | türkçe | -0.26 (*şap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~71 milyon (%37, *çap*) |  |
+| [ur](../kok/ur.md) | türkçe | 0.13 (*ur*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~168 milyon (%86, *ur*) | *ur- |
+| [sok](../kok/sok.md) | türkçe | -0.06 (*sok*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~100 milyon (%51, *sok*) | *sok- |
+| [çap](../kok/çap.md) | türkçe | -0.25 (*şap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~77 milyon (%40, *çap*) |  |
 | [tokı](../kok/tokı.md) | türkçe | seçilemez | | | | *tokï- |
 | [oğus](../kok/oğus.md) | türkçe | -0.40 (*oğus*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *oğus*) |  |
-| [yanç](../kok/yanç.md) | türkçe | -0.50 (*yanç*) | Çuvaşça %0 | Karayca (1 hat) | ~99 milyon (%51, *yanç*) |  |
-| [döv](../kok/döv.md) | türkçe | -0.46 (*döv*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~105 milyon (%54, *döv*) |  |
-| [per](../kok/per.md) | türkçe | -0.45 (*per*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%36, *per*) |  |
-| [kak](../kok/kak.md) | türkçe | -0.49 (*kak*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *kak*) |  |
+| [yanç](../kok/yanç.md) | türkçe | -0.50 (*yanç*) | Çuvaşça %0 | Karayca (1 hat) | ~97 milyon (%50, *yanç*) |  |
+| [döv](../kok/döv.md) | türkçe | -0.47 (*döv*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~110 milyon (%57, *döv*) |  |
+| [per](../kok/per.md) | türkçe | -0.45 (*per*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *per*) |  |
+| [kak](../kok/kak.md) | türkçe | -0.49 (*kak*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *kak*) |  |
 
 - ⚠ **Canlandırma:** *ur* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -42,11 +42,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | ur | şap | ur |  |
-| &nbsp;&nbsp;**Oğur kolu** | *şap* (çap) | şap | *şap* (çap) |  |
+| **Türk dilleri** | ur | ur | ur |  |
+| &nbsp;&nbsp;**Oğur kolu** | *şap* (çap) | *şap* (çap) | *şap* (çap) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şap | şap | şap | şap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şap | şap | şap | şap |
-| &nbsp;&nbsp;**Ortak Türkçe** | ur | *ur* (ur) | ur |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | ur | ur | ur |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | vur | vur | vur |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | vur | vur | vur | vur |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | vur | vur | vur |  |

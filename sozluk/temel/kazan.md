@@ -5,7 +5,7 @@
 - **Anlam:** Emekle, çalışarak elde etmek.
 - **İngilizce:** earn, win, gain
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %48 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %49 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kazğan](../kok/kazğan.md) | türkçe | 0.69 (*kazan*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~183 milyon (%94, *kazan*) | *kaŕgan- |
-| [tap](../kok/tap.md) | türkçe | -0.23 (*top*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~92 milyon (%47, *tap*) | *tap- |
+| [kazğan](../kok/kazğan.md) | türkçe | 0.67 (*kazan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~183 milyon (%94, *kazan*) | *kaŕgan- |
+| [tap](../kok/tap.md) | türkçe | -0.22 (*top*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~94 milyon (%49, *tap*) | *tap- |
 | [tuyan](../kok/tuyan.md) | belirsiz | seçilemez | | | |  |
 | [ölör-kazan](../kok/ölör-kazan.md) | belirsiz | seçilemez | | | |  |
 

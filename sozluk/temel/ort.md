@@ -5,7 +5,7 @@
 - **Anlam:** Örtmek, kapamak.
 - **İngilizce:** cover
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yap](../kok/yap.md) | türkçe | 0.69 (*yap*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~125 milyon (%65, *yap*) | *yap- |
-| [ört](../kok/ört.md) | türkçe | -0.32 (*ört*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~144 milyon (%74, *ört*) | *ört- |
-| [kap](../kok/kap.md) | türkçe | -0.31 (*kapla*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~160 milyon (%83, *kapla*) |  |
-| [vit](../kok/vit.md) | türkçe | -0.37 (*vit*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *vit*) |  |
+| [yap](../kok/yap.md) | türkçe | 0.68 (*yap*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~127 milyon (%65, *yap*) | *yap- |
+| [ört](../kok/ört.md) | türkçe | -0.33 (*ört*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~145 milyon (%75, *ört*) | *ört- |
+| [kap](../kok/kap.md) | türkçe | -0.30 (*kapla*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~160 milyon (%83, *kapla*) |  |
+| [vit](../kok/vit.md) | türkçe | -0.36 (*vit*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *vit*) |  |
 
 **Büyük topluluklarda *yap* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Uygurca %0, Tuvaca %71, Sahaca %83, Özbekçe %88, Kazakça %92, Karaçay-Malkarca %92, Karakalpakça %92, Kırgızca %92, Türkmence %100, Tatarca %100, Başkurtça %100, Kumukça %100, Sibirya Tatarcası %100.
 

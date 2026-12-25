@@ -5,14 +5,14 @@
 - **Anlam:** Emmek.
 - **İngilizce:** suck
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **sor** | sor | [sor](../kok/sor.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **em** | em | [em](../kok/em.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **sor** | sor | [sor](../kok/sor.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **em** | em | [em](../kok/em.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [sor](../kok/sor.md) (seviye 0), [em](../kok/em.md) (seviye 0) |
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sor](../kok/sor.md) | türkçe | 0.54 (*sor*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~154 milyon (%79, *sor*) | *sor- |
-| [em](../kok/em.md) | türkçe | 0.11 (*em*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~153 milyon (%79, *em*) | *em- |
+| [sor](../kok/sor.md) | türkçe | 0.54 (*sor*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%79, *sor*) | *sor- |
+| [em](../kok/em.md) | türkçe | 0.10 (*em*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~152 milyon (%78, *em*) | *em- |
 
 **Büyük topluluklarda *sor* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Sahaca %0, Tatarca %81, Uygurca %81, Başkurtça %83, Özbekçe %92, Azerbaycan Türkçesi %100, Türkmence %100, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Tuvaca %100.
 
@@ -33,11 +33,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | sor | em | em |  |
-| &nbsp;&nbsp;**Oğur kolu** | *ĕm* (em) | ĕm | ĕm |  |
+| **Türk dilleri** | sor | sor | em |  |
+| &nbsp;&nbsp;**Oğur kolu** | *ĕm* (em) | *ĕm* (em) | ĕm |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ĕm | ĕm | ĕm | ĕm |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ĕm | ĕm | ĕm | ĕm |
-| &nbsp;&nbsp;**Ortak Türkçe** | sor | *sor* (sor) | em |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | sor | sor | em |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | suor | suor | *suor* (sor) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | suor | suor | suor | suor |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | sor | sor | em |  |

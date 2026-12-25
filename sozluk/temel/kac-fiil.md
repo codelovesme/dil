@@ -5,25 +5,25 @@
 - **Anlam:** Tehlikeden ya da tutulduğu yerden hızla uzaklaşmak.
 - **İngilizce:** flee, run away
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %55 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaç** | kaç | [kaç](../kok/kaç.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **täz** | täz | [tez](../kok/tez.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kaç** | kaç | [kaç](../kok/kaç.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kaç** | kaç | [kaç](../kok/kaç.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kaç](../kok/kaç.md) (seviye 0), [tez](../kok/tez.md) (seviye 0), [küree](../kok/küree.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kaç](../kok/kaç.md) | türkçe | 0.79 (*kaç*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~186 milyon (%96, *kaç*) | *kač- |
-| [tez](../kok/tez.md) | türkçe | -0.16 (*tar*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~43 milyon (%22, *des*) | *täŕ- |
+| [kaç](../kok/kaç.md) | türkçe | 0.78 (*kaç*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~186 milyon (%96, *kaç*) | *kač- |
+| [tez](../kok/tez.md) | türkçe | -0.15 (*tar*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~9 milyon (%5, *des*) | *täŕ- |
 | [küree](../kok/küree.md) | alıntı:mn | seçilemez | | | |  |
 
 **Büyük topluluklarda *kaç* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %0, Özbekçe %88, Başkurtça %92, Kazakça %92, Türkmence %92, Karakalpakça %92, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kırgızca %100, Uygurca %100.
@@ -34,11 +34,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kaç | täz | kaç |  |
-| &nbsp;&nbsp;**Oğur kolu** | *tar* (tez) | tar | *tar* (tez) |  |
+| **Türk dilleri** | kaç | kaç | kaç |  |
+| &nbsp;&nbsp;**Oğur kolu** | *tar* (tez) | *tar* (tez) | *tar* (tez) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | tar | tar | tar | tar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tar | tar | tar | tar |
-| &nbsp;&nbsp;**Ortak Türkçe** | kaç | *kaç* (kaç) | kaç |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kaç | kaç | kaç |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kaç ↑ | kaç ↑ | kaç ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kaç ↑ | kaç ↑ | kaç ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | kaç | kaç | kaç |  |

@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [tilki](../temel/tilki.md) | En çok topluluğun kullandığı | tilki | tilki |
+| [tilki](../temel/tilki.md) | En çok topluluğun kullandığı | tülkü | tülkü |
 | [tilki](../temel/tilki.md) | Ana Türkçe tahmini | tilkü | tilkü |
 | [tilki](../temel/tilki.md) | En çok kişinin anladığı | tilki | tilki |
 

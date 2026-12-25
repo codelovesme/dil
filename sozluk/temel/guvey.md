@@ -5,7 +5,7 @@
 - **Anlam:** Evlenen erkek; kızın kocası (damat).
 - **İngilizce:** bridegroom, son-in-law
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [küdegü](../kok/küdegü.md) | türkçe | 0.89 (*küyeu*) | Azerbaycan Türkçesi %18 | Ana Türkçe (2 hat) | ~125 milyon (%64, *küyeu*) | *küdegü |
+| [küdegü](../kok/küdegü.md) | türkçe | 0.89 (*küyeu*) | Azerbaycan Türkçesi %18 | Ana Türkçe (2 hat) | ~126 milyon (%65, *küyeu*) | *küdegü |
 | [damat](../kok/damat.md) | alıntı:fa | seçilemez | | | |  |
 | [küreken](../kok/küreken.md) | alıntı:mn | seçilemez | | | |  |
 | [beg](../kok/beg.md) | belirsiz | seçilemez | | | | *bēg |
-| [yezne](../kok/yezne.md) | türkçe | -0.45 (*yeznä*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~55 milyon (%29, *yeznä*) | *yeŕne |
+| [yezne](../kok/yezne.md) | türkçe | -0.45 (*yeznä*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~56 milyon (%29, *yeznä*) | *yeŕne |
 
 - ⚠ *yezne* kökünün anlamı bu kavrama sonradan kaymış: asıl anlam 'ablanın kocası' (Clauson, yezne:; Dankoff & Kelly). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
@@ -42,7 +42,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | kĕrü | kĕrü | kĕrü |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kĕrü | kĕrü | kĕrü | kĕrü |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kĕrü | kĕrü | kĕrü | kĕrü |
-| &nbsp;&nbsp;**Ortak Türkçe** | küyeu | küdegü | güvää |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | küyeu | küdegü | küyeu |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | küdäyi | küdäyi | küdäyi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | küdäyi | küdäyi | küdäyi | küdäyi |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | güvey | güyegü | güvää |  |

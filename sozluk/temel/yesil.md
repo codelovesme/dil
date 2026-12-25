@@ -5,7 +5,7 @@
 - **Anlam:** Yeşil.
 - **İngilizce:** green
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yaşıl](../kok/yaşıl.md) | türkçe | 0.75 (*yaşıl*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~179 milyon (%92, *yaşıl*) | *yāĺïl |
+| [yaşıl](../kok/yaşıl.md) | türkçe | 0.74 (*yaşıl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~179 milyon (%92, *yaşıl*) | *yāĺïl |
 | [kök](../kok/kök.md) | türkçe | -0.25 (*küök*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~89 milyon (%46, *kök*) |  |
 | [simĕs](../kok/simĕs.md) | türkçe | -0.37 (*simĕs*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *simĕs*) |  |
 

@@ -13,6 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
+| [et-/kıl-](../temel/et.md) | Ana Türkçe tahmini | kıl | kıl |
 | [yap-](../temel/yap.md) | Ana Türkçe tahmini | kil | kil |
 
 ## Kapsam

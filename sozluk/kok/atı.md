@@ -9,12 +9,6 @@
 - **Etimoloji:** Eski Türkçe atı; kız tarafı için yegen kullanılırdı (Clauson, atı:, yegen). Bugün yalnız Sarı Uygurcada.
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [torun](../temel/torun.md) | En çok kişinin anladığı | atı | atı |
-
 ## Kapsam
 
 **seviye 0 · diller 18/40 · ağızlar 0/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓1 ◐2**

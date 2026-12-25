@@ -5,7 +5,7 @@
 - **Anlam:** Bir bütünün iki eşit parçasından biri.
 - **İngilizce:** half
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %63 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yarım](../kok/yarım.md) | türkçe | 0.94 (*yarım*) | Sahaca %0 | Ana Türkçe (2 hat) | ~186 milyon (%96, *yarım*) | *yārïm |
-| [bıçuk](../kok/bıçuk.md) | türkçe | -0.29 (*buçuk*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~74 milyon (%38, *buçuk*) | *bučuk |
-| [sıñar](../kok/sıñar.md) | türkçe | -0.30 (*añar*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~0 milyon (%0, *añar*) | *sïŋar |
+| [yarım](../kok/yarım.md) | türkçe | 0.93 (*yarım*) | Sahaca %0 | Ana Türkçe (2 hat) | ~186 milyon (%96, *yarım*) | *yārïm |
+| [bıçuk](../kok/bıçuk.md) | türkçe | -0.30 (*buçuk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~75 milyon (%38, *buçuk*) | *bučuk |
+| [sıñar](../kok/sıñar.md) | türkçe | -0.30 (*añar*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *añar*) | *sïŋar |
 | [nisf](../kok/nisf.md) | alıntı:ar | seçilemez | | | |  |
 
 **Büyük topluluklarda *yarım* biçiminin anlaşılırlığı:** Sahaca %0, Çuvaşça %65, Kazakça %75, Karakalpakça %75, Tuvaca %75, Tatarca %80, Başkurtça %80, Kumukça %80, Uygurca %90, Özbekçe %95, Karaçay-Malkarca %95, Kırgızca %95, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Kırım Tatarcası %100.

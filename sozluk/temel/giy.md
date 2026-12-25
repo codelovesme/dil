@@ -5,7 +5,7 @@
 - **Anlam:** Giysiyi üstüne geçirmek, üstünde taşımak.
 - **İngilizce:** wear, put on
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ked](../kok/ked.md) | türkçe | 0.94 (*key*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~178 milyon (%92, *kiy*) | *ked- |
+| [ked](../kok/ked.md) | türkçe | 0.94 (*key*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~178 milyon (%92, *kiy*) | *ked- |
 | [tăxăn](../kok/tăxăn.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *key* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %79, Gagavuzca %79, Kumukça %79, Sahaca %83, Tuvaca %83, Tatarca %88, Kırım Tatarcası %88, Karaçay-Malkarca %88, Kazakça %88, Karakalpakça %88, Kırgızca %88, Özbekçe %88, Uygurca %88, Azerbaycan Türkçesi %92, Türkmence %92, Sibirya Tatarcası %92, Başkurtça %100.

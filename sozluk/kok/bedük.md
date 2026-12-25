@@ -13,7 +13,6 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [büyük](../temel/buyuk.md) | Ana Türkçe tahmini | büyük | büyük |
 | [büyük](../temel/buyuk.md) | En çok kişinin anladığı | büyük | büyük |
 
 ## Kapsam

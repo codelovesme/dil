@@ -5,7 +5,7 @@
 - **Anlam:** Küçük, ufak.
 - **İngilizce:** small
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kiçig](../kok/kiçig.md) | türkçe | 0.90 (*kiçig*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~165 milyon (%85, *kiçik*) | *kičig |
-| [bäläkäy](../kok/bäläkäy.md) | türkçe | -0.41 (*bäläkäy*) | Çuvaşça %0 | Başkurtça (1 hat) | ~55 milyon (%28, *bäläkäy*) |  |
-| [ufak](../kok/ufak.md) | türkçe | -0.46 (*ufaçık*) | Çuvaşça %0 | Kırım Tatarcası (1 hat) | ~101 milyon (%52, *ufaçık*) |  |
+| [kiçig](../kok/kiçig.md) | türkçe | 0.92 (*kiçig*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~165 milyon (%85, *kiçik*) | *kičig |
+| [bäläkäy](../kok/bäläkäy.md) | türkçe | -0.42 (*bäläkäy*) | Çuvaşça %0 | Başkurtça (1 hat) | ~67 milyon (%34, *bäläkäy*) |  |
+| [ufak](../kok/ufak.md) | türkçe | -0.46 (*ufaçık*) | Çuvaşça %0 | Kırım Tatarcası (1 hat) | ~105 milyon (%54, *ufaçık*) |  |
 
 **Büyük topluluklarda *kiçig* biçiminin anlaşılırlığı:** Başkurtça %0, Kırım Tatarcası %0, Karaçay-Malkarca %68, Tatarca %68, Karakalpakça %70, Kazakça %70, Çuvaşça %70, Gagavuzca %71, Sahaca %72, Kumukça %75, Özbekçe %79, Türkiye Türkçesi %80, Sibirya Tatarcası %82, Kırgızca %83, Türkmence %90, Uygurca %95, Azerbaycan Türkçesi %95.
 
@@ -74,12 +74,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kiçi | kiçi | kiçi | kiçi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | ufaçık ↑ | kiçi ↑ | ufaçık ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | ufaçık ↑ | kiçi ↑ | ufaçık ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | giççi | giççi | giççi |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | gitçe | giççi | giççi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | giççi | giççi | giççi | giççi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | giççi | giççi | giççi | giççi |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | gitçe | gitçe | gitçe | gitçe |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | gitçe | gitçe | gitçe | gitçe |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kiçü | kişkene | kişkene |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kişkene | kişkene | kişkene |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | kişkene | kişkene | kişkene | kişkene |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kişkene | kişkene | kişkene | kişkene |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | kişkene | kişkene | kişkene | kişkene |

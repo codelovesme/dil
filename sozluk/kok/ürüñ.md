@@ -9,6 +9,12 @@
 - **Etimoloji:** Ana Türkçe *ürüŋ 'beyaz'; Eski Türkçe ürüñ. Sahaca ürüñ ve Halaçça hürün bu kökten.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ak](../temel/ak.md) | Ana Türkçe tahmini | ürüñ | ürüñ |
+
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓2 ◐1**

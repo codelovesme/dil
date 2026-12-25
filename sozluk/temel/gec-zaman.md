@@ -5,7 +5,7 @@
 - **Anlam:** Vaktinden ya da alışılandan sonra.
 - **İngilizce:** late
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %63 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [keç-geç](../kok/keç-geç.md) | türkçe | 0.55 (*keç*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~174 milyon (%90, *keç*) | *gēč |
-| [soñ](../kok/soñ.md) | türkçe | -0.30 (*soñ*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~73 milyon (%37, *soñ*) |  |
+| [keç-geç](../kok/keç-geç.md) | türkçe | 0.55 (*keç*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *keç*) | *gēč |
+| [soñ](../kok/soñ.md) | türkçe | -0.32 (*soñ*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~77 milyon (%40, *soñ*) |  |
 | [oray-geç](../kok/oray-geç.md) | alıntı:mn | seçilemez | | | |  |
 | [orosu](../kok/orosu.md) | belirsiz | seçilemez | | | |  |
 | [kayra-sonra](../kok/kayra-sonra.md) | belirsiz | seçilemez | | | |  |

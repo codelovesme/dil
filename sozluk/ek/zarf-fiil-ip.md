@@ -5,7 +5,7 @@
 - **Anlam:** Ardışık eylem zarf-fiili (alıp, gelip).
 - **İngilizce:** converb -(I)p
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %52 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-ıp](../kok/ek-ıp.md) | türkçe | 0.84 (*ıp*) | Sahaca %0 | Ortak Türkçe (4 hat) | ~178 milyon (%92, *ıp*) | *-(I)p |
+| [ek-ıp](../kok/ek-ıp.md) | türkçe | 0.83 (*ıp*) | Sahaca %0 | Ana Türkçe (bilimsel kuruluş) | ~178 milyon (%92, *ıp*) | *-(I)p |
 | [ek-an-sah](../kok/ek-an-sah.md) | türkçe | -0.37 (*an*) | Türkiye Türkçesi %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *an*) |  |
 
 **Büyük topluluklarda *ıp* biçiminin anlaşılırlığı:** Sahaca %0, Özbekçe %75, Azerbaycan Türkçesi %88, Uygurca %88, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Tuvaca %100.

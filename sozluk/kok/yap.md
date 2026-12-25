@@ -15,6 +15,7 @@
 |---|---|---|---|
 | [kapa-](../temel/kapa.md) | En çok topluluğun kullandığı | yap | yap |
 | [ört-](../temel/ort.md) | En çok topluluğun kullandığı | yap | yap |
+| [kapa-](../temel/kapa.md) | Ana Türkçe tahmini | yap | yap |
 | [ört-](../temel/ort.md) | Ana Türkçe tahmini | yap | yap |
 | [kapa-](../temel/kapa.md) | En çok kişinin anladığı | yap | yap |
 | [ört-](../temel/ort.md) | En çok kişinin anladığı | yap | yap |

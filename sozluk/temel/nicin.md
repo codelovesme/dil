@@ -5,7 +5,7 @@
 - **Anlam:** Neden sormak için.
 - **İngilizce:** why
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %53 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %54 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,14 +22,16 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [neçün](../kok/neçün.md) | türkçe | -0.19 (*neçin*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~146 milyon (%75, *niçin*) |  |
-| [nege](../kok/nege.md) | türkçe | 0.29 (*nege*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~132 milyon (%68, *nege*) |  |
-| [nelük](../kok/nelük.md) | türkçe | -0.27 (*nik*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~73 milyon (%37, *nik*) |  |
+| [neçün](../kok/neçün.md) | türkçe | -0.22 (*neçin*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~146 milyon (%75, *niçin*) |  |
+| [nege](../kok/nege.md) | türkçe | 0.28 (*nege*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~133 milyon (%69, *nege*) |  |
+| [nelük](../kok/nelük.md) | türkçe | -0.27 (*nik*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~77 milyon (%40, *nik*) |  |
 | [nek](../kok/nek.md) | belirsiz | seçilemez | | | |  |
 | [çop](../kok/çop.md) | belirsiz | seçilemez | | | |  |
 | [nimişka](../kok/nimişka.md) | belirsiz | seçilemez | | | |  |
 | [toğo](../kok/toğo.md) | belirsiz | seçilemez | | | |  |
-| [mĕnşĕn](../kok/mĕnşĕn.md) | türkçe | -0.33 (*mĕnşĕn*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *mĕnşĕn*) |  |
+| [mĕnşĕn](../kok/mĕnşĕn.md) | türkçe | -0.32 (*mĕnşĕn*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *mĕnşĕn*) |  |
+
+- ⚠ **Canlandırma:** *nege* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
 **Büyük topluluklarda *nege* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Kırım Tatarcası %0, Karaçay-Malkarca %0, Uygurca %0, Sahaca %0, Tuvaca %0, Azerbaycan Türkçesi %72, Başkurtça %72, Tatarca %84, Özbekçe %94, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100.
 
@@ -48,12 +50,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | nege ↑ | neke ↑ | niçin ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *neçin* (neçün) | *neçin* (neçün) | niçin |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | neçin | neçin | niçin |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | neçin | neçin | niçin |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | niçin | neçin | niçin |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | niçin | niçin | niçin | niçin |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | niçin | niçin | niçin | niçin |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | neçin | neçin | neçin | neçin |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | neçin | neçin | neçin | neçin |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | neçin ↑ | neçin ↑ | niçin ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | niçin ↑ | neçin ↑ | niçin ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | *niyä* (nege) | *niyä* (nege) | *niyä* (nege) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | niyä | niyä | niyä | niyä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | niyä | niyä | niyä | niyä |

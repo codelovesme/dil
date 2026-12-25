@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-acak](../kok/ek-acak.md) | türkçe | 0.69 (*acak*) | Türkmence %0 | Ortak Türkçe (3 hat) | ~174 milyon (%90, *acak*) |  |
-| [ek-jak-tuk](../kok/ek-jak-tuk.md) | türkçe | -0.22 (*jak*) | Türkiye Türkçesi %0 | Türkmence (1 hat) | ~91 milyon (%47, *jak*) |  |
+| [ek-acak](../kok/ek-acak.md) | türkçe | 0.70 (*acak*) | Türkmence %0 | Ortak Türkçe (3 hat) | ~174 milyon (%90, *acak*) |  |
+| [ek-jak-tuk](../kok/ek-jak-tuk.md) | türkçe | -0.22 (*jak*) | Türkiye Türkçesi %0 | Türkmence (1 hat) | ~93 milyon (%48, *jak*) |  |
 
 **Büyük topluluklarda *acak* biçiminin anlaşılırlığı:** Türkmence %0, Tatarca %94, Kumukça %94, Özbekçe %94, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100.
 

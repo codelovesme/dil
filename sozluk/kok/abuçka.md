@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *abučka 'koca, yaşlı adam' (Wiktionary, упӑшка ve ашак maddeleri). Tatarintsev (ашак maddesi) Tuvaca aşak ile Kırgızca abışka gibi biçimleri aba sözüne bağlar.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [koca](../temel/koca.md) | Ana Türkçe tahmini | aşşak | aşşak |
-
 ## Kapsam
 
 **seviye 0 · diller 5/40 · ağızlar 0/89 · duraklar 0/7 · tanık 5 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓2 ◐3**

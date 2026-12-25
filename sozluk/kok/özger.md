@@ -13,7 +13,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [değiş-](../temel/degis.md) | En çok topluluğun kullandığı | özger | özger |
-| [değiş-](../temel/degis.md) | Ana Türkçe tahmini | özger | özger |
 
 ## Kapsam
 

@@ -5,14 +5,14 @@
 - **Anlam:** Vaktinden ya da alışılandan önce.
 - **İngilizce:** early
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **erte** | erte | [erte](../kok/erte.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **erken** | erken | [er-erken](../kok/er-erken.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **erte** | erte | [erte](../kok/erte.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **erken** | erken | [er-erken](../kok/er-erken.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [erte](../kok/erte.md) (seviye 0), [er-erken](../kok/er-erken.md) (seviye 0), [baldur](../kok/baldur.md) (seviye 0), [burun](../kok/burun.md) (seviye 0) |
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [erte](../kok/erte.md) | türkçe | 0.51 (*erte*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~130 milyon (%67, *erte*) | *ẹrte |
-| [er-erken](../kok/er-erken.md) | türkçe | 0.04 (*erken*) | Tatarca %0 | Ana Türkçe (2 hat) | ~144 milyon (%74, *erken*) | *ẹ̄r |
+| [erte](../kok/erte.md) | türkçe | 0.50 (*erte*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~134 milyon (%69, *erte*) | *ẹrte |
+| [er-erken](../kok/er-erken.md) | türkçe | 0.03 (*erken*) | Tatarca %0 | Ana Türkçe (2 hat) | ~144 milyon (%74, *erken*) | *ẹ̄r |
 | [baldur](../kok/baldur.md) | belirsiz | seçilemez | | | |  |
-| [burun](../kok/burun.md) | türkçe | -0.44 (*burun*) | Çuvaşça %0 | Uygurca (1 hat) | ~50 milyon (%26, *burun*) | *burun |
+| [burun](../kok/burun.md) | türkçe | -0.43 (*burun*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~49 milyon (%25, *burun*) | *burun |
 
 **Büyük topluluklarda *erte* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Uygurca %0, Tatarca %84, Başkurtça %84, Sahaca %88, Karaçay-Malkarca %90, Özbekçe %94, Kırım Tatarcası %100, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Tuvaca %100.
 
@@ -35,11 +35,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | erte | erken | erken |  |
-| &nbsp;&nbsp;**Oğur kolu** | *ir* (er-erken) | ir | ir |  |
+| **Türk dilleri** | erte | erte | erken |  |
+| &nbsp;&nbsp;**Oğur kolu** | *ir* (er-erken) | *ir* (er-erken) | ir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ir | ir | ir | ir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ir | ir | ir | ir |
-| &nbsp;&nbsp;**Ortak Türkçe** | erte | *erte* (erte) | erken |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | erte | erte | erken |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | erte ↑ | erte ↑ | erken ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | erte ↑ | erte ↑ | erken ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *erken* (er-erken) | *er* (er-erken) | erken |  |

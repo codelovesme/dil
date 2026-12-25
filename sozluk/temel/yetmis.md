@@ -5,7 +5,7 @@
 - **Anlam:** Yedi kere on; 70 sayısı.
 - **İngilizce:** seventy
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yetmiş](../kok/yetmiş.md) | türkçe | 0.79 (*yetmiş*) | Sahaca %0 | Ana Türkçe (2 hat) | ~188 milyon (%97, *yetmiş*) | *yẹtmiĺ |
-| [yeti on](../kok/yeti on.md) | türkçe | -0.20 (*çiton*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *yitun*) | *yẹti ōn |
+| [yetmiş](../kok/yetmiş.md) | türkçe | 0.78 (*yetmiş*) | Sahaca %0 | Ana Türkçe (2 hat) | ~188 milyon (%97, *yetmiş*) | *yẹtmiĺ |
+| [yeti on](../kok/yeti on.md) | türkçe | -0.19 (*çiton*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *yeten*) | *yẹti ōn |
 
 - ⚠ Halaçça'daki *yetmiş* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 

@@ -5,7 +5,7 @@
 - **Anlam:** Bir ülkenin ya da boyun insanları; topluluk.
 - **İngilizce:** people, community
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %63 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [el](../kok/el.md) | türkçe | 0.00 (*el*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~105 milyon (%54, *el*) | *ẹ̄l |
+| [el](../kok/el.md) | türkçe | 0.00 (*el*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~105 milyon (%54, *el*) | *ẹ̄l |
 | [bodun](../kok/bodun.md) | türkçe | seçilemez | | | | *bodun |
-| [topluluk](../kok/topluluk.md) | türkçe | -0.43 (*topluluk*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~73 milyon (%38, *topluluk*) |  |
+| [topluluk](../kok/topluluk.md) | türkçe | -0.44 (*topluluk*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~74 milyon (%38, *topluluk*) |  |
 | [ulus](../kok/ulus.md) | alıntı:mn | seçilemez | | | |  |
 | [çon](../kok/çon.md) | belirsiz | seçilemez | | | |  |
 | [halk](../kok/halk.md) | alıntı:ar | seçilemez | | | |  |

@@ -13,7 +13,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [göğüs](../temel/gogus.md) | En çok topluluğun kullandığı | kökräk | **kökrek** |
-| [göğüs](../temel/gogus.md) | Ana Türkçe tahmini | kökräk | kökräk |
 
 ## Kapsam
 

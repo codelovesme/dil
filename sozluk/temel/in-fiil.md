@@ -5,14 +5,14 @@
 - **Anlam:** Yukarıdan aşağı gitmek.
 - **İngilizce:** descend
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tüş** | tüş | [tüş](../kok/tüş.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **en** | en | [en-in](../kok/en-in.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tüş** | tüş | [tüş](../kok/tüş.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **en** | en | [en-in](../kok/en-in.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [en-in](../kok/en-in.md) (seviye 0), [tüş](../kok/tüş.md) (seviye 0) |
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [en-in](../kok/en-in.md) | türkçe | 0.28 (*en*) | Tatarca %0 | Ana Türkçe (2 hat) | ~144 milyon (%74, *en*) | *ēn- |
-| [tüş](../kok/tüş.md) | türkçe | 0.63 (*tüş*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~131 milyon (%67, *tüş*) | *tüš- |
+| [en-in](../kok/en-in.md) | türkçe | 0.26 (*en*) | Tatarca %0 | Ana Türkçe (2 hat) | ~142 milyon (%73, *en*) | *ēn- |
+| [tüş](../kok/tüş.md) | türkçe | 0.64 (*tüş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~134 milyon (%69, *tüş*) | *tüš- |
 
 - ⚠ Halaçça'daki *en-in* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 
@@ -35,11 +35,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tüş | en | en |  |
-| &nbsp;&nbsp;**Oğur kolu** | *an* (en-in) | an | an |  |
+| **Türk dilleri** | tüş | tüş | en |  |
+| &nbsp;&nbsp;**Oğur kolu** | *an* (en-in) | *an* (en-in) | an |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | an | an | an | an |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | an | an | an | an |
-| &nbsp;&nbsp;**Ortak Türkçe** | tüş | *tüş* (tüş) | en |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tüş | tüş | en |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *en* (en-in) | tüş ↑ | en |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | en | *en* (en-in) | en | en |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *in* (en-in) | düş | in |  |

@@ -5,7 +5,7 @@
 - **Anlam:** Hızla ilerlemek, koşmak.
 - **İngilizce:** run
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yügür](../kok/yügür.md) | türkçe | 0.36 (*jügür*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~93 milyon (%48, *jügür*) | *yügür- |
-| [çap](../kok/çap.md) | türkçe | -0.08 (*çap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~125 milyon (%64, *çap*) | *čap- |
-| [kaç](../kok/kaç.md) | türkçe | -0.40 (*kaç*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~123 milyon (%63, *kaç*) | *kač- |
-| [koş](../kok/koş.md) | türkçe | -0.39 (*koş*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~139 milyon (%71, *koş*) |  |
-| [ılga](../kok/ılga.md) | türkçe | -0.41 (*ılga*) | Çuvaşça %0 | Türkmence (1 hat) | ~91 milyon (%47, *ılga*) |  |
-| [sun](../kok/sun.md) | türkçe | -0.49 (*sun*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *sun*) |  |
-| [mañna](../kok/mañna.md) | türkçe | -0.42 (*mañna*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *mañna*) |  |
+| [yügür](../kok/yügür.md) | türkçe | 0.34 (*jügür*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~95 milyon (%49, *jügür*) | *yügür- |
+| [çap](../kok/çap.md) | türkçe | -0.05 (*çap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~129 milyon (%66, *çap*) | *čap- |
+| [kaç](../kok/kaç.md) | türkçe | -0.40 (*kaç*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~124 milyon (%64, *kaç*) | *kač- |
+| [koş](../kok/koş.md) | türkçe | -0.39 (*koş*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~139 milyon (%72, *koş*) |  |
+| [ılga](../kok/ılga.md) | türkçe | -0.42 (*ılga*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *ılga*) |  |
+| [sun](../kok/sun.md) | türkçe | -0.49 (*sun*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *sun*) |  |
+| [mañna](../kok/mañna.md) | türkçe | -0.42 (*mañna*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *mañna*) |  |
 
 - ⚠ *çap* kökünün anlamı bu kavrama sonradan kaymış: en eski anlamı 'vurmak'; 'dörtnala koşmak' ilk kez 15. yüzyılda görülür (Clauson s. 394; Wilkens). Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 
@@ -85,7 +85,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çap | çap | çap | çap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | çap | çap | çap | çap |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çap | çap | çap | çap |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | yögir | jügir | jügir |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | jügir | jügir | jügir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | jügir | jügir | jügir | jügir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jügir | jügir | jügir | jügir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | juwır | juwır | juwır | juwır |

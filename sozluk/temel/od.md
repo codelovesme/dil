@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [öd](../kok/öd.md) | türkçe | 1.05 (*öt*) | Sahaca %67 | Ana Türkçe (2 hat) | ~178 milyon (%92, *öt*) | *ȫt |
+| [öd](../kok/öd.md) | türkçe | 1.06 (*öt*) | Sahaca %67 | Ana Türkçe (2 hat) | ~178 milyon (%92, *öt*) | *ȫt |
 | [safra](../kok/safra.md) | alıntı:ar | seçilemez | | | |  |
 | [zarda](../kok/zarda.md) | alıntı:fa | seçilemez | | | |  |
 | [balgam-öd](../kok/balgam-öd.md) | alıntı:ar | seçilemez | | | |  |

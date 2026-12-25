@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [yine, tekrar](../temel/yine.md) | En çok topluluğun kullandığı | yana | yana |
+| [yine, tekrar](../temel/yine.md) | Ana Türkçe tahmini | yana | yana |
 | [yine, tekrar](../temel/yine.md) | En çok kişinin anladığı | yana | yana |
 
 ## Kapsam

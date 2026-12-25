@@ -5,13 +5,13 @@
 - **Anlam:** Çivi çakmaya, maden dövmeye yarayan araç.
 - **İngilizce:** hammer
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **balka** | balka | [balka](../kok/balka.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **bolka** | bolka | [balka](../kok/balka.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **balğa** | balğa | [balka](../kok/balka.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **bolka** | bolka | [balka](../kok/balka.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [balka](../kok/balka.md) (seviye 0), [maska](../kok/maska.md) (seviye 0), [çeküç](../kok/çeküç.md) (seviye 0), [aluka](../kok/aluka.md) (seviye 0), [molotok](../kok/molotok.md) (seviye 0), [tokımak](../kok/tokımak.md) (seviye 0), [ötüye](../kok/ötüye.md) (seviye 0), [halta](../kok/halta.md) (seviye 0), [taptavış](../kok/taptavış.md) (seviye 0), [soñkap](../kok/soñkap.md) (seviye 0), [çokan](../kok/çokan.md) (seviye 0) |
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [balka](../kok/balka.md) | türkçe | -0.14 (*balka*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~116 milyon (%60, *bolka*) | *balka |
-| [maska](../kok/maska.md) | türkçe | -0.32 (*maska*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%34, *maska*) | *baska |
+| [balka](../kok/balka.md) | türkçe | -0.13 (*bolka*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~115 milyon (%59, *bolka*) | *balka |
+| [maska](../kok/maska.md) | türkçe | -0.32 (*maska*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *maska*) | *baska |
 | [çeküç](../kok/çeküç.md) | belirsiz | seçilemez | | | |  |
 | [aluka](../kok/aluka.md) | alıntı:mn | seçilemez | | | |  |
 | [molotok](../kok/molotok.md) | alıntı:ru | seçilemez | | | |  |
-| [tokımak](../kok/tokımak.md) | türkçe | -0.44 (*tokmak*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *tokmak*) |  |
+| [tokımak](../kok/tokımak.md) | türkçe | -0.44 (*tokmak*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *tokmak*) |  |
 | [ötüye](../kok/ötüye.md) | belirsiz | seçilemez | | | |  |
 | [halta](../kok/halta.md) | belirsiz | seçilemez | | | |  |
 | [taptavış](../kok/taptavış.md) | belirsiz | seçilemez | | | |  |
@@ -36,7 +36,7 @@
 
 - ⚠ **Canlandırma:** *balka* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
-**Büyük topluluklarda *balka* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Sahaca %0, Tuvaca %0, Özbekçe %88, Sibirya Tatarcası %90, Uygurca %93, Kazakça %95, Karakalpakça %95, Kırgızca %100.
+**Büyük topluluklarda *bolka* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Sahaca %0, Tuvaca %0, Sibirya Tatarcası %82, Kazakça %88, Karakalpakça %88, Kırgızca %92, Özbekçe %95, Uygurca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -44,32 +44,32 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | balka | balğa | bolka |  |
-| &nbsp;&nbsp;**Oğur kolu** | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | balka ↑ | balğa ↑ | bolka ↑ | mălatuk |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | balka ↑ | balğa ↑ | bolka ↑ | mălatuk |
-| &nbsp;&nbsp;**Ortak Türkçe** | balka | balğa | bolka |  |
+| **Türk dilleri** | bolka | balğa | bolka |  |
+| &nbsp;&nbsp;**Oğur kolu** | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | bolka ↑ | balğa ↑ | bolka ↑ | mălatuk |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bolka ↑ | balğa ↑ | bolka ↑ | mălatuk |
+| &nbsp;&nbsp;**Ortak Türkçe** | bolka | balğa | bolka |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *tokmak* (tokımak) | *tokmak* (tokımak) | *tokmak* (tokımak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tokmak | tokmak | tokmak | çäkkuş |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | balka ↑ | balğa ↑ | bolka ↑ | çekiç |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | balka ↑ | balğa ↑ | bolka ↑ | çekiç |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | balka ↑ | balğa ↑ | bolka ↑ | çekiç |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | balka ↑ | balğa ↑ | bolka ↑ | çekiç |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | balka ↑ | balğa ↑ | bolka ↑ | çäkic |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | balka ↑ | balğa ↑ | bolka ↑ | çäkic |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | balka ↑ | balğa ↑ | bolka ↑ | çekiç |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | balka ↑ | balğa ↑ | bolka ↑ | çekiç |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | balka ↑ | balğa ↑ | bolka ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | balka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | bolka ↑ | balğa ↑ | bolka ↑ | çekiç |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bolka ↑ | balğa ↑ | bolka ↑ | çekiç |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | bolka ↑ | balğa ↑ | bolka ↑ | çekiç |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bolka ↑ | balğa ↑ | bolka ↑ | çekiç |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | bolka ↑ | balğa ↑ | bolka ↑ | çäkic |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bolka ↑ | balğa ↑ | bolka ↑ | çäkic |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | bolka ↑ | balğa ↑ | bolka ↑ | çekiç |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bolka ↑ | balğa ↑ | bolka ↑ | çekiç |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | bolka ↑ | balğa ↑ | bolka ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | bolka ↑ | balğa ↑ | bolka ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | balka | balğa | balğa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | balka ↑ | balğa ↑ | balğa ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | balka ↑ | balğa ↑ | balğa ↑ | çükeç |

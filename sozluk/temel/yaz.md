@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yaz](../kok/yaz.md) | türkçe | 0.66 (*yaz*) | Sahaca %0 | Ana Türkçe (2 hat) | ~187 milyon (%96, *yaz*) | *yaŕ- |
+| [yaz](../kok/yaz.md) | türkçe | 0.64 (*yaz*) | Sahaca %0 | Ana Türkçe (2 hat) | ~187 milyon (%96, *yaz*) | *yaŕ- |
 | [biti](../kok/biti.md) | alıntı:zh | seçilemez | | | | *biti- |
 | [sıy](../kok/sıy.md) | belirsiz | seçilemez | | | |  |
 | [suruy](../kok/suruy.md) | alıntı:mn | seçilemez | | | |  |

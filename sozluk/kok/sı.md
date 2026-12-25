@@ -9,6 +9,12 @@
 - **Etimoloji:** Eski Türkçe sı- 'kırmak' (sın- ve sındır- bundan). Eski Uygurca, Sarı Uygur ve Halaççada; Tuva ve Tofa sık-.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kır-](../temel/kir-fiil.md) | Ana Türkçe tahmini | sı | sı |
+
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 1/7 · tanık 5 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓2 ◐3**

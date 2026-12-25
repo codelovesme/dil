@@ -5,26 +5,26 @@
 - **Anlam:** Ak, beyaz.
 - **İngilizce:** white
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **ak** | ak | [ak](../kok/ak.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ak** | ak | [ak](../kok/ak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ürüñ** | ürüñ | [ürüñ](../kok/ürüñ.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ak** | ak | [ak](../kok/ak.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ak](../kok/ak.md) (seviye 0), [ürüñ](../kok/ürüñ.md) (seviye 0), [şură](../kok/şură.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ak](../kok/ak.md) | türkçe | 0.73 (*ak*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~161 milyon (%83, *ak*) | *āk |
-| [ürüñ](../kok/ürüñ.md) | türkçe | -0.21 (*ürüñ*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~55 milyon (%28, *ürüñ*) | *ürüŋ |
-| [şură](../kok/şură.md) | türkçe | -0.38 (*şură*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şură*) |  |
+| [ak](../kok/ak.md) | türkçe | 0.73 (*ak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~161 milyon (%83, *ak*) | *āk |
+| [ürüñ](../kok/ürüñ.md) | türkçe | -0.21 (*ürüñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~58 milyon (%30, *ürüñ*) | *ürüŋ |
+| [şură](../kok/şură.md) | türkçe | -0.37 (*şură*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şură*) |  |
 | beyaz | alıntı:ar | seçilemez | | | |  |
 
 **Büyük topluluklarda *ak* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Türkiye Türkçesi %50, Özbekçe %81, Azerbaycan Türkçesi %88, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Uygurca %100, Tuvaca %100.
@@ -35,11 +35,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | ak | ak | ak |  |
+| **Türk dilleri** | ak | ürüñ | ak |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şură* (şură) | *şură* (şură) | *şură* (şură) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şură | şură | şură | şură |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şură | şură | şură | şură |
-| &nbsp;&nbsp;**Ortak Türkçe** | ak | ak | ak |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | ak | *ak* (ak) | ak |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *hürün* (ürüñ) | *hürün* (ürüñ) | *hürün* (ürüñ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | hürün | hürün | hürün | hürün |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | ak | ak | ak |  |

@@ -14,6 +14,8 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [söyle-, konuş-](../temel/soyle.md) | En çok topluluğun kullandığı | sözle | sözle |
+| [konuş-](../temel/konus.md) | Ana Türkçe tahmini | söyle | söyle |
+| [söyle-, konuş-](../temel/soyle.md) | Ana Türkçe tahmini | sözle | sözle |
 | [söyle-, konuş-](../temel/soyle.md) | En çok kişinin anladığı | söyle | söyle |
 
 ## Kapsam

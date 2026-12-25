@@ -5,7 +5,7 @@
 - **Anlam:** Karnı boş olan, yemek yemesi gereken.
 - **İngilizce:** hungry
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 

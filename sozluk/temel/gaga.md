@@ -5,7 +5,7 @@
 - **Anlam:** Kuşların sert, sivri ağzı.
 - **İngilizce:** beak
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tumşuk](../kok/tumşuk.md) | türkçe | 0.52 (*tumşuk*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~121 milyon (%63, *tumşuk*) | *tumšuk |
+| [tumşuk](../kok/tumşuk.md) | türkçe | 0.55 (*tumşuk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~120 milyon (%62, *tumşuk*) | *tumšuk |
 | [gaga](../kok/gaga.md) | belirsiz | seçilemez | | | |  |
-| [burun](../kok/burun.md) | türkçe | -0.41 (*kuş burun*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~100 milyon (%52, *kuş burun*) | *burun |
+| [burun](../kok/burun.md) | türkçe | -0.41 (*burun*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~103 milyon (%53, *kuş burun*) | *burun |
 | [dimdik](../kok/dimdik.md) | belirsiz | seçilemez | | | |  |
-| [xaay](../kok/xaay.md) | türkçe | -0.44 (*xaay*) | Çuvaşça %0 | Sayan (2 hat) | ~43 milyon (%22, *haay*) |  |
+| [xaay](../kok/xaay.md) | türkçe | -0.43 (*xaay*) | Çuvaşça %0 | Sayan (2 hat) | ~34 milyon (%18, *haay*) |  |
 | [sămsa](../kok/sămsa.md) | belirsiz | seçilemez | | | |  |
 | [sukış](../kok/sukış.md) | belirsiz | seçilemez | | | |  |
 | [çüñk](../kok/çüñk.md) | belirsiz | seçilemez | | | |  |
@@ -109,7 +109,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | tumşuk | tumşuk | tumşuk | tumşuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tumşuk | tumşuk | tumşuk | tumşuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | tumşuk ↑ | tumşuk ↑ | tumşuk ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tunçuk | tunçuk | tumus |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | tumzux | tunçuk | tumus |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | tumus | tumus | tumus |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | tumus | tumus | tumus | tumus |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tumus | tumus | tumus | tumus |

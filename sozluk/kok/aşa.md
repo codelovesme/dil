@@ -9,6 +9,12 @@
 - **Etimoloji:** aş 'yemek, aş' adından türeyen fiil; Kıpçak-Bulgar, Kafkas Kıpçak, Kırım ve Sahaca-Dolgancada asıl 'yemek' fiili (aşa-, aha-).
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ye-](../temel/ye.md) | Ana Türkçe tahmini | aşa | aşa |
+
 ## Kapsam
 
 **seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 2/7 · tanık 13 (kaynaklı %100) · kaynak 7 · yabancı kayıt 1 · denetim ✓8 ◐5**

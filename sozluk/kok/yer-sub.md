@@ -9,12 +9,6 @@
 - **Etimoloji:** yer + sub 'su' ikilemesi. Orhun yazıtlarında 'ülke toprağı'; Çuvaşça ҫӗршыв aynı kuruluştur (Wiktionary, ҫӗршыв). Birbirinden bağımsız kurulmuş da olabilir.
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [ülke, yurt](../temel/ulke.md) | Ana Türkçe tahmini | yer sub | **yer süb** |
-
 ## Kapsam
 
 **seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 1/7 · tanık 4 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓2 ◐2**

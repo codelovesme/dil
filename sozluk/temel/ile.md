@@ -5,7 +5,7 @@
 - **Anlam:** Birlikte olma, araç (ile, -la).
 - **İngilizce:** with
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [birle](../kok/birle.md) | türkçe | 0.80 (*bile*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~160 milyon (%82, *bile*) | *birle |
-| [nan](../kok/nan.md) | türkçe | -0.31 (*-nan*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~107 milyon (%55, *-nan*) |  |
+| [nan](../kok/nan.md) | türkçe | -0.31 (*-nan*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~111 milyon (%57, *-nan*) |  |
 
 **Büyük topluluklarda *bile* biçiminin anlaşılırlığı:** Gagavuzca %0, Sahaca %0, Kazakça %53, Başkurtça %57, Karakalpakça %62, Kırgızca %62, Çuvaşça %72, Tatarca %78, Kumukça %78, Azerbaycan Türkçesi %81, Karaçay-Malkarca %81, Sibirya Tatarcası %85, Özbekçe %85, Uygurca %85, Türkiye Türkçesi %88, Kırım Tatarcası %88, Türkmence %90, Tuvaca %100.
 

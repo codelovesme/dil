@@ -5,13 +5,13 @@
 - **Anlam:** Dört yanı su ile çevrili kara parçası.
 - **İngilizce:** island
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **utrau** | utrav | [otruğ](../kok/otruğ.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **otraç** | otraç | [otruğ](../kok/otruğ.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **otrug** | otruğ | [otruğ](../kok/otruğ.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ada** | ada | [adağ](../kok/adağ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [adağ](../kok/adağ.md) (seviye 0), [otruğ](../kok/otruğ.md) (seviye 0), [aral](../kok/aral.md) (seviye 0), [ayrımkan](../kok/ayrımkan.md) (seviye 0) |
@@ -22,15 +22,15 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [adağ](../kok/adağ.md) | türkçe | -0.07 (*atav*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~160 milyon (%83, *ada*) | *ātag |
-| [otruğ](../kok/otruğ.md) | türkçe | 0.21 (*utrau*) | Türkiye Türkçesi %0 | Ortak Türkçe (4 hat) | ~101 milyon (%52, *otraç*) | *otrug |
+| [adağ](../kok/adağ.md) | türkçe | -0.09 (*atav*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~160 milyon (%82, *ada*) | *ātag |
+| [otruğ](../kok/otruğ.md) | türkçe | 0.17 (*otraç*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~100 milyon (%51, *otraç*) | *otrug |
 | [aral](../kok/aral.md) | alıntı:mn | seçilemez | | | |  |
-| [ayrımkan](../kok/ayrımkan.md) | türkçe | -0.45 (*ayrımkan*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~87 milyon (%45, *ayrımkan*) |  |
+| [ayrımkan](../kok/ayrımkan.md) | türkçe | -0.44 (*ayrımkan*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~88 milyon (%45, *ayrımkan*) |  |
 
 - ⚠ Çuvaşça'daki *otruğ* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 - ⚠ **Canlandırma:** *otruğ* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
-**Büyük topluluklarda *utrau* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Kırgızca %0, Özbekçe %0, Uygurca %0, Sahaca %0, Tuvaca %68, Çuvaşça %90, Tatarca %100, Başkurtça %100, Sibirya Tatarcası %100.
+**Büyük topluluklarda *otraç* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Kazakça %0, Karakalpakça %0, Kırgızca %0, Özbekçe %0, Uygurca %0, Sahaca %0, Tuvaca %70, Çuvaşça %85, Tatarca %85, Başkurtça %85, Sibirya Tatarcası %85.
 
 ## Ağaç üzerinde seçimler
 
@@ -38,13 +38,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | utrau | otrug | ada |  |
+| **Türk dilleri** | otraç | otrug | ada |  |
 | &nbsp;&nbsp;**Oğur kolu** | utrav | otrug ↑ | *utrav* (otruğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | utrav | utrav | utrav | utrav |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | utrav | utrav | utrav | utrav |
-| &nbsp;&nbsp;**Ortak Türkçe** | otraç | otrug | ada |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | otraç ↑ | otrug ↑ | ada ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | otraç ↑ | otrug ↑ | ada ↑ |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | ortuluk | otrug | ada |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | ortuluk ↑ | otrug ↑ | ada ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ortuluk ↑ | otrug ↑ | ada ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *ada* (adağ) | *ada* (adağ) | ada |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | ada | ada | ada |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | ada | ada | ada |  |
@@ -97,13 +97,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ortolık ↑ | ortolık ↑ | ortolık ↑ | aral |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ortolık | ortolık | ortolık | ortolık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ortolık | ortolık | ortolık | ortolık |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | otraç ↑ | otrug ↑ | ada ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | otraç ↑ | otrug ↑ | ada ↑ | orol |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | otraç ↑ | otrug ↑ | ada ↑ | orol |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | otraç ↑ | otrug ↑ | ada ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | otraç ↑ | otrug ↑ | ada ↑ | aral |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | otraç ↑ | otrug ↑ | ada ↑ | aral |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | otraç ↑ | otrug ↑ | ada ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | ortuluk ↑ | otrug ↑ | ada ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | ortuluk ↑ | otrug ↑ | ada ↑ | orol |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ortuluk ↑ | otrug ↑ | ada ↑ | orol |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | ortuluk ↑ | otrug ↑ | ada ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | ortuluk ↑ | otrug ↑ | ada ↑ | aral |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ortuluk ↑ | otrug ↑ | ada ↑ | aral |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | ortuluk ↑ | otrug ↑ | ada ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ortuluk | ortuluk | *ortuluk* (otruğ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ortuluk ↑ | ortuluk ↑ | ortuluk ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ortuluk ↑ | ortuluk ↑ | ortuluk ↑ | arıı |

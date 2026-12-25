@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [ye-](../temel/ye.md) | En çok topluluğun kullandığı | ye | ye |
-| [ye-](../temel/ye.md) | Ana Türkçe tahmini | ye | ye |
 | [ye-](../temel/ye.md) | En çok kişinin anladığı | ye | ye |
 
 ## Kapsam

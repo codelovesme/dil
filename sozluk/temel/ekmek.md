@@ -5,7 +5,7 @@
 - **Anlam:** Undan yoğrulup pişirilen temel yiyecek.
 - **İngilizce:** bread
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %88 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [etmek](../kok/etmek.md) | türkçe | 0.26 (*ötmek*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~155 milyon (%80, *ekmek*) | *etmek ~ *ötmek |
-| [çörek](../kok/çörek.md) | türkçe | -0.23 (*çörek*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~115 milyon (%60, *çörek*) | *čörek |
+| [etmek](../kok/etmek.md) | türkçe | 0.21 (*ötmek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%79, *ekmek*) | *etmek ~ *ötmek |
+| [çörek](../kok/çörek.md) | türkçe | -0.23 (*çörek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~115 milyon (%60, *çörek*) | *čörek |
 | [nan-ekmek](../kok/nan-ekmek.md) | alıntı:fa | seçilemez | | | |  |
 | [kalaş](../kok/kalaş.md) | alıntı:ru | seçilemez | | | |  |
 | [kiliep](../kok/kiliep.md) | alıntı:ru | seçilemez | | | |  |
@@ -55,10 +55,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | ekmek | ekmek | ekmek | ekmek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ekmek | ekmek | ekmek | ekmek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | ekmek ↑ | ekmek ↑ | ekmek ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | ekmeg | ekmeg | *çöräk* (çörek) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | *çöräk* (çörek) | *çöräk* (çörek) | çöräk | çöräk |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | *çöräk* (çörek) | ekmeg | *çöräk* (çörek) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | çöräk | *çöräk* (çörek) | çöräk | çöräk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çöräk | çöräk | çöräk | çöräk |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | ekmeg | ekmeg | *ekmeg* (etmek) | ekmeg |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | *ekmeg* (etmek) | ekmeg | *ekmeg* (etmek) | ekmeg |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | *çöräk* (çörek) | äkmäk | *çöräk* (çörek) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | çöräk | *çöräk* (çörek) | çöräk | çöräk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *çörek* (çörek) | *çörek* (çörek) | *çörek* (çörek) |  |

@@ -5,7 +5,7 @@
 - **Anlam:** Birbirine eş iki şey.
 - **İngilizce:** pair
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [koş-çift](../kok/koş-çift.md) | türkçe | 0.19 (*koş*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~103 milyon (%53, *koş*) | *koš |
+| [koş-çift](../kok/koş-çift.md) | türkçe | 0.21 (*koş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~100 milyon (%52, *koş*) | *koš |
 | [cuft](../kok/cuft.md) | alıntı:fa | seçilemez | | | |  |
 | [par](../kok/par.md) | alıntı:ru | seçilemez | | | |  |
-| [eş](../kok/eş.md) | türkçe | -0.36 (*iş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~51 milyon (%26, *eş*) | *ẹ̄ĺ |
+| [eş](../kok/eş.md) | türkçe | -0.37 (*iş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~50 milyon (%26, *eş*) | *ẹ̄ĺ |
 | [ikiz](../kok/ikiz.md) | türkçe | -0.37 (*yĕkĕr*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~1 milyon (%0, *yĕkĕr*) | *ẹk(k)iŕ |
 | [măşăr](../kok/măşăr.md) | belirsiz | seçilemez | | | |  |
 | [tügöy](../kok/tügöy.md) | belirsiz | seçilemez | | | |  |
@@ -52,7 +52,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Ortak Türkçe** | koş | koş | koş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | koş ↑ | koş ↑ | koş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | koş ↑ | koş ↑ | koş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | goşa | koşa | koş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | koşa | koşa | koş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | koşa | koşa | koşa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | koşa | koşa | koşa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | koşa | koşa | koşa | çift |
@@ -64,8 +64,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | koşa | koşa | koşa | cüt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koşa | koşa | koşa | cüt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | koşa ↑ | koşa ↑ | koşa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | goşa ↑ | koşa ↑ | koş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | goşa ↑ | koşa ↑ | koş ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | koşa ↑ | koşa ↑ | koş ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | koşa ↑ | koşa ↑ | koş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | goşa | goşa | goşa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | goşa | goşa | goşa | jübüt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | goşa | goşa | goşa | jübüt |
@@ -104,7 +104,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koş | koş | koş | jup |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | koş | koş | koş | koş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koş | koş | koş | koş |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | köş | koş | koş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | koş | koş | koş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | köş | köş | köş | juft |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | köş | köş | köş | juft |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | koş | *eş* (eş) | koş |  |

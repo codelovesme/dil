@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *käči ~ *äčkü 'keçi' (Wiktionary; Räsänen s. 246). Kaşgarlı keçi biçimini Oğuzca sayar (Dankoff ve Kelly, dizin; Nişanyan). Macarca kecske eski Çuvaşçadan alıntıdır (Fedotov).
 - **En eski tanık:** 11. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [keçi](../temel/keci.md) | Ana Türkçe tahmini | käçi | käçi |
-
 ## Kapsam
 
 **seviye 0 · diller 12/40 · ağızlar 0/89 · duraklar 1/7 · tanık 13 (kaynaklı %100) · kaynak 9 · yabancı kayıt 0 · denetim ✓8 ◐5**

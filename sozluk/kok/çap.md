@@ -9,12 +9,6 @@
 - **Etimoloji:** Eski Uygurca çap- 'vurmak, dövmek' (Wilkens; Clauson s. 394). 'Dörtnala koşmak' anlamı Clauson'da ilk kez 15. yüzyıldan verilir; Kırım, Kafkas, Nogay ve Karluk dillerinde 'koşmak'. Çuvaşça şap- 'vurmak' ve çup- 'koşmak' iki ayrı biçimdir; aradaki ilişki denetlenmedi.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [vur-](../temel/vur.md) | Ana Türkçe tahmini | şap | şap |
-
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 0/7 · tanık 12 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓6 ◐6**

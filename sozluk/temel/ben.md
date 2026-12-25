@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ben](../kok/ben.md) | türkçe | 1.09 (*män*) | Çuvaşça %50 | Ana Türkçe (2 hat) | ~174 milyon (%90, *ben*) | *bẹ (*ben) |
+| [ben](../kok/ben.md) | türkçe | 1.08 (*män*) | Çuvaşça %50 | Ana Türkçe (2 hat) | ~174 milyon (%90, *ben*) | *bẹ (*ben) |
 
 **Büyük topluluklarda *män* biçiminin anlaşılırlığı:** Çuvaşça %50, Türkiye Türkçesi %75, Gagavuzca %83, Tatarca %88, Başkurtça %88, Sibirya Tatarcası %88, Sahaca %88, Kırım Tatarcası %92, Kumukça %92, Kazakça %92, Özbekçe %92, Tuvaca %92, Irak Türkmencesi %92, Türkmence %92, Horasan Türkçesi %92, Karaçay-Malkarca %92, Karakalpakça %92, Kırgızca %92, Azerbaycan Türkçesi %100, Kaşkayca %100, Uygurca %100.
 
@@ -41,7 +41,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | män | män | män | män |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | men | bän | ben |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | bän | ben | ben |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | bän | ben | ben |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | ben | ben | ben |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | ben | ben | ben | ben |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ben | ben | ben | ben |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Anadolu ağızları | ben | ben | ben |  |

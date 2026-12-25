@@ -5,7 +5,7 @@
 - **Anlam:** Bulmak.
 - **İngilizce:** find
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -13,17 +13,17 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tap** | tap | [tap](../kok/tap.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tap** | tap | [tap](../kok/tap.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tap** | tap | [tap](../kok/tap.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **bul** | bul | [bul](../kok/bul.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tap](../kok/tap.md) (seviye 0), [bul](../kok/bul.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tap](../kok/tap.md) | türkçe | 0.83 (*tap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~156 milyon (%81, *tap*) | *tap- |
-| [bul](../kok/bul.md) | türkçe | -0.04 (*bul*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~139 milyon (%72, *bul*) | *bul- |
+| [tap](../kok/tap.md) | türkçe | 0.84 (*tap*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~156 milyon (%81, *tap*) | *tap- |
+| [bul](../kok/bul.md) | türkçe | -0.05 (*bul*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~140 milyon (%72, *bul*) | *bul- |
 
 **Büyük topluluklarda *tap* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Sahaca %0, Çuvaşça %88, Özbekçe %88, Tuvaca %88, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Uygurca %100.
 
@@ -33,11 +33,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tap | tap | tap |  |
-| &nbsp;&nbsp;**Oğur kolu** | tup | tup | tup |  |
+| **Türk dilleri** | tap | tap | bul |  |
+| &nbsp;&nbsp;**Oğur kolu** | tup | tup | *tup* (tap) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | tup | tup | tup | tup |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tup | tup | tup | tup |
-| &nbsp;&nbsp;**Ortak Türkçe** | tap | *bul* (bul) | *bul* (bul) |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tap | *bul* (bul) | bul |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *bul* (bul) | bul | bul |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | bul | bul | bul | bul |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | tap | *tap* (tap) | bul |  |

@@ -5,7 +5,7 @@
 - **Anlam:** Yakın evde oturan kişi.
 - **İngilizce:** neighbour (neighbor)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [konşı](../kok/konşı.md) | türkçe | 0.45 (*konşı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~164 milyon (%85, *konşu*) |  |
-| [körşi](../kok/körşi.md) | türkçe | -0.06 (*kürşe*) | Türkiye Türkçesi %0 | Kıpçak kolu (3 hat) | ~87 milyon (%45, *körşi*) |  |
+| [konşı](../kok/konşı.md) | türkçe | 0.46 (*konşı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~165 milyon (%85, *konşu*) |  |
+| [körşi](../kok/körşi.md) | türkçe | -0.08 (*kürşe*) | Türkiye Türkçesi %0 | Kıpçak kolu (3 hat) | ~93 milyon (%48, *körşi*) |  |
 | [kirdeş](../kok/kirdeş.md) | türkçe | seçilemez | | | | *Kir-deĺ |
-| [ağıl](../kok/ağıl.md) | türkçe | -0.39 (*ıal*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *ıal*) | *āgïl |
+| [ağıl](../kok/ağıl.md) | türkçe | -0.39 (*ıal*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *ıal*) | *āgïl |
 | [ayıldaş](../kok/ayıldaş.md) | belirsiz | seçilemez | | | |  |
 | [hemsaye](../kok/hemsaye.md) | alıntı:fa | seçilemez | | | |  |
 | [cukaax](../kok/cukaax.md) | belirsiz | seçilemez | | | |  |
@@ -103,7 +103,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koşuna | koşuna | koşuna | koşuna |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | *körüş* (körşi) | körüş | *körüş* (körşi) | körüş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | körüş | körüş | körüş | körüş |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | köşni | konşı | köşni |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | koşna | konşı | köşni |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | köşni | köşni | köşni | köşni |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | köşni | köşni | köşni | köşni |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | koşna | koşna | koşna |  |

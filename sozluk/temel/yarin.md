@@ -5,7 +5,7 @@
 - **Anlam:** Bugünden sonraki gün.
 - **İngilizce:** tomorrow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yarın](../kok/yarın.md) | türkçe | -0.07 (*yarın*) | Türkmence %0 | Ana Türkçe (2 hat) | ~149 milyon (%77, *yarın*) | *yārïn |
-| [erte](../kok/erte.md) | türkçe | 0.18 (*erten*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~117 milyon (%60, *ertir*) | *ẹrte |
-| [tañ](../kok/tañ.md) | türkçe | -0.23 (*tañda*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~99 milyon (%51, *tañda*) | *tāŋ |
+| [yarın](../kok/yarın.md) | türkçe | -0.08 (*yarın*) | Türkmence %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *yarın*) | *yārïn |
+| [erte](../kok/erte.md) | türkçe | 0.17 (*erten*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~118 milyon (%61, *ertir*) | *ẹrte |
+| [tañ](../kok/tañ.md) | türkçe | -0.22 (*tañda*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~97 milyon (%50, *tañda*) | *tāŋ |
 | [sarsın](../kok/sarsın.md) | türkçe | -0.39 (*sarsın*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *sarsın*) |  |
-| [turay](../kok/turay.md) | türkçe | -0.49 (*turay*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *turay*) |  |
-| [daarta](../kok/daarta.md) | türkçe | -0.42 (*daarta*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *daarta*) |  |
+| [turay](../kok/turay.md) | türkçe | -0.49 (*turay*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *turay*) |  |
+| [daarta](../kok/daarta.md) | türkçe | -0.41 (*daarta*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *daarta*) |  |
 
 - ⚠ **Canlandırma:** *erte* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -43,10 +43,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | *ıran* (yarın) | ıran | ıran |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ıran | ıran | ıran | ıran |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ıran | ıran | ıran | ıran |
-| &nbsp;&nbsp;**Ortak Türkçe** | erten | *erteñ* (erte) | yarın |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | erten ↑ | erteñ ↑ | yarın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | erten ↑ | erteñ ↑ | yarın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *yarın* (yarın) | *yarın* (yarın) | yarın |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | erten | yarın | yarın |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | erten ↑ | yarın ↑ | yarın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | erten ↑ | yarın ↑ | yarın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *yarın* (yarın) | yarın | yarın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | yarın | yarın | yarın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | yarın | yarın | yarın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | yarın | yarın | yarın | yarın |
@@ -65,7 +65,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ertir | ertir | ertir | ertir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | ertir ↑ | ertir ↑ | ertir ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *eetä* (erte) | *eetä* (erte) | *eetä* (erte) | eetä |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | erten | erteñ | *erteñ* (erte) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | erten | *erteñ* (erte) | *erteñ* (erte) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | irtägä | irtägä | irtägä |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | irtägä | irtägä | irtägä | irtägä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | irtägä | irtägä | irtägä | irtägä |
@@ -79,12 +79,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tañda | tañda | tañda | tañda |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | yarın ↑ | tañda ↑ | yarın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | yarın ↑ | tañda ↑ | yarın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | tañala | tañala | tañala |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | tambla | tañala | tañala |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | tañala | tañala | tañala | tañala |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tañala | tañala | tañala | tañala |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | tambla | tambla | tambla | tambla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tambla | tambla | tambla | tambla |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | erten | erteñ | erteñ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | erteñ | erteñ | erteñ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | erteñ | erteñ | erteñ | erteñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | erteñ | erteñ | erteñ | erteñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | erteñ | erteñ | erteñ | erteñ |
@@ -99,7 +99,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | erteñ | erteñ | erteñ | erteñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | erten | erten | erten | erten |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | erten | erten | erten | erten |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | erta | erta | *erta* (erte) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | erta | *erta* (erte) | *erta* (erte) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | erta | erta | erta | erta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | erta | erta | erta | erta |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | ätä | ätä | ätä |  |

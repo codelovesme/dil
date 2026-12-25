@@ -5,7 +5,7 @@
 - **Anlam:** Solunum organı.
 - **İngilizce:** lung
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %90 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [öpke](../kok/öpke.md) | türkçe | 0.72 (*öpke*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~127 milyon (%66, *öpke*) | *öpke |
+| [öpke](../kok/öpke.md) | türkçe | 0.73 (*öpke*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~130 milyon (%67, *öpke*) | *öpke |
 | [ak-ciğer](../kok/ak-ciğer.md) | alıntı:fa | seçilemez | | | |  |
 | [hürün-cigär](../kok/hürün-cigär.md) | alıntı:fa | seçilemez | | | |  |
 | [tıña](../kok/tıña.md) | belirsiz | seçilemez | | | |  |
@@ -97,7 +97,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öpkö | öpkö | öpkö | öpkö |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ökpö | ökpö | ökpö | ökpö |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ökpö | ökpö | ökpö | ökpö |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | öpka | öpke | öpka |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | öpkä | öpke | öpka |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | öpka | öpka | öpka | öpka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öpka | öpka | öpka | öpka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | öpkä | öpkä | öpkä |  |

@@ -5,7 +5,7 @@
 - **Anlam:** Uzaktaki ya da az önce sözü edilen şeyi gösterir.
 - **İngilizce:** that (demonstrative)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 6/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ol](../kok/ol.md) | türkçe | 0.95 (*ol*) | Çuvaşça %35 | Ana Türkçe (2 hat) | ~172 milyon (%89, *o*) | *ol |
-| [şol](../kok/şol.md) | türkçe | 0.15 (*şol*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~175 milyon (%90, *şu*) | *oš ol |
-| [tigi](../kok/tigi.md) | türkçe | -0.33 (*tege*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~45 milyon (%23, *tigi*) | *te |
+| [ol](../kok/ol.md) | türkçe | 0.94 (*ol*) | Çuvaşça %35 | Ana Türkçe (2 hat) | ~172 milyon (%89, *o*) | *ol |
+| [şol](../kok/şol.md) | türkçe | 0.13 (*şol*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~175 milyon (%90, *şu*) | *oš ol |
+| [tigi](../kok/tigi.md) | türkçe | -0.34 (*tege*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~47 milyon (%24, *tigi*) | *te |
 | [şav](../kok/şav.md) | belirsiz | seçilemez | | | |  |
 | [bili](../kok/bili.md) | belirsiz | seçilemez | | | |  |
 

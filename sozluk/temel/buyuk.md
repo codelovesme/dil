@@ -5,14 +5,14 @@
 - **Anlam:** Büyük.
 - **İngilizce:** big
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **uluğ** | uluğ | [uluğ](../kok/uluğ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **büyük** | büyük | [bedük](../kok/bedük.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **uluğ** | uluğ | [uluğ](../kok/uluğ.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **büyük** | büyük | [bedük](../kok/bedük.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [uluğ](../kok/uluğ.md) (seviye 0), [bedük](../kok/bedük.md) (seviye 0) |
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [uluğ](../kok/uluğ.md) | türkçe | 0.40 (*uluğ*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~85 milyon (%44, *uluğ*) | *uluɣ |
-| [bedük](../kok/bedük.md) | türkçe | -0.11 (*büyük*) | Türkmence %0 | Ana Türkçe (2 hat) | ~153 milyon (%79, *büyük*) | *bedük |
-| ülken | türkçe | -0.40 (*ülken*) | Çuvaşça %0 | Kıpçak-Nogay (Aral-Hazar) (3 hat) | ~91 milyon (%47, *üyken*) |  |
+| [uluğ](../kok/uluğ.md) | türkçe | 0.41 (*uluğ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~87 milyon (%45, *uluğ*) | *uluɣ |
+| [bedük](../kok/bedük.md) | türkçe | -0.12 (*büyük*) | Türkmence %0 | Ana Türkçe (2 hat) | ~153 milyon (%79, *büyük*) | *bedük |
+| ülken | türkçe | -0.40 (*ülken*) | Çuvaşça %0 | Kıpçak-Nogay (Aral-Hazar) (3 hat) | ~94 milyon (%49, *üyken*) |  |
 | çoñ | alıntı:zh | seçilemez | | | |  |
 | zur | alıntı:fa | seçilemez | | | |  |
 | katta | belirsiz | seçilemez | | | |  |
@@ -37,11 +37,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | uluğ | büyük | büyük |  |
-| &nbsp;&nbsp;**Oğur kolu** | *pısăk* (bedük) | pısăk | pısăk |  |
+| **Türk dilleri** | uluğ | uluğ | büyük |  |
+| &nbsp;&nbsp;**Oğur kolu** | *pısăk* (bedük) | *pısăk* (bedük) | pısăk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pısăk | pısăk | pısăk | pısăk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pısăk | pısăk | pısăk | pısăk |
-| &nbsp;&nbsp;**Ortak Türkçe** | uluğ | *uluğ* (uluğ) | büyük |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | uluğ | uluğ | büyük |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *büdük* (bedük) | *büdük* (bedük) | büdük |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | büdük | büdük | büdük | büdük |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | ulı | ulı | büyük |  |

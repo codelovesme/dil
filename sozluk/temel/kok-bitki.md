@@ -5,14 +5,14 @@
 - **Anlam:** Bitkinin kökü.
 - **İngilizce:** root
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tamır** | tamır | [tamır](../kok/tamır.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tamır** | tamır | [tamır](../kok/tamır.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yıltız** | yıltız | [yıltız](../kok/yıltız.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kök** | kök | [kök-bitki](../kok/kök-bitki.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kök-bitki](../kok/kök-bitki.md) (seviye 0), [tamır](../kok/tamır.md) (seviye 0), [yıltız](../kok/yıltız.md) (seviye 0), [tazıl](../kok/tazıl.md) (seviye 0) |
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kök-bitki](../kok/kök-bitki.md) | türkçe | -0.23 (*kök*) | Çuvaşça %0 | Oğuz kolu (2 hat) | ~152 milyon (%78, *kök*) | *kȫk |
-| [tamır](../kok/tamır.md) | türkçe | 0.23 (*tamır*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~121 milyon (%62, *tamır*) | *tamïr |
-| [yıltız](../kok/yıltız.md) | türkçe | -0.02 (*yıltıs*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~99 milyon (%51, *ildiz*) | *yïltïz |
-| [tazıl](../kok/tazıl.md) | türkçe | -0.35 (*tazıl*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *tazıl*) |  |
+| [kök-bitki](../kok/kök-bitki.md) | türkçe | -0.24 (*kök*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~152 milyon (%78, *kök*) | *kȫk |
+| [tamır](../kok/tamır.md) | türkçe | 0.22 (*tamır*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~125 milyon (%64, *tamır*) | *tamïr |
+| [yıltız](../kok/yıltız.md) | türkçe | -0.00 (*yıltıs*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~101 milyon (%52, *ildiz*) | *yïltïz |
+| [tazıl](../kok/tazıl.md) | türkçe | -0.34 (*tazıl*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~70 milyon (%36, *tazıl*) |  |
 
 - ⚠ **Canlandırma:** *tamır* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -37,11 +37,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tamır | tamır | kök |  |
-| &nbsp;&nbsp;**Oğur kolu** | tımar | tımar | *tımar* (tamır) |  |
+| **Türk dilleri** | tamır | yıltız | kök |  |
+| &nbsp;&nbsp;**Oğur kolu** | tımar | *tımar* (tamır) | *tımar* (tamır) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | tımar | tımar | tımar | tımar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tımar | tımar | tımar | tımar |
-| &nbsp;&nbsp;**Ortak Türkçe** | tamır | *yıltız* (yıltız) | kök |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tamır | yıltız | kök |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tamır ↑ | yıltız ↑ | kök ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tamır ↑ | yıltız ↑ | kök ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *kök* (kök-bitki) | *kök* (kök-bitki) | kök |  |

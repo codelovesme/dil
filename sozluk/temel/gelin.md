@@ -5,7 +5,7 @@
 - **Anlam:** Evlenen kadın; oğlun karısı.
 - **İngilizce:** bride, daughter-in-law
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -23,8 +23,8 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [kelin](../kok/kelin.md) | türkçe | 1.12 (*kelin*) | Sahaca %69 | Ana Türkçe (2 hat) | ~185 milyon (%95, *kelin*) | *kẹlin |
-| [käläş](../kok/käläş.md) | türkçe | -0.39 (*käläş*) | Çuvaşça %0 | Kıpçak-Bulgar (Ural) (2 hat) | ~36 milyon (%19, *käläş*) |  |
-| [kalıñdık](../kok/kalıñdık.md) | türkçe | -0.46 (*kalıñdık*) | Çuvaşça %0 | Kazakça (1 hat) | ~42 milyon (%22, *kalıñdık*) |  |
+| [käläş](../kok/käläş.md) | türkçe | -0.40 (*käläş*) | Çuvaşça %0 | Kıpçak-Bulgar (Ural) (2 hat) | ~39 milyon (%20, *käläş*) |  |
+| [kalıñdık](../kok/kalıñdık.md) | türkçe | -0.46 (*kalıñdık*) | Çuvaşça %0 | Kazakça (1 hat) | ~45 milyon (%23, *kalıñdık*) |  |
 | [koluktu](../kok/koluktu.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *kelin* biçiminin anlaşılırlığı:** Sahaca %69, Çuvaşça %80, Tatarca %85, Başkurtça %85, Azerbaycan Türkçesi %90, Kumukça %95, Türkiye Türkçesi %95, Gagavuzca %95, Türkmence %95, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Tuvaca %100.

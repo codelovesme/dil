@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kaş](../kok/kaş.md) | türkçe | 0.90 (*kaş*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~187 milyon (%96, *kaş*) | *kāĺ |
+| [kaş](../kok/kaş.md) | türkçe | 0.89 (*kaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~187 milyon (%96, *kaş*) | *kāĺ |
 | [kuş-xarşi](../kok/kuş-xarşi.md) | belirsiz | seçilemez | | | |  |
-| [kabak](../kok/kabak.md) | türkçe | -0.39 (*kavak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *kavak*) |  |
+| [kabak](../kok/kabak.md) | türkçe | -0.38 (*kavak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~70 milyon (%36, *kavak*) |  |
 | [karak-kaajı](../kok/karak-kaajı.md) | türkçe | -0.49 (*karak ka jı*) | Çuvaşça %0 | Çulımca (1 hat) | ~55 milyon (%28, *karak ka jı*) |  |
 | [kömiske](../kok/kömiske.md) | belirsiz | seçilemez | | | |  |
 | [kurlüx](../kok/kurlüx.md) | belirsiz | seçilemez | | | |  |
@@ -87,7 +87,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaş | kaş | kaş | kaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kaş | kaş | kaş | kaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kaş | kaş | kaş | kaş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kaş | kas | kas |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kas | kas | kas |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | kas | kas | kas | kas |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kas | kas | kas | kas |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | kas | kas | kas | kas |

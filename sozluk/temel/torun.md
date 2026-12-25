@@ -5,7 +5,7 @@
 - **Anlam:** Çocuğun çocuğu.
 - **İngilizce:** grandchild
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %63 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -13,18 +13,18 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **jeen** | yen | [yegen](../kok/yegen.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yegen** | yegen | [yegen](../kok/yegen.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **atı** | atı | [atı](../kok/atı.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **yeyän** | yeyen | [yegen](../kok/yegen.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [atı](../kok/atı.md) (seviye 0), [yegen](../kok/yegen.md) (seviye 0), [oğul oğlı](../kok/oğul oğlı.md) (seviye 0), [uğuş](../kok/uğuş.md) (seviye 0), [torun](../kok/torun.md) (seviye 0), [nevere](../kok/nevere.md) (seviye 0), [onık](../kok/onık.md) (seviye 0), [mănuk](../kok/mănuk.md) (seviye 0), [agtık](../kok/agtık.md) (seviye 0), [aklık-torun](../kok/aklık-torun.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [atı](../kok/atı.md) | türkçe | -0.32 (*atı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~71 milyon (%36, *atı*) | *atı |
-| [yegen](../kok/yegen.md) | türkçe | -0.09 (*jeen*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~60 milyon (%31, *yeyän*) | *yegin |
-| [oğul oğlı](../kok/oğul oğlı.md) | türkçe | -0.24 (*oglunuñ oglu*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~42 milyon (%22, *oglunuñ oglu*) |  |
+| [atı](../kok/atı.md) | türkçe | -0.31 (*atı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~64 milyon (%33, *atı*) | *atı |
+| [yegen](../kok/yegen.md) | türkçe | -0.10 (*jeen*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~67 milyon (%35, *yeyän*) | *yegin |
+| [oğul oğlı](../kok/oğul oğlı.md) | türkçe | -0.24 (*oglunuñ oglu*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~9 milyon (%4, *oglunuñ oglu*) |  |
 | [uğuş](../kok/uğuş.md) | türkçe | -0.45 (*oğuş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~35 milyon (%18, *oğuş*) |  |
 | [torun](../kok/torun.md) | belirsiz | seçilemez | | | |  |
 | [nevere](../kok/nevere.md) | alıntı:fa | seçilemez | | | |  |
@@ -44,13 +44,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | jeen | yegen | atı |  |
-| &nbsp;&nbsp;**Oğur kolu** | jeen ↑ | yegen ↑ | atı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | jeen ↑ | yegen ↑ | atı ↑ | mănuk |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jeen ↑ | yegen ↑ | atı ↑ | mănuk |
-| &nbsp;&nbsp;**Ortak Türkçe** | jeen | yegen | atı |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | jeen ↑ | yegen ↑ | atı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | jeen ↑ | yegen ↑ | atı ↑ | nävä |
+| **Türk dilleri** | jeen | yegen | yeyän |  |
+| &nbsp;&nbsp;**Oğur kolu** | jeen ↑ | yegen ↑ | yeyän ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | jeen ↑ | yegen ↑ | yeyän ↑ | mănuk |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jeen ↑ | yegen ↑ | yeyän ↑ | mănuk |
+| &nbsp;&nbsp;**Ortak Türkçe** | jeen | yegen | yeyän |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | jeen ↑ | yegen ↑ | yeyän ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | jeen ↑ | yegen ↑ | yeyän ↑ | nävä |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *oğuş* (uğuş) | *oğuş* (uğuş) | *oğuş* (uğuş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | oğuş | oğuş | oğuş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | oğuş | oğuş | oğuş |  |
@@ -70,7 +70,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | oğuş ↑ | oğuş ↑ | oğuş ↑ | agtık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | oğuş ↑ | oğuş ↑ | oğuş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | oğuş ↑ | oğuş ↑ | oğuş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | jeen | jeen | *yeyän* (yegen) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | jeen | jeen | yeyän |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yeyän | yeyän | yeyän |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yeyän ↑ | yeyän ↑ | yeyän ↑ | onık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yeyän ↑ | yeyän ↑ | yeyän ↑ | onık |
@@ -103,14 +103,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jeen | jeen | jeen | nebire |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | jeen ↑ | jeen ↑ | jeen ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jeen ↑ | jeen ↑ | jeen ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | jeen ↑ | yegen ↑ | atı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | jeen ↑ | yegen ↑ | atı ↑ | nevara |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jeen ↑ | yegen ↑ | atı ↑ | nevara |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | jeen ↑ | yegen ↑ | atı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | jeen ↑ | yegen ↑ | atı ↑ | nävrä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jeen ↑ | yegen ↑ | atı ↑ | nävrä |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | jeen ↑ | yegen ↑ | atı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | çeen | çeen | *sien* (yegen) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | jeen ↑ | yegen ↑ | yeyän ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | jeen ↑ | yegen ↑ | yeyän ↑ | nevara |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jeen ↑ | yegen ↑ | yeyän ↑ | nevara |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | jeen ↑ | yegen ↑ | yeyän ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | jeen ↑ | yegen ↑ | yeyän ↑ | nävrä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | jeen ↑ | yegen ↑ | yeyän ↑ | nävrä |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | jeen ↑ | yegen ↑ | yeyän ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | çeen | çeen | sien |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | sien | sien | sien |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | sien | sien | sien | sien |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sien | sien | sien | sien |

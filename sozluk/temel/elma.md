@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [alma](../kok/alma.md) | türkçe | 0.90 (*alma*) | Sahaca %0 | Ortak Türkçe (7 hat) | ~185 milyon (%95, *alma*) | *alma |
+| [alma](../kok/alma.md) | türkçe | 0.88 (*alma*) | Sahaca %0 | Ana Türkçe (bilimsel kuruluş) | ~185 milyon (%95, *alma*) | *alma |
 | [yabloko](../kok/yabloko.md) | alıntı:ru | seçilemez | | | |  |
 | [sib](../kok/sib.md) | alıntı:fa | seçilemez | | | |  |
 | [pingo](../kok/pingo.md) | alıntı:zh | seçilemez | | | |  |
@@ -46,12 +46,12 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | alumla | alumla | alumla | alumla |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | alma | alma | elma |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | alma | alma | elma |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | alma | alma | elma |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | elma | alma | elma |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | elma | elma | elma | elma |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | elma | elma | elma | elma |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | alma | alma | alma | alma |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | alma | alma | alma | alma |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | alma ↑ | alma ↑ | elma ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | elma ↑ | alma ↑ | elma ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | alma | alma | alma |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | alma | alma | alma | alma |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | alma | alma | alma | alma |

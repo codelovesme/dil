@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [sağlıklı, sağ](../temel/saglikli.md) | En çok topluluğun kullandığı | sağ | sağ |
-| [sağlıklı, sağ](../temel/saglikli.md) | Ana Türkçe tahmini | sağ | sağ |
 | [sağlıklı, sağ](../temel/saglikli.md) | En çok kişinin anladığı | sağ | sağ |
 
 ## Kapsam

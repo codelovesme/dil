@@ -9,6 +9,12 @@
 - **Etimoloji:** Eski Türkçe kakı- 'öfkelenmek' (Clauson; StarLing).
 - **En eski tanık:** 9. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [öfkelen-, kız-](../temel/ofkelen.md) | Ana Türkçe tahmini | kakı | kakı |
+
 ## Kapsam
 
 **seviye 0 · diller 20/40 · ağızlar 0/89 · duraklar 6/7 · tanık 9 (kaynaklı %100) · kaynak 6 · yabancı kayıt 1 · denetim ◐9**

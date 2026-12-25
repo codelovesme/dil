@@ -5,7 +5,7 @@
 - **Anlam:** Anlamı olan dil birimi.
 - **İngilizce:** word
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [söz](../kok/söz.md) | türkçe | 0.94 (*söz*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~172 milyon (%89, *söz*) | *söŕ |
-| [tıl](../kok/tıl.md) | türkçe | -0.41 (*tıl*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *tıl*) | *tïl |
+| [söz](../kok/söz.md) | türkçe | 0.94 (*söz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~172 milyon (%89, *söz*) | *söŕ |
+| [tıl](../kok/tıl.md) | türkçe | -0.41 (*tıl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *tıl*) | *tïl |
 | [sav](../kok/sav.md) | türkçe | seçilemez | | | | *sāb |
 | [çoox](../kok/çoox.md) | türkçe | -0.48 (*çoox*) | Çuvaşça %0 | Hakasça (1 hat) | ~7 milyon (%4, *çoox*) |  |
 | [sămax](../kok/sămax.md) | belirsiz | seçilemez | | | |  |

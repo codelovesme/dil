@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *ẹlig 'el'; Eski Türkçe elig. Oğuz dillerinde el, Kuman el, Sahaca ve Dolganca ilii, Çuvaşça ală.
 - **En eski tanık:** 14. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [el](../temel/el.md) | Ana Türkçe tahmini | el | el |
-
 ## Kapsam
 
 **seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 1/7 · tanık 8 (kaynaklı %100) · kaynak 6 · yabancı kayıt 1 · denetim ✓7 ◑1**

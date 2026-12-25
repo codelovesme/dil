@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeyi doğru saymak.
 - **İngilizce:** believe
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ınan](../kok/ınan.md) | türkçe | 0.54 (*inan*) | Sahaca %0 | Ana Türkçe (2 hat) | ~165 milyon (%85, *inan*) | *ïnan- |
-| [ışan](../kok/ışan.md) | türkçe | 0.33 (*işen*) | Gagavuzca %0 | Ortak Türkçe (5 hat) | ~113 milyon (%58, *işen*) | *ɨĺan- |
+| [ınan](../kok/ınan.md) | türkçe | 0.51 (*inan*) | Sahaca %0 | Ana Türkçe (2 hat) | ~164 milyon (%85, *inan*) | *ïnan- |
+| [ışan](../kok/ışan.md) | türkçe | 0.34 (*işen*) | Gagavuzca %0 | Ana Türkçe (bilimsel kuruluş) | ~114 milyon (%59, *işen*) | *ɨĺan- |
 | [kertgün](../kok/kertgün.md) | türkçe | seçilemez | | | |  |
-| [büt-inan](../kok/büt-inan.md) | türkçe | -0.39 (*büt*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~55 milyon (%28, *büt*) | *büt- |
+| [büt-inan](../kok/büt-inan.md) | türkçe | -0.38 (*büt*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~55 milyon (%28, *büt*) | *büt- |
 | [itege](../kok/itege.md) | alıntı:mn | seçilemez | | | |  |
 | [büzüre](../kok/büzüre.md) | alıntı:mn | seçilemez | | | |  |
 | [ilan](../kok/ilan.md) | belirsiz | seçilemez | | | |  |
@@ -44,10 +44,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | ĕnen | ĕnen | ĕnen |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ĕnen | ĕnen | ĕnen | ĕnen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ĕnen | ĕnen | ĕnen | ĕnen |
-| &nbsp;&nbsp;**Ortak Türkçe** | inan | *işen* (ışan) | inan |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | inan ↑ | işen ↑ | inan ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | inan ↑ | işen ↑ | inan ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | ınan | *inan* (ınan) | inan |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | inan | ınan | inan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | inan ↑ | ınan ↑ | inan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | inan ↑ | ınan ↑ | inan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | ınan | inan | inan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | inan | inan | inan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | inan | inan | inan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | inan | inan | inan | inan |
@@ -66,7 +66,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ınan | ınan | ınan | ınan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | ınan ↑ | ınan ↑ | ınan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | ınan ↑ | inan ↑ | inan ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | inan | *ınan* (ınan) | nan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | inan | ınan | nan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *ışan* (ışan) | inan | *ışan* (ışan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | ışan | *ışan* (ışan) | ışan | ışan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ışan | ışan | ışan | ışan |
@@ -85,28 +85,28 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | inan | inan | inan | inan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | iynan | iynan | iynan | iynan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | iynan | iynan | iynan | iynan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *sen* (ışan) | *sen* (ışan) | nan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | *isen* (ışan) | *sen* (ışan) | nan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | *nan* (ınan) | sen | nan | sen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | nan | sen | nan | sen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | isen | isen | *isen* (ışan) | isen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | isen | isen | isen | isen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | sen | sen | *sen* (ışan) | sen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sen | sen | sen | sen |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | sen ↑ | sen ↑ | nan ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sen ↑ | sen ↑ | nan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | isen ↑ | sen ↑ | nan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | isen ↑ | sen ↑ | nan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *işen* (ışan) | ınan | *işen* (ışan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | işen | *işen* (ışan) | işen | işen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | işen | işen | işen | işen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ijen | *ijen* (ışan) | ijen | ijen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ijen | ijen | ijen | ijen |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *işän* (ışan) | *ınan* (ınan) | *işon* (ışan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *işän* (ışan) | ınan | *işon* (ışan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | işon | *işon* (ışan) | işon | işon |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | işon | işon | işon | işon |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | işän | *püt* (büt-inan) | işän |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | işän | *işän* (ışan) | işän | işän |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | işän | işän | işän | işän |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | işän ↑ | püt ↑ | işän ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *isen* (ışan) | isen | *izen* (ışan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *isen* (ışan) | *isen* (ışan) | *izen* (ışan) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | isen | isen | isen |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | isen | isen | isen | iteğey |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | isen | isen | isen | iteğey |

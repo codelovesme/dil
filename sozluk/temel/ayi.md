@@ -12,18 +12,18 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **adıg** | adığ | [ayığ](../kok/ayığ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **apa** | apa | [apa-ayı](../kok/apa-ayı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **adıg** | adığ | [ayığ](../kok/ayığ.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ayı** | ayı | [ayığ](../kok/ayığ.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ayığ](../kok/ayığ.md) (seviye 0), [apa-ayı](../kok/apa-ayı.md) (seviye 0), [ehe](../kok/ehe.md) (seviye 0), [hayrakan](../kok/hayrakan.md) (seviye 0), [xirs](../kok/xirs.md) (seviye 0), [moğalak](../kok/moğalak.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ayığ](../kok/ayığ.md) | türkçe | 0.67 (*adıg*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~179 milyon (%92, *ayı*) | *adïg |
-| [apa-ayı](../kok/apa-ayı.md) | türkçe | -0.30 (*aba*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~16 milyon (%8, *aba*) | *apa |
+| [ayığ](../kok/ayığ.md) | türkçe | 0.66 (*adıg*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~179 milyon (%92, *ayı*) | *adïg |
+| [apa-ayı](../kok/apa-ayı.md) | türkçe | -0.29 (*aba*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~14 milyon (%7, *aba*) | *apa |
 | [ehe](../kok/ehe.md) | türkçe | -0.41 (*ehe*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *ehe*) |  |
 | [hayrakan](../kok/hayrakan.md) | alıntı:mn | seçilemez | | | |  |
 | [xirs](../kok/xirs.md) | alıntı:fa | seçilemez | | | |  |
@@ -37,11 +37,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | adıg | apa | ayı |  |
-| &nbsp;&nbsp;**Oğur kolu** | *upa* (apa-ayı) | upa | *upa* (apa-ayı) |  |
+| **Türk dilleri** | adıg | adıg | ayı |  |
+| &nbsp;&nbsp;**Oğur kolu** | *upa* (apa-ayı) | *upa* (apa-ayı) | *upa* (apa-ayı) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | upa | upa | upa | upa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | upa | upa | upa | upa |
-| &nbsp;&nbsp;**Ortak Türkçe** | adıg | *adıg* (ayığ) | ayı |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | adıg | adıg | ayı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | adıg ↑ | adıg ↑ | ayı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | adıg ↑ | adıg ↑ | ayı ↑ | xirs |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | ayı | ayı | ayı |  |

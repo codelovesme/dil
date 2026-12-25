@@ -5,7 +5,7 @@
 - **Anlam:** Saklamak, gizlemek.
 - **İngilizce:** hide
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yaşır](../kok/yaşır.md) | türkçe | 0.57 (*yaşır*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~127 milyon (%65, *yaşır*) | *yašïr- |
-| [sakla](../kok/sakla.md) | türkçe | -0.36 (*sakla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *sakla*) |  |
-| [gizle](../kok/gizle.md) | türkçe | -0.44 (*gizlän*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *gizlän*) |  |
-| [tık](../kok/tık.md) | türkçe | -0.45 (*tık*) | Çuvaşça %0 | Kazakça (1 hat) | ~84 milyon (%44, *tık*) |  |
-| [sok](../kok/sok.md) | türkçe | -0.47 (*suk*) | Çuvaşça %0 | Kuzey Altayca (1 hat) | ~71 milyon (%37, *suk*) | *sok- |
+| [yaşır](../kok/yaşır.md) | türkçe | 0.58 (*yaşır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~129 milyon (%66, *yaşır*) | *yašïr- |
+| [sakla](../kok/sakla.md) | türkçe | -0.37 (*sakla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *sakla*) |  |
+| [gizle](../kok/gizle.md) | türkçe | -0.44 (*gizlän*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *gizlän*) |  |
+| [tık](../kok/tık.md) | türkçe | -0.45 (*tık*) | Çuvaşça %0 | Kazakça (1 hat) | ~90 milyon (%47, *tık*) |  |
+| [sok](../kok/sok.md) | türkçe | -0.47 (*suk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~69 milyon (%36, *suk*) | *sok- |
 | [kistee](../kok/kistee.md) | türkçe | -0.40 (*kistee*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kistee*) |  |
-| [küöşü](../kok/küöşü.md) | türkçe | -0.44 (*küöşü*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *küöşü*) |  |
-| [pıtar](../kok/pıtar.md) | türkçe | -0.38 (*pıtar*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pıtar*) |  |
+| [küöşü](../kok/küöşü.md) | türkçe | -0.45 (*küöşü*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *küöşü*) |  |
+| [pıtar](../kok/pıtar.md) | türkçe | -0.37 (*pıtar*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pıtar*) |  |
 
 **Büyük topluluklarda *yaşır* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kırım Tatarcası %0, Kazakça %0, Sahaca %0, Tuvaca %80, Uygurca %85, Türkmence %85, Tatarca %88, Başkurtça %88, Sibirya Tatarcası %88, Karakalpakça %90, Özbekçe %95, Karaçay-Malkarca %95, Kırgızca %95, Kumukça %100.
 

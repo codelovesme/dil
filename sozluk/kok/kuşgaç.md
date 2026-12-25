@@ -8,12 +8,6 @@
 - **Etimoloji:** kuş sözünün küçültmesi: Eski Türkçe kuşgaç 'serçe' (Clauson s. 672; Dankoff ve Kelly, madde 229). Altay ve Sayan dillerinde boro/bora 'boz' ile birlikte kullanılır.
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [serçe](../temel/serce.md) | Ana Türkçe tahmini | kuşgaç | **kuşğaç** |
-
 ## Kapsam
 
 **seviye 0 · diller 7/40 · ağızlar 1/89 · duraklar 2/7 · tanık 9 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓2 ◐7**

@@ -5,13 +5,13 @@
 - **Anlam:** Çürümek.
 - **İngilizce:** rot
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **çiri** | çiri | [çürü](../kok/çürü.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **çir** | çir | [çürü](../kok/çürü.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **çürü** | çürü | [çürü](../kok/çürü.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **çürü** | çürü | [çürü](../kok/çürü.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [çürü](../kok/çürü.md) (seviye 0), [iri](../kok/iri.md) (seviye 0), [sas](../kok/sas.md) (seviye 0), [sıtıy](../kok/sıtıy.md) (seviye 0) |
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [çürü](../kok/çürü.md) | türkçe | 0.47 (*çiri*) | Özbekçe %0 | Ana Türkçe (2 hat) | ~168 milyon (%86, *çürü*) | *čïrï- |
-| [iri](../kok/iri.md) | türkçe | -0.14 (*iri*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~71 milyon (%37, *iri*) |  |
-| [sas](../kok/sas.md) | türkçe | -0.39 (*sas*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~99 milyon (%51, *sas*) |  |
-| [sıtıy](../kok/sıtıy.md) | türkçe | -0.39 (*sıtıy*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~43 milyon (%22, *çıdı*) |  |
+| [çürü](../kok/çürü.md) | türkçe | 0.46 (*çir*) | Özbekçe %0 | Ana Türkçe (2 hat) | ~168 milyon (%86, *çürü*) | *čïrï- |
+| [iri](../kok/iri.md) | türkçe | -0.13 (*iri*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~69 milyon (%36, *iri*) |  |
+| [sas](../kok/sas.md) | türkçe | -0.38 (*sas*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~100 milyon (%52, *sas*) |  |
+| [sıtıy](../kok/sıtıy.md) | türkçe | -0.38 (*sıtıy*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~34 milyon (%18, *çıdı*) |  |
 
-**Büyük topluluklarda *çiri* biçiminin anlaşılırlığı:** Özbekçe %0, Sahaca %0, Tuvaca %0, Çuvaşça %72, Türkmence %75, Tatarca %78, Türkiye Türkçesi %81, Gagavuzca %81, Azerbaycan Türkçesi %81, Kırım Tatarcası %81, Kazakça %81, Karakalpakça %81, Başkurtça %84, Karaçay-Malkarca %88, Kırgızca %88, Kumukça %100, Uygurca %100.
+**Büyük topluluklarda *çir* biçiminin anlaşılırlığı:** Özbekçe %0, Sahaca %0, Tuvaca %0, Başkurtça %72, Türkmence %72, Türkiye Türkçesi %78, Gagavuzca %78, Azerbaycan Türkçesi %78, Kırım Tatarcası %78, Çuvaşça %79, Tatarca %88, Kumukça %88, Uygurca %88, Kazakça %92, Karakalpakça %92, Karaçay-Malkarca %100, Kırgızca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -35,7 +35,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | çiri | çürü | çürü |  |
+| **Türk dilleri** | çir | çürü | çürü |  |
 | &nbsp;&nbsp;**Oğur kolu** | şĕr | şĕr | şĕr |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şĕr | şĕr | şĕr | şĕr |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şĕr | şĕr | şĕr | şĕr |
@@ -61,13 +61,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çüyre | çüyre | çüyre | çüyre |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | çüyre ↑ | çüyre ↑ | çüyre ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | çür | çür | çür | çür |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | çiri | çiri | şir |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | çir | çiri | şir |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | seri | çer | çer |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | çer | çer | çer | çer |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çer | çer | çer | çer |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | seri | seri | seri | seri |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | seri | seri | seri | seri |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | çiri | çiri | çiri |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | çir | çiri | çiri |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | çürü | çürü | çürü |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | çürü | çürü | çürü | çürü |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çürü | çürü | çürü | çürü |

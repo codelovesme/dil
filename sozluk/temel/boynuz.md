@@ -5,7 +5,7 @@
 - **Anlam:** Boynuz.
 - **İngilizce:** horn
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 

@@ -5,7 +5,7 @@
 - **Anlam:** Gücü tükenmek.
 - **İngilizce:** get tired, be tired
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %63 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ar-yorul](../kok/ar-yorul.md) | türkçe | 0.34 (*arı*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~97 milyon (%50, *ar*) | *ār- |
-| [yorul](../kok/yorul.md) | türkçe | -0.16 (*yorul*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~156 milyon (%81, *yorul*) | *yor- |
+| [ar-yorul](../kok/ar-yorul.md) | türkçe | 0.33 (*arı*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~99 milyon (%51, *ar*) | *ār- |
+| [yorul](../kok/yorul.md) | türkçe | -0.19 (*yorul*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~155 milyon (%80, *yorul*) | *yor- |
 | [çarça](../kok/çarça.md) | alıntı:mn | seçilemez | | | |  |
 | [boldır](../kok/boldır.md) | belirsiz | seçilemez | | | |  |
-| [yalık](../kok/yalık.md) | türkçe | -0.43 (*yalık*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~36 milyon (%19, *yalık*) | *yalk- |
-| [tal](../kok/tal.md) | türkçe | -0.44 (*tal*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~21 milyon (%11, *tal*) | *dāl- |
+| [yalık](../kok/yalık.md) | türkçe | -0.43 (*yalık*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~38 milyon (%20, *yalık*) | *yalk- |
+| [tal](../kok/tal.md) | türkçe | -0.44 (*tal*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~23 milyon (%12, *tal*) | *dāl- |
 | [yada](../kok/yada.md) | belirsiz | seçilemez | | | |  |
 | [ĕşen](../kok/ĕşen.md) | belirsiz | seçilemez | | | |  |
 | [ıvăn](../kok/ıvăn.md) | belirsiz | seçilemez | | | |  |

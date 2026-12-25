@@ -5,7 +5,7 @@
 - **Anlam:** Kesmeye yarayan saplı araç.
 - **İngilizce:** knife
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %91 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %92 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bıçak](../kok/bıçak.md) | türkçe | 1.01 (*bıçak*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~183 milyon (%95, *bıçak*) | *bïčak |
+| [bıçak](../kok/bıçak.md) | türkçe | 1.00 (*bıçak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~183 milyon (%95, *bıçak*) | *bïčak |
 | [şĕşĕ](../kok/şĕşĕ.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ Halaçça'daki *bıçak* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.

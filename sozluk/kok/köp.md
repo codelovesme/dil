@@ -14,7 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [çok](../temel/cok.md) | En çok topluluğun kullandığı | köp | köp |
-| [çok](../temel/cok.md) | Ana Türkçe tahmini | köp | köp |
+| [çok](../temel/cok.md) | En çok kişinin anladığı | köp | köp |
 
 ## Kapsam
 

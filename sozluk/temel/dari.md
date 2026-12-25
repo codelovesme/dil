@@ -5,25 +5,25 @@
 - **Anlam:** Küçük taneli tahıl.
 - **İngilizce:** millet
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tarı** | tarığ | [tarı](../kok/tarı.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **üyür** | üyür | [üyür](../kok/üyür.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tarıg** | tarığ | [tarı](../kok/tarı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tarı** | tarı | [tarı](../kok/tarı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tarı](../kok/tarı.md) (seviye 0), [üyür](../kok/üyür.md) (seviye 0), [konak](../kok/konak.md) (seviye 0), [sök](../kok/sök.md) (seviye 0), [proso](../kok/proso.md) (seviye 0), [ärzän](../kok/ärzän.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tarı](../kok/tarı.md) | türkçe | 0.80 (*tarı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~174 milyon (%90, *tarı*) | *tarïg |
-| [üyür](../kok/üyür.md) | türkçe | -0.24 (*vir*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~1 milyon (%1, *vir*) | *ügür |
+| [tarı](../kok/tarı.md) | türkçe | 0.77 (*tarı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *tarı*) | *tarïg |
+| [üyür](../kok/üyür.md) | türkçe | -0.23 (*vir*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~1 milyon (%1, *vir*) | *ügür |
 | [konak](../kok/konak.md) | türkçe | seçilemez | | | | *konak |
 | [sök](../kok/sök.md) | belirsiz | seçilemez | | | |  |
 | [proso](../kok/proso.md) | alıntı:ru | seçilemez | | | |  |
@@ -37,11 +37,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tarı | üyür | tarı |  |
-| &nbsp;&nbsp;**Oğur kolu** | *vir* (üyür) | vir | *vir* (üyür) |  |
+| **Türk dilleri** | tarı | tarıg | tarı |  |
+| &nbsp;&nbsp;**Oğur kolu** | *vir* (üyür) | *vir* (üyür) | *vir* (üyür) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | vir | vir | vir | vir |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | vir | vir | vir | vir |
-| &nbsp;&nbsp;**Ortak Türkçe** | tarı | *tarıg* (tarı) | tarı |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tarı | tarıg | tarı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tarı ↑ | tarıg ↑ | tarı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tarı ↑ | tarıg ↑ | tarı ↑ | ärzän |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | darı | darı | darı |  |

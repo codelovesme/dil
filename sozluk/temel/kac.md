@@ -5,7 +5,7 @@
 - **Anlam:** Sayı sormak için.
 - **İngilizce:** how many
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kaç-soru](../kok/kaç-soru.md) | türkçe | -0.07 (*kaç*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~149 milyon (%77, *kaç*) |  |
-| [neçe](../kok/neçe.md) | türkçe | 0.54 (*neçe*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~147 milyon (%76, *neçe*) | *nǟčä |
-| [kança](../kok/kança.md) | türkçe | -0.21 (*kança*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~110 milyon (%57, *kança*) |  |
+| [kaç-soru](../kok/kaç-soru.md) | türkçe | -0.08 (*kaç*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~150 milyon (%77, *kaç*) |  |
+| [neçe](../kok/neçe.md) | türkçe | 0.55 (*neçe*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~147 milyon (%76, *neçe*) | *nǟčä |
+| [kança](../kok/kança.md) | türkçe | -0.20 (*kança*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~113 milyon (%58, *kança*) |  |
 | [mişe](../kok/mişe.md) | türkçe | -0.36 (*mişe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *mişe*) |  |
 
 **Büyük topluluklarda *neçe* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Kırım Tatarcası %0, Karakalpakça %0, Sahaca %0, Tuvaca %0, Kırgızca %50, Başkurtça %78, Uygurca %80, Tatarca %84, Karaçay-Malkarca %85, Azerbaycan Türkçesi %94, Türkmence %94, Kazakça %94, Özbekçe %94, Kumukça %100.

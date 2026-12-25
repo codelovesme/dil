@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kömüş](../kok/kömüş.md) | türkçe | 1.04 (*kümüş*) | Tuvaca %0 | Ana Türkçe (2 hat) | ~182 milyon (%94, *kümüş*) | *kümüĺ |
+| [kömüş](../kok/kömüş.md) | türkçe | 1.03 (*kümüş*) | Tuvaca %0 | Ana Türkçe (2 hat) | ~182 milyon (%94, *kümüş*) | *kümüĺ |
 | [möñgün](../kok/möñgün.md) | alıntı:mn | seçilemez | | | |  |
 
 **Büyük topluluklarda *kümüş* biçiminin anlaşılırlığı:** Tuvaca %0, Çuvaşça %75, Karakalpakça %82, Tatarca %88, Kazakça %88, Başkurtça %90, Özbekçe %90, Sahaca %90, Sibirya Tatarcası %91, Kumukça %95, Türkiye Türkçesi %95, Gagavuzca %95, Azerbaycan Türkçesi %95, Irak Türkmencesi %95, Türkmence %100, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kırgızca %100, Uygurca %100.

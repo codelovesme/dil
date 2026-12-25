@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sarımsak](../kok/sarımsak.md) | türkçe | 0.77 (*sarımsak*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~188 milyon (%97, *sarımsak*) | *sarïmsak |
+| [sarımsak](../kok/sarımsak.md) | türkçe | 0.75 (*sarımsak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~188 milyon (%97, *sarımsak*) | *sarïmsak |
 | [çesnok](../kok/çesnok.md) | alıntı:ru | seçilemez | | | |  |
 | [sīr](../kok/sīr.md) | alıntı:fa | seçilemez | | | |  |
 | [mañır](../kok/mañır.md) | alıntı:mn | seçilemez | | | |  |
 | [sasık-pıyaz](../kok/sasık-pıyaz.md) | alıntı:fa | seçilemez | | | |  |
-| [koş-soguna](../kok/koş-soguna.md) | türkçe | -0.45 (*koş soguna*) | Çuvaşça %0 | Tuvaca (1 hat) | ~21 milyon (%11, *koş soguna*) |  |
+| [koş-soguna](../kok/koş-soguna.md) | türkçe | -0.44 (*koş soguna*) | Çuvaşça %0 | Tuvaca (1 hat) | ~4 milyon (%2, *koş soguna*) |  |
 | [suanda](../kok/suanda.md) | belirsiz | seçilemez | | | |  |
 | [ıxra](../kok/ıxra.md) | belirsiz | seçilemez | | | |  |
 | [uskum](../kok/uskum.md) | belirsiz | seçilemez | | | |  |

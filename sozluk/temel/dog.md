@@ -5,7 +5,7 @@
 - **Anlam:** Dünyaya gelmek.
 - **İngilizce:** be born
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %90 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %91 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tog](../kok/tog.md) | türkçe | 0.68 (*tug*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~160 milyon (%82, *tuğ*) | *tog- |
-| [törü](../kok/törü.md) | türkçe | -0.10 (*törü*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~67 milyon (%35, *törü*) | *törü- |
-| [çık](../kok/çık.md) | türkçe | -0.46 (*cık*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~71 milyon (%37, *cık*) | *čïk- |
+| [tog](../kok/tog.md) | türkçe | 0.67 (*tug*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~160 milyon (%82, *tuğ*) | *tog- |
+| [törü](../kok/törü.md) | türkçe | -0.08 (*törü*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~65 milyon (%34, *törü*) | *törü- |
+| [çık](../kok/çık.md) | türkçe | -0.46 (*cık*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~69 milyon (%36, *cık*) | *čïk- |
 | [şural](../kok/şural.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *tug* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %0, Karakalpakça %70, Başkurtça %71, Sibirya Tatarcası %72, Gagavuzca %75, Azerbaycan Türkçesi %75, Horasan Türkçesi %75, Kırım Tatarcası %75, Kırgızca %75, Özbekçe %75, Türkiye Türkçesi %75, Türkmence %83, Tatarca %83, Kumukça %83, Karaçay-Malkarca %83, Kazakça %83, Uygurca %92.

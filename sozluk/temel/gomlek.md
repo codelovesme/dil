@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [köñlek](../kok/köñlek.md) | türkçe | 0.80 (*köylek*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~174 milyon (%90, *gömlek*) | *köŋläk |
-| [kĕpe](../kok/kĕpe.md) | türkçe | -0.40 (*kĕpe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kĕpe*) | *küpe |
+| [köñlek](../kok/köñlek.md) | türkçe | 0.79 (*köylek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~174 milyon (%90, *gömlek*) | *köŋläk |
+| [kĕpe](../kok/kĕpe.md) | türkçe | -0.39 (*kĕpe*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~1 milyon (%1, *kĕpe*) | *küpe |
 | [ırbaaxı](../kok/ırbaaxı.md) | alıntı:ru | seçilemez | | | |  |
 | [çamça](../kok/çamça.md) | belirsiz | seçilemez | | | |  |
 | [pirän](../kok/pirän.md) | alıntı:fa | seçilemez | | | |  |

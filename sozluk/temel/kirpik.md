@@ -5,7 +5,7 @@
 - **Anlam:** Göz kapağının kenarındaki kıllar.
 - **İngilizce:** eyelash
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kirpik](../kok/kirpik.md) | türkçe | 0.86 (*kirpik*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~181 milyon (%93, *kirpik*) | *kirpik |
+| [kirpik](../kok/kirpik.md) | türkçe | 0.84 (*kirpik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~181 milyon (%93, *kirpik*) | *kirpik |
 | [kuş-tĕkĕ](../kok/kuş-tĕkĕ.md) | türkçe | -0.38 (*kuş tĕkĕ*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kuş tĕkĕ*) |  |
-| [karak-tügü](../kok/karak-tügü.md) | türkçe | -0.49 (*karak tügü*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *karak tügü*) |  |
+| [karak-tügü](../kok/karak-tügü.md) | türkçe | -0.49 (*karak tügü*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *karak tügü*) |  |
 | [kılaman](../kok/kılaman.md) | belirsiz | seçilemez | | | |  |
 | [pilik](../kok/pilik.md) | alıntı:fa | seçilemez | | | |  |
 | [micä](../kok/micä.md) | alıntı:fa | seçilemez | | | |  |

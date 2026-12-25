@@ -5,7 +5,7 @@
 - **Anlam:** Sevilen, güvenilen yakın kişi.
 - **İngilizce:** friend
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %66 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [arkadaş](../kok/arkadaş.md) | türkçe | -0.33 (*arkadaş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~139 milyon (%71, *arkadaş*) |  |
-| [eş](../kok/eş.md) | türkçe | -0.14 (*eş*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~71 milyon (%37, *eş*) | *ẹ̄ĺ |
-| [adaş](../kok/adaş.md) | türkçe | -0.25 (*adaş*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~50 milyon (%26, *adaş*) | *ădaĺ |
-| [yoldaş](../kok/yoldaş.md) | türkçe | -0.12 (*yoldaş*) | Türkiye Türkçesi %0 | Ortak Türkçe (4 hat) | ~99 milyon (%51, *yoldaş*) |  |
-| [koldaş](../kok/koldaş.md) | türkçe | -0.39 (*koldaş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~25 milyon (%13, *koldaş*) |  |
-| [kurdaş](../kok/kurdaş.md) | türkçe | -0.47 (*kurdaş*) | Çuvaşça %0 | Kumukça (1 hat) | ~49 milyon (%25, *kurdaş*) |  |
+| [arkadaş](../kok/arkadaş.md) | türkçe | -0.35 (*arkadaş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~139 milyon (%72, *arkadaş*) |  |
+| [eş](../kok/eş.md) | türkçe | -0.14 (*eş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~69 milyon (%36, *eş*) | *ẹ̄ĺ |
+| [adaş](../kok/adaş.md) | türkçe | -0.23 (*adaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~49 milyon (%25, *adaş*) | *ădaĺ |
+| [yoldaş](../kok/yoldaş.md) | türkçe | -0.12 (*yoldaş*) | Türkiye Türkçesi %0 | Ortak Türkçe (4 hat) | ~101 milyon (%52, *yoldaş*) |  |
+| [koldaş](../kok/koldaş.md) | türkçe | -0.38 (*koldaş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~25 milyon (%13, *koldaş*) |  |
+| [kurdaş](../kok/kurdaş.md) | türkçe | -0.47 (*kurdaş*) | Çuvaşça %0 | Kumukça (1 hat) | ~50 milyon (%26, *kurdaş*) |  |
 | [arkış](../kok/arkış.md) | türkçe | -0.40 (*arğıs*) | Çuvaşça %0 | Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) (3 hat) | ~60 milyon (%31, *arğış*) |  |
-| [yağuk](../kok/yağuk.md) | türkçe | -0.49 (*yuvuk*) | Çuvaşça %0 | Kumukça (1 hat) | ~24 milyon (%13, *yuvuk*) |  |
+| [yağuk](../kok/yağuk.md) | türkçe | -0.49 (*yuvuk*) | Çuvaşça %0 | Kumukça (1 hat) | ~25 milyon (%13, *yuvuk*) |  |
 | [dost](../kok/dost.md) | alıntı:fa | seçilemez | | | |  |
 | [nöker](../kok/nöker.md) | alıntı:mn | seçilemez | | | |  |
 | [nancı](../kok/nancı.md) | belirsiz | seçilemez | | | |  |
@@ -77,13 +77,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yoldaş | yoldaş | yoldaş | dost |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yoldaş ↑ | yoldaş ↑ | yoldaş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | arkadaş ↑ | yoldaş ↑ | arkadaş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *joldas* (yoldaş) | *yoldaş* (yoldaş) | *eş* (eş) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yuldaş | yuldaş | *yuldaş* (yoldaş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *joldas* (yoldaş) | *yoldaş* (yoldaş) | *yoldaş* (yoldaş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yuldaş | yuldaş | yuldaş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yuldaş | yuldaş | yuldaş | dus |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yuldaş | yuldaş | yuldaş | dus |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | yuldaş | yuldaş | yuldaş | dus |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yuldaş | yuldaş | yuldaş | dus |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | yoldaş | yoldaş | *yoldaş* (yoldaş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | yoldaş | yoldaş | yoldaş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | *arkadaş* (arkadaş) | *arkadaş* (arkadaş) | *arkadaş* (arkadaş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | arkadaş | arkadaş | arkadaş | dost |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | arkadaş | arkadaş | arkadaş | dost |
@@ -96,7 +96,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yoldaş | yoldaş | yoldaş | yoldaş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | yoldaş ↑ | kurdaş ↑ | yoldaş ↑ | nöger |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yoldaş ↑ | kurdaş ↑ | yoldaş ↑ | nöger |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | joldas | joldas | *joldas* (yoldaş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | joldas | joldas | joldas |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | joldas | joldas | joldas | dos |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | joldas | joldas | joldas | dos |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | joldas | joldas | joldas | dos |
@@ -105,7 +105,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | joldas ↑ | joldas ↑ | joldas ↑ | dos |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | joldas ↑ | joldas ↑ | joldas ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | joldas ↑ | joldas ↑ | joldas ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | joldoş | *eş* (eş) | *yoldoş* (yoldaş) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | joldoş | *eş* (eş) | yoldoş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | joldoş | *joldoş* (yoldaş) | *eş* (eş) | dos |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | joldoş | joldoş | *joldoş* (yoldaş) | dos |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | yoldoş | *yoldoş* (yoldaş) | yoldoş | yoldoş |
@@ -114,8 +114,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | adaş ↑ | adaş ↑ | yoldaş ↑ | döst |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | adaş ↑ | adaş ↑ | yoldaş ↑ | döst |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | adaş | adaş | *adaş* (adaş) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | adaş | adaş | *yoldaş* (yoldaş) | dost |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | adaş | adaş | *adaş* (adaş) | dost |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | adaş | adaş | adaş | dost |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | adaş | adaş | adaş | dost |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | adaş ↑ | adaş ↑ | adaş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | eş | eş | *atas* (adaş) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *atas* (adaş) | *atas* (adaş) | atas |  |

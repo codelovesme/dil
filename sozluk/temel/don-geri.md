@@ -5,26 +5,26 @@
 - **Anlam:** Geldiği yere geri gitmek ya da gelmek.
 - **İngilizce:** return
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kayt** | kayt | [kadıt](../kok/kadıt.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kadıt** | kadıt | [kadıt](../kok/kadıt.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yan** | yan | [yan-dön](../kok/yan-dön.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kayıt** | kayıt | [kadıt](../kok/kadıt.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kadıt](../kok/kadıt.md) (seviye 0), [tön](../kok/tön.md) (seviye 0), [yan-dön](../kok/yan-dön.md) (seviye 0), [evril](../kok/evril.md) (seviye 0), [tavrăn](../kok/tavrăn.md) (seviye 0), [eg-dön](../kok/eg-dön.md) (seviye 0) |
 
-İlk üç hedef **uyuşuyor**.
+İlk üç hedef **ayrişiyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [kadıt](../kok/kadıt.md) | türkçe | 0.53 (*kayt*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~151 milyon (%78, *kayıt*) |  |
-| [tön](../kok/tön.md) | türkçe | -0.02 (*dön*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~139 milyon (%72, *dön*) | *tȫn- |
-| [yan-dön](../kok/yan-dön.md) | türkçe | -0.04 (*yan*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~72 milyon (%37, *yan*) | *yan- |
+| [tön](../kok/tön.md) | türkçe | -0.04 (*dön*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *dön*) | *tȫn- |
+| [yan-dön](../kok/yan-dön.md) | türkçe | -0.03 (*yan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~77 milyon (%40, *yan*) | *yan- |
 | [evril](../kok/evril.md) | türkçe | -0.38 (*öwrül*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~46 milyon (%24, *öwrül*) |  |
 | [tavrăn](../kok/tavrăn.md) | belirsiz | seçilemez | | | |  |
 | [eg-dön](../kok/eg-dön.md) | belirsiz | seçilemez | | | |  |
@@ -39,11 +39,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kayt | kadıt | kayıt |  |
-| &nbsp;&nbsp;**Oğur kolu** | kayt ↑ | kadıt ↑ | kayıt ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kayt ↑ | kadıt ↑ | kayıt ↑ | tavrăn |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kayt ↑ | kadıt ↑ | kayıt ↑ | tavrăn |
-| &nbsp;&nbsp;**Ortak Türkçe** | kayt | kadıt | kayıt |  |
+| **Türk dilleri** | kayt | yan | kayıt |  |
+| &nbsp;&nbsp;**Oğur kolu** | kayt ↑ | yan ↑ | kayıt ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kayt ↑ | yan ↑ | kayıt ↑ | tavrăn |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kayt ↑ | yan ↑ | kayıt ↑ | tavrăn |
+| &nbsp;&nbsp;**Ortak Türkçe** | kayt | *kadıt* (kadıt) | kayıt |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kayt ↑ | kadıt ↑ | kayıt ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kayt ↑ | kadıt ↑ | kayıt ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *dön* (tön) | *dön* (tön) | *dön* (tön) |  |

@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [ada](../temel/ada.md) | En çok topluluğun kullandığı | utrau | **utrav** |
+| [ada](../temel/ada.md) | En çok topluluğun kullandığı | otraç | otraç |
 | [ada](../temel/ada.md) | Ana Türkçe tahmini | otrug | **otruğ** |
 
 ## Kapsam

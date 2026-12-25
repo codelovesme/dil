@@ -5,7 +5,7 @@
 - **Anlam:** Kısa sürede olan; hızı çok olan.
 - **İngilizce:** quick, fast
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %60 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tavrak](../kok/tavrak.md) | türkçe | -0.31 (*tabırak*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~60 milyon (%31, *tabırak*) | *dabra- |
-| [yıldam](../kok/yıldam.md) | türkçe | -0.24 (*ildam*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~63 milyon (%32, *ildam*) |  |
-| [bat-çabuk](../kok/bat-çabuk.md) | türkçe | -0.23 (*bat*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~50 milyon (%26, *bat*) | *biāt |
+| [tavrak](../kok/tavrak.md) | türkçe | -0.31 (*tabırak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *tabırak*) | *dabra- |
+| [yıldam](../kok/yıldam.md) | türkçe | -0.23 (*ildam*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~64 milyon (%33, *ildam*) |  |
+| [bat-çabuk](../kok/bat-çabuk.md) | türkçe | -0.23 (*bat*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~50 milyon (%26, *bat*) | *biāt |
 | [terk](../kok/terk.md) | belirsiz | seçilemez | | | |  |
 | [tez-çabuk](../kok/tez-çabuk.md) | belirsiz | seçilemez | | | |  |
 | [çabuk](../kok/çabuk.md) | alıntı:fa | seçilemez | | | |  |
@@ -50,10 +50,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | bat ↑ | bat ↑ | tabırak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | bat ↑ | bat ↑ | tabırak ↑ | xăvărt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bat ↑ | bat ↑ | tabırak ↑ | xăvărt |
-| &nbsp;&nbsp;**Ortak Türkçe** | *ildam* (yıldam) | bat | tabırak |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | ildam ↑ | bat ↑ | tabırak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ildam ↑ | bat ↑ | tabırak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *bada* (bat-çabuk) | bada | *bada* (bat-çabuk) |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | bat | bat | tabırak |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | bat ↑ | bat ↑ | tabırak ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | bat ↑ | bat ↑ | tabırak ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | bada | bada | *bada* (bat-çabuk) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | bada ↑ | bada ↑ | bada ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | bada ↑ | bada ↑ | bada ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | bada ↑ | bada ↑ | bada ↑ | çabuk |
@@ -72,7 +72,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bada | yıldam | bada | tiz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | bada ↑ | bada ↑ | bada ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | bada ↑ | bada ↑ | bada ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | jıldam | *jıldam* (yıldam) | *bat* (bat-çabuk) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *jıldam* (yıldam) | *jıldam* (yıldam) | *bat* (bat-çabuk) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | yıldam | yıldam | *yıldam* (yıldam) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yıldam ↑ | yıldam ↑ | yıldam ↑ | tiz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yıldam ↑ | yıldam ↑ | yıldam ↑ | tiz |
@@ -105,7 +105,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bat | ıldam | bat | tez |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ıltam | ıltam | ıltam | ıltam |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ıltam | ıltam | ıltam | ıltam |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *pat* (bat-çabuk) | bat | *pat* (bat-çabuk) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | pat | bat | *pat* (bat-çabuk) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | bot | *ildam* (yıldam) | bot | tez |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bot | ildam | bot | tez |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | pat | pat | pat |  |

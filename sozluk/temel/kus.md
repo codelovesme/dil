@@ -5,7 +5,7 @@
 - **Anlam:** Kuş.
 - **İngilizce:** bird
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kuş](../kok/kuş.md) | türkçe | 0.85 (*kuş*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~189 milyon (%97, *kuş*) | *kuĺ |
-| [kanat](../kok/kanat.md) | türkçe | -0.41 (*kanatlı*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~90 milyon (%46, *kanatlı*) | *kanat |
-| [kötör](../kok/kötör.md) | türkçe | -0.40 (*kötör*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kötör*) |  |
-| [kayăk](../kok/kayăk.md) | türkçe | -0.38 (*kayăk*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kayăk*) |  |
+| [kuş](../kok/kuş.md) | türkçe | 0.83 (*kuş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~189 milyon (%97, *kuş*) | *kuĺ |
+| [kanat](../kok/kanat.md) | türkçe | -0.41 (*kanatlı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~91 milyon (%47, *kanattuu*) | *kanat |
+| [kötör](../kok/kötör.md) | türkçe | -0.39 (*kötör*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kötör*) |  |
+| [kayăk](../kok/kayăk.md) | türkçe | -0.37 (*kayăk*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kayăk*) |  |
 
 **Büyük topluluklarda *kuş* biçiminin anlaşılırlığı:** Çuvaşça %0, Karaçay-Malkarca %0, Kırgızca %0, Sahaca %0, Başkurtça %92, Kazakça %92, Türkmence %92, Tatarca %92, Karakalpakça %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Kırım Tatarcası %100, Kumukça %100, Sibirya Tatarcası %100, Özbekçe %100, Uygurca %100, Tuvaca %100.
 
@@ -75,10 +75,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuş | kuş | kuş | kuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | kuş ↑ | kuş ↑ | kuş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | kuş ↑ | kuş ↑ | kuş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | kuş | *kanatlı* (kanat) | kuş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | kuş | *kuş* (kuş) | kuş | kuş |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *kanatlı* (kanat) | *kanatlı* (kanat) | kuş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *kuş* (kuş) | *kuş* (kuş) | kuş | kuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuş | kuş | kuş | kuş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | *kanatlı* (kanat) | kanatlı | *kanatlı* (kanat) | kanatlı |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kanatlı | kanatlı | *kanatlı* (kanat) | kanatlı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kanatlı | kanatlı | kanatlı | kanatlı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kuş | kus | kus |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | kus | kus | kus | kus |

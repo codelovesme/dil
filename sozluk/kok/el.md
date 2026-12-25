@@ -17,6 +17,7 @@
 | [ülke, yurt](../temel/ulke.md) | En çok topluluğun kullandığı | el | el |
 | [halk, topluluk](../temel/halk.md) | Ana Türkçe tahmini | el | el |
 | [köy](../temel/koy-yerlesim.md) | Ana Türkçe tahmini | el | el |
+| [ülke, yurt](../temel/ulke.md) | Ana Türkçe tahmini | el | el |
 | [halk, topluluk](../temel/halk.md) | En çok kişinin anladığı | el | el |
 | [ülke, yurt](../temel/ulke.md) | En çok kişinin anladığı | el | el |
 

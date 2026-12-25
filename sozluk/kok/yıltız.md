@@ -9,6 +9,12 @@
 - **Etimoloji:** Ana Türkçe *yïltïz; Eski Türkçe yıltız. Özbekçe ildiz, Güney Sibirya çıltıs, Sahaca silis.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [kök](../temel/kok-bitki.md) | Ana Türkçe tahmini | yıltız | yıltız |
+
 ## Kapsam
 
 **seviye 0 · diller 27/40 · ağızlar 1/89 · duraklar 1/7 · tanık 8 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓3 ◐5**

@@ -5,14 +5,14 @@
 - **Anlam:** Öfke duymak.
 - **İngilizce:** be angry
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **aççiklan** | aççıklan | [açığ](../kok/açığ.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **övkele** | övkele | [öpkele](../kok/öpkele.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kakı** | kakı | [kakı](../kok/kakı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **öfkelen** | öfkelen | [öpkele](../kok/öpkele.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [öpkele](../kok/öpkele.md) (seviye 0), [kız-fiil](../kok/kız-fiil.md) (seviye 0), [açığ](../kok/açığ.md) (seviye 0), [kakı](../kok/kakı.md) (seviye 0), [şilĕ](../kok/şilĕ.md) (seviye 0), [siñir](../kok/siñir.md) (seviye 0), [kıyın](../kok/kıyın.md) (seviye 0), [çam](../kok/çam.md) (seviye 0), [terik](../kok/terik.md) (seviye 0), [ğazab](../kok/ğazab.md) (seviye 0), [hirs](../kok/hirs.md) (seviye 0), [kahr](../kok/kahr.md) (seviye 0), [cin](../kok/cin.md) (seviye 0), [xorada](../kok/xorada.md) (seviye 0) |
 
@@ -23,12 +23,12 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [öpkele](../kok/öpkele.md) | türkçe | -0.11 (*üpkeleş*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~139 milyon (%72, *öfkelen*) |  |
-| [kız-fiil](../kok/kız-fiil.md) | türkçe | -0.24 (*kız*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~139 milyon (%72, *kız*) | *kï̄ŕ- |
-| [açığ](../kok/açığ.md) | türkçe | 0.17 (*aççiklan*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~137 milyon (%70, *acıklan*) | *ačïg |
-| [kakı](../kok/kakı.md) | türkçe | -0.23 (*kakı*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~99 milyon (%51, *kakı*) | *KAkɨ- |
+| [kız-fiil](../kok/kız-fiil.md) | türkçe | -0.26 (*kız*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *kız*) | *kï̄ŕ- |
+| [açığ](../kok/açığ.md) | türkçe | 0.18 (*aççiklan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~137 milyon (%70, *acıklan*) | *ačïg |
+| [kakı](../kok/kakı.md) | türkçe | -0.24 (*kakı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~97 milyon (%50, *kakı*) | *KAkɨ- |
 | [şilĕ](../kok/şilĕ.md) | türkçe | -0.34 (*şillen*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şillen*) |  |
-| [siñir](../kok/siñir.md) | türkçe | -0.42 (*sinirlen*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%71, *sinirlen*) |  |
-| [kıyın](../kok/kıyın.md) | türkçe | -0.42 (*kıyaxan*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *kıyaxan*) | *Kɨ̄jn |
+| [siñir](../kok/siñir.md) | türkçe | -0.42 (*sinirlen*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%72, *sinirlen*) |  |
+| [kıyın](../kok/kıyın.md) | türkçe | -0.42 (*kıyaxan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *kıyaxan*) | *Kɨ̄jn |
 | [çam](../kok/çam.md) | belirsiz | seçilemez | | | | *čAm |
 | [terik](../kok/terik.md) | belirsiz | seçilemez | | | |  |
 | [ğazab](../kok/ğazab.md) | alıntı:ar | seçilemez | | | |  |
@@ -51,11 +51,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | aççiklan | övkele | öfkelen |  |
-| &nbsp;&nbsp;**Oğur kolu** | *şillen* (şilĕ) | üpkeleş | *şillen* (şilĕ) |  |
+| **Türk dilleri** | aççiklan | kakı | öfkelen |  |
+| &nbsp;&nbsp;**Oğur kolu** | *şillen* (şilĕ) | *üpkeleş* (öpkele) | *şillen* (şilĕ) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şillen | *şillen* (şilĕ) | şillen | şillen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şillen | şillen | şillen | şillen |
-| &nbsp;&nbsp;**Ortak Türkçe** | aççiklan | *kakı* (kakı) | öfkelen |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | aççiklan | kakı | öfkelen |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | aççiklan ↑ | kakı ↑ | öfkelen ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | aççiklan ↑ | kakı ↑ | öfkelen ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *öfkelen* (öpkele) | kakı | öfkelen |  |

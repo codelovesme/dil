@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [yardım (et-)](../temel/yardim.md) | En çok topluluğun kullandığı | kömak | **kömek** |
+| [yardım (et-)](../temel/yardim.md) | En çok topluluğun kullandığı | kömäk | **kömek** |
 | [yardım (et-)](../temel/yardim.md) | Ana Türkçe tahmini | kömek | kömek |
 | [yardım (et-)](../temel/yardim.md) | En çok kişinin anladığı | kömek | kömek |
 

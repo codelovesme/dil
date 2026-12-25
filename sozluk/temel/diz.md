@@ -5,7 +5,7 @@
 - **Anlam:** Diz.
 - **İngilizce:** knee
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tiz](../kok/tiz.md) | türkçe | 0.81 (*tiz*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~178 milyon (%92, *tiz*) | *tiŕ |
-| [tobık](../kok/tobık.md) | türkçe | -0.24 (*tobuk*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~100 milyon (%52, *tobuk*) | *tobïk |
+| [tiz](../kok/tiz.md) | türkçe | 0.82 (*tiz*) | Başkurtça %0 | Ana Türkçe (2 hat) | ~178 milyon (%92, *tiz*) | *tiŕ |
+| [tobık](../kok/tobık.md) | türkçe | -0.25 (*tobuk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~103 milyon (%53, *tobuk*) | *tobïk |
 
 **Büyük topluluklarda *tiz* biçiminin anlaşılırlığı:** Başkurtça %0, Kumukça %0, Karaçay-Malkarca %0, Sahaca %0, Çuvaşça %55, Tuvaca %67, Karakalpakça %81, Türkmence %83, Tatarca %88, Kazakça %88, Kırgızca %88, Türkiye Türkçesi %92, Gagavuzca %92, Azerbaycan Türkçesi %92, Kırım Tatarcası %100, Sibirya Tatarcası %100, Özbekçe %100, Uygurca %100.
 

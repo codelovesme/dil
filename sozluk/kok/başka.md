@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [başka](../temel/baska.md) | En çok topluluğun kullandığı | başka | başka |
-| [başka](../temel/baska.md) | Ana Türkçe tahmini | başka | başka |
 | [başka](../temel/baska.md) | En çok kişinin anladığı | başka | başka |
 
 ## Kapsam

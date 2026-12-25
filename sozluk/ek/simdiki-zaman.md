@@ -5,7 +5,7 @@
 - **Anlam:** Şimdiki zaman eki (alıyor). Kollar farklı yapılar kullanır.
 - **İngilizce:** present tense suffix
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %50 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-yor](../kok/ek-yor.md) | türkçe | -0.41 (*ıyor*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%71, *ıyor*) |  |
-| [ek-ır-aze](../kok/ek-ır-aze.md) | türkçe | -0.41 (*ır*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *ır*) |  |
-| [ek-yar-tuk](../kok/ek-yar-tuk.md) | türkçe | -0.38 (*yar*) | Çuvaşça %0 | Türkmence (1 hat) | ~91 milyon (%47, *yar*) |  |
-| [ek-er-gag](../kok/ek-er-gag.md) | türkçe | -0.44 (*êr*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~105 milyon (%54, *êr*) |  |
-| [ek-a-simdi](../kok/ek-a-simdi.md) | türkçe | 0.44 (*a*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~134 milyon (%69, *a*) | *-A |
-| [ek-yap](../kok/ek-yap.md) | türkçe | -0.36 (*yap*) | Çuvaşça %0 | Özbekçe (1 hat) | ~99 milyon (%51, *yap*) |  |
-| [ek-ivat](../kok/ek-ivat.md) | türkçe | -0.39 (*ivat*) | Çuvaşça %0 | Uygurca (1 hat) | ~99 milyon (%51, *ivat*) |  |
-| [ek-at-chv](../kok/ek-at-chv.md) | türkçe | -0.33 (*at*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *at*) |  |
+| [ek-yor](../kok/ek-yor.md) | türkçe | -0.41 (*ıyor*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%72, *ıyor*) |  |
+| [ek-ır-aze](../kok/ek-ır-aze.md) | türkçe | -0.41 (*ır*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *ır*) |  |
+| [ek-yar-tuk](../kok/ek-yar-tuk.md) | türkçe | -0.38 (*yar*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *yar*) |  |
+| [ek-er-gag](../kok/ek-er-gag.md) | türkçe | -0.45 (*êr*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~110 milyon (%57, *êr*) |  |
+| [ek-a-simdi](../kok/ek-a-simdi.md) | türkçe | 0.45 (*a*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~137 milyon (%71, *a*) | *-A |
+| [ek-yap](../kok/ek-yap.md) | türkçe | -0.36 (*yap*) | Çuvaşça %0 | Özbekçe (1 hat) | ~100 milyon (%52, *yap*) |  |
+| [ek-ivat](../kok/ek-ivat.md) | türkçe | -0.37 (*ivat*) | Çuvaşça %0 | Uygurca (1 hat) | ~98 milyon (%51, *ivat*) |  |
+| [ek-at-chv](../kok/ek-at-chv.md) | türkçe | -0.32 (*at*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *at*) |  |
 
 **Büyük topluluklarda *a* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Uygurca %62, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Sahaca %100.
 

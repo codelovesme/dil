@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [çürü-](../temel/curu.md) | En çok topluluğun kullandığı | çiri | çiri |
+| [çürü-](../temel/curu.md) | En çok topluluğun kullandığı | çir | çir |
 | [çürü-](../temel/curu.md) | Ana Türkçe tahmini | çürü | çürü |
 | [çürü-](../temel/curu.md) | En çok kişinin anladığı | çürü | çürü |
 

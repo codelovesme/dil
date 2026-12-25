@@ -5,14 +5,14 @@
 - **Anlam:** Başka bir hâle gelmek, başkalaşmak.
 - **İngilizce:** change (intransitive)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %56 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **özger** | özger | [özger](../kok/özger.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **özger** | özger | [özger](../kok/özger.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tegşil** | tegşil | [tegiş](../kok/tegiş.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **degiş** | degiş | [tegiş](../kok/tegiş.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tegiş](../kok/tegiş.md) (seviye 0), [özger](../kok/özger.md) (seviye 0), [adna](../kok/adna.md) (seviye 0), [alış](../kok/alış.md) (seviye 0), [almaş](../kok/almaş.md) (seviye 0), [üytge](../kok/üytge.md) (seviye 0), [kubul](../kok/kubul.md) (seviye 0), [ularıy](../kok/ularıy.md) (seviye 0) |
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tegiş](../kok/tegiş.md) | türkçe | -0.07 (*degiş*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~147 milyon (%76, *degiş*) | *teg- |
-| [özger](../kok/özger.md) | türkçe | 0.27 (*özger*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~119 milyon (%62, *özgär*) |  |
+| [tegiş](../kok/tegiş.md) | türkçe | -0.09 (*degiş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~145 milyon (%75, *degiş*) | *teg- |
+| [özger](../kok/özger.md) | türkçe | 0.28 (*özger*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~119 milyon (%61, *özgär*) |  |
 | [adna](../kok/adna.md) | türkçe | seçilemez | | | |  |
-| [alış](../kok/alış.md) | türkçe | -0.18 (*alışın*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~99 milyon (%51, *alışın*) |  |
+| [alış](../kok/alış.md) | türkçe | -0.19 (*alışın*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~102 milyon (%52, *alışın*) |  |
 | [almaş](../kok/almaş.md) | belirsiz | seçilemez | | | |  |
 | [üytge](../kok/üytge.md) | belirsiz | seçilemez | | | |  |
 | [kubul](../kok/kubul.md) | belirsiz | seçilemez | | | |  |
@@ -41,14 +41,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | özger | özger | degiş |  |
+| **Türk dilleri** | özger | tegşil | degiş |  |
 | &nbsp;&nbsp;**Oğur kolu** | *ulşăn* (alış) | *ulşăn* (alış) | *ulşăn* (alış) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | ulşăn | ulşăn | ulşăn | ulşăn |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ulşăn | ulşăn | ulşăn | ulşăn |
-| &nbsp;&nbsp;**Ortak Türkçe** | özger | özger | degiş |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | özger ↑ | özger ↑ | degiş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | özger ↑ | özger ↑ | degiş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *degiş* (tegiş) | *degiş* (tegiş) | değiş |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | özger | tegşil | degiş |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | özger ↑ | tegşil ↑ | degiş ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | özger ↑ | tegşil ↑ | degiş ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *degiş* (tegiş) | degiş | değiş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | değiş | değiş | değiş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | değiş | değiş | değiş |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | değiş | değiş | değiş | değiş |
@@ -67,7 +67,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | degiş | özger | degiş | üytge |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | degiş ↑ | degiş ↑ | degiş ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | degiş ↑ | degiş ↑ | değiş ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | üzgär | özger | *özger* (özger) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | özger | *özger* (özger) | *özger* (özger) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | üzgär | üzgär | üzgär |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | üzgär | üzgär | üzgär | üzgär |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | üzgär | üzgär | üzgär | üzgär |
@@ -100,14 +100,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | özgör | özgör | özgör | özgör |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | öskör | öskör | öskör | öskör |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öskör | öskör | öskör | öskör |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | özgar | özgar | *özgar* (özger) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | özgar | *özgar* (özger) | *özgar* (özger) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | özgar | özgar | özgar | özgar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | özgar | özgar | özgar | özgar |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | özgär | *tegiş* (tegiş) | özgär |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | özgär | *özgär* (özger) | özgär | özgär |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | özgär | özgär | özgär | özgär |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | özgär ↑ | tegiş ↑ | özgär ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ösker | ösker | *ösker* (özger) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | ösker | *ösker* (özger) | *ösker* (özger) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | ösker ↑ | ösker ↑ | ösker ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | ösker ↑ | ösker ↑ | ösker ↑ | ularıy |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ösker ↑ | ösker ↑ | ösker ↑ | ularıy |

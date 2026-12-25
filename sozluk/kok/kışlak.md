@@ -8,12 +8,6 @@
 - **Etimoloji:** kışla- 'kışı geçirmek' fiilinden (Clauson; Wiktionary, qishloq).
 - **En eski tanık:** 11. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [köy](../temel/koy-yerlesim.md) | En çok kişinin anladığı | kişlok | **kişlök** |
-
 ## Kapsam
 
 **seviye 0 · diller 22/40 · ağızlar 0/89 · duraklar 1/7 · tanık 7 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓3 ◑1 ◐3**

@@ -5,7 +5,7 @@
 - **Anlam:** Öksürmek.
 - **İngilizce:** cough
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yötel](../kok/yötel.md) | türkçe | 0.36 (*yötäl*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~118 milyon (%61, *yötäl*) | *yötel |
-| [öksür](../kok/öksür.md) | türkçe | 0.16 (*öskür*) | Tatarca %0 | Ana Türkçe (2 hat) | ~151 milyon (%78, *öksür*) |  |
+| [yötel](../kok/yötel.md) | türkçe | 0.39 (*yötäl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~121 milyon (%62, *yötkür*) | *yötel |
+| [öksür](../kok/öksür.md) | türkçe | 0.14 (*öskür*) | Tatarca %0 | Ana Türkçe (2 hat) | ~151 milyon (%78, *öksür*) |  |
 
 **Büyük topluluklarda *yötäl* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Tuvaca %72, Sahaca %73, Karaçay-Malkarca %77, Kumukça %81, Tatarca %83, Kırgızca %88, Kazakça %90, Karakalpakça %90, Başkurtça %95, Özbekçe %95, Uygurca %100.
 

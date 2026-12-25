@@ -5,7 +5,7 @@
 - **Anlam:** Ortaya bir şey koymak, üretmek (genel et- için et kavramına bakın).
 - **İngilizce:** make
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yap](../kok/yap.md) | türkçe | -0.35 (*yap*) | Çuvaşça %0 | Oğuz kolu (2 hat) | ~139 milyon (%71, *yap*) | *yap- |
-| [yasa](../kok/yasa.md) | türkçe | 0.08 (*yasa*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~121 milyon (%62, *yasa*) | *yasa- |
-| [kıl](../kok/kıl.md) | türkçe | -0.16 (*kıl*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~110 milyon (%57, *kil*) | *kïl- |
-| [işle](../kok/işle.md) | türkçe | -0.28 (*işle*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~73 milyon (%38, *eşlä*) |  |
-| [oñor](../kok/oñor.md) | türkçe | -0.39 (*oñor*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *oñor*) |  |
+| [yap](../kok/yap.md) | türkçe | -0.36 (*yap*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *yap*) | *yap- |
+| [yasa](../kok/yasa.md) | türkçe | 0.10 (*yasa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~123 milyon (%63, *yasa*) | *yasa- |
+| [kıl](../kok/kıl.md) | türkçe | -0.12 (*kıl*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~109 milyon (%56, *kil*) | *kïl- |
+| [işle](../kok/işle.md) | türkçe | -0.29 (*işle*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~77 milyon (%40, *eşlä*) |  |
+| [oñor](../kok/oñor.md) | türkçe | -0.38 (*oñor*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *oñor*) |  |
 | [tu](../kok/tu.md) | türkçe | -0.34 (*tu*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tu*) |  |
-| [et](../kok/et.md) | türkçe | -0.18 (*et*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~124 milyon (%64, *et*) | *ẹt- |
+| [et](../kok/et.md) | türkçe | -0.19 (*et*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~123 milyon (%64, *et*) | *ẹt- |
 
 - ⚠ **Canlandırma:** *yasa* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

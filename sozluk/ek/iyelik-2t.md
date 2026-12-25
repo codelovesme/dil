@@ -5,7 +5,7 @@
 - **Anlam:** İkinci tekil kişi iyelik eki (senin …).
 - **İngilizce:** 2sg possessive
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-ıñ](../kok/ek-ıñ.md) | türkçe | 0.83 (*ñ*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~173 milyon (%89, *n*) | *-(I)ŋ |
-| [ek-u](../kok/ek-u.md) | türkçe | -0.36 (*u*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *u*) |  |
+| [ek-ıñ](../kok/ek-ıñ.md) | türkçe | 0.82 (*ñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~173 milyon (%89, *n*) | *-(I)ŋ |
+| [ek-u](../kok/ek-u.md) | türkçe | -0.35 (*u*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *u*) |  |
 
 **Büyük topluluklarda *ñ* biçiminin anlaşılırlığı:** Çuvaşça %0, Gagavuzca %75, Azerbaycan Türkçesi %75, Türkiye Türkçesi %75, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Sahaca %100, Tuvaca %100.
 

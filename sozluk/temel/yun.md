@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yuñ](../kok/yuñ.md) | türkçe | 0.83 (*yuñ*) | Sahaca %0 | Ana Türkçe (2 hat) | ~177 milyon (%91, *yun*) | *yuŋ |
-| [tük](../kok/tük.md) | türkçe | -0.16 (*tük*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~73 milyon (%37, *tük*) | *tüŕ |
+| [yuñ](../kok/yuñ.md) | türkçe | 0.82 (*yuñ*) | Sahaca %0 | Ana Türkçe (2 hat) | ~177 milyon (%91, *yun*) | *yuŋ |
+| [tük](../kok/tük.md) | türkçe | -0.15 (*tük*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~71 milyon (%37, *tük*) | *tüŕ |
 | [paşm](../kok/paşm.md) | alıntı:fa | seçilemez | | | |  |
 
 - ⚠ Halaçça'daki *yuñ* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
@@ -44,7 +44,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | yuñ | yuñ ↑ | yuñ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | yuñ | yuñ | yuñ | yuñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yuñ | yuñ | yün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | yün | yun | yün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | yun | yun | yün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | yün | yün | yün |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | yün | yün | yün | yün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yün | yün | yün | yün |

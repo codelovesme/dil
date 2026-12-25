@@ -9,6 +9,12 @@
 - **Etimoloji:** Ortak Türkçe *esen (Wiktionary). Clauson Farsça āsān 'kolay' ile karıştırılmaması gerektiğini söyler. Bugün çoğu dilde 'sağ salim, hayatta' ya da selam sözü.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [sağlıklı, sağ](../temel/saglikli.md) | Ana Türkçe tahmini | esen | esen |
+
 ## Kapsam
 
 **seviye 0 · diller 25/40 · ağızlar 0/89 · duraklar 5/7 · tanık 16 (kaynaklı %100) · kaynak 5 · yabancı kayıt 1 · denetim ✓3 ◐13**

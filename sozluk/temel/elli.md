@@ -36,7 +36,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | allă | allă | allă |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | allă | allă | allă | allă |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | allă | allă | allă | allă |
-| &nbsp;&nbsp;**Ortak Türkçe** | elli | ellig | elli |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | ellik | ellig | elli |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | ällig | ällig | ällig |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ällig | ällig | ällig | ällig |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | elli | elli | elli |  |
@@ -86,7 +86,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | elli | elli | elli | elli |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | ille | ille | ille | ille |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ille | ille | ille | ille |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | ölü | elüü | elüü |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | elüü | elüü | elüü |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | elüü | elüü | elüü | elüü |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | elüü | elüü | elüü | elüü |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ölü | ölü | ölü | ölü |

@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tirsgek](../kok/tirsgek.md) | türkçe | 0.58 (*tirsek*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~173 milyon (%89, *tirsek*) | *tīrsgäk |
-| [çıkanak](../kok/çıkanak.md) | türkçe | -0.15 (*şığanak*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~92 milyon (%48, *şıganak*) | *čïkanak |
+| [tirsgek](../kok/tirsgek.md) | türkçe | 0.53 (*tirsek*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~173 milyon (%89, *tirsek*) | *tīrsgäk |
+| [çıkanak](../kok/çıkanak.md) | türkçe | -0.14 (*şığanak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~95 milyon (%49, *şıganak*) | *čïkanak |
 | [çavsa](../kok/çavsa.md) | belirsiz | seçilemez | | | |  |
 | [toñonok](../kok/toñonok.md) | belirsiz | seçilemez | | | |  |
 | [ārenc](../kok/ārenc.md) | alıntı:fa | seçilemez | | | |  |
 | [zäñgiçä](../kok/zäñgiçä.md) | belirsiz | seçilemez | | | |  |
 | [cäynäk](../kok/cäynäk.md) | belirsiz | seçilemez | | | |  |
-| [bilek](../kok/bilek.md) | türkçe | -0.48 (*bilek*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~17 milyon (%9, *bilek*) |  |
+| [bilek](../kok/bilek.md) | türkçe | -0.49 (*bilek*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~50 milyon (%26, *bilek*) |  |
 | [lokot](../kok/lokot.md) | alıntı:ru | seçilemez | | | |  |
 
 - ⚠ Halaçça'daki *tirsgek* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
@@ -57,7 +57,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | dirsek | dirsek | dirsek | dirsek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dirsek | dirsek | dirsek | dirsek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | dirsek ↑ | dirsek ↑ | dirsek ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | dirseg | dirsäk | dirsäk |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | dirsäk | dirsäk | dirsäk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | dirsäk | dirsäk | dirsäk | dirsäk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dirsäk | dirsäk | dirsäk | dirsäk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | dirseg | dirseg | dirseg | dirseg |

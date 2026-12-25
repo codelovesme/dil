@@ -9,12 +9,6 @@
 - **Etimoloji:** Ana Türkçe *üle- 'bölmek, dağıtmak' (Wiktionary). Bugün çoğunlukla işteş üleş- biçimiyle; Sahacada günlük kelime.
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [böl-](../temel/bol-fiil.md) | Ana Türkçe tahmini | üle | üle |
-
 ## Kapsam
 
 **seviye 0 · diller 24/40 · ağızlar 0/89 · duraklar 5/7 · tanık 25 (kaynaklı %100) · kaynak 7 · yabancı kayıt 2 · denetim ✓9 ◐16**

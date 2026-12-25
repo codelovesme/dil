@@ -23,9 +23,9 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [yaz-mevsim](../kok/yaz-mevsim.md) | türkçe | 0.67 (*yaz*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~132 milyon (%68, *yaz*) | *yāŕ |
-| [yay](../kok/yay.md) | türkçe | -0.49 (*yay*) | Çuvaşça %0 | Nogayca (1 hat) | ~45 milyon (%23, *yay*) | *yāy |
+| [yay](../kok/yay.md) | türkçe | -0.49 (*yay*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~47 milyon (%24, *yay*) | *yāy |
 | [bahar](../kok/bahar.md) | alıntı:fa | seçilemez | | | |  |
-| [köktem](../kok/köktem.md) | türkçe | -0.45 (*köktem*) | Çuvaşça %0 | Kazakça (1 hat) | ~84 milyon (%44, *köktem*) |  |
+| [köktem](../kok/köktem.md) | türkçe | -0.45 (*köktem*) | Çuvaşça %0 | Kazakça (1 hat) | ~90 milyon (%47, *köktem*) |  |
 
 **Büyük topluluklarda *yaz* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Irak Türkmencesi %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Özbekçe %0, Uygurca %0, Çuvaşça %54, Sahaca %69, Gagavuzca %75, Kumukça %75, Tuvaca %75, Karaçay-Malkarca %92, Sibirya Tatarcası %92, Kırgızca %92, Azerbaycan Türkçesi %100, Kaşkayca %100, Türkmence %100, Tatarca %100, Başkurtça %100.
 

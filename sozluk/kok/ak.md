@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [ak](../temel/ak.md) | En çok topluluğun kullandığı | ak | ak |
-| [ak](../temel/ak.md) | Ana Türkçe tahmini | ak | ak |
 | [ak](../temel/ak.md) | En çok kişinin anladığı | ak | ak |
 
 ## Kapsam

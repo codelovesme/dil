@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [iyi](../temel/iyi.md) | En çok topluluğun kullandığı | yakşı | yakşı |
-| [iyi](../temel/iyi.md) | Ana Türkçe tahmini | yakşı | yakşı |
 | [iyi](../temel/iyi.md) | En çok kişinin anladığı | yaxşı | **yakşı** |
 
 ## Kapsam

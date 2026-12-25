@@ -5,14 +5,14 @@
 - **Anlam:** Birinin gelmesini istemek.
 - **İngilizce:** call, summon
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %54 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %55 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **çağır** | çağır | [çağır](../kok/çağır.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **ünde** | ünde | [ünde](../kok/ünde.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **okı** | okı | [okı](../kok/okı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **çağır** | çağır | [çağır](../kok/çağır.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [çağır](../kok/çağır.md) (seviye 0), [ünde](../kok/ünde.md) (seviye 0), [okı](../kok/okı.md) (seviye 0), [däş](../kok/däş.md) (seviye 0), [çĕn](../kok/çĕn.md) (seviye 0), [yıxăr](../kok/yıxăr.md) (seviye 0), [ıñır-çağır](../kok/ıñır-çağır.md) (seviye 0), [çala-davet](../kok/çala-davet.md) (seviye 0), [davet](../kok/davet.md) (seviye 0), [taklif](../kok/taklif.md) (seviye 0) |
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [çağır](../kok/çağır.md) | türkçe | 0.64 (*çağır*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~185 milyon (%95, *çağır*) |  |
-| [ünde](../kok/ünde.md) | türkçe | -0.24 (*ünde*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~32 milyon (%17, *ünde*) |  |
-| [okı](../kok/okı.md) | türkçe | -0.27 (*uguy*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~0 milyon (%0, *uguy*) | *okï- |
+| [çağır](../kok/çağır.md) | türkçe | 0.63 (*çağır*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~185 milyon (%95, *çağır*) |  |
+| [ünde](../kok/ünde.md) | türkçe | -0.24 (*ünde*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~34 milyon (%18, *ünde*) |  |
+| [okı](../kok/okı.md) | türkçe | -0.27 (*uguy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *uguy*) | *okï- |
 | [däş](../kok/däş.md) | belirsiz | seçilemez | | | |  |
 | [çĕn](../kok/çĕn.md) | belirsiz | seçilemez | | | |  |
 | [yıxăr](../kok/yıxăr.md) | belirsiz | seçilemez | | | |  |
@@ -41,13 +41,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | çağır | ünde | çağır |  |
-| &nbsp;&nbsp;**Oğur kolu** | çağır ↑ | ünde ↑ | çağır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çağır ↑ | ünde ↑ | çağır ↑ | çĕn |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çağır ↑ | ünde ↑ | çağır ↑ | çĕn |
-| &nbsp;&nbsp;**Ortak Türkçe** | çağır | ünde | çağır |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | çağır ↑ | ünde ↑ | çağır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | çağır ↑ | ünde ↑ | çağır ↑ |  |
+| **Türk dilleri** | çağır | okı | çağır |  |
+| &nbsp;&nbsp;**Oğur kolu** | çağır ↑ | okı ↑ | çağır ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | çağır ↑ | okı ↑ | çağır ↑ | çĕn |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çağır ↑ | okı ↑ | çağır ↑ | çĕn |
+| &nbsp;&nbsp;**Ortak Türkçe** | çakır | *ünde* (ünde) | çağır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | çakır ↑ | ünde ↑ | çağır ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | çakır ↑ | ünde ↑ | çağır ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | çağır | *çığır* (çağır) | çağır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | çağır | çağır | çağır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | çağır | çağır | çağır |  |
@@ -73,7 +73,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çakır | çakır | çakır | çakır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | sakır | sakır | sakır | sakır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sakır | sakır | sakır | sakır |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | çağır | çakır | çağır |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | çakır | çakır | çağır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | çağır | çağır | çağır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | çağır | çağır | çağır | çağır |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | çağır | çağır | çağır | çağır |

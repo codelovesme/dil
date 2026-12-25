@@ -9,6 +9,12 @@
 - **Etimoloji:** Ana Türkçe *ïsïr-. Türkiye Türkçesinde ve Sibirya dillerinde (Tuva, Hakas ızır-, Saha ıtır-).
 - **En eski tanık:** 11. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [ısır-](../temel/isir.md) | Ana Türkçe tahmini | ısır | ısır |
+
 ## Kapsam
 
 **seviye 0 · diller 28/40 · ağızlar 0/89 · duraklar 4/7 · tanık 12 (kaynaklı %100) · kaynak 13 · yabancı kayıt 2 · denetim ✓4 ◑3 ◐5**

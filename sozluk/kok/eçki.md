@@ -14,7 +14,8 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [keçi](../temel/keci.md) | En çok topluluğun kullandığı | äçki | **eçki** |
-| [keçi](../temel/keci.md) | En çok kişinin anladığı | eçki | eçki |
+| [keçi](../temel/keci.md) | Ana Türkçe tahmini | äçkü | äçkü |
+| [keçi](../temel/keci.md) | En çok kişinin anladığı | äçki | **eçki** |
 
 ## Kapsam
 

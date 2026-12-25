@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [kaç-](../temel/kac-fiil.md) | En çok topluluğun kullandığı | kaç | kaç |
+| [kaç-](../temel/kac-fiil.md) | Ana Türkçe tahmini | kaç | kaç |
 | [kaç-](../temel/kac-fiil.md) | En çok kişinin anladığı | kaç | kaç |
 
 ## Kapsam

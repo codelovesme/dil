@@ -13,7 +13,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [ısır-](../temel/isir.md) | En çok topluluğun kullandığı | tişle | tişle |
-| [ısır-](../temel/isir.md) | Ana Türkçe tahmini | tişle | tişle |
 | [ısır-](../temel/isir.md) | En çok kişinin anladığı | tişle | tişle |
 
 ## Kapsam

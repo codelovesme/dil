@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yüz-ad](../kok/yüz-ad.md) | türkçe | 0.75 (*yüz*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~182 milyon (%94, *yüz*) | *yüŕ |
-| [bet](../kok/bet.md) | türkçe | 0.23 (*bet*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~135 milyon (%70, *bet*) |  |
+| [yüz-ad](../kok/yüz-ad.md) | türkçe | 0.72 (*yüz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~182 milyon (%94, *yüz*) | *yüŕ |
+| [bet](../kok/bet.md) | türkçe | 0.22 (*bet*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~149 milyon (%77, *bet*) |  |
 | [çıray](../kok/çıray.md) | alıntı:mn | seçilemez | | | |  |
 | [mäñiz](../kok/mäñiz.md) | türkçe | -0.40 (*meñzi*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~55 milyon (%28, *meñzi*) |  |
-| [alın](../kok/alın.md) | türkçe | -0.43 (*arın*) | Çuvaşça %0 | Sayan (2 hat) | ~43 milyon (%22, *arın*) | *alïn |
-| [öñ-renk](../kok/öñ-renk.md) | türkçe | -0.48 (*öñ*) | Çuvaşça %0 | Karakalpakça (1 hat) | ~44 milyon (%23, *öñ*) | *öŋ |
+| [alın](../kok/alın.md) | türkçe | -0.42 (*arın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~34 milyon (%18, *alın*) | *alïn |
+| [öñ-renk](../kok/öñ-renk.md) | türkçe | -0.48 (*öñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~44 milyon (%23, *öñ*) | *öŋ |
 | [surat](../kok/surat.md) | alıntı:ar | seçilemez | | | |  |
 | [sıfat](../kok/sıfat.md) | alıntı:ar | seçilemez | | | |  |
 | [sıma](../kok/sıma.md) | alıntı:ar | seçilemez | | | |  |

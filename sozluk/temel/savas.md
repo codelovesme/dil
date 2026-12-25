@@ -5,7 +5,7 @@
 - **Anlam:** İki topluluğun silahlı çatışması.
 - **İngilizce:** war
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %66 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [savaş](../kok/savaş.md) | türkçe | -0.19 (*savaş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~141 milyon (%73, *savaş*) | *saba- |
-| [uruş](../kok/uruş.md) | türkçe | 0.24 (*uruş*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~113 milyon (%58, *uruş*) | *ur- |
-| [sokuş](../kok/sokuş.md) | türkçe | -0.15 (*sogış*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~95 milyon (%49, *sogıs*) | *sok- |
+| [savaş](../kok/savaş.md) | türkçe | -0.20 (*savaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~141 milyon (%73, *savaş*) | *saba- |
+| [uruş](../kok/uruş.md) | türkçe | 0.26 (*uruş*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~114 milyon (%59, *uruş*) | *ur- |
+| [sokuş](../kok/sokuş.md) | türkçe | -0.16 (*sogış*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~98 milyon (%50, *sogıs*) | *sok- |
 | [süñüş](../kok/süñüş.md) | türkçe | seçilemez | | | |  |
 | [tokış](../kok/tokış.md) | türkçe | seçilemez | | | |  |
-| [yağı](../kok/yağı.md) | türkçe | -0.27 (*çaa*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~71 milyon (%37, *du*) | *yagï |
-| [çerig](../kok/çerig.md) | türkçe | -0.38 (*serii*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *serii*) | *čerig |
-| [döyüş](../kok/döyüş.md) | türkçe | -0.49 (*döyüş*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~28 milyon (%14, *döyüş*) | *tȫg- |
+| [yağı](../kok/yağı.md) | türkçe | -0.27 (*çaa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~69 milyon (%36, *du*) | *yagï |
+| [çerig](../kok/çerig.md) | türkçe | -0.38 (*serii*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *serii*) | *čerig |
+| [döyüş](../kok/döyüş.md) | türkçe | -0.49 (*döyüş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~28 milyon (%14, *döyüş*) | *tȫg- |
 | [harb](../kok/harb.md) | alıntı:ar | seçilemez | | | |  |
 | [cenk](../kok/cenk.md) | alıntı:fa | seçilemez | | | |  |
 | [dayın](../kok/dayın.md) | alıntı:mn | seçilemez | | | |  |

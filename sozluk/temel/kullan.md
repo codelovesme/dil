@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeyi bir iş için kullanmak.
 - **İngilizce:** use
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %42 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %43 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -23,8 +23,8 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [kullan](../kok/kullan.md) | türkçe | 0.51 (*kullan*) | Azerbaycan Türkçesi %0 | Ortak Türkçe (3 hat) | ~179 milyon (%92, *kullan*) |  |
-| [işlet](../kok/işlet.md) | türkçe | 0.00 (*işlät*) | Türkiye Türkçesi %0 | Ortak Türkçe (4 hat) | ~110 milyon (%57, *işlät*) |  |
-| [tutun](../kok/tutun.md) | türkçe | -0.33 (*tutun*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~23 milyon (%12, *tutın*) |  |
+| [işlet](../kok/işlet.md) | türkçe | 0.03 (*işlät*) | Türkiye Türkçesi %0 | Ortak Türkçe (4 hat) | ~114 milyon (%59, *işlät*) |  |
+| [tutun](../kok/tutun.md) | türkçe | -0.32 (*tutun*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~23 milyon (%12, *tutın*) |  |
 | [ulan](../kok/ulan.md) | belirsiz | seçilemez | | | |  |
 | [istifadä](../kok/istifadä.md) | alıntı:ar | seçilemez | | | |  |
 | [paydalan](../kok/paydalan.md) | alıntı:ar | seçilemez | | | |  |
@@ -82,15 +82,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | işlet | işlet | işlet | işlet |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | işlet ↑ | işlet ↑ | işlet ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | işlet ↑ | işlet ↑ | işlet ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | koldan | koldan | koldan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kollan | koldan | koldan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | koldan | koldan | koldan | koldan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koldan | koldan | koldan | koldan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | kollan | kollan | kollan | kollan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kollan | kollan | kollan | kollan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | kullan | kullan | kullan | kullan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kullan | kullan | kullan | kullan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | koldan ↑ | koldan ↑ | koldan ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koldan ↑ | koldan ↑ | koldan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | kollan ↑ | koldan ↑ | koldan ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kollan ↑ | koldan ↑ | koldan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | koldon | koldon | koldon |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | koldon | koldon | koldon | koldon |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | koldon | koldon | koldon | koldon |

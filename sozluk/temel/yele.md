@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yal](../kok/yal.md) | türkçe | 0.96 (*yal*) | Uygurca %0 | Ana Türkçe (2 hat) | ~167 milyon (%86, *yal*) | *yāl |
+| [yal](../kok/yal.md) | türkçe | 0.94 (*yal*) | Uygurca %0 | Ana Türkçe (2 hat) | ~167 milyon (%86, *yal*) | *yāl |
 | [yayla-yele](../kok/yayla-yele.md) | belirsiz | seçilemez | | | |  |
 | [griva](../kok/griva.md) | alıntı:ru | seçilemez | | | |  |
 | [töñ-yele](../kok/töñ-yele.md) | belirsiz | seçilemez | | | |  |
 | [çitkä](../kok/çitkä.md) | belirsiz | seçilemez | | | |  |
-| [kıl-yele](../kok/kıl-yele.md) | türkçe | -0.49 (*kıl*) | Çuvaşça %0 | Fuyu Kırgızcası (1 hat) | ~0 milyon (%0, *kıl*) |  |
+| [kıl-yele](../kok/kıl-yele.md) | türkçe | -0.49 (*kıl*) | Çuvaşça %0 | Fuyu Kırgızcası (1 hat) | ~5 milyon (%2, *kıl*) |  |
 
 - ⚠ Halaçça'daki *yal* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 

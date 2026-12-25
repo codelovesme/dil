@@ -5,7 +5,7 @@
 - **Anlam:** Yatarken başın altına konan yumuşak eşya.
 - **İngilizce:** pillow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yastuk](../kok/yastuk.md) | türkçe | 1.04 (*yastık*) | Tatarca %0 | Ana Türkçe (2 hat) | ~186 milyon (%96, *yastık*) | *yaŕtuk |
+| [yastuk](../kok/yastuk.md) | türkçe | 1.03 (*yastık*) | Tatarca %0 | Ana Türkçe (2 hat) | ~186 milyon (%96, *yastık*) | *yaŕtuk |
 | [mendär](../kok/mendär.md) | belirsiz | seçilemez | | | |  |
 | [balış](../kok/balış.md) | alıntı:fa | seçilemez | | | |  |
 | [poduşka](../kok/poduşka.md) | alıntı:ru | seçilemez | | | |  |

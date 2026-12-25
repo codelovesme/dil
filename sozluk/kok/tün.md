@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [gece](../temel/gece.md) | En çok topluluğun kullandığı | tün | tün |
+| [gece](../temel/gece.md) | Ana Türkçe tahmini | tün | tün |
 
 ## Kapsam
 

@@ -5,7 +5,7 @@
 - **Anlam:** Başkasının malını gizlice almak, hırsızlık etmek.
 - **İngilizce:** steal
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [oğurla](../kok/oğurla.md) | türkçe | 0.87 (*oğurla*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *oğurla*) | *ogrï |
-| [çal-fiil](../kok/çal-fiil.md) | türkçe | -0.26 (*çal*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~149 milyon (%77, *çal*) | *čal- |
+| [oğurla](../kok/oğurla.md) | türkçe | 0.89 (*oğurla*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *oğurla*) | *ogrï |
+| [çal-fiil](../kok/çal-fiil.md) | türkçe | -0.28 (*çal*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~149 milyon (%77, *çal*) | *čal- |
 
 - ⚠ *çal-fiil* kökünün anlamı bu kavrama sonradan kaymış: asıl anlam 'vurmak, yere çalmak' (Clauson; StarLing); Eski Türkçede 'hırsızlık' anlamı yok. Asıl anlamı bu olan bir aday varken Ana Türkçe tahmininde yarışmaz.
 

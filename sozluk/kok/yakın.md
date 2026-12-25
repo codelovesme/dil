@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [yakın](../temel/yakin.md) | En çok topluluğun kullandığı | yakın | yakın |
+| [yakın](../temel/yakin.md) | Ana Türkçe tahmini | yakın | yakın |
 | [yakın](../temel/yakin.md) | En çok kişinin anladığı | yakın | yakın |
 
 ## Kapsam

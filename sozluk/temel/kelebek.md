@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kepelek](../kok/kepelek.md) | türkçe | 0.72 (*kübäläk*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~169 milyon (%87, *kelebek*) | *käpäläk |
+| [kepelek](../kok/kepelek.md) | türkçe | 0.70 (*kübäläk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~169 milyon (%87, *kelebek*) | *käpäläk |
 | [lıax](../kok/lıax.md) | belirsiz | seçilemez | | | |  |
-| [ürümeççi](../kok/ürümeççi.md) | türkçe | -0.44 (*ürümeççi*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *ürümeççi*) |  |
+| [ürümeççi](../kok/ürümeççi.md) | türkçe | -0.43 (*ürümeççi*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *ürümeççi*) |  |
 | [örbekey](../kok/örbekey.md) | belirsiz | seçilemez | | | |  |
 | [lörüö](../kok/lörüö.md) | belirsiz | seçilemez | | | |  |
 | [lĕpĕş](../kok/lĕpĕş.md) | belirsiz | seçilemez | | | |  |
@@ -71,7 +71,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kübäläk | kübäläk | kübäläk | kübäläk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | kübäläk | kübäläk | kübäläk | kübäläk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kübäläk | kübäläk | kübäläk | kübäläk |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | köbelek | göbelekke | köbelek |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | göbelekke | göbelekke | köbelek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | köbelek | köbelek | köbelek |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | köbelek | köbelek | köbelek | köbelek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | köbelek | köbelek | köbelek | köbelek |

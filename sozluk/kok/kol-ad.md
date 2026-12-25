@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [el](../temel/el.md) | En çok topluluğun kullandığı | kol | kol |
+| [el](../temel/el.md) | Ana Türkçe tahmini | kol | kol |
 | [el](../temel/el.md) | En çok kişinin anladığı | kol | kol |
 
 ## Kapsam

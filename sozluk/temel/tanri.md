@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **täñri** | teñri | [teñri](../kok/teñri.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **teñri** | teñri | [teñri](../kok/teñri.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tenri** | tenri | [teñri](../kok/teñri.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **tañrı** | tañrı | [teñri](../kok/teñri.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [teñri](../kok/teñri.md) (seviye 0), [allāh](../kok/allāh.md) (seviye 0), [xudāy](../kok/xudāy.md) (seviye 0), [burkan](../kok/burkan.md) (seviye 0), [rab](../kok/rab.md) (seviye 0), [hak](../kok/hak.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [teñri](../kok/teñri.md) | türkçe | 0.29 (*täñri*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~146 milyon (%75, *tenri*) | *teŋri |
+| [teñri](../kok/teñri.md) | türkçe | 0.29 (*täñri*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *tañrı*) | *teŋri |
 | [allāh](../kok/allāh.md) | alıntı:ar | seçilemez | | | |  |
 | [xudāy](../kok/xudāy.md) | alıntı:fa | seçilemez | | | |  |
 | [burkan](../kok/burkan.md) | alıntı:mn | seçilemez | | | |  |
@@ -39,13 +39,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | täñri | teñri | tenri |  |
+| **Türk dilleri** | täñri | teñri | tañrı |  |
 | &nbsp;&nbsp;**Oğur kolu** | tură | tură | tură |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | tură | tură | tură | tură |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tură | tură | tură | tură |
-| &nbsp;&nbsp;**Ortak Türkçe** | täñri | teñri | tenri |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | täñri ↑ | teñri ↑ | tenri ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | täñri ↑ | teñri ↑ | tenri ↑ | älla |
+| &nbsp;&nbsp;**Ortak Türkçe** | täñri | teñri | tañrı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | täñri ↑ | teñri ↑ | tañrı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | täñri ↑ | teñri ↑ | tañrı ↑ | älla |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | tañrı | tanrı | tanrı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | tanrı | tanrı | tanrı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | tanrı | tanrı | tanrı |  |
@@ -65,7 +65,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tañrı | tañrı | tañrı | huday |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | tañrı ↑ | tañrı ↑ | tañrı ↑ | xuda |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | tañrı ↑ | tanrı ↑ | tanrı ↑ | huda |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | täñre | tengri | tenri |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | täñre | tengri | teyri |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | täñre | täñre | täñre |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | täñre | täñre | täñre | xoday |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | täñre | täñre | täñre | xoday |

@@ -5,7 +5,7 @@
 - **Anlam:** Uzun kuyruklu, küçük kemirgen hayvan.
 - **İngilizce:** mouse
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %89 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %90 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sıçgan](../kok/sıçgan.md) | türkçe | 0.77 (*sıçan*) | Sahaca %0 | Ana Türkçe (2 hat) | ~157 milyon (%81, *sıçan*) | *sïčgan |
-| [küsgü](../kok/küsgü.md) | türkçe | -0.27 (*küske*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~55 milyon (%29, *küskӓ*) | *küskü |
+| [sıçgan](../kok/sıçgan.md) | türkçe | 0.75 (*sıçan*) | Sahaca %0 | Ana Türkçe (2 hat) | ~157 milyon (%81, *sıçan*) | *sïčgan |
+| [küsgü](../kok/küsgü.md) | türkçe | -0.26 (*küske*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~55 milyon (%28, *küskӓ*) | *küskü |
 | [fare](../kok/fare.md) | alıntı:ar | seçilemez | | | |  |
 | [kutuyax](../kok/kutuyax.md) | belirsiz | seçilemez | | | |  |
 | [geme](../kok/geme.md) | belirsiz | seçilemez | | | |  |
@@ -71,7 +71,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tıçkan | tıçkan | tıçkan | tıçkan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | sıskan | sıskan | sıskan | sıskan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sıskan | sıskan | sıskan | sıskan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | sıçan | sıçan | çıçkan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | çıçxan | sıçan | çıçkan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | sıçan | sıçan | sıçan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | sıçan | sıçan | sıçan | sıçan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sıçan | sıçan | sıçan | sıçan |

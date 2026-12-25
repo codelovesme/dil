@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [baka](../kok/baka.md) | türkçe | 0.98 (*baka*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~180 milyon (%93, *kurbaka*) | *bāka |
+| [baka](../kok/baka.md) | türkçe | 0.97 (*baka*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~180 milyon (%93, *kurbaka*) | *bāka |
 | [şapa](../kok/şapa.md) | alıntı:ru | seçilemez | | | |  |
 | [tälmäryen](../kok/tälmäryen.md) | belirsiz | seçilemez | | | |  |
 
@@ -49,7 +49,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | kurbaa | kurbaa | kurbaa | kurbaa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kurbaa | kurbaa | kurbaa | kurbaa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | kurbağa ↑ | kurbağa ↑ | kurbağa ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | kolbaka | kolbaka | kurbağa |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | kurbağa | kolbaka | kurbağa |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | kurbağa | kurbağa | kurbağa | kurbağa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kurbağa | kurbağa | kurbağa | kurbağa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | kolbaka | kolbaka | kolbaka | kolbaka |

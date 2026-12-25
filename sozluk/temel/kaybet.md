@@ -5,7 +5,7 @@
 - **Anlam:** Elindekini bulamaz olmak, yitirmek.
 - **İngilizce:** lose
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %54 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %56 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yitür](../kok/yitür.md) | türkçe | 0.37 (*yitir*) | Tatarca %0 | Ana Türkçe (2 hat) | ~123 milyon (%63, *yitir*) | *jit- |
-| [yokat](../kok/yokat.md) | türkçe | 0.16 (*şuxat*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~114 milyon (%59, *yokat*) |  |
+| [yitür](../kok/yitür.md) | türkçe | 0.36 (*yitir*) | Tatarca %0 | Ana Türkçe (2 hat) | ~123 milyon (%64, *yitir*) | *jit- |
+| [yokat](../kok/yokat.md) | türkçe | 0.17 (*şuxat*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~113 milyon (%58, *yokat*) |  |
 | [ıçğın](../kok/ıçğın.md) | türkçe | seçilemez | | | |  |
-| [yod](../kok/yod.md) | türkçe | -0.39 (*cuy*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~101 milyon (%52, *coy*) | *jod- |
+| [yod](../kok/yod.md) | türkçe | -0.40 (*cuy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~105 milyon (%54, *coy*) | *jod- |
 | [kaybet](../kok/kaybet.md) | alıntı:ar | seçilemez | | | |  |
 | [tas-kayıp](../kok/tas-kayıp.md) | belirsiz | seçilemez | | | |  |
 

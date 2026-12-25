@@ -8,12 +8,6 @@
 - **Etimoloji:** ün 'ses' + -de- (Clauson). Uygur, Karahanlı, Kuman, Harezm, Çağatay ve Eski Anadolu metinlerinde çağırmak, davet etmek için yaygın kelime. Bugün çoğu dilde seyrek ya da 'ses çıkarmak, çağrıda bulunmak' anlamında.
 - **En eski tanık:** 9. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [çağır-](../temel/cagir.md) | Ana Türkçe tahmini | ünde | ünde |
-
 ## Kapsam
 
 **seviye 0 · diller 18/40 · ağızlar 0/89 · duraklar 6/7 · tanık 12 (kaynaklı %100) · kaynak 6 · yabancı kayıt 2 · denetim ◑4 ◐8**

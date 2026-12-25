@@ -9,6 +9,12 @@
 - **Etimoloji:** Ana Türkçe *bul- 'bulmak'. Clauson'a göre eski dönemde (Göktürkçeden Çağataycaya) yaygın; bugün Türkiye, Gagauz, Halaç dillerinde ve Sahada asıl 'bulmak' fiili, öbür dillerde yerini tap- almış.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [bul-](../temel/bul.md) | En çok kişinin anladığı | bul | bul |
+
 ## Kapsam
 
 **seviye 0 · diller 30/40 · ağızlar 1/89 · duraklar 5/7 · tanık 16 (kaynaklı %100) · kaynak 12 · yabancı kayıt 2 · denetim ✓10 ◐6**

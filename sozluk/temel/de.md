@@ -5,7 +5,7 @@
 - **Anlam:** Söylemek, demek.
 - **İngilizce:** say
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ayt](../kok/ayt.md) | türkçe | 0.39 (*ayt*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~139 milyon (%71, *ayt*) | *ayt- |
+| [ayt](../kok/ayt.md) | türkçe | 0.38 (*ayt*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~142 milyon (%73, *ayt*) | *ayt- |
 | [te](../kok/te.md) | türkçe | 0.07 (*te*) | Türkmence %0 | Ana Türkçe (2 hat) | ~158 milyon (%81, *de*) | *tē- |
-| [çooxta](../kok/çooxta.md) | türkçe | -0.45 (*çooxta*) | Çuvaşça %0 | Hakasça (1 hat) | ~15 milyon (%8, *çooxta*) |  |
+| [çooxta](../kok/çooxta.md) | türkçe | -0.45 (*çooxta*) | Çuvaşça %0 | Hakasça (1 hat) | ~14 milyon (%7, *çooxta*) |  |
 | [çugaala](../kok/çugaala.md) | alıntı:mn | seçilemez | | | |  |
-| [haay](../kok/haay.md) | türkçe | -0.44 (*haay*) | Çuvaşça %0 | Halaçça (1 hat) | ~64 milyon (%33, *haay*) |  |
+| [haay](../kok/haay.md) | türkçe | -0.44 (*haay*) | Çuvaşça %0 | Halaçça (1 hat) | ~68 milyon (%35, *haay*) |  |
 
 **Büyük topluluklarda *ayt* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Kumukça %0, Sahaca %0, Tuvaca %0, Başkurtça %92, Uygurca %92, Tatarca %92, Sibirya Tatarcası %92, Türkmence %100, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100.
 
@@ -40,10 +40,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Oğur kolu** | *te* (te) | te | te |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | te | te | te | te |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | te | te | te | te |
-| &nbsp;&nbsp;**Ortak Türkçe** | ayt | *ayt* (ayt) | de |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | ayt | te | de |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *haay* (haay) | *haay* (haay) | *haay* (haay) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | haay | haay | haay | haay |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *de* (te) | *de* (te) | de |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *de* (te) | de | de |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | de | de | de |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | de | de | de |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | de | de | de | de |
@@ -62,7 +62,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ayt | ayt | ayt | ayt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | ayt ↑ | ayt ↑ | ayt ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | de ↑ | de ↑ | de ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | ayt | ayt | *ayt* (ayt) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | ayt | *ayt* (ayt) | *ayt* (ayt) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | äyt | äyt | äyt |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | äyt | äyt | äyt | äyt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | äyt | äyt | äyt | äyt |
@@ -96,14 +96,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ayt | ayt | ayt | ayt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ayt | ayt | ayt | ayt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ayt | ayt | ayt | ayt |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | ayt | ayt | *ayt* (ayt) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | ayt | *ayt* (ayt) | *ayt* (ayt) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | ayt | ayt | ayt | ayt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ayt | ayt | ayt | ayt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | eyt | eyt | eyt |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | eyt | eyt | eyt | eyt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | eyt | eyt | eyt | eyt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | eyt ↑ | eyt ↑ | eyt ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *de* (te) | *die* (te) | de |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *de* (te) | die | de |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | die | die | die |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | die | die | die | die |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | die | die | die | die |

@@ -5,7 +5,7 @@
 - **Anlam:** Bir yerin içinden, yanından ya da öte yanına gitmek.
 - **İngilizce:** pass, cross
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [keç](../kok/keç.md) | türkçe | 0.52 (*keç*) | Tatarca %0 | Ana Türkçe (2 hat) | ~152 milyon (%78, *käç*) | *käč- |
-| [öt](../kok/öt.md) | türkçe | 0.34 (*öt*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~131 milyon (%67, *öt*) | *öt- |
-| [ert](../kok/ert.md) | türkçe | -0.18 (*ert*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~43 milyon (%22, *ert*) | *ẹrt- |
-| [uz-geç](../kok/uz-geç.md) | türkçe | -0.26 (*uz*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~73 milyon (%37, *uz*) | *oz- |
-| [aş](../kok/aş.md) | türkçe | -0.30 (*aş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~44 milyon (%23, *aş*) | *āĺ- |
+| [keç](../kok/keç.md) | türkçe | 0.52 (*keç*) | Tatarca %0 | Ana Türkçe (2 hat) | ~151 milyon (%78, *käç*) | *käč- |
+| [öt](../kok/öt.md) | türkçe | 0.35 (*öt*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~132 milyon (%68, *öt*) | *öt- |
+| [ert](../kok/ert.md) | türkçe | -0.17 (*ert*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~10 milyon (%5, *ert*) | *ẹrt- |
+| [uz-geç](../kok/uz-geç.md) | türkçe | -0.27 (*uz*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~77 milyon (%40, *uz*) | *oz- |
+| [aş](../kok/aş.md) | türkçe | -0.29 (*aş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~46 milyon (%24, *aş*) | *āĺ- |
 
 - ⚠ Halaçça'daki *keç* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.
 

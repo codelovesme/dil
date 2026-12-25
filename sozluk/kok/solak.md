@@ -9,12 +9,6 @@
 - **Etimoloji:** Kaşgarlı'nın Kıpçakça saydığı solak 'dalak' ile Çuvaşça sula aynı sözdür (Clauson s. 826; Fedotov, СУЛА maddesi; Wiktionary). Clauson sol 'sol yan' sözünden türetir; talak ile bağ kuran görüş de vardır (Räsänen s. 427). Kaynağımız Çuvaşça biçimi 'суда' diye yazar; Fedotov ve Wiktionary 'сула' verdiği için bu bir yazım yanlışı görünür.
 - **En eski tanık:** 11. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [dalak](../temel/dalak.md) | Ana Türkçe tahmini | solak | solak |
-
 ## Kapsam
 
 **seviye 0 · diller 1/40 · ağızlar 0/89 · duraklar 1/7 · tanık 2 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓2**

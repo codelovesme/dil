@@ -5,7 +5,7 @@
 - **Anlam:** İş yapabilme yeteneği; kuvvet.
 - **İngilizce:** strength, power
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [küç](../kok/küç.md) | türkçe | 0.99 (*küç*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~175 milyon (%90, *küç*) | *kǖč |
+| [küç](../kok/küç.md) | türkçe | 0.99 (*küç*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~175 milyon (%90, *küç*) | *kǖč |
 | [kuvvet](../kok/kuvvet.md) | alıntı:ar | seçilemez | | | |  |
 | [hal-güç](../kok/hal-güç.md) | alıntı:ar | seçilemez | | | |  |
 | [derman](../kok/derman.md) | alıntı:fa | seçilemez | | | |  |
 | [văy](../kok/văy.md) | belirsiz | seçilemez | | | |  |
-| [erk](../kok/erk.md) | türkçe | -0.39 (*erk*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~35 milyon (%18, *erk*) | *erk |
+| [erk](../kok/erk.md) | türkçe | -0.39 (*erk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~35 milyon (%18, *erk*) | *erk |
 
 **Büyük topluluklarda *küç* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkmence %81, Sahaca %81, Azerbaycan Türkçesi %83, Başkurtça %83, Kumukça %92, Kazakça %92, Özbekçe %92, Tuvaca %92, Türkiye Türkçesi %92, Gagavuzca %92, Tatarca %92, Karakalpakça %92, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kırgızca %100, Uygurca %100.
 

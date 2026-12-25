@@ -16,6 +16,7 @@
 | [erken](../temel/erken.md) | En çok topluluğun kullandığı | erte | erte |
 | [sabah](../temel/sabah.md) | En çok topluluğun kullandığı | erten | erten |
 | [yarın](../temel/yarin.md) | En çok topluluğun kullandığı | erten | erten |
+| [erken](../temel/erken.md) | Ana Türkçe tahmini | erte | erte |
 | [sabah](../temel/sabah.md) | Ana Türkçe tahmini | erte | erte |
 | [sabah](../temel/sabah.md) | En çok kişinin anladığı | erten | erten |
 

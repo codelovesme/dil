@@ -9,6 +9,12 @@
 - **Etimoloji:** Ana Türkçe *ẹčä 'abla, anne'. Sibirya dillerinde ve Salarcada 'anne' (iye, ice, ihe).
 - **En eski tanık:** 9. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [abla](../temel/abla.md) | Ana Türkçe tahmini | eçe | eçe |
+
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 3/7 · tanık 15 (kaynaklı %100) · kaynak 10 · yabancı kayıt 0 · denetim ✓5 ◐10**

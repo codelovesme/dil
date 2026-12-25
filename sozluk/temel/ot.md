@@ -5,7 +5,7 @@
 - **Anlam:** Ot, çimen.
 - **İngilizce:** grass
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %82 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ot-bitki](../kok/ot-bitki.md) | türkçe | 0.29 (*ot*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~178 milyon (%92, *ot*) | *ōt |
-| [ölen](../kok/ölen.md) | türkçe | -0.16 (*üläñ*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~110 milyon (%57, *ölen*) | *ölä-ŋ |
-| [çöp](../kok/çöp.md) | türkçe | -0.31 (*çöp*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *şöp*) |  |
+| [ot-bitki](../kok/ot-bitki.md) | türkçe | 0.31 (*ot*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~178 milyon (%92, *ot*) | *ōt |
+| [ölen](../kok/ölen.md) | türkçe | -0.19 (*üläñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~112 milyon (%58, *ölen*) | *ölä-ŋ |
+| [çöp](../kok/çöp.md) | türkçe | -0.31 (*çöp*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~93 milyon (%48, *çöp*) |  |
 | [kurăk](../kok/kurăk.md) | türkçe | -0.37 (*kurăk*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kurăk*) |  |
 
 **Büyük topluluklarda *ot* biçiminin anlaşılırlığı:** Çuvaşça %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Özbekçe %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Kumukça %100, Uygurca %100, Sahaca %100, Tuvaca %100.

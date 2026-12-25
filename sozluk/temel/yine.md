@@ -5,27 +5,27 @@
 - **Anlam:** Bir kez daha; yeniden.
 - **İngilizce:** again
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **yana** | yana | [yana](../kok/yana.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tağı** | tağı | [takı](../kok/takı.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yana** | yana | [yana](../kok/yana.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **yana** | yana | [yana](../kok/yana.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [yana](../kok/yana.md) (seviye 0), [takı](../kok/takı.md) (seviye 0), [kayta](../kok/kayta.md) (seviye 0), [yañı](../kok/yañı.md) (seviye 0), [basa](../kok/basa.md) (seviye 0), [tekrar](../kok/tekrar.md) (seviye 0), [kabat-yine](../kok/kabat-yine.md) (seviye 0), [emie](../kok/emie.md) (seviye 0), [kallex](../kok/kallex.md) (seviye 0), [entda](../kok/entda.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yana](../kok/yana.md) | türkçe | 0.45 (*yana*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~164 milyon (%85, *yana*) | *yana |
-| [takı](../kok/takı.md) | türkçe | 0.13 (*tağı*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~106 milyon (%55, *dağı*) | *takï |
-| [kayta](../kok/kayta.md) | türkçe | -0.21 (*kayta*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~85 milyon (%44, *kayta*) |  |
-| [yañı](../kok/yañı.md) | türkçe | -0.28 (*yañıdan*) | Türkmence %0 | Ana Türkçe (2 hat) | ~79 milyon (%41, *yeniden*) | *yaŋï |
+| [yana](../kok/yana.md) | türkçe | 0.44 (*yana*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~164 milyon (%85, *yana*) | *yana |
+| [takı](../kok/takı.md) | türkçe | 0.12 (*tağı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~108 milyon (%56, *dağı*) | *takï |
+| [kayta](../kok/kayta.md) | türkçe | -0.19 (*kayta*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~90 milyon (%47, *kayta*) |  |
+| [yañı](../kok/yañı.md) | türkçe | -0.28 (*şĕnĕren*) | Türkmence %0 | Ana Türkçe (2 hat) | ~78 milyon (%40, *yeniden*) | *yaŋï |
 | [basa](../kok/basa.md) | belirsiz | seçilemez | | | |  |
 | [tekrar](../kok/tekrar.md) | alıntı:ar | seçilemez | | | |  |
 | [kabat-yine](../kok/kabat-yine.md) | belirsiz | seçilemez | | | |  |
@@ -43,14 +43,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | yana | tağı | yana |  |
+| **Türk dilleri** | yana | yana | yana |  |
 | &nbsp;&nbsp;**Oğur kolu** | *şĕnĕren* (yañı) | *şĕnĕren* (yañı) | *şĕnĕren* (yañı) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şĕnĕren | şĕnĕren | şĕnĕren | kallex |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şĕnĕren | şĕnĕren | şĕnĕren | kallex |
-| &nbsp;&nbsp;**Ortak Türkçe** | yana | tağı | yana |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *takı* (takı) | takı | *takı* (takı) |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | yana | yana | yana |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | *takı* (takı) | *takı* (takı) | *takı* (takı) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | takı | takı | takı | takı |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yene | *yenä* (yana) | yine |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | yene | yenä | yine |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | yenä | yenä | yine |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | yine | *daha* (takı) | yine |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | yine | *yine* (yana) | yine | yine |
@@ -69,7 +69,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yene | yene | yene | yene |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | yene ↑ | yene ↑ | yene ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | nene | nene | nene | nene |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *tağı* (takı) | *yana* (yana) | *tağı* (takı) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | *tağı* (takı) | yana | *tağı* (takı) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *yänä* (yana) | *kaytadan* (kayta) | *yänä* (yana) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | yänä | *yänä* (yana) | yänä | yänä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yänä | yänä | yänä | yänä |
@@ -102,14 +102,14 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dağı | dağı | dağı | dağı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | yañıdañ | *yañıdañ* (yañı) | *yañıdañ* (yañı) | baza |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yañıdañ | yañıdañ | yañıdañ | baza |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yana | *yana* (yana) | yana |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | yana | yana | yana |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | yana | yana | yana | yana |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yana | yana | yana | yana |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | yänä | *kayta* (kayta) | yänä |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yänä | *yänä* (yana) | yänä | yänä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yänä | yänä | yänä | yänä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yänä ↑ | kayta ↑ | yänä ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *dağı* (takı) | dağı | *dağı* (takı) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *dağı* (takı) | *dağı* (takı) | *dağı* (takı) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | dağı ↑ | dağı ↑ | dağı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | dağı ↑ | dağı ↑ | dağı ↑ | emie |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | dağı ↑ | dağı ↑ | dağı ↑ | emie |

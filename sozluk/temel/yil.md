@@ -5,7 +5,7 @@
 - **Anlam:** Yıl.
 - **İngilizce:** year
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %77 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yıl](../kok/yıl.md) | türkçe | 1.11 (*yıl*) | Çuvaşça %71 | Ana Türkçe (2 hat) | ~181 milyon (%94, *yıl*) | *yïl |
+| [yıl](../kok/yıl.md) | türkçe | 1.10 (*yıl*) | Çuvaşça %71 | Ana Türkçe (2 hat) | ~181 milyon (%94, *yıl*) | *yïl |
 
 **Büyük topluluklarda *yıl* biçiminin anlaşılırlığı:** Çuvaşça %71, Azerbaycan Türkçesi %75, Uygurca %83, Sahaca %83, Tuvaca %83, Kazakça %92, Özbekçe %92, Karaçay-Malkarca %92, Karakalpakça %92, Kırgızca %92, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Sibirya Tatarcası %100.
 

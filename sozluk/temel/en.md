@@ -5,7 +5,7 @@
 - **Anlam:** Sıfatın ve zarfın önünde üstünlük bildiren söz (en büyük, en çok).
 - **İngilizce:** most (superlative)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eñ](../kok/eñ.md) | türkçe | 0.88 (*eñ*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~172 milyon (%89, *eñ*) | *äŋ |
+| [eñ](../kok/eñ.md) | türkçe | 0.87 (*eñ*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~172 milyon (%89, *eñ*) | *äŋ |
 | [çi](../kok/çi.md) | belirsiz | seçilemez | | | |  |
 | [saamay](../kok/saamay.md) | alıntı:ru | seçilemez | | | |  |
 | [orduk](../kok/orduk.md) | belirsiz | seçilemez | | | |  |

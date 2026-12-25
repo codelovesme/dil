@@ -22,15 +22,15 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tişi](../kok/tişi.md) | türkçe | -0.26 (*tişiriw*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~87 milyon (%45, *tişiriw*) | *tiĺi |
+| [tişi](../kok/tişi.md) | türkçe | -0.25 (*tişiriw*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%45, *tişiriw*) | *tiĺi |
 | [katun](../kok/katun.md) | alıntı:sogd | seçilemez | | | |  |
-| [karı](../kok/karı.md) | türkçe | -0.44 (*karı*) | Çuvaşça %0 | Gagavuzca (1 hat) | ~105 milyon (%54, *karı*) | *karï |
-| [ipçi](../kok/ipçi.md) | türkçe | -0.44 (*ipçi kizi*) | Çuvaşça %0 | Hakasça (1 hat) | ~15 milyon (%8, *ipçi kizi*) |  |
-| [üy](../kok/üy.md) | türkçe | -0.45 (*üy kiji*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~67 milyon (%34, *üy kiji*) |  |
-| [xĕrarăm](../kok/xĕrarăm.md) | türkçe | -0.33 (*xĕrarăm*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *xĕrarăm*) |  |
-| [xereejen](../kok/xereejen.md) | türkçe | -0.40 (*xereejen*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *xereejen*) |  |
-| [kohrhınak](../kok/kohrhınak.md) | türkçe | -0.49 (*kohrhınak*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *kohrhınak*) |  |
-| [säjdığ](../kok/säjdığ.md) | türkçe | -0.44 (*säjdığ*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%37, *säjdığ*) |  |
+| [karı](../kok/karı.md) | türkçe | -0.45 (*karı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~110 milyon (%57, *karı*) | *karï |
+| [ipçi](../kok/ipçi.md) | türkçe | -0.44 (*ipçi kizi*) | Çuvaşça %0 | Hakasça (1 hat) | ~14 milyon (%7, *ipçi kizi*) |  |
+| [üy](../kok/üy.md) | türkçe | -0.45 (*üy kiji*) | Çuvaşça %0 | Güney Altayca (1 hat) | ~68 milyon (%35, *üy kiji*) |  |
+| [xĕrarăm](../kok/xĕrarăm.md) | türkçe | -0.32 (*xĕrarăm*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *xĕrarăm*) |  |
+| [xereejen](../kok/xereejen.md) | türkçe | -0.39 (*xereejen*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *xereejen*) |  |
+| [kohrhınak](../kok/kohrhınak.md) | türkçe | -0.49 (*kohrhınak*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *kohrhınak*) |  |
+| [säjdığ](../kok/säjdığ.md) | türkçe | -0.43 (*säjdığ*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *säjdığ*) |  |
 
 - ⚠ **Canlandırma:** *tişi* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

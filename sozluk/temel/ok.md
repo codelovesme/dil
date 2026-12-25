@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ok](../kok/ok.md) | türkçe | 0.85 (*ok*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~181 milyon (%93, *ok*) | *ok |
-| [soğan-ok](../kok/soğan-ok.md) | türkçe | -0.31 (*sogon*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *soon*) | *sagun |
+| [ok](../kok/ok.md) | türkçe | 0.84 (*ok*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~181 milyon (%93, *ok*) | *ok |
+| [soğan-ok](../kok/soğan-ok.md) | türkçe | -0.31 (*sogon*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~69 milyon (%36, *soon*) | *sagun |
 | [cebe](../kok/cebe.md) | alıntı:mn | seçilemez | | | |  |
 | [onoğos](../kok/onoğos.md) | belirsiz | seçilemez | | | |  |
 | [sadak](../kok/sadak.md) | alıntı:mn | seçilemez | | | |  |
-| [şĕmren](../kok/şĕmren.md) | türkçe | -0.42 (*şĕmren*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *şĕmren*) |  |
+| [şĕmren](../kok/şĕmren.md) | türkçe | -0.41 (*şĕmren*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%0, *şĕmren*) |  |
 | [tīr](../kok/tīr.md) | alıntı:fa | seçilemez | | | |  |
 
 **Büyük topluluklarda *ok* biçiminin anlaşılırlığı:** Karaçay-Malkarca %0, Sahaca %44, Kazakça %50, Kırgızca %50, Tuvaca %50, Çuvaşça %56, Azerbaycan Türkçesi %88, Irak Türkmencesi %88, Tatarca %88, Başkurtça %88, Özbekçe %88, Sibirya Tatarcası %91, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karakalpakça %100, Uygurca %100.

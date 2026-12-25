@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [arpa](../kok/arpa.md) | türkçe | 1.03 (*arpa*) | Sahaca %0 | Ana Türkçe (2 hat) | ~193 milyon (%100, *arpa*) | *arpa |
-| [aş-arpa](../kok/aş-arpa.md) | türkçe | -0.43 (*aşlık*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~60 milyon (%31, *aş*) |  |
+| [arpa](../kok/arpa.md) | türkçe | 1.02 (*arpa*) | Sahaca %0 | Ana Türkçe (2 hat) | ~193 milyon (%100, *arpa*) | *arpa |
+| [aş-arpa](../kok/aş-arpa.md) | türkçe | -0.44 (*aşlık*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~60 milyon (%31, *aş*) |  |
 | [keltehe](../kok/keltehe.md) | belirsiz | seçilemez | | | |  |
 | [köçe](../kok/köçe.md) | belirsiz | seçilemez | | | |  |
 | [pezık-sokpa](../kok/pezık-sokpa.md) | belirsiz | seçilemez | | | |  |

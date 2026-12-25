@@ -12,7 +12,6 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [öfkelen-, kız-](../temel/ofkelen.md) | Ana Türkçe tahmini | övkele | övkele |
 | [öfkelen-, kız-](../temel/ofkelen.md) | En çok kişinin anladığı | öfkelen | öfkelen |
 
 ## Kapsam

@@ -5,7 +5,7 @@
 - **Anlam:** İkinci tekil kişi eki (yüklemde: öğretmensin, gelirsin).
 - **İngilizce:** 2sg personal ending
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %50 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
+- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 0/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-sıñ](../kok/ek-sıñ.md) | türkçe | 0.72 (*sın*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~177 milyon (%91, *sın*) | *-sIŋ |
-| [ek-ăn-chv](../kok/ek-ăn-chv.md) | türkçe | -0.32 (*ăn*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ăn*) |  |
+| [ek-sıñ](../kok/ek-sıñ.md) | türkçe | 0.71 (*sın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~177 milyon (%91, *sın*) | *-sIŋ |
+| [ek-ăn-chv](../kok/ek-ăn-chv.md) | türkçe | -0.31 (*ăn*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ăn*) |  |
 
 **Büyük topluluklarda *sın* biçiminin anlaşılırlığı:** Çuvaşça %0, Karaçay-Malkarca %71, Karakalpakça %79, Başkurtça %83, Sahaca %83, Azerbaycan Türkçesi %88, Kumukça %88, Özbekçe %88, Uygurca %88, Kırım Tatarcası %92, Kazakça %92, Tatarca %92, Kırgızca %92, Türkiye Türkçesi %100, Gagavuzca %100.
 

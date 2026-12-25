@@ -9,6 +9,12 @@
 - **Etimoloji:** Eski Türkçe erŋek 'parmak' (Clauson s. 234; Wilkens; Räsänen s. 47). Bugün Tofaca, Soyotça ve Duhacada yaşar.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [parmak](../temel/parmak.md) | Ana Türkçe tahmini | erñek | erñek |
+
 ## Kapsam
 
 **seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 2/7 · tanık 5 (kaynaklı %100) · kaynak 3 · yabancı kayıt 0 · denetim ✓2 ◐3**

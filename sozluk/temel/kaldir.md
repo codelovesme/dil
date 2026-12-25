@@ -5,7 +5,7 @@
 - **Anlam:** Aşağıdan yukarı almak, yükseltmek.
 - **İngilizce:** lift
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kötür](../kok/kötür.md) | türkçe | 0.72 (*kötür*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~136 milyon (%70, *köter*) | *köt(ü)r- |
-| [kaldur](../kok/kaldur.md) | türkçe | -0.21 (*kaldır*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~144 milyon (%74, *kaldır*) | *kạl(ï)- |
+| [kötür](../kok/kötür.md) | türkçe | 0.72 (*kötür*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *köter*) | *köt(ü)r- |
+| [kaldur](../kok/kaldur.md) | türkçe | -0.21 (*galdır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~145 milyon (%75, *kaldır*) | *kạl(ï)- |
 | [ağtur](../kok/ağtur.md) | türkçe | seçilemez | | | |  |
-| [yükle](../kok/yükle.md) | türkçe | -0.36 (*şĕkle*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şĕkle*) | *yǖkle- |
+| [yükle](../kok/yükle.md) | türkçe | -0.36 (*şĕkle*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~1 milyon (%1, *şĕkle*) | *yǖkle- |
 | [yăt](../kok/yăt.md) | belirsiz | seçilemez | | | |  |
 | [xăpart](../kok/xăpart.md) | belirsiz | seçilemez | | | |  |
 | [kötöx](../kok/kötöx.md) | belirsiz | seçilemez | | | |  |

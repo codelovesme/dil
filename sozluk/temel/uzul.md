@@ -5,7 +5,7 @@
 - **Anlam:** Keder duymak.
 - **İngilizce:** be sad, grieve
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %59 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [üz](../kok/üz.md) | türkçe | -0.42 (*üzül*) | Çuvaşça %0 | Türkiye Türkçesi (1 hat) | ~139 milyon (%71, *üzül*) | *üŕ- |
-| [kadğu](../kok/kadğu.md) | türkçe | 0.54 (*kayğur*) | Türkiye Türkçesi %0 | Ortak Türkçe (5 hat) | ~132 milyon (%68, *kayğur*) | *Kadgu |
+| [üz](../kok/üz.md) | türkçe | -0.42 (*üzül*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *üzül*) | *üŕ- |
+| [kadğu](../kok/kadğu.md) | türkçe | 0.53 (*kayğur*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~135 milyon (%70, *kayğur*) | *Kadgu |
 | [busan](../kok/busan.md) | türkçe | seçilemez | | | |  |
-| [muñay](../kok/muñay.md) | türkçe | -0.30 (*muñay*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~55 milyon (%28, *muñay*) |  |
-| [bud](../kok/bud.md) | türkçe | -0.22 (*boyok*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *buyuk*) | *bud- |
-| [sana](../kok/sana.md) | türkçe | -0.39 (*sanaarğaa*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *sanaarğaa*) | *sana- |
+| [muñay](../kok/muñay.md) | türkçe | -0.30 (*muñay*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~55 milyon (%29, *muñay*) |  |
+| [bud](../kok/bud.md) | türkçe | -0.22 (*boyok*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%45, *buyuk*) | *bud- |
+| [sana](../kok/sana.md) | türkçe | -0.38 (*sanaarğaa*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *sanaarğaa*) | *sana- |
 | [xomoy](../kok/xomoy.md) | belirsiz | seçilemez | | | |  |
 | [kulyan](../kok/kulyan.md) | belirsiz | seçilemez | | | |  |
 | [xafa](../kok/xafa.md) | belirsiz | seçilemez | | | |  |
@@ -87,10 +87,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kayğı | kayğı | kayğı | kayğı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | kayğır ↑ | kayğır ↑ | kayğır ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | kayğır ↑ | kayğır ↑ | kayğır ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | kayğı | kayğı | kayğı |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | kayğı | kayğı | kayğı | kayğı |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *buyuk* (bud) | kayğı | kayğı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *kayğı* (kadğu) | kayğı | kayğı | kayğı |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kayğı | kayğı | kayğı | kayğı |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | *buyuk* (bud) | *buyuk* (bud) | *buyuk* (bud) | buyuk |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | buyuk | *buyuk* (bud) | *buyuk* (bud) | buyuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | buyuk | buyuk | buyuk | buyuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | kayğır | kayğır | kayğır |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | kayğır | kayğır | kayğır | kayğır |

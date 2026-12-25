@@ -5,7 +5,7 @@
 - **Anlam:** Bir işe girişmek, bir şeyi yapmaya koyulmak.
 - **İngilizce:** begin, start
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %58 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [başla](../kok/başla.md) | türkçe | 0.95 (*başla*) | Sahaca %0 | Ana Türkçe (2 hat) | ~187 milyon (%97, *başla*) |  |
-| [kiriş](../kok/kiriş.md) | türkçe | -0.22 (*kiriş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~89 milyon (%46, *giriş*) |  |
+| [başla](../kok/başla.md) | türkçe | 0.94 (*başla*) | Sahaca %0 | Ana Türkçe (2 hat) | ~187 milyon (%97, *başla*) |  |
+| [kiriş](../kok/kiriş.md) | türkçe | -0.20 (*kiriş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~89 milyon (%46, *giriş*) |  |
 | [sağalaa](../kok/sağalaa.md) | belirsiz | seçilemez | | | |  |
 | [egele](../kok/egele.md) | alıntı:mn | seçilemez | | | |  |
 

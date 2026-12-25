@@ -5,27 +5,27 @@
 - **Anlam:** Bir halkın yaşadığı, sınırları belli toprak.
 - **İngilizce:** country
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %59 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **el** | el | [el](../kok/el.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **yer sub** | yer süb | [yer-sub](../kok/yer-sub.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **el** | el | [el](../kok/el.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **el** | el | [el](../kok/el.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [el](../kok/el.md) (seviye 0), [yurt](../kok/yurt.md) (seviye 0), [uluş](../kok/uluş.md) (seviye 0), [yer-sub](../kok/yer-sub.md) (seviye 0), [ülke](../kok/ülke.md) (seviye 0), [memleket](../kok/memleket.md) (seviye 0), [devlet](../kok/devlet.md) (seviye 0), [oran](../kok/oran.md) (seviye 0), [doydu](../kok/doydu.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [el](../kok/el.md) | türkçe | 0.13 (*el*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~101 milyon (%52, *el*) | *ẹ̄l |
-| [yurt](../kok/yurt.md) | türkçe | 0.08 (*yurt*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~101 milyon (%52, *yurt*) |  |
-| [uluş](../kok/uluş.md) | türkçe | -0.40 (*uluş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~99 milyon (%51, *uluş*) | *ulu-ĺ |
-| [yer-sub](../kok/yer-sub.md) | türkçe | -0.27 (*şĕr şıv*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~1 milyon (%1, *şĕr şıv*) | *yẹr sub |
+| [el](../kok/el.md) | türkçe | 0.14 (*el*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~101 milyon (%52, *el*) | *ẹ̄l |
+| [yurt](../kok/yurt.md) | türkçe | 0.09 (*yurt*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~102 milyon (%52, *yurt*) |  |
+| [uluş](../kok/uluş.md) | türkçe | -0.40 (*uluş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~97 milyon (%50, *uluş*) | *ulu-ĺ |
+| [yer-sub](../kok/yer-sub.md) | türkçe | -0.26 (*şĕr şıv*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~1 milyon (%1, *şĕr şıv*) | *yẹr sub |
 | [ülke](../kok/ülke.md) | belirsiz | seçilemez | | | |  |
 | [memleket](../kok/memleket.md) | alıntı:ar | seçilemez | | | |  |
 | [devlet](../kok/devlet.md) | alıntı:ar | seçilemez | | | |  |
@@ -42,8 +42,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | el | yer sub | el |  |
-| &nbsp;&nbsp;**Oğur kolu** | *şĕr şıv* (yer-sub) | şĕr şıv | *şĕr şıv* (yer-sub) |  |
+| **Türk dilleri** | el | el | el |  |
+| &nbsp;&nbsp;**Oğur kolu** | *şĕr şıv* (yer-sub) | *şĕr şıv* (yer-sub) | *şĕr şıv* (yer-sub) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | şĕr şıv | şĕr şıv | şĕr şıv | şĕr şıv |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | şĕr şıv | şĕr şıv | şĕr şıv | şĕr şıv |
 | &nbsp;&nbsp;**Ortak Türkçe** | el | *yurt* (yurt) | el |  |

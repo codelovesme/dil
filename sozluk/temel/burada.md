@@ -5,7 +5,7 @@
 - **Anlam:** Bu yerde.
 - **İngilizce:** here
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bunda](../kok/bunda.md) | türkçe | 0.71 (*munda*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~111 milyon (%57, *munda*) | *bunda |
-| [burada](../kok/burada.md) | türkçe | -0.34 (*burada*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~144 milyon (%74, *burada*) |  |
-| [bu yerde](../kok/bu yerde.md) | türkçe | -0.25 (*bu yerda*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~117 milyon (%60, *bu yerde*) |  |
+| [bunda](../kok/bunda.md) | türkçe | 0.69 (*munda*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~113 milyon (%58, *munda*) | *bunda |
+| [burada](../kok/burada.md) | türkçe | -0.35 (*burada*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~145 milyon (%75, *burada*) |  |
+| [bu yerde](../kok/bu yerde.md) | türkçe | -0.23 (*bu yerda*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~118 milyon (%61, *bu yerde*) |  |
 
 **Büyük topluluklarda *munda* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Özbekçe %0, Uygurca %0, Başkurtça %82, Sahaca %82, Çuvaşça %85, Karakalpakça %90, Karaçay-Malkarca %92, Sibirya Tatarcası %92, Kırgızca %92, Kırım Tatarcası %93, Tuvaca %93, Tatarca %95, Kumukça %100, Kazakça %100.
 

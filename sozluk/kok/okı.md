@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [oku-](../temel/oku.md) | En çok topluluğun kullandığı | okı | **oku** |
+| [çağır-](../temel/cagir.md) | Ana Türkçe tahmini | okı | okı |
 | [oku-](../temel/oku.md) | Ana Türkçe tahmini | okı | okı |
 | [oku-](../temel/oku.md) | En çok kişinin anladığı | oku | oku |
 

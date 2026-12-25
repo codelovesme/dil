@@ -5,7 +5,7 @@
 - **Anlam:** Deriden çıkan tuzlu sıvı.
 - **İngilizce:** sweat
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %87 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ter](../kok/ter.md) | türkçe | 1.06 (*ter*) | Sahaca %0 | Ana Türkçe (2 hat) | ~188 milyon (%97, *ter*) | *tẹr |
+| [ter](../kok/ter.md) | türkçe | 1.05 (*ter*) | Sahaca %0 | Ana Türkçe (2 hat) | ~188 milyon (%97, *ter*) | *tẹr |
 | [kölöhün](../kok/kölöhün.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ Halaçça'daki *ter* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.

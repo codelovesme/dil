@@ -9,12 +9,6 @@
 - **Etimoloji:** Wiktionary Ana Türkçe *kap- 'kapamak' fiilini kurar; Çuvaşça xup- Fedotov'a (ХУП- maddesi) göre Türkçe kapa- ve kapak ile aynı köktendir. Nişanyan ise kapa- fiilini kapı sözünden türetir. İki görüşte de kök Türkçedir. Türkçe kapat- ettirgen biçimdir.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [kapa-](../temel/kapa.md) | Ana Türkçe tahmini | kapat | kapat |
-
 ## Kapsam
 
 **seviye 0 · diller 8/40 · ağızlar 0/89 · duraklar 0/7 · tanık 8 (kaynaklı %100) · kaynak 8 · yabancı kayıt 0 · denetim ✓4 ◐4**

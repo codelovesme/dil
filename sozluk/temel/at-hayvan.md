@@ -5,7 +5,7 @@
 - **Anlam:** At (hayvan).
 - **İngilizce:** horse
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [at-hayvan](../kok/at-hayvan.md) | türkçe | 1.07 (*at*) | Çuvaşça %41 | Ana Türkçe (2 hat) | ~186 milyon (%96, *at*) | *at |
-| [yılkı](../kok/yılkı.md) | türkçe | -0.35 (*sılgı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~85 milyon (%44, *jılkı*) |  |
-| [laşa](../kok/laşa.md) | türkçe | -0.37 (*laşa*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *laşa*) |  |
+| [at-hayvan](../kok/at-hayvan.md) | türkçe | 1.06 (*at*) | Çuvaşça %41 | Ana Türkçe (2 hat) | ~186 milyon (%96, *at*) | *at |
+| [yılkı](../kok/yılkı.md) | türkçe | -0.35 (*sılgı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~91 milyon (%47, *jılkı*) |  |
+| [laşa](../kok/laşa.md) | türkçe | -0.36 (*laşa*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *laşa*) |  |
 
 **Büyük topluluklarda *at* biçiminin anlaşılırlığı:** Çuvaşça %41, Özbekçe %81, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Uygurca %100, Sahaca %100, Tuvaca %100.
 

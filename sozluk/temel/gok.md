@@ -22,10 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kök](../kok/kök.md) | türkçe | 0.52 (*kök*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~151 milyon (%78, *kök*) | *kȫk |
-| [teñri](../kok/teñri.md) | türkçe | -0.21 (*teñeri*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *teñir*) | *teŋri |
-| [xallaan](../kok/xallaan.md) | türkçe | -0.36 (*xallaan*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *xallaan*) |  |
-| [tüpe](../kok/tüpe.md) | türkçe | -0.33 (*tüpe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tüpe*) |  |
+| [kök](../kok/kök.md) | türkçe | 0.48 (*kök*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~151 milyon (%78, *kök*) | *kȫk |
+| [teñri](../kok/teñri.md) | türkçe | -0.20 (*teñeri*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *teñeri*) | *teŋri |
+| [xallaan](../kok/xallaan.md) | türkçe | -0.35 (*xallaan*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *xallaan*) |  |
+| [tüpe](../kok/tüpe.md) | türkçe | -0.31 (*tüpe*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tüpe*) |  |
+
+- ⚠ **Canlandırma:** *kök* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
 **Büyük topluluklarda *kök* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %0, Azerbaycan Türkçesi %75, Başkurtça %92, Türkiye Türkçesi %92, Gagavuzca %92, Tatarca %92, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Sibirya Tatarcası %100, Kırgızca %100.
 

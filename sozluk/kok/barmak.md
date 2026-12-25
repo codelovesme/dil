@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [parmak](../temel/parmak.md) | En çok topluluğun kullandığı | barmak | barmak |
-| [parmak](../temel/parmak.md) | Ana Türkçe tahmini | barmak | barmak |
 | [parmak](../temel/parmak.md) | En çok kişinin anladığı | barmak | barmak |
 
 ## Kapsam

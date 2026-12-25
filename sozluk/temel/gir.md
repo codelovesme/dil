@@ -5,7 +5,7 @@
 - **Anlam:** Dışarıdan içeriye geçmek.
 - **İngilizce:** enter
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kir](../kok/kir.md) | türkçe | 1.09 (*kir*) | Başkurtça %44 | Ana Türkçe (2 hat) | ~182 milyon (%94, *kir*) | *kīr- |
-| [en-gir](../kok/en-gir.md) | türkçe | -0.31 (*en*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~73 milyon (%38, *in*) |  |
+| [kir](../kok/kir.md) | türkçe | 1.10 (*kir*) | Başkurtça %44 | Ana Türkçe (2 hat) | ~182 milyon (%94, *kir*) | *kīr- |
+| [en-gir](../kok/en-gir.md) | türkçe | -0.33 (*en*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~77 milyon (%40, *in*) |  |
 
 **Büyük topluluklarda *kir* biçiminin anlaşılırlığı:** Başkurtça %44, Çuvaşça %88, Tatarca %88, Sahaca %88, Kumukça %92, Türkiye Türkçesi %92, Gagavuzca %92, Azerbaycan Türkçesi %92, Türkmence %92, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100, Tuvaca %100.
 

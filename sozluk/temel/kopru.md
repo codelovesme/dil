@@ -11,7 +11,7 @@
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **köpür** | köpür | [köprüg](../kok/köprüg.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **köprü** | köprüg | [köprüg](../kok/köprüg.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **köprüg** | köprüg | [köprüg](../kok/köprüg.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **köprü** | köprü | [köprüg](../kok/köprüg.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [köprüg](../kok/köprüg.md) (seviye 0), [kürge](../kok/kürge.md) (seviye 0), [mosta](../kok/mosta.md) (seviye 0), [pol-köprü](../kok/pol-köprü.md) (seviye 0) |
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [köprüg](../kok/köprüg.md) | türkçe | 0.89 (*köpür*) | Sahaca %0 | Ortak Türkçe (6 hat) | ~176 milyon (%91, *köprü*) | *köprüg |
+| [köprüg](../kok/köprüg.md) | türkçe | 0.85 (*köprü*) | Sahaca %0 | Ana Türkçe (bilimsel kuruluş) | ~176 milyon (%91, *köprü*) | *köprüg |
 | [kürge](../kok/kürge.md) | belirsiz | seçilemez | | | |  |
 | [mosta](../kok/mosta.md) | alıntı:ru | seçilemez | | | |  |
 | [pol-köprü](../kok/pol-köprü.md) | alıntı:fa | seçilemez | | | |  |
 
 - ⚠ Çuvaşça'daki *köprüg* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 
-**Büyük topluluklarda *köpür* biçiminin anlaşılırlığı:** Sahaca %0, Özbekçe %77, Uygurca %79, Türkiye Türkçesi %80, Gagavuzca %80, Azerbaycan Türkçesi %80, Türkmence %80, Sibirya Tatarcası %81, Tuvaca %82, Çuvaşça %85, Tatarca %88, Başkurtça %88, Kırgızca %92, Karakalpakça %92, Kazakça %93, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100.
+**Büyük topluluklarda *köprü* biçiminin anlaşılırlığı:** Sahaca %0, Çuvaşça %72, Sibirya Tatarcası %74, Tatarca %75, Başkurtça %75, Azerbaycan Türkçesi %80, Karaçay-Malkarca %80, Karakalpakça %80, Kırım Tatarcası %80, Kumukça %80, Kazakça %80, Tuvaca %82, Özbekçe %85, Kırgızca %88, Uygurca %88, Türkmence %92, Türkiye Türkçesi %100, Gagavuzca %100.
 
 ## Ağaç üzerinde seçimler
 
@@ -37,7 +37,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | köpür | köprüg | köprü |  |
+| **Türk dilleri** | köprü | köprüg | köprü |  |
 | &nbsp;&nbsp;**Oğur kolu** | kĕper | köprüg ↑ | kĕper |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kĕper | kĕper | kĕper | kĕper |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kĕper | kĕper | kĕper | kĕper |
@@ -92,7 +92,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | küber | küpri | küber | küber |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | küber | küber | küber | küber |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Baraba ağzı | küpri | küpri | küpri | küpri |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | kür | köpürö | köpürö |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | köpürö | köpürö | köpürö |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | köpürö | köpürö | köpürö | köpürö |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | köpürö | köpürö | köpürö | köpürö |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | kür | kür | kür | kür |

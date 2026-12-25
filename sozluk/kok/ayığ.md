@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [ayı](../temel/ayi.md) | En çok topluluğun kullandığı | adıg | **adığ** |
+| [ayı](../temel/ayi.md) | Ana Türkçe tahmini | adıg | **adığ** |
 | [ayı](../temel/ayi.md) | En çok kişinin anladığı | ayı | ayı |
 
 ## Kapsam

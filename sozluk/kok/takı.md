@@ -15,7 +15,6 @@
 |---|---|---|---|
 | [da / de (dahi)](../temel/dahi.md) | En çok topluluğun kullandığı | da | da |
 | [da / de (dahi)](../temel/dahi.md) | Ana Türkçe tahmini | takı | takı |
-| [yine, tekrar](../temel/yine.md) | Ana Türkçe tahmini | tağı | tağı |
 | [da / de (dahi)](../temel/dahi.md) | En çok kişinin anladığı | da | da |
 
 ## Kapsam

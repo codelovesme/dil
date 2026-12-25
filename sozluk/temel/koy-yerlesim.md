@@ -5,7 +5,7 @@
 - **Anlam:** Şehirden küçük yerleşim yeri.
 - **İngilizce:** village
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %65 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %66 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **aal** | al | [ağıl](../kok/ağıl.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **el** | el | [el](../kok/el.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kişlok** | kişlök | [kışlak](../kok/kışlak.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **avıl** | avıl | [ağıl](../kok/ağıl.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ağıl](../kok/ağıl.md) (seviye 0), [ayıl](../kok/ayıl.md) (seviye 0), [kışlak](../kok/kışlak.md) (seviye 0), [oba](../kok/oba.md) (seviye 0), [köy](../kok/köy.md) (seviye 0), [kent](../kok/kent.md) (seviye 0), [uluş](../kok/uluş.md) (seviye 0), [el](../kok/el.md) (seviye 0), [yurt](../kok/yurt.md) (seviye 0), [yazı-ova](../kok/yazı-ova.md) (seviye 0), [sozak](../kok/sozak.md) (seviye 0), [derevnä](../kok/derevnä.md) (seviye 0), [sala](../kok/sala.md) (seviye 0), [suur](../kok/suur.md) (seviye 0) |
 
 İlk üç hedef **ayrişiyor**.
@@ -22,16 +22,16 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ağıl](../kok/ağıl.md) | türkçe | 0.12 (*aal*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~94 milyon (%48, *avıl*) | *āgïl |
+| [ağıl](../kok/ağıl.md) | türkçe | 0.11 (*aal*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~97 milyon (%50, *avıl*) | *āgïl |
 | [ayıl](../kok/ayıl.md) | belirsiz | seçilemez | | | |  |
-| [kışlak](../kok/kışlak.md) | türkçe | -0.29 (*gışlak*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~100 milyon (%51, *kişlok*) |  |
-| [oba](../kok/oba.md) | türkçe | -0.38 (*oba*) | Çuvaşça %0 | Oğuz kolu (2 hat) | ~92 milyon (%47, *oba*) | *ōpa |
+| [kışlak](../kok/kışlak.md) | türkçe | -0.29 (*gışlak*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~101 milyon (%52, *kişlok*) |  |
+| [oba](../kok/oba.md) | türkçe | -0.38 (*oba*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~93 milyon (%48, *oba*) | *ōpa |
 | [köy](../kok/köy.md) | alıntı:fa | seçilemez | | | |  |
 | [kent](../kok/kent.md) | alıntı:sogd | seçilemez | | | |  |
 | [uluş](../kok/uluş.md) | türkçe | seçilemez | | | | *ulu-ĺ |
-| [el](../kok/el.md) | türkçe | -0.44 (*el*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~87 milyon (%45, *el*) | *ẹ̄l |
-| [yurt](../kok/yurt.md) | türkçe | -0.46 (*yurt*) | Çuvaşça %0 | Kumukça (1 hat) | ~98 milyon (%51, *yurt*) |  |
-| [yazı-ova](../kok/yazı-ova.md) | türkçe | -0.41 (*yeza*) | Çuvaşça %0 | Uygurca (1 hat) | ~99 milyon (%51, *yeza*) | *yaŕï |
+| [el](../kok/el.md) | türkçe | -0.44 (*el*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%45, *el*) | *ẹ̄l |
+| [yurt](../kok/yurt.md) | türkçe | -0.46 (*yurt*) | Çuvaşça %0 | Kumukça (1 hat) | ~101 milyon (%52, *yurt*) |  |
+| [yazı-ova](../kok/yazı-ova.md) | türkçe | -0.39 (*yeza*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~98 milyon (%51, *yeza*) | *yaŕï |
 | [sozak](../kok/sozak.md) | belirsiz | seçilemez | | | |  |
 | [derevnä](../kok/derevnä.md) | alıntı:ru | seçilemez | | | |  |
 | [sala](../kok/sala.md) | belirsiz | seçilemez | | | |  |
@@ -51,13 +51,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | aal | el | kişlok |  |
-| &nbsp;&nbsp;**Oğur kolu** | yal | *yal* (ağıl) | *yal* (ağıl) |  |
+| **Türk dilleri** | aal | el | avıl |  |
+| &nbsp;&nbsp;**Oğur kolu** | yal | *yal* (ağıl) | yal |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | yal | yal | yal | yal |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yal | yal | yal | yal |
-| &nbsp;&nbsp;**Ortak Türkçe** | ovul | el | kişlok |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | ovul ↑ | el ↑ | kişlok ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ovul ↑ | el ↑ | kişlok ↑ |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | ovul | el | avıl |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | ovul ↑ | el ↑ | avıl ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | ovul ↑ | el ↑ | avıl ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *oba* (oba) | *oba* (oba) | *oba* (oba) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | oba | oba | oba |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | oba | oba | oba |  |
@@ -77,7 +77,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | oba | oba | oba | oba |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | oba ↑ | gışlak ↑ | oba ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | oba ↑ | oba ↑ | oba ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | auıl | el | *auıl* (ağıl) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | auıl | el | auıl |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | auıl | *avıl* (ağıl) | avıl |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | avıl | avıl | avıl | avıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | avıl | avıl | avıl | avıl |
@@ -96,28 +96,28 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yurt | yurt | yurt | yurt |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | el | el | *el* (el) | el |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | el | el | el | el |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | auıl | *auıl* (ağıl) | auıl |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | awıl | *auıl* (ağıl) | auıl |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | auıl | auıl | auıl | auıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | auıl | auıl | auıl | auıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | awıl | awıl | awıl | awıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | awıl | awıl | awıl | awıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nogayca | avıl | avıl | avıl | avıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | avıl | avıl | avıl | avıl |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | auıl ↑ | auıl ↑ | auıl ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | auıl ↑ | auıl ↑ | auıl ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | awıl ↑ | auıl ↑ | auıl ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | awıl ↑ | auıl ↑ | auıl ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | *kıştak* (kışlak) | *kıştak* (kışlak) | *kıştak* (kışlak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | kıştak | kıştak | kıştak | ayıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kıştak | kıştak | kıştak | ayıl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | kıştak ↑ | kıştak ↑ | kıştak ↑ | deremne |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kıştak ↑ | kıştak ↑ | kıştak ↑ | deremne |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *kişlok* (kışlak) | *avul* (ağıl) | kişlok |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | *kişlok* (kışlak) | *avul* (ağıl) | *kişlok* (kışlak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | kişlok | *kişlok* (kışlak) | kişlok | kişlok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kişlok | kişlok | kişlok | kişlok |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | *yeza* (yazı-ova) | *yeza* (yazı-ova) | *yeza* (yazı-ova) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | yeza | yeza | yeza | yeza |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yeza | yeza | yeza | yeza |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | yeza ↑ | yeza ↑ | yeza ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | aal | *aal* (ağıl) | *aal* (ağıl) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | aal | *aal* (ağıl) | aal |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | aal ↑ | aal ↑ | aal ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | aal ↑ | aal ↑ | aal ↑ | deriebine |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | aal ↑ | aal ↑ | aal ↑ | deriebine |

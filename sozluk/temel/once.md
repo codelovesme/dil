@@ -5,7 +5,7 @@
 - **Anlam:** Daha geride kalan bir zamanda.
 - **İngilizce:** before, earlier
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %52 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [öñ](../kok/öñ.md) | türkçe | -0.14 (*önce*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~143 milyon (%74, *önce*) | *öŋ |
-| [burun](../kok/burun.md) | türkçe | 0.09 (*burun*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~107 milyon (%55, *burun*) | *burun |
-| [ilk](../kok/ilk.md) | türkçe | -0.16 (*ĕlĕk*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~73 milyon (%38, *elek*) |  |
+| [öñ](../kok/öñ.md) | türkçe | -0.15 (*önce*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~143 milyon (%74, *önce*) | *öŋ |
+| [burun](../kok/burun.md) | türkçe | 0.11 (*burun*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~107 milyon (%55, *burun*) | *burun |
+| [ilk](../kok/ilk.md) | türkçe | -0.17 (*ĕlĕk*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~77 milyon (%40, *elek*) |  |
 | [avval](../kok/avval.md) | alıntı:ar | seçilemez | | | |  |
-| [ozal](../kok/ozal.md) | türkçe | -0.37 (*ozal*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%34, *ozo*) |  |
-| [oldin](../kok/oldin.md) | türkçe | -0.41 (*oldin*) | Çuvaşça %0 | Özbekçe (1 hat) | ~49 milyon (%25, *oldin*) |  |
-| [murnay](../kok/murnay.md) | türkçe | -0.39 (*murnay*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *murnay*) |  |
+| [ozal](../kok/ozal.md) | türkçe | -0.38 (*ozal*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~68 milyon (%35, *ozo*) |  |
+| [oldin](../kok/oldin.md) | türkçe | -0.40 (*oldin*) | Çuvaşça %0 | Özbekçe (1 hat) | ~50 milyon (%26, *oldin*) |  |
+| [murnay](../kok/murnay.md) | türkçe | -0.39 (*murnay*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *murnay*) |  |
 | [urut](../kok/urut.md) | alıntı:mn | seçilemez | | | |  |
 | [malta](../kok/malta.md) | türkçe | -0.32 (*maltan*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *maltan*) |  |
 
@@ -69,25 +69,25 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | öñ | öñ | öñ | öñ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | öñ ↑ | ozal ↑ | öñ ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | önce ↑ | önce ↑ | önce ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | boron | burun | *burın* (burun) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | borın | burun | *burın* (burun) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | *elek* (ilk) | boron | *elek* (ilk) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | elek | *elek* (ilk) | elek | elek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | elek | elek | elek | elek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | elek | *elek* (ilk) | elek | elek |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | elek | elek | elek | elek |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | boron ↑ | burun ↑ | burın ↑ | evel |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | boron ↑ | burun ↑ | burın ↑ | evel |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | boron ↑ | burun ↑ | burın ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | boron ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | borın ↑ | burun ↑ | burın ↑ | evel |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | borın ↑ | burun ↑ | burın ↑ | evel |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | borın ↑ | burun ↑ | burın ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | borın ↑ | burun ↑ | burın ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | burın | burın | burın |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | burın | burın | burın | burın |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | burın | burın | burın | burın |

@@ -15,7 +15,7 @@
 |---|---|---|---|
 | [karınca](../temel/karinca.md) | En çok topluluğun kullandığı | kumurska | kumurska |
 | [karınca](../temel/karinca.md) | Ana Türkçe tahmini | kumursğa | kumursğa |
-| [karınca](../temel/karinca.md) | En çok kişinin anladığı | kumurska | kumurska |
+| [karınca](../temel/karinca.md) | En çok kişinin anladığı | kumırska | **kumurska** |
 
 ## Kapsam
 

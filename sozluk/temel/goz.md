@@ -5,7 +5,7 @@
 - **Anlam:** Görme organı.
 - **İngilizce:** eye
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [köz](../kok/köz.md) | türkçe | 0.89 (*köz*) | Sahaca %0 | Ana Türkçe (2 hat) | ~185 milyon (%95, *köz*) | *köŕ |
-| [karak](../kok/karak.md) | türkçe | -0.25 (*karak*) | Çuvaşça %0 | Sibirya kolu (2 hat) | ~61 milyon (%31, *karak*) | *karak |
+| [köz](../kok/köz.md) | türkçe | 0.88 (*köz*) | Sahaca %0 | Ana Türkçe (2 hat) | ~185 milyon (%95, *köz*) | *köŕ |
+| [karak](../kok/karak.md) | türkçe | -0.24 (*karak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *karak*) | *karak |
 
 **Büyük topluluklarda *köz* biçiminin anlaşılırlığı:** Sahaca %0, Tuvaca %0, Çuvaşça %83, Başkurtça %92, Kumukça %92, Türkiye Türkçesi %92, Gagavuzca %92, Türkmence %92, Tatarca %92, Azerbaycan Türkçesi %100, Kırım Tatarcası %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Özbekçe %100, Uygurca %100.
 

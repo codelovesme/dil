@@ -9,12 +9,6 @@
 - **Etimoloji:** kur 'kuşak' sözünden kurşa- 'kuşatmak' fiili, ondan kurşak (Nişanyan; Fedotov, КАШКАР- maddesi; Wiktionary).
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [kuşak](../temel/kusak.md) | En çok kişinin anladığı | kuşak | kuşak |
-
 ## Kapsam
 
 **seviye 0 · diller 7/40 · ağızlar 0/89 · duraklar 0/7 · tanık 7 (kaynaklı %100) · kaynak 8 · yabancı kayıt 0 · denetim ✓3 ◐4**

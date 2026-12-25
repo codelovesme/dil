@@ -13,6 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
+| [at-](../temel/at.md) | Ana Türkçe tahmini | at | at |
 | [at-](../temel/at.md) | En çok kişinin anladığı | at | at |
 
 ## Kapsam

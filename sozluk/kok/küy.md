@@ -9,6 +9,12 @@
 - **Etimoloji:** küy- 'yanmak'; Eski Türkçe, Kuman ve Sibirya dillerinde (köy-, koy-).
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [yan-](../temel/yan.md) | Ana Türkçe tahmini | küy | küy |
+
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 18 (kaynaklı %100) · kaynak 10 · yabancı kayıt 3 · denetim ✓2 ◑4 ◐12**

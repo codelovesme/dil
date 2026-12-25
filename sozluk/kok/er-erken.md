@@ -13,7 +13,6 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [erken](../temel/erken.md) | Ana Türkçe tahmini | erken | erken |
 | [erken](../temel/erken.md) | En çok kişinin anladığı | erken | erken |
 
 ## Kapsam

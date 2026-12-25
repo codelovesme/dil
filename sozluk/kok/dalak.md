@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [dalak](../temel/dalak.md) | En çok topluluğun kullandığı | talak | talak |
+| [dalak](../temel/dalak.md) | Ana Türkçe tahmini | talak | talak |
 | [dalak](../temel/dalak.md) | En çok kişinin anladığı | talak | talak |
 
 ## Kapsam

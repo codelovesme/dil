@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [çekiç](../temel/cekic.md) | En çok topluluğun kullandığı | balka | balka |
+| [çekiç](../temel/cekic.md) | En çok topluluğun kullandığı | bolka | bolka |
 | [çekiç](../temel/cekic.md) | Ana Türkçe tahmini | balğa | balğa |
 | [çekiç](../temel/cekic.md) | En çok kişinin anladığı | bolka | bolka |
 

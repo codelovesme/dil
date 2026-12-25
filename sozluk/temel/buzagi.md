@@ -5,7 +5,7 @@
 - **Anlam:** Sığır yavrusu.
 - **İngilizce:** calf
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [buzağu](../kok/buzağu.md) | türkçe | 0.84 (*buzau*) | Horasan Türkçesi %0 | Ana Türkçe (2 hat) | ~172 milyon (%89, *buzağı*) | *buŕagu |
+| [buzağu](../kok/buzağu.md) | türkçe | 0.83 (*buzau*) | Horasan Türkçesi %0 | Ana Türkçe (2 hat) | ~172 milyon (%89, *buzağı*) | *buŕagu |
 | [tugul](../kok/tugul.md) | belirsiz | seçilemez | | | |  |
-| [tana](../kok/tana.md) | türkçe | -0.42 (*dana*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%34, *dana*) | *tāna |
-| [torpı](../kok/torpı.md) | türkçe | -0.47 (*torpok*) | Çuvaşça %0 | Kırgızca (1 hat) | ~44 milyon (%23, *torpok*) |  |
+| [tana](../kok/tana.md) | türkçe | -0.43 (*dana*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~66 milyon (%34, *dana*) | *tāna |
+| [torpı](../kok/torpı.md) | türkçe | -0.47 (*torpok*) | Çuvaşça %0 | Kırgızca (1 hat) | ~45 milyon (%23, *torpok*) |  |
 | [gūsāla](../kok/gūsāla.md) | alıntı:fa | seçilemez | | | |  |
 | [göle](../kok/göle.md) | belirsiz | seçilemez | | | |  |
 | [baspak](../kok/baspak.md) | belirsiz | seçilemez | | | |  |
@@ -66,7 +66,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | buzaw ↑ | buzaw ↑ | buzaw ↑ | gölä |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | puza | puza | puza | puza |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | buzau | buzav | buzau |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | bızau | bozau | bozau |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | bozau | bozau | bozau |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | bozau | bozau | bozau | bozau |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | bozau | bozau | bozau | bozau |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | bızau | bızau | bızau | bızau |

@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [darı](../temel/dari.md) | En çok topluluğun kullandığı | tarı | **tarığ** |
+| [darı](../temel/dari.md) | Ana Türkçe tahmini | tarıg | **tarığ** |
 | [darı](../temel/dari.md) | En çok kişinin anladığı | tarı | tarı |
 
 ## Kapsam

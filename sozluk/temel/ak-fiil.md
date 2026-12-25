@@ -5,7 +5,7 @@
 - **Anlam:** Akmak.
 - **İngilizce:** flow
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %75 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ak-fiil](../kok/ak-fiil.md) | türkçe | 0.96 (*ak*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~182 milyon (%94, *ak*) | *āk- |
-| [süür](../kok/süür.md) | türkçe | -0.41 (*süür*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *süür*) |  |
-| [yux](../kok/yux.md) | türkçe | -0.37 (*yux*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *yux*) |  |
+| [ak-fiil](../kok/ak-fiil.md) | türkçe | 0.95 (*ak*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~182 milyon (%94, *ak*) | *āk- |
+| [süür](../kok/süür.md) | türkçe | -0.40 (*süür*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *süür*) |  |
+| [yux](../kok/yux.md) | türkçe | -0.36 (*yux*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *yux*) |  |
 
 **Büyük topluluklarda *ak* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Özbekçe %81, Azerbaycan Türkçesi %88, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Sibirya Tatarcası %100, Kırgızca %100, Uygurca %100, Tuvaca %100.
 

@@ -5,7 +5,7 @@
 - **Anlam:** Kişiden büyük erkek kardeş.
 - **İngilizce:** elder brother (older brother)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,12 +22,12 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eçi](../kok/eçi.md) | türkçe | -0.15 (*aça*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~66 milyon (%34, *aça*) | *ẹči |
+| [eçi](../kok/eçi.md) | türkçe | -0.14 (*aça*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~64 milyon (%33, *aça*) | *ẹči |
 | [aga](../kok/aga.md) | belirsiz | seçilemez | | | | *aka |
 | [ubay](../kok/ubay.md) | türkçe | -0.38 (*ubay*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *ubay*) |  |
 | [abıy](../kok/abıy.md) | belirsiz | seçilemez | | | |  |
 | [bayke](../kok/bayke.md) | belirsiz | seçilemez | | | |  |
-| [karındaş](../kok/karındaş.md) | türkçe | -0.41 (*ullu er kardaş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~111 milyon (%57, *böyük kardaş*) | *karïndaš |
+| [karındaş](../kok/karındaş.md) | türkçe | -0.41 (*ullu er kardaş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~112 milyon (%58, *böyük kardaş*) | *karïndaš |
 
 - ⚠ **Canlandırma:** *eçi* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

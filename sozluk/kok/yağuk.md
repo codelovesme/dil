@@ -8,12 +8,6 @@
 - **Etimoloji:** yağuk 'yakın; komşu, akraba' (yağu- 'yaklaşmak' fiilinden). Göktürkçeden beri; bugün Kumuk, Nogay, Karaçay, Güney Altay, Tuva ve Sahada (yuwuk, çook, çugas); Çuvaşça şıvăx.
 - **En eski tanık:** 8. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [yakın](../temel/yakin.md) | Ana Türkçe tahmini | yağuk | yağuk |
-
 ## Kapsam
 
 **seviye 0 · diller 29/40 · ağızlar 1/89 · duraklar 5/7 · tanık 22 (kaynaklı %100) · kaynak 15 · yabancı kayıt 3 · denetim ✓15 ◐7**

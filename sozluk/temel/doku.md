@@ -5,7 +5,7 @@
 - **Anlam:** Dokumak.
 - **İngilizce:** weave
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %73 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [toku](../kok/toku.md) | türkçe | 0.31 (*tokı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~176 milyon (%91, *toku*) | *tokï- |
-| [sok](../kok/sok.md) | türkçe | 0.02 (*sok*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~106 milyon (%55, *sok*) | *sok- |
-| [ör](../kok/ör.md) | türkçe | -0.41 (*ör*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *ör*) | *ȫr- |
-| [arğı](../kok/arğı.md) | türkçe | -0.42 (*arğı*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *arğı*) |  |
-| [tĕrt](../kok/tĕrt.md) | türkçe | -0.37 (*tĕrt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tĕrt*) |  |
+| [toku](../kok/toku.md) | türkçe | 0.32 (*tokı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~176 milyon (%91, *toku*) | *tokï- |
+| [sok](../kok/sok.md) | türkçe | 0.00 (*sok*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~108 milyon (%56, *sok*) | *sok- |
+| [ör](../kok/ör.md) | türkçe | -0.40 (*ör*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *ör*) | *ȫr- |
+| [arğı](../kok/arğı.md) | türkçe | -0.41 (*arğı*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *arğı*) |  |
+| [tĕrt](../kok/tĕrt.md) | türkçe | -0.36 (*tĕrt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *tĕrt*) |  |
 
 - ⚠ **Canlandırma:** *toku* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 

@@ -145,8 +145,8 @@
      "bicim": "apa"
     },
     "ana": {
-     "kok": "eke",
-     "bicim": "eke"
+     "kok": "içe",
+     "bicim": "eçe"
     },
     "nufus": {
      "kok": "apa-abla",
@@ -1215,7 +1215,7 @@
    "ortak": {
     "ortak": {
      "kok": "otruğ",
-     "bicim": "utrau"
+     "bicim": "otraç"
     },
     "ana": {
      "kok": "otruğ",
@@ -2846,8 +2846,8 @@
      "bicim": "ak"
     },
     "ana": {
-     "kok": "ak",
-     "bicim": "ak"
+     "kok": "ürüñ",
+     "bicim": "ürüñ"
     },
     "nufus": {
      "kok": "ak",
@@ -5487,8 +5487,8 @@
      "bicim": "izle"
     },
     "ana": {
-     "kok": "iste",
-     "bicim": "iste"
+     "kok": "tile",
+     "bicim": "tile"
     },
     "nufus": {
      "kok": "ara",
@@ -7524,8 +7524,8 @@
      "bicim": "taşla"
     },
     "ana": {
-     "kok": "bırak",
-     "bicim": "părax"
+     "kok": "at-fiil",
+     "bicim": "at"
     },
     "nufus": {
      "kok": "at-fiil",
@@ -8983,8 +8983,8 @@
      "bicim": "adıg"
     },
     "ana": {
-     "kok": "apa-ayı",
-     "bicim": "apa"
+     "kok": "ayığ",
+     "bicim": "adıg"
     },
     "nufus": {
      "kok": "ayığ",
@@ -11334,8 +11334,8 @@
      "bicim": "başka"
     },
     "ana": {
-     "kok": "başka",
-     "bicim": "başka"
+     "kok": "adın",
+     "bicim": "adın"
     },
     "nufus": {
      "kok": "başka",
@@ -16068,8 +16068,8 @@
      "bicim": "böl"
     },
     "ana": {
-     "kok": "üle-fiil",
-     "bicim": "üle"
+     "kok": "böl",
+     "bicim": "böl"
     },
     "nufus": {
      "kok": "böl",
@@ -17597,8 +17597,8 @@
      "bicim": "boz"
     },
     "ana": {
-     "kok": "sur-renk",
-     "bicim": "sur"
+     "kok": "boz",
+     "bicim": "boz"
     },
     "nufus": {
      "kok": "boz",
@@ -18753,8 +18753,8 @@
      "bicim": "tap"
     },
     "nufus": {
-     "kok": "tap",
-     "bicim": "tap"
+     "kok": "bul",
+     "bicim": "bul"
     }
    },
    "kokler": [
@@ -20166,8 +20166,8 @@
      "bicim": "uluğ"
     },
     "ana": {
-     "kok": "bedük",
-     "bicim": "büyük"
+     "kok": "uluğ",
+     "bicim": "uluğ"
     },
     "nufus": {
      "kok": "bedük",
@@ -21445,8 +21445,8 @@
      "bicim": "çağır"
     },
     "ana": {
-     "kok": "ünde",
-     "bicim": "ünde"
+     "kok": "okı",
+     "bicim": "okı"
     },
     "nufus": {
      "kok": "çağır",
@@ -22133,7 +22133,7 @@
    "ortak": {
     "ortak": {
      "kok": "balka",
-     "bicim": "balka"
+     "bicim": "bolka"
     },
     "ana": {
      "kok": "balka",
@@ -24325,12 +24325,12 @@
      "bicim": "köp"
     },
     "ana": {
-     "kok": "köp",
-     "bicim": "köp"
+     "kok": "üküş",
+     "bicim": "üküş"
     },
     "nufus": {
-     "kok": "çok",
-     "bicim": "çok"
+     "kok": "köp",
+     "bicim": "köp"
     }
    },
    "kokler": [
@@ -24540,7 +24540,7 @@
    "ortak": {
     "ortak": {
      "kok": "çürü",
-     "bicim": "çiri"
+     "bicim": "çir"
     },
     "ana": {
      "kok": "çürü",
@@ -25395,8 +25395,8 @@
      "bicim": "talak"
     },
     "ana": {
-     "kok": "solak",
-     "bicim": "solak"
+     "kok": "dalak",
+     "bicim": "talak"
     },
     "nufus": {
      "kok": "dalak",
@@ -25956,8 +25956,8 @@
      "bicim": "tarı"
     },
     "ana": {
-     "kok": "üyür",
-     "bicim": "üyür"
+     "kok": "tarı",
+     "bicim": "tarıg"
     },
     "nufus": {
      "kok": "tarı",
@@ -26663,8 +26663,8 @@
      "bicim": "özger"
     },
     "ana": {
-     "kok": "özger",
-     "bicim": "özger"
+     "kok": "tegiş",
+     "bicim": "tegşil"
     },
     "nufus": {
      "kok": "tegiş",
@@ -27172,8 +27172,8 @@
      "bicim": "teşik"
     },
     "ana": {
-     "kok": "teşik",
-     "bicim": "teşik"
+     "kok": "üt",
+     "bicim": "üt"
     },
     "nufus": {
      "kok": "teşik",
@@ -31537,8 +31537,8 @@
      "bicim": "kayt"
     },
     "ana": {
-     "kok": "kadıt",
-     "bicim": "kadıt"
+     "kok": "yan-dön",
+     "bicim": "yan"
     },
     "nufus": {
      "kok": "kadıt",
@@ -35395,8 +35395,8 @@
      "bicim": "kol"
     },
     "ana": {
-     "kok": "elig",
-     "bicim": "el"
+     "kok": "kol-ad",
+     "bicim": "kol"
     },
     "nufus": {
      "kok": "kol-ad",
@@ -36152,8 +36152,8 @@
      "bicim": "sor"
     },
     "ana": {
-     "kok": "em",
-     "bicim": "em"
+     "kok": "sor",
+     "bicim": "sor"
     },
     "nufus": {
      "kok": "em",
@@ -36793,8 +36793,8 @@
      "bicim": "erte"
     },
     "ana": {
-     "kok": "er-erken",
-     "bicim": "erken"
+     "kok": "erte",
+     "bicim": "erte"
     },
     "nufus": {
      "kok": "er-erken",
@@ -37700,8 +37700,8 @@
      "bicim": "et"
     },
     "ana": {
-     "kok": "et",
-     "bicim": "et"
+     "kok": "kıl",
+     "bicim": "kıl"
     },
     "nufus": {
      "kok": "et",
@@ -38357,8 +38357,8 @@
      "bicim": "eyer"
     },
     "ana": {
-     "kok": "ıñır",
-     "bicim": "yĕner"
+     "kok": "eyer",
+     "bicim": "eder"
     },
     "nufus": {
      "kok": "eyer",
@@ -39945,8 +39945,8 @@
      "bicim": "tün"
     },
     "ana": {
-     "kok": "keçe",
-     "bicim": "gece"
+     "kok": "tün",
+     "bicim": "tün"
     },
     "nufus": {
      "kok": "keçe",
@@ -42413,8 +42413,8 @@
      "bicim": "kökräk"
     },
     "ana": {
-     "kok": "kökrek",
-     "bicim": "kökräk"
+     "kok": "kögüz",
+     "bicim": "kögüz"
     },
     "nufus": {
      "kok": "kögüz",
@@ -47281,8 +47281,8 @@
      "bicim": "kaysı"
     },
     "ana": {
-     "kok": "kayu",
-     "bicim": "kayım"
+     "kok": "kañı",
+     "bicim": "kañı"
     },
     "nufus": {
      "kok": "kañı",
@@ -50753,8 +50753,8 @@
      "bicim": "tüş"
     },
     "ana": {
-     "kok": "en-in",
-     "bicim": "en"
+     "kok": "tüş",
+     "bicim": "tüş"
     },
     "nufus": {
      "kok": "en-in",
@@ -52701,8 +52701,8 @@
      "bicim": "tişle"
     },
     "ana": {
-     "kok": "tişle",
-     "bicim": "tişle"
+     "kok": "ısır",
+     "bicim": "ısır"
     },
     "nufus": {
      "kok": "tişle",
@@ -53840,8 +53840,8 @@
      "bicim": "yakşı"
     },
     "ana": {
-     "kok": "yakşı",
-     "bicim": "yakşı"
+     "kok": "edgü",
+     "bicim": "edgü"
     },
     "nufus": {
      "kok": "yakşı",
@@ -54585,8 +54585,8 @@
      "bicim": "kaç"
     },
     "ana": {
-     "kok": "tez",
-     "bicim": "täz"
+     "kok": "kaç",
+     "bicim": "kaç"
     },
     "nufus": {
      "kok": "kaç",
@@ -56562,8 +56562,8 @@
      "bicim": "yap"
     },
     "ana": {
-     "kok": "kapa",
-     "bicim": "kapat"
+     "kok": "yap",
+     "bicim": "yap"
     },
     "nufus": {
      "kok": "yap",
@@ -59193,7 +59193,7 @@
     },
     "nufus": {
      "kok": "kumursga",
-     "bicim": "kumurska"
+     "bicim": "kumırska"
     }
    },
    "kokler": [
@@ -59390,8 +59390,8 @@
      "bicim": "bürküt"
     },
     "ana": {
-     "kok": "karakuş",
-     "bicim": "karakuş"
+     "kok": "bürküt",
+     "bicim": "bürküt"
     },
     "nufus": {
      "kok": "kartal",
@@ -61720,12 +61720,12 @@
      "bicim": "äçki"
     },
     "ana": {
-     "kok": "keçi",
-     "bicim": "käçi"
+     "kok": "eçki",
+     "bicim": "äçkü"
     },
     "nufus": {
      "kok": "eçki",
-     "bicim": "eçki"
+     "bicim": "äçki"
     }
    },
    "kokler": [
@@ -63697,8 +63697,8 @@
      "bicim": "sındır"
     },
     "ana": {
-     "kok": "sındır",
-     "bicim": "sındur"
+     "kok": "sı",
+     "bicim": "sı"
     },
     "nufus": {
      "kok": "sındır",
@@ -65886,8 +65886,8 @@
      "bicim": "er"
     },
     "ana": {
-     "kok": "abuçka",
-     "bicim": "aşşak"
+     "kok": "er",
+     "bicim": "er"
     },
     "nufus": {
      "kok": "er",
@@ -66415,8 +66415,8 @@
      "bicim": "tamır"
     },
     "ana": {
-     "kok": "tamır",
-     "bicim": "tamır"
+     "kok": "yıltız",
+     "bicim": "yıltız"
     },
     "nufus": {
      "kok": "kök-bitki",
@@ -67267,8 +67267,8 @@
      "bicim": "sözlaş"
     },
     "ana": {
-     "kok": "kele",
-     "bicim": "kalaş"
+     "kok": "sözle",
+     "bicim": "söyle"
     },
     "nufus": {
      "kok": "sözleş",
@@ -67642,7 +67642,7 @@
    "ortak": {
     "ortak": {
      "kok": "köprüg",
-     "bicim": "köpür"
+     "bicim": "köprü"
     },
     "ana": {
      "kok": "köprüg",
@@ -69467,8 +69467,8 @@
      "bicim": "el"
     },
     "nufus": {
-     "kok": "kışlak",
-     "bicim": "kişlok"
+     "kok": "ağıl",
+     "bicim": "avıl"
     }
    },
    "kokler": [
@@ -70109,8 +70109,8 @@
      "bicim": "koy"
     },
     "ana": {
-     "kok": "sarık",
-     "bicim": "sarık"
+     "kok": "koyn",
+     "bicim": "koñ"
     },
     "nufus": {
      "kok": "koyn",
@@ -72861,8 +72861,8 @@
      "bicim": "kur"
     },
     "nufus": {
-     "kok": "kuşak",
-     "bicim": "kuşak"
+     "kok": "bel-bağ",
+     "bicim": "belbav"
     }
    },
    "kokler": [
@@ -75801,8 +75801,8 @@
      "bicim": "aççiklan"
     },
     "ana": {
-     "kok": "öpkele",
-     "bicim": "övkele"
+     "kok": "kakı",
+     "bicim": "kakı"
     },
     "nufus": {
      "kok": "öpkele",
@@ -82213,8 +82213,8 @@
      "bicim": "barmak"
     },
     "ana": {
-     "kok": "barmak",
-     "bicim": "barmak"
+     "kok": "ernek",
+     "bicim": "erñek"
     },
     "nufus": {
      "kok": "barmak",
@@ -83763,8 +83763,8 @@
      "bicim": "sağ"
     },
     "ana": {
-     "kok": "sağ",
-     "bicim": "sağ"
+     "kok": "esen",
+     "bicim": "esen"
     },
     "nufus": {
      "kok": "sağ",
@@ -86160,8 +86160,8 @@
      "bicim": "seç"
     },
     "ana": {
-     "kok": "talula",
-     "bicim": "talula"
+     "kok": "seç",
+     "bicim": "seç"
     },
     "nufus": {
      "kok": "seç",
@@ -87479,8 +87479,8 @@
      "bicim": "çıpçık"
     },
     "ana": {
-     "kok": "kuşgaç",
-     "bicim": "kuşgaç"
+     "kok": "torgay",
+     "bicim": "torğay"
     },
     "nufus": {
      "kok": "çıpçık",
@@ -88992,8 +88992,8 @@
      "bicim": "yaşın"
     },
     "nufus": {
-     "kok": "şimşek",
-     "bicim": "şimşek"
+     "kok": "yaşın",
+     "bicim": "yaşın"
     }
    },
    "kokler": [
@@ -91244,8 +91244,8 @@
      "bicim": "sora"
     },
     "ana": {
-     "kok": "sora",
-     "bicim": "sora"
+     "kok": "tile",
+     "bicim": "tile"
     },
     "nufus": {
      "kok": "sora",
@@ -91485,8 +91485,8 @@
      "bicim": "sözle"
     },
     "ana": {
-     "kok": "kele",
-     "bicim": "kele"
+     "kok": "sözle",
+     "bicim": "sözle"
     },
     "nufus": {
      "kok": "sözle",
@@ -93431,7 +93431,7 @@
     },
     "nufus": {
      "kok": "teñri",
-     "bicim": "tenri"
+     "bicim": "tañrı"
     }
    },
    "kokler": [
@@ -94603,7 +94603,7 @@
    "ortak": {
     "ortak": {
      "kok": "tatlı",
-     "bicim": "tatlı"
+     "bicim": "tatlik"
     },
     "ana": {
      "kok": "tatlı",
@@ -95837,7 +95837,7 @@
    "ortak": {
     "ortak": {
      "kok": "tilkü",
-     "bicim": "tilki"
+     "bicim": "tülkü"
     },
     "ana": {
      "kok": "tilkü",
@@ -96492,8 +96492,8 @@
      "bicim": "yegen"
     },
     "nufus": {
-     "kok": "atı",
-     "bicim": "atı"
+     "kok": "yegen",
+     "bicim": "yeyän"
     }
    },
    "kokler": [
@@ -99276,8 +99276,8 @@
      "bicim": "el"
     },
     "ana": {
-     "kok": "yer-sub",
-     "bicim": "yer sub"
+     "kok": "el",
+     "bicim": "el"
     },
     "nufus": {
      "kok": "el",
@@ -100537,8 +100537,8 @@
      "bicim": "uyal"
     },
     "ana": {
-     "kok": "uvtan",
-     "bicim": "uvtan"
+     "kok": "uya-utan",
+     "bicim": "uyad"
     },
     "nufus": {
      "kok": "uvtan",
@@ -102463,8 +102463,8 @@
      "bicim": "ur"
     },
     "ana": {
-     "kok": "çap",
-     "bicim": "şap"
+     "kok": "ur",
+     "bicim": "ur"
     },
     "nufus": {
      "kok": "ur",
@@ -103166,8 +103166,8 @@
      "bicim": "yakın"
     },
     "ana": {
-     "kok": "yağuk",
-     "bicim": "yağuk"
+     "kok": "yakın",
+     "bicim": "yakın"
     },
     "nufus": {
      "kok": "yakın",
@@ -103586,8 +103586,8 @@
      "bicim": "yan"
     },
     "ana": {
-     "kok": "yan",
-     "bicim": "yan"
+     "kok": "küy",
+     "bicim": "küy"
     },
     "nufus": {
      "kok": "yan",
@@ -104813,7 +104813,7 @@
    "ortak": {
     "ortak": {
      "kok": "kömek",
-     "bicim": "kömak"
+     "bicim": "kömäk"
     },
     "ana": {
      "kok": "kömek",
@@ -107766,8 +107766,8 @@
      "bicim": "ye"
     },
     "ana": {
-     "kok": "ye",
-     "bicim": "ye"
+     "kok": "aşa",
+     "bicim": "aşa"
     },
     "nufus": {
      "kok": "ye",
@@ -110369,8 +110369,8 @@
      "bicim": "yana"
     },
     "ana": {
-     "kok": "takı",
-     "bicim": "tağı"
+     "kok": "yana",
+     "bicim": "yana"
     },
     "nufus": {
      "kok": "yana",

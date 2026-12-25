@@ -13,7 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
-| [tatlı](../temel/tatli.md) | En çok topluluğun kullandığı | tatlı | **tatlığ** |
+| [tatlı](../temel/tatli.md) | En çok topluluğun kullandığı | tatlik | **tatlık** |
 | [tatlı](../temel/tatli.md) | Ana Türkçe tahmini | tatığlığ | tatığlığ |
 | [tatlı](../temel/tatli.md) | En çok kişinin anladığı | tatlı | tatlı |
 

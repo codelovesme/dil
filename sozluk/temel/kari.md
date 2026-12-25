@@ -5,7 +5,7 @@
 - **Anlam:** Erkeğin evli olduğu kadın.
 - **İngilizce:** wife
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %92 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %91 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,17 +22,17 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [karı](../kok/karı.md) | türkçe | -0.28 (*karı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~139 milyon (%72, *karı*) | *karï |
+| [karı](../kok/karı.md) | türkçe | -0.31 (*karı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *karı*) | *karï |
 | [katun](../kok/katun.md) | alıntı:sogd | seçilemez | | | |  |
 | [ipçi](../kok/ipçi.md) | türkçe | -0.35 (*epçi*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~60 milyon (%31, *epçi*) |  |
-| [üy](../kok/üy.md) | türkçe | -0.43 (*üydegi*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~87 milyon (%45, *üydegi*) |  |
+| [üy](../kok/üy.md) | türkçe | -0.43 (*üydegi*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~88 milyon (%45, *üydegi*) |  |
 | [ayāl](../kok/ayāl.md) | alıntı:ar | seçilemez | | | |  |
 | [ˁavrat](../kok/ˁavrat.md) | alıntı:ar | seçilemez | | | |  |
 | [abakay](../kok/abakay.md) | belirsiz | seçilemez | | | |  |
-| [eş](../kok/eş.md) | türkçe | -0.39 (*eş*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~36 milyon (%18, *eş*) | *ẹ̄ĺ |
-| [kelin](../kok/kelin.md) | türkçe | -0.38 (*gelin*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~71 milyon (%37, *keln*) | *kẹlin |
+| [eş](../kok/eş.md) | türkçe | -0.39 (*eş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~36 milyon (%19, *eş*) | *ẹ̄ĺ |
+| [kelin](../kok/kelin.md) | türkçe | -0.37 (*gelin*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~71 milyon (%37, *kälün*) | *kẹlin |
 | [oyox](../kok/oyox.md) | belirsiz | seçilemez | | | |  |
-| [arăm](../kok/arăm.md) | türkçe | -0.39 (*arăm*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *arăm*) |  |
+| [arăm](../kok/arăm.md) | türkçe | -0.38 (*arăm*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *arăm*) |  |
 | [bisä](../kok/bisä.md) | belirsiz | seçilemez | | | |  |
 | [rafīqa](../kok/rafīqa.md) | alıntı:ar | seçilemez | | | |  |
 | [zaˁīfa](../kok/zaˁīfa.md) | alıntı:ar | seçilemez | | | |  |

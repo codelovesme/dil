@@ -5,7 +5,7 @@
 - **Anlam:** Babanın erkek kardeşi.
 - **İngilizce:** paternal uncle, uncle
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %51 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %52 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [eçi](../kok/eçi.md) | türkçe | -0.10 (*aça*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~61 milyon (%31, *aça*) | *ẹči |
-| [abıca](../kok/abıca.md) | türkçe | -0.32 (*amca*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~144 milyon (%74, *amca*) |  |
+| [eçi](../kok/eçi.md) | türkçe | -0.08 (*aça*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~60 milyon (%31, *aça*) | *ẹči |
+| [abıca](../kok/abıca.md) | türkçe | -0.33 (*amca*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~144 milyon (%74, *amca*) |  |
 | [ata karındaşı](../kok/ata karındaşı.md) | türkçe | seçilemez | | | |  |
 | [aga](../kok/aga.md) | belirsiz | seçilemez | | | | *aka |
 | [abağa](../kok/abağa.md) | alıntı:mn | seçilemez | | | |  |

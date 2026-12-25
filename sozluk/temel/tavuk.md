@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [takıgu](../kok/takıgu.md) | türkçe | 0.84 (*tavık*) | Karakalpakça %0 | Ana Türkçe (2 hat) | ~177 milyon (%91, *tavuk*) | *takïgu |
+| [takıgu](../kok/takıgu.md) | türkçe | 0.82 (*tavık*) | Karakalpakça %0 | Ana Türkçe (2 hat) | ~177 milyon (%91, *tavuk*) | *takïgu |
 | [cücä](../kok/cücä.md) | alıntı:fa | seçilemez | | | |  |
 | [mākiyān](../kok/mākiyān.md) | alıntı:fa | seçilemez | | | |  |
 | [kuurussa](../kok/kuurussa.md) | alıntı:ru | seçilemez | | | |  |
-| [kuş](../kok/kuş.md) | türkçe | -0.47 (*kuş*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~60 milyon (%31, *kuş*) | *kuĺ |
+| [kuş](../kok/kuş.md) | türkçe | -0.47 (*kuş*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *kuş*) | *kuĺ |
 | [gigırğa](../kok/gigırğa.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *tavık* biçiminin anlaşılırlığı:** Karakalpakça %0, Sahaca %0, Kırgızca %38, Çuvaşça %60, Uygurca %65, Tuvaca %68, Horasan Türkçesi %72, Azerbaycan Türkçesi %75, Kaşkayca %75, Türkmence %80, Gagavuzca %82, Karaçay-Malkarca %82, Özbekçe %85, Irak Türkmencesi %88, Başkurtça %90, Kazakça %90, Türkiye Türkçesi %92, Sibirya Tatarcası %92, Kırım Tatarcası %93, Kumukça %93, Tatarca %100.
@@ -44,7 +44,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;**Ortak Türkçe** | tavık | takıgu | tavuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tavık ↑ | takıgu ↑ | tavuk ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tavık ↑ | takıgu ↑ | tavuk ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | tavuk | tavuk | tavuk |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | towuk | tavuk | tavuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | tavuk | tavuk | tavuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | tavuk | tavuk | tavuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | tavuk | tavuk | tavuk | tavuk |
@@ -52,7 +52,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gagavuzca | tauk | tauk | tauk | tauk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tauk | tauk | tauk | tauk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Balkan Gagavuz Türkçesi | tavuk ↑ | tavuk ↑ | tavuk ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | tavuğ | tavuğ | toyuk |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan grubu | toyuk | tavuğ | toyuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | toyuk | toyuk | toyuk | toyuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | toyuk | toyuk | toyuk | toyuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | tavuğ | tavuğ | tavuğ | tavuğ |
@@ -70,7 +70,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Başkurtça | tauık | tauık | tauık | tauık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tauık | tauık | tauık | tauık |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Oğuz (Karadeniz-Kafkas) | tavuk | tavux | tavuk |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | tavux | tavux | tavuk |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım grubu | tavuk | tavux | tavuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırım Tatarcası | tavuk | tavuk | tavuk | tavuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tavuk | tavuk | tavuk | tavuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karayca | tavux | tavux | tavux | tavux |
@@ -97,7 +97,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | took | took | took | took |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | takaa | takaa | takaa | takaa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | takaa | takaa | takaa | takaa |
-| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | tovuk | tavuk | tovuk |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | toxu | tavuk | tovuk |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | tovuk | tovuk | tovuk | tovuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tovuk | tovuk | tovuk | tovuk |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Karluk | toxu | toxu | toxu |  |
@@ -119,13 +119,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | takkınak | takkınak | takkınak | takkınak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | takkınak ↑ | takkınak ↑ | takkınak ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | takkınak ↑ | takkınak ↑ | takkınak ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | takaa | takaa | tañax |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | tañax | takaa | tañax |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | tañax | tañax | tañax | tañax |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tañax | tañax | tañax | tañax |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | *kuş* (kuş) | *kuş* (kuş) | *kuş* (kuş) | kuş |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuş | kuş | kuş | kuş |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | takaa ↑ | takaa ↑ | tañax ↑ | kürse |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | takaa ↑ | takaa ↑ | tañax ↑ | kürse |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Çulımca | tañax ↑ | takaa ↑ | tañax ↑ | kürse |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | tañax ↑ | takaa ↑ | tañax ↑ | kürse |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fuyu Kırgızcası | taxay | taxay | taxay | taxay |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Altayca | takaa | takaa | takaa | takaa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | takaa | takaa | takaa | takaa |

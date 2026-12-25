@@ -5,7 +5,7 @@
 - **Anlam:** Karınca.
 - **İngilizce:** ant
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kumurska** | kumurska | [kumursga](../kok/kumursga.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kumursğa** | kumursğa | [kumursga](../kok/kumursga.md) |
-| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kumurska** | kumurska | [kumursga](../kok/kumursga.md) |
+| 3. En çok kişinin anladığı | En fazla insan anlasın. | **kumırska** | kumurska | [kumursga](../kok/kumursga.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kumursga](../kok/kumursga.md) (seviye 0), [karınca](../kok/karınca.md) (seviye 0), [çumalı](../kok/çumalı.md) (seviye 0) |
 
 İlk üç hedef **uyuşuyor**.
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kumursga](../kok/kumursga.md) | türkçe | 0.53 (*kumurska*) | Türkiye Türkçesi %0 | Ortak Türkçe (5 hat) | ~108 milyon (%56, *kumurska*) | *kumursga |
-| [karınca](../kok/karınca.md) | türkçe | -0.21 (*karınca*) | Tatarca %0 | Oğuz kolu (2 hat) | ~146 milyon (%75, *karınca*) |  |
-| [çumalı](../kok/çumalı.md) | türkçe | -0.24 (*çumoli*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~107 milyon (%55, *çömüli*) |  |
+| [kumursga](../kok/kumursga.md) | türkçe | 0.52 (*kumurska*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~113 milyon (%58, *kumırska*) | *kumursga |
+| [karınca](../kok/karınca.md) | türkçe | -0.23 (*karınca*) | Tatarca %0 | Oğuz kolu (2 hat) | ~146 milyon (%75, *karınca*) |  |
+| [çumalı](../kok/çumalı.md) | türkçe | -0.22 (*çumoli*) | Türkiye Türkçesi %0 | Ortak Türkçe (3 hat) | ~106 milyon (%55, *çömüli*) |  |
 
 **Büyük topluluklarda *kumurska* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Özbekçe %0, Uygurca %0, Tuvaca %72, Sahaca %75, Tatarca %78, Başkurtça %78, Kırım Tatarcası %91, Kumukça %91, Kazakça %95, Karakalpakça %95, Karaçay-Malkarca %97, Kırgızca %100.
 
@@ -34,11 +34,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kumurska | kumursğa | kumurska |  |
-| &nbsp;&nbsp;**Oğur kolu** | kumurska ↑ | kumursğa ↑ | kumurska ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kumurska ↑ | kumursğa ↑ | kumurska ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kumurska ↑ | kumursğa ↑ | kumurska ↑ |  |
-| &nbsp;&nbsp;**Ortak Türkçe** | kumurska | kumursğa | kumurska |  |
+| **Türk dilleri** | kumurska | kumursğa | kumırska |  |
+| &nbsp;&nbsp;**Oğur kolu** | kumurska ↑ | kumursğa ↑ | kumırska ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | kumurska ↑ | kumursğa ↑ | kumırska ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kumurska ↑ | kumursğa ↑ | kumırska ↑ |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kumurska | kumursğa | kumırska |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | gumurğaaç | gumurğaaç | gumurğaaç |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | gumurğaaç | gumurğaaç | gumurğaaç | gumurğaaç |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *karınca* (karınca) | *karınca* (karınca) | *karınca* (karınca) |  |

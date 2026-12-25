@@ -9,6 +9,12 @@
 - **Etimoloji:** Eski Türkçe yan- 'geri dönmek'; yana 'yine' sözü bundandır. Sibirya'da n-: nan-, nyan-. Yan- 'ateş almak' ile eş seslidir, ayrı köktür (Clauson 1 yan-, 2 yan-).
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [dön- (geri)](../temel/don-geri.md) | Ana Türkçe tahmini | yan | yan |
+
 ## Kapsam
 
 **seviye 0 · diller 23/40 · ağızlar 0/89 · duraklar 5/7 · tanık 18 (kaynaklı %100) · kaynak 8 · yabancı kayıt 1 · denetim ✓9 ◐9**

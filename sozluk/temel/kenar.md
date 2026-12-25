@@ -5,7 +5,7 @@
 - **Anlam:** Kenar, kıyı.
 - **İngilizce:** edge
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %78 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kıdığ](../kok/kıdığ.md) | türkçe | 0.23 (*kıdığ*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~101 milyon (%52, *kırıy*) | *kïdïg |
-| [çet](../kok/çet.md) | türkçe | 0.21 (*çet*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~137 milyon (%71, *çet*) |  |
-| [kırağ](../kok/kırağ.md) | türkçe | -0.44 (*kırağ*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *kırağ*) |  |
+| [kıdığ](../kok/kıdığ.md) | türkçe | 0.25 (*kıdığ*) | Azerbaycan Türkçesi %0 | Ana Türkçe (2 hat) | ~102 milyon (%53, *kırıy*) | *kïdïg |
+| [çet](../kok/çet.md) | türkçe | 0.20 (*çet*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~140 milyon (%72, *çet*) |  |
+| [kırağ](../kok/kırağ.md) | türkçe | -0.44 (*kırağ*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *kırağ*) |  |
 | kenar | alıntı:fa | seçilemez | | | |  |
 
 **Büyük topluluklarda *kıdığ* biçiminin anlaşılırlığı:** Azerbaycan Türkçesi %0, Türkmence %0, Tatarca %0, Başkurtça %0, Kırım Tatarcası %0, Kazakça %0, Karakalpakça %0, Sibirya Tatarcası %0, Kırgızca %0, Özbekçe %0, Uygurca %0, Türkiye Türkçesi %40, Çuvaşça %60, Karaçay-Malkarca %80, Kumukça %80, Sahaca %85, Tuvaca %100.

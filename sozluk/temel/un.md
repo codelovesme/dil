@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [un](../kok/un.md) | türkçe | 0.91 (*un*) | Sahaca %0 | Ana Türkçe (2 hat) | ~192 milyon (%99, *un*) | *ūn |
+| [un](../kok/un.md) | türkçe | 0.90 (*un*) | Sahaca %0 | Ana Türkçe (2 hat) | ~192 milyon (%99, *un*) | *ūn |
 | [kulur](../kok/kulur.md) | alıntı:mn | seçilemez | | | |  |
-| [bürtük](../kok/bürtük.md) | türkçe | -0.49 (*burduk*) | Çuvaşça %0 | Dolganca (1 hat) | ~0 milyon (%0, *burduk*) | *bürtük |
-| [talkan](../kok/talkan.md) | türkçe | -0.38 (*talgan*) | Çuvaşça %0 | Güney Sibirya (3 hat) | ~71 milyon (%37, *takan*) |  |
+| [bürtük](../kok/bürtük.md) | türkçe | -0.49 (*burduk*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~0 milyon (%0, *burduk*) | *bürtük |
+| [talkan](../kok/talkan.md) | türkçe | -0.38 (*talgan*) | Çuvaşça %0 | Güney Sibirya (3 hat) | ~64 milyon (%33, *takan*) |  |
 | [meekke](../kok/meekke.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *un* biçiminin anlaşılırlığı:** Sahaca %0, Tuvaca %0, Çuvaşça %62, Tatarca %88, Başkurtça %88, Sibirya Tatarcası %88, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Irak Türkmencesi %100, Kaşkayca %100, Türkmence %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100.

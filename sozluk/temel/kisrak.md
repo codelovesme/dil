@@ -5,7 +5,7 @@
 - **Anlam:** Dişi at.
 - **İngilizce:** mare
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [be](../kok/be.md) | türkçe | 0.43 (*be*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~114 milyon (%59, *biye*) | *bē |
-| [kısrak](../kok/kısrak.md) | türkçe | -0.04 (*kısrak*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~139 milyon (%72, *kısrak*) | *kïsrak |
-| [baytal](../kok/baytal.md) | türkçe | -0.06 (*baytal*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~131 milyon (%67, *baytal*) |  |
+| [be](../kok/be.md) | türkçe | 0.45 (*be*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~135 milyon (%70, *biye*) | *bē |
+| [kısrak](../kok/kısrak.md) | türkçe | -0.05 (*kısrak*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~143 milyon (%74, *kısrak*) | *kïsrak |
+| [baytal](../kok/baytal.md) | türkçe | -0.07 (*baytal*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~132 milyon (%68, *baytal*) |  |
 | [madyan](../kok/madyan.md) | alıntı:fa | seçilemez | | | |  |
 
 **Büyük topluluklarda *be* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Irak Türkmencesi %0, Türkmence %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Sibirya Tatarcası %67, Tatarca %69, Özbekçe %69, Uygurca %69, Başkurtça %75, Karakalpakça %75, Kazakça %83, Kırgızca %83, Sahaca %83, Tuvaca %100.
@@ -117,7 +117,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tofaca | be | be | be | be |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duhaca (Tsaatan) | be ↑ | be ↑ | be ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Soyotça | bee | bee | bee | bee |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | pee | pey | pii |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) | pey | pey | pii |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hakasça | pii | pii | pii | pii |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pii | pii | pii | pii |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Şorca | pey | pey | pey | pey |

@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [öküz](../kok/öküz.md) | türkçe | 0.76 (*öküz*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~178 milyon (%92, *öküz*) | *öküŕ |
-| [buka](../kok/buka.md) | türkçe | -0.16 (*buka*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~88 milyon (%45, *buğa*) | *buka |
+| [öküz](../kok/öküz.md) | türkçe | 0.74 (*öküz*) | Karaçay-Malkarca %0 | Ana Türkçe (2 hat) | ~178 milyon (%92, *öküz*) | *öküŕ |
+| [buka](../kok/buka.md) | türkçe | -0.14 (*buka*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%45, *buğa*) | *buka |
 | [kala](../kok/kala.md) | belirsiz | seçilemez | | | |  |
 | [şarı](../kok/şarı.md) | belirsiz | seçilemez | | | |  |
 | [atır](../kok/atır.md) | belirsiz | seçilemez | | | |  |
@@ -77,10 +77,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ögiz | ögiz | ögiz | ögiz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | ögüz | ögüz | ögüz | ögüz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | ögüz | ögüz | ögüz | ögüz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | ögüz | *buğa* (buka) | ögüz |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | ögüz | *ögüz* (öküz) | ögüz | ögüz |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *buğa* (buka) | *buğa* (buka) | ögüz |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *ögüz* (öküz) | *ögüz* (öküz) | ögüz | ögüz |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ögüz | ögüz | ögüz | ögüz |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | *buğa* (buka) | buğa | *buğa* (buka) | buğa |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | buğa | buğa | *buğa* (buka) | buğa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | buğa | buğa | buğa | buğa |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | ögiz | ögiz | ögiz |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | ögiz | ögiz | ögiz | ögiz |

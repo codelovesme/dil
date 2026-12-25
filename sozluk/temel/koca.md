@@ -12,25 +12,25 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **er** | er | [er](../kok/er.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **aşşak** | aşşak | [abuçka](../kok/abuçka.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **er** | er | [er](../kok/er.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **er** | er | [er](../kok/er.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [er](../kok/er.md) (seviye 0), [koca](../kok/koca.md) (seviye 0), [abuçka](../kok/abuçka.md) (seviye 0), [öbögön](../kok/öbögön.md) (seviye 0), [kişi](../kok/kişi.md) (seviye 0), [küdegü](../kok/küdegü.md) (seviye 0), [kergen](../kok/kergen.md) (seviye 0), [akay](../kok/akay.md) (seviye 0), [bay](../kok/bay.md) (seviye 0), [ādam-koca](../kok/ādam-koca.md) (seviye 0), [yoldaş](../kok/yoldaş.md) (seviye 0), [refik](../kok/refik.md) (seviye 0), [mard](../kok/mard.md) (seviye 0), [kuziğı](../kok/kuziğı.md) (seviye 0), [xarsı](../kok/xarsı.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [er](../kok/er.md) | türkçe | 0.73 (*er*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~167 milyon (%86, *er*) | *ẹr |
+| [er](../kok/er.md) | türkçe | 0.73 (*er*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~167 milyon (%86, *er*) | *ẹr |
 | [koca](../kok/koca.md) | alıntı:fa | seçilemez | | | |  |
-| [abuçka](../kok/abuçka.md) | türkçe | -0.33 (*upăşka*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~44 milyon (%23, *aşak*) | *abučka |
+| [abuçka](../kok/abuçka.md) | türkçe | -0.32 (*upăşka*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~35 milyon (%18, *aşnak*) | *abučka |
 | [öbögön](../kok/öbögön.md) | belirsiz | seçilemez | | | |  |
-| [kişi](../kok/kişi.md) | türkçe | -0.38 (*kişi*) | Çuvaşça %0 | Oğuz kolu (3 hat) | ~47 milyon (%24, *kişi*) | *kiĺi |
-| [küdegü](../kok/küdegü.md) | türkçe | -0.40 (*küyeö*) | Çuvaşça %0 | Kıpçak kolu (2 hat) | ~89 milyon (%46, *küyöö*) | *küdegü |
+| [kişi](../kok/kişi.md) | türkçe | -0.39 (*kişi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~63 milyon (%32, *kişi*) | *kiĺi |
+| [küdegü](../kok/küdegü.md) | türkçe | -0.39 (*küyeö*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~92 milyon (%47, *küyöö*) | *küdegü |
 | [kergen](../kok/kergen.md) | alıntı:mn | seçilemez | | | |  |
 | [akay](../kok/akay.md) | belirsiz | seçilemez | | | |  |
-| [bay](../kok/bay.md) | türkçe | -0.50 (*bay*) | Çuvaşça %0 | Nogayca (1 hat) | ~45 milyon (%23, *bay*) | *bāy |
+| [bay](../kok/bay.md) | türkçe | -0.49 (*bay*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~47 milyon (%24, *bay*) | *bāy |
 | [ādam-koca](../kok/ādam-koca.md) | alıntı:ar | seçilemez | | | |  |
 | [yoldaş](../kok/yoldaş.md) | türkçe | -0.45 (*yoldaş*) | Çuvaşça %0 | Türkmence (1 hat) | ~46 milyon (%24, *yoldaş*) |  |
 | [refik](../kok/refik.md) | alıntı:ar | seçilemez | | | |  |
@@ -48,11 +48,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | er | aşşak | er |  |
-| &nbsp;&nbsp;**Oğur kolu** | *upăşka* (abuçka) | upăşka | *upăşka* (abuçka) |  |
+| **Türk dilleri** | er | er | er |  |
+| &nbsp;&nbsp;**Oğur kolu** | *upăşka* (abuçka) | *upăşka* (abuçka) | *upăşka* (abuçka) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | upăşka | upăşka | upăşka | upăşka |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | upăşka | upăşka | upăşka | upăşka |
-| &nbsp;&nbsp;**Ortak Türkçe** | er | *er* (er) | er |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | er | er | er |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | här | här | här |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | här | här | här | här |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | er | är | er |  |

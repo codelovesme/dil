@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ek-dır](../kok/ek-dır.md) | türkçe | 0.97 (*dır*) | Başkurtça %83 | Ortak Türkçe (4 hat) | ~188 milyon (%97, *dır*) | *turur |
+| [ek-dır](../kok/ek-dır.md) | türkçe | 0.96 (*dır*) | Başkurtça %83 | Ana Türkçe (bilimsel kuruluş) | ~188 milyon (%97, *dır*) | *turur |
 
 **Büyük topluluklarda *dır* biçiminin anlaşılırlığı:** Başkurtça %83, Uygurca %88, Özbekçe %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Türkmence %100, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Kazakça %100, Kırgızca %100, Tuvaca %100.
 

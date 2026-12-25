@@ -5,7 +5,7 @@
 - **Anlam:** Nasıl olduğunu anlamak için yapmak, sınamak.
 - **İngilizce:** try, test
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %65 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [sına](../kok/sına.md) | türkçe | 0.80 (*sına*) | Gagavuzca %0 | Ortak Türkçe (7 hat) | ~157 milyon (%81, *sına*) | *sï̄n-a- |
-| [teñe](../kok/teñe.md) | türkçe | -0.36 (*dene*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~139 milyon (%71, *dene*) |  |
+| [sına](../kok/sına.md) | türkçe | 0.80 (*sına*) | Gagavuzca %0 | Ana Türkçe (bilimsel kuruluş) | ~157 milyon (%81, *sına*) | *sï̄n-a- |
+| [teñe](../kok/teñe.md) | türkçe | -0.37 (*dene*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~139 milyon (%72, *dene*) |  |
 | [şene](../kok/şene.md) | belirsiz | seçilemez | | | |  |
 | [sorun-dene](../kok/sorun-dene.md) | belirsiz | seçilemez | | | |  |
 | [urun](../kok/urun.md) | belirsiz | seçilemez | | | |  |

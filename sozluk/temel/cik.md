@@ -5,7 +5,7 @@
 - **Anlam:** İçeriden dışarıya geçmek.
 - **İngilizce:** go out, exit
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %69 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %71 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [çık](../kok/çık.md) | türkçe | 0.76 (*çık*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~184 milyon (%95, *çık*) | *čïk- |
-| [taşık](../kok/taşık.md) | türkçe | -0.16 (*tağıs*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~1 milyon (%1, *tağıs*) |  |
-| [ün-fiil](../kok/ün-fiil.md) | türkçe | -0.41 (*ün*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *ün*) | *ün- |
+| [çık](../kok/çık.md) | türkçe | 0.74 (*çık*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~184 milyon (%95, *çık*) | *čïk- |
+| [taşık](../kok/taşık.md) | türkçe | -0.15 (*tağıs*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~1 milyon (%1, *tağıs*) |  |
+| [ün-fiil](../kok/ün-fiil.md) | türkçe | -0.41 (*ün*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~9 milyon (%4, *ün*) | *ün- |
 
 **Büyük topluluklarda *çık* biçiminin anlaşılırlığı:** Çuvaşça %0, Sahaca %0, Tuvaca %0, Başkurtça %92, Kazakça %92, Özbekçe %92, Uygurca %92, Azerbaycan Türkçesi %92, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kırgızca %100.
 

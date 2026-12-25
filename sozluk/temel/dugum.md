@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tügün](../kok/tügün.md) | türkçe | 0.77 (*tüyün*) | Sahaca %0 | Ana Türkçe (2 hat) | ~165 milyon (%85, *tügüm*) | *tügün |
+| [tügün](../kok/tügün.md) | türkçe | 0.76 (*tüyün*) | Sahaca %0 | Ana Türkçe (2 hat) | ~165 milyon (%85, *tügüm*) | *tügün |
 | [tümük](../kok/tümük.md) | belirsiz | seçilemez | | | |  |
 | [düüşkün](../kok/düüşkün.md) | belirsiz | seçilemez | | | |  |
 | [yălă](../kok/yălă.md) | türkçe | -0.36 (*yălă*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *yălă*) |  |
-| [ilmek](../kok/ilmek.md) | türkçe | -0.49 (*ilmek*) | Çuvaşça %0 | Urumca (1 hat) | ~0 milyon (%0, *ilmek*) |  |
+| [ilmek](../kok/ilmek.md) | türkçe | -0.50 (*ilmek*) | Çuvaşça %0 | Urumca (1 hat) | ~50 milyon (%26, *ilmek*) |  |
 | [tokan](../kok/tokan.md) | belirsiz | seçilemez | | | |  |
 | [doñ](../kok/doñ.md) | belirsiz | seçilemez | | | |  |
 | [çüs](../kok/çüs.md) | belirsiz | seçilemez | | | |  |

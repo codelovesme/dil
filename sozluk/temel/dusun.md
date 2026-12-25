@@ -5,7 +5,7 @@
 - **Anlam:** Düşünmek.
 - **İngilizce:** think
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %76 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [oyla](../kok/oyla.md) | türkçe | 0.21 (*oyla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~134 milyon (%69, *oyla*) |  |
-| [sakın](../kok/sakın.md) | türkçe | -0.14 (*sakın*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~99 milyon (%51, *sağın*) | *sakïn- |
-| [düşün](../kok/düşün.md) | türkçe | -0.32 (*düşün*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~144 milyon (%74, *düşün*) |  |
-| [sana](../kok/sana.md) | türkçe | -0.34 (*sana*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~72 milyon (%37, *sana*) | *sana- |
+| [oyla](../kok/oyla.md) | türkçe | 0.20 (*oyla*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~137 milyon (%71, *oyla*) |  |
+| [sakın](../kok/sakın.md) | türkçe | -0.14 (*sakın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~97 milyon (%50, *sağın*) | *sakïn- |
+| [düşün](../kok/düşün.md) | türkçe | -0.33 (*düşün*) | Çuvaşça %0 | Batı Oğuz (2 hat) | ~145 milyon (%75, *düşün*) |  |
+| [sana](../kok/sana.md) | türkçe | -0.33 (*sana*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~71 milyon (%36, *sana*) | *sana- |
 | [pögün](../kok/pögün.md) | türkçe | -0.46 (*pögün*) | Çuvaşça %0 | Yenisey-Altay (Hakas, Şor, Çulım, Kuzey Altay) (2 hat) | ~60 milyon (%31, *pögün*) |  |
-| [boda](../kok/boda.md) | türkçe | -0.42 (*boda*) | Çuvaşça %0 | Tuvaca (1 hat) | ~42 milyon (%22, *boda*) |  |
-| [şuxăşla](../kok/şuxăşla.md) | türkçe | -0.37 (*şuxăşla*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şuxăşla*) |  |
+| [boda](../kok/boda.md) | türkçe | -0.41 (*boda*) | Çuvaşça %0 | Tuvaca (1 hat) | ~9 milyon (%4, *boda*) |  |
+| [şuxăşla](../kok/şuxăşla.md) | türkçe | -0.36 (*şuxăşla*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şuxăşla*) |  |
 
 - ⚠ **Canlandırma:** *oyla* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -107,8 +107,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uygurca | oyla | oyla | oyla | oyla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | oyla | oyla | oyla | oyla |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;İli Türkçesi | oyla ↑ | oyla ↑ | oyla ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *sana* (sana) | *sana* (sana) | *sana* (sana) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | sana | sana | sana |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Sibirya kolu | *sakın* (sakın) | *sana* (sana) | *sana* (sana) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kuzey Sibirya | *sana* (sana) | sana | sana |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sahaca (Yakutça) | sana | sana | sana | sana |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sana | sana | sana | sana |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dolganca | sana ↑ | sana ↑ | sana ↑ |  |

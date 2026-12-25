@@ -5,13 +5,13 @@
 - **Anlam:** Tatlı.
 - **İngilizce:** sweet
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %74 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
-| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tatlı** | tatlığ | [tatlı](../kok/tatlı.md) |
+| 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **tatlik** | tatlık | [tatlı](../kok/tatlı.md) |
 | 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tatığlığ** | tatığlığ | [tatlı](../kok/tatlı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **tatlı** | tatlı | [tatlı](../kok/tatlı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [tatlı](../kok/tatlı.md) (seviye 0), [süçig](../kok/süçig.md) (seviye 0), [minnyiges](../kok/minnyiges.md) (seviye 0), [pılak](../kok/pılak.md) (seviye 0) |
@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [tatlı](../kok/tatlı.md) | türkçe | 0.55 (*tatlı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~159 milyon (%82, *tatlı*) | *tātlïg |
-| [süçig](../kok/süçig.md) | türkçe | -0.40 (*süyci*) | Çuvaşça %0 | Türkmence (1 hat) | ~91 milyon (%47, *süyci*) | *süčig |
-| [minnyiges](../kok/minnyiges.md) | türkçe | -0.39 (*minnyiges*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *minnyiges*) |  |
+| [tatlı](../kok/tatlı.md) | türkçe | 0.53 (*tatlik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~157 milyon (%81, *tatlı*) | *tātlïg |
+| [süçig](../kok/süçig.md) | türkçe | -0.41 (*süyci*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~93 milyon (%48, *süyci*) | *süčig |
+| [minnyiges](../kok/minnyiges.md) | türkçe | -0.38 (*minnyiges*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *minnyiges*) |  |
 | [pılak](../kok/pılak.md) | türkçe | -0.36 (*pılak*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pılak*) |  |
 | şirin | alıntı:fa | seçilemez | | | |  |
 
-**Büyük topluluklarda *tatlı* biçiminin anlaşılırlığı:** Çuvaşça %0, Azerbaycan Türkçesi %0, Türkmence %0, Özbekçe %0, Sahaca %0, Uygurca %44, Kırgızca %77, Kazakça %80, Kumukça %95, Türkiye Türkçesi %100, Gagavuzca %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Karaçay-Malkarca %100, Sibirya Tatarcası %100.
+**Büyük topluluklarda *tatlik* biçiminin anlaşılırlığı:** Çuvaşça %0, Azerbaycan Türkçesi %0, Türkmence %0, Özbekçe %0, Sahaca %0, Uygurca %50, Kırgızca %77, Kazakça %79, Türkiye Türkçesi %88, Gagavuzca %88, Tatarca %88, Başkurtça %88, Kırım Tatarcası %88, Karaçay-Malkarca %88, Sibirya Tatarcası %88, Kumukça %92.
 
 ## Ağaç üzerinde seçimler
 
@@ -36,13 +36,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | tatlı | tatığlığ | tatlı |  |
+| **Türk dilleri** | tatlik | tatığlığ | tatlı |  |
 | &nbsp;&nbsp;**Oğur kolu** | *pılak* (pılak) | *pılak* (pılak) | *pılak* (pılak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | pılak | pılak | pılak | pılak |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | pılak | pılak | pılak | pılak |
-| &nbsp;&nbsp;**Ortak Türkçe** | tatlı | tatığlığ | tatlı |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tatlı ↑ | tatığlığ ↑ | tatlı ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tatlı ↑ | tatığlığ ↑ | tatlı ↑ |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | tatlik | tatığlığ | tatlı |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | tatlik ↑ | tatığlığ ↑ | tatlı ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | tatlik ↑ | tatığlığ ↑ | tatlı ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | tatlı | tatlı | tatlı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | tatlı | tatlı | tatlı |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | tatlı | tatlı | tatlı |  |

@@ -8,12 +8,6 @@
 - **Etimoloji:** kara ile kuş sözlerinden bileşik (Clauson s. 644, 670; Wiktionary). Türkçede 17. yüzyıla kadar kartal için asıl söz budur (Nişanyan).
 - **En eski tanık:** 9. yy
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [kartal](../temel/kartal.md) | Ana Türkçe tahmini | karakuş | karakuş |
-
 ## Kapsam
 
 **seviye 0 · diller 11/40 · ağızlar 1/89 · duraklar 4/7 · tanık 15 (kaynaklı %100) · kaynak 9 · yabancı kayıt 1 · denetim ✓8 ◐7**

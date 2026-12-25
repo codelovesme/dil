@@ -5,7 +5,7 @@
 - **Anlam:** Olayların geçtiği süre; vakit.
 - **İngilizce:** time
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %66 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %67 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [öd-zaman](../kok/öd-zaman.md) | türkçe | -0.32 (*öy*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~67 milyon (%34, *öy*) | *öd |
+| [öd-zaman](../kok/öd-zaman.md) | türkçe | -0.32 (*öy*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *öy*) | *öd |
 | [çak](../kok/çak.md) | belirsiz | seçilemez | | | | *čāk |
-| [teb-zaman](../kok/teb-zaman.md) | türkçe | -0.47 (*tem*) | Çuvaşça %0 | Şorca (1 hat) | ~60 milyon (%31, *tem*) | *Teb |
+| [teb-zaman](../kok/teb-zaman.md) | türkçe | -0.47 (*tem*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *tem*) | *Teb |
 | [uğur-zaman](../kok/uğur-zaman.md) | türkçe | seçilemez | | | |  |
-| [kez-kere](../kok/kez-kere.md) | türkçe | -0.46 (*kez*) | Çuvaşça %0 | Kazakça (1 hat) | ~42 milyon (%22, *kez*) |  |
+| [kez-kere](../kok/kez-kere.md) | türkçe | -0.46 (*kez*) | Çuvaşça %0 | Kazakça (1 hat) | ~45 milyon (%23, *kez*) |  |
 | [zaman](../kok/zaman.md) | alıntı:ar | seçilemez | | | |  |
 | [vakit](../kok/vakit.md) | alıntı:ar | seçilemez | | | |  |
 | [üye-zaman](../kok/üye-zaman.md) | alıntı:mn | seçilemez | | | |  |

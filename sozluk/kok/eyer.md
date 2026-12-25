@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [eyer](../temel/eyer.md) | En çok topluluğun kullandığı | eyer | eyer |
+| [eyer](../temel/eyer.md) | Ana Türkçe tahmini | eder | eder |
 | [eyer](../temel/eyer.md) | En çok kişinin anladığı | eyer | eyer |
 
 ## Kapsam

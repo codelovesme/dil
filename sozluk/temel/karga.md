@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [karga](../kok/karga.md) | türkçe | 0.85 (*karga*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~186 milyon (%96, *karga*) | *karga |
-| [kuzgun](../kok/kuzgun.md) | türkçe | -0.37 (*kuskun*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~46 milyon (%23, *kuskun*) | *kuzgun |
-| [korak](../kok/korak.md) | türkçe | -0.39 (*ula kurak*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ula kurak*) |  |
+| [karga](../kok/karga.md) | türkçe | 0.84 (*karga*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~186 milyon (%96, *karga*) | *karga |
+| [kuzgun](../kok/kuzgun.md) | türkçe | -0.38 (*kuskun*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~59 milyon (%30, *kuzğun*) | *kuzgun |
+| [korak](../kok/korak.md) | türkçe | -0.38 (*ula kurak*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *ula kurak*) |  |
 | [turaax](../kok/turaax.md) | alıntı:tunguz | seçilemez | | | |  |
 | [kalāğ](../kok/kalāğ.md) | alıntı:fa | seçilemez | | | |  |
 | [huor](../kok/huor.md) | belirsiz | seçilemez | | | |  |

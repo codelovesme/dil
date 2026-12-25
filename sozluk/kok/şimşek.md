@@ -8,12 +8,6 @@
 - **Etimoloji:** Eski Anadolu Türkçesi süñşek ~ süñüşek biçiminden, süñü 'mızrak' ailesinden (Nişanyan, Yavuzarslan 2013'e dayanarak; Wiktionary, şimşek maddesi).
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [şimşek](../temel/simsek.md) | En çok kişinin anladığı | şimşek | şimşek |
-
 ## Kapsam
 
 **seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 3 (kaynaklı %100) · kaynak 6 · yabancı kayıt 0 · denetim ✓2 ◐1**

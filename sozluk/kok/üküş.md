@@ -9,6 +9,12 @@
 - **Etimoloji:** Eski Türkçe üküş 'çok'; Dolganca ügüs.
 - **En eski tanık:** 8. yy
 
+## Üç dilde
+
+| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
+|---|---|---|---|
+| [çok](../temel/cok.md) | Ana Türkçe tahmini | üküş | üküş |
+
 ## Kapsam
 
 **seviye 0 · diller 28/40 · ağızlar 1/89 · duraklar 1/7 · tanık 3 (kaynaklı %100) · kaynak 5 · yabancı kayıt 0 · denetim ✓1 ◑1 ◐1**

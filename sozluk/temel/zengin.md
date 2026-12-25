@@ -5,7 +5,7 @@
 - **Anlam:** Malı, parası çok olan.
 - **İngilizce:** rich
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %91 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %92 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [bay](../kok/bay.md) | türkçe | 0.89 (*bay*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~132 milyon (%68, *bay*) | *bāy |
+| [bay](../kok/bay.md) | türkçe | 0.90 (*bay*) | Gagavuzca %0 | Ana Türkçe (2 hat) | ~141 milyon (%73, *bay*) | *bāy |
 | [zengin](../kok/zengin.md) | alıntı:fa | seçilemez | | | |  |
-| [varlı](../kok/varlı.md) | türkçe | -0.43 (*varlıklı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~74 milyon (%38, *varlıklı*) |  |
+| [varlı](../kok/varlı.md) | türkçe | -0.44 (*varlıklı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~74 milyon (%38, *varlıklı*) |  |
 | [davlatlı](../kok/davlatlı.md) | alıntı:ar | seçilemez | | | |  |
 | [dara](../kok/dara.md) | alıntı:fa | seçilemez | | | |  |
 

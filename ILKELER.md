@@ -209,17 +209,17 @@ hiçbir karar kalmayacaktır.
 
 | Kol | Hedef 1 | Hedef 3 (karşılaştırma için) |
 |---|---|---|
-| Kıpçak | %31.7 | %13.1 |
-| Oğuz | %27.0 | %62.3 |
-| Sibirya | %23.4 | %0.4 |
-| Karluk | %8.1 | %23.7 |
-| Oğur | %5.3 | %0.4 |
-| Halaç | %4.4 | %0.02 |
+| Oğuz | %26.9 | %62.3 |
+| Kıpçak | %26.3 | %13.1 |
+| Sibirya | %25.9 | %0.4 |
+| Karluk | %10.0 | %23.7 |
+| Oğur | %6.2 | %0.4 |
+| Halaç | %4.6 | %0.0 |
 
 Tam tablo: [`AGIRLIKLAR.md`](AGIRLIKLAR.md).
 
 Bu yöntem çok yakın akrabası olan dillere doğal olarak daha küçük bir pay verir.
-Türkiye Türkçesi (%2.9), Türkmenceden (%4.6) düşüktür. Bunun sebebi Türkiye
+Türkiye Türkçesi (%3.0), Türkmenceden (%3.9) düşüktür. Bunun sebebi Türkiye
 Türkçesinin önemsiz sayılması değildir: Türkiye, Azerbaycan, Gagavuz ve Kerkük
 Türkçeleri büyük ölçüde tek bir grup oluşturur. "Kaç farklı grup kullanıyor"
 sorusunun mantığı budur. Kalabalığın etkisi Hedef 3'te ayrıca ölçülür.
@@ -262,6 +262,15 @@ bir **araç** olarak işe yarar: eski biçim hiçbir yaşayan topluluğa ait de�
 biçimine ulaşabilir (çözülebilirdir). Bu yüzden biçim puanına en eski tanık
 biçimine yakınlık küçük bir bonus olarak eklenir (β = 0.2).
 
+### Aynı biçim iki kavrama düşerse
+
+Ceza verilmez (karar: sürüm 2). İki durum vardır: aynı kökün iki anlamı (*kün*
+'gün' ve 'güneş', *suw* 'su' ve 'ırmak') ve eş sesli iki kök (*ot* 'ateş' ve 'bitki').
+İkisi de yaşayan Türk dillerinde olağandır ve anlam cümleden çıkar. Ceza, bir
+kavramın kelimesini başka bir kavramın seçimine bağlardı; kelime ekledikçe eski
+seçimler kendiliğinden değişirdi. Çakışmalar her büyük gözden geçirmede
+listelenir; konuşmada karışıklık doğuran bir çift çıkarsa tek tek ele alınır.
+
 ### Canlandırma
 
 Bir dil seçilen Türkçe kökü kaybetmişse, örneğin alıntı kullanıyorsa, ona üst
@@ -281,6 +290,7 @@ vardı:
 | Kökün bulunduğu yer | Yaşı |
 |---|---|
 | Hem Oğur kolunda (Çuvaşça) hem Ortak Türkçede | **Ana Türkçe**, en eski katman |
+| Çuvaşçada yok, ama bilim insanları kökü Ana Türkçeye kadar kuruyor (`ana_turkce` alanı, kaynağıyla) | **Ana Türkçe** (bilimsel kuruluş) |
 | Ortak Türkçenin birkaç kolunda ya da Eski Türkçede ve bir kolda | Ortak Türkçe |
 | Tek bir kolun içinde | O kolun kendi yeniliği |
 
@@ -288,8 +298,15 @@ Seçim:
 
 1. En eski düğüme ulaşan kök kazanır.
 2. Eşitlikte o düğümde daha çok hatta bulunan kök kazanır.
-3. Sonra daha çok kolda bulunan, sonra en eski metinde geçen, sonra daha çok
-   dilde bulunan kök kazanır.
+3. Sonra **bu kavramın anlamıyla** en eski metinde geçen, sonra daha çok kolda,
+   sonra daha çok dilde bulunan kök kazanır.
+
+Bilimsel kuruluş satırı ve eski metnin kol sayısından önce gelmesi sürüm 2'de
+kondu (§15). Çuvaşça yüzyıllar içinde birçok eski kökü kaybetti; yalnız ona
+bakınca *ur-* 'vurmak', *at-*, *kaç-*, *ısır-* gibi kökler, Çuvaşçada ve tek bir dilde
+rastlanan bir kelimenin gerisinde kalıyordu. Kol sayısı da bugünkü yayılmayı
+ölçer; bir anlamı ilk çağda hangi kökün taşıdığını metin gösterir (*edgü* 'iyi',
+*üküş* 'çok', *tün* 'gece').
 
 Bu hesapta **ağırlık yoktur**: nüfus da dil sayısı da önemsizdir, önemli olan
 kökün soy ağacında nerelerde bulunduğudur. Her dal kendi altındaki kanıta
@@ -656,7 +673,18 @@ eski tanığın yüzyılı gösterilir. Dizin: [`sozluk/SOZLUK.md`](sozluk/SOZLU
 **Sürüm 1 — 2026-11-13** (197 kavramda yapılan ilk büyük gözden geçirmeden
 sonra; bkz. [`GOZDEN-GECIRME.md`](GOZDEN-GECIRME.md)).
 
-Kurallar ve ayarlar (bu dosya, `hedefler.yaml`, `ag.yaml`) bu sürümde
+**Sürüm 2 — 2026-12-25** (477 kayıtta yapılan ikinci büyük gözden geçirmeden sonra;
+bkz. [`GOZDEN-GECIRME.md`](GOZDEN-GECIRME.md)). Değişen kurallar:
+
+- **Hedef 2:** Bilim insanlarının Ana Türkçeye kadar kurduğu kök, Çuvaşçada
+  yaşamasa da Ana Türkçe düzeyindedir. Eşitlikte önce kavramı gösteren en eski
+  metin, sonra kol sayısı gelir (§4).
+- **Örgü:** Yeniden hesaplandı. Ölçünün tahminlere uydurulmasına yalnız en az 150
+  ortak kavramı olan çiftler katılır; az verili küçük dillerin ölçüsü oynaktır (§2).
+- **Çakışma:** Aynı biçim iki kavrama düşerse ceza yok (§3).
+- **Biçim:** Seçilen biçim düzleştirilmez; düzenli okunuş ayrı sütundadır (§9).
+
+Kurallar ve ayarlar (bu dosya, `hedefler.yaml`, `ag.yaml`) son sürümde
 dondurulmuştur. Yeni kelimeler bu yöntemle eklenir. Değişiklik ancak iki
 durumda yapılır:
 
@@ -664,7 +692,7 @@ durumda yapılır:
    sonuç veriyorsa ya da bir veri kaynağı sistemli olarak yanlış okunuyorsa.
    Bu tür düzeltmeler (yazım aktarımı, tanığın yanlış köke düşmesi gibi)
    yöntemi değiştirmez, veriyi düzeltir.
-2. **Bir sonraki büyük gözden geçirmede** (~300 kavram). O noktada örgü
+2. **Bir sonraki büyük gözden geçirmede** (~800 kavram). O noktada örgü
    `araclar/orgu.py --yaz` ile yeniden hesaplanır, ses düzeni ve ayrışan
    kavramlar yeniden incelenir, açık sorular karara bağlanır ve sürüm
    numarası artar.

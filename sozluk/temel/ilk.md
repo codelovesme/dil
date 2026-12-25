@@ -5,7 +5,7 @@
 - **Anlam:** Sırada en önde olan.
 - **İngilizce:** first
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %66 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %68 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ilk](../kok/ilk.md) | türkçe | 0.03 (*ilk*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~151 milyon (%78, *ilk*) |  |
-| [birinç](../kok/birinç.md) | türkçe | 0.77 (*birinçi*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~186 milyon (%96, *birinçi*) | *bīrinč |
-| [pĕrremĕş](../kok/pĕrremĕş.md) | türkçe | -0.36 (*pĕrremĕş*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pĕrremĕş*) |  |
-| [birgi](../kok/birgi.md) | türkçe | -0.44 (*birgi*) | Çuvaşça %0 | Tuvaca (1 hat) | ~21 milyon (%11, *birgi*) |  |
-| [baştınkı](../kok/baştınkı.md) | türkçe | -0.13 (*bastakı*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~59 milyon (%31, *baştapkı*) |  |
+| [ilk](../kok/ilk.md) | türkçe | 0.02 (*ilk*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~150 milyon (%77, *ilk*) |  |
+| [birinç](../kok/birinç.md) | türkçe | 0.76 (*birinçi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~186 milyon (%96, *birinçi*) | *bīrinč |
+| [pĕrremĕş](../kok/pĕrremĕş.md) | türkçe | -0.35 (*pĕrremĕş*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *pĕrremĕş*) |  |
+| [birgi](../kok/birgi.md) | türkçe | -0.44 (*birgi*) | Çuvaşça %0 | Tuvaca (1 hat) | ~4 milyon (%2, *birgi*) |  |
+| [baştınkı](../kok/baştınkı.md) | türkçe | -0.12 (*bastakı*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~59 milyon (%30, *baştapkı*) |  |
 | [burun](../kok/burun.md) | türkçe | seçilemez | | | | *burun |
 | [alğaş](../kok/alğaş.md) | belirsiz | seçilemez | | | |  |
 | [tuñğuç](../kok/tuñğuç.md) | alıntı:mn | seçilemez | | | |  |

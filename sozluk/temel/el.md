@@ -5,25 +5,25 @@
 - **Anlam:** El (ve kol); birçok dilde aynı kelime ikisini karşılar.
 - **İngilizce:** hand, arm
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kol** | kol | [kol-ad](../kok/kol-ad.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **el** | el | [elig](../kok/elig.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kol** | kol | [kol-ad](../kok/kol-ad.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **kol** | kol | [kol-ad](../kok/kol-ad.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kol-ad](../kok/kol-ad.md) (seviye 0), [elig](../kok/elig.md) (seviye 0) |
 
-İlk üç hedef **ayrişiyor**.
+İlk üç hedef **uyuşuyor**.
 
 ## Adaylar ve ölçüler
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kol-ad](../kok/kol-ad.md) | türkçe | 0.92 (*kol*) | Sahaca %0 | Ortak Türkçe (6 hat) | ~138 milyon (%71, *kol*) | *kol |
-| [elig](../kok/elig.md) | türkçe | -0.02 (*el*) | Tatarca %0 | Ana Türkçe (2 hat) | ~149 milyon (%77, *el*) | *ẹlig |
+| [kol-ad](../kok/kol-ad.md) | türkçe | 0.92 (*kol*) | Sahaca %0 | Ana Türkçe (bilimsel kuruluş) | ~140 milyon (%72, *kol*) | *kol |
+| [elig](../kok/elig.md) | türkçe | -0.03 (*el*) | Tatarca %0 | Ana Türkçe (2 hat) | ~149 milyon (%77, *el*) | *ẹlig |
 
 - ⚠ Çuvaşça'daki *kol-ad* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 
@@ -35,15 +35,15 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kol | el | kol |  |
-| &nbsp;&nbsp;**Oğur kolu** | xul | ală | xul |  |
+| **Türk dilleri** | kol | kol | kol |  |
+| &nbsp;&nbsp;**Oğur kolu** | xul | *ală* (elig) | xul |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | xul | *xul* (kol-ad) | xul | xul |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xul | xul | xul | xul |
-| &nbsp;&nbsp;**Ortak Türkçe** | kol | *kol* (kol-ad) | kol |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kol | kol | kol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kol | kol | kol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kol | kol | kol | kol |
-| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *el* (elig) | kol | *el* (elig) |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | el | *el* (elig) | el |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | kol | kol | *el* (elig) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Batı Oğuz | *el* (elig) | *el* (elig) | el |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye-Balkan grubu | el | el | el |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkiye Türkçesi | el | el | el | el |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | el | el | el | el |
@@ -54,13 +54,13 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Azerbaycan Türkçesi | äl | äl | äl | äl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | äl | äl | äl | äl |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Irak Türkmencesi (Kerkük) | äl ↑ | äl ↑ | äl ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | el ↑ | kol ↑ | el ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | el ↑ | kol ↑ | el ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | el | *el* (elig) | el |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Oğuz (İran) | kol ↑ | kol ↑ | el ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kaşkayca | kol ↑ | kol ↑ | el ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doğu Oğuz | *el* (elig) | *el* (elig) | el |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Türkmence | el | el | el | el |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | el | el | el | el |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Horasan Türkçesi | el ↑ | el ↑ | el ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | *kol* (kol-ad) | kol | *kol* (kol-ad) | kol |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Salarca | kol | kol | *kol* (kol-ad) | kol |
 | &nbsp;&nbsp;&nbsp;&nbsp;Kıpçak kolu | kol | kol | kol |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Bulgar (Ural) | kul | kul | kul |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tatarca | kul | kul | kul | kul |

@@ -5,7 +5,7 @@
 - **Anlam:** Uzaktaki birini görmek istemek.
 - **İngilizce:** miss, long for
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %60 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [özle](../kok/özle.md) | türkçe | -0.37 (*özle*) | Çuvaşça %0 | Türkiye-Balkan grubu (2 hat) | ~139 milyon (%71, *özle*) |  |
-| [sakın](../kok/sakın.md) | türkçe | 0.61 (*sağın*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~128 milyon (%66, *sağın*) | *sakïn- |
-| [tarık](../kok/tarık.md) | türkçe | -0.42 (*darıx*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *darıx*) |  |
+| [özle](../kok/özle.md) | türkçe | -0.38 (*özle*) | Çuvaşça %0 | Türkiye-Balkan grubu (2 hat) | ~139 milyon (%72, *özle*) |  |
+| [sakın](../kok/sakın.md) | türkçe | 0.61 (*sağın*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~129 milyon (%67, *sağın*) | *sakïn- |
+| [tarık](../kok/tarık.md) | türkçe | -0.42 (*darıx*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *darıx*) |  |
 | [küse](../kok/küse.md) | türkçe | seçilemez | | | | *küse- |
 | [komı](../kok/komı.md) | türkçe | seçilemez | | | | *Kom- |
 | [tunsăx](../kok/tunsăx.md) | belirsiz | seçilemez | | | |  |

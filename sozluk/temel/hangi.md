@@ -5,14 +5,14 @@
 - **Anlam:** Birkaçı arasından seçmeyi soran söz.
 - **İngilizce:** which
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **kaysı** | kaysı | [kayu](../kok/kayu.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kayım** | kayım | [kayu](../kok/kayu.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **kañı** | kañı | [kañı](../kok/kañı.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **hangi** | hangi | [kañı](../kok/kañı.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [kayu](../kok/kayu.md) (seviye 0), [kañı](../kok/kañı.md) (seviye 0) |
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kayu](../kok/kayu.md) | türkçe | 0.86 (*kaysı*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *kaysı*) | *kayu |
-| [kañı](../kok/kañı.md) | türkçe | -0.25 (*hangi*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~139 milyon (%71, *hangi*) | *kaŋu |
+| [kayu](../kok/kayu.md) | türkçe | 0.87 (*kaysı*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~150 milyon (%77, *kaysı*) | *kayu |
+| [kañı](../kok/kañı.md) | türkçe | -0.26 (*hangi*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~139 milyon (%72, *hangi*) | *kaŋu |
 
 **Büyük topluluklarda *kaysı* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Çuvaşça %68, Sahaca %78, Azerbaycan Türkçesi %85, Karakalpakça %86, Tuvaca %90, Başkurtça %95, Özbekçe %95, Uygurca %95, Türkmence %95, Tatarca %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kazakça %100, Sibirya Tatarcası %100, Kırgızca %100.
 
@@ -33,11 +33,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | kaysı | kayım | hangi |  |
-| &nbsp;&nbsp;**Oğur kolu** | xăşĕ | xăşĕ | *xăşĕ* (kayu) |  |
+| **Türk dilleri** | kaysı | kañı | hangi |  |
+| &nbsp;&nbsp;**Oğur kolu** | xăşĕ | *xăşĕ* (kayu) | *xăşĕ* (kayu) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | xăşĕ | xăşĕ | xăşĕ | xăşĕ |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | xăşĕ | xăşĕ | xăşĕ | xăşĕ |
-| &nbsp;&nbsp;**Ortak Türkçe** | kaysı | kayım | hangi |  |
+| &nbsp;&nbsp;**Ortak Türkçe** | kaysı | *kayım* (kayu) | hangi |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | kaysı ↑ | kayım ↑ | hangi ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | kaysı ↑ | kayım ↑ | hangi ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | haysı | hansı | hangi |  |

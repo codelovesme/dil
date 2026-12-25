@@ -5,7 +5,7 @@
 - **Anlam:** Baş, kafa.
 - **İngilizce:** head
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,7 +22,7 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [baş](../kok/baş.md) | türkçe | 1.14 (*baş*) | Çuvaşça %79 | Ana Türkçe (2 hat) | ~184 milyon (%95, *baş*) | *baĺ |
+| [baş](../kok/baş.md) | türkçe | 1.13 (*baş*) | Çuvaşça %79 | Ana Türkçe (2 hat) | ~185 milyon (%95, *baş*) | *baĺ |
 
 **Büyük topluluklarda *baş* biçiminin anlaşılırlığı:** Çuvaşça %79, Özbekçe %88, Kazakça %92, Sahaca %92, Sibirya Tatarcası %92, Türkiye Türkçesi %100, Gagavuzca %100, Azerbaycan Türkçesi %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Karaçay-Malkarca %100, Kırgızca %100, Uygurca %100, Tuvaca %100.
 

@@ -5,7 +5,7 @@
 - **Anlam:** Bir yere yollamak.
 - **İngilizce:** send
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %64 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %66 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ıd](../kok/ıd.md) | türkçe | 0.10 (*ıt*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~53 milyon (%27, *ıt*) | *ɨ̄d- |
-| [yiber](../kok/yiber.md) | türkçe | 0.23 (*yiber*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~128 milyon (%66, *yiber*) |  |
-| [yolla](../kok/yolla.md) | türkçe | -0.09 (*yolla*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~121 milyon (%62, *yolla*) |  |
-| [köndger](../kok/köndger.md) | türkçe | -0.26 (*gönder*) | Çuvaşça %0 | Oğuz kolu (3 hat) | ~142 milyon (%73, *gönder*) |  |
+| [ıd](../kok/ıd.md) | türkçe | 0.11 (*ıt*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~51 milyon (%26, *ıt*) | *ɨ̄d- |
+| [yiber](../kok/yiber.md) | türkçe | 0.21 (*yiber*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~131 milyon (%68, *yiber*) |  |
+| [yolla](../kok/yolla.md) | türkçe | -0.09 (*yolla*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~122 milyon (%63, *yolla*) |  |
+| [köndger](../kok/köndger.md) | türkçe | -0.27 (*gönder*) | Çuvaşça %0 | Oğuz kolu (3 hat) | ~143 milyon (%74, *gönder*) |  |
 | [viribi](../kok/viribi.md) | türkçe | seçilemez | | | |  |
 | [ävät](../kok/ävät.md) | belirsiz | seçilemez | | | |  |
 | [jönät](../kok/jönät.md) | belirsiz | seçilemez | | | |  |

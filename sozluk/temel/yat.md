@@ -5,7 +5,7 @@
 - **Anlam:** Yatmak, uzanmak.
 - **İngilizce:** lie down
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %84 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yat](../kok/yat.md) | türkçe | 0.98 (*yat*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~182 milyon (%94, *yat*) | *yat- |
-| [uzan](../kok/uzan.md) | türkçe | -0.44 (*uzan*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~111 milyon (%57, *uzan*) |  |
-| [vırt](../kok/vırt.md) | türkçe | -0.38 (*vırt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *vırt*) |  |
+| [yat](../kok/yat.md) | türkçe | 0.98 (*yat*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~182 milyon (%94, *yat*) | *yat- |
+| [uzan](../kok/uzan.md) | türkçe | -0.44 (*uzan*) | Çuvaşça %0 | Azerbaycan Türkçesi (1 hat) | ~112 milyon (%58, *uzan*) |  |
+| [vırt](../kok/vırt.md) | türkçe | -0.37 (*vırt*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *vırt*) |  |
 
 **Büyük topluluklarda *yat* biçiminin anlaşılırlığı:** Çuvaşça %0, Azerbaycan Türkçesi %50, Sahaca %71, Tuvaca %71, Özbekçe %88, Kazakça %92, Karaçay-Malkarca %92, Karakalpakça %92, Kırgızca %92, Türkiye Türkçesi %100, Gagavuzca %100, Türkmence %100, Tatarca %100, Başkurtça %100, Kırım Tatarcası %100, Kumukça %100, Sibirya Tatarcası %100, Uygurca %100.
 

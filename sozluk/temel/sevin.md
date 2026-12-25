@@ -5,7 +5,7 @@
 - **Anlam:** Mutlu olmak, sevinç duymak.
 - **İngilizce:** rejoice
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %55 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
+- **Veri kapsaması:** %57 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 3/6
 
 ## Dört hedef
 
@@ -23,7 +23,7 @@
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
 | [sevin](../kok/sevin.md) | türkçe | 0.67 (*sevin*) | Kırım Tatarcası %0 | Ana Türkçe (2 hat) | ~180 milyon (%93, *sevin*) | *säbin- |
-| [kuvan](../kok/kuvan.md) | türkçe | -0.09 (*kuan*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~110 milyon (%57, *kuvan*) | *kuban- |
+| [kuvan](../kok/kuvan.md) | türkçe | -0.11 (*kuvan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~113 milyon (%58, *kuvan*) | *kuban- |
 | [üör](../kok/üör.md) | belirsiz | seçilemez | | | |  |
 
 **Büyük topluluklarda *sevin* biçiminin anlaşılırlığı:** Kırım Tatarcası %0, Karaçay-Malkarca %0, Sahaca %0, Tuvaca %0, Tatarca %38, Başkurtça %70, Kumukça %75, Kırgızca %75, Uygurca %75, Kazakça %82, Çuvaşça %88, Türkiye Türkçesi %100, Azerbaycan Türkçesi %100, Özbekçe %100.
@@ -74,10 +74,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuvan ↑ | kuvan ↑ | kuvan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | kuvan ↑ | kuvan ↑ | kuvan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | kuvan ↑ | kuvan ↑ | kuvan ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | *süyün* (sevin) | kuuan | süyün |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | süyün | *süyün* (sevin) | süyün | süyün |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | kuuan | kuuan | süyün |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | *süyün* (sevin) | *süyün* (sevin) | süyün | süyün |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | süyün | süyün | süyün | süyün |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | *kuuan* (kuvan) | kuuan | *kuuan* (kuvan) | kuuan |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | kuuan | kuuan | *kuuan* (kuvan) | kuuan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | kuuan | kuuan | kuuan | kuuan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | süyin | *kuan* (kuvan) | süyin |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | süyin | *süyin* (sevin) | süyin | süyin |

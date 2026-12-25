@@ -14,7 +14,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [kır-](../temel/kir-fiil.md) | En çok topluluğun kullandığı | sındır | sındır |
-| [kır-](../temel/kir-fiil.md) | Ana Türkçe tahmini | sındur | sındur |
 | [kır-](../temel/kir-fiil.md) | En çok kişinin anladığı | sındır | sındır |
 
 ## Kapsam

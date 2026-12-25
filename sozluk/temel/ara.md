@@ -12,7 +12,7 @@
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **izle** | izle | [izle](../kok/izle.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **iste** | iste | [iste](../kok/iste.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **tile** | tile | [tile](../kok/tile.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **ara** | ara | [ara](../kok/ara.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [ara](../kok/ara.md) (seviye 0), [izle](../kok/izle.md) (seviye 0), [iste](../kok/iste.md) (seviye 0), [aktar](../kok/aktar.md) (seviye 0), [kıdır](../kok/kıdır.md) (seviye 0), [tile](../kok/tile.md) (seviye 0), [kördöö](../kok/kördöö.md) (seviye 0), [gözle](../kok/gözle.md) (seviye 0), [bedre](../kok/bedre.md) (seviye 0), [şıra](../kok/şıra.md) (seviye 0) |
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [ara](../kok/ara.md) | türkçe | -0.15 (*ara*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~154 milyon (%79, *ara*) | *ārka- |
-| [izle](../kok/izle.md) | türkçe | 0.03 (*izle*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~125 milyon (%64, *izla*) |  |
-| [iste](../kok/iste.md) | türkçe | -0.22 (*iste*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~18 milyon (%9, *iste*) |  |
-| [aktar](../kok/aktar.md) | türkçe | -0.41 (*axtar*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~124 milyon (%64, *axtar*) | *agtar- |
-| [kıdır](../kok/kıdır.md) | türkçe | -0.28 (*kıdır*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~110 milyon (%57, *kidir*) | *kıdır- |
-| [tile](../kok/tile.md) | türkçe | -0.17 (*tile*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~62 milyon (%32, *tile*) | *tile- |
-| [kördöö](../kok/kördöö.md) | türkçe | -0.40 (*kördöö*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kördöö*) |  |
-| [gözle](../kok/gözle.md) | türkçe | -0.41 (*gözle*) | Çuvaşça %0 | Türkmence (1 hat) | ~91 milyon (%47, *gözle*) |  |
+| [ara](../kok/ara.md) | türkçe | -0.18 (*ara*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~154 milyon (%80, *ara*) | *ārka- |
+| [izle](../kok/izle.md) | türkçe | 0.05 (*izle*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~131 milyon (%68, *izde*) |  |
+| [iste](../kok/iste.md) | türkçe | -0.23 (*iste*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~58 milyon (%30, *iste*) |  |
+| [aktar](../kok/aktar.md) | türkçe | -0.41 (*axtar*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~122 milyon (%63, *axtar*) | *agtar- |
+| [kıdır](../kok/kıdır.md) | türkçe | -0.26 (*kıdır*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~109 milyon (%56, *kidir*) | *kıdır- |
+| [tile](../kok/tile.md) | türkçe | -0.15 (*tile*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~60 milyon (%31, *tile*) | *tile- |
+| [kördöö](../kok/kördöö.md) | türkçe | -0.39 (*kördöö*) | Çuvaşça %0 | Kuzey Sibirya (2 hat) | ~0 milyon (%0, *kördöö*) |  |
+| [gözle](../kok/gözle.md) | türkçe | -0.42 (*gözle*) | Çuvaşça %0 | Türkmence (1 hat) | ~93 milyon (%48, *gözle*) |  |
 | [bedre](../kok/bedre.md) | belirsiz | seçilemez | | | |  |
 | [şıra](../kok/şıra.md) | belirsiz | seçilemez | | | |  |
 
@@ -43,11 +43,11 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | izle | iste | ara |  |
-| &nbsp;&nbsp;**Oğur kolu** | izle ↑ | iste ↑ | ara ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | izle ↑ | iste ↑ | ara ↑ | şıra |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izle ↑ | iste ↑ | ara ↑ | şıra |
-| &nbsp;&nbsp;**Ortak Türkçe** | izle | iste | ara |  |
+| **Türk dilleri** | izle | tile | ara |  |
+| &nbsp;&nbsp;**Oğur kolu** | izle ↑ | tile ↑ | ara ↑ |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | izle ↑ | tile ↑ | ara ↑ | şıra |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izle ↑ | tile ↑ | ara ↑ | şıra |
+| &nbsp;&nbsp;**Ortak Türkçe** | izle | *iste* (iste) | ara |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Halaç kolu | izle ↑ | iste ↑ | ara ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halaçça | izle ↑ | iste ↑ | ara ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Oğuz kolu | *ara* (ara) | *ara* (ara) | ara |  |
@@ -88,7 +88,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izle | izle | izle | izle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | izle | izle | izle | izle |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izle | izle | izle | izle |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | izde | izle | izde |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kıpçak-Nogay (Aral-Hazar) | izle | izle | izde |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kazakça | izde | izde | izde | izde |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | izde | izde | izde | izde |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karakalpakça | izle | izle | izle | izle |

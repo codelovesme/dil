@@ -5,14 +5,14 @@
 - **Anlam:** Atmak, fırlatmak.
 - **İngilizce:** throw
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %81 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
 | Hedef | Soru | Seçim | [Ses kurallarıyla](../../SES.md) | Kök |
 |---|---|---|---|---|
 | 1. En çok topluluğun kullandığı | Ortak kelime; ne kadar çok farklı grup kullanıyorsa o kadar iyi. | **taşla** | taşla | [taşla](../kok/taşla.md) |
-| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **părax** | barak | [bırak](../kok/bırak.md) |
+| 2. Ana Türkçe tahmini | Türkçenin en eski hâli neydi? | **at** | at | [at-fiil](../kok/at-fiil.md) |
 | 3. En çok kişinin anladığı | En fazla insan anlasın. | **at** | at | [at-fiil](../kok/at-fiil.md) |
 | 4. Tanıklı sözlük | Her kök nerede, ne zaman, nasıl ve hangi anlamda kullanılmış? | — | — | [at-fiil](../kok/at-fiil.md) (seviye 0), [taşla](../kok/taşla.md) (seviye 0), [laktır](../kok/laktır.md) (seviye 0), [bırak](../kok/bırak.md) (seviye 0), [kemiş](../kok/kemiş.md) (seviye 0), [çel](../kok/çel.md) (seviye 0), [tarda](../kok/tarda.md) (seviye 0), [kağ](../kok/kağ.md) (seviye 0) |
 
@@ -22,14 +22,14 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [at-fiil](../kok/at-fiil.md) | türkçe | -0.19 (*at*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~157 milyon (%81, *at*) | *at- |
-| [taşla](../kok/taşla.md) | türkçe | 0.24 (*taşla*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~130 milyon (%67, *taşla*) |  |
-| [laktır](../kok/laktır.md) | türkçe | -0.40 (*laktır*) | Çuvaşça %0 | Kıpçak-Nogay (Aral-Hazar) (3 hat) | ~91 milyon (%47, *bılaktır*) |  |
-| [bırak](../kok/bırak.md) | türkçe | -0.28 (*părax*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~2 milyon (%1, *părax*) | *bïrak- |
+| [at-fiil](../kok/at-fiil.md) | türkçe | -0.20 (*at*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~155 milyon (%80, *at*) | *at- |
+| [taşla](../kok/taşla.md) | türkçe | 0.24 (*taşla*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~132 milyon (%68, *taşla*) |  |
+| [laktır](../kok/laktır.md) | türkçe | -0.40 (*laktır*) | Çuvaşça %0 | Kıpçak-Nogay (Aral-Hazar) (3 hat) | ~94 milyon (%48, *bılaktır*) |  |
+| [bırak](../kok/bırak.md) | türkçe | -0.27 (*părax*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~2 milyon (%1, *părax*) | *bïrak- |
 | [kemiş](../kok/kemiş.md) | türkçe | seçilemez | | | | *kämiš- |
-| [çel](../kok/çel.md) | türkçe | -0.47 (*çel*) | Çuvaşça %0 | Kuzey Altayca (1 hat) | ~71 milyon (%37, *çel*) |  |
-| [tarda](../kok/tarda.md) | türkçe | -0.45 (*tarda*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~71 milyon (%36, *tarda*) |  |
-| [kağ](../kok/kağ.md) | türkçe | -0.49 (*kağ*) | Çuvaşça %0 | Tofaca (1 hat) | ~43 milyon (%22, *kağ*) |  |
+| [çel](../kok/çel.md) | türkçe | -0.47 (*çel*) | Çuvaşça %0 | Kuzey Altayca (1 hat) | ~69 milyon (%36, *çel*) |  |
+| [tarda](../kok/tarda.md) | türkçe | -0.45 (*tarda*) | Çuvaşça %0 | Sarı Uygurca (1 hat) | ~64 milyon (%33, *tarda*) |  |
+| [kağ](../kok/kağ.md) | türkçe | -0.49 (*kağ*) | Çuvaşça %0 | Tofaca (1 hat) | ~34 milyon (%18, *kağ*) |  |
 
 - ⚠ **Canlandırma:** *taşla* bugün dillerin ağırlıkça yarısından azında yaşıyor; öğretilmesi gerekecek.
 
@@ -41,8 +41,8 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 
 | Düğüm | En çok topluluğun kullandığı | Ana Türkçe tahmini | En çok kişinin anladığı | Günlük kullanım |
 |---|---|---|---|---|
-| **Türk dilleri** | taşla | părax | at |  |
-| &nbsp;&nbsp;**Oğur kolu** | *părax* (bırak) | părax | *părax* (bırak) |  |
+| **Türk dilleri** | taşla | at | at |  |
+| &nbsp;&nbsp;**Oğur kolu** | *părax* (bırak) | *părax* (bırak) | *părax* (bırak) |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;Çuvaşça | părax | părax | părax | părax |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | părax | părax | părax | părax |
 | &nbsp;&nbsp;**Ortak Türkçe** | taşla | *taşla* (taşla) | at |  |

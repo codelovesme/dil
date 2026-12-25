@@ -5,7 +5,7 @@
 - **Anlam:** Toz.
 - **İngilizce:** dust
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %79 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
+- **Veri kapsaması:** %80 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 2/6
 
 ## Dört hedef
 
@@ -22,11 +22,11 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [toz](../kok/toz.md) | türkçe | 0.47 (*toz*) | Kumukça %0 | Ortak Türkçe (4 hat) | ~160 milyon (%83, *toz*) | *tōŕ |
-| [çañ](../kok/çañ.md) | türkçe | -0.09 (*çañ*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~126 milyon (%65, *çañ*) |  |
-| [toprak](../kok/toprak.md) | türkçe | -0.41 (*turpaak*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~68 milyon (%35, *turpaak*) |  |
-| [buku](../kok/buku.md) | türkçe | -0.45 (*buku*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~87 milyon (%45, *buku*) |  |
-| [taarıx](../kok/taarıx.md) | türkçe | -0.44 (*taarıx*) | Çuvaşça %0 | Salarca (1 hat) | ~69 milyon (%36, *taarıx*) |  |
+| [toz](../kok/toz.md) | türkçe | 0.44 (*toz*) | Kumukça %0 | Ana Türkçe (bilimsel kuruluş) | ~158 milyon (%82, *toz*) | *tōŕ |
+| [çañ](../kok/çañ.md) | türkçe | -0.06 (*çañ*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~129 milyon (%67, *çañ*) |  |
+| [toprak](../kok/toprak.md) | türkçe | -0.41 (*turpaak*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~71 milyon (%37, *turpaak*) |  |
+| [buku](../kok/buku.md) | türkçe | -0.45 (*buku*) | Çuvaşça %0 | Karaçay-Malkarca (1 hat) | ~88 milyon (%45, *buku*) |  |
+| [taarıx](../kok/taarıx.md) | türkçe | -0.44 (*taarıx*) | Çuvaşça %0 | Salarca (1 hat) | ~77 milyon (%40, *taarıx*) |  |
 
 - ⚠ Çuvaşça'daki *toz* biçimi Tatarca'dan ödünç olabilir; kök yaşında sayılmadı.
 

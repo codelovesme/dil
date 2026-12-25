@@ -5,7 +5,7 @@
 - **Anlam:** Uzun bacaklı, uzun boyunlu göçmen kuş.
 - **İngilizce:** crane
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %86 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
+- **Veri kapsaması:** %87 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 4/6
 
 ## Dört hedef
 

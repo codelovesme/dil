@@ -5,7 +5,7 @@
 - **Anlam:** Birini ya da bir şeyi zarardan, tehlikeden uzak tutmak.
 - **İngilizce:** protect
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %64 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [korı](../kok/korı.md) | türkçe | 0.46 (*koru*) | Çuvaşça %0 | Ortak Türkçe (5 hat) | ~164 milyon (%84, *koru*) | *kōrï- |
-| [sakla](../kok/sakla.md) | türkçe | 0.07 (*sakla*) | Türkiye Türkçesi %0 | Ortak Türkçe (4 hat) | ~94 milyon (%48, *sakla*) |  |
+| [korı](../kok/korı.md) | türkçe | 0.45 (*koru*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~163 milyon (%84, *koru*) | *kōrï- |
+| [sakla](../kok/sakla.md) | türkçe | 0.07 (*sakla*) | Türkiye Türkçesi %0 | Ortak Türkçe (4 hat) | ~97 milyon (%50, *sakla*) |  |
 | [közed](../kok/közed.md) | türkçe | -0.29 (*küzet*) | Çuvaşça %0 | Ortak Türkçe (4 hat) | ~49 milyon (%25, *gözet*) |  |
-| [yakla](../kok/yakla.md) | türkçe | -0.29 (*yakla*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~88 milyon (%45, *cakla*) |  |
+| [yakla](../kok/yakla.md) | türkçe | -0.30 (*yakla*) | Çuvaşça %0 | Kıpçak kolu (3 hat) | ~88 milyon (%45, *cakla*) |  |
 | [koğda](../kok/koğda.md) | belirsiz | seçilemez | | | |  |
 | [himaya](../kok/himaya.md) | alıntı:ar | seçilemez | | | |  |
 | [asra](../kok/asra.md) | alıntı:mn | seçilemez | | | |  |

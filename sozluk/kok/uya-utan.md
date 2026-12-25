@@ -14,6 +14,7 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [utan-](../temel/utan.md) | En çok topluluğun kullandığı | uyal | uyal |
+| [utan-](../temel/utan.md) | Ana Türkçe tahmini | uyad | uyad |
 
 ## Kapsam
 

@@ -5,7 +5,7 @@
 - **Anlam:** Bir şeyin olmasını istemek ve beklemek.
 - **İngilizce:** hope
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %61 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %62 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [um](../kok/um.md) | türkçe | -0.04 (*um*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~151 milyon (%78, *um*) | *um- |
+| [um](../kok/um.md) | türkçe | -0.05 (*um*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~150 milyon (%77, *um*) | *um- |
 | [ümid](../kok/ümid.md) | alıntı:fa | seçilemez | | | |  |
-| [ışan](../kok/ışan.md) | türkçe | -0.28 (*şan*) | Türkiye Türkçesi %0 | Kıpçak kolu (3 hat) | ~88 milyon (%45, *ışan*) | *ɨĺan- |
-| [ınan](../kok/ınan.md) | türkçe | -0.44 (*ınan*) | Çuvaşça %0 | Tuvaca (1 hat) | ~21 milyon (%11, *ınan*) | *ïnan- |
+| [ışan](../kok/ışan.md) | türkçe | -0.27 (*şan*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~88 milyon (%45, *ışan*) | *ɨĺan- |
+| [ınan](../kok/ınan.md) | türkçe | -0.43 (*ınan*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~4 milyon (%2, *ınan*) | *ïnan- |
 | [itege](../kok/itege.md) | alıntı:mn | seçilemez | | | |  |
 | [eren-um](../kok/eren-um.md) | belirsiz | seçilemez | | | |  |
 | [däme](../kok/däme.md) | belirsiz | seçilemez | | | |  |
@@ -98,10 +98,10 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sen ↑ | sen ↑ | sen ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sibirya Tatarcası | sen ↑ | sen ↑ | sen ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | sen ↑ | sen ↑ | sen ↑ |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | işen | umu | umu |  |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | işen | *işen* (ışan) | umu | ümüttön |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgız-Kıpçak | işen | umu | *ijen* (ışan) |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırgızca | işen | *işen* (ışan) | *umu* (um) | ümüttön |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | işen | işen | *işen* (ışan) | ümüttön |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ijen | *ijen* (ışan) | *ijen* (ışan) | ijen |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Güney Altayca | ijen | *ijen* (ışan) | ijen | ijen |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | ijen | ijen | ijen | ijen |
 | &nbsp;&nbsp;&nbsp;&nbsp;Karluk kolu | um | uman | um |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Özbekçe | um | um | um | umid kıl |

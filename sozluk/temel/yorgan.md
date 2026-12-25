@@ -22,9 +22,9 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [yogurgan](../kok/yogurgan.md) | türkçe | 0.84 (*yorğan*) | Kazakça %0 | Ortak Türkçe (5 hat) | ~162 milyon (%84, *yorgan*) | *yogurgan |
+| [yogurgan](../kok/yogurgan.md) | türkçe | 0.80 (*yorğan*) | Kazakça %0 | Ana Türkçe (bilimsel kuruluş) | ~162 milyon (%83, *yorgan*) | *yogurgan |
 | [yotkan](../kok/yotkan.md) | belirsiz | seçilemez | | | |  |
-| [körpe](../kok/körpe.md) | türkçe | -0.37 (*körpeçe*) | Türkiye Türkçesi %0 | Ortak Türkçe (2 hat) | ~85 milyon (%44, *körpe*) | *körpe |
+| [körpe](../kok/körpe.md) | türkçe | -0.37 (*körpeçe*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~90 milyon (%47, *körpe*) | *körpe |
 | [odeyal](../kok/odeyal.md) | alıntı:ru | seçilemez | | | |  |
 
 **Büyük topluluklarda *yorğan* biçiminin anlaşılırlığı:** Kazakça %0, Karakalpakça %0, Özbekçe %0, Uygurca %0, Karaçay-Malkarca %81, Kırgızca %82, Tuvaca %82, Kumukça %84, Sahaca %86, Tatarca %92, Sibirya Tatarcası %94, Türkiye Türkçesi %96, Gagavuzca %96, Türkmence %96, Başkurtça %96, Azerbaycan Türkçesi %100, Horasan Türkçesi %100, Kırım Tatarcası %100.
@@ -75,7 +75,7 @@ Her düğüm yalnız kendi altına bakarak seçer. *İtalik*: farklı kök; **�
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yuvurğan | yuvurğan | yuvurğan | yuvurğan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kırımçakça | yorğan ↑ | yorğan ↑ | yorğan ↑ |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urumca | yorğan | yorğan | yorğan | yorğan |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | yuvurğan | yuvurğan | yuvurğan |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kafkas grubu | cuuurğan | yuvurğan | yuvurğan |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kumukça | yuvurğan | yuvurğan | yuvurğan | yuvurğan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yazı dili | yuvurğan | yuvurğan | yuvurğan | yuvurğan |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karaçay-Malkarca | cuuurğan | cuuurğan | cuuurğan | cuuurğan |

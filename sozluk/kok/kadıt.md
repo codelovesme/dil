@@ -13,7 +13,6 @@
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
 | [dön- (geri)](../temel/don-geri.md) | En çok topluluğun kullandığı | kayt | kayt |
-| [dön- (geri)](../temel/don-geri.md) | Ana Türkçe tahmini | kadıt | kadıt |
 | [dön- (geri)](../temel/don-geri.md) | En çok kişinin anladığı | kayıt | kayıt |
 
 ## Kapsam

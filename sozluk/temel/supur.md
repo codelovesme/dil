@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [süpür](../kok/süpür.md) | türkçe | 0.87 (*sipir*) | Çuvaşça %0 | Ortak Türkçe (7 hat) | ~185 milyon (%95, *süpür*) | *sipür- |
-| [şăl](../kok/şăl.md) | türkçe | -0.39 (*şăl*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *şăl*) | *sīl- |
+| [süpür](../kok/süpür.md) | türkçe | 0.86 (*sipir*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~185 milyon (%95, *süpür*) | *sipür- |
+| [şăl](../kok/şăl.md) | türkçe | -0.38 (*şăl*) | Türkiye Türkçesi %0 | Ana Türkçe (bilimsel kuruluş) | ~1 milyon (%1, *şăl*) | *sīl- |
 | [şirbi](../kok/şirbi.md) | alıntı:mn | seçilemez | | | |  |
 | [yalma](../kok/yalma.md) | belirsiz | seçilemez | | | |  |
 | [xarbaa](../kok/xarbaa.md) | belirsiz | seçilemez | | | |  |

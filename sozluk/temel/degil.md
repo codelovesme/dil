@@ -5,7 +5,7 @@
 - **Anlam:** İsim cümlesini olumsuz yapar.
 - **İngilizce:** not (copular negation)
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %70 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
+- **Veri kapsaması:** %72 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 5/6
 
 ## Dört hedef
 
@@ -22,8 +22,8 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [degül](../kok/degül.md) | türkçe | 0.15 (*tügül*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~151 milyon (%78, *degil*) |  |
-| [ermez](../kok/ermez.md) | türkçe | 0.38 (*emes*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~112 milyon (%58, *emes*) | *ärmärᶻ |
+| [degül](../kok/degül.md) | türkçe | 0.11 (*tügül*) | Çuvaşça %0 | Ortak Türkçe (3 hat) | ~151 milyon (%78, *degil*) |  |
+| [ermez](../kok/ermez.md) | türkçe | 0.41 (*emes*) | Türkiye Türkçesi %0 | Ana Türkçe (2 hat) | ~115 milyon (%59, *emes*) | *ärmärᶻ |
 | [buolbatax](../kok/buolbatax.md) | türkçe | -0.40 (*buolbatax*) | Çuvaşça %0 | Sahaca (Yakutça) (1 hat) | ~0 milyon (%0, *buolbatax*) |  |
 
 **Büyük topluluklarda *emes* biçiminin anlaşılırlığı:** Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Tatarca %0, Kırım Tatarcası %0, Kumukça %0, Karaçay-Malkarca %0, Sahaca %0, Başkurtça %21, Türkmence %23, Çuvaşça %69, Uygurca %88, Tuvaca %88, Özbekçe %94, Kazakça %100, Karakalpakça %100, Kırgızca %100.

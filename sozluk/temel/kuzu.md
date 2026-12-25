@@ -22,13 +22,13 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kuzı](../kok/kuzı.md) | türkçe | 0.74 (*kuzı*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~173 milyon (%89, *kuzı*) | *koŕï |
+| [kuzı](../kok/kuzı.md) | türkçe | 0.72 (*kuzı*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~173 milyon (%89, *kuzı*) | *koŕï |
 | [kurağan](../kok/kurağan.md) | alıntı:mn | seçilemez | | | |  |
-| [toktı](../kok/toktı.md) | türkçe | -0.42 (*tuktı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~37 milyon (%19, *toktı*) |  |
+| [toktı](../kok/toktı.md) | türkçe | -0.43 (*tuktı*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~34 milyon (%18, *toktı*) |  |
 | [barra](../kok/barra.md) | alıntı:fa | seçilemez | | | |  |
 | [bärän](../kok/bärän.md) | belirsiz | seçilemez | | | |  |
 | [baraan](../kok/baraan.md) | alıntı:ru | seçilemez | | | |  |
-| [baglan](../kok/baglan.md) | türkçe | -0.45 (*paklan*) | Çuvaşça %0 | Uygurca (1 hat) | ~50 milyon (%26, *paklan*) |  |
+| [baglan](../kok/baglan.md) | türkçe | -0.44 (*paklan*) | Çuvaşça %0 | Uygurca (1 hat) | ~49 milyon (%25, *paklan*) |  |
 | [bäti](../kok/bäti.md) | belirsiz | seçilemez | | | |  |
 
 - ⚠ Halaçça'daki *kuzı* biçimi Azerbaycan Türkçesi'dan ödünç olabilir; kök yaşında sayılmadı.

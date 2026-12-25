@@ -9,13 +9,6 @@
 - **Etimoloji:** Ana Türkçe *kälä- 'konuşmak' (Wiktionary). Çuvaşçada ve Salarcada günlük kelimedir; öbür dillerde keleçi gibi türevlerde kalmıştır. StarLing de Türkçe sayar; Clauson keleçü sözünün yabancı kökenli olabileceğini, ama Moğolca olmadığını söyler.
 - **En eski tanık:** günümüz
 
-## Üç dilde
-
-| Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
-|---|---|---|---|
-| [konuş-](../temel/konus.md) | Ana Türkçe tahmini | kalaş | kalaş |
-| [söyle-, konuş-](../temel/soyle.md) | Ana Türkçe tahmini | kele | kele |
-
 ## Kapsam
 
 **seviye 0 · diller 3/40 · ağızlar 0/89 · duraklar 0/7 · tanık 5 (kaynaklı %100) · kaynak 4 · yabancı kayıt 0 · denetim ✓2 ◐3**

@@ -13,6 +13,7 @@
 
 | Kavram | Dil | Seçilen biçim | [Ses kurallarıyla](../../SES.md) |
 |---|---|---|---|
+| [göğüs](../temel/gogus.md) | Ana Türkçe tahmini | kögüz | kögüz |
 | [göğüs](../temel/gogus.md) | En çok kişinin anladığı | kögüs | kögüs |
 
 ## Kapsam

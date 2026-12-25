@@ -5,7 +5,7 @@
 - **Anlam:** Göbek.
 - **İngilizce:** navel
 - **Durum:** henüz kaynakla doğrulanmadı
-- **Veri kapsaması:** %83 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
+- **Veri kapsaması:** %85 (Hedef 1 ağırlığıyla) · **Tarihî tanık:** 1/6
 
 ## Dört hedef
 
@@ -22,10 +22,10 @@
 
 | Kök | Köken | 1. Yaygınlık | En az anlayan büyük topluluk | 2. Kök yaşı | 3. Anlayan kişi | Ana Türkçe |
 |---|---|---|---|---|---|---|
-| [kindik](../kok/kindik.md) | türkçe | 0.55 (*kindik*) | Çuvaşça %0 | Ortak Türkçe (6 hat) | ~130 milyon (%67, *kindik*) | *kindik |
-| [kin](../kok/kin.md) | türkçe | -0.31 (*kiin*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~67 milyon (%35, *kın*) | *kīn |
-| [göbek](../kok/göbek.md) | türkçe | -0.21 (*göbek*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~154 milyon (%79, *göbek*) |  |
-| [kăvapa](../kok/kăvapa.md) | türkçe | -0.38 (*kăvapa*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kăvapa*) |  |
+| [kindik](../kok/kindik.md) | türkçe | 0.56 (*kindik*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~131 milyon (%68, *kindik*) | *kindik |
+| [kin](../kok/kin.md) | türkçe | -0.31 (*kiin*) | Çuvaşça %0 | Ana Türkçe (bilimsel kuruluş) | ~68 milyon (%35, *kın*) | *kīn |
+| [göbek](../kok/göbek.md) | türkçe | -0.23 (*göbek*) | Çuvaşça %0 | Ortak Türkçe (2 hat) | ~154 milyon (%79, *göbek*) |  |
+| [kăvapa](../kok/kăvapa.md) | türkçe | -0.37 (*kăvapa*) | Türkiye Türkçesi %0 | Çuvaşça (1 hat) | ~1 milyon (%1, *kăvapa*) |  |
 
 **Büyük topluluklarda *kindik* biçiminin anlaşılırlığı:** Çuvaşça %0, Türkiye Türkçesi %0, Gagavuzca %0, Azerbaycan Türkçesi %0, Türkmence %0, Kırım Tatarcası %0, Sahaca %0, Tuvaca %0, Tatarca %88, Başkurtça %88, Sibirya Tatarcası %94, Kumukça %96, Karaçay-Malkarca %100, Kazakça %100, Karakalpakça %100, Kırgızca %100, Özbekçe %100, Uygurca %100.
 
